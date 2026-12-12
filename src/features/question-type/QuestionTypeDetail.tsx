@@ -7,20 +7,20 @@ import { getQuestions, getSolutions, getLearningOutcomes } from '@/data';
 import { useRoadmapBundle } from '@/services/roadmapService';
 import type { RoadmapQuestionType } from '@/types/roadmapContract';
 import { useAppStore } from '@/services/store';
-import { Tabs, TabItem } from '@/components/ui/tabs';
 import { authService } from '@/services/authService';
 import { TextbookDrawer } from '@/components/common/TextbookDrawer';
-import { Question, Solution, GradeCode, SubjectCode } from '@/types';
+import { GradeCode, SubjectCode } from '@/types';
 import { Button } from '@/components/ui/button';
 import { LatexRenderer } from '@/components/common/LatexRenderer';
+import { WorkedExampleBlock } from './components/WorkedExampleBlock';
+import { buildAdaptedLessonModel, buildLessonSpeechTextArray } from './questionTypeLessonModel';
 import {
   AlertTriangle,
   Activity,
   ArrowLeft,
+  ChevronDown,
   PlayCircle,
   LockKeyhole,
-  Lightbulb,
-  CornerDownRight,
   BookOpen,
   Volume2,
   VolumeX,
@@ -101,23 +101,16 @@ export const QuestionTypeDetail: React.FC = () => {
     return bundle.questionTypes.find(t => t.id === questionTypeId) || null;
   }, [questionTypeId, bundle]);
 
-  // Tìm câu hỏi mẫu đi kèm trực tiếp (Derived State)
-  const exampleQuestion: Question | null = detail
-    ? (detail.exampleQuestionId
-      ? routeQuestions.find(item => item.id === detail.exampleQuestionId)
-      : routeQuestions.find(item => item.questionTypeId === detail.id)) || null
-    : null;
+  // Dựng cấu trúc bài học thích ứng theo bản chất (Lý thuyết thuần vs Công thức + Ví dụ)
+  const lessonModel = useMemo(() => {
+    if (!detail) return null;
+    const effectiveSubj = (getSubjectFromQuestionTypeId(detail.id) ?? routeSubject) as SubjectCode;
+    return buildAdaptedLessonModel(detail, effectiveSubj, routeQuestions, routeSolutions);
+  }, [detail, routeSubject, routeQuestions, routeSolutions]);
 
-  // Tìm lời giải mẫu đi kèm trực tiếp (Derived State)
-  const exampleSolution: Solution | null = exampleQuestion
-    ? routeSolutions.find(s => s.questionId === exampleQuestion.id) || null
-    : null;
-
-  const [visitedTabIds, setVisitedTabIds] = useState<Set<string>>(new Set());
   const [checkpointAnswers, setCheckpointAnswers] = useState<Record<string, string>>({});
   const [passedCheckpointIds, setPassedCheckpointIds] = useState<Set<string>>(new Set());
   const [showLessonCompletedMsg, setShowLessonCompletedMsg] = useState(false);
-  const [activeTab, setActiveTab] = useState<string>('theory');
   const [isPlayingSpeech, setIsPlayingSpeech] = useState(false);
   const [isTextbookOpen, setIsTextbookOpen] = useState(false);
 
@@ -140,21 +133,15 @@ export const QuestionTypeDetail: React.FC = () => {
     prevQuestionTypeIdRef.current = questionTypeId;
     prevUserUidRef.current = user?.uid;
 
-    const defaultTab = detail.theory && detail.theory.length > 0
-      ? 'theory'
-      : (detail.subTypes && detail.subTypes.length > 0 ? 'subtypes' : 'recognition_mistakes');
-
     if (isDifferentLesson) {
-      setVisitedTabIds(new Set([defaultTab]));
       setCheckpointAnswers({});
-      setActiveTab(defaultTab);
       setShowLessonCompletedMsg(false);
     }
 
     const readLessons = user ? storageService.getReadLessons(user.uid) : [];
     const requiredCheckpointIds = (detail.theoryCheckpoints ?? []).map(item => item.id);
     const storedCheckpointIds = new Set(user ? storageService.getPassedTheoryCheckpoints(user.uid) : []);
-    
+
     const restoredPassedIds = isDifferentLesson
       ? new Set(requiredCheckpointIds.filter(id => storedCheckpointIds.has(id)))
       : new Set([...passedCheckpointIds, ...storedCheckpointIds]);
@@ -164,48 +151,45 @@ export const QuestionTypeDetail: React.FC = () => {
       requiredCheckpointIds.length === 0 ||
       requiredCheckpointIds.every(id => restoredPassedIds.has(id));
 
-    const availableIds: string[] = [];
-    if (detail.theory && detail.theory.length > 0) availableIds.push('theory');
-    if (detail.subTypes && detail.subTypes.length > 0) availableIds.push('subtypes');
-    availableIds.push('recognition_mistakes');
-    availableIds.push('method');
-    availableIds.push('example');
-
     if (user && readLessons.includes(detail.id) && hasPassedRequiredCheckpoints) {
       setShowLessonCompletedMsg(true);
-    } else if (user) {
-      if (availableIds.length === 1 && requiredCheckpointIds.length === 0) {
+    } else if (user && (hasPassedRequiredCheckpoints || isUserJustLoggedIn)) {
+      if (hasPassedRequiredCheckpoints) {
         progressService.saveLessonRead(user.uid, detail.id);
+        restoredPassedIds.forEach(checkpointId => {
+          progressService.saveTheoryCheckpointPassed(user.uid, checkpointId);
+        });
         refreshProgress();
         setShowLessonCompletedMsg(true);
-      } else if (isUserJustLoggedIn && !isDifferentLesson) {
-        // Kế thừa phiên học thử: nếu khách đã xem hết các tab trong phiên này, tự động lưu ngay cho tài khoản mới
-        const hasVisitedAllTabs = availableIds.length > 0 && availableIds.every(id => visitedTabIds.has(id));
-        if (hasVisitedAllTabs && hasPassedRequiredCheckpoints) {
-          progressService.saveLessonRead(user.uid, detail.id);
-          restoredPassedIds.forEach(checkpointId => {
-            progressService.saveTheoryCheckpointPassed(user.uid, checkpointId);
-          });
-          refreshProgress();
-          setShowLessonCompletedMsg(true);
-        }
       }
     }
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [questionTypeId, detail, user, refreshProgress]);
 
-  // Hủy đọc thoại khi rời trang
+  // Hủy đọc thoại khi rời trang hoặc đổi dạng bài
   useEffect(() => {
     return () => {
       window.speechSynthesis.cancel();
     };
   }, []);
 
-  // Hủy đọc thoại khi chuyển tab
   useEffect(() => {
     window.speechSynthesis.cancel();
     setIsPlayingSpeech(false);
-  }, [activeTab]);
+    setShowFloatingBar(false);
+
+    const scrollToTop = () => {
+      window.scrollTo(0, 0);
+      const mainEl = document.querySelector('main');
+      if (mainEl) {
+        mainEl.scrollTo({ top: 0, left: 0, behavior: 'auto' });
+      }
+    };
+
+    scrollToTop();
+    const rafId = window.requestAnimationFrame(scrollToTop);
+    return () => window.cancelAnimationFrame(rafId);
+  }, [questionTypeId]);
 
   useEffect(() => {
     if (detail) {
@@ -213,46 +197,10 @@ export const QuestionTypeDetail: React.FC = () => {
     }
   }, [detail]);
 
-  const activeTabTextArray = React.useMemo(() => {
-    if (!detail) return [];
-    switch (activeTab) {
-      case 'theory':
-        return detail.theory || [];
-      case 'subtypes':
-        return (detail.subTypes || []).flatMap(s => [
-          s.name,
-          'Ví dụ minh họa: ' + s.example,
-          s.note ? 'Phương pháp giải: ' + s.note : ''
-        ]).filter(Boolean);
-      case 'recognition_mistakes':
-        return [
-          'Dấu hiệu nhận biết trong đề bài:',
-          ...(detail.recognitionSigns || []),
-          ...(detail.commonMistakes && detail.commonMistakes.length > 0
-            ? ['Các lỗi thường gặp và bẫy cần tránh:', ...(detail.commonMistakes || [])]
-            : [])
-        ];
-      case 'method':
-        return (detail.solvingSteps || []).map((s, i) => `Bước ${i + 1}: ${s}`);
-      case 'example':
-        if (!exampleQuestion) return [];
-        return [
-          'Ví dụ mẫu:',
-          exampleQuestion.content,
-          ...(exampleQuestion.options || []),
-          ...(exampleSolution
-            ? [
-              'Phân tích giải mẫu:',
-              'Tư duy nhận diện: ' + exampleSolution.recognition,
-              ...exampleSolution.detailedSteps.map(s => `Bước ${s.order}: ${s.title}. ${s.explanation}`),
-              'Đáp án cuối cùng: ' + exampleSolution.finalAnswer
-            ]
-            : [])
-        ];
-      default:
-        return [];
-    }
-  }, [activeTab, detail, exampleQuestion, exampleSolution]);
+  const lessonSpeechArray = React.useMemo(() => {
+    if (!detail || !lessonModel) return [];
+    return buildLessonSpeechTextArray(detail, lessonModel);
+  }, [detail, lessonModel]);
 
   if (bundleLoading && !detail) {
     return (
@@ -264,7 +212,7 @@ export const QuestionTypeDetail: React.FC = () => {
     );
   }
 
-  if (!detail) {
+  if (!detail || !lessonModel) {
     return (
       <div className="p-8 text-center text-muted-foreground font-semibold">
         Không tìm thấy thông tin chi tiết dạng bài. Vui lòng quay lại lộ trình.
@@ -286,300 +234,15 @@ export const QuestionTypeDetail: React.FC = () => {
   const masteryScore = progress.masteryLevels[detail.id] || 0;
   const starsCount = getStarsFromScore(masteryScore);
 
-  // Xây dựng tab items
-  const tabItems: TabItem[] = [];
-
-  if (detail.theory && detail.theory.length > 0) {
-    tabItems.push({
-      id: 'theory',
-      label: '📖 Định nghĩa & Lý thuyết',
-      content: (
-        <div className={cn("border bg-card p-4 sm:p-6 rounded-xl space-y-4 shadow-sm", theme.border)}>
-          <h4 className="font-extrabold text-sm md:text-base text-foreground flex items-center gap-2 pb-2 border-b border-border/30">
-            <BookOpen size={18} className={theme.iconColor} /> Khái niệm & Định nghĩa cơ bản cần nắm:
-          </h4>
-          <div className="space-y-4 text-sm md:text-base font-reading text-foreground/90 leading-8 pl-1">
-            {detail.theory.map((para: string, idx: number) => (
-              <div key={idx} className="prose dark:prose-invert max-w-none leading-relaxed">
-                <LatexRenderer text={para} />
-              </div>
-            ))}
-          </div>
-
-          {detail.theoryCheckpoints && detail.theoryCheckpoints.length > 0 && (
-            <div className="space-y-4 border-t border-border/40 pt-5">
-              <div>
-                <p className="text-[10px] font-black uppercase tracking-wider text-cyan-700 dark:text-cyan-300">
-                  Tự kiểm tra trước khi luyện tập
-                </p>
-                <p className="mt-1 text-xs font-semibold text-muted-foreground">
-                  Chọn đúng đáp án để xác nhận bạn đã nắm phần lý thuyết cốt lõi.
-                </p>
-              </div>
-
-              {detail.theoryCheckpoints.map((checkpoint, checkpointIndex) => {
-                const selectedAnswer = checkpointAnswers[checkpoint.id];
-                const hasPassed = passedCheckpointIds.has(checkpoint.id);
-                const optionLabels = ['A', 'B', 'C', 'D'];
-
-                return (
-                  <div
-                    key={checkpoint.id}
-                    className="space-y-3 rounded-2xl border border-cyan-500/20 bg-cyan-500/5 p-4"
-                  >
-                    <p className="text-xs md:text-sm font-extrabold leading-relaxed text-foreground">
-                      Câu {checkpointIndex + 1}: <LatexRenderer text={checkpoint.question} />
-                    </p>
-                    <div className="grid grid-cols-1 gap-2 sm:grid-cols-2">
-                      {checkpoint.options.map((option, optionIndex) => {
-                        const answer = optionLabels[optionIndex];
-                        const isSelected = selectedAnswer === answer;
-                        const isCorrectOption = hasPassed && answer === checkpoint.correctAnswer;
-
-                        return (
-                          <button
-                            key={answer}
-                            type="button"
-                            disabled={hasPassed}
-                            onClick={() => handleCheckpointAnswer(checkpoint.id, answer)}
-                            className={cn(
-                              "rounded-xl border px-3 py-2.5 text-left text-xs font-semibold leading-relaxed transition-colors",
-                              isCorrectOption
-                                ? "border-emerald-500/40 bg-emerald-500/10 text-emerald-700 dark:text-emerald-300"
-                                : isSelected
-                                  ? "border-rose-500/40 bg-rose-500/10 text-rose-700 dark:text-rose-300"
-                                  : "border-border/60 bg-background hover:border-cyan-500/40 hover:bg-cyan-500/5"
-                            )}
-                          >
-                            <span className="mr-1.5 font-black">{answer}.</span>
-                            <LatexRenderer text={option} />
-                          </button>
-                        );
-                      })}
-                    </div>
-
-                    {selectedAnswer && (
-                      <div
-                        className={cn(
-                          "rounded-xl px-3 py-2.5 text-xs font-semibold leading-relaxed",
-                          hasPassed
-                            ? "bg-emerald-500/10 text-emerald-700 dark:text-emerald-300"
-                            : "bg-rose-500/10 text-rose-700 dark:text-rose-300"
-                        )}
-                      >
-                        {hasPassed
-                          ? <>✓ Chính xác. <LatexRenderer text={checkpoint.explanation} /></>
-                          : 'Chưa đúng. Hãy đọc lại phần lý thuyết phía trên và chọn lại.'}
-                      </div>
-                    )}
-                  </div>
-                );
-              })}
-            </div>
-          )}
-        </div>
-      )
-    });
-  }
-
-  if (detail.subTypes && detail.subTypes.length > 0) {
-    tabItems.push({
-      id: 'subtypes',
-      label: '🎯 Các dạng toán con',
-      content: (
-        <div className={cn("border bg-card p-4 sm:p-6 rounded-xl space-y-4 shadow-sm", theme.border)}>
-          <h4 className="font-extrabold text-sm md:text-base text-foreground flex items-center gap-2 pb-2 border-b border-border/30">
-            <PlayCircle size={18} className={cn(theme.iconColor, "animate-pulse")} /> Phân dạng chi tiết thường gặp trong đề thi:
-          </h4>
-          <div className="grid grid-cols-1 gap-5">
-            {detail.subTypes.map((sub, idx: number) => (
-              <div key={idx} className="flex flex-col bg-secondary/30 dark:bg-slate-900/20 p-4.5 rounded-2xl border border-border/10 hover:border-border/30 transition-colors">
-                <div className="flex gap-3 items-start">
-                  <div className={cn("w-6 h-6 rounded-lg flex items-center justify-center font-bold text-xs shrink-0 mt-0.5 shadow-sm", theme.badge)}>
-                    {idx + 1}
-                  </div>
-                  <div className="text-sm font-bold text-foreground pt-0.5">
-                    <LatexRenderer text={sub.name} />
-                  </div>
-                </div>
-
-                <div className="mt-3.5 pl-9 space-y-3">
-                  <div className="p-4 bg-card border border-border/40 rounded-2xl text-xs md:text-sm font-medium text-foreground shadow-sm leading-relaxed">
-                    <span className="text-amber-500 font-extrabold block mb-2 text-xs">
-                      🔬 Ví dụ đề minh họa:
-                    </span>
-                    <LatexRenderer text={sub.example} />
-                  </div>
-                  {sub.note && (
-                    <div className="text-xs text-muted-foreground leading-relaxed bg-background/50 p-3 rounded-xl border border-border/20">
-                      <span className="font-extrabold text-foreground">💡 Phương pháp giải:</span> <LatexRenderer text={sub.note} />
-                    </div>
-                  )}
-                </div>
-              </div>
-            ))}
-          </div>
-        </div>
-      )
-    });
-  }
-
-  tabItems.push(
-    {
-      id: 'recognition_mistakes',
-      label: '💡 Nhận biết & Tránh lỗi',
-      content: (
-        <div className="space-y-5">
-          <div className={cn("border bg-card p-4 sm:p-6 rounded-xl space-y-4 shadow-sm", theme.border)}>
-            <h4 className="font-extrabold text-sm md:text-base text-foreground flex items-center gap-2 pb-2 border-b border-border/30">
-              <Lightbulb size={18} className="text-amber-500" /> Dấu hiệu nhận biết trong đề bài:
-            </h4>
-            <ul className="space-y-3.5 pl-1">
-              {detail.recognitionSigns.map((sign: string, idx: number) => (
-                <li key={idx} className="text-xs md:text-sm font-medium text-foreground/80 flex items-start gap-2.5 leading-relaxed">
-                  <span className={cn("w-1.5 h-1.5 rounded-full mt-2 shrink-0", theme.dot)} />
-                  <LatexRenderer text={sign} />
-                </li>
-              ))}
-            </ul>
-          </div>
-
-          {detail.commonMistakes && detail.commonMistakes.length > 0 && (
-            <div className="border border-rose-500/10 bg-rose-50/5 dark:bg-rose-950/5 p-4 sm:p-6 rounded-xl space-y-4 shadow-sm">
-              <h4 className="font-extrabold text-sm md:text-base text-rose-600 dark:text-rose-400 flex items-center gap-2 pb-2 border-b border-rose-500/10">
-                <AlertTriangle size={18} className="text-rose-500 animate-pulse" /> Các bẫy học sinh hay mắc phải (Lỗi thường gặp):
-              </h4>
-              <ul className="space-y-3.5 pl-1">
-                {detail.commonMistakes.map((mistake: string, idx: number) => (
-                  <li key={idx} className="text-xs md:text-sm font-medium text-rose-700 dark:text-rose-300 flex items-start gap-3 leading-relaxed bg-rose-100/30 dark:bg-rose-950/20 p-3 rounded-2xl border border-rose-500/10">
-                    <CornerDownRight size={15} className="shrink-0 mt-1 text-rose-500" />
-                    <LatexRenderer text={mistake} />
-                  </li>
-                ))}
-              </ul>
-            </div>
-          )}
-        </div>
-      )
-    },
-    {
-      id: 'method',
-      label: '📝 Quy trình giải',
-      content: (
-        <div className={cn("border bg-card p-4 sm:p-6 rounded-xl space-y-4 shadow-sm", theme.border)}>
-          <h4 className="font-extrabold text-sm md:text-base text-foreground flex items-center gap-2 pb-2 border-b border-border/30">
-            <Activity size={18} className={theme.iconColor} /> Các bước thực hiện chuẩn chỉ:
-          </h4>
-          <div className="space-y-4 pl-1">
-            {detail.solvingSteps.map((step: string, idx: number) => (
-              <div key={idx} className="flex gap-3.5 items-start">
-                <div className={cn("w-6 h-6 rounded-full flex items-center justify-center font-bold text-xs shrink-0 mt-0.5 shadow-sm", theme.badge)}>
-                  {idx + 1}
-                </div>
-                <div className="text-xs md:text-sm font-medium text-foreground/80 leading-relaxed pt-0.5">
-                  <LatexRenderer text={step} />
-                </div>
-              </div>
-            ))}
-          </div>
-        </div>
-      )
-    },
-    {
-      id: 'example',
-      label: '🔬 Ví dụ mẫu',
-      content: (
-        <div className="space-y-5">
-          {exampleQuestion ? (
-            <>
-              {/* Đề bài ví dụ */}
-              <div className={cn("border bg-card overflow-hidden rounded-xl shadow-sm", theme.border)}>
-                <div className="bg-slate-50/50 dark:bg-slate-900/10 py-3.5 px-5 border-b border-border/30">
-                  <span className="text-[10px] md:text-xs font-black text-foreground/80 uppercase tracking-wider">Đề bài ví dụ</span>
-                </div>
-                <div className="p-5 font-semibold text-xs md:text-sm leading-relaxed text-foreground">
-                  <LatexRenderer text={exampleQuestion.content} />
-                  {exampleQuestion.options && (
-                    <div className="grid grid-cols-1 sm:grid-cols-2 gap-3.5 mt-5">
-                      {exampleQuestion.options.map((opt: string, i: number) => (
-                        <div key={i} className="p-4 bg-secondary/40 rounded-2xl border border-border/10 hover:border-border/30 transition-colors font-medium">
-                          <LatexRenderer text={opt} />
-                        </div>
-                      ))}
-                    </div>
-                  )}
-                </div>
-              </div>
-
-              {/* Lời giải mẫu */}
-              {exampleSolution && (
-                <div className={cn("border bg-card overflow-hidden rounded-xl shadow-sm", theme.border)}>
-                  <div className="bg-slate-50/50 dark:bg-slate-900/10 py-3.5 px-5 border-b border-border/30">
-                    <span className="text-[10px] md:text-xs font-black text-foreground/80 uppercase tracking-wider">Lời giải phân tích từng bước</span>
-                  </div>
-                  <div className="p-5 space-y-6">
-                    <div className={cn(
-                      "text-xs md:text-sm font-medium text-foreground/80 p-4 rounded-2xl border leading-relaxed",
-                      theme.bg,
-                      theme.border
-                    )}>
-                      <span className="font-extrabold text-foreground block mb-1.5">💡 Tư duy nhận diện:</span>
-                      <LatexRenderer text={exampleSolution.recognition} />
-                    </div>
-
-                    <div className="space-y-6 pl-1">
-                      {exampleSolution.detailedSteps.map((step: any, idx: number) => (
-                        <div key={idx} className="space-y-2">
-                          <h5 className="font-extrabold text-xs md:text-sm text-foreground flex items-center gap-2">
-                            <span className={cn("w-5.5 h-5.5 rounded-md flex items-center justify-center text-[10px] text-white shrink-0 shadow-sm", theme.dot)}>
-                              {step.order}
-                            </span>
-                            <LatexRenderer text={step.title} />
-                          </h5>
-                          <div className="pl-7 space-y-2.5 text-xs md:text-sm font-medium text-muted-foreground leading-relaxed">
-                            <LatexRenderer text={step.explanation} />
-                            {step.formula && (
-                              <div className="p-3 bg-secondary/40 rounded-xl text-foreground border border-border/5 my-2">
-                                <LatexRenderer text={step.formula} block={true} />
-                              </div>
-                            )}
-                            {step.result && (
-                              <p className={cn("font-bold text-xs md:text-sm", theme.text)}>
-                                👉 Kết quả bước: <LatexRenderer text={step.result} />
-                              </p>
-                            )}
-                          </div>
-                        </div>
-                      ))}
-                    </div>
-
-                    <div className="border-t border-border/50 pt-4.5 flex flex-col sm:flex-row justify-between text-xs md:text-sm gap-3 px-1">
-                      <div className="font-extrabold text-foreground">
-                        Đáp án cuối cùng: <span className={cn("font-black ml-1.5", theme.text)}><LatexRenderer text={exampleSolution.finalAnswer} /></span>
-                      </div>
-                    </div>
-                  </div>
-                </div>
-              )}
-            </>
-          ) : (
-            <div className="p-8 text-center text-muted-foreground text-xs md:text-sm font-semibold bg-card rounded-2xl border border-border/50">
-              Hiện tại chưa có ví dụ mẫu cho dạng bài này.
-            </div>
-          )}
-        </div>
-      )
-    }
-  );
   const toggleSpeechPlayback = () => {
     if (isPlayingSpeech) {
       window.speechSynthesis.cancel();
       setIsPlayingSpeech(false);
     } else {
       window.speechSynthesis.cancel();
-      if (activeTabTextArray.length === 0) return;
+      if (lessonSpeechArray.length === 0) return;
 
-      const fullSpeechText = activeTabTextArray
+      const fullSpeechText = lessonSpeechArray
         .map(t => convertLatexToSpeechText(t, currentSubject))
         .join('. ');
 
@@ -605,28 +268,20 @@ export const QuestionTypeDetail: React.FC = () => {
     }
   };
 
-  const persistCompletionIfReady = (
-    visitedIds: Set<string>,
-    passedIds: Set<string>
-  ) => {
+  const persistCompletionIfReady = (passedIds: Set<string>) => {
     if (!detail) return;
-    const availableTabIds = tabItems.map(item => item.id);
     const requiredCheckpointIds = (detail.theoryCheckpoints ?? []).map(item => item.id);
-    const hasVisitedAllTabs =
-      availableTabIds.length > 0 && availableTabIds.every(id => visitedIds.has(id));
     const hasPassedAllCheckpoints =
       requiredCheckpointIds.length === 0 ||
       requiredCheckpointIds.every(id => passedIds.has(id));
 
-    if (hasVisitedAllTabs && hasPassedAllCheckpoints) {
-      if (user) {
-        const readLessons = storageService.getReadLessons(user.uid);
-        if (!readLessons.includes(detail.id)) {
-          progressService.saveLessonRead(user.uid, detail.id);
-          refreshProgress();
-        }
-        setShowLessonCompletedMsg(true);
+    if (hasPassedAllCheckpoints && user) {
+      const readLessons = storageService.getReadLessons(user.uid);
+      if (!readLessons.includes(detail.id)) {
+        progressService.saveLessonRead(user.uid, detail.id);
+        refreshProgress();
       }
+      setShowLessonCompletedMsg(true);
     }
   };
 
@@ -644,20 +299,85 @@ export const QuestionTypeDetail: React.FC = () => {
     setPassedCheckpointIds(previous => {
       const next = new Set(previous);
       next.add(checkpointId);
-      persistCompletionIfReady(visitedTabIds, next);
+      persistCompletionIfReady(next);
       return next;
     });
   };
 
-  const handleTabChange = (tabId: string) => {
-    setActiveTab(tabId);
-    if (!detail) return;
-    setVisitedTabIds(prev => {
-      const next = new Set(prev);
-      next.add(tabId);
-      persistCompletionIfReady(next, passedCheckpointIds);
-      return next;
-    });
+  const renderCheckpointsSection = () => {
+    if (!detail.theoryCheckpoints || detail.theoryCheckpoints.length === 0) return null;
+
+    return (
+      <div className="space-y-4 border-t border-border/40 pt-5">
+        <div>
+          <p className="text-[10px] font-black uppercase tracking-wider text-cyan-700 dark:text-cyan-300">
+            Tự kiểm tra nhanh sau khi đọc
+          </p>
+          <p className="mt-1 text-xs font-semibold text-muted-foreground">
+            Chọn đúng đáp án để xác nhận bạn đã nắm phần kiến thức trọng tâm trước khi vào luyện tập.
+          </p>
+        </div>
+
+        {detail.theoryCheckpoints.map((checkpoint, checkpointIndex) => {
+          const selectedAnswer = checkpointAnswers[checkpoint.id];
+          const hasPassed = passedCheckpointIds.has(checkpoint.id);
+          const optionLabels = ['A', 'B', 'C', 'D'];
+
+          return (
+            <div
+              key={checkpoint.id}
+              className="space-y-3 rounded-2xl border border-cyan-500/20 bg-cyan-500/5 p-4"
+            >
+              <p className="text-xs md:text-sm font-extrabold leading-relaxed text-foreground">
+                Câu {checkpointIndex + 1}: <LatexRenderer text={checkpoint.question} />
+              </p>
+              <div className="grid grid-cols-1 gap-2 sm:grid-cols-2">
+                {checkpoint.options.map((option, optionIndex) => {
+                  const answer = optionLabels[optionIndex];
+                  const isSelected = selectedAnswer === answer;
+                  const isCorrectOption = hasPassed && answer === checkpoint.correctAnswer;
+
+                  return (
+                    <button
+                      key={answer}
+                      type="button"
+                      disabled={hasPassed}
+                      onClick={() => handleCheckpointAnswer(checkpoint.id, answer)}
+                      className={cn(
+                        "rounded-xl border px-3 py-2.5 text-left text-xs font-semibold leading-relaxed transition-colors cursor-pointer disabled:cursor-default",
+                        isCorrectOption
+                          ? "border-emerald-500/40 bg-emerald-500/10 text-emerald-700 dark:text-emerald-300"
+                          : isSelected
+                            ? "border-rose-500/40 bg-rose-500/10 text-rose-700 dark:text-rose-300"
+                            : "border-border/60 bg-background hover:border-cyan-500/40 hover:bg-cyan-500/5"
+                      )}
+                    >
+                      <span className="mr-1.5 font-black">{answer}.</span>
+                      <LatexRenderer text={option} />
+                    </button>
+                  );
+                })}
+              </div>
+
+              {selectedAnswer && (
+                <div
+                  className={cn(
+                    "rounded-xl px-3 py-2.5 text-xs font-semibold leading-relaxed",
+                    hasPassed
+                      ? "bg-emerald-500/10 text-emerald-700 dark:text-emerald-300"
+                      : "bg-rose-500/10 text-rose-700 dark:text-rose-300"
+                  )}
+                >
+                  {hasPassed
+                    ? <>✓ Chính xác. <LatexRenderer text={checkpoint.explanation} /></>
+                    : 'Chưa đúng. Hãy đọc lại phần lý thuyết phía trên và chọn lại.'}
+                </div>
+              )}
+            </div>
+          );
+        })}
+      </div>
+    );
   };
 
   const gradeLabel = effectiveGrade === 'grade9' ? 'Lớp 9' : effectiveGrade === 'grade10' ? 'Lớp 10' : effectiveGrade === 'grade11' ? 'Lớp 11' : 'Phổ thông';
@@ -779,67 +499,403 @@ export const QuestionTypeDetail: React.FC = () => {
 
       {/* Bố cục 2 cột chính - Kích hoạt sớm từ breakpoint md */}
       <div className="grid grid-cols-1 md:grid-cols-3 xl:grid-cols-4 gap-6 xl:gap-8 items-start">
-        {/* Cột trái (70-75%): Tabs chi tiết học tập */}
-        <div className="md:col-span-2 xl:col-span-3 space-y-4">
-          <Tabs
-            items={tabItems}
-            defaultTabId={detail.theory && detail.theory.length > 0 ? 'theory' : (detail.subTypes && detail.subTypes.length > 0 ? 'subtypes' : 'recognition_mistakes')}
-            className="w-full"
-            tabHeaderClassName="gap-2"
-            tabContentClassName="mt-2"
-            activeTabClassName={theme.solid}
-            onTabChange={handleTabChange}
-            afterHeader={
-              <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-3 px-1 py-1 select-none">
-                {showLessonCompletedMsg ? (
-                  <div className="p-2.5 rounded-xl border border-emerald-500/20 bg-emerald-500/5 text-emerald-600 dark:text-emerald-400 font-extrabold text-[10px] flex items-center gap-1.5 animate-fade-in shadow-xs">
-                    <span>✓ Bạn đã hoàn thành đọc lý thuyết dạng bài này!</span>
+        {/* Cột trái (70-75%): Luồng học sư phạm thích ứng (không chia 5 tab nặng nề) */}
+        <div className="md:col-span-2 xl:col-span-3 space-y-5">
+          {/* Thanh trạng thái & Công cụ hỗ trợ (SGK + Nghe bài giảng) */}
+          <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-3 px-1 py-1 select-none">
+            <div className="flex flex-wrap items-center gap-2">
+              {showLessonCompletedMsg ? (
+                <div className="px-3 py-1.5 rounded-xl border border-emerald-500/20 bg-emerald-500/5 text-emerald-600 dark:text-emerald-400 font-extrabold text-[11px] flex items-center gap-1.5 animate-fade-in shadow-xs">
+                  <span>✓ Bạn đã hoàn thành đọc bài giảng này!</span>
+                </div>
+              ) : (
+                <span className={cn(
+                  "inline-flex items-center gap-1.5 text-[11px] font-extrabold px-3 py-1 rounded-xl border",
+                  theme.bg,
+                  theme.border,
+                  theme.text
+                )}>
+                  {lessonModel.mode === 'theory'
+                    ? '📖 Lý thuyết trọng tâm'
+                    : lessonModel.isEnglishGrammar
+                      ? '📘 Ngữ pháp: Quy tắc & Lưu ý → Ví dụ'
+                      : '🧮 Công thức & Lưu ý → Ví dụ giải chi tiết'}
+                </span>
+              )}
+
+              {detail.theoryCheckpoints && detail.theoryCheckpoints.length > 0 && (
+                <span className="text-[11px] font-bold text-muted-foreground">
+                  • Tự kiểm tra: {passedCheckpointIds.size}/{detail.theoryCheckpoints.length}
+                </span>
+              )}
+            </div>
+
+            <div className="flex flex-wrap items-center gap-2 self-end sm:self-auto">
+              {textbookData && (
+                <button
+                  type="button"
+                  onClick={() => setIsTextbookOpen(true)}
+                  className={cn(
+                    "inline-flex items-center gap-1.5 text-[10px] font-extrabold px-3 py-1.5 rounded-xl border shadow-xs transition-all active:scale-95 cursor-pointer h-7",
+                    "text-brand-ink border-brand-ink/25 hover:bg-brand-ink/7 bg-brand-ink/5"
+                  )}
+                >
+                  <BookOpen size={12} /> Tương ứng với SGK (Trang {textbookData.pages[0]} - {textbookData.pages[textbookData.pages.length - 1]})
+                </button>
+              )}
+
+              <button
+                type="button"
+                onClick={toggleSpeechPlayback}
+                className={cn(
+                  "inline-flex items-center gap-1 text-[10px] font-extrabold px-3 py-1.5 rounded-xl border shadow-xs transition-all active:scale-95 cursor-pointer h-7",
+                  isPlayingSpeech
+                    ? "bg-rose-500 border-rose-600 text-white hover:bg-rose-600 animate-pulse"
+                    : "text-brand-learning border-brand-learning/25 hover:bg-brand-learning/7"
+                )}
+              >
+                {isPlayingSpeech ? (
+                  <>
+                    <VolumeX size={12} /> Dừng đọc bài
+                  </>
+                ) : (
+                  <>
+                    <Volume2 size={12} /> Nghe đọc bài giảng
+                  </>
+                )}
+              </button>
+            </div>
+          </div>
+
+          {lessonModel.mode === 'theory' ? (
+            /* CHẾ ĐỘ LÝ THUYẾT THUẦN: Gọn mạch lạc + Lưu ý dễ nhầm (nếu có) + 1–2 câu hỏi minh họa */
+            <div className="space-y-5">
+              <section className={cn("border bg-card p-4 sm:p-6 rounded-2xl space-y-5 shadow-sm", theme.border)}>
+                <h2 className="font-extrabold text-sm md:text-base text-foreground flex items-center gap-2 pb-2.5 border-b border-border/30">
+                  <BookOpen size={18} className={theme.iconColor} /> Kiến thức cốt lõi cần nắm
+                </h2>
+
+                {lessonModel.primarySections.length > 0 ? (
+                  <div className="space-y-4 font-reading text-sm md:text-base text-foreground/90 leading-8">
+                    {lessonModel.primarySections.map((section, idx) => (
+                      <div key={idx} className="space-y-1.5">
+                        {section.title && (
+                          <h3 className="font-sans text-sm md:text-base font-extrabold text-foreground">
+                            <LatexRenderer text={section.title} />
+                          </h3>
+                        )}
+                        <div className="prose dark:prose-invert max-w-none leading-relaxed">
+                          <LatexRenderer text={section.body} />
+                        </div>
+                      </div>
+                    ))}
                   </div>
                 ) : (
-                  <div className="text-[10px] font-black text-muted-foreground pt-1">
-                    Tiến trình lý thuyết: {visitedTabIds.size}/{tabItems.length} phần
-                    {detail.theoryCheckpoints && detail.theoryCheckpoints.length > 0 && (
-                      <> • Tự kiểm tra: {passedCheckpointIds.size}/{detail.theoryCheckpoints.length}</>
-                    )}
+                  <div className="text-sm text-foreground/90 leading-relaxed">
+                    <LatexRenderer text={detail.description} />
                   </div>
                 )}
 
-                <div className="flex flex-wrap items-center gap-2 self-end sm:self-auto">
-                  {textbookData && (
-                    <button
-                      onClick={() => setIsTextbookOpen(true)}
-                      className={cn(
-                        "inline-flex items-center gap-1.5 text-[10px] font-extrabold px-3 py-1.5 rounded-xl border shadow-xs transition-all active:scale-95 cursor-pointer h-7",
-                        "text-brand-ink border-brand-ink/25 hover:bg-brand-ink/7 bg-brand-ink/5"
-                      )}
-                    >
-                      <BookOpen size={12} /> Tương ứng với SGK (Trang {textbookData.pages[0]} - {textbookData.pages[textbookData.pages.length - 1]})
-                    </button>
+                {lessonModel.deepDiveSections.length > 0 && (
+                  <details className="group border-t border-border/30 pt-3">
+                    <summary className="flex items-center justify-between gap-2 cursor-pointer list-none text-xs font-extrabold text-muted-foreground hover:text-foreground select-none py-1">
+                      <span>Xem thêm nội dung mở rộng ({lessonModel.deepDiveSections.length} phần)</span>
+                      <ChevronDown size={15} className="transition-transform duration-200 group-open:rotate-180" />
+                    </summary>
+                    <div className="mt-3 space-y-4 font-reading text-sm md:text-base text-foreground/90 leading-8">
+                      {lessonModel.deepDiveSections.map((section, idx) => (
+                        <div key={idx} className="space-y-1.5">
+                          {section.title && (
+                            <h3 className="font-sans text-sm md:text-base font-extrabold text-foreground">
+                              <LatexRenderer text={section.title} />
+                            </h3>
+                          )}
+                          <div className="prose dark:prose-invert max-w-none leading-relaxed">
+                            <LatexRenderer text={section.body} />
+                          </div>
+                        </div>
+                      ))}
+                    </div>
+                  </details>
+                )}
+
+                {lessonModel.mistakes.length > 0 && (
+                  <div className="rounded-2xl border border-amber-500/20 bg-amber-500/5 p-4 space-y-2.5">
+                    <h3 className="text-xs md:text-sm font-extrabold text-amber-700 dark:text-amber-300 flex items-center gap-2">
+                      <AlertTriangle size={15} className="text-amber-500 shrink-0" /> Điểm dễ nhầm cần phân biệt:
+                    </h3>
+                    <ul className="space-y-2">
+                      {lessonModel.mistakes.slice(0, 3).map((mistake, idx) => (
+                        <li key={idx} className="text-xs md:text-sm font-medium text-foreground/85 flex items-start gap-2.5 leading-relaxed">
+                          <span className="w-1.5 h-1.5 rounded-full bg-amber-500 mt-2 shrink-0" />
+                          <LatexRenderer text={mistake} />
+                        </li>
+                      ))}
+                    </ul>
+                  </div>
+                )}
+
+                {renderCheckpointsSection()}
+              </section>
+
+              {lessonModel.conceptualSamples.length > 0 && (
+                <section className={cn("border bg-card p-4 sm:p-6 rounded-2xl space-y-4 shadow-sm", theme.border)}>
+                  <div className="pb-2.5 border-b border-border/30 space-y-1">
+                    <h2 className="font-extrabold text-sm md:text-base text-foreground flex items-center gap-2">
+                      <PlayCircle size={18} className={theme.iconColor} /> Câu hỏi minh họa thực tế
+                    </h2>
+                    <p className="text-xs font-medium text-muted-foreground">
+                      Xem nhanh cách kiến thức trên được hỏi trong đề trắc nghiệm trước khi sang làm bài.
+                    </p>
+                  </div>
+
+                  <div className="space-y-4">
+                    {lessonModel.conceptualSamples.map((sample, idx) => (
+                      <WorkedExampleBlock
+                        key={sample.question.id}
+                        question={sample.question}
+                        solution={sample.solution}
+                        theme={theme}
+                        defaultOpen={idx === 0}
+                        label={lessonModel.conceptualSamples.length > 1 ? `Câu minh họa ${idx + 1}` : 'Câu minh họa'}
+                      />
+                    ))}
+                  </div>
+                </section>
+              )}
+            </div>
+          ) : (
+            /* CHẾ ĐỘ CÔNG THỨC / NGỮ PHÁP / PHƯƠNG PHÁP: Bắt buộc Công thức & Lưu ý TRƯỚC → Dạng bài + Ví dụ giải chi tiết SAU */
+            <div className="space-y-6">
+              {/* PHẦN 1: Công thức / Quy tắc + Lưu ý lỗi sai + Các bước làm bài */}
+              <section className={cn("border bg-card p-4 sm:p-6 rounded-2xl space-y-5 shadow-sm", theme.border)}>
+                <div className="pb-2.5 border-b border-border/30 space-y-1">
+                  <h2 className="font-extrabold text-sm md:text-base text-foreground flex items-center gap-2">
+                    <BookOpen size={18} className={theme.iconColor} />
+                    {lessonModel.isEnglishGrammar
+                      ? 'Phần 1: Quy tắc ngữ pháp & Lưu ý cần nhớ'
+                      : 'Phần 1: Công thức cốt lõi & Lưu ý cần nhớ'}
+                  </h2>
+                  <p className="text-xs font-medium text-muted-foreground">
+                    {lessonModel.isEnglishGrammar
+                      ? 'Nắm vững cấu trúc và các ngoại lệ trước khi xem mẫu câu ở Phần 2.'
+                      : 'Nắm chắc công thức và lỗi hay mất điểm trước khi xem ví dụ giải chi tiết ở Phần 2.'}
+                  </p>
+                </div>
+
+                {lessonModel.formulaHighlights.length > 0 && (
+                  <div className={cn("rounded-2xl border p-4 space-y-3", theme.bg, theme.border)}>
+                    <h3 className={cn("text-xs md:text-sm font-black flex items-center gap-2", theme.text)}>
+                      <span>📌</span>
+                      {lessonModel.isEnglishGrammar ? 'Cấu trúc trọng tâm cần ghi nhớ:' : 'Bảng công thức cần nhớ trước khi làm bài:'}
+                    </h3>
+                    <div className="space-y-2.5">
+                      {lessonModel.formulaHighlights.map((item, idx) => (
+                        <div
+                          key={idx}
+                          className="rounded-xl border border-border/40 bg-background/85 px-3.5 py-2.5 text-xs md:text-sm font-medium text-foreground leading-relaxed"
+                        >
+                          {item.label && (
+                            <p className="text-[11px] font-extrabold text-muted-foreground mb-1">
+                              <LatexRenderer text={item.label} />
+                            </p>
+                          )}
+                          <LatexRenderer text={item.formulaText} />
+                        </div>
+                      ))}
+                    </div>
+                  </div>
+                )}
+
+                {lessonModel.primarySections.length > 0 && (
+                  <div className="space-y-4 font-reading text-sm md:text-base text-foreground/90 leading-8">
+                    {lessonModel.primarySections.map((section, idx) => (
+                      <div key={idx} className="space-y-1.5">
+                        {section.title && (
+                          <h3 className="font-sans text-sm md:text-base font-extrabold text-foreground">
+                            <LatexRenderer text={section.title} />
+                          </h3>
+                        )}
+                        <div className="prose dark:prose-invert max-w-none leading-relaxed">
+                          <LatexRenderer text={section.body} />
+                        </div>
+                      </div>
+                    ))}
+                  </div>
+                )}
+
+                {lessonModel.deepDiveSections.length > 0 && (
+                  <details className="group border-t border-border/30 pt-3">
+                    <summary className="flex items-center justify-between gap-2 cursor-pointer list-none text-xs font-extrabold text-muted-foreground hover:text-foreground select-none py-1">
+                      <span>Xem thêm phần giải thích bổ sung ({lessonModel.deepDiveSections.length} ý)</span>
+                      <ChevronDown size={15} className="transition-transform duration-200 group-open:rotate-180" />
+                    </summary>
+                    <div className="mt-3 space-y-4 font-reading text-sm md:text-base text-foreground/90 leading-8">
+                      {lessonModel.deepDiveSections.map((section, idx) => (
+                        <div key={idx} className="space-y-1.5">
+                          {section.title && (
+                            <h3 className="font-sans text-sm md:text-base font-extrabold text-foreground">
+                              <LatexRenderer text={section.title} />
+                            </h3>
+                          )}
+                          <div className="prose dark:prose-invert max-w-none leading-relaxed">
+                            <LatexRenderer text={section.body} />
+                          </div>
+                        </div>
+                      ))}
+                    </div>
+                  </details>
+                )}
+
+                {(lessonModel.mistakes.length > 0 || lessonModel.solvingSteps.length > 0) && (
+                  <div className={cn(
+                    "grid grid-cols-1 gap-4 pt-1",
+                    lessonModel.mistakes.length > 0 && lessonModel.solvingSteps.length > 0 && "lg:grid-cols-2"
+                  )}>
+                    {lessonModel.mistakes.length > 0 && (
+                      <div className="rounded-2xl border border-rose-500/20 bg-rose-500/5 p-4 space-y-2.5">
+                        <h3 className="text-xs md:text-sm font-extrabold text-rose-600 dark:text-rose-400 flex items-center gap-2">
+                          <AlertTriangle size={15} className="text-rose-500 shrink-0" /> Lưu ý & Lỗi hay sai cần tránh:
+                        </h3>
+                        <ul className="space-y-2">
+                          {lessonModel.mistakes.map((mistake, idx) => (
+                            <li key={idx} className="text-xs md:text-sm font-medium text-rose-700 dark:text-rose-300 flex items-start gap-2 leading-relaxed">
+                              <span className="w-1.5 h-1.5 rounded-full bg-rose-500 mt-2 shrink-0" />
+                              <LatexRenderer text={mistake} />
+                            </li>
+                          ))}
+                        </ul>
+                      </div>
+                    )}
+
+                    {lessonModel.solvingSteps.length > 0 && (
+                      <div className="rounded-2xl border border-border/50 bg-secondary/25 p-4 space-y-2.5">
+                        <h3 className="text-xs md:text-sm font-extrabold text-foreground flex items-center gap-2">
+                          <Activity size={15} className={cn(theme.iconColor, "shrink-0")} /> Các bước làm bài ngắn gọn:
+                        </h3>
+                        <ol className="space-y-2">
+                          {lessonModel.solvingSteps.map((step, idx) => (
+                            <li key={idx} className="flex items-start gap-2.5 text-xs md:text-sm font-medium text-foreground/85 leading-relaxed">
+                              <span className={cn("w-5 h-5 rounded-full flex items-center justify-center font-bold text-[10px] shrink-0 mt-0.5", theme.badge)}>
+                                {idx + 1}
+                              </span>
+                              <div className="min-w-0 flex-1">
+                                <LatexRenderer text={step} />
+                              </div>
+                            </li>
+                          ))}
+                        </ol>
+                      </div>
+                    )}
+                  </div>
+                )}
+              </section>
+
+              {/* PHẦN 2: Gộp Dạng bài thường gặp + Ví dụ đề thật & Lời giải chi tiết */}
+              {(lessonModel.subTypeExamples.length > 0 || lessonModel.fallbackExample) && (
+                <section className={cn("border bg-card p-4 sm:p-6 rounded-2xl space-y-4 shadow-sm", theme.border)}>
+                  <div className="pb-2.5 border-b border-border/30 space-y-1">
+                    <h2 className="font-extrabold text-sm md:text-base text-foreground flex items-center gap-2">
+                      <PlayCircle size={18} className={theme.iconColor} />
+                      {lessonModel.isEnglishGrammar
+                        ? 'Phần 2: Các dạng câu thường gặp & Ví dụ giải thích'
+                        : 'Phần 2: Các dạng thường gặp & Ví dụ giải chi tiết'}
+                    </h2>
+                    <p className="text-xs font-medium text-muted-foreground">
+                      Mỗi dạng bài đi kèm phương pháp nhận diện nhanh và một đề minh họa có lời giải từng bước.
+                    </p>
+                  </div>
+
+                  {lessonModel.subTypeExamples.length > 0 && (
+                    <div className="space-y-3.5">
+                      {lessonModel.subTypeExamples.map((item, idx) => (
+                        <details
+                          key={item.subType.id || idx}
+                          open={idx === 0}
+                          className="group rounded-2xl border border-border/50 bg-secondary/20 dark:bg-slate-900/20 overflow-hidden"
+                        >
+                          <summary className="flex items-start justify-between gap-3 p-4 cursor-pointer list-none select-none hover:bg-secondary/35 transition-colors">
+                            <div className="flex items-start gap-3 min-w-0">
+                              <div className={cn("w-6 h-6 rounded-lg flex items-center justify-center font-bold text-xs shrink-0 mt-0.5 shadow-xs", theme.badge)}>
+                                {idx + 1}
+                              </div>
+                              <div className="min-w-0 space-y-0.5">
+                                <div className="text-sm font-bold text-foreground leading-snug">
+                                  <LatexRenderer text={item.subType.name} />
+                                </div>
+                                {item.hasRealSample && (
+                                  <span className="inline-block text-[10px] font-bold text-muted-foreground">
+                                    Kèm đề minh họa & lời giải từng bước
+                                  </span>
+                                )}
+                              </div>
+                            </div>
+                            <ChevronDown size={16} className="shrink-0 mt-1 text-muted-foreground transition-transform duration-200 group-open:rotate-180" />
+                          </summary>
+
+                          <div className="px-4 pb-4 pt-3 space-y-3 border-t border-border/30">
+                            {item.subType.recognitionSigns && item.subType.recognitionSigns.length > 0 && (
+                              <div className="text-xs text-muted-foreground bg-background/60 px-3 py-2 rounded-xl border border-border/30 leading-relaxed">
+                                <span className="font-extrabold text-foreground">🔎 Nhận diện nhanh: </span>
+                                {item.subType.recognitionSigns.map((sign, sIdx) => (
+                                  <React.Fragment key={sIdx}>
+                                    {sIdx > 0 && ' • '}
+                                    <LatexRenderer text={sign} />
+                                  </React.Fragment>
+                                ))}
+                              </div>
+                            )}
+
+                            {item.subType.note && (
+                              <div className="text-xs md:text-sm text-foreground/85 leading-relaxed bg-background/70 p-3 rounded-xl border border-border/30">
+                                <span className="font-extrabold text-foreground">💡 Cách làm nhanh: </span>
+                                <LatexRenderer text={item.subType.note} />
+                              </div>
+                            )}
+
+                            {item.sampleQuestion ? (
+                              <WorkedExampleBlock
+                                question={item.sampleQuestion}
+                                solution={item.sampleSolution}
+                                theme={theme}
+                                defaultOpen={idx === 0}
+                                label="Ví dụ minh họa cho dạng này"
+                              />
+                            ) : (
+                              <div className="p-3.5 bg-card border border-border/40 rounded-xl text-xs md:text-sm font-medium text-foreground leading-relaxed">
+                                <span className="text-amber-600 dark:text-amber-400 font-extrabold block mb-1 text-xs">
+                                  🔬 Tình huống / Ví dụ tóm tắt:
+                                </span>
+                                <LatexRenderer text={item.subType.example} />
+                              </div>
+                            )}
+                          </div>
+                        </details>
+                      ))}
+                    </div>
                   )}
 
-                  <button
-                    onClick={toggleSpeechPlayback}
-                    className={cn(
-                      "inline-flex items-center gap-1 text-[10px] font-extrabold px-3 py-1.5 rounded-xl border shadow-xs transition-all active:scale-95 cursor-pointer h-7",
-                      isPlayingSpeech
-                        ? "bg-rose-500 border-rose-600 text-white hover:bg-rose-600 animate-pulse"
-                        : "text-brand-learning border-brand-learning/25 hover:bg-brand-learning/7"
-                    )}
-                  >
-                    {isPlayingSpeech ? (
-                      <>
-                        <VolumeX size={12} /> Dừng đọc bài
-                      </>
-                    ) : (
-                      <>
-                        <Volume2 size={12} /> Nghe đọc bài giảng
-                      </>
-                    )}
-                  </button>
-                </div>
-              </div>
-            }
-          />
+                  {lessonModel.fallbackExample &&
+                    (lessonModel.subTypeExamples.length === 0 ||
+                      lessonModel.subTypeExamples.every(s => !s.hasRealSample)) && (
+                    <WorkedExampleBlock
+                      question={lessonModel.fallbackExample.question}
+                      solution={lessonModel.fallbackExample.solution}
+                      theme={theme}
+                      defaultOpen={true}
+                      label="Ví dụ đề minh họa & Lời giải từng bước"
+                    />
+                  )}
+                </section>
+              )}
+
+              {detail.theoryCheckpoints && detail.theoryCheckpoints.length > 0 && (
+                <section className={cn("border bg-card p-4 sm:p-6 rounded-2xl shadow-sm", theme.border)}>
+                  {renderCheckpointsSection()}
+                </section>
+              )}
+            </div>
+          )}
         </div>
 
         {/* Cột phải (30%): Sidebar thông tin + Mastery + CTA Luyện tập (Sticky & Cuộn độc lập khi quá dài) */}

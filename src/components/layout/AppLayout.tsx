@@ -434,14 +434,20 @@ export const AppLayout: React.FC = () => {
     ROUTES.NEWS
   ].some(route => location.pathname === route || location.pathname.startsWith(`${route}/`));
 
-  const prevSectionRef = useRef<string | undefined>(undefined);
+  const mainRef = useRef<HTMLElement | null>(null);
+  const prevScrollRouteKeyRef = useRef<string | undefined>(undefined);
   useEffect(() => {
-    const currentSectionKey = `${selectedGrade}_${selectedSubject}_${courseSection || location.pathname.split('/')[1] || ''}`;
-    if (prevSectionRef.current !== undefined && prevSectionRef.current !== currentSectionKey) {
+    const currentRouteKey = `${location.pathname}__${selectedGrade}__${selectedSubject}`;
+    if (
+      prevScrollRouteKeyRef.current !== undefined &&
+      prevScrollRouteKeyRef.current !== currentRouteKey &&
+      !location.hash
+    ) {
+      mainRef.current?.scrollTo({ top: 0, left: 0, behavior: 'auto' });
       window.scrollTo(0, 0);
     }
-    prevSectionRef.current = currentSectionKey;
-  }, [courseSection, location.pathname, selectedGrade, selectedSubject]);
+    prevScrollRouteKeyRef.current = currentRouteKey;
+  }, [location.pathname, location.hash, selectedGrade, selectedSubject]);
 
   return (
     <div className="min-h-screen md:min-h-0 md:h-screen md:overflow-hidden bg-background text-foreground flex flex-col md:flex-row font-sans transition-colors duration-200 overscroll-none">
@@ -799,7 +805,7 @@ export const AppLayout: React.FC = () => {
         </div>
       </aside>
 
-      <main className="flex-1 flex flex-col min-h-screen md:min-h-0 md:max-h-screen md:overflow-y-auto bg-background overscroll-contain">
+      <main ref={mainRef} className="flex-1 flex flex-col min-h-screen md:min-h-0 md:max-h-screen md:overflow-y-auto bg-background overscroll-contain">
 
         <header className="hidden md:flex items-center justify-between px-6 py-3.5 bg-card/60 backdrop-blur-lg border-b border-border/30 shadow-sm sticky top-0 z-20">
           <div className="flex items-center gap-3.5">
