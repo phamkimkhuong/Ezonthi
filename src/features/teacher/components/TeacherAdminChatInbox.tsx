@@ -44,10 +44,15 @@ export const TeacherAdminChatInbox: React.FC = () => {
   const [imagePreviewUrl, setImagePreviewUrl] = useState<string | null>(null);
   const fileInputRef = useRef<HTMLInputElement>(null);
 
-  const messagesEndRef = useRef<HTMLDivElement>(null);
+  const messagesContainerRef = useRef<HTMLDivElement>(null);
 
-  const scrollToBottom = () => {
-    messagesEndRef.current?.scrollIntoView({ behavior: 'smooth' });
+  const scrollToBottom = (behavior: ScrollBehavior = 'auto') => {
+    const container = messagesContainerRef.current;
+    if (!container) return;
+    container.scrollTo({
+      top: container.scrollHeight,
+      behavior,
+    });
   };
 
   const handleImageSelect = (e: React.ChangeEvent<HTMLInputElement>) => {
@@ -125,7 +130,7 @@ export const TeacherAdminChatInbox: React.FC = () => {
     const unsubscribe = adminChatService.subscribeToMessages(selectedRoom.id, (msgList) => {
       setMessages(msgList);
       setLoadingMessages(false);
-      setTimeout(scrollToBottom, 150);
+      window.requestAnimationFrame(() => scrollToBottom('auto'));
     });
 
     return () => unsubscribe();
@@ -133,7 +138,7 @@ export const TeacherAdminChatInbox: React.FC = () => {
 
   useEffect(() => {
     if (selectedRoom) {
-      scrollToBottom();
+      scrollToBottom('auto');
     }
   }, [messages.length, selectedRoom]);
 
@@ -195,7 +200,7 @@ export const TeacherAdminChatInbox: React.FC = () => {
         imageUrl: uploadedImageUrl
       });
 
-      setTimeout(scrollToBottom, 100);
+      window.requestAnimationFrame(() => scrollToBottom('smooth'));
     } catch (err) {
       console.error('Lỗi khi gửi tin nhắn Admin:', err);
     } finally {
@@ -211,10 +216,11 @@ export const TeacherAdminChatInbox: React.FC = () => {
   };
 
   // Lọc phòng chat theo từ khóa tìm kiếm
+  const normalizedQuery = searchQuery.toLowerCase();
   const filteredRooms = rooms.filter(
     (r) =>
-      r.studentName.toLowerCase().includes(searchQuery.toLowerCase()) ||
-      (r.studentEmail && r.studentEmail.toLowerCase().includes(searchQuery.toLowerCase()))
+      (r.studentName || '').toLowerCase().includes(normalizedQuery) ||
+      (r.studentEmail && r.studentEmail.toLowerCase().includes(normalizedQuery))
   );
 
   return (
@@ -252,9 +258,9 @@ export const TeacherAdminChatInbox: React.FC = () => {
       </div>
 
       {/* Main 2-Column Master-Detail Layout */}
-      <Card className="rounded-3xl border-border/40 bg-card overflow-hidden grid grid-cols-1 lg:grid-cols-12 min-h-[580px] max-h-[750px]">
+      <Card className="rounded-3xl border-border/40 bg-card overflow-hidden grid grid-cols-1 lg:grid-cols-12 lg:grid-rows-[minmax(0,1fr)] lg:h-[660px] xl:h-[700px]">
         {/* LEFT COLUMN: Student Rooms List (4 cols) */}
-        <div className="lg:col-span-4 border-r border-border/40 flex flex-col bg-slate-50/40 dark:bg-slate-950/40">
+        <div className="lg:col-span-4 min-h-0 max-h-[340px] lg:max-h-none lg:h-full border-b lg:border-b-0 lg:border-r border-border/40 flex flex-col overflow-hidden bg-slate-50/40 dark:bg-slate-950/40">
           {/* Search Box */}
           <div className="p-3.5 border-b border-border/40 bg-card shrink-0">
             <div className="relative">
@@ -270,7 +276,7 @@ export const TeacherAdminChatInbox: React.FC = () => {
           </div>
 
           {/* Rooms List */}
-          <div className="flex-1 overflow-y-auto divide-y divide-border/20">
+          <div className="flex-1 min-h-0 overflow-y-auto divide-y divide-border/20">
             {loadingRooms ? (
               <div className="py-12 text-center text-xs text-muted-foreground font-semibold flex items-center justify-center gap-2">
                 <Loader className="w-4 h-4 animate-spin text-indigo-500" />
@@ -312,11 +318,11 @@ export const TeacherAdminChatInbox: React.FC = () => {
                     <div className="flex items-center justify-between gap-2">
                       <div className="flex items-center gap-2 min-w-0">
                         <div className="w-8 h-8 rounded-full bg-indigo-500/10 text-indigo-600 dark:text-indigo-400 font-black text-xs flex items-center justify-center shrink-0 border border-indigo-500/20">
-                          {room.studentName.charAt(0).toUpperCase()}
+                          {(room.studentName || 'H').charAt(0).toUpperCase()}
                         </div>
                         <div className="min-w-0">
                           <span className={cn('text-xs font-black block truncate', hasUnread ? 'text-indigo-600 dark:text-indigo-400' : 'text-foreground')}>
-                            {room.studentName}
+                            {room.studentName || 'Học sinh'}
                           </span>
                           {room.studentEmail && (
                             <span className="text-[10px] text-muted-foreground font-medium block truncate">
@@ -354,18 +360,18 @@ export const TeacherAdminChatInbox: React.FC = () => {
         </div>
 
         {/* RIGHT COLUMN: Active Chat Stream Window (8 cols) */}
-        <div className="lg:col-span-8 flex flex-col h-full bg-card">
+        <div className="lg:col-span-8 min-h-0 h-[560px] lg:h-full flex flex-col overflow-hidden bg-card">
           {selectedRoom ? (
             <>
               {/* Selected Student Top Bar */}
               <div className="px-5 py-3.5 border-b border-border/40 flex items-center justify-between bg-slate-50/60 dark:bg-slate-900/60 shrink-0">
                 <div className="flex items-center gap-3">
                   <div className="w-9 h-9 rounded-full bg-indigo-600 text-white font-black text-xs flex items-center justify-center shrink-0 shadow-xs">
-                    {selectedRoom.studentName.charAt(0).toUpperCase()}
+                    {(selectedRoom.studentName || 'H').charAt(0).toUpperCase()}
                   </div>
                   <div>
                     <h3 className="text-xs font-black text-foreground flex items-center gap-2">
-                      <span>{selectedRoom.studentName}</span>
+                      <span>{selectedRoom.studentName || 'Học sinh'}</span>
                       {selectedRoom.studentGrade && (
                         <span className="px-2 py-0.2 rounded-md bg-secondary text-muted-foreground text-[9px] font-extrabold uppercase">
                           Khối {selectedRoom.studentGrade.replace('grade', '')}
@@ -380,7 +386,10 @@ export const TeacherAdminChatInbox: React.FC = () => {
               </div>
 
               {/* Chat Messages Stream */}
-              <div className="flex-1 p-5 overflow-y-auto space-y-3.5 bg-slate-50/30 dark:bg-slate-950/40 leading-relaxed text-xs">
+              <div
+                ref={messagesContainerRef}
+                className="flex-1 min-h-0 p-5 overflow-y-auto space-y-3.5 bg-slate-50/30 dark:bg-slate-950/40 leading-relaxed text-xs"
+              >
                 {loadingMessages ? (
                   <div className="py-12 text-center text-xs text-muted-foreground font-semibold flex items-center justify-center gap-2">
                     <Loader className="w-4 h-4 animate-spin text-indigo-500" />
@@ -425,6 +434,7 @@ export const TeacherAdminChatInbox: React.FC = () => {
                               <img
                                 src={msg.imageUrl}
                                 alt="Chat Attachment"
+                                onLoad={() => scrollToBottom('auto')}
                                 className="max-h-60 max-w-full object-contain rounded-xl cursor-zoom-in"
                               />
                             </a>
@@ -444,7 +454,6 @@ export const TeacherAdminChatInbox: React.FC = () => {
                     );
                   })
                 )}
-                <div ref={messagesEndRef} />
               </div>
 
               {/* Quick Reply Pills */}
