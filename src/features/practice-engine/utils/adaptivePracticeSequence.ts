@@ -19,6 +19,30 @@ const ROLE_RANK = new Map<string, number>(
   LEARNING_ROLE_ORDER.map((role, index) => [role, index]),
 );
 
+export type PracticeSessionMode = 'sprint' | 'retry_wrong' | 'full';
+
+export const DEFAULT_SPRINT_BATCH_SIZE = 5;
+export const MAX_SPRINT_BATCH_SIZE = 6;
+export const SMALL_POOL_NO_SPLIT_THRESHOLD = 7;
+
+export interface PracticeSprintOptions {
+  mode?: PracticeSessionMode;
+  usesAdaptive?: boolean;
+  retryQuestionIds?: readonly string[];
+}
+
+export interface PracticeSprintSession {
+  mode: PracticeSessionMode;
+  questions: Question[];
+  totalBankCount: number;
+  totalUnlockedCount: number;
+  unseenRemainingAfterSprint: number;
+  wrongAttemptedCount: number;
+  correctAttemptedCount: number;
+  hasMoreNewQuestions: boolean;
+  adaptiveStatus: AdaptivePracticeSequenceResult | null;
+}
+
 export interface AdaptivePracticeReadiness {
   attemptedLearningCount: number;
   requiredAttemptCount: number;
@@ -155,12 +179,13 @@ export const buildAdaptivePracticeSequence = (
   const correctLearningCount = attemptedLearning.filter(
     question => latestAttempts.get(question.id)?.isCorrect,
   ).length;
-  const requiredAttemptCount = Math.min(
-    learningQuestions.length,
-    Math.max(6, Math.ceil(learningQuestions.length * 0.6)),
-  );
   const requiredSubTypeIds = new Set(
     learningQuestions.map(question => question.subTypeId).filter((id): id is string => Boolean(id)),
+  );
+  // Đồng bộ chuẩn mở khóa về mức vừa sức (~5-6 câu đại diện, tối thiểu phủ đủ dạng con) thay vì bắt làm 60% kho 45 câu
+  const requiredAttemptCount = Math.min(
+    learningQuestions.length,
+    Math.max(6, requiredSubTypeIds.size),
   );
   const coveredSubTypeIds = new Set(
     attemptedLearning.map(question => question.subTypeId).filter((id): id is string => Boolean(id)),
@@ -207,5 +232,146 @@ export const buildAdaptivePracticeSequence = (
     correctHoldoutCount,
     holdoutUnlocked,
     readiness,
+  };
+};
+
+const selectBalancedSprintQuestions = (
+  unseenPool: Question[],
+  unlockedPool: Question[],
+  batchSize: number,
+): Question[] => {
+  if (unseenPool.length === 0) {
+    return unlockedPool.slice(0, batchSize);
+  }
+
+  if (unseenPool.length <= batchSize) {
+    return unseenPool;
+  }
+
+  const unseenLearning = unseenPool.filter(q => !q.isMasteryHoldout);
+  const unseenHoldouts = unseenPool.filter(q => q.isMasteryHoldout);
+  const picked: Question[] = [];
+  const pickedIds = new Set<string>();
+
+  // Vòng 1: Lấy 1 câu đại diện ở mỗi dạng con chưa chạm (ưu tiên tầng cơ bản -> trung bình)
+  const seenSubTypes = new Set<string>();
+  for (const q of unseenLearning) {
+    if (picked.length >= batchSize) break;
+    if (!q.subTypeId || seenSubTypes.has(q.subTypeId)) continue;
+    seenSubTypes.add(q.subTypeId);
+    picked.push(q);
+    pickedIds.add(q.id);
+  }
+
+  // Vòng 2: Bảo đảm có ít nhất 1 câu mức Trung bình hoặc Kiểm tra bẫy nếu còn chỗ trống
+  const hasMediumOrTrap = picked.some(
+    q => q.difficulty === 'medium' || q.practiceRole === 'misconception_check',
+  );
+  if (picked.length < batchSize && !hasMediumOrTrap) {
+    const bridgeCandidate = unseenLearning.find(
+      q => !pickedIds.has(q.id) && (q.difficulty === 'medium' || q.practiceRole === 'misconception_check'),
+    );
+    if (bridgeCandidate) {
+      picked.push(bridgeCandidate);
+      pickedIds.add(bridgeCandidate.id);
+    }
+  }
+
+  // Vòng 3: Bổ sung đủ số câu theo thứ tự thích nghi chuẩn
+  for (const q of unseenLearning) {
+    if (picked.length >= batchSize) break;
+    if (pickedIds.has(q.id)) continue;
+    picked.push(q);
+    pickedIds.add(q.id);
+  }
+
+  for (const q of unseenHoldouts) {
+    if (picked.length >= batchSize) break;
+    if (pickedIds.has(q.id)) continue;
+    picked.push(q);
+    pickedIds.add(q.id);
+  }
+
+  // Sắp xếp lại hiệp ngắn từ dễ đến khó, holdout để cuối hiệp
+  return [...picked].sort((a, b) => (
+    (a.isMasteryHoldout ? 1 : 0) - (b.isMasteryHoldout ? 1 : 0)
+    || DIFFICULTY_RANK[a.difficulty] - DIFFICULTY_RANK[b.difficulty]
+  ));
+};
+
+/**
+ * Đóng gói kho câu hỏi lớn (20–49 câu) thành phiên luyện tập ngắn gọn 5–6 câu mỗi hiệp,
+ * vẫn giữ toàn bộ kho câu ở chế độ `'full'` hoặc khi bấm học tiếp hiệp mới.
+ */
+export const buildPracticeSprintSession = (
+  pool: Question[],
+  attempts: UserAttempt[],
+  options: PracticeSprintOptions = {},
+): PracticeSprintSession => {
+  const { mode = 'sprint', usesAdaptive = true, retryQuestionIds } = options;
+  const uniquePool = [...new Map(pool.map(q => [q.id, q])).values()];
+  const questionIds = new Set(uniquePool.map(q => q.id));
+  const latestAttempts = getLatestAttempts(attempts, questionIds);
+
+  const adaptiveStatus = usesAdaptive
+    ? buildAdaptivePracticeSequence(uniquePool, attempts)
+    : null;
+
+  const unlockedPool = adaptiveStatus
+    ? adaptiveStatus.questions
+    : [
+        ...uniquePool.filter(q => !latestAttempts.has(q.id)),
+        ...uniquePool.filter(q => latestAttempts.has(q.id)),
+      ];
+
+  const totalBankCount = adaptiveStatus
+    ? adaptiveStatus.learningQuestionCount + adaptiveStatus.holdoutQuestionCount
+    : uniquePool.length;
+  const totalUnlockedCount = unlockedPool.length;
+  const unseenPool = unlockedPool.filter(q => !latestAttempts.has(q.id));
+
+  let wrongAttemptedCount = 0;
+  let correctAttemptedCount = 0;
+  for (const q of unlockedPool) {
+    const latest = latestAttempts.get(q.id);
+    if (!latest) continue;
+    if (latest.isCorrect) correctAttemptedCount += 1;
+    else wrongAttemptedCount += 1;
+  }
+
+  let selectedQuestions: Question[] = unlockedPool;
+  let effectiveMode: PracticeSessionMode = mode;
+
+  if (mode === 'retry_wrong') {
+    const retrySet = retryQuestionIds ? new Set(retryQuestionIds) : null;
+    const wrongPool = retrySet
+      ? unlockedPool.filter(q => retrySet.has(q.id))
+      : unlockedPool.filter(q => latestAttempts.get(q.id)?.isCorrect === false);
+    selectedQuestions = wrongPool.length > 0 ? wrongPool : unlockedPool.slice(0, DEFAULT_SPRINT_BATCH_SIZE);
+  } else if (mode === 'sprint' && unlockedPool.length > SMALL_POOL_NO_SPLIT_THRESHOLD) {
+    const distinctUnseenSubTypes = new Set(
+      unseenPool.map(q => q.subTypeId).filter((id): id is string => Boolean(id)),
+    );
+    const batchSize = distinctUnseenSubTypes.size >= MAX_SPRINT_BATCH_SIZE
+      ? MAX_SPRINT_BATCH_SIZE
+      : DEFAULT_SPRINT_BATCH_SIZE;
+    selectedQuestions = selectBalancedSprintQuestions(unseenPool, unlockedPool, batchSize);
+  } else if (mode === 'sprint') {
+    effectiveMode = 'full';
+  }
+
+  const selectedIds = new Set(selectedQuestions.map(q => q.id));
+  const unseenRemainingAfterSprint = unseenPool.filter(q => !selectedIds.has(q.id)).length;
+
+  return {
+    mode: effectiveMode,
+    questions: selectedQuestions,
+    totalBankCount,
+    totalUnlockedCount,
+    unseenRemainingAfterSprint,
+    wrongAttemptedCount,
+    correctAttemptedCount,
+    hasMoreNewQuestions: unseenRemainingAfterSprint > 0,
+    adaptiveStatus,
   };
 };

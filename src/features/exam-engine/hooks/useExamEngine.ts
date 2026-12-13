@@ -1,4 +1,5 @@
 import { useEffect, useState, useCallback, useRef, useMemo } from 'react';
+import { useSearchParams } from 'react-router-dom';
 import confetti from 'canvas-confetti';
 import { useAppStore } from '@/services/store';
 import { storageService } from '@/services/storage';
@@ -12,6 +13,7 @@ import { useExamTimer } from './useExamTimer';
 
 export const useExamEngine = () => {
   const { selectedSubject, selectedGrade, user } = useAppStore();
+  const [searchParams] = useSearchParams();
 
   const subjectQuestionTypes = getQuestionTypes(selectedGrade, selectedSubject);
   const subjectTopics = getTopics(selectedGrade, selectedSubject);
@@ -140,11 +142,13 @@ export const useExamEngine = () => {
   useEffect(() => {
     const exams = getMockExams(selectedGrade, selectedSubject);
     if (exams.length > 0) {
-      setSelectedExamId(exams[0].id);
+      const requestedExamId = searchParams.get('examId');
+      const matched = requestedExamId ? exams.find(exam => exam.id === requestedExamId) : undefined;
+      setSelectedExamId(matched ? matched.id : exams[0].id);
     } else {
       setSelectedExamId('');
     }
-  }, [selectedSubject, selectedGrade]);
+  }, [selectedSubject, selectedGrade, searchParams]);
 
   const currentExam = useMemo(() => {
     return mockExamsList.find(exam => exam.id === selectedExamId) || mockExamsList[0];

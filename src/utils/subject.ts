@@ -280,6 +280,20 @@ export const isQuestionTypePremiumLocked = (
   return topicTier === 3;
 };
 
+/**
+ * Kiểm tra chuyên đề Nghe mở rộng tùy chọn của Tiếng Anh 10 (không ép làm khi gợi ý dạng kế tiếp).
+ */
+export const isOptionalEnglishListeningTopic = (
+  topicId?: string,
+  grade?: string,
+  subject?: string
+): boolean => {
+  if (!topicId) return false;
+  if (grade && grade !== 'grade10') return false;
+  if (subject && subject !== 'english') return false;
+  return topicId === 'eng10-listening-extension';
+};
+
 
 
 

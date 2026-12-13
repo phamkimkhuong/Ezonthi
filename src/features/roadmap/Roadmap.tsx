@@ -2,16 +2,29 @@ import React, { useState, useEffect } from 'react';
 import { useNavigate, useSearchParams, useParams } from 'react-router-dom';
 import { useAppStore } from '@/services/store';
 import { storageService } from '@/services/storage';
-import { getLearningOutcomes, getPracticeQuestions } from '@/data';
+import { getLearningOutcomes, getPracticeQuestions, getAssessmentBlueprints, getMockExams, isSubjectDataLoaded } from '@/data';
 import { useRoadmapBundle } from '@/services/roadmapService';
 import type { RoadmapQuestionType } from '@/types/roadmapContract';
 import type { GradeCode, SubjectCode } from '@/types';
-import { BookOpen, Search, X, List, LayoutGrid, Lock, PlayCircle, RotateCcw, Sparkles, ChevronDown, ChevronUp, Check } from 'lucide-react';
+import { BookOpen, Search, X, List, LayoutGrid, Lock, PlayCircle, RotateCcw, Sparkles, ChevronDown, ChevronUp, Check, Zap, FileText, Target } from 'lucide-react';
 import { matchesSearchKeyword } from '@/utils/searchHelper';
 import { cn } from '@/utils/cn';
 import { MONETIZATION_ENABLED } from '@/utils/premium';
 import { getDifficultyTheme, getSubjectTheme, getTierTheme, getStarsFromScore } from '@/utils/theme';
-import { getSubjectName, getSubjectIcon, isQuestionTypePremiumLocked } from '@/utils/subject';
+import {
+  getSubjectName,
+  getSubjectIcon,
+  isQuestionTypePremiumLocked,
+  isOptionalEnglishListeningTopic as isOptionalEnglishListeningCourseTopic,
+} from '@/utils/subject';
+import {
+  buildExamScopeOptions,
+  CHAPTER_QUICK_SCAN_SIZE,
+  evaluateCoreFoundation,
+  EXAM_QUICK_SCAN_SIZE,
+  parseExamScopeParam,
+  type RoadmapExamScopeKey,
+} from './examScopeModel';
 import { LatexRenderer } from '../../components/common/LatexRenderer';
 import { ConfirmationModal } from '../../components/common/ConfirmationModal';
 import { authService } from '../../services/authService';
@@ -31,13 +44,15 @@ export const Roadmap: React.FC = () => {
   }>();
   const navigate = useNavigate();
   const [searchParams, setSearchParams] = useSearchParams();
-  const { selectedSubject, selectedGrade, progressVersion, isPremium, user } = useAppStore();
+  const { selectedSubject, selectedGrade, progressVersion, isPremium, user, isLoadingData } = useAppStore();
 
   const effectiveGrade = (routeGradeParam && isCourseContext(routeGradeParam, routeSubjectParam)) ? routeGradeParam : selectedGrade;
   const effectiveSubject = (routeSubjectParam ?? selectedSubject) as SubjectCode;
 
   const subjectTheme = getSubjectTheme(effectiveSubject);
+  const isCourseDataReady = isSubjectDataLoaded(effectiveGrade, effectiveSubject);
   void progressVersion;
+  void isLoadingData;
 
   const hasVideos = effectiveSubject === 'chemistry' || (effectiveSubject === 'biology' && effectiveGrade === 'grade10') || (effectiveSubject === 'physics' && effectiveGrade === 'grade10');
 
@@ -87,14 +102,24 @@ export const Roadmap: React.FC = () => {
 
   const handleViewChange = (newView: 'roadmap' | 'videos') => {
     setActiveView(newView);
-    setSearchParams({ view: newView });
+    const nextParams = new URLSearchParams(searchParams);
+    nextParams.set('view', newView);
+    setSearchParams(nextParams);
     localStorage.setItem(`otv10_roadmap_view_${selectedSubject}_${selectedGrade}`, newView);
   };
 
   const { bundle, loading: bundleLoading } = useRoadmapBundle(effectiveGrade, effectiveSubject);
   const topics = React.useMemo(() => bundle?.topics || [], [bundle]);
   const questionTypes = React.useMemo(() => bundle?.questionTypes || [], [bundle]);
-  const learningOutcomes = getLearningOutcomes(effectiveGrade, effectiveSubject);
+  const learningOutcomes = isCourseDataReady ? getLearningOutcomes(effectiveGrade, effectiveSubject) : [];
+  const blueprints = React.useMemo(
+    () => (isCourseDataReady ? getAssessmentBlueprints(effectiveGrade, effectiveSubject) : []),
+    [effectiveGrade, effectiveSubject, isCourseDataReady]
+  );
+  const mockExams = React.useMemo(
+    () => (isCourseDataReady ? getMockExams(effectiveGrade, effectiveSubject) : []),
+    [effectiveGrade, effectiveSubject, isCourseDataReady]
+  );
 
   const [modalConfig, setModalConfig] = useState<{
     isOpen: boolean;
@@ -125,9 +150,84 @@ export const Roadmap: React.FC = () => {
     void progressVersion;
     return storageService.getProgress(userId);
   }, [userId, progressVersion]);
-  const allQuestions = React.useMemo(() => getPracticeQuestions(effectiveGrade, effectiveSubject), [effectiveGrade, effectiveSubject]);
+  const allQuestions = React.useMemo(
+    () => (isCourseDataReady ? getPracticeQuestions(effectiveGrade, effectiveSubject) : []),
+    [effectiveGrade, effectiveSubject, isCourseDataReady]
+  );
 
   const [filterStatus, setFilterStatus] = useState<'all' | 'need_theory' | 'need_practice' | 'completed'>('all');
+
+  const examScopeStorageKey = `ez_roadmap_scope_${effectiveGrade}_${effectiveSubject}`;
+  const [selectedExamScopeKey, setSelectedExamScopeKey] = useState<RoadmapExamScopeKey>(() => {
+    const paramScope = searchParams.get('scope');
+    if (paramScope) return paramScope as RoadmapExamScopeKey;
+    try {
+      const savedScope = sessionStorage.getItem(examScopeStorageKey);
+      if (savedScope) return savedScope as RoadmapExamScopeKey;
+    } catch {
+      // Bỏ qua nếu trình duyệt chặn sessionStorage
+    }
+    return 'all';
+  });
+
+  useEffect(() => {
+    const paramScope = searchParams.get('scope');
+    if (paramScope) {
+      setSelectedExamScopeKey(paramScope as RoadmapExamScopeKey);
+      try {
+        sessionStorage.setItem(examScopeStorageKey, paramScope);
+      } catch {
+        // Bỏ qua
+      }
+      return;
+    }
+    try {
+      const savedScope = sessionStorage.getItem(examScopeStorageKey);
+      setSelectedExamScopeKey((savedScope as RoadmapExamScopeKey) || 'all');
+    } catch {
+      setSelectedExamScopeKey('all');
+    }
+  }, [examScopeStorageKey, searchParams]);
+
+  const examScopeOptions = React.useMemo(
+    () => buildExamScopeOptions(topics, blueprints, mockExams),
+    [topics, blueprints, mockExams]
+  );
+
+  const activeExamScope = React.useMemo(
+    () => parseExamScopeParam(selectedExamScopeKey, topics, blueprints, mockExams),
+    [selectedExamScopeKey, topics, blueprints, mockExams]
+  );
+
+  const activeScopeTopicSet = React.useMemo(
+    () => (activeExamScope ? new Set(activeExamScope.scopeTopicIds) : null),
+    [activeExamScope]
+  );
+
+  // Quản lý thu gọn / mở rộng chuyên đề (Smart Accordion tránh gây ngợp)
+  const [collapsedTopics, setCollapsedTopics] = useState<Record<string, boolean>>({});
+  const [hasManuallyToggled, setHasManuallyToggled] = useState<boolean>(false);
+
+  const handleExamScopeChange = React.useCallback((nextScopeKey: RoadmapExamScopeKey) => {
+    setSelectedExamScopeKey(nextScopeKey);
+    setHasManuallyToggled(false);
+    try {
+      if (nextScopeKey === 'all') {
+        sessionStorage.removeItem(examScopeStorageKey);
+      } else {
+        sessionStorage.setItem(examScopeStorageKey, nextScopeKey);
+      }
+    } catch {
+      // Bỏ qua
+    }
+    const nextParams = new URLSearchParams(searchParams);
+    if (nextScopeKey === 'all') {
+      nextParams.delete('scope');
+    } else {
+      nextParams.set('scope', nextScopeKey);
+    }
+    setSearchParams(nextParams, { replace: true });
+  }, [examScopeStorageKey, searchParams, setSearchParams]);
 
   // Gom nhóm dạng bài theo từng Chuyên đề (Topic) để quản lý mở khóa độc lập theo chương
   const typesByTopic = React.useMemo(() => {
@@ -139,9 +239,7 @@ export const Roadmap: React.FC = () => {
   }, [topics, questionTypes]);
 
   const isOptionalEnglishListeningTopic = (topicId?: string) => (
-    selectedGrade === 'grade10'
-    && selectedSubject === 'english'
-    && topicId === 'eng10-listening-extension'
+    isOptionalEnglishListeningCourseTopic(topicId, effectiveGrade, effectiveSubject)
   );
 
   const isOptionalEnglishListeningType = (typeId: string) => {
@@ -167,6 +265,7 @@ export const Roadmap: React.FC = () => {
     const practicePercent = totalQ > 0 ? Math.round((solvedCount / totalQ) * 100) : 0;
     const masteryScore = progress?.masteryLevels[typeId] ?? 0;
     const starsCount = getStarsFromScore(masteryScore);
+    const core = evaluateCoreFoundation(qAttempts, totalQ, isRead);
     const isCompleted = practicePercent === 100 || starsCount >= 3 || (totalQ === 0 && isRead);
     const needsTheory = !isRead;
     const needsPractice = !isCompleted;
@@ -179,6 +278,10 @@ export const Roadmap: React.FC = () => {
       masteryScore,
       starsCount,
       attemptsCount: qAttempts.length,
+      coreTarget: core.coreTarget,
+      coreDoneCount: core.coreDoneCount,
+      coreAccuracyPercent: core.coreAccuracyPercent,
+      hasCoreFoundation: core.hasCoreFoundation,
       isCompleted,
       needsTheory,
       needsPractice
@@ -188,6 +291,10 @@ export const Roadmap: React.FC = () => {
   const shouldShowType = React.useCallback((typeId: string) => {
     const qType = questionTypes.find(t => t.id === typeId);
     if (!qType) return false;
+
+    if (activeScopeTopicSet && !activeScopeTopicSet.has(qType.topicId)) {
+      return false;
+    }
 
     if (searchQuery.trim()) {
       const topic = topics.find(t => t.id === qType.topicId);
@@ -211,14 +318,20 @@ export const Roadmap: React.FC = () => {
     }
 
     return true;
-  }, [questionTypes, searchQuery, topics, filterStatus, readLessonsSet, getQuestionTypeMetrics]);
+  }, [questionTypes, activeScopeTopicSet, searchQuery, topics, filterStatus, readLessonsSet, getQuestionTypeMetrics]);
+
+  const scopeQuestionTypes = React.useMemo(() => (
+    activeScopeTopicSet
+      ? questionTypes.filter(t => activeScopeTopicSet.has(t.topicId))
+      : questionTypes
+  ), [questionTypes, activeScopeTopicSet]);
 
   const { totalAll, totalNeedTheory, totalNeedPractice, totalCompleted } = React.useMemo(() => {
     let needTheory = 0;
     let needPractice = 0;
     let completed = 0;
 
-    questionTypes.forEach(t => {
+    scopeQuestionTypes.forEach(t => {
       const metrics = getQuestionTypeMetrics(t.id);
       if (metrics.needsTheory) needTheory++;
       if (metrics.needsPractice) needPractice++;
@@ -226,20 +339,16 @@ export const Roadmap: React.FC = () => {
     });
 
     return {
-      totalAll: questionTypes.length,
+      totalAll: scopeQuestionTypes.length,
       totalNeedTheory: needTheory,
       totalNeedPractice: needPractice,
       totalCompleted: completed
     };
-  }, [questionTypes, getQuestionTypeMetrics]);
+  }, [scopeQuestionTypes, getQuestionTypeMetrics]);
 
   const totalMatchedCount = React.useMemo(() => {
     return questionTypes.filter(t => shouldShowType(t.id)).length;
   }, [questionTypes, shouldShowType]);
-
-  // Quản lý thu gọn / mở rộng chuyên đề (Smart Accordion tránh gây ngợp)
-  const [collapsedTopics, setCollapsedTopics] = useState<Record<string, boolean>>({});
-  const [hasManuallyToggled, setHasManuallyToggled] = useState<boolean>(false);
 
   // Khi học sinh đổi môn hoặc khối lớp, reset trạng thái tương tác thủ công
   useEffect(() => {
@@ -250,8 +359,21 @@ export const Roadmap: React.FC = () => {
   useEffect(() => {
     if (topics.length === 0 || hasManuallyToggled) return;
 
-    let activeTopicId = topics[0]?.id;
-    for (const topic of topics) {
+    const candidateTopics = activeScopeTopicSet
+      ? topics.filter(t => activeScopeTopicSet.has(t.id))
+      : topics;
+
+    if (activeScopeTopicSet && candidateTopics.length <= 2) {
+      const expandScoped: Record<string, boolean> = {};
+      topics.forEach(t => {
+        expandScoped[t.id] = !activeScopeTopicSet.has(t.id);
+      });
+      setCollapsedTopics(expandScoped);
+      return;
+    }
+
+    let activeTopicId = candidateTopics[0]?.id;
+    for (const topic of candidateTopics) {
       const topicTypes = typesByTopic.get(topic.id) || [];
       if (topicTypes.length === 0) continue;
       const isUnlockedAny = topicTypes.some(t => isUnlocked(t.id));
@@ -268,7 +390,7 @@ export const Roadmap: React.FC = () => {
       initialCollapsed[t.id] = t.id !== activeTopicId;
     });
     setCollapsedTopics(initialCollapsed);
-  }, [topics, typesByTopic, hasManuallyToggled, effectiveGrade, effectiveSubject, isUnlocked, getQuestionTypeMetrics]);
+  }, [topics, typesByTopic, hasManuallyToggled, effectiveGrade, effectiveSubject, activeScopeTopicSet, isUnlocked, getQuestionTypeMetrics]);
 
   const isTopicCollapsed = React.useCallback((topicId: string) => {
     // Khi đang tìm kiếm từ khóa hoặc lọc theo trạng thái, tự động mở tất cả để không giấu bài học
@@ -303,6 +425,55 @@ export const Roadmap: React.FC = () => {
     });
     setCollapsedTopics(newCollapsed);
   }, [topics]);
+
+  const handleStartTopicQuickScan = (topicId: string, e?: React.MouseEvent) => {
+    e?.stopPropagation();
+    const topicTypes = typesByTopic.get(topicId) || [];
+    const topic = topics.find(t => t.id === topicId);
+    const hasUnlockedType = topicTypes.some(t => (
+      !(isQuestionTypePremiumLocked(t.id, topic?.tier ?? 1, effectiveSubject, effectiveGrade) && !isPremium)
+    ));
+    if (!hasUnlockedType && topicTypes.length > 0) {
+      handleSelectPractice(topicTypes[0].id, e);
+      return;
+    }
+    navigate(`${buildCoursePath(effectiveGrade, effectiveSubject, 'practice')}?scope=${encodeURIComponent(`topic:${topicId}`)}`);
+  };
+
+  const selectableChapterTopics = React.useMemo(() => (
+    [...topics]
+      .filter(t => (
+        !isOptionalEnglishListeningCourseTopic(t.id, effectiveGrade, effectiveSubject)
+        && (typesByTopic.get(t.id)?.length ?? 0) > 0
+      ))
+      .sort((a, b) => (a.orderIndex ?? 0) - (b.orderIndex ?? 0))
+  ), [topics, effectiveGrade, effectiveSubject, typesByTopic]);
+
+  const activeExamPrepSummary = React.useMemo(() => {
+    if (!activeExamScope || !activeScopeTopicSet) return null;
+    const scopedTopics = topics.filter(t => activeScopeTopicSet.has(t.id));
+    const scopedTypes = questionTypes.filter(qt => (
+      activeScopeTopicSet.has(qt.topicId)
+      && !isOptionalEnglishListeningCourseTopic(qt.topicId, effectiveGrade, effectiveSubject)
+    ));
+    const readyCount = scopedTypes.filter(qt => getQuestionTypeMetrics(qt.id).hasCoreFoundation).length;
+    const totalAvailableQuestions = allQuestions.filter(q => (
+      activeScopeTopicSet.has(q.topicId)
+      && !q.isMasteryHoldout
+      && !isOptionalEnglishListeningCourseTopic(q.topicId, effectiveGrade, effectiveSubject)
+    )).length;
+    const quickScanTarget = activeExamScope.kind === 'topic' ? CHAPTER_QUICK_SCAN_SIZE : EXAM_QUICK_SCAN_SIZE;
+    const quickScanCount = Math.min(quickScanTarget, totalAvailableQuestions);
+    const readinessPercent = scopedTypes.length > 0 ? Math.round((readyCount / scopedTypes.length) * 100) : 0;
+
+    return {
+      scopedTopicCount: scopedTopics.length,
+      scopedTypeCount: scopedTypes.length,
+      readyCount,
+      quickScanCount,
+      readinessPercent,
+    };
+  }, [activeExamScope, activeScopeTopicSet, topics, questionTypes, effectiveGrade, effectiveSubject, allQuestions, getQuestionTypeMetrics]);
 
   const handleSelectPractice = (id: string, e?: React.MouseEvent) => {
     e?.stopPropagation();
@@ -624,6 +795,70 @@ export const Roadmap: React.FC = () => {
               </div>
             </div>
 
+            {/* 🎯 Mục tiêu ôn tập theo Kỳ kiểm tra / Chương */}
+            <div className="flex items-center gap-2 overflow-x-auto scrollbar-none pt-2 border-t border-border/20">
+              <span className="text-[11px] font-bold text-muted-foreground shrink-0 inline-flex items-center gap-1">
+                <Target size={12} className="text-primary" />
+                Mục tiêu:
+              </span>
+              <button
+                type="button"
+                onClick={() => handleExamScopeChange('all')}
+                className={cn(
+                  "px-3 py-1 rounded-lg text-xs font-bold transition-all cursor-pointer shrink-0 border",
+                  !activeExamScope
+                    ? "bg-foreground text-background border-foreground shadow-xs"
+                    : "bg-secondary/40 hover:bg-secondary text-muted-foreground hover:text-foreground border-border/40"
+                )}
+              >
+                Cả lộ trình
+              </button>
+              {examScopeOptions.map(opt => {
+                const isActiveScope = activeExamScope?.key === opt.key;
+                return (
+                  <button
+                    key={opt.key}
+                    type="button"
+                    onClick={() => handleExamScopeChange(opt.key)}
+                    className={cn(
+                      "px-3 py-1 rounded-lg text-xs font-bold transition-all cursor-pointer shrink-0 border",
+                      isActiveScope
+                        ? cn(subjectTheme.solid, "text-white border-transparent shadow-xs")
+                        : "bg-secondary/40 hover:bg-secondary text-muted-foreground hover:text-foreground border-border/40"
+                    )}
+                  >
+                    {opt.label}
+                  </button>
+                );
+              })}
+
+              {selectableChapterTopics.length > 0 && (
+                <select
+                  aria-label={effectiveGrade === 'grade9' ? 'Ôn nhanh 1 chuyên đề' : 'Kiểm tra 1 chương'}
+                  value={activeExamScope?.kind === 'topic' ? activeExamScope.key : ''}
+                  onChange={(e) => {
+                    const next = e.target.value;
+                    handleExamScopeChange((next || 'all') as RoadmapExamScopeKey);
+                  }}
+                  className={cn(
+                    "px-2.5 py-1 rounded-lg text-xs font-bold transition-all cursor-pointer shrink-0 border max-w-[230px] truncate",
+                    activeExamScope?.kind === 'topic'
+                      ? "bg-indigo-600 text-white border-indigo-600 shadow-xs"
+                      : "bg-secondary/40 hover:bg-secondary text-muted-foreground hover:text-foreground border-border/40"
+                  )}
+                >
+                  <option value="" className="bg-card text-foreground">
+                    {effectiveGrade === 'grade9' ? '📌 Ôn 1 chuyên đề...' : '📌 Kiểm tra 1 Chương...'}
+                  </option>
+                  {selectableChapterTopics.map(topic => (
+                    <option key={topic.id} value={`topic:${topic.id}`} className="bg-card text-foreground">
+                      {topic.name}
+                    </option>
+                  ))}
+                </select>
+              )}
+            </div>
+
             {/* 🏷️ Filter Chips: Lọc theo trạng thái học tập & Điều khiển Thu gọn / Mở rộng */}
             <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-2.5 pb-0.5 pt-2 border-t border-border/20">
               <div className="flex items-center gap-2 overflow-x-auto scrollbar-none py-0.5">
@@ -701,6 +936,76 @@ export const Roadmap: React.FC = () => {
             </div>
           </div>
 
+          {/* ⚡ Thẻ hành động ôn cấp tốc khi đang lọc theo Kỳ kiểm tra hoặc 1 Chương */}
+          {activeExamScope && activeExamPrepSummary && (
+            <div className="rounded-2xl border border-primary/25 bg-gradient-to-br from-card via-card to-primary/[0.04] p-4 sm:p-5 shadow-sm mb-6 space-y-4 animate-fade-in">
+              <div className="flex flex-col lg:flex-row lg:items-center justify-between gap-4">
+                <div className="space-y-1.5 min-w-0">
+                  <div className="flex items-center gap-2 flex-wrap">
+                    <span className={cn("inline-flex items-center gap-1 px-2.5 py-0.5 rounded-md text-[10px] font-black uppercase tracking-wider text-white", subjectTheme.solid)}>
+                      <Zap size={11} className="fill-current" />
+                      {activeExamScope.label}
+                    </span>
+                    <span className="text-[11px] font-bold text-muted-foreground">
+                      {activeExamPrepSummary.scopedTopicCount} chương • {activeExamPrepSummary.scopedTypeCount} dạng bài
+                    </span>
+                    <span className="text-[11px] font-extrabold text-emerald-600 dark:text-emerald-400 bg-emerald-500/10 px-2 py-0.5 rounded-md border border-emerald-500/20">
+                      {activeExamPrepSummary.readyCount}/{activeExamPrepSummary.scopedTypeCount} dạng đủ nền đi thi
+                    </span>
+                  </div>
+                  <h3 className="text-base sm:text-lg font-black text-foreground truncate">
+                    {activeExamScope.title}
+                  </h3>
+                  <p className="text-xs text-muted-foreground font-medium">
+                    Chỉ hiển thị các chương thuộc phạm vi thi. Mỗi dạng chỉ cần đạt <strong className="text-foreground">5 câu cốt lõi (≥70%)</strong> để sáng huy hiệu đủ nền, hoặc bấm quét nhanh toàn đề bên cạnh.
+                  </p>
+                </div>
+
+                <div className="flex flex-wrap items-center gap-2.5 shrink-0">
+                  {activeExamPrepSummary.quickScanCount > 0 && (
+                    <button
+                      type="button"
+                      onClick={() => navigate(`${buildCoursePath(effectiveGrade, effectiveSubject, 'practice')}?scope=${encodeURIComponent(activeExamScope.key)}`)}
+                      className={cn(
+                        "px-4 py-2.5 rounded-xl text-xs font-black text-white shadow-md hover:opacity-95 active:scale-95 transition-all cursor-pointer inline-flex items-center gap-1.5",
+                        subjectTheme.solid
+                      )}
+                    >
+                      <Zap size={14} className="fill-current" />
+                      <span>Ôn quét nhanh {activeExamPrepSummary.quickScanCount} câu trọng tâm</span>
+                    </button>
+                  )}
+
+                  {activeExamScope.matchingExam && (
+                    <button
+                      type="button"
+                      onClick={() => navigate(`${buildCoursePath(effectiveGrade, effectiveSubject, 'exam')}?examId=${encodeURIComponent(activeExamScope.matchingExam!.id)}`)}
+                      className="px-3.5 py-2.5 rounded-xl text-xs font-bold bg-secondary hover:bg-secondary/80 text-foreground border border-border/60 transition-all cursor-pointer inline-flex items-center gap-1.5 active:scale-95"
+                    >
+                      <FileText size={14} />
+                      <span>Thi thử đề chuẩn</span>
+                    </button>
+                  )}
+
+                  <button
+                    type="button"
+                    onClick={() => handleExamScopeChange('all')}
+                    className="px-3 py-2 text-xs font-bold text-muted-foreground hover:text-foreground cursor-pointer"
+                  >
+                    Xem cả lộ trình
+                  </button>
+                </div>
+              </div>
+
+              <div className="h-1.5 w-full bg-secondary rounded-full overflow-hidden">
+                <div
+                  className="h-full bg-emerald-500 rounded-full transition-all duration-300"
+                  style={{ width: `${activeExamPrepSummary.readinessPercent}%` }}
+                />
+              </div>
+            </div>
+          )}
+
           {/* Skeleton Loading State khi lần đầu tải từ R2 */}
           {bundleLoading && !bundle ? (
             <div className="space-y-12 animate-pulse pt-4">
@@ -716,43 +1021,58 @@ export const Roadmap: React.FC = () => {
               ))}
             </div>
           ) : (
-            /* Render từng Chặng */
+            /* Render từng Chặng (hoặc danh sách chương thuộc Phạm vi kiểm tra đang chọn) */
             <div className="space-y-16">
-              {tiers.map((tier) => {
-                const tierTopics = topics.filter(t => t.tier === tier.id);
+              {(activeExamScope && activeScopeTopicSet
+                ? [{
+                    id: `scope-${activeExamScope.key}`,
+                    tier: null as (typeof tiers)[number] | null,
+                    topics: [...topics]
+                      .filter(t => activeScopeTopicSet.has(t.id))
+                      .sort((a, b) => (a.orderIndex ?? 0) - (b.orderIndex ?? 0)),
+                  }]
+                : tiers.map(tier => ({
+                    id: `tier-${tier.id}`,
+                    tier,
+                    topics: topics.filter(t => t.tier === tier.id),
+                  }))
+              ).map((section) => {
+                const { tier, topics: sectionTopics } = section;
 
                 // Lọc ra các chuyên đề có ít nhất 1 dạng bài được hiển thị
-                const visibleTopics = tierTopics.filter(topic => {
+                const visibleTopics = sectionTopics.filter(topic => {
                   const filteredTypes = questionTypes.filter(type => type.topicId === topic.id);
                   return filteredTypes.some(type => shouldShowType(type.id));
                 });
 
-                // Nếu chặng không có chuyên đề nào được hiển thị, ẩn cả chặng
+                // Nếu phần không có chuyên đề nào được hiển thị, ẩn phần đó
                 if (visibleTopics.length === 0) return null;
 
                 return (
-                  <div key={tier.id} className="space-y-8">
-                    {/* Tiêu đề Chặng - Thiết kế viền trái tối giản kiểu Notion */}
-                    <div className={cn(
-                      'p-4 md:p-6 rounded-xl border border-border/80 border-l-4 bg-card text-foreground transition-all duration-300 shadow-sm relative overflow-hidden group',
-                      tier.id === 1 ? 'border-l-brand-learning' : tier.id === 2 ? 'border-l-brand-ink' : 'border-l-brand-action'
-                    )}>
-                      <div className="absolute top-0 right-0 w-24 h-24 bg-current/5 rounded-full blur-2xl group-hover:scale-125 transition-transform duration-500" />
-                      <div className="flex items-center justify-between gap-3 flex-wrap relative z-10">
-                        <h3 className="text-base font-black tracking-tight uppercase tracking-wider font-sans">{tier.title}</h3>
-                        {MONETIZATION_ENABLED && tier.id === 3 && !isPremium && visibleTopics.some(topic => !isOptionalEnglishListeningTopic(topic.id)) && (
-                          <span className="px-2.5 py-0.75 text-[8px] bg-brand-action text-white rounded-md font-black tracking-widest uppercase shadow-sm animate-pulse-glow">👑 Khóa Premium</span>
-                        )}
+                  <div key={section.id} className="space-y-8">
+                    {/* Tiêu đề Chặng - Chỉ hiện khi đang xem Cả lộ trình */}
+                    {tier && (
+                      <div className={cn(
+                        'p-4 md:p-6 rounded-xl border border-border/80 border-l-4 bg-card text-foreground transition-all duration-300 shadow-sm relative overflow-hidden group',
+                        tier.id === 1 ? 'border-l-brand-learning' : tier.id === 2 ? 'border-l-brand-ink' : 'border-l-brand-action'
+                      )}>
+                        <div className="absolute top-0 right-0 w-24 h-24 bg-current/5 rounded-full blur-2xl group-hover:scale-125 transition-transform duration-500" />
+                        <div className="flex items-center justify-between gap-3 flex-wrap relative z-10">
+                          <h3 className="text-base font-black tracking-tight uppercase tracking-wider font-sans">{tier.title}</h3>
+                          {MONETIZATION_ENABLED && tier.id === 3 && !isPremium && visibleTopics.some(topic => !isOptionalEnglishListeningTopic(topic.id)) && (
+                            <span className="px-2.5 py-0.75 text-[8px] bg-brand-action text-white rounded-md font-black tracking-widest uppercase shadow-sm animate-pulse-glow">👑 Khóa Premium</span>
+                          )}
+                        </div>
+                        <p className="text-xs text-muted-foreground font-bold mt-2 leading-relaxed relative z-10">
+                          {tier.description}
+                        </p>
                       </div>
-                      <p className="text-xs text-muted-foreground font-bold mt-2 leading-relaxed relative z-10">
-                        {tier.description}
-                      </p>
-                    </div>
+                    )}
 
-                    {/* Danh sách các chuyên đề trong chặng */}
+                    {/* Danh sách các chuyên đề trong chặng / phạm vi kiểm tra */}
                     <div className={cn(
                       'relative border-l-2 pl-5 md:pl-8 ml-2 md:ml-5 space-y-6 md:space-y-8',
-                      getTierTheme(tier.id).lineStyle
+                      tier ? getTierTheme(tier.id).lineStyle : 'border-primary/25'
                     )}>
                       {visibleTopics.map((topic, topicIdx) => {
                         const filteredTypes = questionTypes.filter(type => type.topicId === topic.id);
@@ -987,14 +1307,17 @@ export const Roadmap: React.FC = () => {
                                                 </span>
                                               )}
 
-                                              {/* Trạng thái Luyện tập vắn tắt */}
-                                              {metrics.starsCount > 0 ? (
-                                                <span className="hidden lg:inline-flex items-center gap-1 text-[11px] font-semibold text-amber-600 dark:text-amber-400 bg-amber-500/10 px-2 py-0.5 rounded-md">
-                                                  {'⭐'.repeat(metrics.starsCount)} {metrics.practicePercent}%
+                                              {/* Trạng thái Luyện tập vắn tắt (Chuẩn 5 câu cốt lõi + kho dự trữ) */}
+                                              {metrics.hasCoreFoundation ? (
+                                                <span className="hidden sm:inline-flex items-center gap-1 text-[11px] font-bold text-emerald-700 dark:text-emerald-300 bg-emerald-500/10 px-2 py-0.5 rounded-md border border-emerald-500/20">
+                                                  ✓ Đủ nền đi thi
+                                                  {metrics.totalQ > 0 && (
+                                                    <span className="text-[10px] font-semibold opacity-80">({metrics.solvedCount}/{metrics.totalQ})</span>
+                                                  )}
                                                 </span>
-                                              ) : metrics.attemptsCount > 0 ? (
-                                                <span className="hidden lg:inline-flex items-center gap-1 text-[11px] font-semibold text-indigo-600 dark:text-indigo-400 bg-indigo-500/10 px-2 py-0.5 rounded-md">
-                                                  ⚡ {metrics.practicePercent}%
+                                              ) : metrics.totalQ > 0 ? (
+                                                <span className="hidden sm:inline-flex items-center gap-1 text-[11px] font-semibold text-indigo-700 dark:text-indigo-300 bg-indigo-500/10 px-2 py-0.5 rounded-md">
+                                                  {metrics.coreDoneCount}/{metrics.coreTarget} cốt lõi • kho {metrics.totalQ}
                                                 </span>
                                               ) : (
                                                 <span className="hidden lg:inline-flex items-center gap-1 text-[11px] font-semibold text-muted-foreground/80 bg-secondary/50 px-2 py-0.5 rounded-md">
@@ -1069,14 +1392,30 @@ export const Roadmap: React.FC = () => {
                                                 <LatexRenderer text={type.description} />
                                               </div>
 
-                                              {/* Thanh tiến độ bài tập */}
+                                              {/* Thanh tiến độ cốt lõi */}
                                               <div className="space-y-1 pt-1">
                                                 <div className="flex items-center justify-between text-[10px] font-bold text-muted-foreground">
-                                                  <span>Tiến độ luyện tập</span>
-                                                  <span className="text-primary">{metrics.starsCount > 0 ? `${'⭐'.repeat(metrics.starsCount)} ` : ''}{metrics.practicePercent}%</span>
+                                                  <span>{metrics.hasCoreFoundation ? '✓ Đủ nền đi thi' : 'Mục tiêu cốt lõi'}</span>
+                                                  <span className={metrics.hasCoreFoundation ? 'text-emerald-600 dark:text-emerald-400' : 'text-primary'}>
+                                                    {metrics.hasCoreFoundation
+                                                      ? `${metrics.solvedCount}/${metrics.totalQ} câu`
+                                                      : `${metrics.coreDoneCount}/${metrics.coreTarget} câu (kho ${metrics.totalQ})`}
+                                                  </span>
                                                 </div>
                                                 <div className="h-1.5 w-full bg-slate-200 dark:bg-slate-800 rounded-full overflow-hidden">
-                                                  <div className="h-full bg-primary rounded-full transition-all duration-300" style={{ width: `${metrics.practicePercent}%` }} />
+                                                  <div
+                                                    className={cn(
+                                                      'h-full rounded-full transition-all duration-300',
+                                                      metrics.hasCoreFoundation ? 'bg-emerald-500' : 'bg-primary'
+                                                    )}
+                                                    style={{
+                                                      width: `${metrics.hasCoreFoundation
+                                                        ? Math.max(metrics.practicePercent, 100)
+                                                        : metrics.coreTarget > 0
+                                                          ? Math.round((metrics.coreDoneCount / metrics.coreTarget) * 100)
+                                                          : 0}%`
+                                                    }}
+                                                  />
                                                 </div>
                                               </div>
                                             </div>
@@ -1123,14 +1462,14 @@ export const Roadmap: React.FC = () => {
                                       </div>
                                       <button
                                         type="button"
-                                        onClick={(e) => handleSelectPractice(visibleTypes[0].id, e)}
+                                        onClick={(e) => handleStartTopicQuickScan(visibleTypes[0].topicId, e)}
                                         className={cn(
                                           "px-4 py-2 rounded-xl text-xs font-bold text-white shrink-0 shadow-xs active:scale-95 transition-all cursor-pointer flex items-center gap-1.5",
                                           subjectTheme.solid
                                         )}
                                       >
-                                        <PlayCircle size={14} />
-                                        <span>Luyện tập chương</span>
+                                        <Zap size={14} className="fill-current" />
+                                        <span>Quét nhanh chương</span>
                                       </button>
                                     </div>
                                   )}
@@ -1145,12 +1484,12 @@ export const Roadmap: React.FC = () => {
                 );
               })}
 
-              {(searchQuery.trim() || filterStatus !== 'all') && totalMatchedCount === 0 && (
+              {(searchQuery.trim() || filterStatus !== 'all' || activeExamScope !== null) && totalMatchedCount === 0 && (
                 <div className="text-center py-16 px-4 space-y-3 bg-secondary/15 rounded-3xl border border-dashed border-border/60 max-w-lg mx-auto">
                   <p className="text-sm font-semibold text-foreground">
                     {searchQuery.trim()
                       ? `Không tìm thấy bài học nào phù hợp với từ khóa "${searchQuery}"`
-                      : "Chưa có bài học nào trong danh mục này"}
+                      : "Chưa có bài học nào trong phạm vi đang lọc"}
                   </p>
                   <p className="text-xs text-muted-foreground">
                     Hãy thử tìm bằng từ khóa khác hoặc bấm nút bên dưới để xem toàn bộ danh mục bài học.
@@ -1159,6 +1498,7 @@ export const Roadmap: React.FC = () => {
                     onClick={() => {
                       setSearchQuery('');
                       setFilterStatus('all');
+                      handleExamScopeChange('all');
                     }}
                     className="px-4 py-2 text-xs font-bold bg-primary text-primary-foreground rounded-xl transition-all cursor-pointer active:scale-95"
                   >
