@@ -15,7 +15,9 @@ import {
   Zap,
   BookOpen,
   Loader,
-  Activity
+  Activity,
+  MessageCircle,
+  ExternalLink
 } from 'lucide-react';
 import { cn } from '../../utils/cn';
 import { MONETIZATION_ENABLED } from '../../utils/premium';
@@ -25,6 +27,7 @@ import { LatexRenderer } from '../../components/common/LatexRenderer';
 import { authService } from '../../services/authService';
 import { LeaderboardWidget } from '../../components/dashboard/LeaderboardWidget';
 import { calculateStudentStats, toLocalDateKey } from '../../utils/stats';
+import { ZALO_COMMUNITY_NAME, ZALO_COMMUNITY_URL } from '../../utils/community';
 import { buildCoursePath } from '../../utils/courseRoutes';
 
 export const Dashboard: React.FC = () => {
@@ -628,6 +631,35 @@ export const Dashboard: React.FC = () => {
                 </div>
               </div>
 
+            </CardContent>
+          </Card>
+
+          {/* Thẻ mời tham gia Cộng đồng Zalo học tập */}
+          <Card className="border border-sky-500/25 bg-gradient-to-br from-sky-500/[0.06] via-card to-indigo-500/[0.05] rounded-3xl shadow-sm overflow-hidden">
+            <CardContent className="p-5 space-y-3">
+              <div className="flex items-center justify-between gap-2">
+                <span className="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full bg-sky-500/15 text-sky-700 dark:text-sky-300 text-[10px] font-black uppercase tracking-wider">
+                  <MessageCircle size={11} /> Cộng đồng học tập
+                </span>
+              </div>
+              <div className="space-y-1">
+                <h4 className="text-sm font-black text-foreground leading-snug">
+                  {ZALO_COMMUNITY_NAME}
+                </h4>
+                <p className="text-xs text-muted-foreground font-medium leading-relaxed">
+                  Hỏi bài khó trực tiếp, trao đổi mẹo giải nhanh và nhận bộ công thức ôn thi Giữa kỳ – Cuối kỳ cùng các bạn.
+                </p>
+              </div>
+              <a
+                href={ZALO_COMMUNITY_URL}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="w-full inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-xl bg-sky-600 hover:bg-sky-700 text-white text-xs font-extrabold shadow-xs transition-all active:scale-95"
+              >
+                <MessageCircle size={14} />
+                <span>Tham gia Nhóm Zalo ngay</span>
+                <ExternalLink size={12} />
+              </a>
             </CardContent>
           </Card>
         </div>

@@ -10,9 +10,12 @@ import {
   Sparkles,
   User,
   ShieldCheck,
-  Image as ImageIcon
+  Image as ImageIcon,
+  Users,
+  ExternalLink
 } from 'lucide-react';
 import { cn } from '../../utils/cn';
+import { ZALO_COMMUNITY_URL } from '../../utils/community';
 import { MONETIZATION_ENABLED } from '../../utils/premium';
 
 const QUICK_SUGGESTIONS = [
@@ -241,6 +244,16 @@ export const AdminChatWidget: React.FC = () => {
               <p className="text-[10px] text-muted-foreground font-semibold">
                 Hãy để lại thắc mắc của em, Admin/Giáo viên sẽ phản hồi sớm nhất nhé.
               </p>
+              <a
+                href={ZALO_COMMUNITY_URL}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex items-center justify-center gap-1.5 w-full rounded-xl border border-sky-500/25 bg-sky-500/10 hover:bg-sky-500/15 px-3 py-2 text-[11px] font-bold text-sky-700 dark:text-sky-300 transition-colors"
+              >
+                <Users size={13} />
+                <span>Trao đổi & hỏi bài cùng bạn học trên Nhóm Zalo</span>
+                <ExternalLink size={11} />
+              </a>
             </div>
 
             {/* Render Real-Time Messages */}

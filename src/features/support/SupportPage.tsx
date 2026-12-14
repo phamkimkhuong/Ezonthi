@@ -17,9 +17,17 @@ import {
   Sparkles,
   Phone,
   Mail,
-  MapPin
+  MapPin,
+  MessageCircle,
+  ExternalLink
 } from 'lucide-react';
 import { cn } from '../../utils/cn';
+import {
+  SUPPORT_HOTLINE_DISPLAY,
+  SUPPORT_HOTLINE_TEL,
+  ZALO_COMMUNITY_NAME,
+  ZALO_COMMUNITY_URL
+} from '../../utils/community';
 import { Card, CardHeader, CardTitle, CardDescription, CardContent } from '../../components/ui/card';
 import { Button } from '../../components/ui/button';
 
@@ -231,8 +239,8 @@ export const SupportPage: React.FC = () => {
           </div>
           <div className="space-y-0.5 truncate">
             <span className="text-[10px] font-black text-muted-foreground uppercase tracking-wider block">Hotline & Zalo Hỗ Trợ</span>
-            <a href="tel:09xxxxxxxx" className="text-sm font-black text-foreground hover:text-emerald-600 transition-colors">
-              0329670310
+            <a href={SUPPORT_HOTLINE_TEL} className="text-sm font-black text-foreground hover:text-emerald-600 transition-colors">
+              {SUPPORT_HOTLINE_DISPLAY}
             </a>
           </div>
         </div>
@@ -258,6 +266,32 @@ export const SupportPage: React.FC = () => {
             <span className="text-xs font-black text-foreground">Hồ Chí Minh, Việt Nam</span>
           </div>
         </div>
+      </div>
+
+      {/* Zalo Study Community Callout */}
+      <div className="p-4 sm:p-5 rounded-2xl border border-sky-500/25 bg-gradient-to-r from-sky-500/[0.07] via-card to-indigo-500/[0.05] shadow-xs flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+        <div className="flex items-start sm:items-center gap-3.5 min-w-0">
+          <div className="w-11 h-11 rounded-xl bg-sky-500/15 text-sky-600 dark:text-sky-400 flex items-center justify-center shrink-0 border border-sky-500/25">
+            <MessageCircle size={20} />
+          </div>
+          <div className="space-y-0.5 min-w-0">
+            <h3 className="text-sm font-black text-foreground">
+              Nhóm Zalo Cộng đồng Học tập — {ZALO_COMMUNITY_NAME}
+            </h3>
+            <p className="text-xs text-muted-foreground font-medium">
+              Tham gia nhóm để chụp ảnh bài tập hỏi đáp trực tiếp, trao đổi mẹo giải nhanh và cập nhật đề ôn mới cùng các bạn.
+            </p>
+          </div>
+        </div>
+        <a
+          href={ZALO_COMMUNITY_URL}
+          target="_blank"
+          rel="noopener noreferrer"
+          className="inline-flex items-center justify-center gap-2 rounded-xl bg-sky-600 hover:bg-sky-700 text-white px-5 py-2.5 text-xs font-extrabold shadow-sm transition-all shrink-0 active:scale-95"
+        >
+          <span>Tham gia Nhóm Zalo ngay</span>
+          <ExternalLink size={13} />
+        </a>
       </div>
 
       {/* Main Grid: Form on the Left, History on the Right */}

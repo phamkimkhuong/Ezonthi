@@ -6,8 +6,9 @@ import { Question, QuestionType, Solution, UserAttempt, SubjectCode } from '@/ty
 import { LocalProofImage, revokeLocalProofImages } from '@/utils/proofImages';
 import { cn } from '@/utils/cn';
 import { getSubjectTheme } from '@/utils/theme';
-import { CheckCircle, XCircle, ArrowLeft, ArrowRight, ArrowDown, Languages } from 'lucide-react';
+import { CheckCircle, XCircle, ArrowLeft, ArrowRight, ArrowDown, Languages, MessageCircle, ExternalLink } from 'lucide-react';
 import { logCustomEvent } from '@/services/firebase';
+import { ZALO_COMMUNITY_URL } from '@/utils/community';
 import { QuestionTypeGuidance } from './QuestionTypeGuidance';
 
 interface ResultCardProps {
@@ -618,6 +619,24 @@ export const ResultCard: React.FC<ResultCardProps> = ({
               </div>
             )}
           </div>
+
+          {!isCorrect && (
+            <div className="flex flex-wrap items-center justify-between gap-2.5 rounded-xl border border-sky-500/20 bg-sky-500/[0.06] px-4 py-3 text-xs">
+              <div className="flex items-center gap-2 font-semibold text-foreground min-w-0">
+                <MessageCircle size={15} className="text-sky-600 dark:text-sky-400 shrink-0" />
+                <span>Chưa hiểu bước giải? Chụp câu này hỏi ngay bạn học & thầy cô:</span>
+              </div>
+              <a
+                href={ZALO_COMMUNITY_URL}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex items-center gap-1 font-extrabold text-sky-700 dark:text-sky-300 hover:underline shrink-0"
+              >
+                <span>Vào Nhóm Zalo ezonthi</span>
+                <ExternalLink size={12} />
+              </a>
+            </div>
+          )}
 
           {/* Nút điều hướng phụ cho Mobile khi cuộn xuống hết lời giải */}
           <div className="lg:hidden pt-4 border-t border-border flex gap-2.5 w-full">

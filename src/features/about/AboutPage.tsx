@@ -14,10 +14,16 @@ import {
   Mail,
   MapPin,
   MessageCircle,
-  Clock
+  Clock,
+  ExternalLink
 } from 'lucide-react';
 import { ROUTES } from '../../constants/routes';
 import { cn } from '../../utils/cn';
+import {
+  SUPPORT_HOTLINE_DISPLAY,
+  SUPPORT_HOTLINE_TEL,
+  ZALO_COMMUNITY_URL
+} from '../../utils/community';
 import { SeoHead } from '../../components/common/SeoHead';
 import { createWebPageSchema, createBreadcrumbSchema } from '../../utils/seoSchemas';
 
@@ -536,15 +542,25 @@ export const AboutPage: React.FC = () => {
                 Hotline & Zalo Hỗ Trợ
               </h3>
               <a
-                href="tel:09xxxxxxxx"
+                href={SUPPORT_HOTLINE_TEL}
                 className="text-lg font-black text-foreground hover:text-brand-learning transition-colors block"
               >
-                0329670310
+                {SUPPORT_HOTLINE_DISPLAY}
               </a>
               <p className="text-[11px] text-muted-foreground font-semibold flex items-center gap-1 pt-1">
                 <Clock size={12} className="text-brand-learning" />
                 <span>Hỗ trợ từ 8:00 – 22:00 Hàng ngày</span>
               </p>
+              <a
+                href={ZALO_COMMUNITY_URL}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex items-center gap-1.5 pt-2 text-xs font-extrabold text-sky-600 dark:text-sky-400 hover:underline"
+              >
+                <MessageCircle size={13} />
+                <span>Tham gia Nhóm Zalo Học Tập</span>
+                <ExternalLink size={11} />
+              </a>
             </div>
           </div>
 

@@ -12,7 +12,15 @@ export const ExamEngine: React.FC = () => {
       <ExamIntroView
         subjectLabel={engine.subjectLabel}
         user={engine.user}
+        isPremium={engine.isPremium}
+        selectedGrade={engine.selectedGrade}
         selectedSubject={engine.selectedSubject}
+        subjectTopics={engine.subjectTopics}
+        subjectQuestionTypes={engine.subjectQuestionTypes}
+        allSubjectQuestions={engine.allSubjectQuestions}
+        allPracticeQuestions={engine.allPracticeQuestions}
+        userAttempts={engine.userAttempts}
+        readLessonsSet={engine.readLessonsSet}
         mockExamsList={engine.mockExamsList}
         subjectAssessmentBlueprints={engine.subjectAssessmentBlueprints}
         activeSessions={engine.activeSessions}

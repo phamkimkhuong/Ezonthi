@@ -12,6 +12,7 @@ import { calculateExamAnalysis, calculateTopicAnalysis } from '../../utils/examA
 import { formatAnswerForDisplay } from '@/utils/answerValidator';
 import { formatTime } from '../../utils/examFormatters';
 import { cn } from '@/utils/cn';
+import { ZALO_COMMUNITY_NAME, ZALO_COMMUNITY_URL } from '@/utils/community';
 import { QuickPassageModal, ReadingModalStimulusData } from '../testing/QuickPassageModal';
 import {
   Award,
@@ -32,7 +33,9 @@ import {
   ArrowLeft,
   RotateCcw,
   ShieldCheck,
-  Maximize2
+  Maximize2,
+  MessageCircle,
+  ExternalLink
 } from 'lucide-react';
 
 export interface ExamResultViewProps {
@@ -1005,6 +1008,32 @@ export const ExamResultView: React.FC<ExamResultViewProps> = ({
           </div>
         </div>
       )}
+
+      {/* Cộng đồng trao đổi sau thi thử */}
+      <div className="rounded-2xl border border-sky-500/20 bg-sky-500/[0.05] px-4 py-3.5 sm:px-5 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+        <div className="flex items-center gap-3 min-w-0">
+          <div className="w-9 h-9 rounded-xl bg-sky-500/15 text-sky-600 dark:text-sky-400 flex items-center justify-center shrink-0">
+            <MessageCircle size={18} />
+          </div>
+          <div className="min-w-0">
+            <p className="text-xs font-extrabold text-foreground">
+              Cần hỏi đáp câu khó trong đề hoặc trao đổi cách làm nhanh?
+            </p>
+            <p className="text-[11px] text-muted-foreground font-medium truncate">
+              Nhóm cộng đồng {ZALO_COMMUNITY_NAME}
+            </p>
+          </div>
+        </div>
+        <a
+          href={ZALO_COMMUNITY_URL}
+          target="_blank"
+          rel="noopener noreferrer"
+          className="inline-flex items-center justify-center gap-1.5 rounded-xl bg-sky-600 hover:bg-sky-700 text-white px-4 py-2 text-xs font-extrabold transition-all shrink-0 shadow-xs active:scale-95"
+        >
+          <span>Tham gia Nhóm Zalo</span>
+          <ExternalLink size={12} />
+        </a>
+      </div>
 
       {/* Bottom Action Bar */}
       <div className="pt-6 border-t border-border/60 flex flex-col sm:flex-row items-center justify-between gap-4">

@@ -5,20 +5,38 @@ import { useAppStore } from '@/services/store';
 import { storageService } from '@/services/storage';
 import { progressService } from '@/services/progressService';
 import { logCustomEvent } from '@/services/firebase';
-import { getQuestionTypes, getMockExams, getAssessmentBlueprints, getTopics, getQuestions } from '@/data';
+import { getQuestionTypes, getMockExams, getAssessmentBlueprints, getTopics, getQuestions, getPracticeQuestions, isSubjectDataLoaded } from '@/data';
 import { Question, ExamResult, StructuredAnswer, UserAttempt, ActiveExamSession, ExamSummaryMap } from '@/types';
 import { formatAnswerForDisplay, scoreAnswer } from '@/utils/answerValidator';
 import { buildExamSections, buildQuestionPointMap } from '../utils/examMatrix';
 import { useExamTimer } from './useExamTimer';
 
 export const useExamEngine = () => {
-  const { selectedSubject, selectedGrade, user } = useAppStore();
+  const { selectedSubject, selectedGrade, user, isPremium, progressVersion, isLoadingData } = useAppStore();
   const [searchParams] = useSearchParams();
+  void isLoadingData;
 
+  const isCourseLoaded = isSubjectDataLoaded(selectedGrade, selectedSubject);
   const subjectQuestionTypes = getQuestionTypes(selectedGrade, selectedSubject);
   const subjectTopics = getTopics(selectedGrade, selectedSubject);
   const mockExamsList = getMockExams(selectedGrade, selectedSubject);
   const subjectAssessmentBlueprints = getAssessmentBlueprints(selectedGrade, selectedSubject);
+  const allSubjectQuestions = useMemo(
+    () => (isCourseLoaded ? getQuestions(selectedGrade, selectedSubject) : []),
+    [selectedGrade, selectedSubject, isCourseLoaded]
+  );
+  const allPracticeQuestions = useMemo(
+    () => (isCourseLoaded ? getPracticeQuestions(selectedGrade, selectedSubject) : []),
+    [selectedGrade, selectedSubject, isCourseLoaded]
+  );
+  const userAttempts = useMemo(() => {
+    void progressVersion;
+    return storageService.getAttempts(user?.uid || 'guest');
+  }, [user?.uid, progressVersion]);
+  const readLessonsSet = useMemo(() => {
+    void progressVersion;
+    return new Set(storageService.getReadLessons(user?.uid || 'guest'));
+  }, [user?.uid, progressVersion]);
 
   const subjectLabels: Record<string, string> = {
     math: 'Toán học',
@@ -491,9 +509,14 @@ export const useExamEngine = () => {
     selectedSubject,
     selectedGrade,
     user,
+    isPremium,
     subjectLabel,
     subjectQuestionTypes,
     subjectTopics,
+    allSubjectQuestions,
+    allPracticeQuestions,
+    userAttempts,
+    readLessonsSet,
     mockExamsList,
     subjectAssessmentBlueprints,
     examState,

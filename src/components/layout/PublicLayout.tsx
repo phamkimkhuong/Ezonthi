@@ -1,6 +1,7 @@
 import React, { Suspense, useEffect, useState } from 'react';
-import { ArrowRight, Moon, Sun, Menu, X, Sparkles, ShieldCheck, BookOpen, Compass } from 'lucide-react';
+import { ArrowRight, Moon, Sun, Menu, X, Sparkles, ShieldCheck, BookOpen, Compass, MessageCircle, ExternalLink } from 'lucide-react';
 import { Link, Outlet, useLocation } from 'react-router-dom';
+import { ZALO_COMMUNITY_URL } from '@/utils/community';
 import { useSpotlightCards } from '@/hooks/useSpotlightCards';
 import { useScrollReveal } from '@/hooks/useScrollReveal';
 
@@ -170,9 +171,21 @@ const PublicLayout: React.FC = () => {
                 ezonthi là nền tảng học tập và luyện thi thông minh theo từng dạng bài, 
                 tích hợp sổ tay lỗi sai và gia sư AI giúp học sinh tối ưu điểm số nhanh nhất.
               </p>
-              <div className="inline-flex items-center gap-2 px-3 py-1.5 rounded-lg bg-secondary border border-border text-xs font-bold text-muted-foreground">
-                <ShieldCheck size={15} className="text-emerald-500" />
-                <span>Bám sát ma trận thi & chương trình GDPT 2018</span>
+              <div className="flex flex-wrap items-center gap-2.5">
+                <div className="inline-flex items-center gap-2 px-3 py-1.5 rounded-lg bg-secondary border border-border text-xs font-bold text-muted-foreground">
+                  <ShieldCheck size={15} className="text-emerald-500" />
+                  <span>Bám sát ma trận thi & chương trình GDPT 2018</span>
+                </div>
+                <a
+                  href={ZALO_COMMUNITY_URL}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-sky-500/10 hover:bg-sky-500/15 border border-sky-500/25 text-xs font-extrabold text-sky-700 dark:text-sky-300 transition-colors"
+                >
+                  <MessageCircle size={14} />
+                  <span>Nhóm Zalo Học Tập</span>
+                  <ExternalLink size={11} />
+                </a>
               </div>
             </div>
 
@@ -233,6 +246,17 @@ const PublicLayout: React.FC = () => {
                 </li>
                 <li>
                   <Link to="/roadmap/" className="hover:text-primary transition-colors">Cây tri thức</Link>
+                </li>
+                <li>
+                  <a
+                    href={ZALO_COMMUNITY_URL}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="inline-flex items-center gap-1 text-sky-700 dark:text-sky-300 hover:underline transition-colors"
+                  >
+                    <span>Nhóm Zalo Cộng đồng</span>
+                    <ExternalLink size={12} />
+                  </a>
                 </li>
                 <li>
                   <span className="text-xs text-muted-foreground/70">Học đúng trọng tâm, luyện đúng dạng</span>

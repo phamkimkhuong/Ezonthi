@@ -26,7 +26,9 @@ import {
   Moon,
   MessageSquareHeart,
   Bell,
-  Target
+  Target,
+  MessageCircle,
+  ExternalLink
 } from 'lucide-react';
 import { notificationService } from '../../services/notificationService';
 import { SurveyModal } from '../../features/survey/SurveyModal';
@@ -48,6 +50,7 @@ import { cn } from '../../utils/cn';
 import { MONETIZATION_ENABLED } from '../../utils/premium';
 import { getQuestionTypes, loadSubjectData, isSubjectDataLoaded } from '../../data';
 import { getSubjectName, getSubjectIcon, getSubjectFromQuestionTypeId } from '../../utils/subject';
+import { ZALO_COMMUNITY_NAME, ZALO_COMMUNITY_URL } from '../../utils/community';
 import { ROUTES } from '../../constants/routes';
 import { changeCourseContext, COURSE_ROUTES, parseCoursePath } from '../../utils/courseRoutes';
 import type { GradeCode, SubjectCode } from '../../types';
@@ -672,8 +675,32 @@ export const AppLayout: React.FC = () => {
             </div>
           )}
 
+          {/* Cộng đồng học tập Zalo (luôn hiển thị cho cả khách & học sinh đăng nhập) */}
+          <div className={cn("pt-3 mt-3 border-t border-border/20", effectiveCollapsed && "pt-2 mt-2")}>
+            <a
+              href={ZALO_COMMUNITY_URL}
+              target="_blank"
+              rel="noopener noreferrer"
+              onClick={() => setIsSidebarOpen(false)}
+              aria-label={`Tham gia Nhóm Zalo ${ZALO_COMMUNITY_NAME}`}
+              title={effectiveCollapsed ? `Nhóm Zalo Học Tập (${ZALO_COMMUNITY_NAME})` : 'Vào nhóm Zalo trao đổi, hỏi bài & nhận tài liệu'}
+              className={cn(
+                "w-full flex items-center gap-3.5 px-4.5 py-2.5 rounded-xl text-xs font-bold transition-all duration-200 cursor-pointer border active:scale-98 text-sky-700 dark:text-sky-300 bg-sky-500/[0.06] hover:bg-sky-500/12 border-sky-500/20",
+                effectiveCollapsed && "justify-center px-2 py-3 gap-0"
+              )}
+            >
+              <MessageCircle size={18} className="text-sky-600 dark:text-sky-400 shrink-0" />
+              {!effectiveCollapsed && (
+                <div className="flex items-center justify-between flex-1 min-w-0 gap-1.5">
+                  <span className="truncate">Nhóm Zalo Học Tập</span>
+                  <ExternalLink size={12} className="shrink-0 opacity-75" />
+                </div>
+              )}
+            </a>
+          </div>
+
           {user && (
-            <div className={cn("pt-3 mt-3 border-t border-border/20", effectiveCollapsed && "pt-2 mt-2")}>
+            <div className={cn("pt-2.5 mt-2.5", effectiveCollapsed && "pt-2 mt-2")}>
               {(() => {
                 const isSurveyCompleted = surveyService.getSurveyState().completed;
                 return (

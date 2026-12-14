@@ -1,10 +1,25 @@
 import React, { useState, useMemo, useEffect } from 'react';
-import { ActiveExamSession, AssessmentBlueprint, ExamSummaryMap, MockExam } from '@/types';
+import { useNavigate } from 'react-router-dom';
+import {
+  ActiveExamSession,
+  AssessmentBlueprint,
+  ExamSummaryMap,
+  GradeCode,
+  MockExam,
+  Question,
+  QuestionType,
+  SubjectCode,
+  Topic,
+  UserAttempt,
+} from '@/types';
 import type { User } from 'firebase/auth';
 import { Button } from '@/components/ui/button';
 import { Card, CardHeader, CardTitle, CardContent } from '@/components/ui/card';
 import { cn } from '@/utils/cn';
+import { buildCoursePath } from '@/utils/courseRoutes';
 import { formatTime, formatCompletedDate } from '../../utils/examFormatters';
+import { buildExamPreviewSummary } from '../../utils/examPreviewModel';
+import { ExamBlueprintPreviewModal } from './ExamBlueprintPreviewModal';
 import { authService } from '@/services/authService';
 import {
   Award,
@@ -21,7 +36,8 @@ import {
   Clock,
   ArrowRight,
   Zap,
-  X
+  X,
+  Search
 } from 'lucide-react';
 
 export type ExamTab = 'all' | 'diagnostic' | 'theory' | 'checkpoint' | 'midterm' | 'final';
@@ -29,7 +45,15 @@ export type ExamTab = 'all' | 'diagnostic' | 'theory' | 'checkpoint' | 'midterm'
 export interface ExamIntroViewProps {
   subjectLabel: string;
   user: User | null;
-  selectedSubject: string;
+  isPremium: boolean;
+  selectedGrade: GradeCode;
+  selectedSubject: SubjectCode;
+  subjectTopics: Topic[];
+  subjectQuestionTypes: QuestionType[];
+  allSubjectQuestions: Question[];
+  allPracticeQuestions: Question[];
+  userAttempts: UserAttempt[];
+  readLessonsSet: ReadonlySet<string>;
   mockExamsList: MockExam[];
   subjectAssessmentBlueprints: AssessmentBlueprint[];
   activeSessions: ActiveExamSession[];
@@ -54,7 +78,15 @@ const assessmentKindLabels: Record<string, string> = {
 export const ExamIntroView: React.FC<ExamIntroViewProps> = ({
   subjectLabel,
   user,
+  isPremium,
+  selectedGrade,
   selectedSubject,
+  subjectTopics,
+  subjectQuestionTypes,
+  allSubjectQuestions,
+  allPracticeQuestions,
+  userAttempts,
+  readLessonsSet,
   mockExamsList,
   subjectAssessmentBlueprints,
   activeSessions,
@@ -67,7 +99,13 @@ export const ExamIntroView: React.FC<ExamIntroViewProps> = ({
   onDiscardActiveSession,
   onReviewPastResult
 }) => {
+  const navigate = useNavigate();
   const [activeTab, setActiveTab] = useState<ExamTab>('all');
+  const [isPreviewModalOpen, setIsPreviewModalOpen] = useState(false);
+
+  useEffect(() => {
+    setIsPreviewModalOpen(false);
+  }, [selectedGrade, selectedSubject]);
 
   const subjectExams = useMemo(() => {
     return mockExamsList.filter(exam => exam.subjectId === selectedSubject);
@@ -137,6 +175,39 @@ export const ExamIntroView: React.FC<ExamIntroViewProps> = ({
     ? subjectAssessmentBlueprints.find(blueprint => blueprint.id === currentExam.blueprintId)
     : undefined;
   const activeSessionForSelectedExam = selectedExamId ? activeSessionsByExamId.get(selectedExamId) : null;
+
+  const currentExamPreview = useMemo(() => {
+    if (!currentExam) return null;
+    return buildExamPreviewSummary({
+      exam: currentExam,
+      blueprint: currentBlueprint,
+      allSubjectQuestions,
+      allPracticeQuestions,
+      topics: subjectTopics,
+      questionTypes: subjectQuestionTypes,
+      blueprints: subjectAssessmentBlueprints,
+      mockExams: subjectExams,
+      attempts: userAttempts,
+      readLessonsSet,
+      grade: selectedGrade,
+      subject: selectedSubject,
+      isPremium,
+    });
+  }, [
+    currentExam,
+    currentBlueprint,
+    allSubjectQuestions,
+    allPracticeQuestions,
+    subjectTopics,
+    subjectQuestionTypes,
+    subjectAssessmentBlueprints,
+    subjectExams,
+    userAttempts,
+    readLessonsSet,
+    selectedGrade,
+    selectedSubject,
+    isPremium,
+  ]);
 
   const getExamCategoryLabel = (exam: MockExam) => {
     if (exam.focus === 'theory') {
@@ -655,6 +726,42 @@ export const ExamIntroView: React.FC<ExamIntroViewProps> = ({
                         );
                       })}
                     </div>
+
+                    {currentExamPreview && (
+                      <Button
+                        type="button"
+                        variant="outline"
+                        size="sm"
+                        onClick={() => setIsPreviewModalOpen(true)}
+                        className="mt-1 w-full h-9 rounded-xl border-primary/35 bg-primary/5 hover:bg-primary/10 text-primary text-xs font-bold cursor-pointer gap-1.5"
+                      >
+                        <Search size={13} />
+                        <span>Xem các dạng bài & phân cấp độ khó</span>
+                      </Button>
+                    )}
+                  </div>
+                )}
+
+                {!currentBlueprint && currentExamPreview && (
+                  <div className="rounded-xl border border-border/70 bg-secondary/20 p-3.5 space-y-2.5">
+                    <div className="flex items-center justify-between">
+                      <div className="flex items-center gap-1.5">
+                        <Layers size={14} className="text-muted-foreground" />
+                        <h4 className="text-[10px] font-bold uppercase tracking-wider text-foreground">
+                          Phạm vi kiến thức ({currentExamPreview.topicCount} chương · {currentExamPreview.questionTypeCount} dạng)
+                        </h4>
+                      </div>
+                    </div>
+                    <Button
+                      type="button"
+                      variant="outline"
+                      size="sm"
+                      onClick={() => setIsPreviewModalOpen(true)}
+                      className="w-full h-9 rounded-xl border-primary/35 bg-primary/5 hover:bg-primary/10 text-primary text-xs font-bold cursor-pointer gap-1.5"
+                    >
+                      <Search size={13} />
+                      <span>Xem các dạng bài & phân cấp độ khó</span>
+                    </Button>
                   </div>
                 )}
 
@@ -747,6 +854,32 @@ export const ExamIntroView: React.FC<ExamIntroViewProps> = ({
           )}
         </div>
       </div>
+      <ExamBlueprintPreviewModal
+        isOpen={isPreviewModalOpen}
+        preview={currentExamPreview}
+        hasActiveSession={Boolean(activeSessionForSelectedExam)}
+        onClose={() => setIsPreviewModalOpen(false)}
+        onNavigateTheory={(typeId, locked) => {
+          setIsPreviewModalOpen(false);
+          navigate(locked ? '/premium' : buildCoursePath(selectedGrade, selectedSubject, 'question-types', typeId));
+        }}
+        onNavigatePractice={(typeId, locked) => {
+          setIsPreviewModalOpen(false);
+          navigate(locked ? '/premium' : buildCoursePath(selectedGrade, selectedSubject, 'practice', typeId));
+        }}
+        onStartQuickScan={(scopeKey) => {
+          setIsPreviewModalOpen(false);
+          navigate(`${buildCoursePath(selectedGrade, selectedSubject, 'practice')}?scope=${encodeURIComponent(scopeKey)}`);
+        }}
+        onStartOrResumeExam={() => {
+          setIsPreviewModalOpen(false);
+          if (activeSessionForSelectedExam) {
+            onResumeExam(activeSessionForSelectedExam);
+          } else {
+            onStartExam();
+          }
+        }}
+      />
     </div>
   );
 };
