@@ -47,12 +47,15 @@ export const ExamEngine: React.FC = () => {
         examSections={engine.examSections}
         answers={engine.answers}
         finalAnswers={engine.finalAnswers}
+        proofImagesByQuestion={engine.proofImagesByQuestion}
         timeLeft={engine.timeLeft}
         isSubmittingExam={engine.isSubmittingExam}
         examSubmitError={engine.examSubmitError}
         onOptionSelect={engine.handleOptionSelect}
         onInputChange={engine.handleInputChange}
         onFinalAnswerChange={engine.handleFinalAnswerChange}
+        onAddProofImages={engine.handleAddProofImages}
+        onRemoveProofImage={engine.handleRemoveProofImage}
         onPauseAndSave={engine.handlePauseAndSave}
         onSubmitExam={engine.handleSubmitExam}
         onDiscardAndExit={engine.handleDiscardAndExit}
@@ -73,6 +76,10 @@ export const ExamEngine: React.FC = () => {
         subjectTopics={engine.subjectTopics}
         user={engine.user}
         durationMinutes={engine.durationMinutes}
+        localProofImagesByQuestion={engine.proofImagesByQuestion}
+        onAddProofImages={engine.handleAddProofImages}
+        onRemoveProofImage={engine.handleRemoveProofImage}
+        onUpdateEssayGrading={engine.handleUpdateEssayGrading}
         onStartExam={engine.handleStartExam}
         onBackToIntro={engine.handleBackToIntro}
       />

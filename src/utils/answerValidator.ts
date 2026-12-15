@@ -236,10 +236,25 @@ export const formatAnswerForDisplay = (question: Question, answer: AnswerInput):
     .join(', ');
 };
 
+const SUPERSCRIPT_SUBSCRIPT_MAP: Record<string, string> = {
+  '⁰': '0', '¹': '1', '²': '2', '³': '3', '⁴': '4',
+  '⁵': '5', '⁶': '6', '⁷': '7', '⁸': '8', '⁹': '9',
+  '⁺': '+', '⁻': '-',
+  '₀': '0', '₁': '1', '₂': '2', '₃': '3', '₄': '4',
+  '₅': '5', '₆': '6', '₇': '7', '₈': '8', '₉': '9',
+};
+
+const normalizeTextFormulaValue = (value: string): string => {
+  const replaced = value.replace(/[⁰¹²³⁴⁵⁶⁷⁸⁹⁺⁻₀₁₂₃₄₅₆₇₈₉]/g, ch => SUPERSCRIPT_SUBSCRIPT_MAP[ch] ?? ch);
+  return normalizeAnswerText(replaced)
+    .replace(/[\^_]/g, '')
+    .replace(/\\rightarrow|\\to|→|⟶/g, '->');
+};
+
 const normalizeStructuredFieldText = (field: AnswerField, value: string): string => {
-  const normalized = normalizeAnswerText(value);
+  const normalized = field.valueType === 'text' ? normalizeTextFormulaValue(value) : normalizeAnswerText(value);
   const aliases = [field.key, field.label.replace(/[=:]/g, '')]
-    .map(alias => normalizeAnswerText(alias))
+    .map(alias => field.valueType === 'text' ? normalizeTextFormulaValue(alias) : normalizeAnswerText(alias))
     .filter(Boolean);
 
   for (const alias of aliases) {
@@ -255,6 +270,16 @@ const compareTextValue = (field: AnswerField, userValue: string, candidateValue:
   const normalizedUser = normalizeStructuredFieldText(field, userValue);
   const normalizedCandidate = normalizeStructuredFieldText(field, candidateValue);
   return normalizedUser.length > 0 && normalizedCandidate.length > 0 && normalizedUser === normalizedCandidate;
+};
+
+const compareFieldWithAliases = (
+  field: AnswerField,
+  userValue: string,
+  candidateValue: string,
+  mode: AnswerSchema['autoCheckMode']
+): boolean => {
+  const candidatePool = [candidateValue, ...(field.acceptedValues ?? [])].filter(Boolean);
+  return candidatePool.some(candidate => compareFieldValue(field, userValue, candidate, mode));
 };
 
 const compareChoiceValue = (userValue: string, candidateValue: string): boolean => {
@@ -303,7 +328,7 @@ const compareStructuredByField = (
         return false;
       }
 
-      return compareFieldValue(field, userValue, candidateValue, schema.autoCheckMode);
+      return compareFieldWithAliases(field, userValue, candidateValue, schema.autoCheckMode);
     });
 };
 
@@ -437,10 +462,15 @@ export function validateAnswer(question: Question, userAnswer: AnswerInput): boo
 
 const roundPoints = (value: number): number => Math.round(value * 10000) / 10000;
 
+export const isOpenEndedConstructedQuestion = (question: Question): boolean => {
+  return question.responseType === 'constructed_response'
+    && (!question.answerSchema || question.answerSchema.autoCheckMode === 'manual');
+};
+
 /**
  * Chấm điểm một câu hỏi theo số điểm thực tế của câu.
- * Cụm Đúng/Sai mặc định được chấm từng ý; có thể ép về toàn-câu bằng
- * `answerSchema.scoringMode = 'all_or_nothing'`.
+ * Hỗ trợ chấm từng ý cho cụm Đúng/Sai và câu tự luận chia ô (`per_field`),
+ * có thể ép về toàn-câu bằng `answerSchema.scoringMode = 'all_or_nothing'`.
  */
 export function scoreAnswer(
   question: Question,
@@ -448,11 +478,14 @@ export function scoreAnswer(
   maxPoints: number = question.points ?? 1
 ): AnswerScore {
   const schema = question.answerSchema;
-  const shouldScoreByField = schema?.type === 'true-false-cluster'
+  const supportsPerFieldScoring = Boolean(
+    schema
+    && schema.autoCheckMode !== 'manual'
     && schema.scoringMode !== 'all_or_nothing'
-    && isStructuredAnswer(userAnswer);
+    && (schema.type === 'true-false-cluster' || schema.scoringMode === 'per_field')
+  );
 
-  if (!schema || !shouldScoreByField) {
+  if (!schema || !supportsPerFieldScoring || !isStructuredAnswer(userAnswer)) {
     const isCorrect = validateAnswer(question, userAnswer);
     return {
       isCorrect,
@@ -493,7 +526,7 @@ export function scoreAnswer(
       const candidateValue = candidate[field.key] ?? '';
       const isCorrect = fieldHasValue(userValue)
         && fieldHasValue(candidateValue)
-        && compareFieldValue(field, userValue, candidateValue, schema.autoCheckMode);
+        && compareFieldWithAliases(field, userValue, candidateValue, schema.autoCheckMode);
       const partMaxPoints = roundPoints((maxPoints * fieldWeights[index]) / totalWeight);
       const partEarnedPoints = isCorrect ? partMaxPoints : 0;
 

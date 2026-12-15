@@ -5,11 +5,13 @@ import { LatexRenderer } from '@/components/common/LatexRenderer';
 import { ConfirmationModal } from '@/components/common/ConfirmationModal';
 import { AnswerFormRenderer } from '@/components/common/AnswerFormRenderer';
 import { QuestionStimulusRenderer } from '@/components/common/QuestionStimulusRenderer';
+import { EssayProofImageDropzone } from '../common/EssayProofImageDropzone';
 import { MockExam, Question, StructuredAnswer } from '@/types';
 import type { User } from 'firebase/auth';
 import { formatTime } from '../../utils/examFormatters';
 import { ExamSectionView } from '../../utils/examMatrix';
-import { isAnswerComplete } from '@/utils/answerValidator';
+import { isAnswerComplete, isOpenEndedConstructedQuestion } from '@/utils/answerValidator';
+import { LocalProofImage } from '@/utils/proofImages';
 import { cn } from '@/utils/cn';
 import { authService } from '@/services/authService';
 import { QuickPassageModal, ReadingModalStimulusData } from './QuickPassageModal';
@@ -33,12 +35,15 @@ export interface ExamTakingViewProps {
   examSections: ExamSectionView[];
   answers: Record<string, string>;
   finalAnswers: Record<string, StructuredAnswer>;
+  proofImagesByQuestion?: Record<string, LocalProofImage[]>;
   timeLeft: number;
   isSubmittingExam: boolean;
   examSubmitError: string | null;
   onOptionSelect: (questionId: string, optLetter: string) => void;
   onInputChange: (questionId: string, val: string) => void;
   onFinalAnswerChange: (questionId: string, value: StructuredAnswer) => void;
+  onAddProofImages?: (questionId: string, files: FileList | File[]) => void;
+  onRemoveProofImage?: (questionId: string, imageId: string) => void;
   onPauseAndSave: () => void;
   onSubmitExam: () => Promise<void>;
   onDiscardAndExit: () => void;
@@ -53,12 +58,15 @@ export const ExamTakingView: React.FC<ExamTakingViewProps> = ({
   examSections,
   answers,
   finalAnswers,
+  proofImagesByQuestion = {},
   timeLeft,
   isSubmittingExam,
   examSubmitError,
   onOptionSelect,
   onInputChange,
   onFinalAnswerChange,
+  onAddProofImages,
+  onRemoveProofImage,
   onPauseAndSave,
   onSubmitExam,
   onDiscardAndExit
@@ -71,6 +79,7 @@ export const ExamTakingView: React.FC<ExamTakingViewProps> = ({
   const answeredQuestionIds = new Set(
     examQuestions
       .filter(question => {
+        if ((proofImagesByQuestion[question.id]?.length ?? 0) > 0) return true;
         if (question.answerSchema) {
           return isAnswerComplete(question, finalAnswers[question.id] ?? {});
         }
@@ -79,6 +88,10 @@ export const ExamTakingView: React.FC<ExamTakingViewProps> = ({
       .map(question => question.id)
   );
   const unansweredCount = examQuestions.length - answeredQuestionIds.size;
+  const pendingOpenEndedCount = examQuestions.filter(
+    question => !answeredQuestionIds.has(question.id) && isOpenEndedConstructedQuestion(question)
+  ).length;
+  const unansweredAutoCount = Math.max(0, unansweredCount - pendingOpenEndedCount);
   const completionPercent = examQuestions.length > 0
     ? Math.round((answeredQuestionIds.size / examQuestions.length) * 100)
     : 0;
@@ -99,7 +112,7 @@ export const ExamTakingView: React.FC<ExamTakingViewProps> = ({
                 </span>
                 <span className="text-xs text-muted-foreground hidden sm:inline">•</span>
                 <span className="text-xs font-bold text-muted-foreground hidden sm:inline">
-                  Mã {currentExam?.formCode || 'A'}
+                  {currentExam?.formCode ? `Mã ${currentExam.formCode}` : currentExam?.sourceOrganization || 'Đề gốc'}
                 </span>
               </div>
               <h3 className="truncate text-sm sm:text-base font-black text-foreground mt-0.5">
@@ -431,11 +444,50 @@ export const ExamTakingView: React.FC<ExamTakingViewProps> = ({
                                 })}
                               </div>
                             ) : q.answerSchema ? (
-                              <AnswerFormRenderer
-                                question={q}
-                                value={finalAnswers[q.id] ?? {}}
-                                onChange={(value) => onFinalAnswerChange(q.id, value)}
-                              />
+                              <div className="space-y-4">
+                                <AnswerFormRenderer
+                                  question={q}
+                                  value={finalAnswers[q.id] ?? {}}
+                                  onChange={(value) => onFinalAnswerChange(q.id, value)}
+                                />
+                                {isOpenEndedConstructedQuestion(q) && (
+                                  <EssayProofImageDropzone
+                                    images={proofImagesByQuestion[q.id] ?? []}
+                                    onAddImages={onAddProofImages ? (files) => onAddProofImages(q.id, files) : undefined}
+                                    onRemoveImage={onRemoveProofImage ? (imageId) => onRemoveProofImage(q.id, imageId) : undefined}
+                                    title="Làm ra giấy nháp hoặc chụp/dán ảnh bài làm (tùy chọn)"
+                                    subtitle="Nếu làm ra giấy ngoài, em có thể nộp luôn rồi đối chiếu Barem hoặc chụp ảnh nhờ AI chấm sau khi nộp."
+                                  />
+                                )}
+                              </div>
+                            ) : isOpenEndedConstructedQuestion(q) ? (
+                              <div
+                                onPaste={(e) => {
+                                  const files = e.clipboardData?.files;
+                                  if (files && files.length > 0 && onAddProofImages) {
+                                    onAddProofImages(q.id, files);
+                                  }
+                                }}
+                                className="space-y-3 pt-1"
+                              >
+                                <label htmlFor={`exam-answer-${q.id}`} className="text-xs font-bold text-muted-foreground block">
+                                  Bài làm tự luận (không bắt buộc gõ nếu làm ra giấy):
+                                </label>
+                                <textarea
+                                  id={`exam-answer-${q.id}`}
+                                  rows={5}
+                                  value={answers[q.id] || ''}
+                                  onChange={(e) => onInputChange(q.id, e.target.value)}
+                                  placeholder="Gõ tóm tắt lập luận, hoặc làm ra giấy rồi chụp/dán (Ctrl+V) ảnh bài làm để đối chiếu Barem / AI chấm..."
+                                  className="w-full resize-y bg-secondary/30 border border-border rounded-xl px-4 py-3 text-sm leading-relaxed focus:outline-none focus:ring-2 focus:ring-primary/50 text-foreground font-semibold"
+                                />
+                                <EssayProofImageDropzone
+                                  images={proofImagesByQuestion[q.id] ?? []}
+                                  onAddImages={onAddProofImages ? (files) => onAddProofImages(q.id, files) : undefined}
+                                  onRemoveImage={onRemoveProofImage ? (imageId) => onRemoveProofImage(q.id, imageId) : undefined}
+                                  buttonLabel="Chọn ảnh"
+                                />
+                              </div>
                             ) : (
                               <div className="space-y-2 pt-1">
                                 <label htmlFor={`exam-answer-${q.id}`} className="text-xs font-bold text-muted-foreground block">
@@ -625,10 +677,12 @@ export const ExamTakingView: React.FC<ExamTakingViewProps> = ({
       <ConfirmationModal
         isOpen={showSubmitConfirm}
         title="Xác nhận nộp bài"
-        description={unansweredCount > 0
-          ? `Bạn còn ${unansweredCount} câu chưa trả lời. Các câu này sẽ được tính là sai nếu bạn nộp bài ngay.`
-          : 'Bạn đã trả lời tất cả câu hỏi. Hãy xác nhận để nộp bài và xem kết quả.'}
-        confirmLabel={unansweredCount > 0 ? 'Vẫn nộp bài' : 'Nộp bài'}
+        description={unansweredAutoCount > 0
+          ? `Bạn còn ${unansweredAutoCount} câu chấm tự động chưa trả lời${pendingOpenEndedCount > 0 ? ` và ${pendingOpenEndedCount} câu tự luận mở (sẽ đối chiếu Barem/AI sau khi nộp)` : ''}. Các câu chưa điền ở phần chấm tự động sẽ tính 0 điểm.`
+          : pendingOpenEndedCount > 0
+            ? `Bạn đã hoàn thành toàn bộ phần chấm tự động. Phần tự luận mở sẽ hiển thị Barem chuẩn (và tùy chọn nhờ AI chấm) ngay sau khi nộp bài.`
+            : 'Bạn đã trả lời tất cả câu hỏi. Hãy xác nhận để nộp bài và xem kết quả.'}
+        confirmLabel={unansweredAutoCount > 0 ? 'Vẫn nộp bài' : 'Nộp bài'}
         cancelLabel="Kiểm tra lại"
         onConfirm={() => {
           setShowSubmitConfirm(false);

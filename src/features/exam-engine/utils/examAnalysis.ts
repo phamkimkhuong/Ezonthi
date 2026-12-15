@@ -105,3 +105,53 @@ export const calculateTopicAnalysis = (
     }))
     .sort((a, b) => a.orderIndex - b.orderIndex);
 };
+
+const roundExamPoints = (value: number): number => Math.round(value * 1000) / 1000;
+
+/**
+ * Tổng hợp lại tổng điểm, phần đã chấm, phần chờ Barem và điểm hệ 10 từ attempts của bài thi.
+ */
+export const recalculateExamResultTotals = (result: ExamResult): ExamResult => {
+  const entries = Object.values(result.attempts || {});
+  let earnedPoints = 0;
+  let maxPoints = 0;
+  let gradedMaxPoints = 0;
+  let pendingPoints = 0;
+  let gradedCount = 0;
+  let correctCount = 0;
+
+  for (const attempt of entries) {
+    const itemMax = attempt.maxPoints ?? 1;
+    maxPoints += itemMax;
+    if (attempt.gradingStatus === 'pending') {
+      pendingPoints += itemMax;
+      continue;
+    }
+    gradedCount += 1;
+    gradedMaxPoints += itemMax;
+    earnedPoints += attempt.earnedPoints ?? 0;
+    if (attempt.isCorrect) {
+      correctCount += 1;
+    }
+  }
+
+  const finalMax = result.maxPoints ?? roundExamPoints(maxPoints);
+  const roundedEarned = roundExamPoints(earnedPoints);
+  const roundedGradedMax = roundExamPoints(gradedMaxPoints);
+  const roundedPending = roundExamPoints(pendingPoints);
+  const score = finalMax > 0
+    ? Math.round((roundedEarned / finalMax) * 10 * 10) / 10
+    : 0;
+
+  return {
+    ...result,
+    score,
+    earnedPoints: roundedEarned,
+    maxPoints: finalMax,
+    gradedMaxPoints: roundedGradedMax,
+    pendingPoints: roundedPending,
+    gradedCount,
+    correctCount,
+    totalCount: entries.length || result.totalCount
+  };
+};

@@ -4,10 +4,13 @@ import confetti from 'canvas-confetti';
 import { useAppStore } from '@/services/store';
 import { storageService } from '@/services/storage';
 import { progressService } from '@/services/progressService';
+import { proofImageService } from '@/services/proofImageService';
 import { logCustomEvent } from '@/services/firebase';
 import { getQuestionTypes, getMockExams, getAssessmentBlueprints, getTopics, getQuestions, getPracticeQuestions, isSubjectDataLoaded } from '@/data';
-import { Question, ExamResult, StructuredAnswer, UserAttempt, ActiveExamSession, ExamSummaryMap } from '@/types';
-import { formatAnswerForDisplay, scoreAnswer } from '@/utils/answerValidator';
+import { AiEvaluation, Question, ExamResult, ProofImage, StructuredAnswer, UserAttempt, ActiveExamSession, ExamSummaryMap } from '@/types';
+import { formatAnswerForDisplay, isOpenEndedConstructedQuestion, scoreAnswer } from '@/utils/answerValidator';
+import { LocalProofImage, revokeLocalProofImages } from '@/utils/proofImages';
+import { recalculateExamResultTotals } from '../utils/examAnalysis';
 import { buildExamSections, buildQuestionPointMap } from '../utils/examMatrix';
 import { useExamTimer } from './useExamTimer';
 
@@ -69,11 +72,66 @@ export const useExamEngine = () => {
   const [examQuestions, setExamQuestions] = useState<Question[]>([]);
   const [answers, setAnswers] = useState<Record<string, string>>({});
   const [finalAnswers, setFinalAnswers] = useState<Record<string, StructuredAnswer>>({});
+  const [proofImagesByQuestion, setProofImagesByQuestion] = useState<Record<string, LocalProofImage[]>>({});
+  const proofImagesByQuestionRef = useRef<Record<string, LocalProofImage[]>>({});
+  useEffect(() => {
+    proofImagesByQuestionRef.current = proofImagesByQuestion;
+  }, [proofImagesByQuestion]);
+  useEffect(() => {
+    return () => {
+      Object.values(proofImagesByQuestionRef.current).forEach(imgs => revokeLocalProofImages(imgs));
+    };
+  }, []);
+
+  const clearAllProofImages = useCallback(() => {
+    setProofImagesByQuestion(prev => {
+      Object.values(prev).forEach(imgs => revokeLocalProofImages(imgs));
+      return {};
+    });
+  }, []);
+
+  const handleAddProofImages = useCallback((questionId: string, files: FileList | File[]) => {
+    const fileArray = Array.from(files).filter(f => f.type.startsWith('image/'));
+    if (fileArray.length === 0) return;
+    setProofImagesByQuestion(prev => {
+      const existing = prev[questionId] ?? [];
+      const remainingSlots = Math.max(0, 3 - existing.length);
+      const picked = fileArray.slice(0, remainingSlots).map((file, idx) => ({
+        id: `exam-img-${Date.now()}-${idx}-${Math.random().toString(36).slice(2, 7)}`,
+        file,
+        previewUrl: URL.createObjectURL(file)
+      }));
+      if (picked.length === 0) return prev;
+      return {
+        ...prev,
+        [questionId]: [...existing, ...picked]
+      };
+    });
+  }, []);
+
+  const handleRemoveProofImage = useCallback((questionId: string, imageId: string) => {
+    setProofImagesByQuestion(prev => {
+      const existing = prev[questionId] ?? [];
+      const removed = existing.filter(img => img.id === imageId);
+      revokeLocalProofImages(removed);
+      const nextList = existing.filter(img => img.id !== imageId);
+      if (nextList.length === 0) {
+        const rest = { ...prev };
+        delete rest[questionId];
+        return rest;
+      }
+      return { ...prev, [questionId]: nextList };
+    });
+  }, []);
   const [selectedExamId, setSelectedExamId] = useState<string>('');
   const [activeSessions, setActiveSessions] = useState<ActiveExamSession[]>([]);
   const [examSummaryMap, setExamSummaryMap] = useState<ExamSummaryMap>({});
   const [isLoadingReview, setIsLoadingReview] = useState<boolean>(false);
   const [examResult, setExamResult] = useState<ExamResult | null>(null);
+  const examResultRef = useRef<ExamResult | null>(null);
+  useEffect(() => {
+    examResultRef.current = examResult;
+  }, [examResult]);
   const [isSubmittingExam, setIsSubmittingExam] = useState(false);
   const [examSubmitError, setExamSubmitError] = useState<string | null>(null);
 
@@ -197,12 +255,6 @@ export const useExamEngine = () => {
     setIsSubmittingExam(true);
     setExamSubmitError(null);
 
-    let correctCount = 0;
-    let earnedPoints = 0;
-    const pendingPoints = 0;
-    let gradedMaxPoints = 0;
-    let gradedCount = 0;
-    const totalCount = examQuestions.length;
     const maxPoints = Math.round(examQuestions.reduce(
       (sum, question) => sum + (questionPointsById.get(question.id) ?? question.points ?? 1),
       0
@@ -213,121 +265,147 @@ export const useExamEngine = () => {
     const examId = `exam-${selectedSubject}-${Date.now()}`;
     const examAttempts: UserAttempt[] = [];
 
-    for (const q of examQuestions) {
-      const answerInput = q.answerSchema ? (finalAnswers[q.id] ?? {}) : answers[q.id] || '';
-      const userAns = formatAnswerForDisplay(q, answerInput);
-      const questionPoints = questionPointsById.get(q.id) ?? q.points ?? 1;
-      const answerScore = scoreAnswer(q, answerInput, questionPoints);
-      const isCorrect = answerScore.isCorrect;
-      const awardedPoints = answerScore.earnedPoints;
-      const attemptId = `attempt-${examId}-${q.id}`;
+    try {
+      for (const q of examQuestions) {
+        const answerInput = q.answerSchema ? (finalAnswers[q.id] ?? {}) : answers[q.id] || '';
+        const userAns = formatAnswerForDisplay(q, answerInput);
+        const questionPoints = questionPointsById.get(q.id) ?? q.points ?? 1;
+        const attemptId = `attempt-${examId}-${q.id}`;
+        const localImgs = proofImagesByQuestion[q.id] ?? [];
+        let uploadedProofImages: ProofImage[] = [];
 
-      gradedCount++;
-      gradedMaxPoints += questionPoints;
-      if (isCorrect) correctCount++;
-      earnedPoints += awardedPoints;
-      attemptResults[q.id] = {
-        userAnswer: userAns,
-        ...(q.answerSchema ? { finalAnswer: finalAnswers[q.id] ?? {} } : {}),
-        isCorrect,
-        gradingStatus: 'graded',
-        earnedPoints: awardedPoints,
-        maxPoints: questionPoints,
-        ...(answerScore.partResults ? { partResults: answerScore.partResults } : {})
-      };
+        if (user && user.uid !== 'guest' && localImgs.length > 0) {
+          uploadedProofImages = await proofImageService.uploadProofImages(
+            user.uid,
+            attemptId,
+            localImgs.map(img => ({ id: img.id, file: img.file }))
+          );
+        }
 
-      const attemptData: UserAttempt = {
-        id: attemptId,
-        userId: currentUserId,
-        questionId: q.id,
-        questionTypeId: q.questionTypeId,
-        userAnswer: userAns,
-        ...(q.answerSchema ? { finalAnswer: finalAnswers[q.id] ?? {} } : {}),
-        gradingMode: 'auto',
-        isCorrect,
-        timeSpent: Math.round(timeSpent / totalCount),
-        createdAt: completedAt
-      };
+        if (isOpenEndedConstructedQuestion(q)) {
+          attemptResults[q.id] = {
+            userAnswer: userAns,
+            ...(q.answerSchema ? { finalAnswer: finalAnswers[q.id] ?? {} } : {}),
+            ...(uploadedProofImages.length > 0 ? { proofImages: uploadedProofImages } : {}),
+            isCorrect: false,
+            gradingStatus: 'pending',
+            earnedPoints: 0,
+            maxPoints: questionPoints
+          };
+          continue;
+        }
 
-      examAttempts.push(attemptData);
-      storageService.saveAttempt(currentUserId, attemptData);
+        const answerScore = scoreAnswer(q, answerInput, questionPoints);
+        const isCorrect = answerScore.isCorrect;
+        const awardedPoints = answerScore.earnedPoints;
 
-      logCustomEvent('exam_question_graded', {
-        subjectId: selectedSubject,
-        examId,
-        questionTypeId: q.questionTypeId,
-        questionId: q.id,
-        isCorrect
-      });
-    }
-
-    const score = maxPoints > 0
-      ? Math.round((earnedPoints / maxPoints) * 10 * 10) / 10
-      : 0;
-
-    const result: ExamResult = {
-      examId,
-      sourceExamId: currentExam?.id,
-      score,
-      earnedPoints,
-      maxPoints,
-      gradedMaxPoints,
-      pendingPoints,
-      gradedCount,
-      correctCount,
-      totalCount,
-      timeSpent,
-      completedAt,
-      attempts: attemptResults
-    };
-
-    setExamResult(result);
-    setExamState('result');
-    setIsSubmittingExam(false);
-    storageService.saveExamResult(currentUserId, result);
-
-    if (currentExam) {
-      const examKey = currentExam.id;
-      setExamSummaryMap(prev => {
-        const existing = prev[examKey];
-        const attemptsCount = (existing?.attemptsCount ?? 0) + 1;
-        const bestScore = existing ? Math.max(existing.bestScore, score) : score;
-        return {
-          ...prev,
-          [examKey]: {
-            bestScore,
-            lastScore: score,
-            attemptsCount,
-            lastCompletedAt: completedAt,
-            lastExamId: examId,
-            lastTimeSpent: timeSpent
-          }
+        attemptResults[q.id] = {
+          userAnswer: userAns,
+          ...(q.answerSchema ? { finalAnswer: finalAnswers[q.id] ?? {} } : {}),
+          ...(uploadedProofImages.length > 0 ? { proofImages: uploadedProofImages } : {}),
+          isCorrect,
+          gradingStatus: 'graded',
+          gradingMode: 'auto',
+          earnedPoints: awardedPoints,
+          maxPoints: questionPoints,
+          ...(answerScore.partResults ? { partResults: answerScore.partResults } : {})
         };
-      });
-      storageService.clearActiveExamSession(currentUserId, currentExam.id);
-      setActiveSessions(prev => prev.filter(s => s.sourceExamId !== currentExam.id));
-      if (user && user.uid !== 'guest') {
-        void progressService.deleteActiveExamSessionFromFirestore(user.uid, currentExam.id);
+
+        const attemptData: UserAttempt = {
+          id: attemptId,
+          userId: currentUserId,
+          questionId: q.id,
+          questionTypeId: q.questionTypeId,
+          userAnswer: userAns,
+          ...(q.answerSchema ? { finalAnswer: finalAnswers[q.id] ?? {} } : {}),
+          ...(uploadedProofImages.length > 0 ? { proofImages: uploadedProofImages } : {}),
+          gradingMode: 'auto',
+          isCorrect,
+          timeSpent: Math.round(timeSpent / Math.max(1, examQuestions.length)),
+          createdAt: completedAt
+        };
+
+        examAttempts.push(attemptData);
+        storageService.saveAttempt(currentUserId, attemptData);
+
+        logCustomEvent('exam_question_graded', {
+          subjectId: selectedSubject,
+          examId,
+          questionTypeId: q.questionTypeId,
+          questionId: q.id,
+          isCorrect
+        });
       }
-    }
 
-    if (user) {
-      const examQuestionIds = new Set(examQuestions.map(q => q.id));
-      const examMistakes = storageService
-        .getMistakes(user.uid)
-        .filter(mistake => examQuestionIds.has(mistake.questionId));
-
-      progressService.saveExamSubmission(user.uid, result, examAttempts, examMistakes);
-    }
-
-    if (score >= 8.0) {
-      confetti({
-        particleCount: 100,
-        spread: 80,
-        origin: { y: 0.6 }
+      const result = recalculateExamResultTotals({
+        examId,
+        sourceExamId: currentExam?.id,
+        score: 0,
+        earnedPoints: 0,
+        maxPoints,
+        gradedMaxPoints: 0,
+        pendingPoints: 0,
+        gradedCount: 0,
+        correctCount: 0,
+        totalCount: examQuestions.length,
+        timeSpent,
+        completedAt,
+        attempts: attemptResults
       });
+
+      const score = result.score;
+      setExamResult(result);
+      setExamState('result');
+      storageService.saveExamResult(currentUserId, result);
+
+      if (currentExam) {
+        const examKey = currentExam.id;
+        setExamSummaryMap(prev => {
+          const existing = prev[examKey];
+          const attemptsCount = (existing?.attemptsCount ?? 0) + 1;
+          const bestScore = existing ? Math.max(existing.bestScore, score) : score;
+          return {
+            ...prev,
+            [examKey]: {
+              bestScore,
+              lastScore: score,
+              attemptsCount,
+              lastCompletedAt: completedAt,
+              lastExamId: examId,
+              lastTimeSpent: timeSpent
+            }
+          };
+        });
+        storageService.clearActiveExamSession(currentUserId, currentExam.id);
+        setActiveSessions(prev => prev.filter(s => s.sourceExamId !== currentExam.id));
+        if (user && user.uid !== 'guest') {
+          void progressService.deleteActiveExamSessionFromFirestore(user.uid, currentExam.id);
+        }
+      }
+
+      if (user) {
+        const examQuestionIds = new Set(examQuestions.map(q => q.id));
+        const examMistakes = storageService
+          .getMistakes(user.uid)
+          .filter(mistake => examQuestionIds.has(mistake.questionId));
+
+        progressService.saveExamSubmission(user.uid, result, examAttempts, examMistakes);
+      }
+
+      if (score >= 8.0 && (result.pendingPoints ?? 0) === 0) {
+        confetti({
+          particleCount: 100,
+          spread: 80,
+          origin: { y: 0.6 }
+        });
+      }
+    } catch (error) {
+      console.error('Lỗi khi nộp bài thi:', error);
+      setExamSubmitError(error instanceof Error ? error.message : 'Không thể nộp bài lúc này. Vui lòng thử lại.');
+    } finally {
+      setIsSubmittingExam(false);
     }
-  }, [examQuestions, answers, finalAnswers, selectedSubject, timeSpent, user, isSubmittingExam, currentExam, questionPointsById]);
+  }, [examQuestions, answers, finalAnswers, proofImagesByQuestion, selectedSubject, timeSpent, user, isSubmittingExam, currentExam, questionPointsById]);
 
   useEffect(() => {
     handleSubmitExamRef.current = handleSubmitExam;
@@ -374,6 +452,7 @@ export const useExamEngine = () => {
     }
     setAnswers({});
     setFinalAnswers({});
+    clearAllProofImages();
     setIsSubmittingExam(false);
     setExamSubmitError(null);
     setTimeSpent(0);
@@ -472,6 +551,7 @@ export const useExamEngine = () => {
 
       setAnswers(reconstructedAnswers);
       setFinalAnswers(reconstructedFinal);
+      clearAllProofImages();
       setExamResult(detail);
       setExamState('result');
     } catch (err) {
@@ -497,8 +577,53 @@ export const useExamEngine = () => {
   const handleBackToIntro = () => {
     setAnswers({});
     setFinalAnswers({});
+    clearAllProofImages();
     setExamState('intro');
   };
+
+  const handleUpdateEssayGrading = useCallback((
+    questionId: string,
+    update: {
+      earnedPoints: number;
+      isCorrect: boolean;
+      gradingMode: 'self-check' | 'ai';
+      checkedCriteriaIds?: string[];
+      aiEvaluation?: AiEvaluation;
+      proofImages?: ProofImage[];
+      userAnswer?: string;
+    }
+  ) => {
+    const current = examResultRef.current;
+    if (!current) return;
+    const existingAttempt = current.attempts[questionId];
+    if (!existingAttempt) return;
+
+    const updatedAttempt = {
+      ...existingAttempt,
+      earnedPoints: Math.min(existingAttempt.maxPoints ?? update.earnedPoints, Math.max(0, Math.round(update.earnedPoints * 1000) / 1000)),
+      isCorrect: update.isCorrect,
+      gradingStatus: 'graded' as const,
+      gradingMode: update.gradingMode,
+      ...(update.checkedCriteriaIds !== undefined ? { checkedCriteriaIds: update.checkedCriteriaIds } : {}),
+      ...(update.aiEvaluation !== undefined ? { aiEvaluation: update.aiEvaluation } : {}),
+      ...(update.proofImages !== undefined ? { proofImages: update.proofImages } : {}),
+      ...(update.userAnswer !== undefined ? { userAnswer: update.userAnswer } : {})
+    };
+
+    const nextResult = recalculateExamResultTotals({
+      ...current,
+      attempts: {
+        ...current.attempts,
+        [questionId]: updatedAttempt
+      }
+    });
+
+    const currentUserId = user?.uid || 'guest';
+    setExamResult(nextResult);
+    examResultRef.current = nextResult;
+    void progressService.updateExamResultEvaluation(currentUserId, nextResult);
+    setExamSummaryMap(storageService.getExamSummaryMap(currentUserId));
+  }, [user?.uid]);
 
   const handleDiscardAndExit = () => {
     handleDiscardActiveSession();
@@ -523,6 +648,7 @@ export const useExamEngine = () => {
     examQuestions,
     answers,
     finalAnswers,
+    proofImagesByQuestion,
     selectedExamId,
     setSelectedExamId,
     activeSessions,
@@ -543,6 +669,9 @@ export const useExamEngine = () => {
     handleOptionSelect,
     handleInputChange,
     handleFinalAnswerChange,
+    handleAddProofImages,
+    handleRemoveProofImage,
+    handleUpdateEssayGrading,
     handleBackToIntro,
     handleDiscardAndExit,
     handleSubmitExam

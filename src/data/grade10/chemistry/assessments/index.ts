@@ -32,6 +32,9 @@ import { final1Blueprint } from './blueprints/final1';
 import { midterm2Blueprint } from './blueprints/midterm2';
 import { final2Blueprint } from './blueprints/final2';
 import { chemistryTheoryModuleBlueprints, chemistryTheoryComprehensiveBlueprint } from './blueprints/theory';
+import { provincialBlueprints } from './provincial/blueprints';
+import { provincialExams } from './provincial/exams';
+import { bacNinhCk1Questions, bacNinhCk1Solutions } from './provincial/bacNinhCk1';
 
 export { module1CheckpointBlueprint } from './blueprints/module1Checkpoint';
 export { module2CheckpointBlueprint } from './blueprints/module2Checkpoint';
@@ -58,9 +61,9 @@ export const g10ChemistryAssessmentBlueprints = [
   midterm2Blueprint,
   final2Blueprint,
   ...chemistryTheoryModuleBlueprints,
-  chemistryTheoryComprehensiveBlueprint
+  chemistryTheoryComprehensiveBlueprint, ...provincialBlueprints
 ];
-export const g10ChemistryAssessmentExams = [...module1CheckpointExams, ...module2CheckpointExams, ...module3CheckpointExams, ...module4CheckpointExams, ...module5CheckpointExams, ...module6CheckpointExams, ...module7CheckpointExams, ...chemistryTheoryExams, ...midterm1Exams, ...final1Exams, ...midterm2Exams, ...final2Exams];
+export const g10ChemistryAssessmentExams = [...module1CheckpointExams, ...module2CheckpointExams, ...module3CheckpointExams, ...module4CheckpointExams, ...module5CheckpointExams, ...module6CheckpointExams, ...module7CheckpointExams, ...chemistryTheoryExams, ...midterm1Exams, ...final1Exams, ...midterm2Exams, ...final2Exams, ...provincialExams];
 
 const newPeriodicQuestions = g10ChemistryPeriodicAutoQuestions.filter(question =>
   question.id.startsWith('chem10-assess-final1-') || question.id.startsWith('chem10-assess-mid2-')
@@ -69,5 +72,5 @@ const newPeriodicSolutions = g10ChemistryPeriodicAutoSolutions.filter(solution =
   solution.questionId.startsWith('chem10-assess-final1-') || solution.questionId.startsWith('chem10-assess-mid2-')
 );
 
-export const g10ChemistryAssessmentQuestions = [...m1AssessmentQuestions, ...m2AssessmentQuestions, ...m3AssessmentQuestions, ...m4AssessmentQuestions, ...m5AssessmentQuestions, ...m6AssessmentQuestions, ...m7AssessmentQuestions, ...midterm1Questions, ...newPeriodicQuestions, ...final2Questions];
-export const g10ChemistryAssessmentSolutions = [...m1AssessmentSolutions, ...m2AssessmentSolutions, ...m3AssessmentSolutions, ...m4AssessmentSolutions, ...m5AssessmentSolutions, ...m6AssessmentSolutions, ...m7AssessmentSolutions, ...midterm1Solutions, ...newPeriodicSolutions, ...final2Solutions];
+export const g10ChemistryAssessmentQuestions = [...m1AssessmentQuestions, ...m2AssessmentQuestions, ...m3AssessmentQuestions, ...m4AssessmentQuestions, ...m5AssessmentQuestions, ...m6AssessmentQuestions, ...m7AssessmentQuestions, ...midterm1Questions, ...newPeriodicQuestions, ...final2Questions, ...bacNinhCk1Questions];
+export const g10ChemistryAssessmentSolutions = [...m1AssessmentSolutions, ...m2AssessmentSolutions, ...m3AssessmentSolutions, ...m4AssessmentSolutions, ...m5AssessmentSolutions, ...m6AssessmentSolutions, ...m7AssessmentSolutions, ...midterm1Solutions, ...newPeriodicSolutions, ...final2Solutions, ...bacNinhCk1Solutions];

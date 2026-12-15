@@ -40,13 +40,35 @@ export const AnswerFormRenderer: React.FC<AnswerFormRendererProps> = ({
     });
   };
 
+  const isConstructed = question.responseType === 'constructed_response';
+  const headerLabel = isConstructed
+    ? (schema.autoCheckMode === 'manual'
+      ? 'Bài làm tự luận (không bắt buộc gõ nếu làm ra giấy)'
+      : 'Bài làm tự luận (điền từng ý)')
+    : 'Đáp án cuối cùng';
+
+  const widthClassForField = (field: AnswerField): string => {
+    switch (field.inputWidth) {
+      case 'xs':
+        return 'w-16 sm:w-20';
+      case 'sm':
+        return 'w-24 sm:w-28';
+      case 'md':
+        return 'w-32 sm:w-40';
+      case 'lg':
+        return 'w-44 sm:w-56';
+      default:
+        return 'w-28 sm:w-36';
+    }
+  };
+
   return (
     <div className={cn('space-y-3', className)}>
       <div className="flex items-center justify-between gap-3">
-        <span className="text-xs font-bold text-muted-foreground block">Đáp án cuối cùng</span>
+        <span className="text-xs font-bold text-muted-foreground block">{headerLabel}</span>
         {schema.autoCheckMode === 'manual' && (
-          <span className="text-[10px] font-bold text-amber-600 dark:text-amber-400 bg-amber-500/10 border border-amber-500/20 px-2 py-0.5 rounded-full">
-            Chấm theo rubric
+          <span className="text-[10px] font-bold text-amber-700 dark:text-amber-300 bg-amber-500/10 border border-amber-500/20 px-2.5 py-0.5 rounded-full">
+            Đối chiếu Barem / AI sau khi nộp
           </span>
         )}
       </div>
@@ -54,8 +76,16 @@ export const AnswerFormRenderer: React.FC<AnswerFormRendererProps> = ({
       <div className={cn('grid grid-cols-1 gap-3', schema.fields.length > 1 && 'sm:grid-cols-2')}>
         {schema.fields.map((field) => {
           const fieldValue = value[field.key] ?? '';
-          const isLongField = field.valueType === 'expression' || field.valueType === 'text';
-          const useTextarea = question.responseType === 'constructed_response' && field.valueType === 'text';
+          const useTextarea = question.responseType === 'constructed_response'
+            && schema.autoCheckMode === 'manual'
+            && field.valueType === 'text';
+          const isInlineField = field.inlineBefore !== undefined || field.inlineAfter !== undefined;
+          const spanFullRow = Boolean(
+            field.fullWidth
+            || field.inputWidth === 'lg'
+            || useTextarea
+            || (field.valueType === 'expression' && schema.fields.length > 1)
+          );
 
           if (field.valueType === 'choice') {
             return (
@@ -102,10 +132,60 @@ export const AnswerFormRenderer: React.FC<AnswerFormRendererProps> = ({
             );
           }
 
+          if (isInlineField) {
+            return (
+              <div
+                key={field.key}
+                className={cn(
+                  'rounded-xl border border-border/60 bg-secondary/20 px-3.5 py-2.5 space-y-1',
+                  spanFullRow && schema.fields.length > 1 && 'sm:col-span-2'
+                )}
+              >
+                <div className="flex flex-wrap items-center gap-2 text-xs sm:text-sm font-semibold text-foreground">
+                  {field.inlineBefore && (
+                    <span className="leading-relaxed">
+                      <LatexRenderer text={field.inlineBefore} />
+                    </span>
+                  )}
+                  <input
+                    type="text"
+                    value={fieldValue}
+                    disabled={disabled}
+                    inputMode={inputModeForField(field)}
+                    autoComplete={autoCompleteForField(field)}
+                    spellCheck={false}
+                    autoCapitalize="none"
+                    autoCorrect="off"
+                    data-gramm="false"
+                    data-enable-grammarly="false"
+                    data-lt-active="false"
+                    onChange={(event) => updateField(field.key, event.target.value)}
+                    placeholder={field.placeholder ?? '...'}
+                    aria-label={field.label}
+                    className={cn(
+                      'h-9 rounded-lg border border-primary/40 bg-background px-2.5 text-center text-sm font-bold text-foreground focus:outline-none focus:ring-2 focus:ring-primary/50 placeholder:text-muted-foreground/50 placeholder:font-normal disabled:opacity-70 disabled:cursor-not-allowed',
+                      widthClassForField(field)
+                    )}
+                  />
+                  {field.inlineAfter && (
+                    <span className="leading-relaxed">
+                      <LatexRenderer text={field.inlineAfter} />
+                    </span>
+                  )}
+                </div>
+                {field.hint && (
+                  <span className="block text-[10px] font-semibold text-muted-foreground leading-relaxed">
+                    {field.hint}
+                  </span>
+                )}
+              </div>
+            );
+          }
+
           return (
             <label
               key={field.key}
-              className={cn('space-y-1.5', isLongField && schema.fields.length > 1 && 'sm:col-span-2')}
+              className={cn('space-y-1.5', spanFullRow && schema.fields.length > 1 && 'sm:col-span-2')}
             >
               <span className="text-[11px] font-bold text-foreground block">
                 <LatexRenderer text={field.label} />
@@ -118,7 +198,7 @@ export const AnswerFormRenderer: React.FC<AnswerFormRendererProps> = ({
                   onChange={(event) => updateField(field.key, event.target.value)}
                   placeholder={field.placeholder ?? 'Trình bày câu trả lời theo từng ý...'}
                   aria-label={field.label}
-                  rows={7}
+                  rows={5}
                   className="w-full resize-y bg-slate-50 dark:bg-slate-900 border border-border rounded-xl px-4 py-3 text-sm leading-relaxed focus:outline-none focus:ring-2 focus:ring-primary/50 text-foreground font-semibold placeholder:text-muted-foreground/50 placeholder:font-normal disabled:opacity-70 disabled:cursor-not-allowed"
                 />
               ) : (
@@ -128,10 +208,16 @@ export const AnswerFormRenderer: React.FC<AnswerFormRendererProps> = ({
                   disabled={disabled}
                   inputMode={inputModeForField(field)}
                   autoComplete={autoCompleteForField(field)}
+                  spellCheck={false}
+                  autoCapitalize="none"
+                  autoCorrect="off"
+                  data-gramm="false"
+                  data-enable-grammarly="false"
+                  data-lt-active="false"
                   onChange={(event) => updateField(field.key, event.target.value)}
-                  placeholder={field.placeholder ?? 'Nhập đáp án'}
+                  placeholder={field.placeholder ?? 'Nhập câu trả lời...'}
                   aria-label={field.label}
-                  className="w-full bg-slate-50 dark:bg-slate-900 border border-border rounded-xl px-4 py-3 text-sm focus:outline-none focus:ring-2 focus:ring-primary/50 text-foreground font-semibold placeholder:text-muted-foreground/50 placeholder:font-normal disabled:opacity-70 disabled:cursor-not-allowed"
+                  className="w-full h-10 bg-slate-50 dark:bg-slate-900 border border-border rounded-xl px-3.5 py-2 text-sm focus:outline-none focus:ring-2 focus:ring-primary/50 text-foreground font-semibold placeholder:text-muted-foreground/50 placeholder:font-normal disabled:opacity-70 disabled:cursor-not-allowed"
                 />
               )}
               {field.hint && (

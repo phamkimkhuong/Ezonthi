@@ -326,6 +326,33 @@ export const progressService = {
     }
   },
 
+  /** Cập nhật kết quả bài thi đã nộp sau khi học sinh tự chấm Barem hoặc dùng AI chấm tự luận (không tăng attemptsCount). */
+  async updateExamResultEvaluation(userId: string, result: ExamResult): Promise<void> {
+    storageService.saveExamResult(userId, result);
+    if (!userId || userId === 'guest') return;
+    try {
+      const examRef = doc(db, `users/${userId}/exam_results`, safeDocId(result.examId, `exam-${Date.now()}`));
+      await setDoc(examRef, {
+        ...result,
+        syncedAt: new Date().toISOString()
+      }, { merge: true });
+      logger.dbWrite('Cập nhật chấm tự luận bài thi (users/{userId}/exam_results)', 1);
+
+      const examKey = result.sourceExamId || result.examId;
+      const localSummaryItem = storageService.getExamSummaryMap(userId)[examKey];
+      if (localSummaryItem) {
+        const summaryRef = doc(db, `users/${userId}/progress/exam_summary`);
+        await setDoc(summaryRef, {
+          [examKey]: localSummaryItem,
+          updatedAt: new Date().toISOString()
+        }, { merge: true });
+        logger.dbWrite('Đồng bộ tóm tắt điểm sau chấm tự luận', 1);
+      }
+    } catch (e) {
+      logger.error('Cập nhật điểm tự luận bài thi', e);
+    }
+  },
+
   // Lấy Document Tóm Tắt Thi Thử (Chỉ 1 lượt Read Firestore duy nhất cho toàn bộ danh sách đề thi!)
   async getExamSummary(userId: string): Promise<ExamSummaryMap> {
     try {

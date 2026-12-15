@@ -83,6 +83,18 @@ export const buildQuestionPointMap = (sections: ExamSectionView[]): Map<string, 
       }
       continue;
     }
+    const hasCompleteExplicitPoints = section.entries.every(({ question }) => (
+      typeof question.points === 'number' && Number.isFinite(question.points) && question.points > 0
+    ));
+    const explicitTotal = hasCompleteExplicitPoints
+      ? section.entries.reduce((sum, { question }) => sum + (question.points as number), 0)
+      : 0;
+    if (hasCompleteExplicitPoints && Math.abs(explicitTotal - section.points) <= 1e-5) {
+      for (const { question } of section.entries) {
+        pointsByQuestionId.set(question.id, question.points as number);
+      }
+      continue;
+    }
     const pointsPerItem = section.points / section.entries.length;
     for (const { question } of section.entries) {
       pointsByQuestionId.set(question.id, pointsPerItem);

@@ -3,17 +3,21 @@ import { useNavigate } from 'react-router-dom';
 import { Button } from '@/components/ui/button';
 import { LatexRenderer } from '@/components/common/LatexRenderer';
 import { QuestionStimulusRenderer } from '@/components/common/QuestionStimulusRenderer';
-import { ExamResult, GradeCode, MockExam, Question, QuestionType, SubjectCode, Topic } from '@/types';
+import { AiEvaluation, ExamResult, GradeCode, MockExam, ProofImage, Question, QuestionType, SubjectCode, Topic } from '@/types';
 import type { User } from 'firebase/auth';
 import { getSolutions } from '@/data';
 import { aiService } from '@/services/aiService';
 import { authService } from '@/services/authService';
 import { calculateExamAnalysis, calculateTopicAnalysis } from '../../utils/examAnalysis';
-import { formatAnswerForDisplay } from '@/utils/answerValidator';
+import { formatAnswerForDisplay, isOpenEndedConstructedQuestion } from '@/utils/answerValidator';
 import { formatTime } from '../../utils/examFormatters';
+import type { LocalProofImage } from '@/utils/proofImages';
 import { cn } from '@/utils/cn';
 import { ZALO_COMMUNITY_NAME, ZALO_COMMUNITY_URL } from '@/utils/community';
 import { QuickPassageModal, ReadingModalStimulusData } from '../testing/QuickPassageModal';
+import { ExamSourceDocumentModal } from '../common/ExamSourceDocumentModal';
+import { splitExamSourceDocuments } from '../../utils/examSourceDocuments';
+import { EssayGradingPanel } from './EssayGradingPanel';
 import {
   Award,
   Target,
@@ -35,7 +39,8 @@ import {
   ShieldCheck,
   Maximize2,
   MessageCircle,
-  ExternalLink
+  ExternalLink,
+  Image as ImageIcon
 } from 'lucide-react';
 
 export interface ExamResultViewProps {
@@ -49,6 +54,21 @@ export interface ExamResultViewProps {
   subjectTopics: Topic[];
   user: User | null;
   durationMinutes: number;
+  localProofImagesByQuestion?: Record<string, LocalProofImage[]>;
+  onAddProofImages?: (questionId: string, files: FileList | File[]) => void;
+  onRemoveProofImage?: (questionId: string, imageId: string) => void;
+  onUpdateEssayGrading?: (
+    questionId: string,
+    update: {
+      earnedPoints: number;
+      isCorrect: boolean;
+      gradingMode: 'self-check' | 'ai';
+      checkedCriteriaIds?: string[];
+      aiEvaluation?: AiEvaluation;
+      proofImages?: ProofImage[];
+      userAnswer?: string;
+    }
+  ) => void;
   onStartExam: () => void;
   onBackToIntro: () => void;
 }
@@ -64,14 +84,23 @@ export const ExamResultView: React.FC<ExamResultViewProps> = ({
   subjectTopics,
   user,
   durationMinutes,
+  localProofImagesByQuestion = {},
+  onAddProofImages,
+  onRemoveProofImage,
+  onUpdateEssayGrading,
   onStartExam,
   onBackToIntro
 }) => {
   const navigate = useNavigate();
   const [resultActiveTab, setResultActiveTab] = useState<'overview' | 'review'>('overview');
-  const [reviewFilter, setReviewFilter] = useState<'all' | 'incorrect' | 'correct'>('all');
+  const [reviewFilter, setReviewFilter] = useState<'all' | 'incorrect' | 'correct' | 'pending'>('all');
   const [activeReadingModalStimulus, setActiveReadingModalStimulus] = useState<ReadingModalStimulusData | null>(null);
+  const [isSourceModalOpen, setIsSourceModalOpen] = useState(false);
   const passageFontSize = 15;
+  const sourceDocSummary = React.useMemo(
+    () => splitExamSourceDocuments(currentExam?.sourceDocuments, true),
+    [currentExam?.sourceDocuments],
+  );
   const [expandedSolutionId, setExpandedSolutionId] = useState<Record<string, boolean>>({});
   const [aiFeedback, setAiFeedback] = useState<Record<string, { isCorrect: boolean; score: number; feedback: string }>>({});
   const [aiLoading, setAiLoading] = useState<Record<string, boolean>>({});
@@ -146,8 +175,9 @@ export const ExamResultView: React.FC<ExamResultViewProps> = ({
   // Điểm số và số liệu thống kê chuẩn xác, an toàn
   const finalScore = Number(examResult.score).toFixed(1);
   const hasPending = (examResult.pendingPoints ?? 0) > 0;
-  const earnedClean = Math.round((examResult.earnedPoints ?? 0) * 10) / 10;
-  const gradedMaxClean = Math.round((examResult.gradedMaxPoints ?? 0) * 10) / 10;
+  const pendingCount = examQuestions.filter(q => examResult.attempts[q.id]?.gradingStatus === 'pending').length;
+  const earnedClean = Math.round((examResult.earnedPoints ?? 0) * 100) / 100;
+  const gradedMaxClean = Math.round((examResult.gradedMaxPoints ?? 0) * 100) / 100;
   const gradedTotal = examResult.gradedCount ?? examResult.totalCount;
   const accuracyPercent = gradedTotal > 0
     ? Math.round((examResult.correctCount / gradedTotal) * 100)
@@ -161,6 +191,8 @@ export const ExamResultView: React.FC<ExamResultViewProps> = ({
   const filteredQuestions = examQuestions.filter(q => {
     if (reviewFilter === 'all') return true;
     const attempt = examResult.attempts[q.id];
+    if (reviewFilter === 'pending') return attempt?.gradingStatus === 'pending';
+    if (attempt?.gradingStatus === 'pending') return false;
     const isCorrect = attempt?.isCorrect;
     if (reviewFilter === 'correct') return isCorrect;
     if (reviewFilter === 'incorrect') return !isCorrect;
@@ -170,10 +202,10 @@ export const ExamResultView: React.FC<ExamResultViewProps> = ({
   const getPerformanceTier = (score: number, pending: boolean) => {
     if (pending) {
       return {
-        label: 'Dữ liệu cũ chưa quy đổi',
+        label: 'Chờ chấm Tự luận',
         badgeClass: 'bg-amber-100 dark:bg-amber-950/60 text-amber-700 dark:text-amber-300 border-amber-300 dark:border-amber-800',
         dotColor: 'bg-amber-500',
-        desc: 'Bài thi này chứa câu tự luận từ phiên bản trước; điểm tổng kết đang tính trên phần đã chấm tự động.'
+        desc: 'Phần trắc nghiệm/điền ý đã chấm xong. Hãy đối chiếu Barem hoặc nhờ AI chấm câu Tự luận để hoàn tất tổng điểm.'
       };
     }
     if (score >= 9.0) {
@@ -244,7 +276,18 @@ export const ExamResultView: React.FC<ExamResultViewProps> = ({
             </h1>
           </div>
         </div>
-        <div className="flex items-center gap-2.5 shrink-0">
+        <div className="flex flex-wrap items-center gap-2.5 shrink-0">
+          {sourceDocSummary.visibleDocuments.length > 0 && (
+            <Button
+              type="button"
+              variant="outline"
+              size="sm"
+              onClick={() => setIsSourceModalOpen(true)}
+              className="text-xs font-bold gap-1.5 h-9 rounded-xl border-emerald-500/35 bg-emerald-500/5 hover:bg-emerald-500/10 text-emerald-700 dark:text-emerald-300 cursor-pointer shadow-2xs"
+            >
+              <ImageIcon size={14} /> Xem ảnh đề gốc
+            </Button>
+          )}
           <Button
             variant="outline"
             size="sm"
@@ -316,10 +359,22 @@ export const ExamResultView: React.FC<ExamResultViewProps> = ({
                 </span>
               </div>
               {hasPending && (
-                <p className="mt-2 text-[11px] font-bold text-amber-600 dark:text-amber-400 flex items-center gap-1">
-                  <AlertTriangle size={12} />
-                  Còn {examResult.pendingPoints} điểm tự luận đang chờ rubric
-                </p>
+                <div className="mt-2.5 rounded-xl border border-amber-500/30 bg-amber-500/10 p-3 flex flex-wrap items-center justify-between gap-2">
+                  <p className="text-[11px] font-bold text-amber-800 dark:text-amber-300 flex items-center gap-1.5">
+                    <AlertTriangle size={13} className="shrink-0" />
+                    Còn {examResult.pendingPoints} điểm tự luận ({pendingCount} câu) chưa đối chiếu Barem / AI
+                  </p>
+                  <button
+                    type="button"
+                    onClick={() => {
+                      setResultActiveTab('review');
+                      setReviewFilter('pending');
+                    }}
+                    className="text-[11px] font-black text-amber-900 dark:text-amber-200 underline cursor-pointer shrink-0"
+                  >
+                    Chấm tự luận ngay →
+                  </button>
+                </div>
               )}
             </div>
 
@@ -582,24 +637,30 @@ export const ExamResultView: React.FC<ExamResultViewProps> = ({
                   (Nhấp số câu để cuộn nhanh)
                 </span>
               </div>
-              <div className="flex items-center gap-3 text-[10px] font-bold">
+              <div className="flex flex-wrap items-center gap-3 text-[10px] font-bold">
                 <span className="flex items-center gap-1 text-emerald-600 dark:text-emerald-400">
                   <span className="w-2.5 h-2.5 rounded-full bg-emerald-500" /> Đúng ({examResult.correctCount})
                 </span>
                 <span className="flex items-center gap-1 text-rose-600 dark:text-rose-400">
                   <span className="w-2.5 h-2.5 rounded-full bg-rose-500" /> Sai ({incorrectCount})
                 </span>
+                {pendingCount > 0 && (
+                  <span className="flex items-center gap-1 text-amber-600 dark:text-amber-400">
+                    <span className="w-2.5 h-2.5 rounded-full bg-amber-500" /> Chờ tự luận ({pendingCount})
+                  </span>
+                )}
               </div>
             </div>
 
             <div className="flex flex-wrap gap-1.5 sm:gap-2">
               {examQuestions.map((q, idx) => {
                 const attempt = examResult.attempts[q.id];
+                const isPending = attempt?.gradingStatus === 'pending';
                 const isCorrect = attempt?.isCorrect;
-                const isPartiallyCorrect = !isCorrect && (attempt?.earnedPoints ?? 0) > 0;
+                const isPartiallyCorrect = !isPending && !isCorrect && (attempt?.earnedPoints ?? 0) > 0;
 
                 let statusClass = "bg-rose-100 dark:bg-rose-950/60 text-rose-700 dark:text-rose-300 border-rose-200 dark:border-rose-900";
-                if (isPartiallyCorrect) {
+                if (isPending || isPartiallyCorrect) {
                   statusClass = "bg-amber-100 dark:bg-amber-950/60 text-amber-700 dark:text-amber-300 border-amber-200 dark:border-amber-900";
                 } else if (isCorrect) {
                   statusClass = "bg-emerald-100 dark:bg-emerald-950/60 text-emerald-700 dark:text-emerald-300 border-emerald-200 dark:border-emerald-900";
@@ -619,7 +680,7 @@ export const ExamResultView: React.FC<ExamResultViewProps> = ({
                       "w-8 h-8 rounded-lg text-xs font-black border flex items-center justify-center transition-all cursor-pointer hover:scale-110 active:scale-95",
                       statusClass
                     )}
-                    title={`Câu ${idx + 1}: ${isCorrect ? 'Đúng' : 'Sai'}`}
+                    title={`Câu ${idx + 1}: ${isPending ? 'Chờ chấm Tự luận' : isCorrect ? 'Đúng' : isPartiallyCorrect ? 'Đúng một phần' : 'Sai'}`}
                   >
                     {idx + 1}
                   </button>
@@ -642,6 +703,21 @@ export const ExamResultView: React.FC<ExamResultViewProps> = ({
             >
               Tất cả ({examQuestions.length})
             </button>
+            {pendingCount > 0 && (
+              <button
+                type="button"
+                onClick={() => setReviewFilter('pending')}
+                className={cn(
+                  "px-3.5 py-1.5 rounded-xl text-xs font-bold transition-all cursor-pointer flex items-center gap-1.5",
+                  reviewFilter === 'pending'
+                    ? "bg-amber-500 text-white shadow-sm"
+                    : "bg-secondary text-amber-700 dark:text-amber-300 hover:bg-amber-100 dark:hover:bg-amber-950/40"
+                )}
+              >
+                <AlertTriangle size={14} />
+                Chờ tự chấm ({pendingCount})
+              </button>
+            )}
             <button
               type="button"
               onClick={() => setReviewFilter('incorrect')}
@@ -675,8 +751,10 @@ export const ExamResultView: React.FC<ExamResultViewProps> = ({
             {filteredQuestions.map((q, qIdx) => {
               const globalIdx = examQuestions.findIndex(item => item.id === q.id);
               const attempt = examResult.attempts[q.id];
-              const isCorrect = attempt?.isCorrect;
-              const isPartiallyCorrect = !isCorrect && (attempt?.earnedPoints ?? 0) > 0;
+              const isOpenEnded = isOpenEndedConstructedQuestion(q);
+              const isPendingEssay = attempt?.gradingStatus === 'pending';
+              const isCorrect = !isPendingEssay && attempt?.isCorrect;
+              const isPartiallyCorrect = !isPendingEssay && !isCorrect && (attempt?.earnedPoints ?? 0) > 0;
               const solution = getSolutionForQuestion(q.id);
               const isExpanded = expandedSolutionId[q.id];
               const hasSubmitted = !!(attempt && (attempt.userAnswer?.trim() !== '' || (attempt.proofImages && attempt.proofImages.length > 0)));
@@ -772,13 +850,21 @@ export const ExamResultView: React.FC<ExamResultViewProps> = ({
                             <BookOpen size={12} /> Xem bài đọc
                           </button>
                         )}
-                        {isCorrect ? (
+                        {isPendingEssay ? (
+                          <span className="text-[10px] bg-amber-100 dark:bg-amber-950 text-amber-700 dark:text-amber-300 font-bold px-2.5 py-0.5 rounded-full uppercase tracking-wider flex items-center gap-1">
+                            <AlertTriangle size={11} /> Chờ Barem/AI · {attempt?.maxPoints ?? q.points ?? 1}đ
+                          </span>
+                        ) : isOpenEnded ? (
+                          <span className="text-[10px] bg-purple-100 dark:bg-purple-950 text-purple-700 dark:text-purple-300 font-bold px-2.5 py-0.5 rounded-full uppercase tracking-wider flex items-center gap-1">
+                            <CheckCircle size={11} /> {attempt?.gradingMode === 'ai' ? 'AI chấm' : 'Tự chấm'} · {Math.round((attempt?.earnedPoints ?? 0) * 100) / 100}/{attempt?.maxPoints ?? q.points ?? 1}đ
+                          </span>
+                        ) : isCorrect ? (
                           <span className="text-[10px] bg-emerald-100 dark:bg-emerald-950 text-emerald-600 dark:text-emerald-400 font-bold px-2.5 py-0.5 rounded-full uppercase tracking-wider flex items-center gap-1">
                             <CheckCircle size={11} /> Đúng
                           </span>
                         ) : isPartiallyCorrect ? (
                           <span className="text-[10px] bg-amber-100 dark:bg-amber-950 text-amber-600 dark:text-amber-400 font-bold px-2.5 py-0.5 rounded-full uppercase tracking-wider flex items-center gap-1">
-                            <AlertTriangle size={11} /> Đúng một phần · {Math.round((attempt?.earnedPoints ?? 0) * 10) / 10}/{attempt?.maxPoints ?? q.points ?? 1} điểm
+                            <AlertTriangle size={11} /> Đúng một phần · {Math.round((attempt?.earnedPoints ?? 0) * 100) / 100}/{attempt?.maxPoints ?? q.points ?? 1} điểm
                           </span>
                         ) : (
                           <span className="text-[10px] bg-rose-100 dark:bg-rose-950 text-rose-600 dark:text-rose-400 font-bold px-2.5 py-0.5 rounded-full uppercase tracking-wider flex items-center gap-1">
@@ -831,25 +917,93 @@ export const ExamResultView: React.FC<ExamResultViewProps> = ({
                       </div>
                     )}
 
-                    {/* Non-options format */}
-                    {(!q.options || q.options.length === 0) && (
-                      <div className="grid grid-cols-1 sm:grid-cols-2 gap-2.5 text-xs font-bold mt-2">
-                        <div className="p-3 bg-secondary/30 rounded-xl border border-border/40">
-                          <span className="text-[10px] text-muted-foreground block mb-1 uppercase tracking-wider">Bài làm của bạn:</span>
-                          <span className={isCorrect
-                            ? 'text-emerald-600 dark:text-emerald-400'
-                            : isPartiallyCorrect
-                              ? 'text-amber-600 dark:text-amber-400'
-                              : 'text-rose-600 dark:text-rose-400'}>
-                            <LatexRenderer text={studentAnsText} />
-                          </span>
-                        </div>
-                        <div className="p-3 bg-secondary/30 rounded-xl border border-border/40">
-                          <span className="text-[10px] text-muted-foreground block mb-1 uppercase tracking-wider">Đáp án đúng:</span>
-                          <span className="text-primary font-bold">
-                            <LatexRenderer text={correctAnsText} />
-                          </span>
-                        </div>
+                    {/* Open-ended Essay Tier 2 (Self-Check Rubric + Optional AI Grading) */}
+                    {isOpenEnded && (
+                      <EssayGradingPanel
+                        question={q}
+                        attempt={attempt}
+                        solution={solution}
+                        user={user}
+                        localImages={localProofImagesByQuestion[q.id] ?? []}
+                        onAddProofImages={onAddProofImages}
+                        onRemoveProofImage={onRemoveProofImage}
+                        onUpdateEssayGrading={onUpdateEssayGrading}
+                      />
+                    )}
+
+                    {/* Non-options format (auto-graded short answer / true-false / structured essay Tier 1) */}
+                    {(!q.options || q.options.length === 0) && !isOpenEnded && (
+                      <div className="space-y-3 mt-2">
+                        {q.answerSchema && attempt?.partResults ? (
+                          <div className="grid grid-cols-1 sm:grid-cols-2 gap-2.5 text-xs">
+                            {q.answerSchema.fields.map((field) => {
+                              const part = attempt.partResults?.[field.key];
+                              const isChoiceField = field.valueType === 'choice';
+                              const formatPartVal = (val: string, emptyFallback: string) => {
+                                if (!val) return emptyFallback;
+                                if (isChoiceField) return val.toUpperCase() === 'Đ' || val.toUpperCase() === 'D' ? 'Đúng' : 'Sai';
+                                return val;
+                              };
+                              const studentFieldVal = formatPartVal(attempt.finalAnswer?.[field.key]?.trim() || '', '(Chưa điền)');
+                              const rawExpected = q.correctFinalAnswer?.[field.key] ?? (q.answerSchema?.fields.length === 1 ? q.correctAnswer : '');
+                              const expectedFieldVal = formatPartVal(rawExpected, '');
+                              return (
+                                <div
+                                  key={field.key}
+                                  className={cn(
+                                    'p-3 rounded-xl border space-y-1',
+                                    part?.isCorrect
+                                      ? 'border-emerald-500/30 bg-emerald-500/[0.04]'
+                                      : 'border-rose-500/30 bg-rose-500/[0.04]'
+                                  )}
+                                >
+                                  <div className="flex items-center justify-between gap-2">
+                                    <span className="text-[11px] font-bold text-foreground">
+                                      <LatexRenderer text={field.label} />
+                                    </span>
+                                    <span className={cn(
+                                      'text-[10px] font-black px-2 py-0.5 rounded-full shrink-0',
+                                      part?.isCorrect
+                                        ? 'bg-emerald-500/15 text-emerald-700 dark:text-emerald-300'
+                                        : 'bg-rose-500/15 text-rose-700 dark:text-rose-300'
+                                    )}>
+                                      {part?.isCorrect ? `+${part.earnedPoints}đ` : `0/${part?.maxPoints ?? 0}đ`}
+                                    </span>
+                                  </div>
+                                  <div className="text-[11px] font-semibold flex flex-wrap items-center gap-2">
+                                    <span className={part?.isCorrect ? 'text-emerald-700 dark:text-emerald-300' : 'text-rose-700 dark:text-rose-300'}>
+                                      Em chọn: <LatexRenderer text={studentFieldVal} />
+                                    </span>
+                                    {!part?.isCorrect && expectedFieldVal && (
+                                      <span className="text-primary">
+                                        • Đáp án: <LatexRenderer text={expectedFieldVal} />
+                                      </span>
+                                    )}
+                                  </div>
+                                </div>
+                              );
+                            })}
+                          </div>
+                        ) : (
+                          <div className="grid grid-cols-1 sm:grid-cols-2 gap-2.5 text-xs font-bold">
+                            <div className="p-3 bg-secondary/30 rounded-xl border border-border/40">
+                              <span className="text-[10px] text-muted-foreground block mb-1 uppercase tracking-wider">Bài làm của bạn:</span>
+                              <span className={isCorrect
+                                ? 'text-emerald-600 dark:text-emerald-400'
+                                : isPartiallyCorrect
+                                  ? 'text-amber-600 dark:text-amber-400'
+                                  : 'text-rose-600 dark:text-rose-400'}>
+                                <LatexRenderer text={studentAnsText} />
+                              </span>
+                            </div>
+                            <div className="p-3 bg-secondary/30 rounded-xl border border-border/40">
+                              <span className="text-[10px] text-muted-foreground block mb-1 uppercase tracking-wider">Đáp án đúng:</span>
+                              <span className="text-primary font-bold">
+                                <LatexRenderer text={correctAnsText} />
+                              </span>
+                            </div>
+                          </div>
+                        )}
                       </div>
                     )}
 
@@ -874,8 +1028,8 @@ export const ExamResultView: React.FC<ExamResultViewProps> = ({
                       </div>
                     )}
 
-                    {/* AI Grading assistant */}
-                    {(selectedSubject === 'math' || (attempt?.proofImages && attempt.proofImages.length > 0)) && (
+                    {/* Legacy AI Grading assistant (for non-open-ended items with uploaded images or math) */}
+                    {!isOpenEnded && (selectedSubject === 'math' || (attempt?.proofImages && attempt.proofImages.length > 0)) && (
                       <div className="mt-4 p-4 rounded-xl border border-purple-500/15 bg-purple-500/5 space-y-3">
                         <div className="flex items-center justify-between gap-4">
                           <div className="flex items-center gap-1.5 text-xs font-black text-purple-600 dark:text-purple-400">
@@ -1056,6 +1210,16 @@ export const ExamResultView: React.FC<ExamResultViewProps> = ({
         modalData={activeReadingModalStimulus}
         onClose={() => setActiveReadingModalStimulus(null)}
         fontSize={passageFontSize}
+      />
+      <ExamSourceDocumentModal
+        isOpen={isSourceModalOpen}
+        onClose={() => setIsSourceModalOpen(false)}
+        examTitle={currentExam?.title || 'Đề thi thử'}
+        sourceOrganization={currentExam?.sourceOrganization}
+        province={currentExam?.province}
+        academicYear={currentExam?.academicYear}
+        sourceDocuments={currentExam?.sourceDocuments}
+        allowAnswerKeys={true}
       />
     </div>
   );

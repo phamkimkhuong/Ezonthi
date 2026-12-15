@@ -476,7 +476,12 @@ export const storageService = {
     if (!map[userId]) {
       map[userId] = [];
     }
-    map[userId].push(result);
+    const existingIdx = map[userId].findIndex(item => item.examId === result.examId);
+    if (existingIdx >= 0) {
+      map[userId][existingIdx] = result;
+    } else {
+      map[userId].push(result);
+    }
     writeToStorage(KEYS.EXAM_RESULTS, map);
   },
 

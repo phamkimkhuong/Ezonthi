@@ -19,7 +19,9 @@ import { cn } from '@/utils/cn';
 import { buildCoursePath } from '@/utils/courseRoutes';
 import { formatTime, formatCompletedDate } from '../../utils/examFormatters';
 import { buildExamPreviewSummary } from '../../utils/examPreviewModel';
+import { splitExamSourceDocuments } from '../../utils/examSourceDocuments';
 import { ExamBlueprintPreviewModal } from './ExamBlueprintPreviewModal';
+import { ExamSourceDocumentModal } from '../common/ExamSourceDocumentModal';
 import { authService } from '@/services/authService';
 import {
   Award,
@@ -37,10 +39,14 @@ import {
   ArrowRight,
   Zap,
   X,
-  Search
+  Search,
+  MapPin,
+  Building2,
+  Image as ImageIcon
 } from 'lucide-react';
 
 export type ExamTab = 'all' | 'diagnostic' | 'theory' | 'checkpoint' | 'midterm' | 'final';
+export type ExamOriginFilter = 'all' | 'system' | 'official_reference';
 
 export interface ExamIntroViewProps {
   subjectLabel: string;
@@ -101,15 +107,27 @@ export const ExamIntroView: React.FC<ExamIntroViewProps> = ({
 }) => {
   const navigate = useNavigate();
   const [activeTab, setActiveTab] = useState<ExamTab>('all');
+  const [originFilter, setOriginFilter] = useState<ExamOriginFilter>('all');
   const [isPreviewModalOpen, setIsPreviewModalOpen] = useState(false);
+  const [isSourceModalOpen, setIsSourceModalOpen] = useState(false);
 
   useEffect(() => {
     setIsPreviewModalOpen(false);
+    setIsSourceModalOpen(false);
+    setOriginFilter('all');
   }, [selectedGrade, selectedSubject]);
+
+  useEffect(() => {
+    setIsSourceModalOpen(false);
+  }, [selectedExamId]);
 
   const subjectExams = useMemo(() => {
     return mockExamsList.filter(exam => exam.subjectId === selectedSubject);
   }, [selectedSubject, mockExamsList]);
+
+  const hasProvincialExams = useMemo(() => {
+    return subjectExams.some(exam => exam.examOrigin === 'official_reference');
+  }, [subjectExams]);
 
   const availableTabs = useMemo<ExamTab[]>(() => {
     const tabs: ExamTab[] = ['all'];
@@ -125,9 +143,11 @@ export const ExamIntroView: React.FC<ExamIntroViewProps> = ({
     if (!availableTabs.includes(activeTab)) setActiveTab('all');
   }, [activeTab, availableTabs]);
 
-  // Lọc đề thi theo tab đang chọn
+  // Lọc đề thi theo tab đang chọn và nguồn đề
   const filteredExams = useMemo(() => {
     return subjectExams.filter(exam => {
+      if (originFilter === 'official_reference' && exam.examOrigin !== 'official_reference') return false;
+      if (originFilter === 'system' && exam.examOrigin === 'official_reference') return false;
       if (activeTab === 'all') return true;
       if (activeTab === 'diagnostic') return exam.kind === 'diagnostic';
       if (activeTab === 'theory') return exam.focus === 'theory';
@@ -136,7 +156,7 @@ export const ExamIntroView: React.FC<ExamIntroViewProps> = ({
       if (activeTab === 'final') return exam.kind === 'final' && exam.focus !== 'theory';
       return true;
     });
-  }, [subjectExams, activeTab]);
+  }, [subjectExams, activeTab, originFilter]);
 
   // Gộp các đề thi trùng tên (chỉ khác mã đề A/B)
   const groupedExams = useMemo(() => {
@@ -171,6 +191,10 @@ export const ExamIntroView: React.FC<ExamIntroViewProps> = ({
 
   const currentExam = mockExamsList.find(exam => exam.id === selectedExamId) || subjectExams[0];
   const currentExamSummary = currentExam ? examSummaryMap[currentExam.id] : undefined;
+  const currentExamSourceDocs = useMemo(
+    () => splitExamSourceDocuments(currentExam?.sourceDocuments, false),
+    [currentExam?.sourceDocuments],
+  );
   const currentBlueprint = currentExam?.blueprintId
     ? subjectAssessmentBlueprints.find(blueprint => blueprint.id === currentExam.blueprintId)
     : undefined;
@@ -394,6 +418,49 @@ export const ExamIntroView: React.FC<ExamIntroViewProps> = ({
             );
           })}
         </div>
+
+        {hasProvincialExams && (
+          <div className="flex flex-wrap items-center gap-2 pt-0.5">
+            <span className="text-[11px] font-bold text-muted-foreground uppercase tracking-wider mr-1">Nguồn đề:</span>
+            {([
+              { id: 'all', label: 'Tất cả nguồn', count: subjectExams.length },
+              {
+                id: 'official_reference',
+                label: 'Đề Sở GD&ĐT / Trường',
+                count: subjectExams.filter(e => e.examOrigin === 'official_reference').length
+              },
+              {
+                id: 'system',
+                label: 'Đề chuẩn luyện tập',
+                count: subjectExams.filter(e => e.examOrigin !== 'official_reference').length
+              }
+            ] as const).map(item => {
+              const active = originFilter === item.id;
+              return (
+                <button
+                  key={item.id}
+                  type="button"
+                  onClick={() => setOriginFilter(item.id)}
+                  className={cn(
+                    'px-3 py-1.5 rounded-lg text-xs font-bold transition-all cursor-pointer inline-flex items-center gap-1.5 border',
+                    active
+                      ? 'bg-emerald-600 text-white border-emerald-600 shadow-2xs'
+                      : 'bg-card text-muted-foreground hover:text-foreground border-border/70'
+                  )}
+                >
+                  {item.id === 'official_reference' && <MapPin size={12} />}
+                  <span>{item.label}</span>
+                  <span className={cn(
+                    'text-[10px] px-1.5 rounded-full font-extrabold',
+                    active ? 'bg-white/20 text-white' : 'bg-secondary text-muted-foreground'
+                  )}>
+                    {item.count}
+                  </span>
+                </button>
+              );
+            })}
+          </div>
+        )}
       </div>
 
       {/* Main Layout 2-Column */}
@@ -443,6 +510,13 @@ export const ExamIntroView: React.FC<ExamIntroViewProps> = ({
                           <span className={cn('rounded-md px-2 py-0.5 text-[10px] font-bold uppercase tracking-wider', getExamCategoryStyle(selectedExamInGroup))}>
                             {getExamCategoryLabel(selectedExamInGroup)}
                           </span>
+                          {(selectedExamInGroup.province || selectedExamInGroup.examOrigin === 'official_reference') && (
+                            <span className="inline-flex items-center gap-1 rounded-md bg-emerald-500/10 text-emerald-700 dark:text-emerald-300 border border-emerald-500/25 px-2 py-0.5 text-[10px] font-bold tracking-wider">
+                              <MapPin size={10} />
+                              {selectedExamInGroup.province || 'Đề Sở/Trường'}
+                              {selectedExamInGroup.academicYear ? ` · ${selectedExamInGroup.academicYear}` : ''}
+                            </span>
+                          )}
                           {getDifficultyBandLabel(selectedExamInGroup) && (
                             <span className="rounded-md bg-muted text-muted-foreground px-2 py-0.5 text-[9px] font-semibold uppercase tracking-wider">
                               {getDifficultyBandLabel(selectedExamInGroup)}
@@ -457,22 +531,30 @@ export const ExamIntroView: React.FC<ExamIntroViewProps> = ({
                         </div>
 
                         {isGroupSelected ? (
-                          <span className="inline-flex items-center gap-1 px-2 py-0.5 rounded-md bg-primary text-primary-foreground text-[10px] font-bold tracking-wider uppercase shadow-2xs">
+                          <span className="inline-flex items-center gap-1 px-2 py-0.5 rounded-md bg-primary text-primary-foreground text-[10px] font-bold tracking-wider uppercase shadow-2xs shrink-0">
                             <Check size={11} strokeWidth={3} /> Đang chọn
                           </span>
                         ) : (
                           group.exams.length > 1 && (
-                            <span className="text-[10px] text-muted-foreground font-semibold bg-muted px-2 py-0.5 rounded-md uppercase tracking-wider">
+                            <span className="text-[10px] text-muted-foreground font-semibold bg-muted px-2 py-0.5 rounded-md uppercase tracking-wider shrink-0">
                               {group.exams.length} mã đề
                             </span>
                           )
                         )}
                       </div>
 
-                      {/* Exam Title */}
-                      <h4 className="font-bold text-sm sm:text-base text-foreground line-clamp-2 leading-snug group-hover:text-primary transition-colors">
-                        {group.baseTitle}
-                      </h4>
+                      {/* Exam Title & Source */}
+                      <div className="space-y-1">
+                        <h4 className="font-bold text-sm sm:text-base text-foreground line-clamp-2 leading-snug group-hover:text-primary transition-colors">
+                          {group.baseTitle}
+                        </h4>
+                        {selectedExamInGroup.sourceOrganization && (
+                          <p className="text-[11px] font-semibold text-muted-foreground flex items-center gap-1.5 truncate">
+                            <Building2 size={12} className="shrink-0 text-emerald-600 dark:text-emerald-400" />
+                            <span className="truncate">{selectedExamInGroup.sourceOrganization}</span>
+                          </p>
+                        )}
+                      </div>
                     </div>
 
                     {/* Variant selector & footer */}
@@ -560,10 +642,42 @@ export const ExamIntroView: React.FC<ExamIntroViewProps> = ({
                   Chi tiết đề thi
                 </CardTitle>
                 <span className="text-[10px] font-bold px-2 py-0.5 rounded-md bg-secondary text-secondary-foreground uppercase">
-                  Mã {currentExam.formCode || 'A'}
+                  {currentExam.formCode ? `Mã ${currentExam.formCode}` : currentExam.examOrigin === 'official_reference' ? 'Đề Sở/Trường' : 'Mã A'}
                 </span>
               </CardHeader>
               <CardContent className="p-5 space-y-4">
+                {(currentExam.sourceOrganization || currentExam.province || currentExam.academicYear || currentExamSourceDocs.examPages.length > 0) && (
+                  <div className="rounded-xl border border-emerald-500/20 bg-emerald-500/[0.05] px-3.5 py-2.5 text-xs space-y-1">
+                    {(currentExam.sourceOrganization || currentExam.province || currentExam.academicYear) && (
+                      <>
+                        <div className="font-bold text-emerald-800 dark:text-emerald-300 flex items-center gap-1.5">
+                          <Building2 size={13} className="shrink-0" />
+                          <span>{currentExam.sourceOrganization || 'Đề thi thực tế'}</span>
+                        </div>
+                        {(currentExam.province || currentExam.academicYear) && (
+                          <div className="text-[11px] font-semibold text-emerald-700/80 dark:text-emerald-300/80 flex items-center gap-1.5">
+                            <MapPin size={11} className="shrink-0" />
+                            <span>
+                              {[currentExam.province, currentExam.academicYear ? `Năm học ${currentExam.academicYear}` : ''].filter(Boolean).join(' · ')}
+                            </span>
+                          </div>
+                        )}
+                      </>
+                    )}
+                    {currentExamSourceDocs.examPages.length > 0 && (
+                      <Button
+                        type="button"
+                        variant="outline"
+                        size="sm"
+                        onClick={() => setIsSourceModalOpen(true)}
+                        className="mt-1.5 w-full h-8 rounded-lg border-emerald-500/35 bg-background/85 hover:bg-emerald-500/10 text-emerald-700 dark:text-emerald-300 text-[11px] font-bold cursor-pointer gap-1.5 shadow-2xs"
+                      >
+                        <ImageIcon size={13} />
+                        <span>Xem ảnh đề gốc ({currentExamSourceDocs.examPages.length} trang)</span>
+                      </Button>
+                    )}
+                  </div>
+                )}
                 {/* 4 Metric Tiles */}
                 <div className="grid grid-cols-2 gap-2.5">
                   {/* Thời gian */}
@@ -618,10 +732,10 @@ export const ExamIntroView: React.FC<ExamIntroViewProps> = ({
                     </div>
                     <div className="min-w-0">
                       <span className="text-[10px] font-bold text-muted-foreground block tracking-wider uppercase truncate">
-                        Mã đề
+                        {currentExam.formCode ? 'Mã đề' : 'Phiên bản'}
                       </span>
                       <span className="text-xs sm:text-sm font-black text-foreground">
-                        Mã {currentExam.formCode || 'A'}
+                        {currentExam.formCode ? `Mã ${currentExam.formCode}` : 'Đề gốc'}
                       </span>
                     </div>
                   </div>
@@ -879,6 +993,16 @@ export const ExamIntroView: React.FC<ExamIntroViewProps> = ({
             onStartExam();
           }
         }}
+      />
+      <ExamSourceDocumentModal
+        isOpen={isSourceModalOpen}
+        onClose={() => setIsSourceModalOpen(false)}
+        examTitle={currentExam?.title || 'Đề thi tham khảo'}
+        sourceOrganization={currentExam?.sourceOrganization}
+        province={currentExam?.province}
+        academicYear={currentExam?.academicYear}
+        sourceDocuments={currentExam?.sourceDocuments}
+        allowAnswerKeys={false}
       />
     </div>
   );

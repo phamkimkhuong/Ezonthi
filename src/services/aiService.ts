@@ -22,7 +22,8 @@ export interface CallGeminiParams {
   taskType?: 'tutor' | 'proof_grading';
 }
 
-const normalizeAiEvaluation = (parsed: any): AiEvaluation => {
+const normalizeAiEvaluation = (parsed: any, maxPoints = 10): AiEvaluation => {
+  const targetScale = Number.isFinite(maxPoints) && maxPoints > 0 ? maxPoints : 10;
   if (!parsed || typeof parsed !== 'object') {
     return {
       isCorrect: false,
@@ -33,20 +34,20 @@ const normalizeAiEvaluation = (parsed: any): AiEvaluation => {
   }
 
   const keys = Object.keys(parsed);
-  
+
   // Tự động tìm nhận xét tổng quan (Là String dài nhất ở root)
-  const summaryFeedback = 
-    parsed.summaryFeedback || 
-    parsed.comment || 
-    parsed.feedback || 
-    keys.find(k => typeof parsed[k] === 'string' && parsed[k].length > 20) || 
+  const summaryFeedback =
+    parsed.summaryFeedback ||
+    parsed.comment ||
+    parsed.feedback ||
+    keys.find(k => typeof parsed[k] === 'string' && parsed[k].length > 20) ||
     'Đã hoàn thành chấm bài.';
 
   // Tự động tìm mảng chứa các bước chấm điểm (Là Array duy nhất ở root)
-  const stepsArray = 
-    parsed.stepsEvaluation || 
-    parsed.steps || 
-    Object.values(parsed).find(val => Array.isArray(val)) || 
+  const stepsArray =
+    parsed.stepsEvaluation ||
+    parsed.steps ||
+    Object.values(parsed).find(val => Array.isArray(val)) ||
     [];
 
   // Chuẩn hóa từng phần tử trong mảng bước giải
@@ -60,10 +61,9 @@ const normalizeAiEvaluation = (parsed: any): AiEvaluation => {
       };
     }
     const sKeys = Object.keys(s);
-    // Tên bước giải thường là String ngắn, nhận xét từng bước thường là String dài
     const title = s.title || s.step || s.name || sKeys.find(k => typeof s[k] === 'string' && s[k].length < 50) || `Bước ${idx + 1}`;
     const feedback = s.feedback || s.comment || s.desc || sKeys.find(k => typeof s[k] === 'string' && s[k].length >= 50) || 'Không có nhận xét chi tiết.';
-    
+
     return {
       stepOrder: typeof s.stepOrder === 'number' ? s.stepOrder : (idx + 1),
       title,
@@ -73,9 +73,12 @@ const normalizeAiEvaluation = (parsed: any): AiEvaluation => {
     };
   });
 
+  const rawScore = typeof parsed.score === 'number' && Number.isFinite(parsed.score) ? parsed.score : 0;
+  const clampedScore = Math.min(targetScale, Math.max(0, Math.round(rawScore * 100) / 100));
+
   return {
-    isCorrect: typeof parsed.isCorrect === 'boolean' ? parsed.isCorrect : (typeof parsed.score === 'number' ? parsed.score >= 5 : false),
-    score: typeof parsed.score === 'number' ? parsed.score : 0,
+    isCorrect: typeof parsed.isCorrect === 'boolean' ? parsed.isCorrect : clampedScore >= targetScale * 0.5,
+    score: clampedScore,
     summaryFeedback,
     stepsEvaluation
   };
@@ -300,33 +303,36 @@ export const aiService = {
     question: Question,
     solution: Solution | undefined,
     studentAnswer: string,
-    image?: { data: string; mimeType: string }
+    image?: { data: string; mimeType: string },
+    options?: { maxPoints?: number }
   ): Promise<AiEvaluation> {
     const isMath = question.subjectId === 'math';
     const isChemistry = question.subjectId === 'chemistry';
     const subjectName = getSubjectName(question.subjectId);
+    const targetScale = options?.maxPoints && options.maxPoints > 0 ? options.maxPoints : 10;
+
+    const rubricSection = solution?.rubric && solution.rubric.length > 0
+      ? `\n[BAREM CHẤM ĐIỂM TỪNG Ý (TỔNG ${targetScale} ĐIỂM)]\n${solution.rubric.map((item, idx) => `- Ý ${idx + 1} (${item.points}đ): ${item.description} (Bằng chứng cần có: ${item.evidence.join('; ')})`).join('\n')}`
+      : '';
 
     const criteria = (isMath || isChemistry)
-      ? `Nhiệm vụ chấm môn ${subjectName} tự luận:
-1. Đọc và phân tích kỹ chữ viết tay hoặc văn bản trong bài làm của học sinh (đặc biệt đọc hiểu công thức toán học, ký hiệu hóa học, phương trình phản ứng hóa học từ ảnh).
-2. So sánh từng bước giải của học sinh với các bước giải mẫu dưới đây:
-${solution ? solution.detailedSteps.map(s => `- Bước ${s.order} (${s.title}): ${s.explanation}`).join('\n') : '- Đề bài không có bước giải mẫu cụ thể. Hãy tự phân tích các bước hợp lý.'}
-3. Chỉ ra bước nào học sinh làm đúng (status: 'correct'), bước nào giải sai/tính nhầm/viết sai công thức hóa học (status: 'incorrect'), và bước nào làm thiếu/quên viết vào bài (status: 'missing'), đặc biệt chú ý đến:
-   - Các công thức tính số mol, khối lượng, nồng độ (nếu có).
-   - Việc viết và cân bằng phương trình phản ứng hóa học (đối với môn Hóa học).
-   - Phần đặt Điều kiện xác định (ĐKXĐ) và đối chiếu kết quả (đối với môn Toán).
-4. Đánh giá tính đúng đắn chung 'isCorrect' (chỉ true khi toàn bộ logic giải và kết quả cuối cùng đều đúng) và tính toán điểm số 'score' trên thang điểm 10 (mỗi bước giải đúng tương ứng một phần điểm).`
-      : `Nhiệm vụ chấm môn Tiếng Anh:
-1. Đọc và phân tích kỹ câu trả lời của học sinh.
-2. Đánh giá xem câu trả lời có chính xác về ngữ pháp, cấu trúc câu và từ vựng theo yêu cầu đề bài không.
-3. Tạo 1 bước đánh giá duy nhất với stepOrder: 1, title: "Ngữ pháp & Từ vựng", đánh giá status ('correct' hoặc 'incorrect') kèm nhận xét lỗi sai nếu có.`;
+      ? `Nhiệm vụ chấm môn ${subjectName} tự luận (thang điểm tối đa: ${targetScale} điểm):
+1. Đọc và phân tích kỹ chữ viết tay hoặc văn bản trong bài làm của học sinh (đọc hiểu công thức toán học, ký hiệu hóa học, ion, phương trình phản ứng từ ảnh hoặc chữ).
+2. So sánh từng ý lập luận của học sinh với hướng dẫn chấm và Barem dưới đây (LƯU Ý QUAN TRỌNG: Học sinh có thể dùng cách giải khác; nếu lập luận khoa học, chính xác bản chất và đi đến đúng kết luận vẫn cho đủ điểm tối đa):
+${solution ? solution.detailedSteps.map(s => `- Bước ${s.order} (${s.title}): ${s.explanation}`).join('\n') : '- Đề bài không có bước giải mẫu cụ thể. Hãy tự phân tích các bước hợp lý.'}${rubricSection}
+3. Chỉ ra ý nào đúng (status: 'correct'), ý nào sai/nhầm bản chất/sai công thức (status: 'incorrect'), và ý nào bị thiếu so với barem (status: 'missing').
+4. Đánh giá 'isCorrect' (true khi đạt ít nhất 50% số điểm câu hoặc giải đúng đủ ý chính) và trả về 'score' chính xác trên thang 0 đến ${targetScale} điểm (ví dụ tối đa ${targetScale}).`
+      : `Nhiệm vụ chấm môn ${subjectName} (thang điểm tối đa: ${targetScale} điểm):
+1. Đọc và phân tích kỹ câu trả lời của học sinh theo yêu cầu đề bài và Barem.${rubricSection}
+2. Đánh giá độ chính xác kiến thức, lập luận, từ khóa hoặc ngữ pháp.
+3. Trả về từng bước đánh giá và điểm 'score' trên thang từ 0 đến ${targetScale} điểm.`;
 
-    const prompt = `Bạn là một giáo viên chấm thi môn ${subjectName} chuyên nghiệp tại Việt Nam, cực kỳ nghiêm khắc và chi tiết.
+    const prompt = `Bạn là một giáo viên chấm thi môn ${subjectName} tại Việt Nam, công tâm, chuẩn xác theo Barem Sở GD&ĐT và sẵn sàng công nhận các cách giải khác nếu đúng bản chất.
 Hãy chấm bài làm của học sinh cho câu hỏi sau đây:
 
-[ĐỀ BÀI]
+[ĐỀ BÀI (${targetScale} điểm)]
 ${question.content}
-Đáp án đúng chuẩn: ${question.correctAnswer}
+Đáp án / Ý chính chuẩn: ${solution?.finalAnswer || question.correctAnswer}
 
 [BÀI LÀM CỦA HỌC SINH]
 - Văn bản nộp: ${studentAnswer || '(Không ghi đáp án bằng chữ)'}
@@ -336,7 +342,7 @@ ${image ? '- Ảnh chụp bài làm đính kèm bên dưới.' : ''}
 ${criteria}
 
 [YÊU CẦU ĐẦU RA]
-Bạn phải trả về kết quả dưới định dạng JSON chính xác theo Schema đã cho. Nhận xét bằng tiếng Việt, thân thiện nhưng khách quan và súc tích.`;
+Bạn phải trả về kết quả dưới định dạng JSON chính xác theo Schema đã cho. Nhận xét bằng tiếng Việt, thân thiện, chỉ rõ điểm đạt được trên thang ${targetScale} điểm và lý do cộng/trừ từng ý.`;
 
     const textResponse = await this.callGemini({
       prompt,
@@ -347,8 +353,8 @@ Bạn phải trả về kết quả dưới định dạng JSON chính xác theo
         type: 'OBJECT',
         properties: {
           isCorrect: { type: 'BOOLEAN' },
-          score: { type: 'NUMBER', description: 'Điểm số của học sinh trên thang 10 (ví dụ: 8.5)' },
-          summaryFeedback: { type: 'STRING', description: 'Lời nhận xét tổng quan ngắn gọn (2-3 câu)' },
+          score: { type: 'NUMBER', description: `Điểm số của học sinh trên thang từ 0 đến ${targetScale} (tối đa ${targetScale})` },
+          summaryFeedback: { type: 'STRING', description: 'Lời nhận xét tổng quan ngắn gọn (2-4 câu)' },
           stepsEvaluation: {
             type: 'ARRAY',
             items: {
@@ -356,12 +362,12 @@ Bạn phải trả về kết quả dưới định dạng JSON chính xác theo
               properties: {
                 stepOrder: { type: 'INTEGER' },
                 title: { type: 'STRING' },
-                status: { 
-                  type: 'STRING', 
-                  enum: ['correct', 'incorrect', 'missing'] 
+                status: {
+                  type: 'STRING',
+                  enum: ['correct', 'incorrect', 'missing']
                 },
                 studentContent: { type: 'STRING', description: 'Nội dung học sinh viết tương ứng với bước này (nếu có)' },
-                feedback: { type: 'STRING', description: 'Nhận xét chi tiết cho bước này, chỉ rõ lỗi sai hoặc lý do thiếu' }
+                feedback: { type: 'STRING', description: 'Nhận xét chi tiết cho ý/bước này, chỉ rõ lỗi sai hoặc lý do thiếu' }
               },
               required: ['stepOrder', 'title', 'status', 'feedback']
             }
@@ -384,23 +390,24 @@ Bạn phải trả về kết quả dưới định dạng JSON chính xác theo
     try {
       const cleanedText = cleanJson(textResponse.trim());
       const parsed = JSON.parse(cleanedText);
-      return normalizeAiEvaluation(parsed);
+      return normalizeAiEvaluation(parsed, targetScale);
     } catch (err) {
       console.error("Lỗi parse JSON kết quả chấm của Gemini:", textResponse, err);
       try {
         const cleaned = cleanJson(textResponse.replace(/```json/g, '').replace(/```/g, '').trim());
         const parsed = JSON.parse(cleaned);
-        return normalizeAiEvaluation(parsed);
+        return normalizeAiEvaluation(parsed, targetScale);
       } catch {
+        const fallbackPass = textResponse.toLowerCase().includes('"iscorrect": true') || textResponse.toLowerCase().includes('"iscorrect":true');
         return {
-          isCorrect: textResponse.toLowerCase().includes('"iscorrect": true') || textResponse.toLowerCase().includes('"iscorrect":true'),
-          score: textResponse.toLowerCase().includes('"iscorrect": true') ? 10 : 5,
+          isCorrect: fallbackPass,
+          score: fallbackPass ? targetScale : 0,
           summaryFeedback: textResponse.substring(0, 200) || 'Đã chấm bài làm.',
           stepsEvaluation: [
             {
               stepOrder: 1,
               title: "Đánh giá bài làm",
-              status: textResponse.toLowerCase().includes('"iscorrect": true') ? 'correct' : 'incorrect',
+              status: fallbackPass ? 'correct' : 'incorrect',
               feedback: 'Đã hoàn thành phân tích bài làm.'
             }
           ]

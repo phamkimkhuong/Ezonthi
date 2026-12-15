@@ -46,6 +46,16 @@ export interface AnswerField {
   placeholder?: string;
   hint?: string;
   required?: boolean;
+  /** Các cách viết tương đương được chấp nhận riêng cho ô nhập này (ví dụ: '1' hoặc '1e'). */
+  acceptedValues?: string[];
+  /** Văn bản hiển thị liền trước ô nhập (chế độ điền trực tiếp vào công thức/câu). */
+  inlineBefore?: string;
+  /** Văn bản hiển thị liền sau ô nhập (chế độ điền trực tiếp vào công thức/câu). */
+  inlineAfter?: string;
+  /** Độ rộng gợi ý cho ô nhập gọn trong câu/công thức. */
+  inputWidth?: 'xs' | 'sm' | 'md' | 'lg';
+  /** Trải ô inline hết 1 hàng khi là cả phương trình/câu đầy đủ. */
+  fullWidth?: boolean;
 }
 
 export interface AnswerSchema {
@@ -501,6 +511,17 @@ export interface UserProgress {
   lastUpdatedAt: string;
 }
 
+export type ExamSourceDocumentKind = 'exam_page' | 'answer_key';
+
+export interface ExamSourceDocument {
+  id?: string;
+  label: string;
+  /** Đường dẫn tương đối trên R2 (ví dụ: exams/grade10/chemistry/...) hoặc URL tuyệt đối */
+  path: string;
+  kind: ExamSourceDocumentKind;
+  pageNumber?: number;
+}
+
 export interface MockExam {
   id: string;
   subjectId: SubjectCode;
@@ -508,6 +529,11 @@ export interface MockExam {
   duration: number; // đơn vị: phút
   questionIds: string[];
   createdAt: string;
+  /** Nguồn đề tham khảo của trường THPT / Sở GD&ĐT (nếu có). */
+  province?: string;
+  sourceOrganization?: string;
+  academicYear?: string;
+  examOrigin?: 'system' | 'official_reference';
   kind?: AssessmentKind;
   focus?: AssessmentFocus;
   theoryScope?: TheoryAssessmentScope;
@@ -526,6 +552,8 @@ export interface MockExam {
   /** Truy vết đề về đúng ma trận và phiên bản dùng để biên soạn đề. */
   blueprintId?: string;
   assessmentVersion?: string;
+  /** Danh sách ảnh đề gốc / hướng dẫn chấm (nếu có) để học sinh đối chiếu độ xác thực. */
+  sourceDocuments?: ExamSourceDocument[];
 }
 
 export interface ExamResult {
@@ -549,6 +577,9 @@ export interface ExamResult {
     proofImages?: ProofImage[];
     isCorrect: boolean;
     gradingStatus?: 'graded' | 'pending';
+    gradingMode?: 'auto' | 'self-check' | 'ai';
+    checkedCriteriaIds?: string[];
+    aiEvaluation?: AiEvaluation;
     earnedPoints?: number;
     maxPoints?: number;
     partResults?: Record<string, {
