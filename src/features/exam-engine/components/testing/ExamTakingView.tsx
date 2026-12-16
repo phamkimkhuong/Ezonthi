@@ -8,7 +8,7 @@ import { QuestionStimulusRenderer } from '@/components/common/QuestionStimulusRe
 import { EssayProofImageDropzone } from '../common/EssayProofImageDropzone';
 import { MockExam, Question, StructuredAnswer } from '@/types';
 import type { User } from 'firebase/auth';
-import { formatTime } from '../../utils/examFormatters';
+import { formatTime, formatExamCardTitle, formatExamCategoryLabel } from '../../utils/examFormatters';
 import { ExamSectionView } from '../../utils/examMatrix';
 import { isAnswerComplete, isOpenEndedConstructedQuestion } from '@/utils/answerValidator';
 import { LocalProofImage } from '@/utils/proofImages';
@@ -112,11 +112,13 @@ export const ExamTakingView: React.FC<ExamTakingViewProps> = ({
                 </span>
                 <span className="text-xs text-muted-foreground hidden sm:inline">•</span>
                 <span className="text-xs font-bold text-muted-foreground hidden sm:inline">
-                  {currentExam?.formCode ? `Mã ${currentExam.formCode}` : currentExam?.sourceOrganization || 'Đề gốc'}
+                  {currentExam
+                    ? [formatExamCategoryLabel(currentExam), currentExam.formCode ? `Mã ${currentExam.formCode}` : ''].filter(Boolean).join(' · ')
+                    : 'Đề gốc'}
                 </span>
               </div>
               <h3 className="truncate text-sm sm:text-base font-black text-foreground mt-0.5">
-                {currentExam?.title ?? `Bài kiểm tra ${subjectLabel}`}
+                {currentExam ? formatExamCardTitle(currentExam) : `Bài kiểm tra ${subjectLabel}`}
               </h3>
             </div>
 

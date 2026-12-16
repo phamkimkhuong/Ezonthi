@@ -11,7 +11,7 @@ import { aiService } from '@/services/aiService';
 import { authService } from '@/services/authService';
 import { calculateExamAnalysis, calculateTopicAnalysis } from '../../utils/examAnalysis';
 import { formatAnswerForDisplay, isOpenEndedConstructedQuestion } from '@/utils/answerValidator';
-import { formatTime } from '../../utils/examFormatters';
+import { formatTime, formatExamDocumentHeadline } from '../../utils/examFormatters';
 import type { LocalProofImage } from '@/utils/proofImages';
 import { cn } from '@/utils/cn';
 import { ZALO_COMMUNITY_NAME, ZALO_COMMUNITY_URL } from '@/utils/community';
@@ -1218,7 +1218,7 @@ export const ExamResultView: React.FC<ExamResultViewProps> = ({
       <ExamSourceDocumentModal
         isOpen={isSourceModalOpen}
         onClose={() => setIsSourceModalOpen(false)}
-        examTitle={currentExam?.title || 'Đề thi thử'}
+        examTitle={currentExam ? formatExamDocumentHeadline(currentExam) : 'Đề thi thử'}
         sourceOrganization={currentExam?.sourceOrganization}
         province={currentExam?.province}
         academicYear={currentExam?.academicYear}

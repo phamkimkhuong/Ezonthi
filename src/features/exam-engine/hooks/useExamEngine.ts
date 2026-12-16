@@ -13,6 +13,7 @@ import { formatAnswerForDisplay, isOpenEndedConstructedQuestion, scoreAnswer } f
 import { LocalProofImage, revokeLocalProofImages } from '@/utils/proofImages';
 import { recalculateExamResultTotals } from '../utils/examAnalysis';
 import { buildExamSections, buildQuestionPointMap } from '../utils/examMatrix';
+import { formatExamSummaryTitle } from '../utils/examFormatters';
 import { useExamTimer } from './useExamTimer';
 
 export const useExamEngine = () => {
@@ -435,7 +436,7 @@ export const useExamEngine = () => {
     const session: ActiveExamSession = {
       examId: `exam-${selectedSubject}-${Date.now()}`,
       sourceExamId: currentExam.id,
-      examTitle: currentExam.title,
+      examTitle: formatExamSummaryTitle(currentExam),
       subjectId: selectedSubject,
       grade: selectedGrade,
       questionIds: examQuestions.map(q => q.id),
@@ -558,7 +559,7 @@ export const useExamEngine = () => {
       const session: ActiveExamSession = {
         examId: `exam-${selectedSubject}-${Date.now()}`,
         sourceExamId: currentExam.id,
-        examTitle: currentExam.title,
+        examTitle: formatExamSummaryTitle(currentExam),
         subjectId: selectedSubject,
         grade: selectedGrade,
         questionIds: examQuestions.map(q => q.id),

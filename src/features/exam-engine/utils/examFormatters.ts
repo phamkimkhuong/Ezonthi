@@ -1,3 +1,6 @@
+import type { MockExam } from '@/types';
+import { inferAssessmentSemester } from '@/features/roadmap/examScopeModel';
+
 export const formatTime = (seconds: number): string => {
   const hrs = Math.floor(seconds / 3600);
   const mins = Math.floor((seconds % 3600) / 60);
@@ -27,4 +30,105 @@ export const formatCompletedDate = (isoStr?: string): string => {
   } catch {
     return isoStr;
   }
+};
+
+const COURSE_CONTEXT_SUFFIX_REGEX =
+  /\s*(?:[–·-]\s*)?(?:Toán học|Toán|Vật l[íý]|H[oó]a học|H[oó]a|Sinh học|Sinh|Tiếng Anh|Lịch sử|Khoa học tự nhiên)\s*(?:lớp\s*)?(?:9|10|11|12)\b/gi;
+const FORM_CODE_SUFFIX_REGEX = /\s*\(Mã\s+[A-Z0-9]+\)\s*$/i;
+
+/**
+ * Gọt bỏ ngữ cảnh Khối lớp / Môn học và hậu tố mã đề khỏi chuỗi tiêu đề đề thi
+ * khi trang hiện tại đã xác định rõ khối và môn đang học.
+ */
+export const stripCourseContextFromTitle = (rawTitle: string): string => {
+  return String(rawTitle || '')
+    .replace(FORM_CODE_SUFFIX_REGEX, '')
+    .replace(COURSE_CONTEXT_SUFFIX_REGEX, '')
+    .replace(/\s*[–·-]\s*$/g, '')
+    .replace(/\s{2,}/g, ' ')
+    .trim();
+};
+
+const BASE_KIND_LABELS: Record<string, string> = {
+  diagnostic: 'Chẩn đoán',
+  module_checkpoint: 'Kiểm tra Chuyên đề',
+  midterm: 'Giữa kỳ',
+  final: 'Cuối kỳ',
+  full_course: 'Tổng hợp toàn khóa',
+};
+
+/**
+ * Nhãn phân loại kỳ thi kèm học kỳ (VD: `Cuối kỳ I`, `Giữa kỳ II`).
+ */
+export const formatExamCategoryLabel = (exam: Pick<MockExam, 'id' | 'title' | 'kind' | 'focus' | 'theoryScope' | 'semester'>): string => {
+  if (exam.focus === 'theory') {
+    return exam.theoryScope === 'comprehensive' ? 'Lý thuyết tổng hợp' : 'Lý thuyết chuyên đề';
+  }
+  const baseLabel = BASE_KIND_LABELS[exam.kind ?? 'module_checkpoint'] ?? 'Kiểm tra';
+  if (exam.kind === 'midterm' || exam.kind === 'final') {
+    const sem = inferAssessmentSemester(exam);
+    if (sem === 1) return `${baseLabel} I`;
+    if (sem === 2) return `${baseLabel} II`;
+  }
+  return baseLabel;
+};
+
+/**
+ * Tiêu đề gọn cho thẻ đề thi và header panel chi tiết (mỗi thông tin chỉ xuất hiện 1 lần):
+ * - Đề Sở/Trường (`official_reference`): hiển thị tên Trường/Sở.
+ * - Đề chuẩn hệ thống (`system`): hiển thị tên kỳ/chuyên đề đã loại bỏ môn/lớp lặp lại.
+ */
+export const formatExamCardTitle = (exam: MockExam): string => {
+  if (exam.examOrigin === 'official_reference' && exam.sourceOrganization?.trim()) {
+    return exam.sourceOrganization.trim();
+  }
+  return stripCourseContextFromTitle(exam.title);
+};
+
+/**
+ * Ghi chú ngắn phân biệt tính chất đề (VD: `Khảo sát chất lượng`), bỏ qua nếu trùng với badge kỳ thi.
+ */
+export const formatExamContextualNote = (exam: MockExam): string | null => {
+  if (exam.examOrigin !== 'official_reference') return null;
+  if (/khảo\s*sát\s*chất\s*lượng/i.test(exam.title)) {
+    return 'Khảo sát chất lượng';
+  }
+  return null;
+};
+
+/**
+ * Khóa gom nhóm các mã đề song song (A/B) của cùng 1 đề mà không phụ thuộc việc nhồi tên trường vào `title`.
+ */
+export const getExamGroupKey = (exam: MockExam): string => {
+  if (exam.parallelFormGroup) return exam.parallelFormGroup;
+  if (exam.examOrigin === 'official_reference') return exam.id;
+  return stripCourseContextFromTitle(exam.title);
+};
+
+/**
+ * Tiêu đề đầy đủ không lặp môn/lớp dùng cho Modal toàn màn hình hoặc thanh nhắc bài làm dở.
+ */
+export const formatExamSummaryTitle = (exam: MockExam): string => {
+  if (exam.examOrigin === 'official_reference' && exam.sourceOrganization?.trim()) {
+    const category = formatExamCategoryLabel(exam);
+    const codePart = exam.formCode ? ` (Mã ${exam.formCode})` : '';
+    return `${category} · ${exam.sourceOrganization.trim()}${codePart}`;
+  }
+  const clean = stripCourseContextFromTitle(exam.title);
+  return exam.formCode ? `${clean} (Mã ${exam.formCode})` : clean;
+};
+
+/**
+ * Tiêu đề đề dùng riêng trong Modal ảnh tài liệu gốc (nơi header đã tách riêng dòng `sourceOrganization`).
+ */
+export const formatExamDocumentHeadline = (exam: MockExam): string => {
+  const cleanTitle = stripCourseContextFromTitle(exam.title);
+  const category = formatExamCategoryLabel(exam);
+  if (exam.examOrigin === 'official_reference') {
+    const base = /khảo\s*sát\s*chất\s*lượng/i.test(cleanTitle)
+      ? `Khảo sát chất lượng ${category}`
+      : `Đề kiểm tra ${category}`;
+    return exam.formCode ? `${base} · Mã ${exam.formCode}` : base;
+  }
+  return exam.formCode ? `${cleanTitle} · Mã ${exam.formCode}` : cleanTitle;
 };

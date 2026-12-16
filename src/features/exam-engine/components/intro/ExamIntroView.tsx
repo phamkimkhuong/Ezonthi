@@ -17,7 +17,15 @@ import { Button } from '@/components/ui/button';
 import { Card, CardHeader, CardTitle, CardContent } from '@/components/ui/card';
 import { cn } from '@/utils/cn';
 import { buildCoursePath } from '@/utils/courseRoutes';
-import { formatTime, formatCompletedDate } from '../../utils/examFormatters';
+import {
+  formatTime,
+  formatCompletedDate,
+  formatExamCategoryLabel,
+  formatExamCardTitle,
+  formatExamContextualNote,
+  formatExamDocumentHeadline,
+  getExamGroupKey,
+} from '../../utils/examFormatters';
 import { buildExamPreviewSummary } from '../../utils/examPreviewModel';
 import { splitExamSourceDocuments } from '../../utils/examSourceDocuments';
 import { ExamBlueprintPreviewModal } from './ExamBlueprintPreviewModal';
@@ -29,7 +37,6 @@ import {
   Play,
   Sparkles,
   BookOpen,
-  Target,
   ShieldCheck,
   Layers,
   RotateCcw,
@@ -37,11 +44,9 @@ import {
   FileText,
   Clock,
   ArrowRight,
-  Zap,
   X,
   Search,
   MapPin,
-  Building2,
   Image as ImageIcon
 } from 'lucide-react';
 
@@ -74,14 +79,6 @@ export interface ExamIntroViewProps {
   onDiscardActiveSession: (sourceExamId?: string) => void;
   onReviewPastResult: (examId: string, resultExamId?: string) => Promise<void>;
 }
-
-const assessmentKindLabels: Record<string, string> = {
-  diagnostic: 'Chẩn đoán',
-  module_checkpoint: 'Kiểm tra Chuyên đề',
-  midterm: 'Giữa kỳ',
-  final: 'Cuối kỳ',
-  full_course: 'Tổng hợp toàn khóa'
-};
 
 export const ExamIntroView: React.FC<ExamIntroViewProps> = ({
   subjectLabel,
@@ -162,15 +159,19 @@ export const ExamIntroView: React.FC<ExamIntroViewProps> = ({
     });
   }, [subjectExams, activeTab, originFilter]);
 
-  // Gộp các đề thi trùng tên (chỉ khác mã đề A/B)
+  // Gộp các đề thi song song (cùng parallelFormGroup hoặc cùng bộ đề mã A/B) mà không cần nhồi tên trường vào title
   const groupedExams = useMemo(() => {
-    const groups: Record<string, { baseTitle: string; exams: MockExam[] }> = {};
+    const groups: Record<string, { groupKey: string; baseTitle: string; exams: MockExam[] }> = {};
     filteredExams.forEach(exam => {
-      const baseTitle = exam.title.replace(/\s*\(Mã\s+[A-Z]\)\s*$/, '').trim();
-      if (!groups[baseTitle]) {
-        groups[baseTitle] = { baseTitle, exams: [] };
+      const groupKey = getExamGroupKey(exam);
+      if (!groups[groupKey]) {
+        groups[groupKey] = {
+          groupKey,
+          baseTitle: formatExamCardTitle(exam),
+          exams: []
+        };
       }
-      groups[baseTitle].exams.push(exam);
+      groups[groupKey].exams.push(exam);
     });
     return Object.values(groups);
   }, [filteredExams]);
@@ -236,13 +237,6 @@ export const ExamIntroView: React.FC<ExamIntroViewProps> = ({
     selectedSubject,
     isPremium,
   ]);
-
-  const getExamCategoryLabel = (exam: MockExam) => {
-    if (exam.focus === 'theory') {
-      return exam.theoryScope === 'comprehensive' ? 'Lý thuyết tổng hợp' : 'Lý thuyết chuyên đề';
-    }
-    return assessmentKindLabels[exam.kind ?? 'module_checkpoint'];
-  };
 
   const getExamCategoryStyle = (exam: MockExam) => {
     if (exam.focus === 'theory') {
@@ -488,7 +482,7 @@ export const ExamIntroView: React.FC<ExamIntroViewProps> = ({
 
                 return (
                   <div
-                    key={group.baseTitle}
+                    key={group.groupKey}
                     role="button"
                     tabIndex={0}
                     aria-pressed={isGroupSelected}
@@ -513,13 +507,18 @@ export const ExamIntroView: React.FC<ExamIntroViewProps> = ({
                       <div className="flex items-start justify-between gap-2">
                         <div className="flex flex-wrap items-center gap-1.5">
                           <span className={cn('rounded-md px-2 py-0.5 text-[10px] font-bold uppercase tracking-wider', getExamCategoryStyle(selectedExamInGroup))}>
-                            {getExamCategoryLabel(selectedExamInGroup)}
+                            {formatExamCategoryLabel(selectedExamInGroup)}
                           </span>
                           {(selectedExamInGroup.province || selectedExamInGroup.examOrigin === 'official_reference') && (
                             <span className="inline-flex items-center gap-1 rounded-md bg-emerald-500/10 text-emerald-700 dark:text-emerald-300 border border-emerald-500/25 px-2 py-0.5 text-[10px] font-bold tracking-wider">
                               <MapPin size={10} />
                               {selectedExamInGroup.province || 'Đề Sở/Trường'}
                               {selectedExamInGroup.academicYear ? ` · ${selectedExamInGroup.academicYear}` : ''}
+                            </span>
+                          )}
+                          {formatExamContextualNote(selectedExamInGroup) && (
+                            <span className="rounded-md bg-secondary text-secondary-foreground border border-border/60 px-2 py-0.5 text-[9px] font-semibold tracking-wider">
+                              {formatExamContextualNote(selectedExamInGroup)}
                             </span>
                           )}
                           {getDifficultyBandLabel(selectedExamInGroup) && (
@@ -548,17 +547,11 @@ export const ExamIntroView: React.FC<ExamIntroViewProps> = ({
                         )}
                       </div>
 
-                      {/* Exam Title & Source */}
-                      <div className="space-y-1">
+                      {/* Exam Title */}
+                      <div>
                         <h4 className="font-bold text-sm sm:text-base text-foreground line-clamp-2 leading-snug group-hover:text-primary transition-colors">
                           {group.baseTitle}
                         </h4>
-                        {selectedExamInGroup.sourceOrganization && (
-                          <p className="text-[11px] font-semibold text-muted-foreground flex items-center gap-1.5 truncate">
-                            <Building2 size={12} className="shrink-0 text-emerald-600 dark:text-emerald-400" />
-                            <span className="truncate">{selectedExamInGroup.sourceOrganization}</span>
-                          </p>
-                        )}
                       </div>
                     </div>
 
@@ -612,6 +605,12 @@ export const ExamIntroView: React.FC<ExamIntroViewProps> = ({
                             <BookOpen size={13} className="text-muted-foreground/70" />
                             <strong className="text-foreground font-semibold">{selectedExamInGroup.questionIds.length}</strong> câu
                           </span>
+                          {group.exams.length === 1 && selectedExamInGroup.formCode && (
+                            <>
+                              <span>•</span>
+                              <span className="font-semibold text-foreground/80">Mã {selectedExamInGroup.formCode}</span>
+                            </>
+                          )}
                         </div>
 
                         <span className={cn(
@@ -641,110 +640,40 @@ export const ExamIntroView: React.FC<ExamIntroViewProps> = ({
         <div className="lg:col-span-5 xl:col-span-4 lg:sticky lg:top-20">
           {currentExam && filteredExams.some(e => e.id === currentExam.id) ? (
             <Card className="border-border shadow-md overflow-hidden rounded-2xl bg-card">
-              <CardHeader className="p-5 pb-3 border-b border-border/40 flex flex-row items-center justify-between">
-                <CardTitle className="text-foreground text-sm font-bold flex items-center gap-2">
-                  <Award className="text-primary" size={18} />
-                  Chi tiết đề thi
-                </CardTitle>
-                <span className="text-[10px] font-bold px-2 py-0.5 rounded-md bg-secondary text-secondary-foreground uppercase">
-                  {currentExam.formCode ? `Mã ${currentExam.formCode}` : currentExam.examOrigin === 'official_reference' ? 'Đề Sở/Trường' : 'Mã A'}
-                </span>
+              <CardHeader className="p-5 pb-3.5 border-b border-border/50 flex flex-row items-start justify-between gap-3">
+                <div className="min-w-0 space-y-1">
+                  <CardTitle className="text-foreground text-sm sm:text-base font-extrabold leading-snug">
+                    {formatExamCardTitle(currentExam)}
+                  </CardTitle>
+                  <p className="text-[11px] font-medium text-muted-foreground leading-relaxed">
+                    {[
+                      formatExamCategoryLabel(currentExam),
+                      currentExam.province,
+                      currentExam.academicYear ? `Năm học ${currentExam.academicYear}` : '',
+                      `${currentExam.duration} phút`,
+                      `${currentExam.questionIds.length} câu`,
+                    ].filter(Boolean).join(' · ')}
+                  </p>
+                </div>
+                {(currentExam.formCode || currentExam.examOrigin !== 'official_reference') && (
+                  <span className="text-[10px] font-bold px-2 py-0.5 rounded-md bg-secondary text-secondary-foreground uppercase shrink-0">
+                    {currentExam.formCode ? `Mã ${currentExam.formCode}` : 'Mã A'}
+                  </span>
+                )}
               </CardHeader>
               <CardContent className="p-5 space-y-4">
-                {(currentExam.sourceOrganization || currentExam.province || currentExam.academicYear || currentExamSourceDocs.examPages.length > 0) && (
-                  <div className="rounded-xl border border-emerald-500/20 bg-emerald-500/[0.05] px-3.5 py-2.5 text-xs space-y-1">
-                    {(currentExam.sourceOrganization || currentExam.province || currentExam.academicYear) && (
-                      <>
-                        <div className="font-bold text-emerald-800 dark:text-emerald-300 flex items-center gap-1.5">
-                          <Building2 size={13} className="shrink-0" />
-                          <span>{currentExam.sourceOrganization || 'Đề thi thực tế'}</span>
-                        </div>
-                        {(currentExam.province || currentExam.academicYear) && (
-                          <div className="text-[11px] font-semibold text-emerald-700/80 dark:text-emerald-300/80 flex items-center gap-1.5">
-                            <MapPin size={11} className="shrink-0" />
-                            <span>
-                              {[currentExam.province, currentExam.academicYear ? `Năm học ${currentExam.academicYear}` : ''].filter(Boolean).join(' · ')}
-                            </span>
-                          </div>
-                        )}
-                      </>
-                    )}
-                    {currentExamSourceDocs.examPages.length > 0 && (
-                      <Button
-                        type="button"
-                        variant="outline"
-                        size="sm"
-                        onClick={() => setIsSourceModalOpen(true)}
-                        className="mt-1.5 w-full h-8 rounded-lg border-emerald-500/35 bg-background/85 hover:bg-emerald-500/10 text-emerald-700 dark:text-emerald-300 text-[11px] font-bold cursor-pointer gap-1.5 shadow-2xs"
-                      >
-                        <ImageIcon size={13} />
-                        <span>Xem ảnh đề gốc ({currentExamSourceDocs.examPages.length} trang)</span>
-                      </Button>
-                    )}
-                  </div>
+                {currentExamSourceDocs.examPages.length > 0 && (
+                  <Button
+                    type="button"
+                    variant="outline"
+                    size="sm"
+                    onClick={() => setIsSourceModalOpen(true)}
+                    className="w-full h-9 rounded-xl border-emerald-500/35 bg-emerald-500/[0.06] hover:bg-emerald-500/12 text-emerald-700 dark:text-emerald-300 text-xs font-bold cursor-pointer gap-1.5"
+                  >
+                    <ImageIcon size={14} />
+                    <span>Xem ảnh đề gốc ({currentExamSourceDocs.examPages.length} trang)</span>
+                  </Button>
                 )}
-                {/* 4 Metric Tiles */}
-                <div className="grid grid-cols-2 gap-2.5">
-                  {/* Thời gian */}
-                  <div className="p-3 rounded-xl border border-border/60 bg-secondary/30 flex items-center gap-2.5">
-                    <div className="w-8 h-8 rounded-lg bg-amber-500/10 border border-amber-500/20 text-amber-600 dark:text-amber-400 flex items-center justify-center shrink-0">
-                      <Timer size={15} />
-                    </div>
-                    <div className="min-w-0">
-                      <span className="text-[10px] font-bold text-muted-foreground block tracking-wider uppercase truncate">
-                        Thời gian
-                      </span>
-                      <span className="text-xs sm:text-sm font-black text-foreground">
-                        {currentExam.duration} <span className="text-[10px] font-normal text-muted-foreground">phút</span>
-                      </span>
-                    </div>
-                  </div>
-
-                  {/* Số câu */}
-                  <div className="p-3 rounded-xl border border-border/60 bg-secondary/30 flex items-center gap-2.5">
-                    <div className="w-8 h-8 rounded-lg bg-blue-500/10 border border-blue-500/20 text-blue-600 dark:text-blue-400 flex items-center justify-center shrink-0">
-                      <BookOpen size={15} />
-                    </div>
-                    <div className="min-w-0">
-                      <span className="text-[10px] font-bold text-muted-foreground block tracking-wider uppercase truncate">
-                        Số câu hỏi
-                      </span>
-                      <span className="text-xs sm:text-sm font-black text-foreground">
-                        {currentExam.questionIds.length} <span className="text-[10px] font-normal text-muted-foreground">câu</span>
-                      </span>
-                    </div>
-                  </div>
-
-                  {/* Trọng tâm */}
-                  <div className="p-3 rounded-xl border border-border/60 bg-secondary/30 flex items-center gap-2.5">
-                    <div className="w-8 h-8 rounded-lg bg-indigo-500/10 border border-indigo-500/20 text-indigo-600 dark:text-indigo-400 flex items-center justify-center shrink-0">
-                      <Target size={15} />
-                    </div>
-                    <div className="min-w-0">
-                      <span className="text-[10px] font-bold text-muted-foreground block tracking-wider uppercase truncate">
-                        Đánh giá
-                      </span>
-                      <span className="text-xs sm:text-sm font-black text-foreground truncate block">
-                        {getExamCategoryLabel(currentExam)}
-                      </span>
-                    </div>
-                  </div>
-
-                  {/* Mã đề */}
-                  <div className="p-3 rounded-xl border border-border/60 bg-secondary/30 flex items-center gap-2.5">
-                    <div className="w-8 h-8 rounded-lg bg-emerald-500/10 border border-emerald-500/20 text-emerald-600 dark:text-emerald-400 flex items-center justify-center shrink-0">
-                      <Zap size={15} />
-                    </div>
-                    <div className="min-w-0">
-                      <span className="text-[10px] font-bold text-muted-foreground block tracking-wider uppercase truncate">
-                        {currentExam.formCode ? 'Mã đề' : 'Phiên bản'}
-                      </span>
-                      <span className="text-xs sm:text-sm font-black text-foreground">
-                        {currentExam.formCode ? `Mã ${currentExam.formCode}` : 'Đề gốc'}
-                      </span>
-                    </div>
-                  </div>
-                </div>
 
                 {/* Lịch sử làm đề này */}
                 {currentExamSummary && (
@@ -1012,7 +941,7 @@ export const ExamIntroView: React.FC<ExamIntroViewProps> = ({
       <ExamSourceDocumentModal
         isOpen={isSourceModalOpen}
         onClose={() => setIsSourceModalOpen(false)}
-        examTitle={currentExam?.title || 'Đề thi tham khảo'}
+        examTitle={currentExam ? formatExamDocumentHeadline(currentExam) : 'Đề thi tham khảo'}
         sourceOrganization={currentExam?.sourceOrganization}
         province={currentExam?.province}
         academicYear={currentExam?.academicYear}

@@ -9,6 +9,7 @@ import type {
   UserAttempt,
 } from '@/types';
 import { buildExamSections, buildQuestionPointMap } from './examMatrix';
+import { formatExamSummaryTitle } from './examFormatters';
 import {
   evaluateCoreFoundation,
   inferAssessmentSemester,
@@ -394,8 +395,8 @@ export const buildExamPreviewSummary = ({
 
   return {
     examId: exam.id,
-    examTitle: exam.title,
-    formCode: exam.formCode || 'A',
+    examTitle: formatExamSummaryTitle(exam),
+    formCode: exam.formCode || '',
     duration: exam.duration,
     totalQuestions,
     totalPoints: safeTotalPoints,
