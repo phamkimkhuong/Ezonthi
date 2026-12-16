@@ -220,7 +220,8 @@ const assessmentQuestions = [
   ...readExport(path.join(physicsRoot, 'assessments', 'midterm2', 'questionsFormA.ts'), 'physicsMidterm2QuestionsFormA'),
   ...readExport(path.join(physicsRoot, 'assessments', 'midterm2', 'questionsFormB.ts'), 'physicsMidterm2QuestionsFormB'),
   ...readExport(path.join(physicsRoot, 'assessments', 'final2', 'questionsFormA.ts'), 'physicsFinal2QuestionsFormA'),
-  ...readExport(path.join(physicsRoot, 'assessments', 'final2', 'questionsFormB.ts'), 'physicsFinal2QuestionsFormB')
+  ...readExport(path.join(physicsRoot, 'assessments', 'final2', 'questionsFormB.ts'), 'physicsFinal2QuestionsFormB'),
+  ...readExport(path.join(physicsRoot, 'assessments', 'provincial', 'hauLoc1Questions.ts'), 'hauLoc1Ck1Questions')
 ];
 const assessmentSolutions = [
   ...readExport(path.join(physicsRoot, 'assessments', 'midterm1', 'solutionsFormA.ts'), 'physicsMidterm1SolutionsFormA'),
@@ -230,7 +231,8 @@ const assessmentSolutions = [
   ...readExport(path.join(physicsRoot, 'assessments', 'midterm2', 'solutionsFormA.ts'), 'physicsMidterm2SolutionsFormA'),
   ...readExport(path.join(physicsRoot, 'assessments', 'midterm2', 'solutionsFormB.ts'), 'physicsMidterm2SolutionsFormB'),
   ...readExport(path.join(physicsRoot, 'assessments', 'final2', 'solutionsFormA.ts'), 'physicsFinal2SolutionsFormA'),
-  ...readExport(path.join(physicsRoot, 'assessments', 'final2', 'solutionsFormB.ts'), 'physicsFinal2SolutionsFormB')
+  ...readExport(path.join(physicsRoot, 'assessments', 'final2', 'solutionsFormB.ts'), 'physicsFinal2SolutionsFormB'),
+  ...readExport(path.join(physicsRoot, 'assessments', 'provincial', 'hauLoc1Solutions.ts'), 'hauLoc1Ck1Solutions')
 ];
 const topics = moduleData.flatMap(module => module.topics);
 const types = moduleData.flatMap(module => module.types);
@@ -252,13 +254,15 @@ const exams = [
   ...readExport(path.join(physicsRoot, 'assessments', 'exams', 'midterm1.ts'), 'physicsMidterm1Exams'),
   ...readExport(path.join(physicsRoot, 'assessments', 'exams', 'final1.ts'), 'physicsFinal1Exams'),
   ...readExport(path.join(physicsRoot, 'assessments', 'exams', 'midterm2.ts'), 'physicsMidterm2Exams'),
-  ...readExport(path.join(physicsRoot, 'assessments', 'exams', 'final2.ts'), 'physicsFinal2Exams')
+  ...readExport(path.join(physicsRoot, 'assessments', 'exams', 'final2.ts'), 'physicsFinal2Exams'),
+  ...readExport(path.join(physicsRoot, 'assessments', 'provincial', 'exams.ts'), 'physicsProvincialExams')
 ];
 const assessmentBlueprints = [
   readExport(path.join(physicsRoot, 'assessments', 'blueprints', 'midterm1.ts'), 'physicsMidterm1Blueprint'),
   readExport(path.join(physicsRoot, 'assessments', 'blueprints', 'final1.ts'), 'physicsFinal1Blueprint'),
   readExport(path.join(physicsRoot, 'assessments', 'blueprints', 'midterm2.ts'), 'physicsMidterm2Blueprint'),
-  readExport(path.join(physicsRoot, 'assessments', 'blueprints', 'final2.ts'), 'physicsFinal2Blueprint')
+  readExport(path.join(physicsRoot, 'assessments', 'blueprints', 'final2.ts'), 'physicsFinal2Blueprint'),
+  ...readExport(path.join(physicsRoot, 'assessments', 'provincial', 'blueprints.ts'), 'physicsProvincialBlueprints')
 ];
 
 const errors = [];
@@ -529,6 +533,13 @@ for (const question of questions) {
   if (question.responseType === 'constructed_response' || question.validatorType === 'manual' || question.answerSchema?.autoCheckMode === 'manual') {
     errors.push(`${question.id}: nền tảng chấm tự động không hỗ trợ câu tự luận chấm thủ công.`);
   }
+  if (Array.isArray(question.media)) {
+    for (const m of question.media) {
+      if (m?.src && !fs.existsSync(path.join(root, 'public', m.src.replace(/^\//, '')))) {
+        errors.push(`${question.id}: thiếu file media public${m.src}.`);
+      }
+    }
+  }
 }
 
 for (const solution of solutions) {
@@ -552,6 +563,29 @@ for (const outcome of outcomes) {
 
 for (const exam of exams) {
   if (exam.subjectId !== 'physics') errors.push(`${exam.id}: subjectId phải là physics.`);
+  if (exam.examOrigin === 'official_reference' && (!exam.province || !exam.sourceOrganization)) {
+    errors.push(`${exam.id}: đề official_reference thiếu metadata tỉnh thành hoặc trường/Sở.`);
+  }
+  if (exam.sourceDocuments !== undefined) {
+    if (!Array.isArray(exam.sourceDocuments)) {
+      errors.push(`${exam.id}: sourceDocuments phải là mảng.`);
+    } else {
+      const seenDocPaths = new Set();
+      for (const doc of exam.sourceDocuments) {
+        if (!doc || typeof doc.label !== 'string' || !doc.label.trim() || typeof doc.path !== 'string' || !doc.path.trim()) {
+          errors.push(`${exam.id}: mỗi phần tử sourceDocuments cần đủ label và path.`);
+          continue;
+        }
+        if (doc.kind !== 'exam_page' && doc.kind !== 'answer_key') {
+          errors.push(`${exam.id}: sourceDocuments.kind không hợp lệ (${doc.kind}).`);
+        }
+        if (seenDocPaths.has(doc.path)) {
+          errors.push(`${exam.id}: trùng đường dẫn sourceDocuments (${doc.path}).`);
+        }
+        seenDocPaths.add(doc.path);
+      }
+    }
+  }
   if (exam.blueprintId && !assessmentBlueprintById.has(exam.blueprintId)) errors.push(`${exam.id}: blueprintId không tồn tại (${exam.blueprintId}).`);
   for (const questionId of exam.questionIds ?? []) if (!questionById.has(questionId)) errors.push(`${exam.id}: questionId không tồn tại (${questionId}).`);
 

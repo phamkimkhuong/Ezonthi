@@ -7,13 +7,17 @@ import { physicsMidterm2QuestionsFormA, physicsMidterm2QuestionsFormB, physicsMi
 import { physicsMidterm2Exams } from './exams/midterm2';
 import { physicsFinal2QuestionsFormA, physicsFinal2QuestionsFormB, physicsFinal2SolutionsFormA, physicsFinal2SolutionsFormB } from './final2';
 import { physicsFinal2Exams } from './exams/final2';
+import { physicsProvincialExams } from './provincial/exams';
+import { hauLoc1Ck1Questions } from './provincial/hauLoc1Questions';
+import { hauLoc1Ck1Solutions } from './provincial/hauLoc1Solutions';
 
 export {
   g10PhysicsAssessmentBlueprints,
   physicsMidterm1Blueprint,
   physicsFinal1Blueprint,
   physicsMidterm2Blueprint,
-  physicsFinal2Blueprint
+  physicsFinal2Blueprint,
+  physicsProvincialBlueprints
 } from './blueprints';
 
 export const g10PhysicsAssessmentExams: MockExam[] = [
@@ -52,7 +56,8 @@ export const g10PhysicsAssessmentExams: MockExam[] = [
   ...physicsMidterm1Exams,
   ...physicsFinal1Exams,
   ...physicsMidterm2Exams,
-  ...physicsFinal2Exams
+  ...physicsFinal2Exams,
+  ...physicsProvincialExams
 ];
 
 export const g10PhysicsAssessmentQuestions = [
@@ -63,7 +68,8 @@ export const g10PhysicsAssessmentQuestions = [
   ...physicsMidterm2QuestionsFormA,
   ...physicsMidterm2QuestionsFormB,
   ...physicsFinal2QuestionsFormA,
-  ...physicsFinal2QuestionsFormB
+  ...physicsFinal2QuestionsFormB,
+  ...hauLoc1Ck1Questions
 ];
 export const g10PhysicsAssessmentSolutions = [
   ...physicsMidterm1SolutionsFormA,
@@ -73,5 +79,6 @@ export const g10PhysicsAssessmentSolutions = [
   ...physicsMidterm2SolutionsFormA,
   ...physicsMidterm2SolutionsFormB,
   ...physicsFinal2SolutionsFormA,
-  ...physicsFinal2SolutionsFormB
+  ...physicsFinal2SolutionsFormB,
+  ...hauLoc1Ck1Solutions
 ];

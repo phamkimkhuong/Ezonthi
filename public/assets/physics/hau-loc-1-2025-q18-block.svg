@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 150" width="360" height="150" role="img" aria-label="Vật đặt trên mặt bàn nằm ngang chịu lực kéo F sang phải">
+  <rect width="360" height="150" rx="12" fill="#ffffff" />
+  <defs>
+    <pattern id="floorHatch18" width="12" height="12" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <line x1="0" y1="0" x2="0" y2="12" stroke="#94a3b8" stroke-width="1.5" />
+    </pattern>
+    <marker id="arrowBlue18" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#2563eb" />
+    </marker>
+  </defs>
+
+  <!-- Mặt bàn nằm ngang -->
+  <rect x="30" y="106" width="300" height="16" fill="url(#floorHatch18)" />
+  <line x1="30" y1="106" x2="330" y2="106" stroke="#1e293b" stroke-width="2.4" stroke-linecap="round" />
+
+  <!-- Khối hộp -->
+  <rect x="92" y="48" width="104" height="58" rx="4" fill="#f1f5f9" stroke="#1e293b" stroke-width="2.2" />
+  <text x="144" y="82" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#1e293b">m</text>
+
+  <!-- Lực kéo F -->
+  <line x1="196" y1="77" x2="288" y2="77" stroke="#2563eb" stroke-width="2.8" marker-end="url(#arrowBlue18)" />
+  <text x="278" y="64" text-anchor="middle" font-family="Arial, sans-serif" font-size="17" font-weight="700" font-style="italic" fill="#2563eb">F</text>
+  <line x1="272" y1="47" x2="285" y2="47" stroke="#2563eb" stroke-width="1.6" />
+  <polyline points="281,44 285,47 281,50" fill="none" stroke="#2563eb" stroke-width="1.6" />
+</svg>

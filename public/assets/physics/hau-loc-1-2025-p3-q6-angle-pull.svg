@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 170" width="380" height="170" role="img" aria-label="Vật chịu lực kéo F hợp với phương ngang một góc alpha hướng lên">
+  <rect width="380" height="170" rx="12" fill="#ffffff" />
+  <defs>
+    <pattern id="floorHatchP3Q6" width="12" height="12" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <line x1="0" y1="0" x2="0" y2="12" stroke="#94a3b8" stroke-width="1.5" />
+    </pattern>
+    <marker id="arrowBlueQ6" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#2563eb" />
+    </marker>
+  </defs>
+
+  <!-- Mặt phẳng ngang -->
+  <rect x="34" y="124" width="312" height="16" fill="url(#floorHatchP3Q6)" />
+  <line x1="34" y1="124" x2="346" y2="124" stroke="#1e293b" stroke-width="2.4" stroke-linecap="round" />
+
+  <!-- Khối hộp -->
+  <rect x="92" y="66" width="102" height="58" rx="4" fill="#f1f5f9" stroke="#1e293b" stroke-width="2.2" />
+  <text x="143" y="100" text-anchor="middle" font-family="Arial, sans-serif" font-size="15" font-weight="700" fill="#1e293b">m = 2 kg</text>
+
+  <!-- Phương ngang nét đứt -->
+  <line x1="194" y1="88" x2="314" y2="88" stroke="#64748b" stroke-width="1.6" stroke-dasharray="5 4" />
+
+  <!-- Vector lực F chếch lên 30 độ (cos30=0.866, sin30=0.5) từ (194, 88) đến (298, 28) -->
+  <line x1="194" y1="88" x2="296" y2="29" stroke="#2563eb" stroke-width="2.8" marker-end="url(#arrowBlueQ6)" />
+
+  <!-- Cung góc alpha -->
+  <path d="M 238 88 A 44 44 0 0 0 232 66" fill="none" stroke="#0f172a" stroke-width="1.6" />
+  <text x="247" y="81" font-family="Arial, sans-serif" font-size="15" font-weight="700" font-style="italic" fill="#0f172a">α</text>
+
+  <!-- Kí hiệu F -->
+  <text x="308" y="60" font-family="Arial, sans-serif" font-size="17" font-weight="700" font-style="italic" fill="#2563eb">F</text>
+  <line x1="306" y1="43" x2="319" y2="43" stroke="#2563eb" stroke-width="1.6" />
+  <polyline points="315,40 319,43 315,46" fill="none" stroke="#2563eb" stroke-width="1.6" />
+</svg>
