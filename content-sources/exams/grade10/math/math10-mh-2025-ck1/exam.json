@@ -1,0 +1,1498 @@
+{
+  "schemaVersion": "1.0.0",
+  "exam": {
+    "id": "math10-mh-2025-ck1",
+    "subjectId": "math",
+    "title": "Kiểm tra Cuối học kỳ I",
+    "duration": 90,
+    "kind": "final",
+    "focus": "mixed",
+    "semester": 1,
+    "province": "Hà Nội",
+    "sourceOrganization": "Trường THPT Minh Hà",
+    "academicYear": "2024–2025",
+    "examOrigin": "official_reference",
+    "scopeTopicIds": [
+      "math10-t1",
+      "math10-t2",
+      "math10-t4",
+      "math10-t5",
+      "math10-t7"
+    ],
+    "totalPoints": 10,
+    "formCode": "001",
+    "blueprintId": "math10-blueprint-minh-ha-2025-ck1",
+    "assessmentVersion": "1.0.0",
+    "resultReleasePolicy": "after_submit",
+    "sourceDocuments": [
+      {
+        "id": "page-1",
+        "label": "Trang 1",
+        "path": "exams/grade10/math/math10-mh-2025-ck1/page-1.webp",
+        "kind": "exam_page",
+        "pageNumber": 1
+      },
+      {
+        "id": "page-2",
+        "label": "Trang 2",
+        "path": "exams/grade10/math/math10-mh-2025-ck1/page-2.webp",
+        "kind": "exam_page",
+        "pageNumber": 2
+      },
+      {
+        "id": "page-3",
+        "label": "Trang 3",
+        "path": "exams/grade10/math/math10-mh-2025-ck1/page-3.webp",
+        "kind": "exam_page",
+        "pageNumber": 3
+      }
+    ],
+    "instructions": [
+      "Đề chính thức Trường THPT Minh Hà (Sở GD&ĐT Hà Nội) năm học 2024–2025 – Mã đề 001.",
+      "Phần I (3,0 điểm): 12 câu trắc nghiệm nhiều lựa chọn.",
+      "Phần II (4,0 điểm): 4 câu trắc nghiệm Đúng/Sai.",
+      "Phần III (3,0 điểm): 6 câu trả lời ngắn."
+    ],
+    "questionIds": [
+      "math10-mh-2025-q01",
+      "math10-mh-2025-q02",
+      "math10-mh-2025-q03",
+      "math10-mh-2025-q04",
+      "math10-mh-2025-q05",
+      "math10-mh-2025-q06",
+      "math10-mh-2025-q07",
+      "math10-mh-2025-q08",
+      "math10-mh-2025-q09",
+      "math10-mh-2025-q10",
+      "math10-mh-2025-q11",
+      "math10-mh-2025-q12",
+      "math10-mh-2025-q13",
+      "math10-mh-2025-q14",
+      "math10-mh-2025-q15",
+      "math10-mh-2025-q16",
+      "math10-mh-2025-q17",
+      "math10-mh-2025-q18",
+      "math10-mh-2025-q19",
+      "math10-mh-2025-q20",
+      "math10-mh-2025-q21",
+      "math10-mh-2025-q22"
+    ],
+    "createdAt": "2026-12-16T10:30:00.000Z",
+    "dataSource": "r2",
+    "externalDataPath": "exams/grade10/math/math10-mh-2025-ck1/exam.json"
+  },
+  "blueprint": {
+    "id": "math10-blueprint-minh-ha-2025-ck1",
+    "subjectId": "math",
+    "title": "Đề kiểm tra Cuối học kỳ I – THPT Minh Hà, Hà Nội (2024–2025)",
+    "kind": "final",
+    "focus": "mixed",
+    "semester": 1,
+    "duration": 90,
+    "totalPoints": 10,
+    "scopeTopicIds": [
+      "math10-t7",
+      "math10-t2",
+      "math10-t4",
+      "math10-t5",
+      "math10-t1"
+    ],
+    "topicWeights": {
+      "math10-t7": 0.2,
+      "math10-t2": 0.05,
+      "math10-t4": 0.1,
+      "math10-t5": 0.5,
+      "math10-t1": 0.15
+    },
+    "outcomeIds": [
+      "MATH10-M7-O02",
+      "MATH10-M2-O02",
+      "MATH10-M4-O02",
+      "MATH10-M5-O02",
+      "MATH10-M1-O02",
+      "MATH10-M4-O01",
+      "MATH10-M2-O04",
+      "MATH10-M7-O01",
+      "MATH10-M5-O01",
+      "MATH10-M1-O01",
+      "MATH10-M5-O03",
+      "MATH10-M4-O03"
+    ],
+    "competencyWeights": {
+      "mathematical_problem_solving": 0.4,
+      "mathematical_reasoning": 0.35,
+      "mathematical_modeling": 0.25
+    },
+    "difficultyWeights": {
+      "easy": 0.275,
+      "medium": 0.575,
+      "hard": 0.15
+    },
+    "sections": [
+      {
+        "id": "mcq",
+        "title": "Phần I. Trắc nghiệm nhiều lựa chọn",
+        "itemCount": 12,
+        "points": 3,
+        "responseType": "multiple_choice"
+      },
+      {
+        "id": "tf",
+        "title": "Phần II. Trắc nghiệm Đúng/Sai",
+        "itemCount": 4,
+        "points": 4,
+        "responseType": "true_false_cluster"
+      },
+      {
+        "id": "short",
+        "title": "Phần III. Trả lời ngắn",
+        "itemCount": 6,
+        "points": 3,
+        "responseType": "short_answer"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "math10-mh-2025-q01",
+      "subjectId": "math",
+      "topicId": "math10-t7",
+      "questionTypeId": "math10-qt12",
+      "content": "Nhiệt độ trung bình của thành phố Thái Bình ghi nhận trong $10$ ngày qua lần lượt là:\n$22 \\quad 21 \\quad 19 \\quad 18 \\quad 23 \\quad 25 \\quad 27 \\quad 25 \\quad 23 \\quad 27$\nKhoảng tứ phân vị của mẫu số liệu bằng:",
+      "options": [
+        "A. $\\Delta_Q = 3$.",
+        "B. $\\Delta_Q = 4$.",
+        "C. $\\Delta_Q = 25$.",
+        "D. $\\Delta_Q = 2$."
+      ],
+      "responseType": "single_choice",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Hà Nội",
+      "year": 2025,
+      "correctAnswer": "B",
+      "acceptedAnswers": [
+        "B",
+        "b"
+      ],
+      "validatorType": "choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "MATH10-M7-O02"
+      ],
+      "competency": "mathematical_problem_solving",
+      "cognitiveLevel": "understanding",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "math10-mh-2025-q02",
+      "subjectId": "math",
+      "topicId": "math10-t2",
+      "questionTypeId": "math10-qt3",
+      "content": "Xét hệ bất phương trình bậc nhất hai ẩn $\\begin{cases}2x + y \\le 2 \\\\ 2x + y \\ge -1\\end{cases}$ $(1)$. Mệnh đề nào dưới đây **sai**?",
+      "options": [
+        "A. Tập hợp tất cả các điểm thuộc đường thẳng $d_2: 2x + y = 1$ đều thuộc miền nghiệm của hệ $(1)$.",
+        "B. Tập hợp tất cả các điểm thuộc đường thẳng $d_4: 2x + y = 2$ đều thuộc miền nghiệm của hệ $(1)$.",
+        "C. Tập hợp tất cả các điểm thuộc đường thẳng $d_3: 2x + y = -2$ đều thuộc miền nghiệm của hệ $(1)$.",
+        "D. Tập hợp tất cả các điểm thuộc đường thẳng $d_1: 2x + y = 0$ đều thuộc miền nghiệm của hệ $(1)$."
+      ],
+      "responseType": "single_choice",
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "Hà Nội",
+      "year": 2025,
+      "correctAnswer": "C",
+      "acceptedAnswers": [
+        "C",
+        "c"
+      ],
+      "validatorType": "choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "MATH10-M2-O02"
+      ],
+      "competency": "mathematical_reasoning",
+      "cognitiveLevel": "understanding",
+      "estimatedSeconds": 50
+    },
+    {
+      "id": "math10-mh-2025-q03",
+      "subjectId": "math",
+      "topicId": "math10-t4",
+      "questionTypeId": "math10-qt6",
+      "content": "Tam giác $ABC$ có $\\widehat{B} = 30^\\circ$, $\\widehat{C} = 45^\\circ$ và $AB = 5$. Tính độ dài cạnh $AC$.",
+      "options": [
+        "A. $AC = 5\\sqrt{3}$.",
+        "B. $AC = \\dfrac{5\\sqrt{2}}{2}$.",
+        "C. $AC = 10$.",
+        "D. $AC = 5\\sqrt{2}$."
+      ],
+      "responseType": "single_choice",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Hà Nội",
+      "year": 2025,
+      "correctAnswer": "B",
+      "acceptedAnswers": [
+        "B",
+        "b"
+      ],
+      "validatorType": "choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "MATH10-M4-O02"
+      ],
+      "competency": "mathematical_problem_solving",
+      "cognitiveLevel": "understanding",
+      "estimatedSeconds": 50
+    },
+    {
+      "id": "math10-mh-2025-q04",
+      "subjectId": "math",
+      "topicId": "math10-t5",
+      "questionTypeId": "math10-qt5",
+      "content": "Trong mặt phẳng tọa độ $Oxy$, cho $\\triangle ABC$ có $A(2; -1)$, $B(0; 3)$ và $C(1; 4)$. Tọa độ trọng tâm $G$ của $\\triangle ABC$ là",
+      "options": [
+        "A. $G(2; 2)$.",
+        "B. $G(1; -8)$.",
+        "C. $G(1; 2)$.",
+        "D. $G(3; 6)$."
+      ],
+      "responseType": "single_choice",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Hà Nội",
+      "year": 2025,
+      "correctAnswer": "C",
+      "acceptedAnswers": [
+        "C",
+        "c"
+      ],
+      "validatorType": "choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "MATH10-M5-O02"
+      ],
+      "competency": "mathematical_problem_solving",
+      "cognitiveLevel": "recognition",
+      "estimatedSeconds": 35
+    },
+    {
+      "id": "math10-mh-2025-q05",
+      "subjectId": "math",
+      "topicId": "math10-t1",
+      "questionTypeId": "math10-qt1",
+      "content": "Cho hai tập hợp $A = [-5; 3)$, $B = (1; +\\infty)$. Khi đó $A \\cap B$ là tập nào sau đây?",
+      "options": [
+        "A. $(1; 3]$.",
+        "B. $[-5; 1]$.",
+        "C. $[-5; +\\infty)$.",
+        "D. $(1; 3)$."
+      ],
+      "responseType": "single_choice",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Hà Nội",
+      "year": 2025,
+      "correctAnswer": "D",
+      "acceptedAnswers": [
+        "D",
+        "d"
+      ],
+      "validatorType": "choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "MATH10-M1-O02"
+      ],
+      "competency": "mathematical_reasoning",
+      "cognitiveLevel": "recognition",
+      "estimatedSeconds": 35
+    },
+    {
+      "id": "math10-mh-2025-q06",
+      "subjectId": "math",
+      "topicId": "math10-t5",
+      "questionTypeId": "math10-qt5",
+      "content": "Trong mặt phẳng tọa độ $Oxy$, cho hai điểm $A(-2; 2)$, $B(3; 2)$. Tọa độ điểm $M$ thỏa mãn $\\overrightarrow{MA} + 2\\overrightarrow{AB} = \\vec{0}$ là",
+      "options": [
+        "A. $M(8; 2)$.",
+        "B. $M(2; 8)$.",
+        "C. $M(2; 1)$.",
+        "D. $M(1; 2)$."
+      ],
+      "responseType": "single_choice",
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "Hà Nội",
+      "year": 2025,
+      "correctAnswer": "A",
+      "acceptedAnswers": [
+        "A",
+        "a"
+      ],
+      "validatorType": "choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "MATH10-M5-O02"
+      ],
+      "competency": "mathematical_problem_solving",
+      "cognitiveLevel": "understanding",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "math10-mh-2025-q07",
+      "subjectId": "math",
+      "topicId": "math10-t4",
+      "questionTypeId": "math10-qt19",
+      "content": "Giá trị của $\\cos 60^\\circ + \\sin 30^\\circ$ bằng bao nhiêu?",
+      "options": [
+        "A. $\\dfrac{\\sqrt{3}}{3}$.",
+        "B. $1$.",
+        "C. $\\sqrt{3}$.",
+        "D. $\\dfrac{\\sqrt{3}}{2}$."
+      ],
+      "responseType": "single_choice",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Hà Nội",
+      "year": 2025,
+      "correctAnswer": "B",
+      "acceptedAnswers": [
+        "B",
+        "b"
+      ],
+      "validatorType": "choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "MATH10-M4-O01"
+      ],
+      "competency": "mathematical_reasoning",
+      "cognitiveLevel": "recognition",
+      "estimatedSeconds": 30
+    },
+    {
+      "id": "math10-mh-2025-q08",
+      "subjectId": "math",
+      "topicId": "math10-t2",
+      "questionTypeId": "math10-qt22",
+      "content": "Cặp số $(x; y) = (3; 1)$ là nghiệm của những bất phương trình bậc nhất hai ẩn nào trong các bất phương trình sau: $(I): x - y > 2$, $(II): x - y < 2$, $(III): x - y \\ge 2$ và $(IV): x - y \\le 2$?",
+      "options": [
+        "A. $(III)$ và $(IV)$.",
+        "B. $(II)$ và $(IV)$.",
+        "C. $(I)$ và $(II)$.",
+        "D. $(I)$ và $(III)$."
+      ],
+      "responseType": "single_choice",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Hà Nội",
+      "year": 2025,
+      "correctAnswer": "A",
+      "acceptedAnswers": [
+        "A",
+        "a"
+      ],
+      "validatorType": "choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "MATH10-M2-O04"
+      ],
+      "competency": "mathematical_reasoning",
+      "cognitiveLevel": "understanding",
+      "estimatedSeconds": 40
+    },
+    {
+      "id": "math10-mh-2025-q09",
+      "subjectId": "math",
+      "topicId": "math10-t7",
+      "questionTypeId": "math10-qt11",
+      "content": "Đo vận tốc trung bình của một người đi xe đạp cho kết quả là $12 \\pm 0{,}6\\text{ km}$. Vận tốc trung bình của người đó thuộc đoạn nào?",
+      "options": [
+        "A. $[11{,}6; 12{,}4]$.",
+        "B. $[11{,}5; 12{,}5]$.",
+        "C. $[11{,}4; 12{,}6]$.",
+        "D. $[11{,}6; 12{,}6]$."
+      ],
+      "responseType": "single_choice",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Hà Nội",
+      "year": 2025,
+      "correctAnswer": "C",
+      "acceptedAnswers": [
+        "C",
+        "c"
+      ],
+      "validatorType": "choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "MATH10-M7-O01"
+      ],
+      "competency": "mathematical_reasoning",
+      "cognitiveLevel": "recognition",
+      "estimatedSeconds": 30
+    },
+    {
+      "id": "math10-mh-2025-q10",
+      "subjectId": "math",
+      "topicId": "math10-t5",
+      "questionTypeId": "math10-qt5",
+      "content": "Cho ba điểm $A, B, C$. Vectơ tổng $\\overrightarrow{AB} + \\overrightarrow{CA} + \\overrightarrow{BC}$ bằng",
+      "options": [
+        "A. $\\overrightarrow{BA}$.",
+        "B. $\\overrightarrow{AC}$.",
+        "C. $2\\overrightarrow{CA}$.",
+        "D. $\\vec{0}$."
+      ],
+      "responseType": "single_choice",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Hà Nội",
+      "year": 2025,
+      "correctAnswer": "D",
+      "acceptedAnswers": [
+        "D",
+        "d"
+      ],
+      "validatorType": "choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "MATH10-M5-O01"
+      ],
+      "competency": "mathematical_reasoning",
+      "cognitiveLevel": "recognition",
+      "estimatedSeconds": 30
+    },
+    {
+      "id": "math10-mh-2025-q11",
+      "subjectId": "math",
+      "topicId": "math10-t5",
+      "questionTypeId": "math10-qt5",
+      "content": "Mệnh đề nào sau đây đúng?",
+      "options": [
+        "A. Tổng của hai véctơ khác véctơ-không là một véctơ khác véctơ-không.",
+        "B. Hai véctơ không bằng nhau thì có độ dài không bằng nhau.",
+        "C. Hiệu của hai véctơ có độ dài bằng nhau là véctơ-không.",
+        "D. Hai véctơ cùng phương với một véctơ khác $\\vec{0}$ thì hai véctơ đó cùng phương với nhau."
+      ],
+      "responseType": "single_choice",
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "Hà Nội",
+      "year": 2025,
+      "correctAnswer": "D",
+      "acceptedAnswers": [
+        "D",
+        "d"
+      ],
+      "validatorType": "choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "MATH10-M5-O01"
+      ],
+      "competency": "mathematical_reasoning",
+      "cognitiveLevel": "understanding",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "math10-mh-2025-q12",
+      "subjectId": "math",
+      "topicId": "math10-t1",
+      "questionTypeId": "math10-qt17",
+      "content": "Trong các phát biểu sau, phát biểu nào là mệnh đề đúng?",
+      "options": [
+        "A. Bạn Minh có thích học môn Hóa Học không?",
+        "B. $25$ chia hết cho $19$.",
+        "C. $19$ là số nguyên.",
+        "D. Phương trình $2x^2 - 6x = 0$ vô nghiệm."
+      ],
+      "responseType": "single_choice",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Hà Nội",
+      "year": 2025,
+      "correctAnswer": "C",
+      "acceptedAnswers": [
+        "C",
+        "c"
+      ],
+      "validatorType": "choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "MATH10-M1-O01"
+      ],
+      "competency": "mathematical_reasoning",
+      "cognitiveLevel": "recognition",
+      "estimatedSeconds": 30
+    },
+    {
+      "id": "math10-mh-2025-q13",
+      "subjectId": "math",
+      "topicId": "math10-t5",
+      "questionTypeId": "math10-qt7",
+      "content": "Trong mặt phẳng tọa độ $Oxy$, cho tam giác $ABC$ biết $A(0; 1)$, $B(3; 1)$, $C(3; -3)$. Trong mỗi ý a), b), c), d) chọn Đúng hoặc Sai:",
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "Hà Nội",
+      "year": 2025,
+      "responseType": "true_false_cluster",
+      "points": 1,
+      "outcomeIds": [
+        "MATH10-M5-O02",
+        "MATH10-M5-O03"
+      ],
+      "competency": "mathematical_problem_solving",
+      "cognitiveLevel": "application",
+      "estimatedSeconds": 180,
+      "correctAnswer": "a: Đ; b: Đ; c: S; d: Đ",
+      "acceptedAnswers": [
+        "a: Đ; b: Đ; c: S; d: Đ",
+        "ĐĐSĐ",
+        "DDSD"
+      ],
+      "validatorType": "exact",
+      "answerSchema": {
+        "type": "true-false-cluster",
+        "proofImageRequired": false,
+        "autoCheckMode": "exact",
+        "scoringMode": "per_field",
+        "fieldWeights": {
+          "a": 1,
+          "b": 1,
+          "c": 1,
+          "d": 1
+        },
+        "fields": [
+          {
+            "key": "a",
+            "label": "a) Tọa độ của $\\overrightarrow{BC}$ là $(0; -4)$.",
+            "valueType": "choice",
+            "required": true
+          },
+          {
+            "key": "b",
+            "label": "b) Tọa độ trung điểm của $AB$ là $\\left(\\dfrac{3}{2}; 1\\right)$.",
+            "valueType": "choice",
+            "required": true
+          },
+          {
+            "key": "c",
+            "label": "c) $\\overrightarrow{AB} \\cdot \\overrightarrow{AC} = -9$.",
+            "valueType": "choice",
+            "required": true
+          },
+          {
+            "key": "d",
+            "label": "d) Gọi $D(a; b)$ là chân đường phân giác trong kẻ từ đỉnh $A$ lên $BC$. Khi đó, $a + b = 2{,}5$.",
+            "valueType": "choice",
+            "required": true
+          }
+        ]
+      },
+      "correctFinalAnswer": {
+        "a": "Đ",
+        "b": "Đ",
+        "c": "S",
+        "d": "Đ"
+      },
+      "acceptedFinalAnswers": [
+        {
+          "a": "Đ",
+          "b": "Đ",
+          "c": "S",
+          "d": "Đ"
+        },
+        {
+          "a": "D",
+          "b": "D",
+          "c": "S",
+          "d": "D"
+        }
+      ]
+    },
+    {
+      "id": "math10-mh-2025-q14",
+      "subjectId": "math",
+      "topicId": "math10-t5",
+      "questionTypeId": "math10-qt5",
+      "content": "Cho hình vuông $ABCD$ tâm $O$, cạnh $a$. Gọi $M$ là trung điểm của $OD$. Trong mỗi ý a), b), c), d) chọn Đúng hoặc Sai:",
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "Hà Nội",
+      "year": 2025,
+      "responseType": "true_false_cluster",
+      "points": 1,
+      "outcomeIds": [
+        "MATH10-M5-O01",
+        "MATH10-M5-O02"
+      ],
+      "competency": "mathematical_reasoning",
+      "cognitiveLevel": "understanding",
+      "estimatedSeconds": 160,
+      "correctAnswer": "a: S; b: Đ; c: Đ; d: Đ",
+      "acceptedAnswers": [
+        "a: S; b: Đ; c: Đ; d: Đ",
+        "SĐĐĐ",
+        "SDDD"
+      ],
+      "validatorType": "exact",
+      "answerSchema": {
+        "type": "true-false-cluster",
+        "proofImageRequired": false,
+        "autoCheckMode": "exact",
+        "scoringMode": "per_field",
+        "fieldWeights": {
+          "a": 1,
+          "b": 1,
+          "c": 1,
+          "d": 1
+        },
+        "fields": [
+          {
+            "key": "a",
+            "label": "a) Véctơ $\\overrightarrow{OA}$ cùng phương với véctơ $\\overrightarrow{OB}$.",
+            "valueType": "choice",
+            "required": true
+          },
+          {
+            "key": "b",
+            "label": "b) $\\overrightarrow{CA} = \\overrightarrow{CB} + \\overrightarrow{CD}$.",
+            "valueType": "choice",
+            "required": true
+          },
+          {
+            "key": "c",
+            "label": "c) $|\\overrightarrow{CB} + \\overrightarrow{CD}| = a\\sqrt{2}$.",
+            "valueType": "choice",
+            "required": true
+          },
+          {
+            "key": "d",
+            "label": "d) $\\overrightarrow{MO} = \\dfrac{1}{4}\\overrightarrow{DA} - \\dfrac{1}{4}\\overrightarrow{BA}$.",
+            "valueType": "choice",
+            "required": true
+          }
+        ]
+      },
+      "correctFinalAnswer": {
+        "a": "S",
+        "b": "Đ",
+        "c": "Đ",
+        "d": "Đ"
+      },
+      "acceptedFinalAnswers": [
+        {
+          "a": "S",
+          "b": "Đ",
+          "c": "Đ",
+          "d": "Đ"
+        },
+        {
+          "a": "S",
+          "b": "D",
+          "c": "D",
+          "d": "D"
+        }
+      ]
+    },
+    {
+      "id": "math10-mh-2025-q15",
+      "subjectId": "math",
+      "topicId": "math10-t7",
+      "questionTypeId": "math10-qt12",
+      "content": "Điểm thi của $35$ học sinh trong kỳ thi Olympic cấp trường môn Toán lớp 10 (trên thang điểm $20$) được thống kê bằng mẫu số liệu sau:\n\n| Điểm | $9$ | $10$ | $11$ | $12$ | $13$ | $14$ | $15$ | $16$ | $17$ | $18$ |\n|---|---|---|---|---|---|---|---|---|---|---|\n| **Số học sinh** | $4$ | $6$ | $4$ | $5$ | $4$ | $3$ | $4$ | $2$ | $2$ | $1$ |\n\nTrong mỗi ý a), b), c), d) chọn Đúng hoặc Sai:",
+      "difficulty": "hard",
+      "sourceType": "official_exam",
+      "province": "Hà Nội",
+      "year": 2025,
+      "responseType": "true_false_cluster",
+      "points": 1,
+      "outcomeIds": [
+        "MATH10-M7-O01",
+        "MATH10-M7-O02"
+      ],
+      "competency": "mathematical_problem_solving",
+      "cognitiveLevel": "application",
+      "estimatedSeconds": 210,
+      "correctAnswer": "a: Đ; b: Đ; c: S; d: S",
+      "acceptedAnswers": [
+        "a: Đ; b: Đ; c: S; d: S",
+        "ĐĐSS",
+        "DDSS"
+      ],
+      "validatorType": "exact",
+      "answerSchema": {
+        "type": "true-false-cluster",
+        "proofImageRequired": false,
+        "autoCheckMode": "exact",
+        "scoringMode": "per_field",
+        "fieldWeights": {
+          "a": 1,
+          "b": 1,
+          "c": 1,
+          "d": 1
+        },
+        "fields": [
+          {
+            "key": "a",
+            "label": "a) Số học sinh đạt điểm $10$ (trên thang điểm $20$) trong kỳ thi này là đông nhất.",
+            "valueType": "choice",
+            "required": true
+          },
+          {
+            "key": "b",
+            "label": "b) Độ lệch chuẩn điểm của các học sinh trong bảng số liệu trên là $s \\approx 2{,}53$.",
+            "valueType": "choice",
+            "required": true
+          },
+          {
+            "key": "c",
+            "label": "c) Trung vị của mẫu số liệu trên là $11$ điểm.",
+            "valueType": "choice",
+            "required": true
+          },
+          {
+            "key": "d",
+            "label": "d) Trong số các học sinh ở trên, có bạn Đăng Khôi lớp 10A cũng tham gia thi và đạt $14$ điểm, đồng thời Khôi cũng thuộc nhóm $25\\%$ học sinh có số điểm cao nhất kỳ thi Olympic này.",
+            "valueType": "choice",
+            "required": true
+          }
+        ]
+      },
+      "correctFinalAnswer": {
+        "a": "Đ",
+        "b": "Đ",
+        "c": "S",
+        "d": "S"
+      },
+      "acceptedFinalAnswers": [
+        {
+          "a": "Đ",
+          "b": "Đ",
+          "c": "S",
+          "d": "S"
+        },
+        {
+          "a": "D",
+          "b": "D",
+          "c": "S",
+          "d": "S"
+        }
+      ]
+    },
+    {
+      "id": "math10-mh-2025-q16",
+      "subjectId": "math",
+      "topicId": "math10-t1",
+      "questionTypeId": "math10-qt1",
+      "content": "Một cuộc khảo sát về khách du lịch thăm vịnh Hạ Long cho thấy: trong $1000$ khách du lịch được phỏng vấn có $715$ khách du lịch đến thăm động Thiên Cung, $640$ khách du lịch đến thăm đảo Titop. Biết rằng có $80$ khách du lịch không đến thăm cả hai địa điểm trên. Trong mỗi ý a), b), c), d) chọn Đúng hoặc Sai:",
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "Hà Nội",
+      "year": 2025,
+      "responseType": "true_false_cluster",
+      "points": 1,
+      "outcomeIds": [
+        "MATH10-M1-O02"
+      ],
+      "competency": "mathematical_modeling",
+      "cognitiveLevel": "understanding",
+      "estimatedSeconds": 150,
+      "correctAnswer": "a: Đ; b: Đ; c: S; d: S",
+      "acceptedAnswers": [
+        "a: Đ; b: Đ; c: S; d: S",
+        "ĐĐSS",
+        "DDSS"
+      ],
+      "validatorType": "exact",
+      "answerSchema": {
+        "type": "true-false-cluster",
+        "proofImageRequired": false,
+        "autoCheckMode": "exact",
+        "scoringMode": "per_field",
+        "fieldWeights": {
+          "a": 1,
+          "b": 1,
+          "c": 1,
+          "d": 1
+        },
+        "fields": [
+          {
+            "key": "a",
+            "label": "a) Có $715$ khách du lịch, trong số người được phỏng vấn, đến thăm động Thiên Cung.",
+            "valueType": "choice",
+            "required": true
+          },
+          {
+            "key": "b",
+            "label": "b) Có $920$ khách du lịch, trong số người được phỏng vấn, đến ít nhất một trong hai địa điểm trên.",
+            "valueType": "choice",
+            "required": true
+          },
+          {
+            "key": "c",
+            "label": "c) Có $453$ khách du lịch, trong số người được phỏng vấn, vừa đến thăm động Thiên Cung vừa đến thăm đảo Titop ở vịnh Hạ Long.",
+            "valueType": "choice",
+            "required": true
+          },
+          {
+            "key": "d",
+            "label": "d) Có $450$ khách du lịch, trong số người được phỏng vấn, chỉ đến thăm đúng một địa điểm trong hai địa điểm nói trên.",
+            "valueType": "choice",
+            "required": true
+          }
+        ]
+      },
+      "correctFinalAnswer": {
+        "a": "Đ",
+        "b": "Đ",
+        "c": "S",
+        "d": "S"
+      },
+      "acceptedFinalAnswers": [
+        {
+          "a": "Đ",
+          "b": "Đ",
+          "c": "S",
+          "d": "S"
+        },
+        {
+          "a": "D",
+          "b": "D",
+          "c": "S",
+          "d": "S"
+        }
+      ]
+    },
+    {
+      "id": "math10-mh-2025-q17",
+      "subjectId": "math",
+      "topicId": "math10-t5",
+      "questionTypeId": "math10-qt7",
+      "content": "Cho hai lực $\\vec{F}_1, \\vec{F}_2$ cùng tác động vào một chất điểm $M$. Biết cường độ lực $\\vec{F}_1$ bằng $150\\text{ N}$, cường độ lực $\\vec{F}_2$ bằng $100\\text{ N}$ và góc tạo bởi hai lực $\\vec{F}_1, \\vec{F}_2$ bằng $120^\\circ$. Gọi $\\vec{F} = \\vec{F}_1 + \\vec{F}_2$ là lực tổng hợp tác động vào chất điểm $M$. Tính cường độ của lực tổng hợp $\\vec{F}$ (theo đơn vị $\\text{N}$, làm tròn kết quả đến hàng đơn vị).",
+      "media": [
+        {
+          "id": "math10-mh-2025-q17-img",
+          "type": "diagram",
+          "src": "exams/grade10/math/math10-mh-2025-ck1/diagrams/mh-2025-p3-q1-forces.svg",
+          "alt": "Hai lực F1 và F2 hợp nhau 120 độ tại M",
+          "caption": "Sơ đồ tác dụng lực tại chất điểm M.",
+          "width": 600,
+          "height": 320
+        }
+      ],
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "Hà Nội",
+      "year": 2025,
+      "responseType": "short_answer",
+      "points": 0.5,
+      "outcomeIds": [
+        "MATH10-M5-O01",
+        "MATH10-M4-O02"
+      ],
+      "competency": "mathematical_modeling",
+      "cognitiveLevel": "application",
+      "estimatedSeconds": 120,
+      "correctAnswer": "132",
+      "acceptedAnswers": [
+        "132"
+      ],
+      "validatorType": "number"
+    },
+    {
+      "id": "math10-mh-2025-q18",
+      "subjectId": "math",
+      "topicId": "math10-t5",
+      "questionTypeId": "math10-qt5",
+      "content": "Tại một xã miền núi, có ba ngôi làng $A, B, C$. Nhằm tạo điều kiện cho những trẻ em ở cả ba ngôi làng đều được đi học, nên người ta dự định xây một trường học $X$ ở một vị trí thuận lợi và cách đều ba ngôi làng ($XA = XB = XC$). Đặt hệ trục tọa độ $Oxy$, người ta xác định được tọa độ của ba ngôi làng lần lượt tương ứng với ba điểm $A(0; 0)$, $B(8; 4)$ và $C(7; 7)$ (đơn vị trên mỗi trục là $1$ kilomét, quan sát hình vẽ). Giả sử vị trí trường học cần xây dựng là điểm $X(a; b)$. Tính $a + b$.",
+      "media": [
+        {
+          "id": "math10-mh-2025-q18-img",
+          "type": "diagram",
+          "src": "exams/grade10/math/math10-mh-2025-ck1/diagrams/mh-2025-p3-q2-villages.svg",
+          "alt": "Hệ trục tọa độ Oxy biểu diễn ba ngôi làng A, B, C",
+          "caption": "Vị trí ba ngôi làng trên hệ trục tọa độ Oxy.",
+          "width": 600,
+          "height": 360
+        }
+      ],
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "Hà Nội",
+      "year": 2025,
+      "responseType": "short_answer",
+      "points": 0.5,
+      "outcomeIds": [
+        "MATH10-M5-O02"
+      ],
+      "competency": "mathematical_modeling",
+      "cognitiveLevel": "application",
+      "estimatedSeconds": 140,
+      "correctAnswer": "7",
+      "acceptedAnswers": [
+        "7"
+      ],
+      "validatorType": "number"
+    },
+    {
+      "id": "math10-mh-2025-q19",
+      "subjectId": "math",
+      "topicId": "math10-t5",
+      "questionTypeId": "math10-qt5",
+      "content": "Trong mặt phẳng tọa độ $Oxy$, cho vectơ $\\vec{a} = -2\\vec{i} + 3\\vec{j}$. Tính tổng hoành độ và tung độ của $\\vec{a}$.",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Hà Nội",
+      "year": 2025,
+      "responseType": "short_answer",
+      "points": 0.5,
+      "outcomeIds": [
+        "MATH10-M5-O02"
+      ],
+      "competency": "mathematical_reasoning",
+      "cognitiveLevel": "recognition",
+      "estimatedSeconds": 45,
+      "correctAnswer": "1",
+      "acceptedAnswers": [
+        "1"
+      ],
+      "validatorType": "number"
+    },
+    {
+      "id": "math10-mh-2025-q20",
+      "subjectId": "math",
+      "topicId": "math10-t4",
+      "questionTypeId": "math10-qt6",
+      "content": "Để lắp đường dây điện cao thế từ vị trí $A$ đến vị trí $B$, do phải tránh một ngọn núi nên người ta phải nối đường dây từ vị trí $A$ đến vị trí $C$ dài $15\\text{ km}$, sau đó nối đường dây từ vị trí $C$ đến vị trí $B$ dài $12\\text{ km}$. Góc tạo bởi hai đoạn dây $AC$ và $CB$ là $70^\\circ$. Dựa vào cách lắp dây điện trên, hãy tính khoảng cách từ vị trí $A$ đến vị trí $B$ là bao nhiêu kilomet? *(Làm tròn đến hàng phần chục).*",
+      "media": [
+        {
+          "id": "math10-mh-2025-q20-img",
+          "type": "diagram",
+          "src": "exams/grade10/math/math10-mh-2025-ck1/diagrams/mh-2025-p3-q4-mountain.svg",
+          "alt": "Tam giác ABC có AC = 15 km, BC = 12 km, góc C = 70 độ",
+          "caption": "Sơ đồ lắp đặt đường dây điện tránh ngọn núi.",
+          "width": 600,
+          "height": 340
+        }
+      ],
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "Hà Nội",
+      "year": 2025,
+      "responseType": "short_answer",
+      "points": 0.5,
+      "outcomeIds": [
+        "MATH10-M4-O03"
+      ],
+      "competency": "mathematical_modeling",
+      "cognitiveLevel": "application",
+      "estimatedSeconds": 120,
+      "correctAnswer": "15,7",
+      "acceptedAnswers": [
+        "15,7",
+        "15.7"
+      ],
+      "validatorType": "number"
+    },
+    {
+      "id": "math10-mh-2025-q21",
+      "subjectId": "math",
+      "topicId": "math10-t7",
+      "questionTypeId": "math10-qt11",
+      "content": "Thời gian anh Minh đi từ nhà đến công ty từ $20$ đến $30$ phút. Anh Minh đã thống kê thời gian đi làm của mình trong $1$ tháng và thu được bảng tần số sau:\n\n| Thời gian (phút) | $20$ | $22$ | $24$ | $25$ | $27$ | $28$ | $30$ |\n|---|---|---|---|---|---|---|---|\n| **Số lần** | $1$ | $4$ | $11$ | $8$ | $3$ | $1$ | $2$ |\n\nTính thời gian trung bình mà anh Minh đi từ nhà đến công ty trong tháng đó?",
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "Hà Nội",
+      "year": 2025,
+      "responseType": "short_answer",
+      "points": 0.5,
+      "outcomeIds": [
+        "MATH10-M7-O01"
+      ],
+      "competency": "mathematical_problem_solving",
+      "cognitiveLevel": "understanding",
+      "estimatedSeconds": 100,
+      "correctAnswer": "24,7",
+      "acceptedAnswers": [
+        "24,7",
+        "24.7"
+      ],
+      "validatorType": "number"
+    },
+    {
+      "id": "math10-mh-2025-q22",
+      "subjectId": "math",
+      "topicId": "math10-t5",
+      "questionTypeId": "math10-qt5",
+      "content": "Trong mặt phẳng tọa độ $Oxy$, cho ba điểm $A(1; -4)$, $B(4; 5)$ và $C(0; -7)$. Điểm $M$ di chuyển trên trục $Ox$. Đặt $T = 3|\\overrightarrow{MB} + \\overrightarrow{MC}| + 2|\\overrightarrow{MA} + 2\\overrightarrow{MB}|$. Khi $M$ thay đổi, giá trị nhỏ nhất của biểu thức $T$ có dạng $a\\sqrt{b}$ trong đó $a, b$ là các số nguyên dương và $a, b < 20$. Tính $2a + b$.",
+      "difficulty": "hard",
+      "sourceType": "official_exam",
+      "province": "Hà Nội",
+      "year": 2025,
+      "responseType": "short_answer",
+      "points": 0.5,
+      "outcomeIds": [
+        "MATH10-M5-O02"
+      ],
+      "competency": "mathematical_problem_solving",
+      "cognitiveLevel": "application",
+      "estimatedSeconds": 240,
+      "correctAnswer": "22",
+      "acceptedAnswers": [
+        "22"
+      ],
+      "validatorType": "number"
+    }
+  ],
+  "solutions": [
+    {
+      "id": "sol-math10-mh-2025-q01",
+      "questionId": "math10-mh-2025-q01",
+      "recognition": "Sắp xếp mẫu số liệu và tính khoảng tứ phân vị $\\Delta_Q = Q_3 - Q_1$.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Sắp xếp và chia đôi mẫu $n=10$",
+          "explanation": "Dãy tăng dần: $18, 19, 21, 22, 23, 23, 25, 25, 27, 27$.\nNửa dưới có $5$ số nên $Q_1 = 21$; nửa trên có $5$ số nên $Q_3 = 25 \\Rightarrow \\Delta_Q = 25 - 21 = 4$."
+        }
+      ],
+      "finalAnswer": "B",
+      "commonMistakes": [
+        "Quên sắp xếp dãy theo thứ tự không giảm trước khi tìm $Q_1, Q_3$."
+      ],
+      "reviewSuggestions": [
+        "Luôn sắp xếp dãy tăng dần rồi chia thành hai nửa bằng nhau để lấy trung vị từng nửa."
+      ]
+    },
+    {
+      "id": "sol-math10-mh-2025-q02",
+      "questionId": "math10-mh-2025-q02",
+      "recognition": "Kiểm tra đường thẳng thuộc hay không thuộc miền nghiệm của hệ BPT.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "So sánh giá trị $2x+y$ với hệ $(1)$",
+          "explanation": "Hệ yêu cầu $-1 \\le 2x + y \\le 2$. Đường thẳng $d_3: 2x + y = -2$ không thỏa $-2 \\ge -1$ nên mọi điểm thuộc $d_3$ đều KHÔNG thuộc miền nghiệm."
+        }
+      ],
+      "finalAnswer": "C",
+      "commonMistakes": [
+        "Không đọc kỹ từ khóa \"sai\" ở đề bài."
+      ],
+      "reviewSuggestions": [
+        "Thay trực tiếp giá trị vế trái $2x + y$ của đường thẳng vào các BPT của hệ."
+      ]
+    },
+    {
+      "id": "sol-math10-mh-2025-q03",
+      "questionId": "math10-mh-2025-q03",
+      "recognition": "Áp dụng định lí sin tìm cạnh tam giác khi biết hai góc và một cạnh.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Áp dụng định lí sin",
+          "explanation": "$\\dfrac{AC}{\\sin B} = \\dfrac{AB}{\\sin C} \\Rightarrow AC = \\dfrac{5\\sin 30^\\circ}{\\sin 45^\\circ} = \\dfrac{5 \\cdot \\frac{1}{2}}{\\frac{\\sqrt{2}}{2}} = \\dfrac{5\\sqrt{2}}{2}$."
+        }
+      ],
+      "finalAnswer": "B",
+      "commonMistakes": [
+        "Viết ngược tỷ số thành $\\dfrac{AC}{\\sin C} = \\dfrac{AB}{\\sin B}$."
+      ],
+      "reviewSuggestions": [
+        "Nhớ nguyên tắc cạnh đối diện góc nào thì chia cho sin của góc đó."
+      ]
+    },
+    {
+      "id": "sol-math10-mh-2025-q04",
+      "questionId": "math10-mh-2025-q04",
+      "recognition": "Tính tọa độ trọng tâm tam giác $G = \\dfrac{A + B + C}{3}$.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Áp dụng công thức trọng tâm",
+          "explanation": "$x_G = \\dfrac{2 + 0 + 1}{3} = 1$, $y_G = \\dfrac{-1 + 3 + 4}{3} = 2 \\Rightarrow G(1; 2)$."
+        }
+      ],
+      "finalAnswer": "C",
+      "commonMistakes": [
+        "Quên chia cho $3$ nên chọn nhầm $(3; 6)$."
+      ],
+      "reviewSuggestions": [
+        "Trọng tâm là trung bình cộng 3 đỉnh (chia $3$), trung điểm chia $2$."
+      ]
+    },
+    {
+      "id": "sol-math10-mh-2025-q05",
+      "questionId": "math10-mh-2025-q05",
+      "recognition": "Tìm giao hai tập hợp trên trục số.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Xác định phần chung của $[-5; 3)$ và $(1; +\\infty)$",
+          "explanation": "Giao của $[-5; 3)$ và $(1; +\\infty)$ là phần tử thỏa $1 < x < 3 \\Rightarrow A \\cap B = (1; 3)$."
+        }
+      ],
+      "finalAnswer": "D",
+      "commonMistakes": [
+        "Nhầm ngoặc vuông tại $3$ thành $(1; 3]$."
+      ],
+      "reviewSuggestions": [
+        "Giao chỉ lấy ngoặc vuông nếu cả hai tập đều chứa đầu mút đó."
+      ]
+    },
+    {
+      "id": "sol-math10-mh-2025-q06",
+      "questionId": "math10-mh-2025-q06",
+      "recognition": "Giải phương trình tọa độ điểm $M$ từ hệ thức vectơ.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Tính tọa độ điểm $M(x; y)$",
+          "explanation": "Ta có $\\overrightarrow{MA} = (-2-x; 2-y)$ và $\\overrightarrow{AB} = (5; 0)$.\nTừ $\\overrightarrow{MA} = -2\\overrightarrow{AB} = (-10; 0) \\Rightarrow \\begin{cases}-2 - x = -10 \\\\ 2 - y = 0\\end{cases} \\Rightarrow M(8; 2)$."
+        }
+      ],
+      "finalAnswer": "A",
+      "commonMistakes": [
+        "Viết nhầm $\\overrightarrow{MA} = (x+2; y-2)$ dẫn tới ngược dấu."
+      ],
+      "reviewSuggestions": [
+        "Luôn dùng quy tắc \"ngọn trừ gốc\": $\\overrightarrow{MA} = (x_A - x_M; y_A - y_M)$."
+      ]
+    },
+    {
+      "id": "sol-math10-mh-2025-q07",
+      "questionId": "math10-mh-2025-q07",
+      "recognition": "Tính giá trị lượng giác của góc đặc biệt.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Thay giá trị lượng giác",
+          "explanation": "$\\cos 60^\\circ + \\sin 30^\\circ = \\dfrac{1}{2} + \\dfrac{1}{2} = 1$."
+        }
+      ],
+      "finalAnswer": "B",
+      "commonMistakes": [
+        "Nhầm $\\cos 60^\\circ = \\dfrac{\\sqrt{3}}{2}$."
+      ],
+      "reviewSuggestions": [
+        "Hai góc phụ nhau ($60^\\circ$ và $30^\\circ$) luôn có $\\cos 60^\\circ = \\sin 30^\\circ = \\dfrac{1}{2}$."
+      ]
+    },
+    {
+      "id": "sol-math10-mh-2025-q08",
+      "questionId": "math10-mh-2025-q08",
+      "recognition": "Thử cặp số $(3; 1)$ vào các bất phương trình bậc nhất hai ẩn.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Kiểm tra dấu của $x - y$",
+          "explanation": "Với $(3; 1)$, ta có $x - y = 3 - 1 = 2$. Giá trị $2$ thỏa mãn $x - y \\ge 2$ $(III)$ và $x - y \\le 2$ $(IV)$, không thỏa dấu ngặt $> 2$ hay $< 2$."
+        }
+      ],
+      "finalAnswer": "A",
+      "commonMistakes": [
+        "Chọn luôn $(I)$ và $(III)$ vì không chú ý dấu bằng."
+      ],
+      "reviewSuggestions": [
+        "Phân biệt kỹ dấu lớn hơn hẳn ($>$) với lớn hơn hoặc bằng ($\\ge$)."
+      ]
+    },
+    {
+      "id": "sol-math10-mh-2025-q09",
+      "questionId": "math10-mh-2025-q09",
+      "recognition": "Đọc đoạn giá trị của đại lượng gần đúng $a \\pm d$.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Tính hai đầu mút $[a - d; a + d]$",
+          "explanation": "Với $12 \\pm 0{,}6$, ta được $[12 - 0{,}6; 12 + 0{,}6] = [11{,}4; 12{,}6]$."
+        }
+      ],
+      "finalAnswer": "C",
+      "commonMistakes": [
+        "Tính nhầm $12 - 0{,}6$ thành $11{,}6$."
+      ],
+      "reviewSuggestions": [
+        "Cẩn thận phép trừ số thập phân: $12{,}0 - 0{,}6 = 11{,}4$."
+      ]
+    },
+    {
+      "id": "sol-math10-mh-2025-q10",
+      "questionId": "math10-mh-2025-q10",
+      "recognition": "Dùng quy tắc ba điểm rút gọn tổng ba vectơ.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Nhóm quy tắc nối đuôi",
+          "explanation": "$\\overrightarrow{AB} + \\overrightarrow{CA} + \\overrightarrow{BC} = (\\overrightarrow{AB} + \\overrightarrow{BC}) + \\overrightarrow{CA} = \\overrightarrow{AC} + \\overrightarrow{CA} = \\vec{0}$."
+        }
+      ],
+      "finalAnswer": "D",
+      "commonMistakes": [
+        "Tính ra $\\overrightarrow{AC}$ mà quên cộng $\\overrightarrow{CA}$."
+      ],
+      "reviewSuggestions": [
+        "Sắp xếp lại thứ tự phép cộng sao cho điểm cuối vectơ này nối với điểm đầu vectơ kia."
+      ]
+    },
+    {
+      "id": "sol-math10-mh-2025-q11",
+      "questionId": "math10-mh-2025-q11",
+      "recognition": "Kiểm tra tính chất bắc cầu của hai vectơ cùng phương với một vectơ khác $\\vec{0}$.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Loại phương án sai và chốt đáp án đúng",
+          "explanation": "A sai khi hai vectơ đối nhau ($\\vec{a}+(-\\vec{a})=\\vec{0}$); B sai với hai vectơ đối nhau; C sai nếu hai vectơ cùng độ dài nhưng khác hướng. Đáp án D đúng: cùng phương với một vectơ $\\vec{v} \\neq \\vec{0}$ thì giá của chúng cùng song song hoặc trùng với giá của $\\vec{v}$."
+        }
+      ],
+      "finalAnswer": "D",
+      "commonMistakes": [
+        "Nhầm độ dài bằng nhau thành vectơ bằng nhau."
+      ],
+      "reviewSuggestions": [
+        "Luôn kiểm tra phản ví dụ với hai vectơ đối nhau hoặc khác hướng."
+      ]
+    },
+    {
+      "id": "sol-math10-mh-2025-q12",
+      "questionId": "math10-mh-2025-q12",
+      "recognition": "Phân biệt mệnh đề toán học và kiểm tra tính đúng/sai.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Xét từng phát biểu",
+          "explanation": "A là câu hỏi (không phải mệnh đề); B sai ($25$ không chia hết cho $19$); D sai ($2x^2 - 6x = 0$ có $2$ nghiệm $x=0, x=3$); C là mệnh đề đúng (\"$19$ là số nguyên\")."
+        }
+      ],
+      "finalAnswer": "C",
+      "commonMistakes": [
+        "Chọn câu B chỉ vì thấy nó là mệnh đề mà quên yêu cầu phải là \"mệnh đề ĐÚNG\"."
+      ],
+      "reviewSuggestions": [
+        "Đọc kỹ đề hỏi \"mệnh đề\" hay \"mệnh đề đúng\"."
+      ]
+    },
+    {
+      "id": "sol-math10-mh-2025-q13",
+      "questionId": "math10-mh-2025-q13",
+      "recognition": "Tính tọa độ vectơ, trung điểm, tích vô hướng và chân đường phân giác trong tam giác.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Kiểm tra a), b), c)",
+          "explanation": "- $\\overrightarrow{BC} = (3-3; -3-1) = (0; -4)$ (a Đúng).\n- Trung điểm $AB$ là $\\left(\\dfrac{0+3}{2}; \\dfrac{1+1}{2}\\right) = \\left(\\dfrac{3}{2}; 1\\right)$ (b Đúng).\n- $\\overrightarrow{AB} = (3; 0), \\overrightarrow{AC} = (3; -4) \\Rightarrow \\overrightarrow{AB}\\cdot\\overrightarrow{AC} = 3\\cdot 3 + 0\\cdot(-4) = 9 \\neq -9$ (c Sai)."
+        },
+        {
+          "order": 2,
+          "title": "Kiểm tra ý d) chân phân giác $D$",
+          "explanation": "Ta có $AB = 3$, $AC = \\sqrt{3^2 + (-4)^2} = 5$. Theo tính chất đường phân giác trong $\\dfrac{DB}{DC} = \\dfrac{AB}{AC} = \\dfrac{3}{5}$, và $D$ nằm giữa $B(3; 1)$ với $C(3; -3)$ nên $BD = \\dfrac{3}{8}BC = \\dfrac{3}{8}\\cdot 4 = 1{,}5$. Suy ra $D(3; 1 - 1{,}5) = (3; -0{,}5)$, vậy $a + b = 3 - 0{,}5 = 2{,}5$ (d Đúng)."
+        }
+      ],
+      "finalAnswer": "a) Đúng, b) Đúng, c) Sai, d) Đúng",
+      "commonMistakes": [
+        "Tính sai tỉ số $\\dfrac{DB}{DC}$ thành $DB = \\dfrac{3}{5}BC$ thay vì $\\dfrac{3}{3+5}BC$."
+      ],
+      "reviewSuggestions": [
+        "Nhớ tính chất phân giác $\\dfrac{DB}{DC} = \\dfrac{AB}{AC} \\Rightarrow \\overrightarrow{DB} = -\\dfrac{AB}{AC}\\overrightarrow{DC}$."
+      ]
+    },
+    {
+      "id": "sol-math10-mh-2025-q14",
+      "questionId": "math10-mh-2025-q14",
+      "recognition": "Phân tích vectơ trong hình vuông tâm $O$ có trung điểm $M$ của $OD$.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Xét ý a), b), c)",
+          "explanation": "Trong hình vuông $ABCD$, hai đường chéo $AC \\perp BD$ nên $\\overrightarrow{OA} \\perp \\overrightarrow{OB}$ (không cùng phương $\\Rightarrow$ a Sai). Theo quy tắc hình bình hành, $\\overrightarrow{CB}+\\overrightarrow{CD}=\\overrightarrow{CA}$ (b Đúng) và độ dài bằng đường chéo $a\\sqrt{2}$ (c Đúng)."
+        },
+        {
+          "order": 2,
+          "title": "Xét ý d) biểu diễn $\\overrightarrow{MO}$",
+          "explanation": "Vì $M$ là trung điểm $OD$ và $O$ là trung điểm $BD$, ta có $\\overrightarrow{MO} = \\dfrac{1}{2}\\overrightarrow{DO} = \\dfrac{1}{4}\\overrightarrow{DB} = \\dfrac{1}{4}(\\overrightarrow{DA} + \\overrightarrow{AB}) = \\dfrac{1}{4}\\overrightarrow{DA} - \\dfrac{1}{4}\\overrightarrow{BA}$ (d Đúng)."
+        }
+      ],
+      "finalAnswer": "a) Sai, b) Đúng, c) Đúng, d) Đúng",
+      "commonMistakes": [
+        "Nhầm $\\overrightarrow{AB} = \\overrightarrow{BA}$ ở bước d)."
+      ],
+      "reviewSuggestions": [
+        "Thay $\\overrightarrow{DB} = \\overrightarrow{DA} + \\overrightarrow{AB}$ rồi đổi dấu thành $-\\overrightarrow{BA}$ để đối chiếu đề."
+      ]
+    },
+    {
+      "id": "sol-math10-mh-2025-q15",
+      "questionId": "math10-mh-2025-q15",
+      "recognition": "Đọc bảng tần số và tính số trung bình, độ lệch chuẩn, trung vị, tứ phân vị thứ ba.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Xét mốt và độ lệch chuẩn (a, b)",
+          "explanation": "- Tần số lớn nhất là $6$ tại điểm $10 \\Rightarrow$ mốt là $10$ (a Đúng).\n- Trung bình $\\bar{x} = \\dfrac{9\\cdot 4 + 10\\cdot 6 + 11\\cdot 4 + 12\\cdot 5 + 13\\cdot 4 + 14\\cdot 3 + 15\\cdot 4 + 16\\cdot 2 + 17\\cdot 2 + 18\\cdot 1}{35} = \\dfrac{438}{35} \\approx 12{,}514$. Phương sai $s^2 = \\dfrac{5706}{35} - \\bar{x}^2 \\approx 6{,}421 \\Rightarrow s \\approx 2{,}53$ (b Đúng)."
+        },
+        {
+          "order": 2,
+          "title": "Xét trung vị và nhóm $25\\%$ cao nhất (c, d)",
+          "explanation": "- Với $n = 35$, trung vị là giá trị đứng thứ $18$. Tần số tích lũy đến điểm $11$ là $4+6+4 = 14$, đến điểm $12$ là $19 \\Rightarrow$ trung vị bằng $12$ (c Sai).\n- Nửa trên gồm $17$ giá trị từ vị trí $19$ đến $35$, nên $Q_3$ nằm ở vị trí $27$. Đến điểm $14$ tích lũy được $26$ học sinh, vị trí $27$ rơi vào điểm $15$. Bạn Khôi đạt $14 < Q_3 = 15$ nên KHÔNG thuộc nhóm $25\\%$ cao nhất (d Sai)."
+        }
+      ],
+      "finalAnswer": "a) Đúng, b) Đúng, c) Sai, d) Sai",
+      "commonMistakes": [
+        "Tính sai vị trí của $Q_3$ dẫn tới kết luận nhầm điểm $14$ thuộc nhóm $25\\%$ cao nhất."
+      ],
+      "reviewSuggestions": [
+        "Với bảng tần số rời rạc, luôn lập cột tần số tích lũy để đọc vị trí trung vị và tứ phân vị."
+      ]
+    },
+    {
+      "id": "sol-math10-mh-2025-q16",
+      "questionId": "math10-mh-2025-q16",
+      "recognition": "Áp dụng công thức tập hợp hợp $n(A \\cup B) = n(A) + n(B) - n(A \\cap B)$.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Tính số khách đi ít nhất 1 nơi và cả 2 nơi",
+          "explanation": "- Đề bài nêu $715$ khách thăm động Thiên Cung (a Đúng).\n- Số khách thăm ít nhất một trong hai nơi: $1000 - 80 = 920$ (b Đúng).\n- Số khách thăm CẢ HAI nơi: $715 + 640 - 920 = 435 \\neq 453$ (c Sai).\n- Số khách CHỈ thăm đúng một nơi: $920 - 435 = 485 \\neq 450$ (d Sai)."
+        }
+      ],
+      "finalAnswer": "a) Đúng, b) Đúng, c) Sai, d) Sai",
+      "commonMistakes": [
+        "Quên trừ $80$ khách không đi địa điểm nào trước khi dùng $n(A\\cup B)$."
+      ],
+      "reviewSuggestions": [
+        "Vẽ nhanh biểu đồ Ven với 3 vùng: chỉ A, chung A∩B, chỉ B."
+      ]
+    },
+    {
+      "id": "sol-math10-mh-2025-q17",
+      "questionId": "math10-mh-2025-q17",
+      "recognition": "Tính độ lớn hợp lực hai vectơ cho biết cường độ và góc xen giữa.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Bình phương độ dài $\\vec{F} = \\vec{F}_1 + \\vec{F}_2$",
+          "explanation": "Ta có $|\\vec{F}|^2 = |\\vec{F}_1|^2 + |\\vec{F}_2|^2 + 2|\\vec{F}_1|\\cdot|\\vec{F}_2|\\cos(\\vec{F}_1, \\vec{F}_2)$\n$= 150^2 + 100^2 + 2\\cdot 150\\cdot 100\\cdot\\cos 120^\\circ = 22500 + 10000 - 15000 = 17500$."
+        },
+        {
+          "order": 2,
+          "title": "Tính giá trị gần đúng",
+          "explanation": "$|\\vec{F}| = \\sqrt{17500} = 50\\sqrt{7} \\approx 132{,}29\\text{ N}$. Làm tròn đến hàng đơn vị được $132$."
+        }
+      ],
+      "finalAnswer": "132",
+      "commonMistakes": [
+        "Dùng dấu trừ thay vì dấu cộng trong công thức $|\\vec{F}_1 + \\vec{F}_2|^2$."
+      ],
+      "reviewSuggestions": [
+        "Phân biệt bình phương TỔNG hai vectơ (dấu $+2ab\\cos\\alpha$) và định lí côsin cho cạnh đối diện ($-2ab\\cos\\alpha$)."
+      ]
+    },
+    {
+      "id": "sol-math10-mh-2025-q18",
+      "questionId": "math10-mh-2025-q18",
+      "recognition": "Tìm tâm đường tròn ngoại tiếp tam giác $ABC$ trên mặt phẳng tọa độ $Oxy$.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Lập hệ phương trình từ $XA^2 = XB^2$ và $XA^2 = XC^2$",
+          "explanation": "Với $X(a; b)$:\n- $XA^2 = XB^2 \\Leftrightarrow a^2 + b^2 = (a-8)^2 + (b-4)^2 \\Leftrightarrow 16a + 8b = 80 \\Leftrightarrow 2a + b = 10$.\n- $XA^2 = XC^2 \\Leftrightarrow a^2 + b^2 = (a-7)^2 + (b-7)^2 \\Leftrightarrow 14a + 14b = 98 \\Leftrightarrow a + b = 7$."
+        },
+        {
+          "order": 2,
+          "title": "Kết luận",
+          "explanation": "Phương trình thứ hai cho ngay $a + b = 7$ (tọa độ cụ thể là $X(3; 4)$)."
+        }
+      ],
+      "finalAnswer": "7",
+      "commonMistakes": [
+        "Khai triển nhầm hằng đẳng thức $(a-8)^2 = a^2 - 16a + 64$."
+      ],
+      "reviewSuggestions": [
+        "Nhận xét nhanh: khi tọa độ một đỉnh là $A(0;0)$ và hai tọa độ còn lại cân đối, đặt $XA^2 = XC^2$ sẽ cho biểu thức $a+b$ trực tiếp."
+      ]
+    },
+    {
+      "id": "sol-math10-mh-2025-q19",
+      "questionId": "math10-mh-2025-q19",
+      "recognition": "Đọc tọa độ vectơ từ biểu diễn qua hai vectơ đơn vị $\\vec{i}, \\vec{j}$.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Xác định tọa độ và cộng hai thành phần",
+          "explanation": "$\\vec{a} = -2\\vec{i} + 3\\vec{j} \\Rightarrow \\vec{a} = (-2; 3)$. Tổng hoành độ và tung độ là $-2 + 3 = 1$."
+        }
+      ],
+      "finalAnswer": "1",
+      "commonMistakes": [
+        "Quên dấu trừ ở $-2$."
+      ],
+      "reviewSuggestions": [
+        "Hệ số của $\\vec{i}$ là hoành độ, hệ số của $\\vec{j}$ là tung độ."
+      ]
+    },
+    {
+      "id": "sol-math10-mh-2025-q20",
+      "questionId": "math10-mh-2025-q20",
+      "recognition": "Áp dụng định lí côsin tính khoảng cách $AB$ qua chướng ngại vật.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Tính độ dài $AB$",
+          "explanation": "Áp dụng định lí côsin trong $\\triangle ABC$:\n$AB = \\sqrt{AC^2 + BC^2 - 2AC\\cdot BC\\cos C} = \\sqrt{15^2 + 12^2 - 2\\cdot 15\\cdot 12\\cos 70^\\circ} \\approx \\sqrt{369 - 123{,}13} \\approx \\sqrt{245{,}87} \\approx 15{,}68\\text{ km}$.\nLàm tròn đến hàng phần chục được $15{,}7$."
+        }
+      ],
+      "finalAnswer": "15,7",
+      "commonMistakes": [
+        "Để máy tính chế độ Radian thay vì Degree ($^\\circ$)."
+      ],
+      "reviewSuggestions": [
+        "Luôn kiểm tra đơn vị góc ở chế độ Độ (D/Deg) khi bấm $\\cos 70^\\circ$."
+      ]
+    },
+    {
+      "id": "sol-math10-mh-2025-q21",
+      "questionId": "math10-mh-2025-q21",
+      "recognition": "Tính số trung bình cộng từ bảng tần số.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Tính tổng thời gian và tổng số lần",
+          "explanation": "Tổng số lần: $n = 1 + 4 + 11 + 8 + 3 + 1 + 2 = 30$.\n$\\bar{x} = \\dfrac{20\\cdot 1 + 22\\cdot 4 + 24\\cdot 11 + 25\\cdot 8 + 27\\cdot 3 + 28\\cdot 1 + 30\\cdot 2}{30} = \\dfrac{741}{30} = 24{,}7$."
+        }
+      ],
+      "finalAnswer": "24,7",
+      "commonMistakes": [
+        "Cộng giá trị rồi chia cho số cột ($7$) thay vì chia cho tổng tần số ($30$)."
+      ],
+      "reviewSuggestions": [
+        "Số trung bình của bảng tần số luôn chia cho tổng $n = \\sum n_i$."
+      ]
+    },
+    {
+      "id": "sol-math10-mh-2025-q22",
+      "questionId": "math10-mh-2025-q22",
+      "recognition": "Thu gọn tổng vectơ về tâm tỉ cự và tìm GTNN qua tính chất đối xứng/đoạn thẳng trên $Ox$.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Thu gọn từng mô-đun vectơ về hai điểm cố định",
+          "explanation": "- Gọi $I$ là trung điểm $BC$: $I\\left(\\dfrac{4+0}{2}; \\dfrac{5-7}{2}\\right) = (2; -1) \\Rightarrow 3|\\overrightarrow{MB} + \\overrightarrow{MC}| = 6|\\overrightarrow{MI}|$.\n- Gọi $K$ thỏa mãn $\\overrightarrow{KA} + 2\\overrightarrow{KB} = \\vec{0} \\Rightarrow x_K = \\dfrac{1+2\\cdot 4}{3} = 3, y_K = \\dfrac{-4+2\\cdot 5}{3} = 2 \\Rightarrow K(3; 2)$ và $2|\\overrightarrow{MA} + 2\\overrightarrow{MB}| = 6|\\overrightarrow{MK}|$.\nSuy ra $T = 6(MI + MK)$."
+        },
+        {
+          "order": 2,
+          "title": "Tìm giá trị nhỏ nhất khi $M \\in Ox$",
+          "explanation": "Nhận thấy tung độ $y_I = -1 < 0$ và $y_K = 2 > 0$ trái dấu nên hai điểm $I, K$ nằm KHÁC PHÍA so với trục $Ox$.\nDo đó $MI + MK \\ge IK = \\sqrt{(3-2)^2 + (2 - (-1))^2} = \\sqrt{10}$ (dấu bằng khi $M$ là giao của $IK$ với $Ox$).\nVậy $T_{\\min} = 6\\sqrt{10} \\Rightarrow a = 6, b = 10 \\Rightarrow 2a + b = 12 + 10 = 22$."
+        }
+      ],
+      "finalAnswer": "22",
+      "commonMistakes": [
+        "Quên kiểm tra hai điểm $I, K$ nằm cùng phía hay khác phía trục $Ox$ (nếu cùng phía mới cần lấy đối xứng)."
+      ],
+      "reviewSuggestions": [
+        "Luôn kiểm tra dấu tung độ (với $Ox$) hoặc hoành độ (với $Oy$) của hai điểm tâm tỉ cự $I, K$ trước khi tính $IK$."
+      ]
+    }
+  ]
+}

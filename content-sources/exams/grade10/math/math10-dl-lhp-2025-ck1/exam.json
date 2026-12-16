@@ -1,0 +1,1509 @@
+{
+  "schemaVersion": "1.0.0",
+  "exam": {
+    "id": "math10-dl-lhp-2025-ck1",
+    "subjectId": "math",
+    "title": "Kiểm tra Cuối học kỳ I",
+    "duration": 90,
+    "kind": "final",
+    "focus": "mixed",
+    "semester": 1,
+    "province": "Đắk Lắk",
+    "sourceOrganization": "Trường THPT Lê Hồng Phong",
+    "academicYear": "2024–2025",
+    "examOrigin": "official_reference",
+    "scopeTopicIds": [
+      "math10-t1",
+      "math10-t2",
+      "math10-t3",
+      "math10-t4",
+      "math10-t5"
+    ],
+    "totalPoints": 10,
+    "formCode": "101",
+    "blueprintId": "math10-blueprint-dl-lhp-2025-ck1",
+    "assessmentVersion": "1.0.0",
+    "resultReleasePolicy": "after_submit",
+    "sourceDocuments": [
+      {
+        "id": "page-1",
+        "label": "Trang 1",
+        "path": "exams/grade10/math/math10-dl-lhp-2025-ck1/page-1.webp",
+        "kind": "exam_page",
+        "pageNumber": 1
+      },
+      {
+        "id": "page-2",
+        "label": "Trang 2",
+        "path": "exams/grade10/math/math10-dl-lhp-2025-ck1/page-2.webp",
+        "kind": "exam_page",
+        "pageNumber": 2
+      },
+      {
+        "id": "page-3",
+        "label": "Trang 3",
+        "path": "exams/grade10/math/math10-dl-lhp-2025-ck1/page-3.webp",
+        "kind": "exam_page",
+        "pageNumber": 3
+      },
+      {
+        "id": "page-4",
+        "label": "Trang 4",
+        "path": "exams/grade10/math/math10-dl-lhp-2025-ck1/page-4.webp",
+        "kind": "exam_page",
+        "pageNumber": 4
+      }
+    ],
+    "instructions": [
+      "Đề chính thức Trường THPT Lê Hồng Phong (Sở GD&ĐT Đắk Lắk) năm học 2024–2025 – Mã đề 101.",
+      "Phần I (3,0 điểm): 12 câu trắc nghiệm nhiều lựa chọn.",
+      "Phần II (4,0 điểm): 4 câu trắc nghiệm Đúng/Sai.",
+      "Phần III (3,0 điểm): 6 câu trả lời ngắn."
+    ],
+    "questionIds": [
+      "math10-dl-lhp-2025-q01",
+      "math10-dl-lhp-2025-q02",
+      "math10-dl-lhp-2025-q03",
+      "math10-dl-lhp-2025-q04",
+      "math10-dl-lhp-2025-q05",
+      "math10-dl-lhp-2025-q06",
+      "math10-dl-lhp-2025-q07",
+      "math10-dl-lhp-2025-q08",
+      "math10-dl-lhp-2025-q09",
+      "math10-dl-lhp-2025-q10",
+      "math10-dl-lhp-2025-q11",
+      "math10-dl-lhp-2025-q12",
+      "math10-dl-lhp-2025-q13",
+      "math10-dl-lhp-2025-q14",
+      "math10-dl-lhp-2025-q15",
+      "math10-dl-lhp-2025-q16",
+      "math10-dl-lhp-2025-q17",
+      "math10-dl-lhp-2025-q18",
+      "math10-dl-lhp-2025-q19",
+      "math10-dl-lhp-2025-q20",
+      "math10-dl-lhp-2025-q21",
+      "math10-dl-lhp-2025-q22"
+    ],
+    "createdAt": "2026-12-16T10:30:00.000Z",
+    "dataSource": "r2",
+    "externalDataPath": "exams/grade10/math/math10-dl-lhp-2025-ck1/exam.json"
+  },
+  "blueprint": {
+    "id": "math10-blueprint-dl-lhp-2025-ck1",
+    "subjectId": "math",
+    "title": "Đề kiểm tra Cuối học kỳ I – THPT Lê Hồng Phong, Đắk Lắk (2024–2025)",
+    "kind": "final",
+    "focus": "mixed",
+    "semester": 1,
+    "duration": 90,
+    "totalPoints": 10,
+    "scopeTopicIds": [
+      "math10-t3",
+      "math10-t2",
+      "math10-t5",
+      "math10-t4",
+      "math10-t1"
+    ],
+    "topicWeights": {
+      "math10-t3": 0.55,
+      "math10-t2": 0.075,
+      "math10-t5": 0.225,
+      "math10-t4": 0.125,
+      "math10-t1": 0.025
+    },
+    "outcomeIds": [
+      "MATH10-M3-O04",
+      "MATH10-M2-O04",
+      "MATH10-M3-O05",
+      "MATH10-M5-O03",
+      "MATH10-M3-O01",
+      "MATH10-M5-O01",
+      "MATH10-M4-O02",
+      "MATH10-M3-O02",
+      "MATH10-M5-O02",
+      "MATH10-M1-O02",
+      "MATH10-M3-O06",
+      "MATH10-M3-O03",
+      "MATH10-M4-O03",
+      "MATH10-M2-O03"
+    ],
+    "competencyWeights": {
+      "mathematical_reasoning": 0.4,
+      "mathematical_problem_solving": 0.45,
+      "mathematical_modeling": 0.15
+    },
+    "difficultyWeights": {
+      "easy": 0.4,
+      "medium": 0.4,
+      "hard": 0.2
+    },
+    "sections": [
+      {
+        "id": "mcq",
+        "title": "Phần I. Trắc nghiệm nhiều lựa chọn",
+        "itemCount": 12,
+        "points": 3,
+        "responseType": "multiple_choice"
+      },
+      {
+        "id": "tf",
+        "title": "Phần II. Trắc nghiệm Đúng/Sai",
+        "itemCount": 4,
+        "points": 4,
+        "responseType": "true_false_cluster"
+      },
+      {
+        "id": "short",
+        "title": "Phần III. Trả lời ngắn",
+        "itemCount": 6,
+        "points": 3,
+        "responseType": "short_answer"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "math10-dl-lhp-2025-q01",
+      "subjectId": "math",
+      "topicId": "math10-t3",
+      "questionTypeId": "math10-qt20",
+      "content": "Cho tam thức bậc hai $f(x) = ax^2 + bx + c$ ($a \\neq 0$), $\\Delta = b^2 - 4ac$. Mệnh đề nào sau đây đúng?",
+      "options": [
+        "A. Nếu $\\Delta < 0$ thì $f(x)$ luôn cùng dấu với hệ số $a$, với mọi $x \\in \\mathbb{R}$.",
+        "B. Nếu $\\Delta > 0$ thì $f(x)$ luôn trái dấu với hệ số $a$, với mọi $x \\in \\mathbb{R}$.",
+        "C. Nếu $\\Delta = 0$ thì $f(x)$ luôn cùng dấu với hệ số $b$, với mọi $x \\in \\mathbb{R} \\setminus \\left\\{-\\dfrac{b}{2a}\\right\\}$.",
+        "D. Nếu $\\Delta < 0$ thì $f(x)$ luôn cùng dấu với hệ số $a$, với mọi $x \\in \\mathbb{R} \\setminus \\left\\{-\\dfrac{b}{2a}\\right\\}$."
+      ],
+      "responseType": "single_choice",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Đắk Lắk",
+      "year": 2025,
+      "correctAnswer": "A",
+      "acceptedAnswers": [
+        "A",
+        "a"
+      ],
+      "validatorType": "choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "MATH10-M3-O04"
+      ],
+      "competency": "mathematical_reasoning",
+      "cognitiveLevel": "recognition",
+      "estimatedSeconds": 30
+    },
+    {
+      "id": "math10-dl-lhp-2025-q02",
+      "subjectId": "math",
+      "topicId": "math10-t2",
+      "questionTypeId": "math10-qt22",
+      "content": "Trong các cặp số sau đây, cặp nào **không** là nghiệm của bất phương trình $2x + y < 1$?",
+      "options": [
+        "A. $(0; 0)$.",
+        "B. $(-2; 1)$.",
+        "C. $(0; 1)$.",
+        "D. $(3; -7)$."
+      ],
+      "responseType": "single_choice",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Đắk Lắk",
+      "year": 2025,
+      "correctAnswer": "C",
+      "acceptedAnswers": [
+        "C",
+        "c"
+      ],
+      "validatorType": "choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "MATH10-M2-O04"
+      ],
+      "competency": "mathematical_problem_solving",
+      "cognitiveLevel": "recognition",
+      "estimatedSeconds": 35
+    },
+    {
+      "id": "math10-dl-lhp-2025-q03",
+      "subjectId": "math",
+      "topicId": "math10-t3",
+      "questionTypeId": "math10-qt21",
+      "content": "Cho bất phương trình $x^2 - 4x + 3 < 0$. Trong các giá trị sau đây của $x$, giá trị nào là nghiệm của bất phương trình đã cho?",
+      "options": [
+        "A. $x = 3$.",
+        "B. $x = 0$.",
+        "C. $x = -1$.",
+        "D. $x = 2$."
+      ],
+      "responseType": "single_choice",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Đắk Lắk",
+      "year": 2025,
+      "correctAnswer": "D",
+      "acceptedAnswers": [
+        "D",
+        "d"
+      ],
+      "validatorType": "choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "MATH10-M3-O05"
+      ],
+      "competency": "mathematical_problem_solving",
+      "cognitiveLevel": "recognition",
+      "estimatedSeconds": 35
+    },
+    {
+      "id": "math10-dl-lhp-2025-q04",
+      "subjectId": "math",
+      "topicId": "math10-t5",
+      "questionTypeId": "math10-qt7",
+      "content": "Cho hai véctơ $\\vec{a}$ và $\\vec{b}$ đều khác véctơ $\\vec{0}$. Khẳng định nào sau đây đúng?",
+      "options": [
+        "A. $\\vec{a}\\cdot\\vec{b} = |\\vec{a}\\cdot\\vec{b}|\\cdot\\cos(\\vec{a}; \\vec{b})$.",
+        "B. $\\vec{a}\\cdot\\vec{b} = |\\vec{a}|\\cdot|\\vec{b}|\\cdot\\sin(\\vec{a}; \\vec{b})$.",
+        "C. $\\vec{a}\\cdot\\vec{b} = |\\vec{a}|\\cdot|\\vec{b}|$.",
+        "D. $\\vec{a}\\cdot\\vec{b} = |\\vec{a}|\\cdot|\\vec{b}|\\cdot\\cos(\\vec{a}; \\vec{b})$."
+      ],
+      "responseType": "single_choice",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Đắk Lắk",
+      "year": 2025,
+      "correctAnswer": "D",
+      "acceptedAnswers": [
+        "D",
+        "d"
+      ],
+      "validatorType": "choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "MATH10-M5-O03"
+      ],
+      "competency": "mathematical_reasoning",
+      "cognitiveLevel": "recognition",
+      "estimatedSeconds": 25
+    },
+    {
+      "id": "math10-dl-lhp-2025-q05",
+      "subjectId": "math",
+      "topicId": "math10-t3",
+      "questionTypeId": "math10-qt18",
+      "content": "Cho hàm số $y = f(x)$ có đồ thị như hình 3 bên dưới. Trong các điểm sau, điểm nào thuộc đồ thị hàm số $y = f(x)$?",
+      "media": [
+        {
+          "id": "math10-dl-q05-img",
+          "type": "diagram",
+          "src": "exams/grade10/math/math10-dl-lhp-2025-ck1/diagrams/dl-lhp-2025-p1-q5-parabola.svg",
+          "alt": "Đồ thị parabol y = f(x) đi qua gốc O(0;0)",
+          "caption": "Hình 3: Đồ thị hàm số y = f(x).",
+          "width": 600,
+          "height": 360
+        }
+      ],
+      "options": [
+        "A. $(0; 0)$.",
+        "B. $(-1; 4)$.",
+        "C. $(-3; 3)$.",
+        "D. $(1; 2)$."
+      ],
+      "responseType": "single_choice",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Đắk Lắk",
+      "year": 2025,
+      "correctAnswer": "A",
+      "acceptedAnswers": [
+        "A",
+        "a"
+      ],
+      "validatorType": "choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "MATH10-M3-O01"
+      ],
+      "competency": "mathematical_reasoning",
+      "cognitiveLevel": "recognition",
+      "estimatedSeconds": 35
+    },
+    {
+      "id": "math10-dl-lhp-2025-q06",
+      "subjectId": "math",
+      "topicId": "math10-t3",
+      "questionTypeId": "math10-qt20",
+      "content": "Bảng xét dấu của tam thức bậc hai $f(x) = ax^2 + bx + c$ ($a \\neq 0$) như sau:\n\n| $x$ | $-\\infty$ | | $-\\dfrac{4}{3}$ | | $2$ | | $+\\infty$ |\n|---|---|---|---|---|---|---|---|\n| $f(x)$ | | $+$ | $0$ | $-$ | $0$ | $+$ | |\n\nKhẳng định nào đúng?",
+      "options": [
+        "A. $f(x) \\le 0$ khi $x \\in \\left(-\\infty; -\\dfrac{4}{3}\\right] \\cup [2; +\\infty)$.",
+        "B. $f(x) < 0$ khi $x \\in \\left(-\\dfrac{4}{3}; 2\\right)$.",
+        "C. $f(x) > 0$ khi $x \\in \\left(-\\infty; -\\dfrac{4}{3}\\right] \\cup [2; +\\infty)$.",
+        "D. $f(x) > 0$ khi $x \\in \\left(-\\dfrac{4}{3}; 2\\right)$."
+      ],
+      "responseType": "single_choice",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Đắk Lắk",
+      "year": 2025,
+      "correctAnswer": "B",
+      "acceptedAnswers": [
+        "B",
+        "b"
+      ],
+      "validatorType": "choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "MATH10-M3-O04"
+      ],
+      "competency": "mathematical_reasoning",
+      "cognitiveLevel": "recognition",
+      "estimatedSeconds": 35
+    },
+    {
+      "id": "math10-dl-lhp-2025-q07",
+      "subjectId": "math",
+      "topicId": "math10-t5",
+      "questionTypeId": "math10-qt5",
+      "content": "Cho tam giác đều $ABC$ có cạnh bằng $a$. Mệnh đề nào sau đây **SAI**?",
+      "options": [
+        "A. $(\\overrightarrow{AB}, \\overrightarrow{AC}) = 60^\\circ$.",
+        "B. $\\overrightarrow{AB} = \\overrightarrow{BC}$.",
+        "C. $\\overrightarrow{AC} = \\overrightarrow{AB} + \\overrightarrow{BC}$.",
+        "D. $|\\overrightarrow{AC}| = a$."
+      ],
+      "responseType": "single_choice",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Đắk Lắk",
+      "year": 2025,
+      "correctAnswer": "B",
+      "acceptedAnswers": [
+        "B",
+        "b"
+      ],
+      "validatorType": "choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "MATH10-M5-O01"
+      ],
+      "competency": "mathematical_reasoning",
+      "cognitiveLevel": "recognition",
+      "estimatedSeconds": 30
+    },
+    {
+      "id": "math10-dl-lhp-2025-q08",
+      "subjectId": "math",
+      "topicId": "math10-t4",
+      "questionTypeId": "math10-qt6",
+      "content": "Cho tam giác $ABC$ có độ dài ba cạnh là $BC = a$, $AC = b$, $AB = c$. Gọi $R$ là bán kính đường tròn ngoại tiếp tam giác và $S$ là diện tích tam giác đó. Mệnh đề nào sau đây **sai**?",
+      "options": [
+        "A. $S = \\dfrac{1}{2}bc\\sin A$.",
+        "B. $\\cos A = \\dfrac{b^2 - c^2 - a^2}{2bc}$.",
+        "C. $\\dfrac{a}{\\sin A} = \\dfrac{b}{\\sin B} = \\dfrac{c}{\\sin C} = 2R$.",
+        "D. $a^2 = b^2 + c^2 - 2bc\\cos A$."
+      ],
+      "responseType": "single_choice",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Đắk Lắk",
+      "year": 2025,
+      "correctAnswer": "B",
+      "acceptedAnswers": [
+        "B",
+        "b"
+      ],
+      "validatorType": "choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "MATH10-M4-O02"
+      ],
+      "competency": "mathematical_reasoning",
+      "cognitiveLevel": "recognition",
+      "estimatedSeconds": 30
+    },
+    {
+      "id": "math10-dl-lhp-2025-q09",
+      "subjectId": "math",
+      "topicId": "math10-t3",
+      "questionTypeId": "math10-qt4",
+      "content": "Tìm khẳng định đúng trong các khẳng định sau?",
+      "options": [
+        "A. $f(x) = x^4 - x^2 + 1$ là hàm số bậc hai.",
+        "B. $f(x) = 2x - 4$ là hàm số bậc hai.",
+        "C. $f(x) = 3x^3 + 2x - 1$ là hàm số bậc hai.",
+        "D. $f(x) = 3x^2 + 2x - 5$ là hàm số bậc hai."
+      ],
+      "responseType": "single_choice",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Đắk Lắk",
+      "year": 2025,
+      "correctAnswer": "D",
+      "acceptedAnswers": [
+        "D",
+        "d"
+      ],
+      "validatorType": "choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "MATH10-M3-O02"
+      ],
+      "competency": "mathematical_reasoning",
+      "cognitiveLevel": "recognition",
+      "estimatedSeconds": 25
+    },
+    {
+      "id": "math10-dl-lhp-2025-q10",
+      "subjectId": "math",
+      "topicId": "math10-t5",
+      "questionTypeId": "math10-qt5",
+      "content": "Cho tam giác $ABC$ có trọng tâm $G$. Khi đó đẳng thức nào đúng?",
+      "options": [
+        "A. $\\overrightarrow{GA} + \\overrightarrow{GB} + \\overrightarrow{GC} = \\vec{0}$.",
+        "B. $\\overrightarrow{GA} - \\overrightarrow{GB} - \\overrightarrow{GC} = \\vec{0}$.",
+        "C. $\\overrightarrow{AG} + \\overrightarrow{BG} - \\overrightarrow{CG} = \\vec{0}$.",
+        "D. $\\overrightarrow{GA} - \\overrightarrow{GB} + \\overrightarrow{GC} = \\vec{0}$."
+      ],
+      "responseType": "single_choice",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Đắk Lắk",
+      "year": 2025,
+      "correctAnswer": "A",
+      "acceptedAnswers": [
+        "A",
+        "a"
+      ],
+      "validatorType": "choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "MATH10-M5-O02"
+      ],
+      "competency": "mathematical_reasoning",
+      "cognitiveLevel": "recognition",
+      "estimatedSeconds": 25
+    },
+    {
+      "id": "math10-dl-lhp-2025-q11",
+      "subjectId": "math",
+      "topicId": "math10-t3",
+      "questionTypeId": "math10-qt18",
+      "content": "Tập xác định của hàm số $y = \\sqrt{x - 3}$ là:",
+      "options": [
+        "A. $D = [3; +\\infty)$.",
+        "B. $D = (3; +\\infty)$.",
+        "C. $D = \\{3\\}$.",
+        "D. $D = \\mathbb{R} \\setminus \\{3\\}$."
+      ],
+      "responseType": "single_choice",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Đắk Lắk",
+      "year": 2025,
+      "correctAnswer": "A",
+      "acceptedAnswers": [
+        "A",
+        "a"
+      ],
+      "validatorType": "choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "MATH10-M3-O01"
+      ],
+      "competency": "mathematical_reasoning",
+      "cognitiveLevel": "recognition",
+      "estimatedSeconds": 25
+    },
+    {
+      "id": "math10-dl-lhp-2025-q12",
+      "subjectId": "math",
+      "topicId": "math10-t1",
+      "questionTypeId": "math10-qt1",
+      "content": "Sử dụng các kí hiệu khoảng, đoạn để viết tập hợp $A = \\{x \\in \\mathbb{R} \\mid 4 \\le x < 8\\}$",
+      "options": [
+        "A. $A = [4; 8)$.",
+        "B. $A = [4; 8]$.",
+        "C. $A = (4; 8]$.",
+        "D. $A = (4; 8)$."
+      ],
+      "responseType": "single_choice",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Đắk Lắk",
+      "year": 2025,
+      "correctAnswer": "A",
+      "acceptedAnswers": [
+        "A",
+        "a"
+      ],
+      "validatorType": "choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "MATH10-M1-O02"
+      ],
+      "competency": "mathematical_reasoning",
+      "cognitiveLevel": "recognition",
+      "estimatedSeconds": 25
+    },
+    {
+      "id": "math10-dl-lhp-2025-q13",
+      "subjectId": "math",
+      "topicId": "math10-t5",
+      "questionTypeId": "math10-qt7",
+      "content": "Cho hình vuông $ABCD$ có cạnh $a$. Biết $M$ là trung điểm của $AB$, $G$ là trọng tâm tam giác $ADM$. Trong mỗi ý a), b), c), d) chọn Đúng hoặc Sai:",
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "Đắk Lắk",
+      "year": 2025,
+      "responseType": "true_false_cluster",
+      "points": 1,
+      "outcomeIds": [
+        "MATH10-M5-O02",
+        "MATH10-M5-O03"
+      ],
+      "competency": "mathematical_problem_solving",
+      "cognitiveLevel": "application",
+      "estimatedSeconds": 180,
+      "correctAnswer": "a: Đ; b: S; c: Đ; d: Đ",
+      "acceptedAnswers": [
+        "a: Đ; b: S; c: Đ; d: Đ",
+        "ĐSĐĐ",
+        "DSDD"
+      ],
+      "validatorType": "exact",
+      "answerSchema": {
+        "type": "true-false-cluster",
+        "proofImageRequired": false,
+        "autoCheckMode": "exact",
+        "scoringMode": "per_field",
+        "fieldWeights": {
+          "a": 1,
+          "b": 1,
+          "c": 1,
+          "d": 1
+        },
+        "fields": [
+          {
+            "key": "a",
+            "label": "a) $|\\overrightarrow{AC}| = |\\overrightarrow{BD}|$.",
+            "valueType": "choice",
+            "required": true
+          },
+          {
+            "key": "b",
+            "label": "b) $\\cos(\\overrightarrow{DA}, \\overrightarrow{DM}) = -\\dfrac{2}{\\sqrt{5}}$.",
+            "valueType": "choice",
+            "required": true
+          },
+          {
+            "key": "c",
+            "label": "c) $\\overrightarrow{AC} \\cdot (\\overrightarrow{BD} + \\overrightarrow{BC}) = a^2$.",
+            "valueType": "choice",
+            "required": true
+          },
+          {
+            "key": "d",
+            "label": "d) $\\overrightarrow{BG} = \\dfrac{1}{2}\\overrightarrow{BA} + \\dfrac{1}{3}\\overrightarrow{BD}$.",
+            "valueType": "choice",
+            "required": true
+          }
+        ]
+      },
+      "correctFinalAnswer": {
+        "a": "Đ",
+        "b": "S",
+        "c": "Đ",
+        "d": "Đ"
+      },
+      "acceptedFinalAnswers": [
+        {
+          "a": "Đ",
+          "b": "S",
+          "c": "Đ",
+          "d": "Đ"
+        },
+        {
+          "a": "D",
+          "b": "S",
+          "c": "D",
+          "d": "D"
+        }
+      ]
+    },
+    {
+      "id": "math10-dl-lhp-2025-q14",
+      "subjectId": "math",
+      "topicId": "math10-t3",
+      "questionTypeId": "math10-qt4",
+      "content": "Cho hàm số bậc hai $y = -2x^2 + 4x + 3$. Dựa vào hàm số và bảng biến thiên minh họa ở ý a), trong mỗi ý a), b), c), d) chọn Đúng hoặc Sai:",
+      "media": [
+        {
+          "id": "math10-dl-q14-img",
+          "type": "diagram",
+          "src": "exams/grade10/math/math10-dl-lhp-2025-ck1/diagrams/dl-lhp-2025-p2-q2-bbt.svg",
+          "alt": "Bảng biến thiên cho ở ý a với giá trị đỉnh là 4",
+          "caption": "Bảng biến thiên nêu trong phát biểu a).",
+          "width": 600,
+          "height": 180
+        }
+      ],
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "Đắk Lắk",
+      "year": 2025,
+      "responseType": "true_false_cluster",
+      "points": 1,
+      "outcomeIds": [
+        "MATH10-M3-O02"
+      ],
+      "competency": "mathematical_reasoning",
+      "cognitiveLevel": "understanding",
+      "estimatedSeconds": 120,
+      "correctAnswer": "a: S; b: S; c: Đ; d: Đ",
+      "acceptedAnswers": [
+        "a: S; b: S; c: Đ; d: Đ",
+        "SSĐĐ",
+        "SSDD"
+      ],
+      "validatorType": "exact",
+      "answerSchema": {
+        "type": "true-false-cluster",
+        "proofImageRequired": false,
+        "autoCheckMode": "exact",
+        "scoringMode": "per_field",
+        "fieldWeights": {
+          "a": 1,
+          "b": 1,
+          "c": 1,
+          "d": 1
+        },
+        "fields": [
+          {
+            "key": "a",
+            "label": "a) Hàm số đã cho có bảng biến thiên như hình vẽ (giá trị cực đại bằng $4$ tại $x = 1$).",
+            "valueType": "choice",
+            "required": true
+          },
+          {
+            "key": "b",
+            "label": "b) Hàm số đã cho có đỉnh là điểm $I(1; 4)$.",
+            "valueType": "choice",
+            "required": true
+          },
+          {
+            "key": "c",
+            "label": "c) Hàm số đã cho có tập xác định là $\\mathbb{R}$.",
+            "valueType": "choice",
+            "required": true
+          },
+          {
+            "key": "d",
+            "label": "d) Hàm số đã cho có hệ số của $x^2$ bằng $-2$.",
+            "valueType": "choice",
+            "required": true
+          }
+        ]
+      },
+      "correctFinalAnswer": {
+        "a": "S",
+        "b": "S",
+        "c": "Đ",
+        "d": "Đ"
+      },
+      "acceptedFinalAnswers": [
+        {
+          "a": "S",
+          "b": "S",
+          "c": "Đ",
+          "d": "Đ"
+        },
+        {
+          "a": "S",
+          "b": "S",
+          "c": "D",
+          "d": "D"
+        }
+      ]
+    },
+    {
+      "id": "math10-dl-lhp-2025-q15",
+      "subjectId": "math",
+      "topicId": "math10-t3",
+      "questionTypeId": "math10-qt23",
+      "content": "Cho hai phương trình $\\sqrt{5x + 10} = 8 - x$ $(1)$ và $\\sqrt{4x^2 + 2(m - 2)x + m^2 - 3} = \\sqrt{x^2 + 1}$ $(2)$. Trong mỗi ý a), b), c), d) chọn Đúng hoặc Sai:",
+      "difficulty": "hard",
+      "sourceType": "official_exam",
+      "province": "Đắk Lắk",
+      "year": 2025,
+      "responseType": "true_false_cluster",
+      "points": 1,
+      "outcomeIds": [
+        "MATH10-M3-O05",
+        "MATH10-M3-O06"
+      ],
+      "competency": "mathematical_problem_solving",
+      "cognitiveLevel": "application",
+      "estimatedSeconds": 210,
+      "correctAnswer": "a: Đ; b: Đ; c: S; d: S",
+      "acceptedAnswers": [
+        "a: Đ; b: Đ; c: S; d: S",
+        "ĐĐSS",
+        "DDSS"
+      ],
+      "validatorType": "exact",
+      "answerSchema": {
+        "type": "true-false-cluster",
+        "proofImageRequired": false,
+        "autoCheckMode": "exact",
+        "scoringMode": "per_field",
+        "fieldWeights": {
+          "a": 1,
+          "b": 1,
+          "c": 1,
+          "d": 1
+        },
+        "fields": [
+          {
+            "key": "a",
+            "label": "a) Có $7$ giá trị nguyên của tham số $m$ để phương trình $(2)$ có nghiệm.",
+            "valueType": "choice",
+            "required": true
+          },
+          {
+            "key": "b",
+            "label": "b) Khi bình phương hai vế của phương trình $(1)$ ta được phương trình $x^2 - 21x + 54 = 0$.",
+            "valueType": "choice",
+            "required": true
+          },
+          {
+            "key": "c",
+            "label": "c) Phương trình $(1)$ có hai nghiệm.",
+            "valueType": "choice",
+            "required": true
+          },
+          {
+            "key": "d",
+            "label": "d) Khi $m = 0$ thì tổng các nghiệm của phương trình $(1)$ và $(2)$ bằng $\\dfrac{67}{3}$.",
+            "valueType": "choice",
+            "required": true
+          }
+        ]
+      },
+      "correctFinalAnswer": {
+        "a": "Đ",
+        "b": "Đ",
+        "c": "S",
+        "d": "S"
+      },
+      "acceptedFinalAnswers": [
+        {
+          "a": "Đ",
+          "b": "Đ",
+          "c": "S",
+          "d": "S"
+        },
+        {
+          "a": "D",
+          "b": "D",
+          "c": "S",
+          "d": "S"
+        }
+      ]
+    },
+    {
+      "id": "math10-dl-lhp-2025-q16",
+      "subjectId": "math",
+      "topicId": "math10-t3",
+      "questionTypeId": "math10-qt21",
+      "content": "Cho hai bất phương trình $x^2 + 2x - 8 < 0$ $(3)$ và $x^2 - 9 \\le 0$ $(4)$. Trong mỗi ý a), b), c), d) chọn Đúng hoặc Sai:",
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "Đắk Lắk",
+      "year": 2025,
+      "responseType": "true_false_cluster",
+      "points": 1,
+      "outcomeIds": [
+        "MATH10-M3-O05",
+        "MATH10-M1-O02"
+      ],
+      "competency": "mathematical_problem_solving",
+      "cognitiveLevel": "understanding",
+      "estimatedSeconds": 150,
+      "correctAnswer": "a: Đ; b: S; c: S; d: S",
+      "acceptedAnswers": [
+        "a: Đ; b: S; c: S; d: S",
+        "ĐSSS",
+        "DSSS"
+      ],
+      "validatorType": "exact",
+      "answerSchema": {
+        "type": "true-false-cluster",
+        "proofImageRequired": false,
+        "autoCheckMode": "exact",
+        "scoringMode": "per_field",
+        "fieldWeights": {
+          "a": 1,
+          "b": 1,
+          "c": 1,
+          "d": 1
+        },
+        "fields": [
+          {
+            "key": "a",
+            "label": "a) Tập nghiệm của bất phương trình $(3)$ là $S_3 = (-4; 2)$.",
+            "valueType": "choice",
+            "required": true
+          },
+          {
+            "key": "b",
+            "label": "b) Giao các tập nghiệm của hai bất phương trình $(3)$ và $(4)$ là $(-3; 2)$.",
+            "valueType": "choice",
+            "required": true
+          },
+          {
+            "key": "c",
+            "label": "c) Tập nghiệm của bất phương trình $(4)$ là $S_4 = (-3; 3]$.",
+            "valueType": "choice",
+            "required": true
+          },
+          {
+            "key": "d",
+            "label": "d) Hợp các tập nghiệm của hai bất phương trình $(3)$ và $(4)$ là $[-4; 3]$.",
+            "valueType": "choice",
+            "required": true
+          }
+        ]
+      },
+      "correctFinalAnswer": {
+        "a": "Đ",
+        "b": "S",
+        "c": "S",
+        "d": "S"
+      },
+      "acceptedFinalAnswers": [
+        {
+          "a": "Đ",
+          "b": "S",
+          "c": "S",
+          "d": "S"
+        },
+        {
+          "a": "D",
+          "b": "S",
+          "c": "S",
+          "d": "S"
+        }
+      ]
+    },
+    {
+      "id": "math10-dl-lhp-2025-q17",
+      "subjectId": "math",
+      "topicId": "math10-t5",
+      "questionTypeId": "math10-qt7",
+      "content": "Cho hai véctơ $\\vec{a}$ và $\\vec{b}$, biết $|\\vec{a}| = 3$, $|\\vec{b}| = 4$, $(\\vec{a}, \\vec{b}) = 60^\\circ$. Tính tích vô hướng của $2$ véctơ $\\vec{a}$ và $\\vec{b}$.",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Đắk Lắk",
+      "year": 2025,
+      "responseType": "short_answer",
+      "points": 0.5,
+      "outcomeIds": [
+        "MATH10-M5-O03"
+      ],
+      "competency": "mathematical_problem_solving",
+      "cognitiveLevel": "recognition",
+      "estimatedSeconds": 45,
+      "correctAnswer": "6",
+      "acceptedAnswers": [
+        "6"
+      ],
+      "validatorType": "number"
+    },
+    {
+      "id": "math10-dl-lhp-2025-q18",
+      "subjectId": "math",
+      "topicId": "math10-t3",
+      "questionTypeId": "math10-qt4",
+      "content": "Một vận động viên bóng chuyền đánh một quả bóng lên, nó sẽ đạt đến độ cao nào đó rồi rơi xuống. Biết quỹ đạo của quả bóng là một cung Parabol trong mặt phẳng với hệ tọa độ $Oth$, trong đó $t$ là thời gian (tính bằng giây), kể từ khi quả bóng được đánh lên, $h$ là độ cao (tính bằng mét) của quả bóng. Giả thiết rằng quả bóng được đánh lên từ độ cao $1{,}2\\text{ m}$. Sau đó $1$ giây, nó đạt độ cao $8{,}5\\text{ m}$ và $2$ giây sau khi đánh nó lên, nó ở độ cao $6\\text{ m}$. Hỏi sau bao nhiêu giây kể từ khi quả bóng được đánh lên thì quả bóng đạt độ cao lớn nhất? *(Làm tròn kết quả đến hàng phần chục).*",
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "Đắk Lắk",
+      "year": 2025,
+      "responseType": "short_answer",
+      "points": 0.5,
+      "outcomeIds": [
+        "MATH10-M3-O03"
+      ],
+      "competency": "mathematical_modeling",
+      "cognitiveLevel": "application",
+      "estimatedSeconds": 150,
+      "correctAnswer": "1,2",
+      "acceptedAnswers": [
+        "1,2",
+        "1.2"
+      ],
+      "validatorType": "number"
+    },
+    {
+      "id": "math10-dl-lhp-2025-q19",
+      "subjectId": "math",
+      "topicId": "math10-t4",
+      "questionTypeId": "math10-qt6",
+      "content": "Cho tam giác $ABC$ có $a = 7$, $b = 8$, $c = 9$. Tính diện tích của tam giác $ABC$. *(Làm tròn kết quả đến hàng phần chục).*",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Đắk Lắk",
+      "year": 2025,
+      "responseType": "short_answer",
+      "points": 0.5,
+      "outcomeIds": [
+        "MATH10-M4-O02"
+      ],
+      "competency": "mathematical_problem_solving",
+      "cognitiveLevel": "understanding",
+      "estimatedSeconds": 75,
+      "correctAnswer": "26,8",
+      "acceptedAnswers": [
+        "26,8",
+        "26.8"
+      ],
+      "validatorType": "number"
+    },
+    {
+      "id": "math10-dl-lhp-2025-q20",
+      "subjectId": "math",
+      "topicId": "math10-t4",
+      "questionTypeId": "math10-qt6",
+      "content": "Để tránh núi, giao thông hiện tại phải đi vòng như sau: Đi từ $A$ qua $B, C$ rồi đến $D$, biết $AB = 8\\text{ km}$, $BC = 6\\text{ km}$, $CD = 12\\text{ km}$, $\\widehat{ABC} = 105^\\circ$, $\\widehat{BCD} = 135^\\circ$ (như hình 1). Để rút ngắn khoảng cách và tránh sạt lở núi, người ta dự định làm đường hầm xuyên núi, nối thẳng từ $A$ tới $D$. Biết chi phí để làm $1\\text{ km}$ đường hầm xuyên núi là khoảng $186$ tỉ đồng. Để hoàn thiện con đường hầm xuyên núi từ $A$ đến $D$ hết tổng chi phí là khoảng bao nhiêu tỉ đồng? *(Làm tròn kết quả tổng chi phí số tiền đến hàng chục).*",
+      "media": [
+        {
+          "id": "math10-dl-q20-img",
+          "type": "diagram",
+          "src": "exams/grade10/math/math10-dl-lhp-2025-ck1/diagrams/dl-lhp-2025-p3-q4-tunnel.svg",
+          "alt": "Hình 1: Tứ giác đường đi vòng A-B-C-D và đường hầm AD",
+          "caption": "Hình 1: Mô hình tuyến đường hầm xuyên núi AD.",
+          "width": 600,
+          "height": 350
+        }
+      ],
+      "difficulty": "hard",
+      "sourceType": "official_exam",
+      "province": "Đắk Lắk",
+      "year": 2025,
+      "responseType": "short_answer",
+      "points": 0.5,
+      "outcomeIds": [
+        "MATH10-M4-O03"
+      ],
+      "competency": "mathematical_modeling",
+      "cognitiveLevel": "application",
+      "estimatedSeconds": 240,
+      "correctAnswer": "3090",
+      "acceptedAnswers": [
+        "3090",
+        "3080"
+      ],
+      "validatorType": "number"
+    },
+    {
+      "id": "math10-dl-lhp-2025-q21",
+      "subjectId": "math",
+      "topicId": "math10-t2",
+      "questionTypeId": "math10-qt3",
+      "content": "Tập thể học sinh lớp 10C dự định vẽ các tấm thiệp xuân năm 2025 làm bằng tay để bán trong một hội chợ Tết sắp tới. Biết rằng cần $2$ giờ để vẽ một tấm thiệp loại nhỏ có giá $10$ nghìn đồng và cần $3$ giờ để vẽ một tấm thiệp loại lớn có giá $20$ nghìn đồng. Vì thời gian quá gấp nên các học sinh này chỉ có không quá $30$ giờ để vẽ và ban tổ chức hội chợ yêu cầu phải vẽ ít nhất $12$ tấm. Gọi $a$ và $b$ lần lượt là số lượng thiệp cần vẽ mỗi loại để có được nhiều tiền nhất. Khi đó $a + b$ bằng bao nhiêu?",
+      "difficulty": "hard",
+      "sourceType": "official_exam",
+      "province": "Đắk Lắk",
+      "year": 2025,
+      "responseType": "short_answer",
+      "points": 0.5,
+      "outcomeIds": [
+        "MATH10-M2-O03"
+      ],
+      "competency": "mathematical_modeling",
+      "cognitiveLevel": "application",
+      "estimatedSeconds": 180,
+      "correctAnswer": "12",
+      "acceptedAnswers": [
+        "12"
+      ],
+      "validatorType": "number"
+    },
+    {
+      "id": "math10-dl-lhp-2025-q22",
+      "subjectId": "math",
+      "topicId": "math10-t3",
+      "questionTypeId": "math10-qt20",
+      "content": "Cho hàm số bậc hai $y = f(x)$ có đồ thị là đường cong như hình 2 bên. Tính tổng tất cả giá trị nguyên dương của $x$ để $f(x) < 0$.",
+      "media": [
+        {
+          "id": "math10-dl-q22-img",
+          "type": "diagram",
+          "src": "exams/grade10/math/math10-dl-lhp-2025-ck1/diagrams/dl-lhp-2025-p3-q6-parabola.svg",
+          "alt": "Hình 2: Parabol cắt Ox tại -1 và 3",
+          "caption": "Hình 2: Đồ thị hàm số bậc hai y = f(x).",
+          "width": 600,
+          "height": 360
+        }
+      ],
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "Đắk Lắk",
+      "year": 2025,
+      "responseType": "short_answer",
+      "points": 0.5,
+      "outcomeIds": [
+        "MATH10-M3-O04",
+        "MATH10-M3-O05"
+      ],
+      "competency": "mathematical_reasoning",
+      "cognitiveLevel": "understanding",
+      "estimatedSeconds": 75,
+      "correctAnswer": "3",
+      "acceptedAnswers": [
+        "3"
+      ],
+      "validatorType": "number"
+    }
+  ],
+  "solutions": [
+    {
+      "id": "sol-math10-dl-lhp-2025-q01",
+      "questionId": "math10-dl-lhp-2025-q01",
+      "recognition": "Nhận biết định lí dấu tam thức bậc hai khi $\\Delta < 0$.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Nhắc lại định lí",
+          "explanation": "Khi $\\Delta < 0$, tam thức $f(x)$ không có nghiệm thực nên luôn cùng dấu với $a$ với mọi $x \\in \\mathbb{R}$."
+        }
+      ],
+      "finalAnswer": "A",
+      "commonMistakes": [
+        "Nhầm giữa $\\Delta < 0$ (cùng dấu $\\forall x \\in \\mathbb{R}$) và $\\Delta = 0$ (loại $-\\dfrac{b}{2a}$)."
+      ],
+      "reviewSuggestions": [
+        "Ôn lại 3 trường hợp dấu của tam thức bậc hai ($\\Delta < 0, \\Delta = 0, \\Delta > 0$)."
+      ]
+    },
+    {
+      "id": "sol-math10-dl-lhp-2025-q02",
+      "questionId": "math10-dl-lhp-2025-q02",
+      "recognition": "Thay tọa độ điểm vào bất phương trình bậc nhất hai ẩn.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Kiểm tra từng cặp số",
+          "explanation": "Thay $(0; 1)$: $2(0) + 1 = 1 < 1$ là sai. Vậy $(0; 1)$ không là nghiệm."
+        }
+      ],
+      "finalAnswer": "C",
+      "commonMistakes": [
+        "Tưởng $1 < 1$ đúng vì nhầm với dấu $\\le 1$."
+      ],
+      "reviewSuggestions": [
+        "Kiểm tra thật kỹ dấu $< $ so với $\\le$."
+      ]
+    },
+    {
+      "id": "sol-math10-dl-lhp-2025-q03",
+      "questionId": "math10-dl-lhp-2025-q03",
+      "recognition": "Tìm giá trị nghiệm của bất phương trình bậc hai một ẩn.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Giải hoặc thử trực tiếp",
+          "explanation": "Với $x = 2$: $2^2 - 4(2) + 3 = -1 < 0$ (đúng). Nghiệm tổng quát của BPT là $x \\in (1; 3)$."
+        }
+      ],
+      "finalAnswer": "D",
+      "commonMistakes": [
+        "Chọn đầu mút $x = 3$ làm BPT thành $0 < 0$."
+      ],
+      "reviewSuggestions": [
+        "Thử trực tiếp các đáp án số vào vế trái rất nhanh và an toàn."
+      ]
+    },
+    {
+      "id": "sol-math10-dl-lhp-2025-q04",
+      "questionId": "math10-dl-lhp-2025-q04",
+      "recognition": "Nhớ chính xác công thức định nghĩa tích vô hướng.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Đối chiếu định nghĩa",
+          "explanation": "$\\vec{a}\\cdot\\vec{b} = |\\vec{a}|\\cdot|\\vec{b}|\\cdot\\cos(\\vec{a}; \\vec{b})$."
+        }
+      ],
+      "finalAnswer": "D",
+      "commonMistakes": [
+        "Chọn nhầm phương án A có dấu $|\\vec{a}\\cdot\\vec{b}|$ hay B dùng $\\sin$."
+      ],
+      "reviewSuggestions": [
+        "Tích vô hướng luôn dùng $\\cos$ góc giữa hai vectơ và độ dài từng vectơ."
+      ]
+    },
+    {
+      "id": "sol-math10-dl-lhp-2025-q05",
+      "questionId": "math10-dl-lhp-2025-q05",
+      "recognition": "Đọc điểm đi qua trên đồ thị hình 3.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Kiểm tra các điểm trên đồ thị",
+          "explanation": "Đường cong đi qua gốc tọa độ $O(0; 0)$, $(2; 2)$ và $(-2; 2)$. Điểm $(-1; 4), (-3; 3), (1; 2)$ không nằm trên parabol."
+        }
+      ],
+      "finalAnswer": "A",
+      "commonMistakes": [
+        "Nhầm điểm $(-3; 4{,}5)$ thành $(-3; 3)$."
+      ],
+      "reviewSuggestions": [
+        "Gióng thẳng góc xuống $Ox$ và ngang sang $Oy$ để đọc đúng tọa độ."
+      ]
+    },
+    {
+      "id": "sol-math10-dl-lhp-2025-q06",
+      "questionId": "math10-dl-lhp-2025-q06",
+      "recognition": "Đọc bảng xét dấu để kết luận khoảng nghiệm.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Đọc dòng $f(x)$",
+          "explanation": "Trên khoảng $\\left(-\\dfrac{4}{3}; 2\\right)$, $f(x)$ mang dấu $-$ nên $f(x) < 0$. Các khoảng A, C trộn lẫn dấu tại biên."
+        }
+      ],
+      "finalAnswer": "B",
+      "commonMistakes": [
+        "Chọn nhầm câu C vì không để ý dấu ngoặc vuông bao gồm cả nghiệm $f(x)=0$ trong khi đề ghi $>0$."
+      ],
+      "reviewSuggestions": [
+        "Chú ý dấu $> 0$ phải dùng ngoặc tròn tại hai nghiệm."
+      ]
+    },
+    {
+      "id": "sol-math10-dl-lhp-2025-q07",
+      "questionId": "math10-dl-lhp-2025-q07",
+      "recognition": "Kiểm tra điều kiện hai vectơ bằng nhau.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Xét hướng và độ dài",
+          "explanation": "Trong tam giác đều $ABC$, $AB = BC = a$ nhưng $\\overrightarrow{AB}$ và $\\overrightarrow{BC}$ không cùng phương nên không thể bằng nhau ($\\overrightarrow{AB} \\neq \\overrightarrow{BC}$)."
+        }
+      ],
+      "finalAnswer": "B",
+      "commonMistakes": [
+        "Nhầm $|\\overrightarrow{AB}| = |\\overrightarrow{BC}|$ thành $\\overrightarrow{AB} = \\overrightarrow{BC}$."
+      ],
+      "reviewSuggestions": [
+        "Hai vectơ bằng nhau phải cùng hướng VÀ cùng độ dài."
+      ]
+    },
+    {
+      "id": "sol-math10-dl-lhp-2025-q08",
+      "questionId": "math10-dl-lhp-2025-q08",
+      "recognition": "Kiểm tra công thức hệ thức lượng trong tam giác.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Đối chiếu hệ quả định lí côsin",
+          "explanation": "Công thức đúng là $\\cos A = \\dfrac{b^2 + c^2 - a^2}{2bc}$. Câu B ghi $b^2 - c^2 - a^2$ là sai dấu của $c^2$."
+        }
+      ],
+      "finalAnswer": "B",
+      "commonMistakes": [
+        "Nhìn lướt bỏ qua dấu trừ trước $c^2$."
+      ],
+      "reviewSuggestions": [
+        "Hai cạnh kề góc $A$ là $b, c$ đều mang dấu cộng ở tử thức: $b^2 + c^2 - a^2$."
+      ]
+    },
+    {
+      "id": "sol-math10-dl-lhp-2025-q09",
+      "questionId": "math10-dl-lhp-2025-q09",
+      "recognition": "Nhận dạng hàm số bậc hai dạng $y = ax^2 + bx + c$ ($a \\neq 0$).",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Kiểm tra bậc cao nhất của $x$",
+          "explanation": "Chỉ $f(x) = 3x^2 + 2x - 5$ có dạng đa thức bậc hai với $a = 3 \\neq 0$."
+        }
+      ],
+      "finalAnswer": "D",
+      "commonMistakes": [
+        "Nhầm $x^4 - x^2 + 1$ là hàm bậc hai."
+      ],
+      "reviewSuggestions": [
+        "Hàm bậc hai chỉ chứa lũy thừa cao nhất là $x^2$."
+      ]
+    },
+    {
+      "id": "sol-math10-dl-lhp-2025-q10",
+      "questionId": "math10-dl-lhp-2025-q10",
+      "recognition": "Tính chất trọng tâm $G$ của tam giác $ABC$.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Nhắc lại đẳng thức trọng tâm",
+          "explanation": "Với trọng tâm $G$, $\\overrightarrow{GA} + \\overrightarrow{GB} + \\overrightarrow{GC} = \\vec{0}$."
+        }
+      ],
+      "finalAnswer": "A",
+      "commonMistakes": [
+        "Đổi dấu một trong ba vectơ thành dấu trừ."
+      ],
+      "reviewSuggestions": [
+        "Ba vectơ xuất phát từ $G$ hướng ra 3 đỉnh cộng lại bằng $\\vec{0}$."
+      ]
+    },
+    {
+      "id": "sol-math10-dl-lhp-2025-q11",
+      "questionId": "math10-dl-lhp-2025-q11",
+      "recognition": "Tìm tập xác định hàm chứa căn thức bậc hai.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Giải bất phương trình biểu thức trong căn",
+          "explanation": "Điều kiện $x - 3 \\ge 0 \\Leftrightarrow x \\ge 3 \\Rightarrow D = [3; +\\infty)$."
+        }
+      ],
+      "finalAnswer": "A",
+      "commonMistakes": [
+        "Bỏ sót dấu bằng nên chọn nhầm $(3; +\\infty)$."
+      ],
+      "reviewSuggestions": [
+        "Căn thức ở tử số chỉ cần $\\ge 0$; nếu ở mẫu mới cần $> 0$."
+      ]
+    },
+    {
+      "id": "sol-math10-dl-lhp-2025-q12",
+      "questionId": "math10-dl-lhp-2025-q12",
+      "recognition": "Đọc ký hiệu nửa khoảng $[a; b)$.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Chuyển sang ký hiệu nửa khoảng",
+          "explanation": "$4 \\le x < 8$ lấy dấu ngoặc vuông tại $4$ và ngoặc tròn tại $8$: $[4; 8)$."
+        }
+      ],
+      "finalAnswer": "A",
+      "commonMistakes": [
+        "Nhầm ngoặc tại đầu mút $4$ và $8$."
+      ],
+      "reviewSuggestions": [
+        "Có dấu bằng ($\\le$) dùng ngoặc vuông `[ ]`; không có dấu bằng ($<$) dùng ngoặc tròn `( )`."
+      ]
+    },
+    {
+      "id": "sol-math10-dl-lhp-2025-q13",
+      "questionId": "math10-dl-lhp-2025-q13",
+      "recognition": "Phân tích vectơ và tích vô hướng trong hình vuông $ABCD$ gắn tọa độ.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Xét ý a), b), c) trên hệ trục $A(0;0)$",
+          "explanation": "Đặt $A(0;0), B(a;0), C(a;a), D(0;a)$. Khi đó $M\\left(\\dfrac{a}{2}; 0\\right)$ và trọng tâm $\\triangle ADM$ là $G\\left(\\dfrac{a}{6}; \\dfrac{a}{3}\\right)$.\n- a) Hai đường chéo hình vuông bằng nhau: $|\\overrightarrow{AC}| = |\\overrightarrow{BD}| = a\\sqrt{2}$ (Đúng).\n- b) $\\overrightarrow{DA} = (0; -a), \\overrightarrow{DM} = \\left(\\dfrac{a}{2}; -a\\right) \\Rightarrow \\cos(\\overrightarrow{DA}, \\overrightarrow{DM}) = \\dfrac{a^2}{a\\cdot\\frac{\\sqrt{5}}{2}a} = +\\dfrac{2}{\\sqrt{5}} > 0$ (nên ghi dấu âm là Sai).\n- c) $\\overrightarrow{AC} = (a; a)$, $\\overrightarrow{BD} + \\overrightarrow{BC} = (-a; a) + (0; a) = (-a; 2a) \\Rightarrow \\overrightarrow{AC}\\cdot(\\overrightarrow{BD}+\\overrightarrow{BC}) = -a^2 + 2a^2 = a^2$ (Đúng)."
+        },
+        {
+          "order": 2,
+          "title": "Xét ý d) phân tích $\\overrightarrow{BG}$",
+          "explanation": "Vì $G$ là trọng tâm $\\triangle ADM$ nên $\\overrightarrow{BG} = \\dfrac{1}{3}(\\overrightarrow{BA} + \\overrightarrow{BD} + \\overrightarrow{BM}) = \\dfrac{1}{3}\\left(\\overrightarrow{BA} + \\overrightarrow{BD} + \\dfrac{1}{2}\\overrightarrow{BA}\\right) = \\dfrac{1}{2}\\overrightarrow{BA} + \\dfrac{1}{3}\\overrightarrow{BD}$ (Đúng)."
+        }
+      ],
+      "finalAnswer": "a) Đúng, b) Sai, c) Đúng, d) Đúng",
+      "commonMistakes": [
+        "Tính sai dấu tích vô hướng $\\overrightarrow{DA}\\cdot\\overrightarrow{DM}$ thành âm dù góc $ADM$ nhọn."
+      ],
+      "reviewSuggestions": [
+        "Nhận biết trực giác: $\\widehat{ADM}$ là góc nhọn trong tam giác vuông $DAM$, nên côsin bắt buộc dương!"
+      ]
+    },
+    {
+      "id": "sol-math10-dl-lhp-2025-q14",
+      "questionId": "math10-dl-lhp-2025-q14",
+      "recognition": "Kiểm tra đỉnh và tính chất hàm số $y = -2x^2 + 4x + 3$.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Tính đỉnh đúng của parabol",
+          "explanation": "Ta có $x_I = -\\dfrac{4}{2(-2)} = 1$, $y_I = -2(1)^2 + 4(1) + 3 = 5$. Vậy đỉnh đúng là $I(1; 5)$, không phải $(1; 4)$.\nDo đó a) Sai, b) Sai. Còn tập xác định là $\\mathbb{R}$ (c Đúng) và hệ số $x^2$ là $-2$ (d Đúng)."
+        }
+      ],
+      "finalAnswer": "a) Sai, b) Sai, c) Đúng, d) Đúng",
+      "commonMistakes": [
+        "Tính nhầm $-2 + 4 + 3 = 4$ thay vì $5$."
+      ],
+      "reviewSuggestions": [
+        "Thay $x_I = 1$ vào hàm số cẩn thận: $-2\\cdot 1 + 4\\cdot 1 + 3 = 5$."
+      ]
+    },
+    {
+      "id": "sol-math10-dl-lhp-2025-q15",
+      "questionId": "math10-dl-lhp-2025-q15",
+      "recognition": "Giải phương trình vô tỉ có điều kiện và phương trình chứa tham số $m$.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Xử lí phương trình $(1)$ (b, c)",
+          "explanation": "$\\sqrt{5x+10} = 8-x \\Leftrightarrow \\begin{cases}x \\le 8 \\\\ 5x+10 = x^2 - 16x + 64\\end{cases} \\Leftrightarrow \\begin{cases}x \\le 8 \\\\ x^2 - 21x + 54 = 0\\end{cases}$.\nVậy b) Đúng. Giải $x^2 - 21x + 54 = 0$ được $x = 3$ (nhận) và $x = 18$ (loại do $18 > 8$), nên $(1)$ chỉ có $1$ nghiệm (c Sai)."
+        },
+        {
+          "order": 2,
+          "title": "Xử lí phương trình $(2)$ và tổng nghiệm (a, d)",
+          "explanation": "Do $x^2 + 1 > 0 \\ \\forall x$, $(2) \\Leftrightarrow 4x^2 + 2(m-2)x + m^2 - 3 = x^2 + 1 \\Leftrightarrow 3x^2 + 2(m-2)x + m^2 - 4 = 0$.\nĐể $(2)$ có nghiệm: $\\Delta' = (m-2)^2 - 3(m^2 - 4) = -2m^2 - 4m + 16 \\ge 0 \\Leftrightarrow -4 \\le m \\le 2$. Có $7$ giá trị nguyên $m \\in \\{-4;-3;-2;-1;0;1;2\\}$ (a Đúng).\nKhi $m = 0$, PT $(2)$ là $3x^2 - 4x - 4 = 0$ có tổng hai nghiệm bằng $\\dfrac{4}{3}$. Cộng nghiệm duy nhất $x=3$ của $(1)$ ra $3 + \\dfrac{4}{3} = \\dfrac{13}{3} \\neq \\dfrac{67}{3}$ (d Sai — bẫy cộng cả nghiệm ngoại lai $x=18$!)."
+        }
+      ],
+      "finalAnswer": "a) Đúng, b) Đúng, c) Sai, d) Sai",
+      "commonMistakes": [
+        "Quên loại nghiệm $x = 18$ ở phương trình $(1)$ nên cộng thành $18 + 3 + \\dfrac{4}{3} = \\dfrac{67}{3}$."
+      ],
+      "reviewSuggestions": [
+        "Luôn kiểm tra điều kiện vế phải $8 - x \\ge 0$ trước khi kết luận nghiệm."
+      ]
+    },
+    {
+      "id": "sol-math10-dl-lhp-2025-q16",
+      "questionId": "math10-dl-lhp-2025-q16",
+      "recognition": "Giải bất phương trình bậc hai và tìm giao, hợp tập nghiệm.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Tìm $S_3, S_4$ rồi xét giao, hợp",
+          "explanation": "- $x^2 + 2x - 8 < 0 \\Leftrightarrow -4 < x < 2 \\Rightarrow S_3 = (-4; 2)$ (a Đúng).\n- $x^2 - 9 \\le 0 \\Leftrightarrow -3 \\le x \\le 3 \\Rightarrow S_4 = [-3; 3]$ (c Sai vì dùng ngoặc tròn ở $-3$).\n- $S_3 \\cap S_4 = [-3; 2)$ (b Sai).\n- $S_3 \\cup S_4 = (-4; 3]$ (d Sai)."
+        }
+      ],
+      "finalAnswer": "a) Đúng, b) Sai, c) Sai, d) Sai",
+      "commonMistakes": [
+        "Không phân biệt ngoặc tròn và ngoặc vuông ở các đầu mút $-4, -3$."
+      ],
+      "reviewSuggestions": [
+        "Vẽ 2 tập nghiệm lên cùng trục số trước khi lấy giao và hợp."
+      ]
+    },
+    {
+      "id": "sol-math10-dl-lhp-2025-q17",
+      "questionId": "math10-dl-lhp-2025-q17",
+      "recognition": "Áp dụng công thức tích vô hướng $\\vec{a}\\cdot\\vec{b} = |\\vec{a}||\\vec{b}|\\cos(\\vec{a}, \\vec{b})$.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Thay số trực tiếp",
+          "explanation": "$\\vec{a}\\cdot\\vec{b} = 3\\cdot 4\\cdot \\cos 60^\\circ = 12 \\cdot \\dfrac{1}{2} = 6$."
+        }
+      ],
+      "finalAnswer": "6",
+      "commonMistakes": [
+        "Nhầm $\\cos 60^\\circ = \\dfrac{\\sqrt{3}}{2}$."
+      ],
+      "reviewSuggestions": [
+        "Ghi nhớ $\\cos 60^\\circ = \\dfrac{1}{2}$."
+      ]
+    },
+    {
+      "id": "sol-math10-dl-lhp-2025-q18",
+      "questionId": "math10-dl-lhp-2025-q18",
+      "recognition": "Lập phương trình parabol $h(t) = at^2 + bt + c$ và tìm hoành độ đỉnh.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Xác định các hệ số $a, b, c$ và đỉnh parabol",
+          "explanation": "Ta có $h(0) = c = 1{,}2$.\nTừ $h(1) = 8{,}5$ và $h(2) = 6$: $\\begin{cases}a + b + 1{,}2 = 8{,}5 \\\\ 4a + 2b + 1{,}2 = 6\\end{cases} \\Leftrightarrow \\begin{cases}a + b = 7{,}3 \\\\ 2a + b = 2{,}4\\end{cases} \\Rightarrow a = -4{,}9, b = 12{,}2$.\nĐộ cao đạt cực đại tại $t = -\\dfrac{b}{2a} = \\dfrac{12{,}2}{9{,}8} \\approx 1{,}245\\text{ s}$. Làm tròn đến hàng phần chục được $1{,}2$."
+        }
+      ],
+      "finalAnswer": "1,2",
+      "commonMistakes": [
+        "Tính nhầm dấu trong hệ số $a = -4{,}9$."
+      ],
+      "reviewSuggestions": [
+        "Khi $t=0$ cho sẵn $h(0)$, hãy thế ngay $c = h(0)$ để rút gọn thành hệ 2 ẩn."
+      ]
+    },
+    {
+      "id": "sol-math10-dl-lhp-2025-q19",
+      "questionId": "math10-dl-lhp-2025-q19",
+      "recognition": "Áp dụng công thức Heron khi biết 3 cạnh tam giác.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Tính nửa chu vi $p$ và diện tích $S$",
+          "explanation": "$p = \\dfrac{7+8+9}{2} = 12$.\n$S = \\sqrt{12(12-7)(12-8)(12-9)} = \\sqrt{12\\cdot 5\\cdot 4\\cdot 3} = \\sqrt{720} = 12\\sqrt{5} \\approx 26{,}83$. Làm tròn đến hàng phần chục được $26{,}8$."
+        }
+      ],
+      "finalAnswer": "26,8",
+      "commonMistakes": [
+        "Lấy chu vi thay vì nửa chu vi $p$."
+      ],
+      "reviewSuggestions": [
+        "Kiểm tra lại công thức Heron: $p = \\dfrac{a+b+c}{2}$."
+      ]
+    },
+    {
+      "id": "sol-math10-dl-lhp-2025-q20",
+      "questionId": "math10-dl-lhp-2025-q20",
+      "recognition": "Tính độ dài đoạn thẳng $AD$ qua định lí côsin và định lí sin (hoặc tọa độ hóa) để suy ra tổng chi phí.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Tính đường chéo $BD$ trong $\\triangle BCD$",
+          "explanation": "Trong $\\triangle BCD$ có $BC = 6, CD = 12, \\widehat{BCD} = 135^\\circ$:\n$BD = \\sqrt{6^2 + 12^2 - 2\\cdot 6\\cdot 12\\cos 135^\\circ} = \\sqrt{180 + 72\\sqrt{2}} \\approx 16{,}788\\text{ km}$.\nTheo định lí sin: $\\sin\\widehat{CBD} = \\dfrac{12\\sin 135^\\circ}{BD} \\approx 0{,}5055 \\Rightarrow \\widehat{CBD} \\approx 30{,}36^\\circ$."
+        },
+        {
+          "order": 2,
+          "title": "Tính $AD$ trong $\\triangle ABD$ và suy ra chi phí",
+          "explanation": "Suy ra $\\widehat{ABD} = 105^\\circ - 30{,}36^\\circ = 74{,}64^\\circ$.\nTrong $\\triangle ABD$: $AD = \\sqrt{8^2 + BD^2 - 2\\cdot 8\\cdot BD\\cos 74{,}64^\\circ} \\approx 16{,}573\\text{ km} \\approx 16{,}6\\text{ km}$.\nTheo barem làm tròn $AD \\approx 16{,}6\\text{ km} \\Rightarrow$ tổng chi phí $\\approx 16{,}6 \\times 186 = 3087{,}6 \\approx 3090$ tỉ đồng *(nếu giữ nguyên giá trị chính xác $16{,}573 \\times 186 \\approx 3082{,}6 \\approx 3080$ tỉ đồng đều hợp lệ)*."
+        }
+      ],
+      "finalAnswer": "3090",
+      "commonMistakes": [
+        "Lấy nhầm góc phụ bên ngoài hoặc làm tròn sai ở bước tính chi phí."
+      ],
+      "reviewSuggestions": [
+        "Có thể dùng thêm phương pháp tọa độ hóa đặt $C(0;0), B(6;0)$ để kiểm chứng chéo kết quả $AD$."
+      ]
+    },
+    {
+      "id": "sol-math10-dl-lhp-2025-q21",
+      "questionId": "math10-dl-lhp-2025-q21",
+      "recognition": "Lập hệ bất phương trình bài toán tối ưu tuyến tính.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Lập hệ ràng buộc và hàm mục tiêu",
+          "explanation": "Ta có hệ điều kiện:\n$\\begin{cases}2a + 3b \\le 30 \\\\ a + b \\ge 12 \\\\ a \\ge 0, b \\ge 0\\end{cases}$\nTổng tiền thu được $T(a; b) = 10a + 20b$ (nghìn đồng)."
+        },
+        {
+          "order": 2,
+          "title": "Xét các đỉnh miền nghiệm",
+          "explanation": "Các đỉnh tam giác miền nghiệm là $A(12; 0)$, $B(15; 0)$ và $C(6; 6)$ (giao của $2a+3b=30$ và $a+b=12$).\n- $T(12;0) = 120$\n- $T(15;0) = 150$\n- $T(6;6) = 10\\cdot 6 + 20\\cdot 6 = 180$ (lớn nhất).\nKhi đó $a = 6, b = 6 \\Rightarrow a + b = 12$."
+        }
+      ],
+      "finalAnswer": "12",
+      "commonMistakes": [
+        "Điền số tiền $180$ thay vì trả lời $a + b = 12$."
+      ],
+      "reviewSuggestions": [
+        "Đọc kỹ đề hỏi tổng số thiệp $a+b$ hay tổng số tiền."
+      ]
+    },
+    {
+      "id": "sol-math10-dl-lhp-2025-q22",
+      "questionId": "math10-dl-lhp-2025-q22",
+      "recognition": "Đọc khoảng âm $f(x) < 0$ từ đồ thị parabol.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Xác định phần đồ thị nằm dưới trục $Ox$",
+          "explanation": "Parabol cắt $Ox$ tại $x = -1$ và $x = 3$, phần nằm phía dưới trục $Ox$ ứng với $x \\in (-1; 3)$.\nCác giá trị nguyên dương thỏa mãn là $x \\in \\{1; 2\\}$, tổng bằng $1 + 2 = 3$."
+        }
+      ],
+      "finalAnswer": "3",
+      "commonMistakes": [
+        "Cộng cả $x = 3$ (tại đó $f(3)=0$) hoặc cộng thêm $x = 0$ (không phải số nguyên dương)."
+      ],
+      "reviewSuggestions": [
+        "Số nguyên dương bắt đầu từ $1, 2, 3, \\dots$ ($0$ không phải số nguyên dương)."
+      ]
+    }
+  ]
+}

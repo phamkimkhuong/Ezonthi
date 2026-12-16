@@ -1,0 +1,1388 @@
+{
+  "schemaVersion": "1.0.0",
+  "exam": {
+    "id": "math10-bg-2025-ck1",
+    "subjectId": "math",
+    "title": "Kiểm tra Cuối học kỳ I",
+    "duration": 90,
+    "kind": "final",
+    "focus": "mixed",
+    "semester": 1,
+    "province": "Bắc Giang",
+    "sourceOrganization": "Sở GD&ĐT Bắc Giang",
+    "academicYear": "2024–2025",
+    "examOrigin": "official_reference",
+    "scopeTopicIds": [
+      "math10-t1",
+      "math10-t2",
+      "math10-t3",
+      "math10-t4",
+      "math10-t5"
+    ],
+    "totalPoints": 10,
+    "formCode": "101",
+    "blueprintId": "math10-blueprint-bac-giang-2025-ck1",
+    "assessmentVersion": "1.0.0",
+    "resultReleasePolicy": "after_submit",
+    "sourceDocuments": [
+      {
+        "id": "page-1",
+        "label": "Trang 1",
+        "path": "exams/grade10/math/math10-bg-2025-ck1/page-1.webp",
+        "kind": "exam_page",
+        "pageNumber": 1
+      },
+      {
+        "id": "page-2",
+        "label": "Trang 2",
+        "path": "exams/grade10/math/math10-bg-2025-ck1/page-2.webp",
+        "kind": "exam_page",
+        "pageNumber": 2
+      }
+    ],
+    "instructions": [
+      "Đề chính thức Sở GD&ĐT Bắc Giang năm học 2024–2025 – Mã đề 101.",
+      "Phần A. Trắc nghiệm (7,0 điểm): 12 câu nhiều lựa chọn (3,0đ), 2 câu Đúng/Sai (2,0đ) và 4 câu trả lời ngắn (2,0đ).",
+      "Phần B. Tự luận (3,0 điểm): 3 câu tự luận. Học sinh trình bày ra giấy, nhập tóm tắt hoặc tải ảnh bài làm và tự đối chiếu Barem Sở GD&ĐT Bắc Giang sau khi nộp."
+    ],
+    "questionIds": [
+      "math10-bg-2025-q01",
+      "math10-bg-2025-q02",
+      "math10-bg-2025-q03",
+      "math10-bg-2025-q04",
+      "math10-bg-2025-q05",
+      "math10-bg-2025-q06",
+      "math10-bg-2025-q07",
+      "math10-bg-2025-q08",
+      "math10-bg-2025-q09",
+      "math10-bg-2025-q10",
+      "math10-bg-2025-q11",
+      "math10-bg-2025-q12",
+      "math10-bg-2025-q13",
+      "math10-bg-2025-q14",
+      "math10-bg-2025-q15",
+      "math10-bg-2025-q16",
+      "math10-bg-2025-q17",
+      "math10-bg-2025-q18",
+      "math10-bg-2025-q19",
+      "math10-bg-2025-q20",
+      "math10-bg-2025-q21"
+    ],
+    "createdAt": "2026-12-16T10:30:00.000Z",
+    "dataSource": "r2",
+    "externalDataPath": "exams/grade10/math/math10-bg-2025-ck1/exam.json"
+  },
+  "blueprint": {
+    "id": "math10-blueprint-bac-giang-2025-ck1",
+    "subjectId": "math",
+    "title": "Đề kiểm tra Cuối học kì I – Sở GD&ĐT Bắc Giang (2024–2025)",
+    "kind": "final",
+    "focus": "mixed",
+    "semester": 1,
+    "duration": 90,
+    "totalPoints": 10,
+    "scopeTopicIds": [
+      "math10-t1",
+      "math10-t5",
+      "math10-t4",
+      "math10-t2",
+      "math10-t3"
+    ],
+    "topicWeights": {
+      "math10-t1": 0.15,
+      "math10-t5": 0.2,
+      "math10-t4": 0.1,
+      "math10-t2": 0.1,
+      "math10-t3": 0.45
+    },
+    "outcomeIds": [
+      "MATH10-M1-O02",
+      "MATH10-M5-O03",
+      "MATH10-M1-O01",
+      "MATH10-M4-O01",
+      "MATH10-M4-O02",
+      "MATH10-M5-O01",
+      "MATH10-M2-O01",
+      "MATH10-M3-O01",
+      "MATH10-M3-O02",
+      "MATH10-M5-O02",
+      "MATH10-M2-O04",
+      "MATH10-M3-O03",
+      "MATH10-M3-O04",
+      "MATH10-M3-O05",
+      "MATH10-M2-O03",
+      "MATH10-M3-O06"
+    ],
+    "competencyWeights": {
+      "mathematical_reasoning": 0.4,
+      "mathematical_problem_solving": 0.55,
+      "mathematical_modeling": 0.05
+    },
+    "difficultyWeights": {
+      "easy": 0.325,
+      "medium": 0.575,
+      "hard": 0.1
+    },
+    "sections": [
+      {
+        "id": "mcq",
+        "title": "Phần I. Trắc nghiệm nhiều lựa chọn",
+        "itemCount": 12,
+        "points": 3,
+        "responseType": "multiple_choice"
+      },
+      {
+        "id": "tf",
+        "title": "Phần II. Trắc nghiệm Đúng/Sai",
+        "itemCount": 2,
+        "points": 2,
+        "responseType": "true_false_cluster"
+      },
+      {
+        "id": "short",
+        "title": "Phần III. Trả lời ngắn",
+        "itemCount": 4,
+        "points": 2,
+        "responseType": "short_answer"
+      },
+      {
+        "id": "essay",
+        "title": "Phần B. Tự luận",
+        "itemCount": 3,
+        "points": 3,
+        "responseType": "constructed_response"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "math10-bg-2025-q01",
+      "subjectId": "math",
+      "topicId": "math10-t1",
+      "questionTypeId": "math10-qt1",
+      "content": "Cho hai tập hợp $A = \\{1; 3; 5; 7; 9\\}$ và $B = \\{2; 3; 5; 7; 11\\}$. Tập $A \\cap B$ là",
+      "options": [
+        "A. $\\{1; 2; 3; 5; 7; 9; 11\\}$.",
+        "B. $\\{1; 9\\}$.",
+        "C. $\\{2; 11\\}$.",
+        "D. $\\{3; 5; 7\\}$."
+      ],
+      "responseType": "single_choice",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Bắc Giang",
+      "year": 2025,
+      "correctAnswer": "D",
+      "acceptedAnswers": [
+        "D",
+        "d"
+      ],
+      "validatorType": "choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "MATH10-M1-O02"
+      ],
+      "competency": "mathematical_reasoning",
+      "cognitiveLevel": "recognition",
+      "estimatedSeconds": 30
+    },
+    {
+      "id": "math10-bg-2025-q02",
+      "subjectId": "math",
+      "topicId": "math10-t5",
+      "questionTypeId": "math10-qt7",
+      "content": "Cho hình vuông $ABCD$ có cạnh bằng $4$. Tích vô hướng $\\overrightarrow{AB} \\cdot \\overrightarrow{AC}$ bằng",
+      "options": [
+        "A. $8\\sqrt{6}$.",
+        "B. $16\\sqrt{2}$.",
+        "C. $16$.",
+        "D. $32$."
+      ],
+      "responseType": "single_choice",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Bắc Giang",
+      "year": 2025,
+      "correctAnswer": "C",
+      "acceptedAnswers": [
+        "C",
+        "c"
+      ],
+      "validatorType": "choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "MATH10-M5-O03"
+      ],
+      "competency": "mathematical_problem_solving",
+      "cognitiveLevel": "understanding",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "math10-bg-2025-q03",
+      "subjectId": "math",
+      "topicId": "math10-t1",
+      "questionTypeId": "math10-qt17",
+      "content": "Mệnh đề phủ định của mệnh đề $\\forall x \\in \\mathbb{R}, x^2 \\ge 0$ là",
+      "options": [
+        "A. $\\exists x \\in \\mathbb{R}, x^2 < 0$.",
+        "B. $\\exists x \\in \\mathbb{R}, x^2 \\ge 0$.",
+        "C. $\\forall x \\in \\mathbb{R}, x^2 < 0$.",
+        "D. $\\exists x \\in \\mathbb{R}, x^2 \\le 0$."
+      ],
+      "responseType": "single_choice",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Bắc Giang",
+      "year": 2025,
+      "correctAnswer": "A",
+      "acceptedAnswers": [
+        "A",
+        "a"
+      ],
+      "validatorType": "choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "MATH10-M1-O01"
+      ],
+      "competency": "mathematical_reasoning",
+      "cognitiveLevel": "recognition",
+      "estimatedSeconds": 30
+    },
+    {
+      "id": "math10-bg-2025-q04",
+      "subjectId": "math",
+      "topicId": "math10-t4",
+      "questionTypeId": "math10-qt19",
+      "content": "Cho góc $\\alpha$ với $90^\\circ < \\alpha < 180^\\circ$. Khi đó khẳng định nào sau đây là đúng?",
+      "options": [
+        "A. $\\cos\\alpha < 0$.",
+        "B. $\\sin\\alpha < 0$.",
+        "C. $\\cot\\alpha > 0$.",
+        "D. $\\tan\\alpha > 0$."
+      ],
+      "responseType": "single_choice",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Bắc Giang",
+      "year": 2025,
+      "correctAnswer": "A",
+      "acceptedAnswers": [
+        "A",
+        "a"
+      ],
+      "validatorType": "choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "MATH10-M4-O01"
+      ],
+      "competency": "mathematical_reasoning",
+      "cognitiveLevel": "recognition",
+      "estimatedSeconds": 30
+    },
+    {
+      "id": "math10-bg-2025-q05",
+      "subjectId": "math",
+      "topicId": "math10-t4",
+      "questionTypeId": "math10-qt6",
+      "content": "Cho tam giác $ABC$ có $AB = 7$, $AC = 8$, $\\widehat{BAC} = 120^\\circ$. Độ dài cạnh $BC$ là",
+      "options": [
+        "A. $\\sqrt{57}$.",
+        "B. $\\sqrt{141}$.",
+        "C. $13$.",
+        "D. $169$."
+      ],
+      "responseType": "single_choice",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Bắc Giang",
+      "year": 2025,
+      "correctAnswer": "C",
+      "acceptedAnswers": [
+        "C",
+        "c"
+      ],
+      "validatorType": "choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "MATH10-M4-O02"
+      ],
+      "competency": "mathematical_problem_solving",
+      "cognitiveLevel": "understanding",
+      "estimatedSeconds": 50
+    },
+    {
+      "id": "math10-bg-2025-q06",
+      "subjectId": "math",
+      "topicId": "math10-t5",
+      "questionTypeId": "math10-qt5",
+      "content": "Cho hình bình hành $ABCD$. Khẳng định nào sau đây đúng?",
+      "options": [
+        "A. $\\overrightarrow{CB} + \\overrightarrow{CD} = \\overrightarrow{AC}$.",
+        "B. $\\overrightarrow{BA} + \\overrightarrow{CB} = \\overrightarrow{AC}$.",
+        "C. $\\overrightarrow{AB} + \\overrightarrow{AD} = \\overrightarrow{AC}$.",
+        "D. $\\overrightarrow{AD} + \\overrightarrow{CD} = \\overrightarrow{AC}$."
+      ],
+      "responseType": "single_choice",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Bắc Giang",
+      "year": 2025,
+      "correctAnswer": "C",
+      "acceptedAnswers": [
+        "C",
+        "c"
+      ],
+      "validatorType": "choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "MATH10-M5-O01"
+      ],
+      "competency": "mathematical_reasoning",
+      "cognitiveLevel": "recognition",
+      "estimatedSeconds": 30
+    },
+    {
+      "id": "math10-bg-2025-q07",
+      "subjectId": "math",
+      "topicId": "math10-t2",
+      "questionTypeId": "math10-qt22",
+      "content": "Bất phương trình nào sau đây là bất phương trình bậc nhất hai ẩn?",
+      "options": [
+        "A. $3^2 x - 5y < 6$.",
+        "B. $x + \\dfrac{1}{y} \\le 2$.",
+        "C. $x^2 + y > 5$.",
+        "D. $\\sqrt{x} + y \\ge 3$."
+      ],
+      "responseType": "single_choice",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Bắc Giang",
+      "year": 2025,
+      "correctAnswer": "A",
+      "acceptedAnswers": [
+        "A",
+        "a"
+      ],
+      "validatorType": "choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "MATH10-M2-O01"
+      ],
+      "competency": "mathematical_reasoning",
+      "cognitiveLevel": "recognition",
+      "estimatedSeconds": 30
+    },
+    {
+      "id": "math10-bg-2025-q08",
+      "subjectId": "math",
+      "topicId": "math10-t3",
+      "questionTypeId": "math10-qt18",
+      "content": "Tập xác định của hàm số $y = \\dfrac{x + 1}{x - 2}$ là",
+      "options": [
+        "A. $\\mathbb{R} \\setminus \\{-1; 2\\}$.",
+        "B. $\\mathbb{R}$.",
+        "C. $\\mathbb{R} \\setminus \\{-1\\}$.",
+        "D. $\\mathbb{R} \\setminus \\{2\\}$."
+      ],
+      "responseType": "single_choice",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Bắc Giang",
+      "year": 2025,
+      "correctAnswer": "D",
+      "acceptedAnswers": [
+        "D",
+        "d"
+      ],
+      "validatorType": "choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "MATH10-M3-O01"
+      ],
+      "competency": "mathematical_reasoning",
+      "cognitiveLevel": "recognition",
+      "estimatedSeconds": 30
+    },
+    {
+      "id": "math10-bg-2025-q09",
+      "subjectId": "math",
+      "topicId": "math10-t3",
+      "questionTypeId": "math10-qt4",
+      "content": "Điểm nào sau đây thuộc đồ thị hàm số $y = -x^2 + 2x$?",
+      "options": [
+        "A. $P(0; 2)$.",
+        "B. $N(2; 0)$.",
+        "C. $M(1; 0)$.",
+        "D. $Q(1; 3)$."
+      ],
+      "responseType": "single_choice",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Bắc Giang",
+      "year": 2025,
+      "correctAnswer": "B",
+      "acceptedAnswers": [
+        "B",
+        "b"
+      ],
+      "validatorType": "choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "MATH10-M3-O02"
+      ],
+      "competency": "mathematical_problem_solving",
+      "cognitiveLevel": "understanding",
+      "estimatedSeconds": 40
+    },
+    {
+      "id": "math10-bg-2025-q10",
+      "subjectId": "math",
+      "topicId": "math10-t5",
+      "questionTypeId": "math10-qt5",
+      "content": "Cho tam giác $ABC$. Có tất cả bao nhiêu vectơ khác $\\vec{0}$ có điểm đầu và điểm cuối là các đỉnh của tam giác $ABC$?",
+      "options": [
+        "A. $3$.",
+        "B. $6$.",
+        "C. $9$.",
+        "D. $8$."
+      ],
+      "responseType": "single_choice",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Bắc Giang",
+      "year": 2025,
+      "correctAnswer": "B",
+      "acceptedAnswers": [
+        "B",
+        "b"
+      ],
+      "validatorType": "choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "MATH10-M5-O01"
+      ],
+      "competency": "mathematical_reasoning",
+      "cognitiveLevel": "recognition",
+      "estimatedSeconds": 35
+    },
+    {
+      "id": "math10-bg-2025-q11",
+      "subjectId": "math",
+      "topicId": "math10-t5",
+      "questionTypeId": "math10-qt5",
+      "content": "Cho tam giác $ABC$ có $G$ là trọng tâm và $M$ là trung điểm của cạnh $BC$. Khẳng định nào sau đây sai?",
+      "options": [
+        "A. $\\overrightarrow{MG} = \\dfrac{-1}{3}\\overrightarrow{AM}$.",
+        "B. $\\overrightarrow{AG} = 2\\overrightarrow{MG}$.",
+        "C. $\\overrightarrow{AG} = \\dfrac{2}{3}\\overrightarrow{AM}$.",
+        "D. $\\overrightarrow{AM} = 3\\overrightarrow{GM}$."
+      ],
+      "responseType": "single_choice",
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "Bắc Giang",
+      "year": 2025,
+      "correctAnswer": "B",
+      "acceptedAnswers": [
+        "B",
+        "b"
+      ],
+      "validatorType": "choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "MATH10-M5-O02"
+      ],
+      "competency": "mathematical_reasoning",
+      "cognitiveLevel": "understanding",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "math10-bg-2025-q12",
+      "subjectId": "math",
+      "topicId": "math10-t2",
+      "questionTypeId": "math10-qt22",
+      "content": "Cặp số $(1; 3)$ là nghiệm của bất phương trình nào sau đây?",
+      "options": [
+        "A. $x - y + 7 < 0$.",
+        "B. $4x > 3y$.",
+        "C. $2x - 3y - 1 > 0$.",
+        "D. $x - y < 0$."
+      ],
+      "responseType": "single_choice",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Bắc Giang",
+      "year": 2025,
+      "correctAnswer": "D",
+      "acceptedAnswers": [
+        "D",
+        "d"
+      ],
+      "validatorType": "choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "MATH10-M2-O04"
+      ],
+      "competency": "mathematical_problem_solving",
+      "cognitiveLevel": "understanding",
+      "estimatedSeconds": 35
+    },
+    {
+      "id": "math10-bg-2025-q13",
+      "subjectId": "math",
+      "topicId": "math10-t3",
+      "questionTypeId": "math10-qt4",
+      "content": "Cho hàm số bậc hai $y = x^2 - 2x - 3$. Trong mỗi ý a), b), c), d) chọn Đúng hoặc Sai:",
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "Bắc Giang",
+      "year": 2025,
+      "responseType": "true_false_cluster",
+      "points": 1,
+      "outcomeIds": [
+        "MATH10-M3-O02",
+        "MATH10-M3-O03"
+      ],
+      "competency": "mathematical_reasoning",
+      "cognitiveLevel": "understanding",
+      "estimatedSeconds": 120,
+      "correctAnswer": "a: Đ; b: S; c: S; d: Đ",
+      "acceptedAnswers": [
+        "a: Đ; b: S; c: S; d: Đ",
+        "ĐSSĐ",
+        "DSSD"
+      ],
+      "validatorType": "exact",
+      "answerSchema": {
+        "type": "true-false-cluster",
+        "proofImageRequired": false,
+        "autoCheckMode": "exact",
+        "scoringMode": "per_field",
+        "fieldWeights": {
+          "a": 1,
+          "b": 1,
+          "c": 1,
+          "d": 1
+        },
+        "fields": [
+          {
+            "key": "a",
+            "label": "a) Đồ thị hàm số trên nhận đường thẳng $x = 1$ là trục đối xứng.",
+            "valueType": "choice",
+            "required": true
+          },
+          {
+            "key": "b",
+            "label": "b) Hàm số trên đồng biến trên khoảng $(-\\infty; 1)$ và nghịch biến trên khoảng $(1; +\\infty)$.",
+            "valueType": "choice",
+            "required": true
+          },
+          {
+            "key": "c",
+            "label": "c) Hàm số trên đạt giá trị lớn nhất trên $\\mathbb{R}$ là $-4$ khi $x = 1$.",
+            "valueType": "choice",
+            "required": true
+          },
+          {
+            "key": "d",
+            "label": "d) Đồ thị hàm số trên là Parabol có tọa độ đỉnh là $(1; -4)$.",
+            "valueType": "choice",
+            "required": true
+          }
+        ]
+      },
+      "correctFinalAnswer": {
+        "a": "Đ",
+        "b": "S",
+        "c": "S",
+        "d": "Đ"
+      },
+      "acceptedFinalAnswers": [
+        {
+          "a": "Đ",
+          "b": "S",
+          "c": "S",
+          "d": "Đ"
+        },
+        {
+          "a": "D",
+          "b": "S",
+          "c": "S",
+          "d": "D"
+        }
+      ]
+    },
+    {
+      "id": "math10-bg-2025-q14",
+      "subjectId": "math",
+      "topicId": "math10-t1",
+      "questionTypeId": "math10-qt1",
+      "content": "Cho hai tập hợp $A = (1; 5)$ và $B = (2; 8]$. Trong mỗi ý a), b), c), d) chọn Đúng hoặc Sai:",
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "Bắc Giang",
+      "year": 2025,
+      "responseType": "true_false_cluster",
+      "points": 1,
+      "outcomeIds": [
+        "MATH10-M1-O02"
+      ],
+      "competency": "mathematical_problem_solving",
+      "cognitiveLevel": "understanding",
+      "estimatedSeconds": 120,
+      "correctAnswer": "a: S; b: S; c: Đ; d: Đ",
+      "acceptedAnswers": [
+        "a: S; b: S; c: Đ; d: Đ",
+        "SSĐĐ",
+        "SSDD"
+      ],
+      "validatorType": "exact",
+      "answerSchema": {
+        "type": "true-false-cluster",
+        "proofImageRequired": false,
+        "autoCheckMode": "exact",
+        "scoringMode": "per_field",
+        "fieldWeights": {
+          "a": 1,
+          "b": 1,
+          "c": 1,
+          "d": 1
+        },
+        "fields": [
+          {
+            "key": "a",
+            "label": "a) $A \\cap B = (1; 8]$.",
+            "valueType": "choice",
+            "required": true
+          },
+          {
+            "key": "b",
+            "label": "b) $A \\cup B = (2; 5)$.",
+            "valueType": "choice",
+            "required": true
+          },
+          {
+            "key": "c",
+            "label": "c) $A \\setminus B = (1; 2]$.",
+            "valueType": "choice",
+            "required": true
+          },
+          {
+            "key": "d",
+            "label": "d) $C_{\\mathbb{R}}B = (-\\infty; 2] \\cup (8; +\\infty)$.",
+            "valueType": "choice",
+            "required": true
+          }
+        ]
+      },
+      "correctFinalAnswer": {
+        "a": "S",
+        "b": "S",
+        "c": "Đ",
+        "d": "Đ"
+      },
+      "acceptedFinalAnswers": [
+        {
+          "a": "S",
+          "b": "S",
+          "c": "Đ",
+          "d": "Đ"
+        },
+        {
+          "a": "S",
+          "b": "S",
+          "c": "D",
+          "d": "D"
+        }
+      ]
+    },
+    {
+      "id": "math10-bg-2025-q15",
+      "subjectId": "math",
+      "topicId": "math10-t5",
+      "questionTypeId": "math10-qt7",
+      "content": "Cho hình chữ nhật $ABCD$ có $AB = 8$, $AD = 4$. Gọi $M$ là trung điểm của cạnh $AB$, $N$ là điểm thỏa mãn $\\overrightarrow{AN} = \\dfrac{3}{4}\\overrightarrow{AD}$. Tích vô hướng $\\overrightarrow{MN} \\cdot \\overrightarrow{AC}$ bằng bao nhiêu?",
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "Bắc Giang",
+      "year": 2025,
+      "responseType": "short_answer",
+      "points": 0.5,
+      "outcomeIds": [
+        "MATH10-M5-O03"
+      ],
+      "competency": "mathematical_problem_solving",
+      "cognitiveLevel": "application",
+      "estimatedSeconds": 120,
+      "correctAnswer": "-20",
+      "acceptedAnswers": [
+        "-20"
+      ],
+      "validatorType": "number"
+    },
+    {
+      "id": "math10-bg-2025-q16",
+      "subjectId": "math",
+      "topicId": "math10-t4",
+      "questionTypeId": "math10-qt19",
+      "content": "Cho góc $\\alpha$ thỏa mãn $\\cos\\alpha = 0{,}2$ và $0^\\circ < \\alpha < 90^\\circ$. Giá trị của $\\cos(180^\\circ - \\alpha)$ bằng bao nhiêu?",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Bắc Giang",
+      "year": 2025,
+      "responseType": "short_answer",
+      "points": 0.5,
+      "outcomeIds": [
+        "MATH10-M4-O01"
+      ],
+      "competency": "mathematical_reasoning",
+      "cognitiveLevel": "understanding",
+      "estimatedSeconds": 60,
+      "correctAnswer": "-0,2",
+      "acceptedAnswers": [
+        "-0,2",
+        "-0.2",
+        "-1/5"
+      ],
+      "validatorType": "number"
+    },
+    {
+      "id": "math10-bg-2025-q17",
+      "subjectId": "math",
+      "topicId": "math10-t3",
+      "questionTypeId": "math10-qt20",
+      "content": "Cho tam thức bậc hai $f(x) = x^2 - 7x + 6$. Có tất cả bao nhiêu giá trị nguyên của $x$ để $f(x) < 0$?",
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "Bắc Giang",
+      "year": 2025,
+      "responseType": "short_answer",
+      "points": 0.5,
+      "outcomeIds": [
+        "MATH10-M3-O04",
+        "MATH10-M3-O05"
+      ],
+      "competency": "mathematical_problem_solving",
+      "cognitiveLevel": "understanding",
+      "estimatedSeconds": 90,
+      "correctAnswer": "4",
+      "acceptedAnswers": [
+        "4"
+      ],
+      "validatorType": "number"
+    },
+    {
+      "id": "math10-bg-2025-q18",
+      "subjectId": "math",
+      "topicId": "math10-t2",
+      "questionTypeId": "math10-qt3",
+      "content": "Sau dịp Tết Trung thu, gia đình bạn Nam hoàn thành việc sản xuất bánh trung thu và còn dư khá nhiều nguyên liệu như bột nếp, đậu xanh, đường, dầu ăn, lá nếp và tinh dầu bưởi. Gia đình dự kiến sử dụng các nguyên liệu dư đó và mua thêm cốm tươi, dừa tươi để làm bánh Cốm và bánh Xu xê mang đi bán lấy lãi. Biết rằng, gia đình bạn Nam đã mua thêm $5\\text{ kg}$ cốm tươi và $3\\text{ kg}$ dừa sợi. Ngoài các nguyên liệu còn dư ở trên, để sản xuất ra một hộp bánh cốm cần $0{,}2\\text{ kg}$ cốm tươi và $0{,}1\\text{ kg}$ dừa sợi. Để sản xuất ra một hộp bánh Xu xê cần $0{,}1\\text{ kg}$ cốm tươi và $0{,}1\\text{ kg}$ dừa sợi. Mỗi hộp bánh cốm bán ra được lãi $6$ nghìn đồng và mỗi hộp bánh Xu xê bán ra được lãi $5$ nghìn đồng. Mẹ của bạn Nam giao cho Nam lập kế hoạch sản xuất. Bạn ấy tính rằng nếu sản xuất ra $x$ hộp bánh cốm và $y$ hộp bánh Xu xê thì sẽ thu được số tiền lãi cao nhất. Hỏi khi bạn Nam tính đúng thì giá trị của biểu thức $T = x + 2y$ bằng bao nhiêu?",
+      "difficulty": "hard",
+      "sourceType": "official_exam",
+      "province": "Bắc Giang",
+      "year": 2025,
+      "responseType": "short_answer",
+      "points": 0.5,
+      "outcomeIds": [
+        "MATH10-M2-O03"
+      ],
+      "competency": "mathematical_modeling",
+      "cognitiveLevel": "application",
+      "estimatedSeconds": 210,
+      "correctAnswer": "40",
+      "acceptedAnswers": [
+        "40"
+      ],
+      "validatorType": "number"
+    },
+    {
+      "id": "math10-bg-2025-q19",
+      "subjectId": "math",
+      "topicId": "math10-t3",
+      "questionTypeId": "math10-qt4",
+      "content": "**Câu 1 (1,5 điểm):** Vẽ đồ thị hàm số $y = x^2 - 4x + 3$.",
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "Bắc Giang",
+      "year": 2025,
+      "responseType": "constructed_response",
+      "points": 1.5,
+      "outcomeIds": [
+        "MATH10-M3-O02"
+      ],
+      "competency": "mathematical_problem_solving",
+      "cognitiveLevel": "understanding",
+      "estimatedSeconds": 240,
+      "correctAnswer": "Đỉnh I(2; -1), trục đối xứng x = 2, qua các điểm (0; 3), (1; 0), (3; 0), (4; 3), bề lõm quay lên trên.",
+      "acceptedAnswers": [
+        "Đỉnh I(2; -1), trục đối xứng x = 2, qua các điểm (0; 3), (1; 0), (3; 0), (4; 3), bề lõm quay lên trên."
+      ],
+      "validatorType": "manual"
+    },
+    {
+      "id": "math10-bg-2025-q20",
+      "subjectId": "math",
+      "topicId": "math10-t3",
+      "questionTypeId": "math10-qt23",
+      "content": "**Câu 2 (1,0 điểm):** Giải phương trình $\\sqrt{x^2 - 1} = \\sqrt{2x^2 - 3x - 1}$.",
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "Bắc Giang",
+      "year": 2025,
+      "responseType": "constructed_response",
+      "points": 1,
+      "outcomeIds": [
+        "MATH10-M3-O06"
+      ],
+      "competency": "mathematical_problem_solving",
+      "cognitiveLevel": "understanding",
+      "estimatedSeconds": 180,
+      "correctAnswer": "S = {3}",
+      "acceptedAnswers": [
+        "S = {3}"
+      ],
+      "validatorType": "manual"
+    },
+    {
+      "id": "math10-bg-2025-q21",
+      "subjectId": "math",
+      "topicId": "math10-t5",
+      "questionTypeId": "math10-qt7",
+      "content": "**Câu 3 (0,5 điểm):** Cho tứ giác lồi $ABCD$, hai đường chéo $AC$ và $BD$ cắt nhau tại điểm $O$. Gọi điểm $H, K$ lần lượt là trực tâm các tam giác $ABO$ và $CDO$. Gọi điểm $I, J$ lần lượt là trung điểm của cạnh $AD$ và $BC$. Chứng minh rằng $HK \\perp JI$.",
+      "difficulty": "hard",
+      "sourceType": "official_exam",
+      "province": "Bắc Giang",
+      "year": 2025,
+      "responseType": "constructed_response",
+      "points": 0.5,
+      "outcomeIds": [
+        "MATH10-M5-O03"
+      ],
+      "competency": "mathematical_reasoning",
+      "cognitiveLevel": "application",
+      "estimatedSeconds": 300,
+      "correctAnswer": "Phân tích 2 IJ = AC + DB và chứng minh HK . (AC + DB) = 0 suy ra HK ⊥ JI.",
+      "acceptedAnswers": [
+        "Phân tích 2 IJ = AC + DB và chứng minh HK . (AC + DB) = 0 suy ra HK ⊥ JI."
+      ],
+      "validatorType": "manual"
+    }
+  ],
+  "solutions": [
+    {
+      "id": "sol-math10-bg-2025-q01",
+      "questionId": "math10-bg-2025-q01",
+      "recognition": "Tìm giao của hai tập hợp liệt kê phần tử.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Tìm phần tử chung",
+          "explanation": "Các phần tử thuộc cả $A = \\{1;3;5;7;9\\}$ và $B = \\{2;3;5;7;11\\}$ là $3, 5, 7 \\Rightarrow A \\cap B = \\{3;5;7\\}$."
+        }
+      ],
+      "finalAnswer": "D",
+      "commonMistakes": [
+        "Lấy hợp $A \\cup B$ thành phương án A."
+      ],
+      "reviewSuggestions": [
+        "Giao $A \\cap B$ chỉ lấy phần tử xuất hiện ở cả hai tập."
+      ]
+    },
+    {
+      "id": "sol-math10-bg-2025-q02",
+      "questionId": "math10-bg-2025-q02",
+      "recognition": "Tính tích vô hướng hai vectơ xuất phát từ cùng một đỉnh hình vuông.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Áp dụng công thức tích vô hướng",
+          "explanation": "Hình vuông $ABCD$ cạnh $4$ có $AC = 4\\sqrt{2}$ và $\\widehat{BAC} = 45^\\circ$. Suy ra $\\overrightarrow{AB}\\cdot\\overrightarrow{AC} = 4 \\cdot 4\\sqrt{2} \\cdot \\cos 45^\\circ = 16\\sqrt{2} \\cdot \\dfrac{\\sqrt{2}}{2} = 16$."
+        }
+      ],
+      "finalAnswer": "C",
+      "commonMistakes": [
+        "Quên nhân $\\cos 45^\\circ$ nên chọn nhầm $16\\sqrt{2}$."
+      ],
+      "reviewSuggestions": [
+        "Ôn định nghĩa tích vô hướng và góc giữa cạnh với đường chéo hình vuông."
+      ]
+    },
+    {
+      "id": "sol-math10-bg-2025-q03",
+      "questionId": "math10-bg-2025-q03",
+      "recognition": "Lập mệnh đề phủ định của mệnh đề chứa lượng từ $\\forall$.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Đổi lượng từ và đảo dấu bất đẳng thức",
+          "explanation": "Phủ định của \"$\\forall x \\in \\mathbb{R}, x^2 \\ge 0$\" là \"$\\exists x \\in \\mathbb{R}, x^2 < 0$\"."
+        }
+      ],
+      "finalAnswer": "A",
+      "commonMistakes": [
+        "Giữ nguyên dấu $\\le 0$ thay vì $< 0$."
+      ],
+      "reviewSuggestions": [
+        "Phủ định của $\\ge$ là $<$, lượng từ $\\forall$ đổi thành $\\exists$."
+      ]
+    },
+    {
+      "id": "sol-math10-bg-2025-q04",
+      "questionId": "math10-bg-2025-q04",
+      "recognition": "Xét dấu giá trị lượng giác của góc tù ($90^\\circ < \\alpha < 180^\\circ$).",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Xác định dấu theo nửa đường tròn đơn vị",
+          "explanation": "Với góc tù $90^\\circ < \\alpha < 180^\\circ$: $\\sin\\alpha > 0$, còn $\\cos\\alpha < 0, \\tan\\alpha < 0, \\cot\\alpha < 0$."
+        }
+      ],
+      "finalAnswer": "A",
+      "commonMistakes": [
+        "Nhầm dấu giữa $\\sin\\alpha$ và $\\cos\\alpha$ ở góc tù."
+      ],
+      "reviewSuggestions": [
+        "Ghi nhớ: góc tù chỉ có $\\sin\\alpha$ dương."
+      ]
+    },
+    {
+      "id": "sol-math10-bg-2025-q05",
+      "questionId": "math10-bg-2025-q05",
+      "recognition": "Áp dụng định lí côsin khi biết hai cạnh và góc xen giữa.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Tính cạnh $BC$",
+          "explanation": "$BC^2 = AB^2 + AC^2 - 2AB\\cdot AC\\cos A = 7^2 + 8^2 - 2\\cdot 7\\cdot 8\\cdot\\left(-\\dfrac{1}{2}\\right) = 49 + 64 + 56 = 169 \\Rightarrow BC = 13$."
+        }
+      ],
+      "finalAnswer": "C",
+      "commonMistakes": [
+        "Quên lấy căn bậc hai của $169$.",
+        "Thay nhầm $\\cos 120^\\circ = \\dfrac{1}{2}$."
+      ],
+      "reviewSuggestions": [
+        "Nhớ $\\cos 120^\\circ = -\\dfrac{1}{2}$ và nhớ khai căn để tìm độ dài cạnh."
+      ]
+    },
+    {
+      "id": "sol-math10-bg-2025-q06",
+      "questionId": "math10-bg-2025-q06",
+      "recognition": "Nhận diện quy tắc hình bình hành.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Áp dụng quy tắc hình bình hành",
+          "explanation": "Trong hình bình hành $ABCD$, hai vectơ cạnh chung gốc $A$ thỏa mãn $\\overrightarrow{AB} + \\overrightarrow{AD} = \\overrightarrow{AC}$."
+        }
+      ],
+      "finalAnswer": "C",
+      "commonMistakes": [
+        "Lấy nhầm các cạnh không xuất phát từ cùng đỉnh $A$."
+      ],
+      "reviewSuggestions": [
+        "Quy tắc hình bình hành dùng hai cạnh xuất phát từ cùng một đỉnh."
+      ]
+    },
+    {
+      "id": "sol-math10-bg-2025-q07",
+      "questionId": "math10-bg-2025-q07",
+      "recognition": "Nhận dạng bất phương trình bậc nhất hai ẩn $ax + by < c$.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Kiểm tra bậc của $x$ và $y$",
+          "explanation": "Bất phương trình $3^2 x - 5y < 6 \\Leftrightarrow 9x - 5y < 6$ có bậc nhất đối với cả $x$ và $y$. Các đáp án B, C, D chứa $\\dfrac{1}{y}, x^2, \\sqrt{x}$ nên không phải bậc nhất."
+        }
+      ],
+      "finalAnswer": "A",
+      "commonMistakes": [
+        "Thấy $3^2$ tưởng là bậc hai mà không nhìn biến $x$ vẫn bậc $1$."
+      ],
+      "reviewSuggestions": [
+        "Bậc của bất phương trình xét theo số mũ của ẩn $x, y$, không xét hệ số."
+      ]
+    },
+    {
+      "id": "sol-math10-bg-2025-q08",
+      "questionId": "math10-bg-2025-q08",
+      "recognition": "Tìm tập xác định của hàm phân thức hữu tỉ.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Đặt điều kiện mẫu khác $0$",
+          "explanation": "Hàm số xác định khi $x - 2 \\neq 0 \\Leftrightarrow x \\neq 2 \\Rightarrow D = \\mathbb{R} \\setminus \\{2\\}$."
+        }
+      ],
+      "finalAnswer": "D",
+      "commonMistakes": [
+        "Loại luôn cả nghiệm của tử thức $x = -1$."
+      ],
+      "reviewSuggestions": [
+        "Phân thức chỉ cần điều kiện mẫu khác $0$."
+      ]
+    },
+    {
+      "id": "sol-math10-bg-2025-q09",
+      "questionId": "math10-bg-2025-q09",
+      "recognition": "Kiểm tra điểm thuộc đồ thị bằng phép thế tọa độ.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Thay lần lượt tọa độ các điểm",
+          "explanation": "Với $N(2; 0)$: thay $x = 2$ được $y = -(2)^2 + 2(2) = -4 + 4 = 0$. Vậy $N(2; 0)$ thuộc đồ thị."
+        }
+      ],
+      "finalAnswer": "B",
+      "commonMistakes": [
+        "Tính sai $-2^2$ thành $+4$."
+      ],
+      "reviewSuggestions": [
+        "Chú ý thứ tự lũy thừa: $-x^2$ khi $x=2$ là $-(2^2) = -4$."
+      ]
+    },
+    {
+      "id": "sol-math10-bg-2025-q10",
+      "questionId": "math10-bg-2025-q10",
+      "recognition": "Đếm số vectơ khác vectơ-không tạo bởi các đỉnh của một tam giác.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Liệt kê các cặp điểm phân biệt có thứ tự",
+          "explanation": "Mỗi cặp $2$ đỉnh phân biệt tạo được $2$ vectơ ngược hướng nhau: $\\overrightarrow{AB}, \\overrightarrow{BA}, \\overrightarrow{BC}, \\overrightarrow{CB}, \\overrightarrow{CA}, \\overrightarrow{AC}$ — tổng cộng $6$ vectơ."
+        }
+      ],
+      "finalAnswer": "B",
+      "commonMistakes": [
+        "Chỉ đếm số cạnh ($3$) mà quên mỗi cạnh có $2$ hướng."
+      ],
+      "reviewSuggestions": [
+        "Số vectơ khác $\\vec{0}$ tạo từ $n$ điểm phân biệt là $n(n-1)$."
+      ]
+    },
+    {
+      "id": "sol-math10-bg-2025-q11",
+      "questionId": "math10-bg-2025-q11",
+      "recognition": "Kiểm tra đẳng thức vectơ trọng tâm – trung tuyến tam giác.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Xét hướng các vectơ trên trung tuyến $AM$",
+          "explanation": "Trọng tâm $G$ nằm giữa $A$ và $M$ nên $\\overrightarrow{AG}$ và $\\overrightarrow{MG}$ NGƯỢC HƯỚNG nhau. Vì thế $\\overrightarrow{AG} = 2\\overrightarrow{GM} = -2\\overrightarrow{MG}$. Khẳng định B viết $\\overrightarrow{AG} = 2\\overrightarrow{MG}$ là sai."
+        }
+      ],
+      "finalAnswer": "B",
+      "commonMistakes": [
+        "Chỉ so sánh độ dài $AG = 2MG$ mà quên kiểm tra hướng vectơ."
+      ],
+      "reviewSuggestions": [
+        "Luôn kiểm tra cả tỷ lệ độ dài VÀ chiều mũi tên của vectơ trên trung tuyến."
+      ]
+    },
+    {
+      "id": "sol-math10-bg-2025-q12",
+      "questionId": "math10-bg-2025-q12",
+      "recognition": "Kiểm tra nghiệm của bất phương trình bậc nhất hai ẩn.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Thay $x = 1, y = 3$ vào từng phương án",
+          "explanation": "Thay vào D: $x - y = 1 - 3 = -2 < 0$ (đúng). Các phương án A ($5 < 0$), B ($4 > 9$), C ($-8 > 0$) đều sai."
+        }
+      ],
+      "finalAnswer": "D",
+      "commonMistakes": [
+        "Đổi nhầm thứ tự $x = 3, y = 1$."
+      ],
+      "reviewSuggestions": [
+        "Cặp $(x; y) = (1; 3)$ luôn gán $x = 1$, $y = 3$."
+      ]
+    },
+    {
+      "id": "sol-math10-bg-2025-q13",
+      "questionId": "math10-bg-2025-q13",
+      "recognition": "Khảo sát đầy đủ hàm số bậc hai $y = x^2 - 2x - 3$.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Tìm trục đối xứng và đỉnh",
+          "explanation": "Hàm số có $a = 1 > 0, b = -2, c = -3$. Trục đối xứng $x = -\\dfrac{b}{2a} = 1$ (a Đúng). Tung độ đỉnh $y(1) = 1 - 2 - 3 = -4 \\Rightarrow$ đỉnh $I(1; -4)$ (d Đúng)."
+        },
+        {
+          "order": 2,
+          "title": "Xét chiều biến thiên và cực trị",
+          "explanation": "Do $a = 1 > 0$, parabol quay bề lõm lên trên nên nghịch biến trên $(-\\infty; 1)$, đồng biến trên $(1; +\\infty)$ (b Sai) và đạt giá trị NHỎ NHẤT là $-4$ tại $x = 1$ (c Sai)."
+        }
+      ],
+      "finalAnswer": "a) Đúng, b) Sai, c) Sai, d) Đúng",
+      "commonMistakes": [
+        "Nhầm $a > 0$ thành có giá trị lớn nhất và đồng biến bên trái đỉnh."
+      ],
+      "reviewSuggestions": [
+        "Nhớ bảng biến thiên: $a > 0$ đi xuống đến đỉnh (GTNN) rồi đi lên."
+      ]
+    },
+    {
+      "id": "sol-math10-bg-2025-q14",
+      "questionId": "math10-bg-2025-q14",
+      "recognition": "Thực hiện các phép toán giao, hợp, hiệu và phần bù trên khoảng/nửa khoảng.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Tính $A \\cap B$ và $A \\cup B$",
+          "explanation": "Với $A = (1; 5)$ và $B = (2; 8]$:\n- $A \\cap B = (2; 5)$ (nên ý a ghi $(1; 8]$ là Sai).\n- $A \\cup B = (1; 8]$ (nên ý b ghi $(2; 5)$ là Sai)."
+        },
+        {
+          "order": 2,
+          "title": "Tính $A \\setminus B$ và $C_{\\mathbb{R}}B$",
+          "explanation": "- $A \\setminus B = (1; 5) \\setminus (2; 8] = (1; 2]$ (c Đúng).\n- $C_{\\mathbb{R}}B = \\mathbb{R} \\setminus (2; 8] = (-\\infty; 2] \\cup (8; +\\infty)$ (d Đúng)."
+        }
+      ],
+      "finalAnswer": "a) Sai, b) Sai, c) Đúng, d) Đúng",
+      "commonMistakes": [
+        "Quên đổi ngoặc tròn thành ngoặc vuông tại biên khi lấy hiệu hoặc phần bù."
+      ],
+      "reviewSuggestions": [
+        "Vẽ trục số đánh dấu ngoặc tròn/vuông để không nhầm đầu mút."
+      ]
+    },
+    {
+      "id": "sol-math10-bg-2025-q15",
+      "questionId": "math10-bg-2025-q15",
+      "recognition": "Tính tích vô hướng bằng phương pháp phân tích vectơ hoặc gắn hệ trục tọa độ.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Gắn hệ trục tọa độ $Axy$",
+          "explanation": "Đặt $A(0; 0)$, $B(8; 0)$, $D(0; 4)$, $C(8; 4)$. Khi đó $M$ là trung điểm $AB$ nên $M(4; 0)$, và $\\overrightarrow{AN} = \\dfrac{3}{4}\\overrightarrow{AD} \\Rightarrow N(0; 3)$."
+        },
+        {
+          "order": 2,
+          "title": "Tính tích vô hướng",
+          "explanation": "Ta có $\\overrightarrow{MN} = (-4; 3)$ và $\\overrightarrow{AC} = (8; 4)$. Vậy $\\overrightarrow{MN} \\cdot \\overrightarrow{AC} = (-4)\\cdot 8 + 3\\cdot 4 = -32 + 12 = -20$."
+        }
+      ],
+      "finalAnswer": "-20",
+      "commonMistakes": [
+        "Tính sai tọa độ $N$ hoặc quên dấu âm khi lấy $x_N - x_M$."
+      ],
+      "reviewSuggestions": [
+        "Với bài toán hình chữ nhật/hình vuông, gắn hệ trục tọa độ giúp tính tích vô hướng rất nhanh và ít sai sót."
+      ]
+    },
+    {
+      "id": "sol-math10-bg-2025-q16",
+      "questionId": "math10-bg-2025-q16",
+      "recognition": "Sử dụng công thức hai góc bù nhau $\\cos(180^\\circ - \\alpha) = -\\cos\\alpha$.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Áp dụng quan hệ hai góc bù nhau",
+          "explanation": "Với mọi góc $\\alpha$, $\\cos(180^\\circ - \\alpha) = -\\cos\\alpha = -0{,}2$."
+        }
+      ],
+      "finalAnswer": "-0,2",
+      "commonMistakes": [
+        "Quên dấu trừ và điền $0{,}2$."
+      ],
+      "reviewSuggestions": [
+        "Hai góc bù nhau có $\\sin$ bằng nhau, còn $\\cos, \\tan, \\cot$ đối nhau."
+      ]
+    },
+    {
+      "id": "sol-math10-bg-2025-q17",
+      "questionId": "math10-bg-2025-q17",
+      "recognition": "Giải bất phương trình bậc hai một ẩn và đếm nghiệm nguyên.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Tìm tập nghiệm và đếm số nguyên",
+          "explanation": "Tam thức $f(x) = x^2 - 7x + 6$ có hai nghiệm $x = 1, x = 6$ và $a = 1 > 0$, nên $f(x) < 0 \\Leftrightarrow 1 < x < 6$. Các giá trị nguyên thỏa mãn là $x \\in \\{2; 3; 4; 5\\}$, tức có $4$ giá trị."
+        }
+      ],
+      "finalAnswer": "4",
+      "commonMistakes": [
+        "Đếm cả hai đầu mút $1$ và $6$ dù bất phương trình là dấu $<$."
+      ],
+      "reviewSuggestions": [
+        "Chú ý dấu bất đẳng thức ngặt ($<$) không lấy hai nghiệm của tam thức."
+      ]
+    },
+    {
+      "id": "sol-math10-bg-2025-q18",
+      "questionId": "math10-bg-2025-q18",
+      "recognition": "Lập hệ bất phương trình bậc nhất hai ẩn và tìm cực trị hàm lợi nhuận.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Thiết lập hệ điều kiện ràng buộc",
+          "explanation": "Gọi $x, y \\ge 0$ ($x, y \\in \\mathbb{N}$) là số hộp bánh cốm và bánh xu xê.\n- Lượng cốm: $0{,}2x + 0{,}1y \\le 5 \\Leftrightarrow 2x + y \\le 50$.\n- Lượng dừa: $0{,}1x + 0{,}1y \\le 3 \\Leftrightarrow x + y \\le 30$.\nTiền lãi: $L(x; y) = 6x + 5y$ (nghìn đồng)."
+        },
+        {
+          "order": 2,
+          "title": "Tìm điểm đỉnh tối ưu",
+          "explanation": "Miền nghiệm là tứ giác $OABC$ với các đỉnh $O(0; 0)$, $A(25; 0)$, $C(0; 30)$ và giao điểm $B(20; 10)$ của $2x+y=50$ và $x+y=30$.\nTính lãi:\n- $L(0;0) = 0$\n- $L(25;0) = 150$\n- $L(0;30) = 150$\n- $L(20;10) = 6\\cdot 20 + 5\\cdot 10 = 170$ (lớn nhất).\nVậy $x = 20, y = 10 \\Rightarrow T = x + 2y = 20 + 2\\cdot 10 = 40$."
+        }
+      ],
+      "finalAnswer": "40",
+      "commonMistakes": [
+        "Nhầm $x, y$ hoặc quên tính $T = x + 2y$ mà điền giá trị $L_{\\max} = 170$."
+      ],
+      "reviewSuggestions": [
+        "Luôn đọc kỹ câu hỏi cuối cùng (tính $x + 2y$ hay giá trị lớn nhất của lãi)."
+      ]
+    },
+    {
+      "id": "sol-math10-bg-2025-q19",
+      "questionId": "math10-bg-2025-q19",
+      "recognition": "Tìm các yếu tố đặc trưng và vẽ đồ thị hàm số bậc hai $y = x^2 - 4x + 3$.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Xác định tọa độ đỉnh và trục đối xứng (0,5 điểm)",
+          "explanation": "Với $a = 1, b = -4, c = 3$: tọa độ đỉnh $I(2; -1)$, trục đối xứng là đường thẳng $x = 2$."
+        },
+        {
+          "order": 2,
+          "title": "Lập bảng giá trị và giao trục tọa độ (0,5 điểm)",
+          "explanation": "Giao với $Oy$ tại $(0; 3)$, giao với $Ox$ tại $(1; 0)$ và $(3; 0)$, điểm đối xứng qua $x=2$ là $(4; 3)$.\nBảng giá trị tiêu chuẩn: $(0;3), (1;0), (2;-1), (3;0), (4;3)$."
+        },
+        {
+          "order": 3,
+          "title": "Vẽ đồ thị parabol (0,5 điểm)",
+          "explanation": "Hệ số $a = 1 > 0$ nên parabol quay bề lõm lên trên, đi qua 5 điểm đặc trưng đã xác định và đối xứng qua đường thẳng $x = 2$."
+        }
+      ],
+      "finalAnswer": "Đỉnh I(2; -1), trục đối xứng x = 2, qua các điểm (0; 3), (1; 0), (3; 0), (4; 3), bề lõm quay lên trên.",
+      "commonMistakes": [
+        "Tìm sai tung độ đỉnh $y_I$ hoặc quên kết luận trục đối xứng."
+      ],
+      "reviewSuggestions": [
+        "Luôn kiểm tra đủ 3 phần trong barem vẽ Parabol: đỉnh + trục đối xứng, bảng giá trị (ít nhất 3–5 điểm), nét vẽ trơn đối xứng."
+      ],
+      "rubric": [
+        {
+          "id": "bg-tl1-r1",
+          "description": "Nêu đúng tọa độ đỉnh $I(2; -1)$ và phương trình trục đối xứng $x = 2$",
+          "points": 0.5,
+          "evidence": [
+            "Xác định đúng $I(2;-1)$ và $x=2$"
+          ]
+        },
+        {
+          "id": "bg-tl1-r2",
+          "description": "Xác định đúng giao điểm với các trục hoặc lập bảng giá trị tối thiểu 3 điểm",
+          "points": 0.5,
+          "evidence": [
+            "Lập bảng giá trị hoặc giao $Ox, Oy$ chính xác"
+          ]
+        },
+        {
+          "id": "bg-tl1-r3",
+          "description": "Vẽ đúng hình dáng đồ thị parabol đi qua các điểm đã tìm",
+          "points": 0.5,
+          "evidence": [
+            "Đồ thị cân đối, đúng bề lõm quay lên"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sol-math10-bg-2025-q20",
+      "questionId": "math10-bg-2025-q20",
+      "recognition": "Giải phương trình dạng $\\sqrt{f(x)} = \\sqrt{g(x)}$ bằng phép bình phương và thử lại.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Bình phương hai vế (0,25 điểm)",
+          "explanation": "Từ $\\sqrt{x^2 - 1} = \\sqrt{2x^2 - 3x - 1}$ suy ra $x^2 - 1 = 2x^2 - 3x - 1$."
+        },
+        {
+          "order": 2,
+          "title": "Giải phương trình hệ quả (0,5 điểm)",
+          "explanation": "Rút gọn được $x^2 - 3x = 0 \\Leftrightarrow \\left[\\begin{array}{l}x = 0\\\\ x = 3\\end{array}\\right.$."
+        },
+        {
+          "order": 3,
+          "title": "Thử lại nghiệm và kết luận (0,25 điểm)",
+          "explanation": "Thay vào phương trình ban đầu:\n- Với $x = 0$: $\\sqrt{-1}$ không xác định (loại).\n- Với $x = 3$: $\\sqrt{8} = \\sqrt{8}$ (thỏa mãn).\nVậy tập nghiệm là $S = \\{3\\}$."
+        }
+      ],
+      "finalAnswer": "S = {3}",
+      "commonMistakes": [
+        "Quên thử lại (hoặc không đặt điều kiện) nên nhận cả $x = 0$."
+      ],
+      "reviewSuggestions": [
+        "Với phương trình hệ quả dùng dấu suy ra ($\\Rightarrow$), luôn bắt buộc bước thử lại vào phương trình gốc."
+      ],
+      "rubric": [
+        {
+          "id": "bg-tl2-r1",
+          "description": "Biến đổi suy ra phương trình $x^2 - 1 = 2x^2 - 3x - 1$",
+          "points": 0.25,
+          "evidence": [
+            "Bình phương hai vế đúng"
+          ]
+        },
+        {
+          "id": "bg-tl2-r2",
+          "description": "Giải ra $x^2 - 3x = 0 \\Leftrightarrow x = 0$ hoặc $x = 3$",
+          "points": 0.5,
+          "evidence": [
+            "Tìm đủ hai nghiệm phương trình bậc hai"
+          ]
+        },
+        {
+          "id": "bg-tl2-r3",
+          "description": "Thử lại loại $x = 0$, nhận $x = 3$ và kết luận $S = \\{3\\}$",
+          "points": 0.25,
+          "evidence": [
+            "Thử lại chính xác và kết luận tập nghiệm"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sol-math10-bg-2025-q21",
+      "questionId": "math10-bg-2025-q21",
+      "recognition": "Dùng tính chất trực tâm và tích vô hướng để chứng minh hai đường thẳng vuông góc.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Biểu diễn $\\overrightarrow{IJ}$ theo hai đường chéo (0,25 điểm)",
+          "explanation": "Do $I, J$ lần lượt là trung điểm $AD$ và $BC$ nên $\\begin{cases}\\overrightarrow{IJ} = \\overrightarrow{IA} + \\overrightarrow{AC} + \\overrightarrow{CJ}\\\\ \\overrightarrow{IJ} = \\overrightarrow{ID} + \\overrightarrow{DB} + \\overrightarrow{BJ}\\end{cases}$.\nCộng vế với vế (do $\\overrightarrow{IA}+\\overrightarrow{ID}=\\vec{0}$ và $\\overrightarrow{CJ}+\\overrightarrow{BJ}=\\vec{0}$), ta được $2\\overrightarrow{IJ} = \\overrightarrow{AC} + \\overrightarrow{DB}$."
+        },
+        {
+          "order": 2,
+          "title": "Tính tích vô hướng $\\overrightarrow{HK} \\cdot 2\\overrightarrow{IJ}$ (0,25 điểm)",
+          "explanation": "Ta có $\\overrightarrow{HK}\\cdot 2\\overrightarrow{IJ} = \\overrightarrow{HK}\\cdot\\overrightarrow{AC} + \\overrightarrow{HK}\\cdot\\overrightarrow{DB}$.\nVì $H$ là trực tâm $\\triangle ABO$ ($BH \\perp AO \\Rightarrow \\overrightarrow{HB}\\cdot\\overrightarrow{AC} = 0$, $AH \\perp BO \\Rightarrow \\overrightarrow{HA}\\cdot\\overrightarrow{DB} = 0$) và $K$ là trực tâm $\\triangle CDO$ ($DK \\perp CO \\Rightarrow \\overrightarrow{DK}\\cdot\\overrightarrow{AC} = 0$, $CK \\perp DO \\Rightarrow \\overrightarrow{CK}\\cdot\\overrightarrow{DB} = 0$), phân tích:\n$\\overrightarrow{HK}\\cdot\\overrightarrow{AC} + \\overrightarrow{HK}\\cdot\\overrightarrow{DB} = (\\overrightarrow{HB}+\\overrightarrow{BD}+\\overrightarrow{DK})\\cdot\\overrightarrow{AC} + (\\overrightarrow{HA}+\\overrightarrow{AC}+\\overrightarrow{CK})\\cdot\\overrightarrow{DB}$\n$= \\overrightarrow{BD}\\cdot\\overrightarrow{AC} + \\overrightarrow{AC}\\cdot\\overrightarrow{DB} = \\overrightarrow{AC}\\cdot(\\overrightarrow{BD}+\\overrightarrow{DB}) = 0$.\nVậy $\\overrightarrow{HK}\\cdot\\overrightarrow{IJ} = 0 \\Rightarrow HK \\perp JI$."
+        }
+      ],
+      "finalAnswer": "Phân tích 2 IJ = AC + DB và chứng minh HK . (AC + DB) = 0 suy ra HK ⊥ JI.",
+      "commonMistakes": [
+        "Không khai thác tính chất trực tâm vuông góc với các đường chéo $AC, BD$."
+      ],
+      "reviewSuggestions": [
+        "Khi gặp chứng minh vuông góc với đoạn nối trung điểm $IJ$, luôn thử viết $2\\overrightarrow{IJ} = \\overrightarrow{AC}+\\overrightarrow{DB}$ hoặc $\\overrightarrow{AB}+\\overrightarrow{DC}$."
+      ],
+      "rubric": [
+        {
+          "id": "bg-tl3-r1",
+          "description": "Biểu diễn đúng $2\\overrightarrow{IJ} = \\overrightarrow{AC} + \\overrightarrow{DB}$ và khai triển $\\overrightarrow{HK}\\cdot 2\\overrightarrow{IJ}$",
+          "points": 0.25,
+          "evidence": [
+            "Biểu diễn $2\\overrightarrow{IJ}$ và tách tích vô hướng đúng"
+          ]
+        },
+        {
+          "id": "bg-tl3-r2",
+          "description": "Chèn điểm hợp lý, dùng giả thiết trực tâm để suy ra $\\overrightarrow{HK}\\cdot\\overrightarrow{IJ} = 0$ và kết luận $HK \\perp JI$",
+          "points": 0.25,
+          "evidence": [
+            "Triệt tiêu các tích vuông góc trực tâm và kết luận"
+          ]
+        }
+      ]
+    }
+  ]
+}
