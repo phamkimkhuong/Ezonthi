@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 100" width="500" height="100" role="img" aria-label="Quá trình xen phủ trục giữa orbital s của H và orbital p của Cl tạo liên kết trong HCl">
+  <defs>
+    <radialGradient id="hOrb" cx="35%" cy="35%" r="65%">
+      <stop offset="0%" stop-color="#e0f2fe" />
+      <stop offset="100%" stop-color="#38bdf8" />
+    </radialGradient>
+    <linearGradient id="clOrb" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#f9a8d4" />
+      <stop offset="50%" stop-color="#fbcfe8" />
+      <stop offset="100%" stop-color="#db2777" />
+    </linearGradient>
+  </defs>
+  <rect width="500" height="100" rx="12" fill="#ffffff" />
+  <!-- Trái: 1s (H) + 3p (Cl) -->
+  <circle cx="44" cy="50" r="24" fill="url(#hOrb)" stroke="#0284c7" stroke-width="1.2" />
+  <text x="80" y="54" font-family="system-ui, sans-serif" font-size="20" font-weight="700" fill="#1e293b">+</text>
+  <line x1="100" y1="50" x2="210" y2="50" stroke="#64748b" stroke-width="1.2" />
+  <path d="M155,50 C140,26 108,30 108,50 C108,70 140,74 155,50 C170,26 202,30 202,50 C202,70 170,74 155,50 Z" fill="url(#clOrb)" stroke="#be185d" stroke-width="1.2" />
+  <!-- Mũi tên -->
+  <line x1="224" y1="50" x2="270" y2="50" stroke="#1e293b" stroke-width="2" />
+  <polygon points="276,50 266,45 266,55" fill="#1e293b" />
+  <!-- Phải: Xen phủ trục s-p -->
+  <line x1="292" y1="50" x2="465" y2="50" stroke="#64748b" stroke-width="1.2" />
+  <circle cx="322" cy="50" r="24" fill="url(#hOrb)" fill-opacity="0.82" stroke="#0284c7" stroke-width="1.2" />
+  <path d="M390,50 C372,24 334,28 334,50 C334,72 372,76 390,50 C408,24 446,28 446,50 C446,72 408,76 390,50 Z" fill="url(#clOrb)" fill-opacity="0.78" stroke="#be185d" stroke-width="1.2" />
+</svg>

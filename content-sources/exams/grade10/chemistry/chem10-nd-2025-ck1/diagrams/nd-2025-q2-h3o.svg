@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 430 116" width="430" height="116" role="img" aria-label="Sơ đồ hình thành ion H3O+ từ phân tử H2O và ion H+">
+  <rect width="430" height="116" rx="12" fill="#ffffff" />
+  <style>
+    .at { font-family: system-ui, sans-serif; font-size: 17px; font-weight: 700; fill: #0f172a; text-anchor: middle; dominant-baseline: central; }
+    .sup { font-family: system-ui, sans-serif; font-size: 13px; font-weight: 700; fill: #0f172a; }
+    .op { font-family: system-ui, sans-serif; font-size: 18px; font-weight: 700; fill: #1e293b; text-anchor: middle; dominant-baseline: central; }
+  </style>
+  <!-- Trái: H2O (O ở 72,62) -->
+  <text x="72" y="62" class="at">O</text>
+  <text x="34" y="84" class="at">H</text>
+  <text x="110" y="84" class="at">H</text>
+  <line x1="60" y1="68" x2="44" y2="78" stroke="#1e293b" stroke-width="1.8" />
+  <line x1="84" y1="68" x2="100" y2="78" stroke="#1e293b" stroke-width="1.8" />
+  <!-- 2 cặp e trên và dưới của O trong H2O -->
+  <circle cx="68" cy="44" r="2.2" fill="#0f172a" /><circle cx="76" cy="44" r="2.2" fill="#0f172a" />
+  <circle cx="68" cy="80" r="2.2" fill="#0f172a" /><circle cx="76" cy="80" r="2.2" fill="#0f172a" />
+  <!-- + H+ -->
+  <text x="148" y="62" class="op">+</text>
+  <text x="182" y="62" class="at">H</text><text x="192" y="54" class="sup">+</text>
+  <!-- Mũi tên phản ứng -->
+  <line x1="216" y1="62" x2="262" y2="62" stroke="#1e293b" stroke-width="2" />
+  <polygon points="268,62 258,57 258,67" fill="#1e293b" />
+  <!-- Phải: H3O+ (O ở 342,68) -->
+  <text x="342" y="68" class="at">O</text><text x="354" y="56" class="sup">+</text>
+  <!-- Mũi tên cho-nhận hướng lên H -->
+  <line x1="342" y1="54" x2="342" y2="32" stroke="#1e293b" stroke-width="1.8" />
+  <polygon points="342,26 338,34 346,34" fill="#1e293b" />
+  <text x="342" y="16" class="at">H</text>
+  <!-- 2 liên kết O-H dưới trái/phải + 1 cặp e riêng dưới O -->
+  <line x1="330" y1="74" x2="314" y2="84" stroke="#1e293b" stroke-width="1.8" />
+  <line x1="354" y1="74" x2="370" y2="84" stroke="#1e293b" stroke-width="1.8" />
+  <text x="304" y="90" class="at">H</text>
+  <text x="380" y="90" class="at">H</text>
+  <circle cx="338" cy="86" r="2.2" fill="#0f172a" /><circle cx="346" cy="86" r="2.2" fill="#0f172a" />
+</svg>

@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 160" width="380" height="160" role="img" aria-label="Mô hình cấu tạo nguyên tử sodium với 3 lớp electron phân bố lần lượt 2, 8 và 1">
+  <rect width="380" height="160" rx="12" fill="#ffffff" />
+  <style>.lg { font-family: system-ui, sans-serif; font-size: 13px; font-weight: 600; fill: #1e293b; }</style>
+  <!-- Tâm (90, 80) -->
+  <circle cx="90" cy="80" r="24" fill="none" stroke="#334155" stroke-width="1.3" />
+  <circle cx="90" cy="80" r="44" fill="none" stroke="#334155" stroke-width="1.3" />
+  <circle cx="90" cy="80" r="64" fill="none" stroke="#334155" stroke-width="1.3" />
+  <!-- Hạt nhân (+) -->
+  <circle cx="90" cy="80" r="9" fill="#ffffff" stroke="#1e293b" stroke-width="1.5" />
+  <text x="90" y="84" font-family="system-ui, sans-serif" font-size="13" font-weight="800" fill="#0f172a" text-anchor="middle">+</text>
+  <!-- Lớp 1: 2e (trên, dưới) -->
+  <circle cx="90" cy="56" r="4" fill="#ffffff" stroke="#1e293b" stroke-width="1.5" />
+  <circle cx="90" cy="104" r="4" fill="#ffffff" stroke="#1e293b" stroke-width="1.5" />
+  <!-- Lớp 2: 8e (4 cặp trên/dưới/trái/phải) -->
+  
+    <circle cx="85" cy="36" r="4" fill="#ffffff" stroke="#1e293b" stroke-width="1.5" />
+  
+    <circle cx="95" cy="36" r="4" fill="#ffffff" stroke="#1e293b" stroke-width="1.5" />
+  
+    <circle cx="85" cy="124" r="4" fill="#ffffff" stroke="#1e293b" stroke-width="1.5" />
+  
+    <circle cx="95" cy="124" r="4" fill="#ffffff" stroke="#1e293b" stroke-width="1.5" />
+  
+    <circle cx="46" cy="75" r="4" fill="#ffffff" stroke="#1e293b" stroke-width="1.5" />
+  
+    <circle cx="46" cy="85" r="4" fill="#ffffff" stroke="#1e293b" stroke-width="1.5" />
+  
+    <circle cx="134" cy="75" r="4" fill="#ffffff" stroke="#1e293b" stroke-width="1.5" />
+  
+    <circle cx="134" cy="85" r="4" fill="#ffffff" stroke="#1e293b" stroke-width="1.5" />
+  
+  <!-- Lớp 3: 1e (dưới) -->
+  <circle cx="90" cy="144" r="4" fill="#ffffff" stroke="#1e293b" stroke-width="1.5" />
+  <!-- Chú giải -->
+  <circle cx="192" cy="64" r="4.5" fill="#ffffff" stroke="#1e293b" stroke-width="1.5" />
+  <text x="206" y="69" class="lg">Electron</text>
+  <circle cx="192" cy="96" r="8" fill="#ffffff" stroke="#1e293b" stroke-width="1.5" />
+  <text x="192" y="100" font-family="system-ui, sans-serif" font-size="12" font-weight="800" fill="#0f172a" text-anchor="middle">+</text>
+  <text x="206" y="100" class="lg">Hạt nhân nguyên tử</text>
+</svg>

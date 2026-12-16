@@ -1,0 +1,1312 @@
+{
+  "schemaVersion": "1.0.0",
+  "exam": {
+    "id": "chem10-gio-linh-2025-ck1",
+    "subjectId": "chemistry",
+    "title": "Kiểm tra Cuối học kỳ I",
+    "duration": 45,
+    "kind": "final",
+    "focus": "mixed",
+    "semester": 1,
+    "province": "Quảng Trị",
+    "sourceOrganization": "Trường THPT Gio Linh",
+    "academicYear": "2024–2025",
+    "examOrigin": "official_reference",
+    "seriesOrder": 8,
+    "scopeTopicIds": [
+      "chem10-t1",
+      "chem10-t2",
+      "chem10-t3"
+    ],
+    "totalPoints": 10,
+    "formCode": "001",
+    "blueprintId": "chem10-blueprint-gio-linh-2025-ck1",
+    "assessmentVersion": "1.0.0",
+    "resultReleasePolicy": "after_submit",
+    "sourceDocuments": [
+      {
+        "id": "page-1",
+        "label": "Trang 1",
+        "path": "exams/grade10/chemistry/chem10-gio-linh-2025-ck1/page-1.webp",
+        "kind": "exam_page",
+        "pageNumber": 1
+      },
+      {
+        "id": "page-2",
+        "label": "Trang 2",
+        "path": "exams/grade10/chemistry/chem10-gio-linh-2025-ck1/page-2.webp",
+        "kind": "exam_page",
+        "pageNumber": 2
+      }
+    ],
+    "instructions": [
+      "Thời gian làm bài: 45 phút (Khóa ngày 23/12/2024 — Mã đề 001; Cho H=1, C=12, N=14, O=16, Na=23, Mg=24, Al=27, S=32, Cl=35,5, K=39, Ca=40...).",
+      "Phần I (5,0 điểm): 20 câu trắc nghiệm nhiều phương án lựa chọn (0,25 điểm/câu).",
+      "Phần II (2,0 điểm): 2 câu Đúng/Sai (1,0 điểm/câu).",
+      "Phần III (3,0 điểm): 2 câu Tự luận (Câu 1: 1,5 điểm; Câu 2: 1,5 điểm)."
+    ],
+    "questionIds": [
+      "chem10-gl-2025-q01",
+      "chem10-gl-2025-q02",
+      "chem10-gl-2025-q03",
+      "chem10-gl-2025-q04",
+      "chem10-gl-2025-q05",
+      "chem10-gl-2025-q06",
+      "chem10-gl-2025-q07",
+      "chem10-gl-2025-q08",
+      "chem10-gl-2025-q09",
+      "chem10-gl-2025-q10",
+      "chem10-gl-2025-q11",
+      "chem10-gl-2025-q12",
+      "chem10-gl-2025-q13",
+      "chem10-gl-2025-q14",
+      "chem10-gl-2025-q15",
+      "chem10-gl-2025-q16",
+      "chem10-gl-2025-q17",
+      "chem10-gl-2025-q18",
+      "chem10-gl-2025-q19",
+      "chem10-gl-2025-q20",
+      "chem10-gl-2025-q21",
+      "chem10-gl-2025-q22",
+      "chem10-gl-2025-q23",
+      "chem10-gl-2025-q24"
+    ],
+    "createdAt": "2026-12-16T00:00:00.000Z",
+    "dataSource": "r2",
+    "externalDataPath": "exams/grade10/chemistry/chem10-gio-linh-2025-ck1/exam.json"
+  },
+  "blueprint": {
+    "id": "chem10-blueprint-gio-linh-2025-ck1",
+    "subjectId": "chemistry",
+    "title": "Kiểm tra Cuối học kỳ I – Trường THPT Gio Linh, Quảng Trị (2024–2025)",
+    "kind": "final",
+    "focus": "mixed",
+    "semester": 1,
+    "duration": 45,
+    "totalPoints": 10,
+    "scopeTopicIds": [
+      "chem10-t1",
+      "chem10-t2",
+      "chem10-t3"
+    ],
+    "topicWeights": {
+      "chem10-t1": 0.1,
+      "chem10-t2": 0.65,
+      "chem10-t3": 0.25
+    },
+    "outcomeIds": [
+      "chem10-atom-isotope",
+      "chem10-periodic-structure",
+      "chem10-atom-configuration",
+      "chem10-periodic-character",
+      "chem10-atom-particles",
+      "chem10-atom-property",
+      "chem10-bond-ionic",
+      "chem10-periodic-compounds",
+      "chem10-bond-octet-ion",
+      "chem10-periodic-position"
+    ],
+    "competencyWeights": {
+      "chemical_application": 0.5,
+      "chemical_cognition": 0.5
+    },
+    "difficultyWeights": {
+      "easy": 0.625,
+      "hard": 0.15,
+      "medium": 0.225
+    },
+    "sections": [
+      {
+        "id": "mcq",
+        "title": "Phần I. Trắc nghiệm nhiều phương án lựa chọn",
+        "itemCount": 20,
+        "points": 5,
+        "responseType": "multiple_choice"
+      },
+      {
+        "id": "tf",
+        "title": "Phần II. Trắc nghiệm Đúng/Sai",
+        "itemCount": 2,
+        "points": 2,
+        "responseType": "true_false_cluster"
+      },
+      {
+        "id": "essay",
+        "title": "Phần III. Tự luận",
+        "itemCount": 2,
+        "points": 3,
+        "responseType": "constructed_response"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "chem10-gl-2025-q01",
+      "subjectId": "chemistry",
+      "topicId": "chem10-t1",
+      "questionTypeId": "chem10-qt3",
+      "content": "Dãy nào sau đây gồm các đồng vị của cùng một nguyên tố hóa học?",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Quảng Trị",
+      "year": 2024,
+      "responseType": "single_choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "chem10-atom-isotope"
+      ],
+      "competency": "chemical_cognition",
+      "cognitiveLevel": "recognition",
+      "options": [
+        "A. ${}^{14}_{6}X, {}^{14}_{7}Y, {}^{14}_{8}Z$.",
+        "B. ${}^{19}_{9}X, {}^{19}_{10}Y, {}^{20}_{10}Z$.",
+        "C. ${}^{28}_{14}X, {}^{29}_{14}Y, {}^{30}_{14}Z$.",
+        "D. ${}^{40}_{18}X, {}^{40}_{19}Y, {}^{40}_{20}Z$."
+      ],
+      "correctAnswer": "C",
+      "acceptedAnswers": [
+        "C",
+        "c"
+      ]
+    },
+    {
+      "id": "chem10-gl-2025-q02",
+      "subjectId": "chemistry",
+      "topicId": "chem10-t2",
+      "questionTypeId": "chem10-qt8",
+      "content": "Số thứ tự của chu kì được xác định bằng",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Quảng Trị",
+      "year": 2024,
+      "responseType": "single_choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "chem10-periodic-structure"
+      ],
+      "competency": "chemical_cognition",
+      "cognitiveLevel": "recognition",
+      "options": [
+        "A. số electron.",
+        "B. số lớp electron.",
+        "C. số electron hóa trị.",
+        "D. số electron lớp ngoài cùng."
+      ],
+      "correctAnswer": "B",
+      "acceptedAnswers": [
+        "B",
+        "b"
+      ]
+    },
+    {
+      "id": "chem10-gl-2025-q03",
+      "subjectId": "chemistry",
+      "topicId": "chem10-t1",
+      "questionTypeId": "chem10-qt6",
+      "content": "Nguyên tố có $Z = 11$ thuộc loại nguyên tố",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Quảng Trị",
+      "year": 2024,
+      "responseType": "single_choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "chem10-atom-configuration"
+      ],
+      "competency": "chemical_cognition",
+      "cognitiveLevel": "understanding",
+      "options": [
+        "A. $s$.",
+        "B. $p$.",
+        "C. $d$.",
+        "D. $f$."
+      ],
+      "correctAnswer": "A",
+      "acceptedAnswers": [
+        "A",
+        "a"
+      ]
+    },
+    {
+      "id": "chem10-gl-2025-q04",
+      "subjectId": "chemistry",
+      "topicId": "chem10-t2",
+      "questionTypeId": "chem10-qt11",
+      "content": "Cho các nguyên tố cùng chu kì: ${}_{11}\\text{Na}, {}_{12}\\text{Mg}, {}_{13}\\text{Al}$ và ${}_{14}\\text{Si}$. Dãy các nguyên tố được sắp xếp theo chiều **giảm dần tính kim loại** từ trái sang phải là",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Quảng Trị",
+      "year": 2024,
+      "responseType": "single_choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "chem10-periodic-character"
+      ],
+      "competency": "chemical_cognition",
+      "cognitiveLevel": "understanding",
+      "options": [
+        "A. $\\text{Na}, \\text{Si}, \\text{Mg}, \\text{Al}$.",
+        "B. $\\text{Na}, \\text{Mg}, \\text{Al}, \\text{Si}$.",
+        "C. $\\text{Si}, \\text{Al}, \\text{Mg}, \\text{Na}$.",
+        "D. $\\text{Si}, \\text{Na}, \\text{Al}, \\text{Mg}$."
+      ],
+      "correctAnswer": "B",
+      "acceptedAnswers": [
+        "B",
+        "b"
+      ]
+    },
+    {
+      "id": "chem10-gl-2025-q05",
+      "subjectId": "chemistry",
+      "topicId": "chem10-t1",
+      "questionTypeId": "chem10-qt1",
+      "content": "Biết potassium có $Z = 19$, trong phân tử $\\text{K}_2\\text{O}$, mỗi ion $\\text{K}^+$ có số electron là",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Quảng Trị",
+      "year": 2024,
+      "responseType": "single_choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "chem10-atom-particles"
+      ],
+      "competency": "chemical_cognition",
+      "cognitiveLevel": "understanding",
+      "options": [
+        "A. $18$.",
+        "B. $19$.",
+        "C. $20$.",
+        "D. $10$."
+      ],
+      "correctAnswer": "A",
+      "acceptedAnswers": [
+        "A",
+        "a"
+      ]
+    },
+    {
+      "id": "chem10-gl-2025-q06",
+      "subjectId": "chemistry",
+      "topicId": "chem10-t1",
+      "questionTypeId": "chem10-qt7",
+      "content": "Cấu hình electron nào sau đây là của phi kim?",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Quảng Trị",
+      "year": 2024,
+      "responseType": "single_choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "chem10-atom-property"
+      ],
+      "competency": "chemical_cognition",
+      "cognitiveLevel": "understanding",
+      "options": [
+        "A. $1s^2 2s^2 2p^6 3s^2 3p^6$.",
+        "B. $1s^2 2s^2 2p^6 3s^2 3p^5$.",
+        "C. $1s^2 2s^2 2p^6 3s^2$.",
+        "D. $1s^2 2s^2 2p^6 3s^2 3p^1$."
+      ],
+      "correctAnswer": "B",
+      "acceptedAnswers": [
+        "B",
+        "b"
+      ]
+    },
+    {
+      "id": "chem10-gl-2025-q07",
+      "subjectId": "chemistry",
+      "topicId": "chem10-t2",
+      "questionTypeId": "chem10-qt11",
+      "content": "Cho các nguyên tố: ${}_6\\text{C}, {}_9\\text{F}, {}_8\\text{O}$. Thứ tự tính phi kim **tăng dần** từ trái sang phải của các nguyên tố là",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Quảng Trị",
+      "year": 2024,
+      "responseType": "single_choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "chem10-periodic-character"
+      ],
+      "competency": "chemical_cognition",
+      "cognitiveLevel": "understanding",
+      "options": [
+        "A. $\\text{C}, \\text{O}, \\text{F}$.",
+        "B. $\\text{C}, \\text{F}, \\text{O}$.",
+        "C. $\\text{O}, \\text{C}, \\text{F}$.",
+        "D. $\\text{F}, \\text{C}, \\text{O}$."
+      ],
+      "correctAnswer": "A",
+      "acceptedAnswers": [
+        "A",
+        "a"
+      ]
+    },
+    {
+      "id": "chem10-gl-2025-q08",
+      "subjectId": "chemistry",
+      "topicId": "chem10-t3",
+      "questionTypeId": "chem10-qt14",
+      "content": "Cặp nguyên tử có cấu hình electron nào sau đây có thể tạo liên kết ion?",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Quảng Trị",
+      "year": 2024,
+      "responseType": "single_choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "chem10-bond-ionic"
+      ],
+      "competency": "chemical_cognition",
+      "cognitiveLevel": "understanding",
+      "options": [
+        "A. $1s^2 2s^2 2p^3$ và $1s^2 2s^2 2p^5$.",
+        "B. $1s^2 2s^2 2p^6 3s^1$ và $1s^2 2s^2 2p^5$.",
+        "C. $1s^2 2s^2 2p^3$ và $1s^2 2s^2 2p^4$.",
+        "D. $1s^2$ và $1s^2 2s^2 2p^4$."
+      ],
+      "correctAnswer": "B",
+      "acceptedAnswers": [
+        "B",
+        "b"
+      ]
+    },
+    {
+      "id": "chem10-gl-2025-q09",
+      "subjectId": "chemistry",
+      "topicId": "chem10-t2",
+      "questionTypeId": "chem10-qt8",
+      "content": "Nhóm B của bảng tuần hoàn gồm các nguyên tố",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Quảng Trị",
+      "year": 2024,
+      "responseType": "single_choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "chem10-periodic-structure"
+      ],
+      "competency": "chemical_cognition",
+      "cognitiveLevel": "recognition",
+      "options": [
+        "A. $s$.",
+        "B. $s$ và $p$.",
+        "C. $d$.",
+        "D. $d$ và $f$."
+      ],
+      "correctAnswer": "D",
+      "acceptedAnswers": [
+        "D",
+        "d"
+      ]
+    },
+    {
+      "id": "chem10-gl-2025-q10",
+      "subjectId": "chemistry",
+      "topicId": "chem10-t2",
+      "questionTypeId": "chem10-qt12",
+      "content": "Ba nguyên tố với số hiệu nguyên tử lần lượt là $11, 12, 13$ có hydroxide tương ứng là $X, Y, T$. Chiều **tăng dần** tính base của các hydroxide này là",
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "Quảng Trị",
+      "year": 2024,
+      "responseType": "single_choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "chem10-periodic-compounds"
+      ],
+      "competency": "chemical_cognition",
+      "cognitiveLevel": "understanding",
+      "options": [
+        "A. $X, Y, T$.",
+        "B. $X, T, Y$.",
+        "C. $T, X, Y$.",
+        "D. $T, Y, X$."
+      ],
+      "correctAnswer": "D",
+      "acceptedAnswers": [
+        "D",
+        "d"
+      ]
+    },
+    {
+      "id": "chem10-gl-2025-q11",
+      "subjectId": "chemistry",
+      "topicId": "chem10-t2",
+      "questionTypeId": "chem10-qt12",
+      "content": "Phosphorus ở nhóm $\\text{VA}$ trong bảng tuần hoàn. Phát biểu nào sau đây về phosphorus **không** đúng?",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Quảng Trị",
+      "year": 2024,
+      "responseType": "single_choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "chem10-periodic-compounds"
+      ],
+      "competency": "chemical_cognition",
+      "cognitiveLevel": "understanding",
+      "options": [
+        "A. Có $5$ electron hóa trị.",
+        "B. Là nguyên tố phi kim.",
+        "C. Hóa trị cao nhất với oxygen là $\\text{V}$.",
+        "D. Oxide cao nhất có tính base."
+      ],
+      "correctAnswer": "D",
+      "acceptedAnswers": [
+        "D",
+        "d"
+      ]
+    },
+    {
+      "id": "chem10-gl-2025-q12",
+      "subjectId": "chemistry",
+      "topicId": "chem10-t2",
+      "questionTypeId": "chem10-qt11",
+      "content": "Cho các nguyên tố sau: ${}_3\\text{Li}, {}_{37}\\text{Cs}, {}_{19}\\text{K}, {}_{11}\\text{Na}$. Nguyên tố có độ âm điện bé nhất là",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Quảng Trị",
+      "year": 2024,
+      "responseType": "single_choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "chem10-periodic-character"
+      ],
+      "competency": "chemical_cognition",
+      "cognitiveLevel": "understanding",
+      "options": [
+        "A. $\\text{Li}$.",
+        "B. $\\text{Cs}$.",
+        "C. $\\text{K}$.",
+        "D. $\\text{Na}$."
+      ],
+      "correctAnswer": "B",
+      "acceptedAnswers": [
+        "B",
+        "b"
+      ]
+    },
+    {
+      "id": "chem10-gl-2025-q13",
+      "subjectId": "chemistry",
+      "topicId": "chem10-t3",
+      "questionTypeId": "chem10-qt13",
+      "content": "Khi hình thành liên kết hóa học, nguyên tử $\\text{Na}$ ($Z = 11$) có xu hướng nhường electron tạo thành ion",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Quảng Trị",
+      "year": 2024,
+      "responseType": "single_choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "chem10-bond-octet-ion"
+      ],
+      "competency": "chemical_cognition",
+      "cognitiveLevel": "understanding",
+      "options": [
+        "A. $\\text{Na}^+$.",
+        "B. $\\text{Na}^{2+}$.",
+        "C. $\\text{Na}^-$.",
+        "D. $\\text{Na}^{2-}$."
+      ],
+      "correctAnswer": "A",
+      "acceptedAnswers": [
+        "A",
+        "a"
+      ]
+    },
+    {
+      "id": "chem10-gl-2025-q14",
+      "subjectId": "chemistry",
+      "topicId": "chem10-t3",
+      "questionTypeId": "chem10-qt14",
+      "content": "Các ion trong tinh thể được sắp xếp như thế nào?",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Quảng Trị",
+      "year": 2024,
+      "responseType": "single_choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "chem10-bond-ionic"
+      ],
+      "competency": "chemical_cognition",
+      "cognitiveLevel": "recognition",
+      "options": [
+        "A. Sắp xếp theo hình vuông.",
+        "B. Sắp xếp hỗn độn không có trật tự nhất định.",
+        "C. Sắp xếp theo hình cầu.",
+        "D. Theo một trật tự nhất định trong không gian theo kiểu mạng lưới."
+      ],
+      "correctAnswer": "D",
+      "acceptedAnswers": [
+        "D",
+        "d"
+      ]
+    },
+    {
+      "id": "chem10-gl-2025-q15",
+      "subjectId": "chemistry",
+      "topicId": "chem10-t3",
+      "questionTypeId": "chem10-qt13",
+      "content": "Ion nào sau đây thuộc loại ion đa nguyên tử?",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Quảng Trị",
+      "year": 2024,
+      "responseType": "single_choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "chem10-bond-octet-ion"
+      ],
+      "competency": "chemical_cognition",
+      "cognitiveLevel": "recognition",
+      "options": [
+        "A. $\\text{NH}_4^+$.",
+        "B. $\\text{Na}^+$.",
+        "C. $\\text{Ca}^{2+}$.",
+        "D. $\\text{Cl}^-$."
+      ],
+      "correctAnswer": "A",
+      "acceptedAnswers": [
+        "A",
+        "a"
+      ]
+    },
+    {
+      "id": "chem10-gl-2025-q16",
+      "subjectId": "chemistry",
+      "topicId": "chem10-t2",
+      "questionTypeId": "chem10-qt9",
+      "content": "Vị trí của nguyên tố có $Z = 14$ trong bảng tuần hoàn là",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Quảng Trị",
+      "year": 2024,
+      "responseType": "single_choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "chem10-periodic-position"
+      ],
+      "competency": "chemical_cognition",
+      "cognitiveLevel": "understanding",
+      "options": [
+        "A. chu kì $2$, nhóm $\\text{IIA}$.",
+        "B. chu kì $2$, nhóm $\\text{IVA}$.",
+        "C. chu kì $3$, nhóm $\\text{IVA}$.",
+        "D. chu kì $2$, nhóm $\\text{VIIA}$."
+      ],
+      "correctAnswer": "C",
+      "acceptedAnswers": [
+        "C",
+        "c"
+      ]
+    },
+    {
+      "id": "chem10-gl-2025-q17",
+      "subjectId": "chemistry",
+      "topicId": "chem10-t3",
+      "questionTypeId": "chem10-qt13",
+      "content": "Để thỏa mãn quy tắc octet, nguyên tử chlorine ($Z = 17$) có xu hướng",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Quảng Trị",
+      "year": 2024,
+      "responseType": "single_choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "chem10-bond-octet-ion"
+      ],
+      "competency": "chemical_cognition",
+      "cognitiveLevel": "understanding",
+      "options": [
+        "A. nhường $1$ electron.",
+        "B. nhận $1$ electron.",
+        "C. nhường $3$ electron.",
+        "D. nhận $3$ electron."
+      ],
+      "correctAnswer": "B",
+      "acceptedAnswers": [
+        "B",
+        "b"
+      ]
+    },
+    {
+      "id": "chem10-gl-2025-q18",
+      "subjectId": "chemistry",
+      "topicId": "chem10-t2",
+      "questionTypeId": "chem10-qt12",
+      "content": "$X$ thuộc nhóm $\\text{IVA}$. Công thức oxide cao nhất của $X$ là",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Quảng Trị",
+      "year": 2024,
+      "responseType": "single_choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "chem10-periodic-compounds"
+      ],
+      "competency": "chemical_cognition",
+      "cognitiveLevel": "understanding",
+      "options": [
+        "A. $X\\text{O}_2$.",
+        "B. $X\\text{O}$.",
+        "C. $X\\text{O}_3$.",
+        "D. $X_2\\text{O}_5$."
+      ],
+      "correctAnswer": "A",
+      "acceptedAnswers": [
+        "A",
+        "a"
+      ]
+    },
+    {
+      "id": "chem10-gl-2025-q19",
+      "subjectId": "chemistry",
+      "topicId": "chem10-t3",
+      "questionTypeId": "chem10-qt14",
+      "content": "Tính chất nào sau đây là tính chất của hợp chất ion?",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Quảng Trị",
+      "year": 2024,
+      "responseType": "single_choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "chem10-bond-ionic"
+      ],
+      "competency": "chemical_cognition",
+      "cognitiveLevel": "recognition",
+      "options": [
+        "A. Nhiệt độ nóng chảy thấp.",
+        "B. Tan nhiều trong nước.",
+        "C. Dễ bay hơi.",
+        "D. Nhiệt độ sôi thấp."
+      ],
+      "correctAnswer": "B",
+      "acceptedAnswers": [
+        "B",
+        "b"
+      ]
+    },
+    {
+      "id": "chem10-gl-2025-q20",
+      "subjectId": "chemistry",
+      "topicId": "chem10-t2",
+      "questionTypeId": "chem10-qt12",
+      "content": "Cho $\\text{Si}$ ($Z=14$), $\\text{P}$ ($Z=15$), $\\text{S}$ ($Z=16$), $\\text{Cl}$ ($Z=17$). Dãy sắp xếp các hydroxide theo chiều **tính acid tăng dần** từ trái sang phải là",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Quảng Trị",
+      "year": 2024,
+      "responseType": "single_choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "chem10-periodic-compounds"
+      ],
+      "competency": "chemical_cognition",
+      "cognitiveLevel": "understanding",
+      "options": [
+        "A. $\\text{H}_2\\text{SiO}_3, \\text{H}_3\\text{PO}_4, \\text{H}_2\\text{SO}_4, \\text{HClO}_4$.",
+        "B. $\\text{H}_2\\text{SO}_4, \\text{H}_3\\text{PO}_4, \\text{HClO}_4, \\text{H}_2\\text{SiO}_3$.",
+        "C. $\\text{HClO}_4, \\text{H}_2\\text{SO}_4, \\text{H}_3\\text{PO}_4, \\text{H}_2\\text{SiO}_3$.",
+        "D. $\\text{H}_3\\text{PO}_4, \\text{HClO}_4, \\text{H}_2\\text{SiO}_3, \\text{H}_2\\text{SO}_4$."
+      ],
+      "correctAnswer": "A",
+      "acceptedAnswers": [
+        "A",
+        "a"
+      ]
+    },
+    {
+      "id": "chem10-gl-2025-q21",
+      "subjectId": "chemistry",
+      "topicId": "chem10-t2",
+      "questionTypeId": "chem10-qt12",
+      "content": "Nguyên tử nguyên tố $R$ có cấu hình electron phân lớp cuối cùng là $3p^4$. Cho nguyên tử khối của $R$ là $32$. Xét tính Đúng/Sai:",
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "Quảng Trị",
+      "year": 2024,
+      "responseType": "true_false_cluster",
+      "points": 1,
+      "outcomeIds": [
+        "chem10-periodic-compounds"
+      ],
+      "competency": "chemical_application",
+      "cognitiveLevel": "understanding",
+      "correctAnswer": "SĐĐS",
+      "acceptedAnswers": [
+        "SĐĐS",
+        "SDDS"
+      ],
+      "validatorType": "exact",
+      "answerSchema": {
+        "type": "true-false-cluster",
+        "proofImageRequired": false,
+        "autoCheckMode": "exact",
+        "fields": [
+          {
+            "key": "a",
+            "label": "a) Công thức hydroxide cao nhất của $R$ là $\\text{HRO}_4$.",
+            "valueType": "choice",
+            "placeholder": "Đ hoặc S",
+            "hint": "Chọn Đúng hoặc Sai"
+          },
+          {
+            "key": "b",
+            "label": "b) $R$ có tính phi kim mạnh hơn $\\text{P}$ ($Z = 15$).",
+            "valueType": "choice",
+            "placeholder": "Đ hoặc S",
+            "hint": "Chọn Đúng hoặc Sai"
+          },
+          {
+            "key": "c",
+            "label": "c) Nguyên tử $R$ có $6$ electron ở lớp ngoài cùng.",
+            "valueType": "choice",
+            "placeholder": "Đ hoặc S",
+            "hint": "Chọn Đúng hoặc Sai"
+          },
+          {
+            "key": "d",
+            "label": "d) Công thức oxide cao nhất là $\\text{RO}_2$.",
+            "valueType": "choice",
+            "placeholder": "Đ hoặc S",
+            "hint": "Chọn Đúng hoặc Sai"
+          }
+        ]
+      },
+      "correctFinalAnswer": {
+        "a": "S",
+        "b": "Đ",
+        "c": "Đ",
+        "d": "S"
+      },
+      "acceptedFinalAnswers": [
+        {
+          "a": "S",
+          "b": "Đ",
+          "c": "Đ",
+          "d": "S"
+        },
+        {
+          "a": "S",
+          "b": "D",
+          "c": "D",
+          "d": "S"
+        }
+      ]
+    },
+    {
+      "id": "chem10-gl-2025-q22",
+      "subjectId": "chemistry",
+      "topicId": "chem10-t3",
+      "questionTypeId": "chem10-qt14",
+      "content": "Hợp chất ion potassium sulfide có công thức hóa học $\\text{K}_2\\text{S}$. Cho số hiệu nguyên tử của $\\text{K}, \\text{S}$ lần lượt là $19$ và $16$. Xét tính Đúng/Sai:",
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "Quảng Trị",
+      "year": 2024,
+      "responseType": "true_false_cluster",
+      "points": 1,
+      "outcomeIds": [
+        "chem10-bond-ionic"
+      ],
+      "competency": "chemical_application",
+      "cognitiveLevel": "understanding",
+      "correctAnswer": "ĐSSĐ",
+      "acceptedAnswers": [
+        "ĐSSĐ",
+        "DSSD"
+      ],
+      "validatorType": "exact",
+      "answerSchema": {
+        "type": "true-false-cluster",
+        "proofImageRequired": false,
+        "autoCheckMode": "exact",
+        "fields": [
+          {
+            "key": "a",
+            "label": "a) Trong phân tử $\\text{K}_2\\text{S}$, các ion potassium $\\text{K}^+$ và ion sulfide $\\text{S}^{2-}$ đều đạt cấu hình electron bền vững của khí hiếm $\\text{Ar}$ ($Z = 18$).",
+            "valueType": "choice",
+            "placeholder": "Đ hoặc S",
+            "hint": "Chọn Đúng hoặc Sai"
+          },
+          {
+            "key": "b",
+            "label": "b) Phân tử $\\text{K}_2\\text{S}$ tạo bởi lực hút tĩnh điện giữa $1$ ion $\\text{K}^+$ và $2$ ion $\\text{S}^{2-}$.",
+            "valueType": "choice",
+            "placeholder": "Đ hoặc S",
+            "hint": "Chọn Đúng hoặc Sai"
+          },
+          {
+            "key": "c",
+            "label": "c) Phân tử $\\text{K}_2\\text{S}$ tan tốt trong nước và dung môi không phân cực như hexane, benzene...",
+            "valueType": "choice",
+            "placeholder": "Đ hoặc S",
+            "hint": "Chọn Đúng hoặc Sai"
+          },
+          {
+            "key": "d",
+            "label": "d) Khi hòa tan $\\text{K}_2\\text{S}$ vào nước thu được dung dịch có khả năng dẫn điện.",
+            "valueType": "choice",
+            "placeholder": "Đ hoặc S",
+            "hint": "Chọn Đúng hoặc Sai"
+          }
+        ]
+      },
+      "correctFinalAnswer": {
+        "a": "Đ",
+        "b": "S",
+        "c": "S",
+        "d": "Đ"
+      },
+      "acceptedFinalAnswers": [
+        {
+          "a": "Đ",
+          "b": "S",
+          "c": "S",
+          "d": "Đ"
+        },
+        {
+          "a": "D",
+          "b": "S",
+          "c": "S",
+          "d": "D"
+        }
+      ]
+    },
+    {
+      "id": "chem10-gl-2025-q23",
+      "subjectId": "chemistry",
+      "topicId": "chem10-t2",
+      "questionTypeId": "chem10-qt9",
+      "content": "**Câu 1 (1,5 điểm):** Hợp kim chứa nguyên tố $X$ nhẹ và bền, dùng chế tạo vỏ máy bay, tên lửa. Nguyên tố $X$ còn được sử dụng trong xây dựng, ngành điện và đồ gia dụng. Nguyên tử của nguyên tố $X$ có tổng số hạt là $40$, trong đó tổng số hạt mang điện nhiều hơn tổng số hạt không mang điện là $12$.\na) Tìm số proton, neutron, electron và số khối của $X$.\nb) Viết cấu hình electron nguyên tử của nguyên tố $X$ và xác định vị trí của nó trong bảng tuần hoàn.",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Quảng Trị",
+      "year": 2024,
+      "responseType": "constructed_response",
+      "points": 1.5,
+      "outcomeIds": [
+        "chem10-periodic-position"
+      ],
+      "competency": "chemical_application",
+      "cognitiveLevel": "application",
+      "correctAnswer": "a) P=E=13, N=14, A=27; b) 1s2 2s2 2p6 3s2 3p1 (ô 13, chu kì 3, nhóm IIIA)",
+      "acceptedAnswers": [
+        "a) P=E=13, N=14, A=27; b) 1s2 2s2 2p6 3s2 3p1 (ô 13, chu kì 3, nhóm IIIA)"
+      ],
+      "validatorType": "manual"
+    },
+    {
+      "id": "chem10-gl-2025-q24",
+      "subjectId": "chemistry",
+      "topicId": "chem10-t2",
+      "questionTypeId": "chem10-qt12",
+      "content": "**Câu 2 (1,5 điểm):**\na) $X, Y$ là hai nguyên tố thuộc cùng một nhóm A ở hai chu kì liên tiếp trong bảng tuần hoàn và tổng số proton của hai nguyên tử thuộc hai nguyên tố là $32$.\n- Hãy xác định vị trí của $X, Y$ trong bảng tuần hoàn.\n- Viết công thức của oxide, hydroxide ứng với hóa trị cao nhất của các nguyên tố $X, Y$.\nb) Trong đời sống, muối ăn ($\\text{NaCl}$) và các gia vị, phụ gia ($\\text{C}_5\\text{H}_8\\text{NO}_4\\text{Na}$: bột ngọt; $\\text{C}_7\\text{H}_5\\text{O}_2\\text{Na}$: chất bảo quản thực phẩm) đều có chứa ion sodium. Hiệp hội Tim mạch Hoa Kỳ khuyến cáo các cá nhân nên hạn chế lượng sodium xuống dưới $2\\,300\\text{ mg}$ mỗi ngày vì nếu tiêu thụ nhiều hơn sẽ ảnh hưởng đến tim mạch và thận. Nếu trung bình mỗi ngày, một người dùng tổng cộng $5{,}0\\text{ g}$ muối ăn; $0{,}5\\text{ g}$ bột ngọt và $0{,}05\\text{ g}$ chất bảo quản thì lượng sodium tiêu thụ có vượt mức giới hạn cho phép nói trên không?",
+      "difficulty": "hard",
+      "sourceType": "official_exam",
+      "province": "Quảng Trị",
+      "year": 2024,
+      "responseType": "constructed_response",
+      "points": 1.5,
+      "outcomeIds": [
+        "chem10-periodic-compounds"
+      ],
+      "competency": "chemical_application",
+      "cognitiveLevel": "application",
+      "correctAnswer": "a) X: Mg (ô 12, ck 3, IIA), Y: Ca (ô 20, ck 4, IIA); MgO, CaO, Mg(OH)2, Ca(OH)2; b) m_Na = 2,042 g = 2042 mg < 2300 mg (không vượt)",
+      "acceptedAnswers": [
+        "a) X: Mg (ô 12, ck 3, IIA), Y: Ca (ô 20, ck 4, IIA); MgO, CaO, Mg(OH)2, Ca(OH)2; b) m_Na = 2,042 g = 2042 mg < 2300 mg (không vượt)"
+      ],
+      "validatorType": "manual"
+    }
+  ],
+  "solutions": [
+    {
+      "id": "sol-chem10-gl-2025-q01",
+      "questionId": "chem10-gl-2025-q01",
+      "recognition": "Các đồng vị của cùng một nguyên tố phải có cùng chỉ số dưới $Z$.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Kiểm tra chỉ số $Z$",
+          "explanation": "Cả ba nguyên tử ở dãy C đều có $Z = 14$ nên cùng là đồng vị của nguyên tố $\\text{Si}$. Chọn C."
+        }
+      ],
+      "finalAnswer": "C"
+    },
+    {
+      "id": "sol-chem10-gl-2025-q02",
+      "questionId": "chem10-gl-2025-q02",
+      "recognition": "Quy tắc xác định vị trí nguyên tố.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Kết luận",
+          "explanation": "Số thứ tự chu kì luôn bằng số lớp electron trong nguyên tử. Chọn B."
+        }
+      ],
+      "finalAnswer": "B"
+    },
+    {
+      "id": "sol-chem10-gl-2025-q03",
+      "questionId": "chem10-gl-2025-q03",
+      "recognition": "Viết cấu hình electron của $Z = 11$ để xem phân lớp cuối cùng.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Xác định khối nguyên tố",
+          "explanation": "$1s^2 2s^2 2p^6 3s^1$: electron cuối cùng điền vào phân lớp $3s$ nên là nguyên tố $s$. Chọn A."
+        }
+      ],
+      "finalAnswer": "A"
+    },
+    {
+      "id": "sol-chem10-gl-2025-q04",
+      "questionId": "chem10-gl-2025-q04",
+      "recognition": "Trong một chu kì, từ trái sang phải tính kim loại giảm dần.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Sắp xếp",
+          "explanation": "Theo chiều tăng $Z$ trong chu kì $3$, tính kim loại giảm dần: $\\text{Na} > \\text{Mg} > \\text{Al} > \\text{Si}$. Chọn B."
+        }
+      ],
+      "finalAnswer": "B"
+    },
+    {
+      "id": "sol-chem10-gl-2025-q05",
+      "questionId": "chem10-gl-2025-q05",
+      "recognition": "Ion $\\text{K}^+$ mất $1$ electron so với nguyên tử $\\text{K}$ ($19$ e).",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Tính số electron",
+          "explanation": "$e(\\text{K}^+) = 19 - 1 = 18$. Chọn A."
+        }
+      ],
+      "finalAnswer": "A"
+    },
+    {
+      "id": "sol-chem10-gl-2025-q06",
+      "questionId": "chem10-gl-2025-q06",
+      "recognition": "Phi kim thường có $5, 6, 7$ electron lớp ngoài cùng.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Đếm e lớp ngoài cùng",
+          "explanation": "Phương án B ($3s^2 3p^5$) có $7$ e lớp ngoài cùng $\\Rightarrow$ phi kim ($\\text{Cl}$). Chọn B."
+        }
+      ],
+      "finalAnswer": "B"
+    },
+    {
+      "id": "sol-chem10-gl-2025-q07",
+      "questionId": "chem10-gl-2025-q07",
+      "recognition": "C, O, F cùng ở chu kì 2 ($Z$: $6, 8, 9$).",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Xét chu kì 2",
+          "explanation": "Theo chiều tăng điện tích hạt nhân trong chu kì 2, tính phi kim tăng dần: $\\text{C} < \\text{O} < \\text{F}$. Chọn A."
+        }
+      ],
+      "finalAnswer": "A"
+    },
+    {
+      "id": "sol-chem10-gl-2025-q08",
+      "questionId": "chem10-gl-2025-q08",
+      "recognition": "Kim loại mạnh ($\\text{Na}$: $3s^1$) + phi kim mạnh ($\\text{F}$: $2p^5$).",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Nhận diện cặp nguyên tố",
+          "explanation": "Cặp B gồm $\\text{Na}$ (kim loại kiềm) và $\\text{F}$ (halogen) dễ nhường – nhận electron tạo $\\text{NaF}$ có liên kết ion. Các cặp còn lại là hai phi kim hoặc khí hiếm He. Chọn B."
+        }
+      ],
+      "finalAnswer": "B"
+    },
+    {
+      "id": "sol-chem10-gl-2025-q09",
+      "questionId": "chem10-gl-2025-q09",
+      "recognition": "Nhóm A gồm khối $s, p$; nhóm B gồm khối $d, f$.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Kết luận",
+          "explanation": "Các nguyên tố nhóm B thuộc khối $d$ (các nguyên tố chuyển tiếp) và khối $f$ (lantan, actini). Chọn D."
+        }
+      ],
+      "finalAnswer": "D"
+    },
+    {
+      "id": "sol-chem10-gl-2025-q10",
+      "questionId": "chem10-gl-2025-q10",
+      "recognition": "$11(\\text{Na}), 12(\\text{Mg}), 13(\\text{Al})$ cùng chu kì 3.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "So sánh tính base",
+          "explanation": "Trong chu kì 3, từ $11 \\to 13$ tính kim loại giảm $\\Rightarrow$ tính base giảm: $\\text{NaOH}(X) > \\text{Mg(OH)}_2(Y) > \\text{Al(OH)}_3(T)$. Vậy chiều tăng dần là $T, Y, X$. Chọn D."
+        }
+      ],
+      "finalAnswer": "D"
+    },
+    {
+      "id": "sol-chem10-gl-2025-q11",
+      "questionId": "chem10-gl-2025-q11",
+      "recognition": "Oxide của phi kim $\\text{P}_2\\text{O}_5$ là acidic oxide (oxit axit).",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Loại đáp án sai",
+          "explanation": "Phosphorus là phi kim nhóm $\\text{VA}$ nên oxide cao nhất $\\text{P}_2\\text{O}_5$ có tính acid, không có tính base. Chọn D."
+        }
+      ],
+      "finalAnswer": "D"
+    },
+    {
+      "id": "sol-chem10-gl-2025-q12",
+      "questionId": "chem10-gl-2025-q12",
+      "recognition": "Các kim loại kiềm cùng nhóm $\\text{IA}$, độ âm điện giảm dần từ trên xuống dưới.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Xét nhóm IA",
+          "explanation": "Thứ tự từ trên xuống dưới: $\\text{Li} \\rightarrow \\text{Na} \\rightarrow \\text{K} \\rightarrow \\text{Cs}$, độ âm điện giảm dần nên $\\text{Cs}$ bé nhất. Chọn B."
+        }
+      ],
+      "finalAnswer": "B"
+    },
+    {
+      "id": "sol-chem10-gl-2025-q13",
+      "questionId": "chem10-gl-2025-q13",
+      "recognition": "$\\text{Na}$ có $1$ e lớp ngoài cùng.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Kết luận",
+          "explanation": "$\\text{Na}$ nhường $1$ electron để đạt cấu hình $\\text{Ne}$, tạo thành ion $\\text{Na}^+$. Chọn A."
+        }
+      ],
+      "finalAnswer": "A"
+    },
+    {
+      "id": "sol-chem10-gl-2025-q14",
+      "questionId": "chem10-gl-2025-q14",
+      "recognition": "Đặc điểm cấu trúc mạng tinh thể ion.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Kết luận",
+          "explanation": "Các ion dương và âm sắp xếp luân phiên theo trật tự nhất định trong không gian tạo thành mạng tinh thể ion. Chọn D."
+        }
+      ],
+      "finalAnswer": "D"
+    },
+    {
+      "id": "sol-chem10-gl-2025-q15",
+      "questionId": "chem10-gl-2025-q15",
+      "recognition": "Ion được cấu tạo từ $2$ nguyên tử trở lên.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Kết luận",
+          "explanation": "$\\text{NH}_4^+$ gồm $5$ nguyên tử ($1$ N và $4$ H) liên kết với nhau nên là ion đa nguyên tử. Chọn A."
+        }
+      ],
+      "finalAnswer": "A"
+    },
+    {
+      "id": "sol-chem10-gl-2025-q16",
+      "questionId": "chem10-gl-2025-q16",
+      "recognition": "Viết cấu hình $Z=14$: $1s^2 2s^2 2p^6 3s^2 3p^2$.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Xác định vị trí",
+          "explanation": "Có $3$ lớp electron $\\Rightarrow$ chu kì $3$; có $4$ e lớp ngoài cùng ở phân lớp $p \\Rightarrow$ nhóm $\\text{IVA}$. Chọn C."
+        }
+      ],
+      "finalAnswer": "C"
+    },
+    {
+      "id": "sol-chem10-gl-2025-q17",
+      "questionId": "chem10-gl-2025-q17",
+      "recognition": "Chlorine có $7$ e lớp ngoài cùng.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Kết luận",
+          "explanation": "Chlorine nhận $1$ electron để đạt cấu hình $8$ e lớp ngoài cùng. Chọn B."
+        }
+      ],
+      "finalAnswer": "B"
+    },
+    {
+      "id": "sol-chem10-gl-2025-q18",
+      "questionId": "chem10-gl-2025-q18",
+      "recognition": "Nhóm $\\text{IVA}$ có hóa trị cao nhất với oxygen là $\\text{IV}$.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Viết công thức oxide",
+          "explanation": "Công thức oxide cao nhất dạng $X_2\\text{O}_4$, rút gọn là $X\\text{O}_2$. Chọn A."
+        }
+      ],
+      "finalAnswer": "A"
+    },
+    {
+      "id": "sol-chem10-gl-2025-q19",
+      "questionId": "chem10-gl-2025-q19",
+      "recognition": "Tính chất vật lí đặc trưng của hợp chất ion.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Kết luận",
+          "explanation": "Hợp chất ion khó nóng chảy, khó sôi, khó bay hơi và thường tan nhiều trong nước (dung môi phân cực). Chọn B."
+        }
+      ],
+      "finalAnswer": "B"
+    },
+    {
+      "id": "sol-chem10-gl-2025-q20",
+      "questionId": "chem10-gl-2025-q20",
+      "recognition": "Trong một chu kì, khi $Z$ tăng thì tính acid của hydroxide cao nhất tăng dần.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Áp dụng quy luật chu kì $3$",
+          "explanation": "Thứ tự tăng $Z$: $\\text{Si} < \\text{P} < \\text{S} < \\text{Cl} \\Rightarrow$ tính acid tăng dần: $\\text{H}_2\\text{SiO}_3 < \\text{H}_3\\text{PO}_4 < \\text{H}_2\\text{SO}_4 < \\text{HClO}_4$. Chọn A."
+        }
+      ],
+      "finalAnswer": "A"
+    },
+    {
+      "id": "sol-chem10-gl-2025-q21",
+      "questionId": "chem10-gl-2025-q21",
+      "recognition": "Viết cấu hình đầy đủ của $R$ ($3s^2 3p^4 \\Rightarrow Z = 16$, Sulfur).",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Xác định $R$",
+          "explanation": "$R$ có cấu hình $1s^2 2s^2 2p^6 3s^2 3p^4$ ($\\text{S}$, nhóm $\\text{VIA}$, chu kì $3$).\n- Hóa trị cao nhất với oxygen là $\\text{VI} \\Rightarrow$ oxide cao nhất $\\text{SO}_3$, hydroxide cao nhất $\\text{H}_2\\text{SO}_4$ → a) Sai, d) Sai.\n- Lớp ngoài cùng có $2 + 4 = 6$ electron → c) Đúng.\n- Cùng chu kì $3$, $\\text{S}$ ($Z=16$) đứng sau $\\text{P}$ ($Z=15$) nên tính phi kim mạnh hơn $\\text{P}$ → b) Đúng."
+        }
+      ],
+      "finalAnswer": "a) Sai, b) Đúng, c) Đúng, d) Sai"
+    },
+    {
+      "id": "sol-chem10-gl-2025-q22",
+      "questionId": "chem10-gl-2025-q22",
+      "recognition": "Xét tỉ lệ ion trong $\\text{K}_2\\text{S}$ và tính tan của hợp chất ion.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Kiểm tra từng phát biểu",
+          "explanation": "- $\\text{K}^+$ ($19-1=18$ e) và $\\text{S}^{2-}$ ($16+2=18$ e) đều giống cấu hình $\\text{Ar}$ → a) Đúng.\n- Trong $\\text{K}_2\\text{S}$ có $2$ ion $\\text{K}^+$ và $1$ ion $\\text{S}^{2-}$ (đáp án đề đảo ngược thành 1 $\\text{K}^+$ và 2 $\\text{S}^{2-}$) → b) Sai.\n- Hợp chất ion hầu như không tan trong dung môi hữu cơ không phân cực (hexane, benzene) → c) Sai.\n- Dung dịch chứa các ion $\\text{K}^+, \\text{S}^{2-}$ tự do chuyển động nên dẫn được điện → d) Đúng."
+        }
+      ],
+      "finalAnswer": "a) Đúng, b) Sai, c) Sai, d) Đúng"
+    },
+    {
+      "id": "sol-chem10-gl-2025-q23",
+      "questionId": "chem10-gl-2025-q23",
+      "recognition": "Lập hệ 2 phương trình cơ bản $2Z + N = 40$ và $2Z - N = 12$.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "a) Tìm số hạt và số khối ($1{,}0$ đ)",
+          "explanation": "Ta có hệ:\n$\\begin{cases} 2Z + N = 40 \\\\ 2Z - N = 12 \\end{cases} \\Rightarrow \\begin{cases} Z = 13 \\\\ N = 14 \\end{cases}$\nVậy $P = E = Z = 13$; $N = 14$; Số khối $A = Z + N = 27$."
+        },
+        {
+          "order": 2,
+          "title": "b) Cấu hình electron và vị trí ($0{,}5$ đ)",
+          "explanation": "Cấu hình electron của $X$: $1s^2 2s^2 2p^6 3s^2 3p^1$ ($\\text{Al}$).\nVị trí: Ô số $13$, chu kì $3$, nhóm $\\text{IIIA}$."
+        }
+      ],
+      "finalAnswer": "a) P = E = 13, N = 14, A = 27; b) 1s²2s²2p⁶3s²3p¹ (Ô 13, chu kì 3, nhóm IIIA)",
+      "rubric": [
+        {
+          "id": "gl-tl1-a1",
+          "description": "Lập và giải hệ $2Z + N = 40, 2Z - N = 12$ tìm ra $Z = 13, N = 14$",
+          "points": 0.5,
+          "evidence": [
+            "Z=13",
+            "N=14"
+          ]
+        },
+        {
+          "id": "gl-tl1-a2",
+          "description": "Kết luận đủ số proton $13$, electron $13$, neutron $14$ và số khối $A = 27$",
+          "points": 0.5,
+          "evidence": [
+            "P=E=13",
+            "N=14",
+            "A=27"
+          ]
+        },
+        {
+          "id": "gl-tl1-b",
+          "description": "Viết đúng cấu hình $1s^2 2s^2 2p^6 3s^2 3p^1$ và xác định ô $13$, chu kì $3$, nhóm $\\text{IIIA}$",
+          "points": 0.5,
+          "evidence": [
+            "1s2 2s2 2p6 3s2 3p1",
+            "chu kì 3, nhóm IIIA"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sol-chem10-gl-2025-q24",
+      "questionId": "chem10-gl-2025-q24",
+      "recognition": "Hai nguyên tố cùng nhóm A ở 2 chu kì liên tiếp nhỏ có hiệu $Z$ bằng $8$ hoặc $18$; bài toán thực tế bảo toàn nguyên tố $\\text{Na}$.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "a) Xác định vị trí $X, Y$ ($1{,}0$ đ) & oxide/hydroxide ($0{,}25$ đ)",
+          "explanation": "Giả sử $Z_X < Z_Y$, ta xét 2 trường hợp:\n- $\\text{TH}_1$: $Z_X + Z_Y = 32$ và $Z_Y - Z_X = 8 \\Rightarrow Z_X = 12$ ($\\text{Mg}$: ô $12$, chu kì $3$, nhóm $\\text{IIA}$), $Z_Y = 20$ ($\\text{Ca}$: ô $20$, chu kì $4$, nhóm $\\text{IIA}$).\n- $\\text{TH}_2$: $Z_X + Z_Y = 32$ và $Z_Y - Z_X = 18 \\Rightarrow Z_X = 7$ ($\\text{N}$, nhóm VA), $Z_Y = 25$ ($\\text{Mn}$, nhóm VIIB) $\\Rightarrow$ loại vì không cùng nhóm A.\nCông thức oxide & hydroxide cao nhất: $\\text{MgO}, \\text{CaO}, \\text{Mg(OH)}_2, \\text{Ca(OH)}_2$."
+        },
+        {
+          "order": 2,
+          "title": "b) Tính lượng sodium tiêu thụ ($0{,}25$ đ)",
+          "explanation": "$M_{\\text{NaCl}} = 58{,}5$; $M_{\\text{bột ngọt}} = 169$; $M_{\\text{bảo quản}} = 144$.\n$m_{\\text{Na}} = \\frac{5{,}0}{58{,}5}\\cdot 23 + \\frac{0{,}5}{169}\\cdot 23 + \\frac{0{,}05}{144}\\cdot 23 \\approx 1{,}9658 + 0{,}0680 + 0{,}0080 = 2{,}042\\text{ g} = 2\\,042\\text{ mg}$.\nVì $2\\,042\\text{ mg} < 2\\,300\\text{ mg}$ nên lượng sodium tiêu thụ vẫn nằm trong giới hạn cho phép (không vượt mức)."
+        }
+      ],
+      "finalAnswer": "a) Mg (ô 12, CK 3, IIA) và Ca (ô 20, CK 4, IIA); MgO, CaO, Mg(OH)₂, Ca(OH)₂; b) 2042 mg < 2300 mg → Không vượt giới hạn.",
+      "rubric": [
+        {
+          "id": "gl-tl2-a1",
+          "description": "Giải đủ 2 trường hợp hiệu $Z = 8$ và $Z = 18$, loại trường hợp $\\text{N/Mn}$ và xác định đúng vị trí $\\text{Mg}, \\text{Ca}$",
+          "points": 1,
+          "evidence": [
+            "ZX=12, ZY=20",
+            "loại N và Mn",
+            "chu kì 3, 4 nhóm IIA"
+          ]
+        },
+        {
+          "id": "gl-tl2-a2",
+          "description": "Viết đúng 4 công thức $\\text{MgO}, \\text{CaO}, \\text{Mg(OH)}_2, \\text{Ca(OH)}_2$",
+          "points": 0.25,
+          "evidence": [
+            "MgO, CaO",
+            "Mg(OH)2, Ca(OH)2"
+          ]
+        },
+        {
+          "id": "gl-tl2-b",
+          "description": "Tính đúng tổng $m_{\\text{Na}} \\approx 2{,}042\\text{ g} = 2042\\text{ mg} < 2300\\text{ mg}$ và kết luận còn trong giới hạn cho phép",
+          "points": 0.25,
+          "evidence": [
+            "2,042 g",
+            "2042 mg < 2300 mg"
+          ]
+        }
+      ]
+    }
+  ]
+}

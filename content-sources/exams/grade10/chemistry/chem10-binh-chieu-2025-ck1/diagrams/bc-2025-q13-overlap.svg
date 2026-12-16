@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 165" width="680" height="165" role="img" aria-label="Bốn kiểu xen phủ orbital: (1) Xen phủ trục s-s, (2) Xen phủ trục s-p, (3) Xen phủ trục p-p, (4) Xen phủ bên p-p">
+  <defs>
+    <radialGradient id="gGray" cx="40%" cy="35%" r="60%">
+      <stop offset="0%" stop-color="#e2e8f0" /><stop offset="100%" stop-color="#64748b" />
+    </radialGradient>
+  </defs>
+  <rect width="680" height="165" rx="12" fill="#ffffff" />
+  <style>
+    .cap { font-family: system-ui, sans-serif; font-size: 11.5px; font-weight: 700; fill: #0f172a; text-anchor: middle; }
+  </style>
+  <!-- (1) Xen phủ trục s-s -->
+  <circle cx="72" cy="70" r="20" fill="url(#gGray)" fill-opacity="0.85" stroke="#475569" stroke-width="1.2" />
+  <circle cx="96" cy="70" r="20" fill="url(#gGray)" fill-opacity="0.85" stroke="#475569" stroke-width="1.2" />
+  <text x="84" y="144" class="cap">(1) Xen phủ trục s–s</text>
+
+  <!-- (2) Xen phủ trục s-p -->
+  <line x1="176" y1="70" x2="300" y2="70" stroke="#334155" stroke-width="1.3" />
+  <polygon points="306,70 298,66 298,74" fill="#334155" />
+  <circle cx="202" cy="70" r="19" fill="url(#gGray)" fill-opacity="0.8" stroke="#475569" stroke-width="1.2" />
+  <path d="M252,70 C238,52 212,56 212,70 C212,84 238,88 252,70 C266,52 292,56 292,70 C292,84 266,88 252,70 Z" fill="url(#gGray)" fill-opacity="0.8" stroke="#475569" stroke-width="1.2" />
+  <text x="241" y="144" class="cap">(2) Xen phủ trục s–p</text>
+
+  <!-- (3) Xen phủ trục p-p -->
+  <line x1="340" y1="70" x2="492" y2="70" stroke="#334155" stroke-width="1.3" />
+  <polygon points="498,70 490,66 490,74" fill="#334155" />
+  <path d="M386,70 C374,54 348,58 348,70 C348,82 374,86 386,70 C398,54 424,58 424,70 C424,82 398,86 386,70 Z" fill="url(#gGray)" fill-opacity="0.8" stroke="#475569" stroke-width="1.2" />
+  <path d="M448,70 C436,54 410,58 410,70 C410,82 436,86 448,70 C460,54 486,58 486,70 C486,82 460,86 448,70 Z" fill="url(#gGray)" fill-opacity="0.8" stroke="#475569" stroke-width="1.2" />
+  <text x="418" y="144" class="cap">(3) Xen phủ trục p–p</text>
+
+  <!-- (4) Xen phủ bên p-p -->
+  <line x1="572" y1="12" x2="572" y2="122" stroke="#334155" stroke-width="1.2" />
+  <line x1="602" y1="12" x2="602" y2="122" stroke="#334155" stroke-width="1.2" />
+  <line x1="534" y1="67" x2="640" y2="67" stroke="#334155" stroke-width="1.2" />
+  <path d="M572,67 C548,52 548,20 572,20 C596,20 596,52 572,67 C548,82 548,114 572,114 C596,114 596,82 572,67 Z" fill="url(#gGray)" fill-opacity="0.75" stroke="#475569" stroke-width="1.2" />
+  <path d="M602,67 C578,52 578,20 602,20 C626,20 626,52 602,67 C578,82 578,114 602,114 C626,114 626,82 602,67 Z" fill="url(#gGray)" fill-opacity="0.75" stroke="#475569" stroke-width="1.2" />
+  <text x="587" y="144" class="cap">(4) Xen phủ bên p–p</text>
+</svg>

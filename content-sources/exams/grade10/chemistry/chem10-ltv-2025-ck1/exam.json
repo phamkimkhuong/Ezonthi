@@ -1,0 +1,1446 @@
+{
+  "schemaVersion": "1.0.0",
+  "exam": {
+    "id": "chem10-ltv-2025-ck1",
+    "subjectId": "chemistry",
+    "title": "Kiểm tra Cuối học kỳ I",
+    "duration": 45,
+    "kind": "final",
+    "focus": "mixed",
+    "semester": 1,
+    "province": "TP.HCM",
+    "sourceOrganization": "Trường THPT Lương Thế Vinh",
+    "academicYear": "2025–2026",
+    "examOrigin": "official_reference",
+    "seriesOrder": 4,
+    "scopeTopicIds": [
+      "chem10-t1",
+      "chem10-t2",
+      "chem10-t3"
+    ],
+    "totalPoints": 10,
+    "formCode": "4101",
+    "blueprintId": "chem10-blueprint-ltv-2025-ck1",
+    "assessmentVersion": "1.0.0",
+    "resultReleasePolicy": "after_submit",
+    "sourceDocuments": [
+      {
+        "id": "page-1",
+        "label": "Trang 1",
+        "path": "exams/grade10/chemistry/chem10-ltv-2025-ck1/page-1.webp",
+        "kind": "exam_page",
+        "pageNumber": 1
+      },
+      {
+        "id": "page-2",
+        "label": "Trang 2",
+        "path": "exams/grade10/chemistry/chem10-ltv-2025-ck1/page-2.webp",
+        "kind": "exam_page",
+        "pageNumber": 2
+      },
+      {
+        "id": "page-3",
+        "label": "Trang 3",
+        "path": "exams/grade10/chemistry/chem10-ltv-2025-ck1/page-3.webp",
+        "kind": "exam_page",
+        "pageNumber": 3
+      }
+    ],
+    "instructions": [
+      "Thời gian làm bài: 45 phút (Học sinh không được sử dụng tài liệu, bảng tuần hoàn, bảng tính tan; Mã đề 4101).",
+      "Phần A.I (5,0 điểm): 20 câu trắc nghiệm nhiều phương án lựa chọn (0,25 điểm/câu).",
+      "Phần A.II (2,0 điểm): 2 câu Đúng/Sai (1,0 điểm/câu).",
+      "Phần B (3,0 điểm): 3 câu Tự luận (1,0 điểm/câu). Trình bày ra giấy rồi đối chiếu Barem / AI chấm chi tiết."
+    ],
+    "questionIds": [
+      "chem10-ltv-2025-q01",
+      "chem10-ltv-2025-q02",
+      "chem10-ltv-2025-q03",
+      "chem10-ltv-2025-q04",
+      "chem10-ltv-2025-q05",
+      "chem10-ltv-2025-q06",
+      "chem10-ltv-2025-q07",
+      "chem10-ltv-2025-q08",
+      "chem10-ltv-2025-q09",
+      "chem10-ltv-2025-q10",
+      "chem10-ltv-2025-q11",
+      "chem10-ltv-2025-q12",
+      "chem10-ltv-2025-q13",
+      "chem10-ltv-2025-q14",
+      "chem10-ltv-2025-q15",
+      "chem10-ltv-2025-q16",
+      "chem10-ltv-2025-q17",
+      "chem10-ltv-2025-q18",
+      "chem10-ltv-2025-q19",
+      "chem10-ltv-2025-q20",
+      "chem10-ltv-2025-q21",
+      "chem10-ltv-2025-q22",
+      "chem10-ltv-2025-q23",
+      "chem10-ltv-2025-q24",
+      "chem10-ltv-2025-q25"
+    ],
+    "createdAt": "2026-12-16T00:00:00.000Z",
+    "dataSource": "r2",
+    "externalDataPath": "exams/grade10/chemistry/chem10-ltv-2025-ck1/exam.json"
+  },
+  "blueprint": {
+    "id": "chem10-blueprint-ltv-2025-ck1",
+    "subjectId": "chemistry",
+    "title": "Kiểm tra Cuối học kỳ I – Trường THPT Lương Thế Vinh, TP.HCM (2025–2026)",
+    "kind": "final",
+    "focus": "mixed",
+    "semester": 1,
+    "duration": 45,
+    "totalPoints": 10,
+    "scopeTopicIds": [
+      "chem10-t1",
+      "chem10-t2",
+      "chem10-t3"
+    ],
+    "topicWeights": {
+      "chem10-t1": 0.2,
+      "chem10-t2": 0.2,
+      "chem10-t3": 0.6
+    },
+    "outcomeIds": [
+      "chem10-atom-orbital",
+      "chem10-periodic-character",
+      "chem10-atom-particles",
+      "chem10-bond-ionic",
+      "chem10-atom-isotope",
+      "chem10-bond-polarity",
+      "chem10-periodic-structure",
+      "chem10-atom-configuration",
+      "chem10-bond-octet-ion",
+      "chem10-atom-symbol",
+      "chem10-bond-covalent",
+      "chem10-periodic-compounds",
+      "chem10-periodic-position"
+    ],
+    "competencyWeights": {
+      "chemical_application": 0.5,
+      "chemical_cognition": 0.5
+    },
+    "difficultyWeights": {
+      "easy": 0.425,
+      "medium": 0.575
+    },
+    "sections": [
+      {
+        "id": "mcq",
+        "title": "Phần A.I. Trắc nghiệm nhiều phương án lựa chọn",
+        "itemCount": 20,
+        "points": 5,
+        "responseType": "multiple_choice"
+      },
+      {
+        "id": "tf",
+        "title": "Phần A.II. Trắc nghiệm Đúng/Sai",
+        "itemCount": 2,
+        "points": 2,
+        "responseType": "true_false_cluster"
+      },
+      {
+        "id": "essay",
+        "title": "Phần B. Tự luận",
+        "itemCount": 3,
+        "points": 3,
+        "responseType": "constructed_response"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "chem10-ltv-2025-q01",
+      "subjectId": "chemistry",
+      "topicId": "chem10-t1",
+      "questionTypeId": "chem10-qt5",
+      "content": "Hình bên biểu diễn hình dạng orbital nguyên tử (AO) nào sau đây?",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "TP.HCM",
+      "year": 2025,
+      "responseType": "single_choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "chem10-atom-orbital"
+      ],
+      "competency": "chemical_cognition",
+      "cognitiveLevel": "recognition",
+      "media": [
+        {
+          "id": "chem10-ltv-2025-q1-img",
+          "type": "diagram",
+          "src": "exams/grade10/chemistry/chem10-ltv-2025-ck1/diagrams/ltv-2025-q1-orbital-s.svg",
+          "alt": "Hình khối cầu đối xứng xung quanh gốc tọa độ trong không gian x, y, z",
+          "caption": "Hình dạng một orbital nguyên tử.",
+          "width": 220,
+          "height": 180
+        }
+      ],
+      "options": [
+        "A. $s$.",
+        "B. $p_z$.",
+        "C. $p_x$.",
+        "D. $p_y$."
+      ],
+      "correctAnswer": "A",
+      "acceptedAnswers": [
+        "A",
+        "a"
+      ]
+    },
+    {
+      "id": "chem10-ltv-2025-q02",
+      "subjectId": "chemistry",
+      "topicId": "chem10-t2",
+      "questionTypeId": "chem10-qt11",
+      "content": "Trong một nhóm A (trừ nhóm VIIIA), theo chiều tăng của điện tích hạt nhân nguyên tử thì",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "TP.HCM",
+      "year": 2025,
+      "responseType": "single_choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "chem10-periodic-character"
+      ],
+      "competency": "chemical_cognition",
+      "cognitiveLevel": "recognition",
+      "options": [
+        "A. độ âm điện giảm dần, tính phi kim tăng dần.",
+        "B. tính kim loại tăng dần, bán kính nguyên tử giảm dần.",
+        "C. tính phi kim giảm dần, bán kính nguyên tử tăng dần.",
+        "D. tính kim loại tăng dần, độ âm điện tăng dần."
+      ],
+      "correctAnswer": "C",
+      "acceptedAnswers": [
+        "C",
+        "c"
+      ]
+    },
+    {
+      "id": "chem10-ltv-2025-q03",
+      "subjectId": "chemistry",
+      "topicId": "chem10-t1",
+      "questionTypeId": "chem10-qt1",
+      "content": "Hạt mang điện trong **hạt nhân** nguyên tử là",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "TP.HCM",
+      "year": 2025,
+      "responseType": "single_choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "chem10-atom-particles"
+      ],
+      "competency": "chemical_cognition",
+      "cognitiveLevel": "recognition",
+      "options": [
+        "A. proton và electron.",
+        "B. neutron.",
+        "C. proton và neutron.",
+        "D. proton."
+      ],
+      "correctAnswer": "D",
+      "acceptedAnswers": [
+        "D",
+        "d"
+      ]
+    },
+    {
+      "id": "chem10-ltv-2025-q04",
+      "subjectId": "chemistry",
+      "topicId": "chem10-t3",
+      "questionTypeId": "chem10-qt14",
+      "content": "Các hợp chất ion thường ở trạng thái rắn trong điều kiện thường là do",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "TP.HCM",
+      "year": 2025,
+      "responseType": "single_choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "chem10-bond-ionic"
+      ],
+      "competency": "chemical_cognition",
+      "cognitiveLevel": "recognition",
+      "options": [
+        "A. có các ion có thể di chuyển tự do.",
+        "B. có lực hút tĩnh điện mạnh giữa các ion dương và ion âm.",
+        "C. có các ion và electron trong ô mạng tinh thể có thể di chuyển tự do.",
+        "D. có các ion có cấu trúc nguyên tử đơn giản."
+      ],
+      "correctAnswer": "B",
+      "acceptedAnswers": [
+        "B",
+        "b"
+      ]
+    },
+    {
+      "id": "chem10-ltv-2025-q05",
+      "subjectId": "chemistry",
+      "topicId": "chem10-t1",
+      "questionTypeId": "chem10-qt3",
+      "content": "Các nguyên tử của cùng một nguyên tố hóa học là đồng vị của nhau có sự khác nhau về",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "TP.HCM",
+      "year": 2025,
+      "responseType": "single_choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "chem10-atom-isotope"
+      ],
+      "competency": "chemical_cognition",
+      "cognitiveLevel": "recognition",
+      "options": [
+        "A. số electron.",
+        "B. số proton.",
+        "C. điện tích hạt nhân.",
+        "D. số neutron."
+      ],
+      "correctAnswer": "D",
+      "acceptedAnswers": [
+        "D",
+        "d"
+      ]
+    },
+    {
+      "id": "chem10-ltv-2025-q06",
+      "subjectId": "chemistry",
+      "topicId": "chem10-t3",
+      "questionTypeId": "chem10-qt16",
+      "content": "Dãy các chất nào dưới đây mà tất cả các phân tử đều có liên kết cộng hóa trị **không phân cực**?",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "TP.HCM",
+      "year": 2025,
+      "responseType": "single_choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "chem10-bond-polarity"
+      ],
+      "competency": "chemical_cognition",
+      "cognitiveLevel": "understanding",
+      "options": [
+        "A. $\\text{NH}_3, \\text{CO}_2, \\text{Cl}_2, \\text{H}_2$.",
+        "B. $\\text{Cl}_2, \\text{O}_2, \\text{N}_2, \\text{F}_2$.",
+        "C. $\\text{N}_2, \\text{HI}, \\text{Cl}_2, \\text{CH}_4$.",
+        "D. $\\text{N}_2, \\text{Cl}_2, \\text{H}_2, \\text{HCl}$."
+      ],
+      "correctAnswer": "B",
+      "acceptedAnswers": [
+        "B",
+        "b"
+      ]
+    },
+    {
+      "id": "chem10-ltv-2025-q07",
+      "subjectId": "chemistry",
+      "topicId": "chem10-t3",
+      "questionTypeId": "chem10-qt14",
+      "content": "Nguyên tử của nguyên tố $X$ có cấu hình electron $1s^2 2s^2 2p^6 3s^2$, nguyên tử của nguyên tố $Y$ có cấu hình electron $1s^2 2s^2 2p^5$. Liên kết hóa học giữa nguyên tử $X$ và nguyên tử $Y$ là",
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "TP.HCM",
+      "year": 2025,
+      "responseType": "single_choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "chem10-bond-ionic"
+      ],
+      "competency": "chemical_cognition",
+      "cognitiveLevel": "understanding",
+      "options": [
+        "A. liên kết cộng hóa trị.",
+        "B. liên kết cho nhận.",
+        "C. liên kết kim loại.",
+        "D. liên kết ion."
+      ],
+      "correctAnswer": "D",
+      "acceptedAnswers": [
+        "D",
+        "d"
+      ]
+    },
+    {
+      "id": "chem10-ltv-2025-q08",
+      "subjectId": "chemistry",
+      "topicId": "chem10-t2",
+      "questionTypeId": "chem10-qt8",
+      "content": "Các nguyên tố trong cùng chu kì",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "TP.HCM",
+      "year": 2025,
+      "responseType": "single_choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "chem10-periodic-structure"
+      ],
+      "competency": "chemical_cognition",
+      "cognitiveLevel": "recognition",
+      "options": [
+        "A. có cùng số đơn vị điện tích hạt nhân.",
+        "B. có cùng số lớp electron.",
+        "C. có cùng số electron ở lớp vỏ ngoài cùng.",
+        "D. có tính chất hóa học tương tự nhau."
+      ],
+      "correctAnswer": "B",
+      "acceptedAnswers": [
+        "B",
+        "b"
+      ]
+    },
+    {
+      "id": "chem10-ltv-2025-q09",
+      "subjectId": "chemistry",
+      "topicId": "chem10-t3",
+      "questionTypeId": "chem10-qt14",
+      "content": "Trong tinh thể $\\text{NaCl}$, số ion chloride ($\\text{Cl}^-$) bao quanh gần nhất với ion sodium ($\\text{Na}^+$) là",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "TP.HCM",
+      "year": 2025,
+      "responseType": "single_choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "chem10-bond-ionic"
+      ],
+      "competency": "chemical_cognition",
+      "cognitiveLevel": "recognition",
+      "options": [
+        "A. $3$.",
+        "B. $5$.",
+        "C. $4$.",
+        "D. $6$."
+      ],
+      "correctAnswer": "D",
+      "acceptedAnswers": [
+        "D",
+        "d"
+      ]
+    },
+    {
+      "id": "chem10-ltv-2025-q10",
+      "subjectId": "chemistry",
+      "topicId": "chem10-t3",
+      "questionTypeId": "chem10-qt14",
+      "content": "Liên kết ion được tạo thành giữa hai nguyên tử bằng",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "TP.HCM",
+      "year": 2025,
+      "responseType": "single_choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "chem10-bond-ionic"
+      ],
+      "competency": "chemical_cognition",
+      "cognitiveLevel": "recognition",
+      "options": [
+        "A. một hay nhiều cặp electron dùng chung.",
+        "B. một hay nhiều cặp electron dùng chung nhưng chỉ do một nguyên tử đóng góp.",
+        "C. lực hút tĩnh điện giữa các ion mang điện tích trái dấu.",
+        "D. một hay nhiều cặp electron dùng chung bị lệch về phía nguyên tử có độ âm điện lớn hơn."
+      ],
+      "correctAnswer": "C",
+      "acceptedAnswers": [
+        "C",
+        "c"
+      ]
+    },
+    {
+      "id": "chem10-ltv-2025-q11",
+      "subjectId": "chemistry",
+      "topicId": "chem10-t1",
+      "questionTypeId": "chem10-qt6",
+      "content": "Cấu hình electron của nguyên tử $\\text{Si}$ ($Z = 14$) là",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "TP.HCM",
+      "year": 2025,
+      "responseType": "single_choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "chem10-atom-configuration"
+      ],
+      "competency": "chemical_cognition",
+      "cognitiveLevel": "recognition",
+      "options": [
+        "A. $1s^2 2s^2 2p^6 3s^2 3p^2$.",
+        "B. $1s^2 2s^2 2p^6 3s^4$.",
+        "C. $1s^2 2s^2 2p^6 3s^3 3p^1$.",
+        "D. $1s^2 2s^2 2p^5 3s^2 3p^3$."
+      ],
+      "correctAnswer": "A",
+      "acceptedAnswers": [
+        "A",
+        "a"
+      ]
+    },
+    {
+      "id": "chem10-ltv-2025-q12",
+      "subjectId": "chemistry",
+      "topicId": "chem10-t3",
+      "questionTypeId": "chem10-qt13",
+      "content": "Nguyên tử $X$ có cấu hình electron như sau: $1s^2 2s^2 2p^6 3s^2 3p^5$. Theo quy tắc octet, khi hình thành liên kết hóa học, nguyên tử $X$ thường có khuynh hướng",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "TP.HCM",
+      "year": 2025,
+      "responseType": "single_choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "chem10-bond-octet-ion"
+      ],
+      "competency": "chemical_cognition",
+      "cognitiveLevel": "understanding",
+      "options": [
+        "A. nhận $1$ electron.",
+        "B. nhường $2$ electron.",
+        "C. nhường $1$ electron.",
+        "D. nhận $2$ electron."
+      ],
+      "correctAnswer": "A",
+      "acceptedAnswers": [
+        "A",
+        "a"
+      ]
+    },
+    {
+      "id": "chem10-ltv-2025-q13",
+      "subjectId": "chemistry",
+      "topicId": "chem10-t1",
+      "questionTypeId": "chem10-qt2",
+      "content": "Kí hiệu chung của mọi nguyên tử là ${}^{A}_{Z}\\text{X}$, trong đó $A, \\text{X}$ và $Z$ lần lượt là",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "TP.HCM",
+      "year": 2025,
+      "responseType": "single_choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "chem10-atom-symbol"
+      ],
+      "competency": "chemical_cognition",
+      "cognitiveLevel": "recognition",
+      "options": [
+        "A. số khối, kí hiệu nguyên tố, số hiệu nguyên tử.",
+        "B. số hiệu nguyên tử, kí hiệu nguyên tố, số khối.",
+        "C. số hiệu nguyên tử, số khối, kí hiệu nguyên tố.",
+        "D. số khối, số hiệu nguyên tử, kí hiệu nguyên tố."
+      ],
+      "correctAnswer": "A",
+      "acceptedAnswers": [
+        "A",
+        "a"
+      ]
+    },
+    {
+      "id": "chem10-ltv-2025-q14",
+      "subjectId": "chemistry",
+      "topicId": "chem10-t1",
+      "questionTypeId": "chem10-qt1",
+      "content": "Phát biểu nào **sai** khi nói về neutron?",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "TP.HCM",
+      "year": 2025,
+      "responseType": "single_choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "chem10-atom-particles"
+      ],
+      "competency": "chemical_cognition",
+      "cognitiveLevel": "recognition",
+      "options": [
+        "A. Có khối lượng nhỏ hơn khối lượng proton.",
+        "B. Có khối lượng lớn hơn khối lượng electron.",
+        "C. Không mang điện.",
+        "D. Tồn tại trong hạt nhân nguyên tử."
+      ],
+      "correctAnswer": "A",
+      "acceptedAnswers": [
+        "A",
+        "a"
+      ]
+    },
+    {
+      "id": "chem10-ltv-2025-q15",
+      "subjectId": "chemistry",
+      "topicId": "chem10-t1",
+      "questionTypeId": "chem10-qt3",
+      "content": "Nguyên tố $X$ có ba đồng vị bền, thông tin về phần trăm số lượng nguyên tử tương ứng của từng đồng vị được cho trong bảng sau:\n\n| Số khối của đồng vị | $24$ | $25$ | $26$ |\n| --- | --- | --- | --- |\n| Phần trăm số lượng nguyên tử | $79{,}0$ | $10{,}0$ | $11{,}0$ |\n\nNguyên tử khối trung bình của nguyên tố $X$ là",
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "TP.HCM",
+      "year": 2025,
+      "responseType": "single_choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "chem10-atom-isotope"
+      ],
+      "competency": "chemical_cognition",
+      "cognitiveLevel": "application",
+      "options": [
+        "A. $24{,}50$.",
+        "B. $24{,}32$.",
+        "C. $24{,}15$.",
+        "D. $24{,}00$."
+      ],
+      "correctAnswer": "B",
+      "acceptedAnswers": [
+        "B",
+        "b"
+      ]
+    },
+    {
+      "id": "chem10-ltv-2025-q16",
+      "subjectId": "chemistry",
+      "topicId": "chem10-t3",
+      "questionTypeId": "chem10-qt13",
+      "content": "Theo quy tắc octet, khi hình thành liên kết hóa học, các nguyên tử có xu hướng nhường, nhận hoặc góp chung electron để đạt cấu hình electron bền vững giống với",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "TP.HCM",
+      "year": 2025,
+      "responseType": "single_choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "chem10-bond-octet-ion"
+      ],
+      "competency": "chemical_cognition",
+      "cognitiveLevel": "recognition",
+      "options": [
+        "A. kim loại kiềm gần kề.",
+        "B. nguyên tử khí hiếm gần kề.",
+        "C. kim loại kiềm thổ gần kề.",
+        "D. nguyên tử halogen gần kề."
+      ],
+      "correctAnswer": "B",
+      "acceptedAnswers": [
+        "B",
+        "b"
+      ]
+    },
+    {
+      "id": "chem10-ltv-2025-q17",
+      "subjectId": "chemistry",
+      "topicId": "chem10-t3",
+      "questionTypeId": "chem10-qt15",
+      "content": "Năng lượng liên kết ($E_b$) đặc trưng cho điều gì?",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "TP.HCM",
+      "year": 2025,
+      "responseType": "single_choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "chem10-bond-covalent"
+      ],
+      "competency": "chemical_cognition",
+      "cognitiveLevel": "recognition",
+      "options": [
+        "A. Tính chất liên kết.",
+        "B. Độ bền liên kết.",
+        "C. Độ dài liên kết.",
+        "D. Loại liên kết."
+      ],
+      "correctAnswer": "B",
+      "acceptedAnswers": [
+        "B",
+        "b"
+      ]
+    },
+    {
+      "id": "chem10-ltv-2025-q18",
+      "subjectId": "chemistry",
+      "topicId": "chem10-t2",
+      "questionTypeId": "chem10-qt12",
+      "content": "Xét $3$ nguyên tố có cấu hình electron lần lượt: $X: 1s^2 2s^2 2p^6 3s^1$; $Q: 1s^2 2s^2 2p^6 3s^2$; $Z: 1s^2 2s^2 2p^6 3s^2 3p^1$. Tính base tăng dần của các hydroxide là",
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "TP.HCM",
+      "year": 2025,
+      "responseType": "single_choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "chem10-periodic-compounds"
+      ],
+      "competency": "chemical_cognition",
+      "cognitiveLevel": "understanding",
+      "options": [
+        "A. $Z(\\text{OH})_3 < Q(\\text{OH})_2 < X\\text{OH}$.",
+        "B. $Z(\\text{OH})_3 < X\\text{OH} < Q(\\text{OH})_2$.",
+        "C. $X\\text{OH} < Z(\\text{OH})_3 < Q(\\text{OH})_2$.",
+        "D. $X\\text{OH} < Q(\\text{OH})_2 < Z(\\text{OH})_3$."
+      ],
+      "correctAnswer": "A",
+      "acceptedAnswers": [
+        "A",
+        "a"
+      ]
+    },
+    {
+      "id": "chem10-ltv-2025-q19",
+      "subjectId": "chemistry",
+      "topicId": "chem10-t1",
+      "questionTypeId": "chem10-qt1",
+      "content": "**Hạt nhân** nguyên tử nguyên tố $X$ có $24$ hạt, trong đó số hạt mang điện là $12$. Số hạt không mang điện trong $X$ là",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "TP.HCM",
+      "year": 2025,
+      "responseType": "single_choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "chem10-atom-particles"
+      ],
+      "competency": "chemical_cognition",
+      "cognitiveLevel": "understanding",
+      "options": [
+        "A. $12$.",
+        "B. $13$.",
+        "C. $24$.",
+        "D. $6$."
+      ],
+      "correctAnswer": "A",
+      "acceptedAnswers": [
+        "A",
+        "a"
+      ]
+    },
+    {
+      "id": "chem10-ltv-2025-q20",
+      "subjectId": "chemistry",
+      "topicId": "chem10-t2",
+      "questionTypeId": "chem10-qt11",
+      "content": "Trong các nguyên tố nhóm A, đại lượng nào sau đây **không** biến đổi tuần hoàn?",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "TP.HCM",
+      "year": 2025,
+      "responseType": "single_choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "chem10-periodic-character"
+      ],
+      "competency": "chemical_cognition",
+      "cognitiveLevel": "recognition",
+      "options": [
+        "A. Tính kim loại.",
+        "B. Độ âm điện.",
+        "C. Bán kính nguyên tử.",
+        "D. Khối lượng nguyên tử."
+      ],
+      "correctAnswer": "D",
+      "acceptedAnswers": [
+        "D",
+        "d"
+      ]
+    },
+    {
+      "id": "chem10-ltv-2025-q21",
+      "subjectId": "chemistry",
+      "topicId": "chem10-t2",
+      "questionTypeId": "chem10-qt9",
+      "content": "Nguyên tử $X$ có tổng số electron thuộc phân lớp $p$ là $5$, nguyên tử $Y$ có $4$ lớp electron và có $1$ electron ở lớp ngoài cùng, electron cuối cùng điền vào phân lớp $s$. Xét tính Đúng/Sai:",
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "TP.HCM",
+      "year": 2025,
+      "responseType": "true_false_cluster",
+      "points": 1,
+      "outcomeIds": [
+        "chem10-periodic-position"
+      ],
+      "competency": "chemical_application",
+      "cognitiveLevel": "understanding",
+      "correctAnswer": "ĐĐSS",
+      "acceptedAnswers": [
+        "ĐĐSS",
+        "DDSS"
+      ],
+      "validatorType": "exact",
+      "answerSchema": {
+        "type": "true-false-cluster",
+        "proofImageRequired": false,
+        "autoCheckMode": "exact",
+        "fields": [
+          {
+            "key": "a",
+            "label": "a) $X$ thuộc chu kì $2$ trong bảng tuần hoàn.",
+            "valueType": "choice",
+            "placeholder": "Đ hoặc S",
+            "hint": "Chọn Đúng hoặc Sai"
+          },
+          {
+            "key": "b",
+            "label": "b) $Y$ ở ô nguyên tố số $19$ trong bảng tuần hoàn.",
+            "valueType": "choice",
+            "placeholder": "Đ hoặc S",
+            "hint": "Chọn Đúng hoặc Sai"
+          },
+          {
+            "key": "c",
+            "label": "c) $Y$ là nguyên tố $p$.",
+            "valueType": "choice",
+            "placeholder": "Đ hoặc S",
+            "hint": "Chọn Đúng hoặc Sai"
+          },
+          {
+            "key": "d",
+            "label": "d) $X$ là kim loại mạnh, còn $Y$ là phi kim mạnh.",
+            "valueType": "choice",
+            "placeholder": "Đ hoặc S",
+            "hint": "Chọn Đúng hoặc Sai"
+          }
+        ]
+      },
+      "correctFinalAnswer": {
+        "a": "Đ",
+        "b": "Đ",
+        "c": "S",
+        "d": "S"
+      },
+      "acceptedFinalAnswers": [
+        {
+          "a": "Đ",
+          "b": "Đ",
+          "c": "S",
+          "d": "S"
+        },
+        {
+          "a": "D",
+          "b": "D",
+          "c": "S",
+          "d": "S"
+        }
+      ]
+    },
+    {
+      "id": "chem10-ltv-2025-q22",
+      "subjectId": "chemistry",
+      "topicId": "chem10-t3",
+      "questionTypeId": "chem10-qt15",
+      "content": "Quá trình hình thành phân tử $\\text{HCl}$ có sự xen phủ orbital như sau. Cho độ âm điện $\\chi_{\\text{H}} = 2{,}20; \\chi_{\\text{Cl}} = 3{,}16$. Xét tính Đúng/Sai của các nhận định sau:",
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "TP.HCM",
+      "year": 2025,
+      "responseType": "true_false_cluster",
+      "points": 1,
+      "outcomeIds": [
+        "chem10-bond-covalent"
+      ],
+      "competency": "chemical_application",
+      "cognitiveLevel": "understanding",
+      "media": [
+        {
+          "id": "chem10-ltv-2025-q22-img",
+          "type": "diagram",
+          "src": "exams/grade10/chemistry/chem10-ltv-2025-ck1/diagrams/ltv-2025-q22-hcl-overlap.svg",
+          "alt": "Sơ đồ orbital s hình cầu của H xen phủ dọc trục với orbital p hình số 8 nổi của Cl",
+          "caption": "Sơ đồ xen phủ orbital tạo phân tử HCl.",
+          "width": 500,
+          "height": 100
+        }
+      ],
+      "correctAnswer": "ĐSĐS",
+      "acceptedAnswers": [
+        "ĐSĐS",
+        "DSDS"
+      ],
+      "validatorType": "exact",
+      "answerSchema": {
+        "type": "true-false-cluster",
+        "proofImageRequired": false,
+        "autoCheckMode": "exact",
+        "fields": [
+          {
+            "key": "a",
+            "label": "a) Giữa nguyên tử $\\text{H}$ với nguyên tử $\\text{Cl}$ có $1$ cặp electron góp chung.",
+            "valueType": "choice",
+            "placeholder": "Đ hoặc S",
+            "hint": "Chọn Đúng hoặc Sai"
+          },
+          {
+            "key": "b",
+            "label": "b) Phân tử $\\text{HCl}$ có $1$ liên kết $\\pi$.",
+            "valueType": "choice",
+            "placeholder": "Đ hoặc S",
+            "hint": "Chọn Đúng hoặc Sai"
+          },
+          {
+            "key": "c",
+            "label": "c) Liên kết giữa nguyên tử $\\text{H}$ và $\\text{Cl}$ trong phân tử $\\text{HCl}$ là liên kết cộng hóa trị phân cực.",
+            "valueType": "choice",
+            "placeholder": "Đ hoặc S",
+            "hint": "Chọn Đúng hoặc Sai"
+          },
+          {
+            "key": "d",
+            "label": "d) Sự xen phủ của $2$ orbital của $2$ nguyên tử $\\text{H}$ và $\\text{Cl}$ là sự xen phủ bên.",
+            "valueType": "choice",
+            "placeholder": "Đ hoặc S",
+            "hint": "Chọn Đúng hoặc Sai"
+          }
+        ]
+      },
+      "correctFinalAnswer": {
+        "a": "Đ",
+        "b": "S",
+        "c": "Đ",
+        "d": "S"
+      },
+      "acceptedFinalAnswers": [
+        {
+          "a": "Đ",
+          "b": "S",
+          "c": "Đ",
+          "d": "S"
+        },
+        {
+          "a": "D",
+          "b": "S",
+          "c": "D",
+          "d": "S"
+        }
+      ]
+    },
+    {
+      "id": "chem10-ltv-2025-q23",
+      "subjectId": "chemistry",
+      "topicId": "chem10-t3",
+      "questionTypeId": "chem10-qt13",
+      "content": "**Câu 1 (1,0 điểm):** Đá vôi (thành phần chính là $\\text{CaCO}_3$) có rất nhiều ứng dụng trong đời sống và sản xuất (nguyên liệu sản xuất xi măng, vôi sống $\\text{CaO}$...). Vận dụng quy tắc octet, trình bày sự hình thành các ion $\\text{Ca}^{2+}$ và $\\text{O}^{2-}$ từ những nguyên tử tương ứng và viết cấu hình electron của ion $\\text{Ca}^{2+}$ và $\\text{O}^{2-}$. (Biết $Z_{\\text{Ca}} = 20, Z_{\\text{O}} = 8$).",
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "TP.HCM",
+      "year": 2025,
+      "responseType": "constructed_response",
+      "points": 1,
+      "outcomeIds": [
+        "chem10-bond-octet-ion"
+      ],
+      "competency": "chemical_application",
+      "cognitiveLevel": "understanding",
+      "correctAnswer": "Ca -> Ca2+ + 2e (1s2 2s2 2p6 3s2 3p6); O + 2e -> O2- (1s2 2s2 2p6)",
+      "acceptedAnswers": [
+        "Ca -> Ca2+ + 2e (1s2 2s2 2p6 3s2 3p6); O + 2e -> O2- (1s2 2s2 2p6)"
+      ],
+      "validatorType": "manual"
+    },
+    {
+      "id": "chem10-ltv-2025-q24",
+      "subjectId": "chemistry",
+      "topicId": "chem10-t3",
+      "questionTypeId": "chem10-qt14",
+      "content": "**Câu 2 (1,0 điểm):** Sodium oxide ($\\text{Na}_2\\text{O}$) có trong thành phần thủy tinh và gốm sứ vì giúp giảm nhiệt độ nóng chảy của silica và tăng độ bền sản phẩm. Trình bày sự hình thành liên kết ion trong phân tử sodium oxide ($\\text{Na}_2\\text{O}$).",
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "TP.HCM",
+      "year": 2025,
+      "responseType": "constructed_response",
+      "points": 1,
+      "outcomeIds": [
+        "chem10-bond-ionic"
+      ],
+      "competency": "chemical_application",
+      "cognitiveLevel": "understanding",
+      "correctAnswer": "Na -> Na+ + 1e (x2); O + 2e -> O2- (x1); 2Na+ + O2- -> Na2O; PT: 4Na + O2 -> 2Na2O",
+      "acceptedAnswers": [
+        "Na -> Na+ + 1e (x2); O + 2e -> O2- (x1); 2Na+ + O2- -> Na2O; PT: 4Na + O2 -> 2Na2O"
+      ],
+      "validatorType": "manual"
+    },
+    {
+      "id": "chem10-ltv-2025-q25",
+      "subjectId": "chemistry",
+      "topicId": "chem10-t3",
+      "questionTypeId": "chem10-qt15",
+      "content": "**Câu 3 (1,0 điểm):** Viết công thức Lewis cho các phân tử:\na) $\\text{Br}_2$\nb) $\\text{NH}_3$\nc) $\\text{CO}_2$\nd) $\\text{O}_2$",
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "TP.HCM",
+      "year": 2025,
+      "responseType": "constructed_response",
+      "points": 1,
+      "outcomeIds": [
+        "chem10-bond-covalent"
+      ],
+      "competency": "chemical_application",
+      "cognitiveLevel": "application",
+      "correctAnswer": "a) :Br-Br: (3 cặp riêng mỗi Br); b) H-N(H)-H (1 cặp riêng trên N); c) :O=C=O: (2 cặp riêng mỗi O); d) :O=O: (2 cặp riêng mỗi O)",
+      "acceptedAnswers": [
+        "a) :Br-Br: (3 cặp riêng mỗi Br); b) H-N(H)-H (1 cặp riêng trên N); c) :O=C=O: (2 cặp riêng mỗi O); d) :O=O: (2 cặp riêng mỗi O)"
+      ],
+      "validatorType": "manual"
+    }
+  ],
+  "solutions": [
+    {
+      "id": "sol-chem10-ltv-2025-q01",
+      "questionId": "chem10-ltv-2025-q01",
+      "recognition": "Orbital $s$ có dạng hình cầu đối xứng quanh tâm hạt nhân.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Nhận dạng hình học",
+          "explanation": "Đám mây hình cầu đối xứng theo mọi hướng trên ba trục $x, y, z$ là orbital $s$. Chọn A."
+        }
+      ],
+      "finalAnswer": "A"
+    },
+    {
+      "id": "sol-chem10-ltv-2025-q02",
+      "questionId": "chem10-ltv-2025-q02",
+      "recognition": "Quy luật biến đổi tuần hoàn từ trên xuống dưới trong một nhóm A.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Xét từ trên xuống dưới trong nhóm A",
+          "explanation": "Số lớp electron tăng nên bán kính nguyên tử tăng dần, lực hút electron lớp ngoài giảm nên độ âm điện giảm, tính phi kim giảm dần và tính kim loại tăng dần. Chọn C."
+        }
+      ],
+      "finalAnswer": "C"
+    },
+    {
+      "id": "sol-chem10-ltv-2025-q03",
+      "questionId": "chem10-ltv-2025-q03",
+      "recognition": "Hạt nhân gồm proton ($+$) và neutron (không mang điện).",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Phân tích cấu tạo hạt nhân",
+          "explanation": "Trong hạt nhân chỉ có hạt proton mang điện tích dương ($+1$); electron nằm ở lớp vỏ. Chọn D."
+        }
+      ],
+      "finalAnswer": "D",
+      "commonMistakes": [
+        "Đọc lướt bỏ sót chữ \"trong hạt nhân\" nên chọn nhầm A (proton và electron)."
+      ]
+    },
+    {
+      "id": "sol-chem10-ltv-2025-q04",
+      "questionId": "chem10-ltv-2025-q04",
+      "recognition": "Tính chất vật lí chung của tinh thể ion.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Giải thích cấu trúc",
+          "explanation": "Các ion trái dấu hút nhau rất mạnh bằng lực hút tĩnh điện tạo thành mạng tinh thể ion bền vững nên ở trạng thái rắn, nhiệt độ nóng chảy cao. Chọn B."
+        }
+      ],
+      "finalAnswer": "B"
+    },
+    {
+      "id": "sol-chem10-ltv-2025-q05",
+      "questionId": "chem10-ltv-2025-q05",
+      "recognition": "Định nghĩa đồng vị.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Định nghĩa SGK",
+          "explanation": "Đồng vị là những nguyên tử có cùng số proton nhưng khác nhau về số neutron (do đó khác số khối). Chọn D."
+        }
+      ],
+      "finalAnswer": "D"
+    },
+    {
+      "id": "sol-chem10-ltv-2025-q06",
+      "questionId": "chem10-ltv-2025-q06",
+      "recognition": "Đơn chất hai nguyên tử giống nhau luôn có hiệu độ âm điện bằng $0$.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Kiểm tra từng dãy",
+          "explanation": "Dãy B chỉ gồm các đơn chất phi kim $\\text{Cl}_2, \\text{O}_2, \\text{N}_2, \\text{F}_2$ đều có $\\Delta\\chi = 0 \\Rightarrow$ cộng hóa trị không phân cực. Chọn B."
+        }
+      ],
+      "finalAnswer": "B"
+    },
+    {
+      "id": "sol-chem10-ltv-2025-q07",
+      "questionId": "chem10-ltv-2025-q07",
+      "recognition": "Kim loại mạnh nhóm IIA kết hợp với phi kim rất mạnh nhóm VIIA.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Xác định bản chất nguyên tố",
+          "explanation": "$X$ là $\\text{Mg}$ (kim loại), $Y$ là $\\text{F}$ (phi kim điển hình nhất) $\\Rightarrow$ chuyển electron tạo thành hợp chất ion $\\text{MgF}_2$. Chọn D."
+        }
+      ],
+      "finalAnswer": "D"
+    },
+    {
+      "id": "sol-chem10-ltv-2025-q08",
+      "questionId": "chem10-ltv-2025-q08",
+      "recognition": "Nguyên tắc xếp chu kì.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Kết luận",
+          "explanation": "Nguyên tử của các nguyên tố cùng một chu kì có cùng số lớp electron. Chọn B."
+        }
+      ],
+      "finalAnswer": "B"
+    },
+    {
+      "id": "sol-chem10-ltv-2025-q09",
+      "questionId": "chem10-ltv-2025-q09",
+      "recognition": "Số phối trí trong mạng tinh thể lập phương tâm mặt $\\text{NaCl}$.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Kiến thức mạng tinh thể $\\text{NaCl}$",
+          "explanation": "Mỗi ion $\\text{Na}^+$ được bao quanh gần nhất bởi $6$ ion $\\text{Cl}^-$ (tạo hình bát diện) và ngược lại. Chọn D."
+        }
+      ],
+      "finalAnswer": "D"
+    },
+    {
+      "id": "sol-chem10-ltv-2025-q10",
+      "questionId": "chem10-ltv-2025-q10",
+      "recognition": "Định nghĩa liên kết ion.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Nhắc lại định nghĩa",
+          "explanation": "Liên kết ion hình thành bởi lực hút tĩnh điện giữa các ion mang điện tích trái dấu. Chọn C."
+        }
+      ],
+      "finalAnswer": "C"
+    },
+    {
+      "id": "sol-chem10-ltv-2025-q11",
+      "questionId": "chem10-ltv-2025-q11",
+      "recognition": "Viết cấu hình electron cho nguyên tố $Z = 14$.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Phân bố $14$ electron",
+          "explanation": "$1s^2 2s^2 2p^6 3s^2 3p^2$ (phân lớp $s$ tối đa $2$ e, $p$ tối đa $6$ e). Chọn A."
+        }
+      ],
+      "finalAnswer": "A"
+    },
+    {
+      "id": "sol-chem10-ltv-2025-q12",
+      "questionId": "chem10-ltv-2025-q12",
+      "recognition": "Nguyên tử có $7$ e lớp ngoài cùng có xu hướng nhận $1$ e.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Áp dụng quy tắc octet",
+          "explanation": "$X$ có $7$ e lớp ngoài cùng ($3s^2 3p^5$) nên nhận thêm $1$ electron để đạt $8$ e giống khí hiếm $\\text{Ar}$. Chọn A."
+        }
+      ],
+      "finalAnswer": "A"
+    },
+    {
+      "id": "sol-chem10-ltv-2025-q13",
+      "questionId": "chem10-ltv-2025-q13",
+      "recognition": "Quy ước kí hiệu nguyên tử ${}^A_Z \\text{X}$.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Đọc đúng vị trí chỉ số",
+          "explanation": "Chỉ số trên bên trái là số khối ($A$), chữ cái là kí hiệu nguyên tố ($\\text{X}$), chỉ số dưới bên trái là số hiệu nguyên tử ($Z$). Chọn A."
+        }
+      ],
+      "finalAnswer": "A"
+    },
+    {
+      "id": "sol-chem10-ltv-2025-q14",
+      "questionId": "chem10-ltv-2025-q14",
+      "recognition": "So sánh khối lượng chính xác của neutron và proton.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Kiểm tra số liệu",
+          "explanation": "$m_n \\approx 1{,}6748 \\times 10^{-27}\\text{ kg} > m_p \\approx 1{,}6726 \\times 10^{-27}\\text{ kg}$, nên phát biểu A sai. Chọn A."
+        }
+      ],
+      "finalAnswer": "A"
+    },
+    {
+      "id": "sol-chem10-ltv-2025-q15",
+      "questionId": "chem10-ltv-2025-q15",
+      "recognition": "Áp dụng công thức $\\overline{A} = \\frac{\\sum A_i \\cdot x_i}{100}$.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Thay số tính toán",
+          "explanation": "$\\overline{A} = \\frac{24 \\times 79{,}0 + 25 \\times 10{,}0 + 26 \\times 11{,}0}{100} = \\frac{1896 + 250 + 286}{100} = 24{,}32$. Chọn B."
+        }
+      ],
+      "finalAnswer": "B"
+    },
+    {
+      "id": "sol-chem10-ltv-2025-q16",
+      "questionId": "chem10-ltv-2025-q16",
+      "recognition": "Phát biểu quy tắc octet.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Nhắc lại quy tắc",
+          "explanation": "Hướng tới lớp vỏ $8$ e (hoặc $2$ e với He) giống cấu hình bền vững của nguyên tử khí hiếm gần kề. Chọn B."
+        }
+      ],
+      "finalAnswer": "B"
+    },
+    {
+      "id": "sol-chem10-ltv-2025-q17",
+      "questionId": "chem10-ltv-2025-q17",
+      "recognition": "Ý nghĩa vật lí của năng lượng liên kết $E_b$.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Kết luận",
+          "explanation": "$E_b$ là năng lượng cần thiết để phá vỡ $1\\text{ mol}$ liên kết đó ở thể khí nên đặc trưng cho độ bền liên kết. Chọn B."
+        }
+      ],
+      "finalAnswer": "B"
+    },
+    {
+      "id": "sol-chem10-ltv-2025-q18",
+      "questionId": "chem10-ltv-2025-q18",
+      "recognition": "Trong một chu kì, từ trái sang phải tính kim loại và tính base của hydroxide giảm dần.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Xác định chu kì 3",
+          "explanation": "$X$ ($\\text{Na}$), $Q$ ($\\text{Mg}$), $Z$ ($\\text{Al}$) cùng ở chu kì 3 với $Z_X < Z_Q < Z_Z$. Tính base tăng dần: $\\text{Al(OH)}_3 < \\text{Mg(OH)}_2 < \\text{NaOH}$. Chọn A."
+        }
+      ],
+      "finalAnswer": "A"
+    },
+    {
+      "id": "sol-chem10-ltv-2025-q19",
+      "questionId": "chem10-ltv-2025-q19",
+      "recognition": "Hạt nhân chỉ gồm proton (mang điện) và neutron (không mang điện).",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Tính số neutron",
+          "explanation": "$N = 24 - 12 = 12$ hạt. Chọn A."
+        }
+      ],
+      "finalAnswer": "A",
+      "commonMistakes": [
+        "Lầm tưởng đề cho tổng số hạt của toàn nguyên tử ($2P+N=24$) thay vì chỉ xét hạt nhân ($P+N=24$)."
+      ]
+    },
+    {
+      "id": "sol-chem10-ltv-2025-q20",
+      "questionId": "chem10-ltv-2025-q20",
+      "recognition": "Độ âm điện, bán kính, tính kim loại/phi kim tuần hoàn theo chu kì; khối lượng nguyên tử tăng liên tục nói chung.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Kết luận",
+          "explanation": "Khối lượng nguyên tử không biến đổi tuần hoàn (nói chung tăng đơn điệu theo $Z$). Chọn D."
+        }
+      ],
+      "finalAnswer": "D"
+    },
+    {
+      "id": "sol-chem10-ltv-2025-q21",
+      "questionId": "chem10-ltv-2025-q21",
+      "recognition": "Viết đầy đủ cấu hình của $X$ và $Y$ để xác định vị trí và tính chất.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Tìm $X$ và $Y$",
+          "explanation": "- $X$ có tổng $5$ e trên phân lớp $p$ $\\Rightarrow 1s^2 2s^2 2p^5$ ($Z=9$, $\\text{F}$): chu kì 2, nhóm VIIA, phi kim mạnh → a) Đúng.\n- $Y$ có $4$ lớp, $4s^1$ ở cuối $\\Rightarrow 1s^2 2s^2 2p^6 3s^2 3p^6 4s^1$ ($Z=19$, $\\text{K}$): ô $19$, nguyên tố $s$, kim loại mạnh → b) Đúng, c) Sai, d) Sai."
+        }
+      ],
+      "finalAnswer": "a) Đúng, b) Đúng, c) Sai, d) Sai"
+    },
+    {
+      "id": "sol-chem10-ltv-2025-q22",
+      "questionId": "chem10-ltv-2025-q22",
+      "recognition": "Xen phủ giữa AO $1s$ của $\\text{H}$ và AO $3p$ của $\\text{Cl}$ dọc theo trục nối hai hạt nhân tạo liên kết $\\sigma$.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Phân tích liên kết $\\text{HCl}$",
+          "explanation": "- H và Cl góp chung $1$ cặp e tạo liên kết đơn $\\sigma$ (không phải liên kết $\\pi$) → a) Đúng, b) Sai.\n- $\\Delta\\chi = 3{,}16 - 2{,}20 = 0{,}96 \\in [0{,}4; 1{,}7) \\Rightarrow$ liên kết CHT phân cực → c) Đúng.\n- Đây là sự xen phủ trục $s-p$, không phải xen phủ bên → d) Sai."
+        }
+      ],
+      "finalAnswer": "a) Đúng, b) Sai, c) Đúng, d) Sai"
+    },
+    {
+      "id": "sol-chem10-ltv-2025-q23",
+      "questionId": "chem10-ltv-2025-q23",
+      "recognition": "Kim loại $\\text{Ca}$ nhường $2$e lớp $4s^2$, phi kim $\\text{O}$ nhận $2$e vào $2p^4$ để đạt cấu hình khí hiếm bền.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Quá trình tạo ion $\\text{Ca}^{2+}$ ($0{,}25$ đ) & $\\text{O}^{2-}$ ($0{,}25$ đ)",
+          "explanation": "$\\text{Ca} \\rightarrow \\text{Ca}^{2+} + 2\\text{e}$ (nhường 2e lớp ngoài cùng để đạt lớp vỏ bền vững của $\\text{Ar}$).\n$\\text{O} + 2\\text{e} \\rightarrow \\text{O}^{2-}$ (nhận 2e để đạt $8$ e lớp ngoài cùng giống $\\text{Ne}$)."
+        },
+        {
+          "order": 2,
+          "title": "Cấu hình electron của hai ion ($0{,}5$ đ)",
+          "explanation": "$\\text{Ca}^{2+}$ ($18$ e): $1s^2 2s^2 2p^6 3s^2 3p^6$.\n$\\text{O}^{2-}$ ($10$ e): $1s^2 2s^2 2p^6$."
+        }
+      ],
+      "finalAnswer": "Ca → Ca²⁺ + 2e ([Ar]: 1s²2s²2p⁶3s²3p⁶); O + 2e → O²⁻ ([Ne]: 1s²2s²2p⁶)",
+      "rubric": [
+        {
+          "id": "ltv-tl1-1",
+          "description": "Viết đúng quá trình tạo cation: $\\text{Ca} \\rightarrow \\text{Ca}^{2+} + 2\\text{e}$",
+          "points": 0.25,
+          "evidence": [
+            "Ca -> Ca2+ + 2e"
+          ]
+        },
+        {
+          "id": "ltv-tl1-2",
+          "description": "Viết đúng quá trình tạo anion: $\\text{O} + 2\\text{e} \\rightarrow \\text{O}^{2-}$",
+          "points": 0.25,
+          "evidence": [
+            "O + 2e -> O2-"
+          ]
+        },
+        {
+          "id": "ltv-tl1-3",
+          "description": "Cấu hình electron $\\text{Ca}^{2+}$: $1s^2 2s^2 2p^6 3s^2 3p^6$",
+          "points": 0.25,
+          "evidence": [
+            "1s2 2s2 2p6 3s2 3p6"
+          ]
+        },
+        {
+          "id": "ltv-tl1-4",
+          "description": "Cấu hình electron $\\text{O}^{2-}$: $1s^2 2s^2 2p^6$",
+          "points": 0.25,
+          "evidence": [
+            "1s2 2s2 2p6"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sol-chem10-ltv-2025-q24",
+      "questionId": "chem10-ltv-2025-q24",
+      "recognition": "Thể hiện sự nhường–nhận electron, cân bằng số electron trao đổi và lực hút tĩnh điện tạo $\\text{Na}_2\\text{O}$.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Quá trình nhường và nhận electron ($0{,}5$ đ)",
+          "explanation": "$\\text{Na} \\rightarrow \\text{Na}^+ + 1\\text{e} \\quad (\\times 2)$\n$\\text{O} + 2\\text{e} \\rightarrow \\text{O}^{2-} \\quad (\\times 1)$"
+        },
+        {
+          "order": 2,
+          "title": "Kết hợp tĩnh điện và phương trình hóa học ($0{,}5$ đ)",
+          "explanation": "Các ion mang điện tích trái dấu hút nhau bằng lực hút tĩnh điện: $2\\text{Na}^+ + \\text{O}^{2-} \\rightarrow \\text{Na}_2\\text{O}$.\nPhương trình hóa học: $4\\text{Na} + \\text{O}_2 \\rightarrow 2\\text{Na}_2\\text{O}$. *(Lưu ý barem gốc: thiếu cân bằng trừ $0{,}25$ đ/câu).*"
+        }
+      ],
+      "finalAnswer": "2×(Na → Na⁺ + 1e); O + 2e → O²⁻; 2Na⁺ + O²⁻ → Na₂O; 4Na + O₂ → 2Na₂O",
+      "rubric": [
+        {
+          "id": "ltv-tl2-1",
+          "description": "Quá trình nhường e của Na nhân hệ số $2$: $\\text{Na} \\rightarrow \\text{Na}^+ + 1\\text{e} \\ (\\times 2)$",
+          "points": 0.25,
+          "evidence": [
+            "Na -> Na+ + 1e"
+          ]
+        },
+        {
+          "id": "ltv-tl2-2",
+          "description": "Quá trình nhận e của O nhân hệ số $1$: $\\text{O} + 2\\text{e} \\rightarrow \\text{O}^{2-} \\ (\\times 1)$",
+          "points": 0.25,
+          "evidence": [
+            "O + 2e -> O2-"
+          ]
+        },
+        {
+          "id": "ltv-tl2-3",
+          "description": "Tương tác tĩnh điện tạo phân tử: $2\\text{Na}^+ + \\text{O}^{2-} \\rightarrow \\text{Na}_2\\text{O}$",
+          "points": 0.25,
+          "evidence": [
+            "2Na+ + O2- -> Na2O"
+          ]
+        },
+        {
+          "id": "ltv-tl2-4",
+          "description": "Phương trình hóa học cân bằng đúng: $4\\text{Na} + \\text{O}_2 \\rightarrow 2\\text{Na}_2\\text{O}$",
+          "points": 0.25,
+          "evidence": [
+            "4Na + O2 -> 2Na2O"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sol-chem10-ltv-2025-q25",
+      "questionId": "chem10-ltv-2025-q25",
+      "recognition": "Biểu diễn đủ liên kết (gạch nối) và toàn bộ các cặp electron hóa trị riêng (dấu chấm) thỏa mãn octet.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "a) Phân tử $\\text{Br}_2$ ($0{,}25$ đ)",
+          "explanation": "Mỗi $\\text{Br}$ (7e ngoài cùng) góp 1e tạo $1$ liên kết đơn $\\text{Br–Br}$ và còn $3$ cặp electron riêng trên mỗi nguyên tử $\\text{Br}$."
+        },
+        {
+          "order": 2,
+          "title": "b) Phân tử $\\text{NH}_3$ ($0{,}25$ đ)",
+          "explanation": "$\\text{N}$ (5e ngoài cùng) tạo $3$ liên kết đơn với $3$ $\\text{H}$ và còn $1$ cặp electron riêng trên nguyên tử $\\text{N}$."
+        },
+        {
+          "order": 3,
+          "title": "c) Phân tử $\\text{CO}_2$ ($0{,}25$ đ)",
+          "explanation": "$\\text{O}=\\text{C}=\\text{O}$: hai liên kết đôi, trên mỗi nguyên tử $\\text{O}$ còn $2$ cặp electron riêng; $\\text{C}$ không còn electron riêng."
+        },
+        {
+          "order": 4,
+          "title": "d) Phân tử $\\text{O}_2$ ($0{,}25$ đ)",
+          "explanation": "$\\text{O}=\\text{O}$: một liên kết đôi, trên mỗi nguyên tử $\\text{O}$ còn $2$ cặp electron riêng."
+        }
+      ],
+      "finalAnswer": "Đúng đầy đủ cặp e dùng chung (nối gạch) và tất cả cặp e hóa trị riêng cho cả 4 chất Br₂, NH₃, CO₂, O₂ (0,25đ/CT).",
+      "rubric": [
+        {
+          "id": "ltv-tl3-1",
+          "description": "Công thức Lewis đúng của $\\text{Br}_2$ (1 liên kết đơn + 3 cặp e riêng mỗi Br)",
+          "points": 0.25,
+          "evidence": [
+            "Br-Br với 6 cặp e riêng"
+          ]
+        },
+        {
+          "id": "ltv-tl3-2",
+          "description": "Công thức Lewis đúng của $\\text{NH}_3$ (3 liên kết N–H + 1 cặp e riêng trên N)",
+          "points": 0.25,
+          "evidence": [
+            "NH3 có 1 cặp e riêng trên N"
+          ]
+        },
+        {
+          "id": "ltv-tl3-3",
+          "description": "Công thức Lewis đúng của $\\text{CO}_2$ ($\\text{O}=\\text{C}=\\text{O}$ + 2 cặp e riêng mỗi O)",
+          "points": 0.25,
+          "evidence": [
+            "O=C=O với 2 cặp e riêng mỗi O"
+          ]
+        },
+        {
+          "id": "ltv-tl3-4",
+          "description": "Công thức Lewis đúng của $\\text{O}_2$ ($\\text{O}=\\text{O}$ + 2 cặp e riêng mỗi O)",
+          "points": 0.25,
+          "evidence": [
+            "O=O với 2 cặp e riêng mỗi O"
+          ]
+        }
+      ],
+      "commonMistakes": [
+        "Quên chấm các cặp electron hóa trị riêng (như thế mới chỉ là công thức cấu tạo chứ chưa phải công thức Lewis)."
+      ]
+    }
+  ]
+}

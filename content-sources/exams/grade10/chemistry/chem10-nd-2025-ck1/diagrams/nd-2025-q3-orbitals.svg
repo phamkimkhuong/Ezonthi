@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 172" width="600" height="172" role="img" aria-label="Bốn hình dạng orbital nguyên tử Hình 1, Hình 2, Hình 3, Hình 4">
+  <defs>
+    <radialGradient id="ndGray" cx="35%" cy="35%" r="65%">
+      <stop offset="0%" stop-color="#f1f5f9" /><stop offset="100%" stop-color="#475569" />
+    </radialGradient>
+  </defs>
+  <rect width="600" height="172" rx="12" fill="#ffffff" />
+  <style>
+    .cap { font-family: system-ui, sans-serif; font-size: 13px; font-weight: 800; fill: #0f172a; text-anchor: middle; }
+    .ax { font-family: serif; font-size: 12px; font-style: italic; font-weight: 700; fill: #334155; }
+  </style>
+  
+    <line x1="75" y1="126" x2="75" y2="20" stroke="#334155" stroke-width="1.2" />
+    <line x1="27" y1="78" x2="123" y2="78" stroke="#334155" stroke-width="1.2" />
+    <line x1="103" y1="50" x2="43" y2="110" stroke="#334155" stroke-width="1.2" />
+    <text x="80" y="22" class="ax">z</text>
+    <text x="125" y="82" class="ax">y</text>
+    <text x="37" y="114" class="ax">x</text>
+  
+    <line x1="225" y1="126" x2="225" y2="20" stroke="#334155" stroke-width="1.2" />
+    <line x1="177" y1="78" x2="273" y2="78" stroke="#334155" stroke-width="1.2" />
+    <line x1="253" y1="50" x2="193" y2="110" stroke="#334155" stroke-width="1.2" />
+    <text x="230" y="22" class="ax">z</text>
+    <text x="275" y="82" class="ax">y</text>
+    <text x="187" y="114" class="ax">x</text>
+  
+    <line x1="375" y1="126" x2="375" y2="20" stroke="#334155" stroke-width="1.2" />
+    <line x1="327" y1="78" x2="423" y2="78" stroke="#334155" stroke-width="1.2" />
+    <line x1="403" y1="50" x2="343" y2="110" stroke="#334155" stroke-width="1.2" />
+    <text x="380" y="22" class="ax">z</text>
+    <text x="425" y="82" class="ax">y</text>
+    <text x="337" y="114" class="ax">x</text>
+  
+    <line x1="525" y1="126" x2="525" y2="20" stroke="#334155" stroke-width="1.2" />
+    <line x1="477" y1="78" x2="573" y2="78" stroke="#334155" stroke-width="1.2" />
+    <line x1="553" y1="50" x2="493" y2="110" stroke="#334155" stroke-width="1.2" />
+    <text x="530" y="22" class="ax">z</text>
+    <text x="575" y="82" class="ax">y</text>
+    <text x="487" y="114" class="ax">x</text>
+  
+  <!-- Hình 1: s -->
+  <circle cx="75" cy="78" r="22" fill="url(#ndGray)" stroke="#334155" stroke-width="1.2" />
+  <text x="75" y="152" class="cap">Hình 1</text>
+
+  <!-- Hình 2: p dọc trục y (nằm ngang) -->
+  <path d="M225,78 C210,63 182,65 182,78 C182,91 210,93 225,78 C240,63 268,65 268,78 C268,91 240,93 225,78 Z" fill="url(#ndGray)" fill-opacity="0.88" stroke="#1e293b" stroke-width="1.2" />
+  <text x="225" y="152" class="cap">Hình 2</text>
+
+  <!-- Hình 3: p dọc trục x (chéo) -->
+  <g transform="rotate(45 375 78)">
+    <path d="M375,78 C360,63 362,36 375,36 C388,36 390,63 375,78 C360,93 362,120 375,120 C388,120 390,93 375,78 Z" fill="url(#ndGray)" fill-opacity="0.88" stroke="#1e293b" stroke-width="1.2" />
+  </g>
+  <text x="375" y="152" class="cap">Hình 3</text>
+
+  <!-- Hình 4: p dọc trục z -->
+  <path d="M525,78 C510,63 512,34 525,34 C538,34 540,63 525,78 C510,93 512,122 525,122 C538,122 540,93 525,78 Z" fill="url(#ndGray)" fill-opacity="0.88" stroke="#1e293b" stroke-width="1.2" />
+  <text x="525" y="152" class="cap">Hình 4</text>
+</svg>
