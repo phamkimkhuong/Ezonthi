@@ -165,6 +165,11 @@ assessmentSolutions.push(...midtermExpansionSeeds.map(item => ({
 })));
 exams.push(...readExportedArray(path.join(dataDirectory, 'assessments', 'semester2', 'exams.ts'), 'g10MathSemester2AssessmentExams'));
 
+const assessmentBlueprints = [
+  ...readExportedArray(path.join(dataDirectory, 'assessments', 'blueprints.ts'), 'g10MathSemester1AssessmentBlueprints'),
+  ...readExportedArray(path.join(dataDirectory, 'assessments', 'semester2', 'blueprints.ts'), 'g10MathSemester2AssessmentBlueprints')
+];
+
 const responseTypeOf = question => {
   if (question.responseType) return question.responseType;
   if (Array.isArray(question.options)) return 'single_choice';
@@ -409,13 +414,15 @@ for (const topic of topics) {
 
 const assessmentQuestionById = new Map(assessmentQuestions.map(item => [item.id, item]));
 const assessmentSolutionByQuestionId = new Map(assessmentSolutions.map(item => [item.questionId, item]));
-const referencedAssessmentIds = new Set();
+const assessmentBlueprintById = new Map(assessmentBlueprints.map(item => [item.id, item]));
 const assessmentBlueprintIds = new Set([
   'math10-blueprint-midterm1-auto-v2',
   'math10-blueprint-final1-auto-v2',
   'math10-blueprint-midterm2-auto-v2',
-  'math10-blueprint-final2-v1'
+  'math10-blueprint-final2-v1',
+  ...assessmentBlueprints.map(item => item.id).filter(Boolean)
 ]);
+const referencedAssessmentIds = new Set();
 const officialPeriodicExams = [];
 for (const exam of exams) {
   if (!Array.isArray(exam.questionIds) || exam.questionIds.length === 0) errors.push(`${exam.id}: đề chưa có câu hỏi.`);
@@ -435,7 +442,51 @@ for (const exam of exams) {
     }
   }
   if (typeof exam.totalPoints === 'number' && Math.abs(calculatedPoints - exam.totalPoints) > 1e-9) errors.push(`${exam.id}: tổng points câu hỏi là ${calculatedPoints}, khác totalPoints=${exam.totalPoints}.`);
-  if (['midterm', 'final'].includes(exam.kind)) {
+  if (exam.sourceDocuments !== undefined) {
+    if (!Array.isArray(exam.sourceDocuments)) {
+      errors.push(`${exam.id}: sourceDocuments phải là mảng.`);
+    } else {
+      const seenDocPaths = new Set();
+      for (const doc of exam.sourceDocuments) {
+        if (!doc || typeof doc.label !== 'string' || !doc.label.trim() || typeof doc.path !== 'string' || !doc.path.trim()) {
+          errors.push(`${exam.id}: mỗi phần tử sourceDocuments cần đủ label và path.`);
+          continue;
+        }
+        if (doc.kind !== 'exam_page' && doc.kind !== 'answer_key') {
+          errors.push(`${exam.id}: sourceDocuments.kind không hợp lệ (${doc.kind}).`);
+        }
+        if (seenDocPaths.has(doc.path)) {
+          errors.push(`${exam.id}: trùng đường dẫn sourceDocuments (${doc.path}).`);
+        }
+        seenDocPaths.add(doc.path);
+      }
+    }
+  }
+  if (exam.examOrigin === 'official_reference') {
+    if (!exam.province?.trim() || !exam.sourceOrganization?.trim() || !exam.academicYear?.trim()) {
+      errors.push(`${exam.id}: đề official_reference thiếu province, sourceOrganization hoặc academicYear.`);
+    }
+    const blueprint = assessmentBlueprintById.get(exam.blueprintId);
+    if (!blueprint) {
+      errors.push(`${exam.id}: thiếu blueprint tỉnh/trường ${exam.blueprintId}.`);
+    } else {
+      const examQuestionsList = (exam.questionIds ?? []).map(id => assessmentQuestionById.get(id)).filter(Boolean);
+      for (const section of blueprint.sections ?? []) {
+        const matched = examQuestionsList.filter(q => (
+          section.responseType === 'multiple_choice'
+            ? q.responseType === 'single_choice'
+            : q.responseType === section.responseType
+        ));
+        const sectionPoints = matched.reduce((sum, q) => sum + (q.points ?? 1), 0);
+        if (matched.length !== section.itemCount) {
+          errors.push(`${exam.id}/${section.id}: cần ${section.itemCount} câu, hiện có ${matched.length}.`);
+        }
+        if (Math.abs(sectionPoints - (section.points ?? 0)) > 1e-6) {
+          errors.push(`${exam.id}/${section.id}: cần ${section.points} điểm, hiện có ${sectionPoints}.`);
+        }
+      }
+    }
+  } else if (['midterm', 'final'].includes(exam.kind)) {
     officialPeriodicExams.push({ exam, responseCounts, difficultyCounts });
     if (exam.duration !== 90) errors.push(`${exam.id}: đề định kỳ phải có thời lượng 90 phút.`);
     if ((exam.questionIds ?? []).length !== 22) errors.push(`${exam.id}: đề định kỳ chấm tự động phải có đúng 22 câu hiển thị.`);
@@ -472,6 +523,38 @@ for (const question of assessmentQuestions) {
   if (!assessmentSolutionByQuestionId.has(question.id)) errors.push(`${question.id}: câu kiểm tra thiếu lời giải.`);
   if (!referencedAssessmentIds.has(question.id)) warnings.push(`${question.id}: chưa được đề nào sử dụng.`);
   if (question.points === undefined) warnings.push(`${question.id}: chưa khai báo points, runtime sẽ dùng trọng số mặc định.`);
+  const solution = assessmentSolutionByQuestionId.get(question.id);
+  if (!topicById.has(question.topicId)) errors.push(`${question.id}: topicId không tồn tại (${question.topicId}).`);
+  if (question.questionTypeId && !typeById.has(question.questionTypeId)) errors.push(`${question.id}: questionTypeId không tồn tại (${question.questionTypeId}).`);
+  if (question.responseType === 'single_choice' && question.validatorType === 'choice') {
+    if (!Array.isArray(question.options) || question.options.length !== 4) errors.push(`${question.id}: câu lựa chọn phải có đúng 4 phương án.`);
+    if (!['A', 'B', 'C', 'D'].includes(question.correctAnswer)) errors.push(`${question.id}: đáp án lựa chọn phải là A, B, C hoặc D.`);
+    if (solution && !String(solution.finalAnswer).startsWith(`${question.correctAnswer}`)) {
+      errors.push(`${question.id}: finalAnswer lời giải (${solution.finalAnswer}) không khớp đáp án ${question.correctAnswer}.`);
+    }
+  }
+  if (question.responseType === 'constructed_response' && question.validatorType === 'manual') {
+    const rubricSum = (solution?.rubric ?? []).reduce((sum, item) => sum + (item.points ?? 0), 0);
+    if (!solution?.rubric?.length || Math.abs(rubricSum - (question.points ?? 0)) > 1e-6) {
+      errors.push(`${question.id}: câu tự luận mở cần rubric có tổng điểm (${rubricSum}) bằng điểm câu (${question.points}).`);
+    }
+  }
+  const assessmentMedia = [
+    ...(Array.isArray(question.stimulus?.media) ? question.stimulus.media : []),
+    ...(Array.isArray(question.media) ? question.media : [])
+  ];
+  for (const media of assessmentMedia) {
+    if (!media?.id?.trim()) errors.push(`${question.id}: media thiếu id.`);
+    else if (mediaIds.has(media.id)) errors.push(`${question.id}: media id bị trùng ${media.id}.`);
+    else mediaIds.add(media.id);
+    if (!media?.alt?.trim()) errors.push(`${question.id}: media thiếu alt.`);
+    if (!media?.src?.trim()) errors.push(`${question.id}: media thiếu src.`);
+    else if (media.src.startsWith('/')) {
+      const assetPath = path.resolve(publicDirectory, media.src.slice(1));
+      if (!assetPath.startsWith(`${publicDirectory}${path.sep}`)) errors.push(`${question.id}: đường dẫn media nằm ngoài public.`);
+      else if (!fs.existsSync(assetPath)) errors.push(`${question.id}: không tìm thấy media ${media.src}.`);
+    }
+  }
 }
 for (const seed of midtermExpansionSeeds) {
   if (!seed.recognition?.trim()) errors.push(`${seed.id}: lời giải mở rộng thiếu dấu hiệu nhận biết.`);

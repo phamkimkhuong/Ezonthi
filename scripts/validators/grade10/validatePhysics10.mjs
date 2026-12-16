@@ -220,8 +220,7 @@ const assessmentQuestions = [
   ...readExport(path.join(physicsRoot, 'assessments', 'midterm2', 'questionsFormA.ts'), 'physicsMidterm2QuestionsFormA'),
   ...readExport(path.join(physicsRoot, 'assessments', 'midterm2', 'questionsFormB.ts'), 'physicsMidterm2QuestionsFormB'),
   ...readExport(path.join(physicsRoot, 'assessments', 'final2', 'questionsFormA.ts'), 'physicsFinal2QuestionsFormA'),
-  ...readExport(path.join(physicsRoot, 'assessments', 'final2', 'questionsFormB.ts'), 'physicsFinal2QuestionsFormB'),
-  ...readExport(path.join(physicsRoot, 'assessments', 'provincial', 'hauLoc1Questions.ts'), 'hauLoc1Ck1Questions')
+  ...readExport(path.join(physicsRoot, 'assessments', 'final2', 'questionsFormB.ts'), 'physicsFinal2QuestionsFormB')
 ];
 const assessmentSolutions = [
   ...readExport(path.join(physicsRoot, 'assessments', 'midterm1', 'solutionsFormA.ts'), 'physicsMidterm1SolutionsFormA'),
@@ -231,8 +230,7 @@ const assessmentSolutions = [
   ...readExport(path.join(physicsRoot, 'assessments', 'midterm2', 'solutionsFormA.ts'), 'physicsMidterm2SolutionsFormA'),
   ...readExport(path.join(physicsRoot, 'assessments', 'midterm2', 'solutionsFormB.ts'), 'physicsMidterm2SolutionsFormB'),
   ...readExport(path.join(physicsRoot, 'assessments', 'final2', 'solutionsFormA.ts'), 'physicsFinal2SolutionsFormA'),
-  ...readExport(path.join(physicsRoot, 'assessments', 'final2', 'solutionsFormB.ts'), 'physicsFinal2SolutionsFormB'),
-  ...readExport(path.join(physicsRoot, 'assessments', 'provincial', 'hauLoc1Solutions.ts'), 'hauLoc1Ck1Solutions')
+  ...readExport(path.join(physicsRoot, 'assessments', 'final2', 'solutionsFormB.ts'), 'physicsFinal2SolutionsFormB')
 ];
 const topics = moduleData.flatMap(module => module.topics);
 const types = moduleData.flatMap(module => module.types);
@@ -254,15 +252,13 @@ const exams = [
   ...readExport(path.join(physicsRoot, 'assessments', 'exams', 'midterm1.ts'), 'physicsMidterm1Exams'),
   ...readExport(path.join(physicsRoot, 'assessments', 'exams', 'final1.ts'), 'physicsFinal1Exams'),
   ...readExport(path.join(physicsRoot, 'assessments', 'exams', 'midterm2.ts'), 'physicsMidterm2Exams'),
-  ...readExport(path.join(physicsRoot, 'assessments', 'exams', 'final2.ts'), 'physicsFinal2Exams'),
-  ...readExport(path.join(physicsRoot, 'assessments', 'provincial', 'exams.ts'), 'physicsProvincialExams')
+  ...readExport(path.join(physicsRoot, 'assessments', 'exams', 'final2.ts'), 'physicsFinal2Exams')
 ];
 const assessmentBlueprints = [
   readExport(path.join(physicsRoot, 'assessments', 'blueprints', 'midterm1.ts'), 'physicsMidterm1Blueprint'),
   readExport(path.join(physicsRoot, 'assessments', 'blueprints', 'final1.ts'), 'physicsFinal1Blueprint'),
   readExport(path.join(physicsRoot, 'assessments', 'blueprints', 'midterm2.ts'), 'physicsMidterm2Blueprint'),
-  readExport(path.join(physicsRoot, 'assessments', 'blueprints', 'final2.ts'), 'physicsFinal2Blueprint'),
-  ...readExport(path.join(physicsRoot, 'assessments', 'provincial', 'blueprints.ts'), 'physicsProvincialBlueprints')
+  readExport(path.join(physicsRoot, 'assessments', 'blueprints', 'final2.ts'), 'physicsFinal2Blueprint')
 ];
 
 const errors = [];

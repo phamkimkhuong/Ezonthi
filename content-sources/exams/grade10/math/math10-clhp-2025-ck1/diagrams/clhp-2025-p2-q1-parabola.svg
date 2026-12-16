@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 420" role="img" aria-labelledby="title desc">
+  <title id="title">Đồ thị hàm số bậc hai có đỉnh I(-3/2; -3/2)</title>
+  <desc id="desc">Parabol bề lõm quay lên có trục đối xứng x bằng âm 3 phần 2, đỉnh có tung độ âm 3 phần 2 và cắt trục tung tại 3.</desc>
+  <rect width="640" height="420" rx="24" fill="#f8fafc"/>
+  <g transform="translate(360 220)" font-family="Arial,sans-serif">
+    <path d="M-240 0H180M0 155V-185" stroke="#334155" stroke-width="2.5"/>
+    <path d="M180 0l-11-6v12zM0-185l-6 11h12z" fill="#334155"/>
+    <!-- f(x) = 2x^2 + 6x + 3 -> scale 1 unit = 48px: vertex (-1.5, -1.5) -> (-72, 72); (0,3) -> (0, -144); (-3,3) -> (-144, -144) -->
+    <path d="M-156,-201 Q-72,345 12,-201" fill="none" stroke="#2563eb" stroke-width="4"/>
+    <line x1="-72" y1="0" x2="-72" y2="72" stroke="#475569" stroke-width="2" stroke-dasharray="6 5"/>
+    <line x1="-72" y1="72" x2="0" y2="72" stroke="#475569" stroke-width="2" stroke-dasharray="6 5"/>
+    <g fill="#0f172a" font-size="16" font-weight="700">
+      <text x="10" y="22">O</text>
+      <circle cx="-72" cy="72" r="4.5" fill="#2563eb"/><text x="-84" y="96">I</text>
+      <circle cx="0" cy="-144" r="4.5" fill="#2563eb"/><text x="10" y="-138">3</text>
+      <text x="-88" y="-12" text-anchor="middle">-3/2</text>
+      <text x="10" y="77">-3/2</text>
+      <text x="184" y="18">x</text>
+      <text x="-20" y="-175">y</text>
+    </g>
+  </g>
+</svg>

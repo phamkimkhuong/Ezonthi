@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 420" role="img" aria-labelledby="title desc">
+  <title id="title">Đồ thị hàm số bậc hai có đỉnh I(1; -2)</title>
+  <desc id="desc">Parabol bề lõm quay lên có đỉnh tại hoành độ 1, tung độ âm 2 và cắt trục tung tại âm 1.</desc>
+  <rect width="640" height="420" rx="24" fill="#f8fafc"/>
+  <g transform="translate(260 190)" font-family="Arial,sans-serif">
+    <g stroke="#e2e8f0" stroke-width="1">
+      <path d="M-160-120H240M-160-60H240M-160 60H240M-160 120H240"/>
+      <path d="M-120-150V180M-60-150V180M60-150V180M120-150V180M180-150V180"/>
+    </g>
+    <path d="M-170 0H260M0 185V-155" stroke="#334155" stroke-width="2.5"/>
+    <path d="M260 0l-11-6v12zM0-155l-6 11h12z" fill="#334155"/>
+    <!-- y = x^2 - 2x - 1, scale 1 unit = 60px (Ox right +, Oy up -60) -->
+    <path d="M-66,-144.6 Q60,360 186,-144.6" fill="none" stroke="#2563eb" stroke-width="4"/>
+    <line x1="60" y1="0" x2="60" y2="120" stroke="#475569" stroke-width="2" stroke-dasharray="6 5"/>
+    <line x1="0" y1="120" x2="60" y2="120" stroke="#475569" stroke-width="2" stroke-dasharray="6 5"/>
+    <g fill="#0f172a" font-size="16" font-weight="700">
+      <text x="-18" y="20">O</text>
+      <text x="55" y="-10">1</text>
+      <text x="-28" y="65">-1</text>
+      <text x="-28" y="125">-2</text>
+      <text x="266" y="18">x</text>
+      <text x="-20" y="-145">y</text>
+      <circle cx="60" cy="120" r="4.5" fill="#2563eb"/>
+      <circle cx="0" cy="60" r="4.5" fill="#2563eb"/>
+    </g>
+  </g>
+</svg>

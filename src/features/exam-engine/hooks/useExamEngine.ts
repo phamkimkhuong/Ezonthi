@@ -5,6 +5,7 @@ import { useAppStore } from '@/services/store';
 import { storageService } from '@/services/storage';
 import { progressService } from '@/services/progressService';
 import { proofImageService } from '@/services/proofImageService';
+import { examDataService } from '@/services/examDataService';
 import { logCustomEvent } from '@/services/firebase';
 import { getQuestionTypes, getMockExams, getAssessmentBlueprints, getTopics, getQuestions, getPracticeQuestions, isSubjectDataLoaded } from '@/data';
 import { AiEvaluation, Question, ExamResult, ProofImage, StructuredAnswer, UserAttempt, ActiveExamSession, ExamSummaryMap } from '@/types';
@@ -19,15 +20,24 @@ export const useExamEngine = () => {
   const [searchParams] = useSearchParams();
   void isLoadingData;
 
+  const [examDataVersion, setExamDataVersion] = useState(0);
+  useEffect(() => examDataService.subscribe(() => setExamDataVersion(v => v + 1)), []);
+
   const isCourseLoaded = isSubjectDataLoaded(selectedGrade, selectedSubject);
   const subjectQuestionTypes = getQuestionTypes(selectedGrade, selectedSubject);
   const subjectTopics = getTopics(selectedGrade, selectedSubject);
-  const mockExamsList = getMockExams(selectedGrade, selectedSubject);
-  const subjectAssessmentBlueprints = getAssessmentBlueprints(selectedGrade, selectedSubject);
-  const allSubjectQuestions = useMemo(
-    () => (isCourseLoaded ? getQuestions(selectedGrade, selectedSubject) : []),
-    [selectedGrade, selectedSubject, isCourseLoaded]
-  );
+  const mockExamsList = useMemo(() => {
+    void examDataVersion;
+    return isCourseLoaded ? getMockExams(selectedGrade, selectedSubject) : [];
+  }, [selectedGrade, selectedSubject, isCourseLoaded, examDataVersion]);
+  const subjectAssessmentBlueprints = useMemo(() => {
+    void examDataVersion;
+    return isCourseLoaded ? getAssessmentBlueprints(selectedGrade, selectedSubject) : [];
+  }, [selectedGrade, selectedSubject, isCourseLoaded, examDataVersion]);
+  const allSubjectQuestions = useMemo(() => {
+    void examDataVersion;
+    return isCourseLoaded ? getQuestions(selectedGrade, selectedSubject) : [];
+  }, [selectedGrade, selectedSubject, isCourseLoaded, examDataVersion]);
   const allPracticeQuestions = useMemo(
     () => (isCourseLoaded ? getPracticeQuestions(selectedGrade, selectedSubject) : []),
     [selectedGrade, selectedSubject, isCourseLoaded]
@@ -127,6 +137,8 @@ export const useExamEngine = () => {
   const [activeSessions, setActiveSessions] = useState<ActiveExamSession[]>([]);
   const [examSummaryMap, setExamSummaryMap] = useState<ExamSummaryMap>({});
   const [isLoadingReview, setIsLoadingReview] = useState<boolean>(false);
+  const [isLoadingExamPackage, setIsLoadingExamPackage] = useState<boolean>(false);
+  const [examLoadError, setExamLoadError] = useState<string | null>(null);
   const [examResult, setExamResult] = useState<ExamResult | null>(null);
   const examResultRef = useRef<ExamResult | null>(null);
   useEffect(() => {
@@ -216,15 +228,20 @@ export const useExamEngine = () => {
   }, [user, examState]);
 
   useEffect(() => {
+    setExamLoadError(null);
     const exams = getMockExams(selectedGrade, selectedSubject);
     if (exams.length > 0) {
       const requestedExamId = searchParams.get('examId');
       const matched = requestedExamId ? exams.find(exam => exam.id === requestedExamId) : undefined;
-      setSelectedExamId(matched ? matched.id : exams[0].id);
+      if (matched) {
+        setSelectedExamId(matched.id);
+      } else {
+        setSelectedExamId(prev => (prev && exams.some(exam => exam.id === prev) ? prev : exams[0].id));
+      }
     } else {
       setSelectedExamId('');
     }
-  }, [selectedSubject, selectedGrade, searchParams]);
+  }, [selectedSubject, selectedGrade, searchParams, examDataVersion]);
 
   const currentExam = useMemo(() => {
     return mockExamsList.find(exam => exam.id === selectedExamId) || mockExamsList[0];
@@ -431,52 +448,97 @@ export const useExamEngine = () => {
     storageService.saveActiveExamSession(currentUserId, session);
   }, [examState, currentExam, examQuestions, answers, finalAnswers, timeLeft, timeSpent, user, selectedSubject, selectedGrade]);
 
-  const handleStartExam = () => {
+  const handleStartExam = async () => {
+    if (isLoadingExamPackage) return;
     const currentUserId = user?.uid || 'guest';
-    if (currentExam) {
-      storageService.clearActiveExamSession(currentUserId, currentExam.id);
-      setActiveSessions(prev => prev.filter(s => s.sourceExamId !== currentExam.id));
-      if (user && user.uid !== 'guest') {
-        void progressService.deleteActiveExamSessionFromFirestore(user.uid, currentExam.id);
+    setIsLoadingExamPackage(true);
+    setExamLoadError(null);
+    try {
+      let nextQuestions: Question[] = [];
+      let nextDuration = durationMinutes;
+
+      if (currentExam) {
+        const bundledQuestions = getQuestions(selectedGrade, selectedSubject);
+        const bundledMap = new Map(bundledQuestions.map(q => [q.id, q]));
+        const hasMissingQuestions = currentExam.questionIds.some(id => !bundledMap.has(id));
+
+        if (currentExam.dataSource === 'r2' || hasMissingQuestions) {
+          const pkg = await examDataService.loadExamPackage(selectedGrade, selectedSubject, currentExam);
+          const pkgMap = new Map(pkg.questions.map(q => [q.id, q]));
+          nextQuestions = currentExam.questionIds
+            .map(id => pkgMap.get(id) ?? bundledMap.get(id))
+            .filter((q): q is Question => q !== undefined);
+        } else {
+          nextQuestions = currentExam.questionIds
+            .map(id => bundledMap.get(id))
+            .filter((q): q is Question => q !== undefined);
+        }
+
+        if (nextQuestions.length === 0) {
+          throw new Error('Đề thi chưa có danh sách câu hỏi hợp lệ.');
+        }
+
+        storageService.clearActiveExamSession(currentUserId, currentExam.id);
+        setActiveSessions(prev => prev.filter(s => s.sourceExamId !== currentExam.id));
+        if (user && user.uid !== 'guest') {
+          void progressService.deleteActiveExamSessionFromFirestore(user.uid, currentExam.id);
+        }
+        nextDuration = currentExam.duration;
       }
+
+      setExamQuestions(nextQuestions);
+      setTimeLeft(nextDuration * 60);
+      setAnswers({});
+      setFinalAnswers({});
+      clearAllProofImages();
+      setIsSubmittingExam(false);
+      setExamSubmitError(null);
+      setTimeSpent(0);
+      setExamState('testing');
+    } catch (err) {
+      setExamLoadError(err instanceof Error ? err.message : 'Không thể tải dữ liệu đề thi. Vui lòng thử lại.');
+    } finally {
+      setIsLoadingExamPackage(false);
     }
-    if (currentExam) {
-      const questionsForExam = currentExam.questionIds
-        .map(id => getQuestions(selectedGrade, selectedSubject).find(q => q.id === id))
-        .filter((q): q is Question => q !== undefined);
-      setExamQuestions(questionsForExam);
-      setTimeLeft(currentExam.duration * 60);
-    } else {
-      setExamQuestions([]);
-      setTimeLeft(durationMinutes * 60);
-    }
-    setAnswers({});
-    setFinalAnswers({});
-    clearAllProofImages();
-    setIsSubmittingExam(false);
-    setExamSubmitError(null);
-    setTimeSpent(0);
-    setExamState('testing');
   };
 
-  const handleResumeExam = (sessionToResume?: ActiveExamSession) => {
+  const handleResumeExam = async (sessionToResume?: ActiveExamSession) => {
+    if (isLoadingExamPackage) return;
     const targetSession = sessionToResume || activeSessions.find(s => s.sourceExamId === selectedExamId);
     if (!targetSession) return;
 
-    const allQuestions = getQuestions(targetSession.grade, targetSession.subjectId);
-    const questionsForExam = targetSession.questionIds
-      .map(id => allQuestions.find(q => q.id === id))
-      .filter((q): q is Question => q !== undefined);
+    setIsLoadingExamPackage(true);
+    setExamLoadError(null);
+    try {
+      await examDataService.ensurePackagesForQuestionIds(
+        targetSession.grade,
+        targetSession.subjectId,
+        targetSession.questionIds
+      );
+      const allQuestions = getQuestions(targetSession.grade, targetSession.subjectId);
+      const questionMap = new Map(allQuestions.map(q => [q.id, q]));
+      const questionsForExam = targetSession.questionIds
+        .map(id => questionMap.get(id))
+        .filter((q): q is Question => q !== undefined);
 
-    setSelectedExamId(targetSession.sourceExamId);
-    setExamQuestions(questionsForExam);
-    setAnswers(targetSession.answers || {});
-    setFinalAnswers(targetSession.finalAnswers || {});
-    setTimeLeft(targetSession.timeLeft);
-    setTimeSpent(targetSession.timeSpent);
-    setIsSubmittingExam(false);
-    setExamSubmitError(null);
-    setExamState('testing');
+      if (questionsForExam.length === 0) {
+        throw new Error('Không tìm thấy dữ liệu câu hỏi của bài thi đang làm dở.');
+      }
+
+      setSelectedExamId(targetSession.sourceExamId);
+      setExamQuestions(questionsForExam);
+      setAnswers(targetSession.answers || {});
+      setFinalAnswers(targetSession.finalAnswers || {});
+      setTimeLeft(targetSession.timeLeft);
+      setTimeSpent(targetSession.timeSpent);
+      setIsSubmittingExam(false);
+      setExamSubmitError(null);
+      setExamState('testing');
+    } catch (err) {
+      setExamLoadError(err instanceof Error ? err.message : 'Không thể khôi phục đề thi. Vui lòng thử lại.');
+    } finally {
+      setIsLoadingExamPackage(false);
+    }
   };
 
   const handleDiscardActiveSession = (sourceExamId?: string) => {
@@ -526,6 +588,13 @@ export const useExamEngine = () => {
       }
 
       const targetExam = mockExamsList.find(e => e.id === examId) || mockExamsList.find(e => e.id === detail.sourceExamId);
+      const neededQuestionIds = targetExam ? targetExam.questionIds : Object.keys(detail.attempts || {});
+      if (targetExam?.dataSource === 'r2') {
+        await examDataService.loadExamPackage(selectedGrade, selectedSubject, targetExam);
+      } else {
+        await examDataService.ensurePackagesForQuestionIds(selectedGrade, selectedSubject, neededQuestionIds);
+      }
+
       const allSubjectQuestions = getQuestions(selectedGrade, selectedSubject);
 
       if (targetExam) {
@@ -654,6 +723,8 @@ export const useExamEngine = () => {
     activeSessions,
     examSummaryMap,
     isLoadingReview,
+    isLoadingExamPackage,
+    examLoadError,
     examResult,
     isSubmittingExam,
     examSubmitError,

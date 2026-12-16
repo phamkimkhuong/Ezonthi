@@ -41,3 +41,25 @@ export function resolveR2AssetUrl(assetPath: string, overrideBaseUrl?: string): 
 
   return `${baseUrl}/${cleanPath}`;
 }
+
+/**
+ * Trả về URL media cho câu hỏi/đề thi:
+ * - Giữ nguyên đường dẫn cục bộ `/assets/...`, `/images/...` và URL tuyệt đối.
+ * - Đường dẫn R2 (`exams/...`): trong `npm run dev` ưu tiên middleware `/__local-r2/`
+ *   để xem ngay tài nguyên mới xuất; bản production dùng Cloudflare R2 CDN.
+ */
+export function resolveQuestionMediaSrc(src: string, overrideBaseUrl?: string): string {
+  const trimmed = String(src || '').trim();
+  if (!trimmed) return '';
+  if (trimmed.startsWith('/') || /^(https?:|data:|blob:)/i.test(trimmed)) {
+    return trimmed;
+  }
+
+  const cleanPath = trimmed.replace(/^\/+/, '');
+  const isDev = typeof import.meta !== 'undefined' && Boolean(import.meta.env?.DEV);
+  if (isDev && !overrideBaseUrl && cleanPath.startsWith('exams/')) {
+    return `/__local-r2/${cleanPath}`;
+  }
+
+  return resolveR2AssetUrl(cleanPath, overrideBaseUrl);
+}

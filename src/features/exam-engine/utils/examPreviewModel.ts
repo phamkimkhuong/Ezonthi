@@ -186,11 +186,31 @@ export const buildExamPreviewSummary = ({
   isPremium,
 }: BuildExamPreviewParams): ExamPreviewSummary => {
   const questionById = new Map(allSubjectQuestions.map(q => [q.id, q]));
+  const previewMetaById = new Map((exam.previewQuestionSummaries ?? []).map(meta => [meta.id, meta]));
   const topicById = new Map(topics.map(t => [t.id, t]));
   const questionTypeById = new Map(questionTypes.map(qt => [qt.id, qt]));
 
   const examQuestions = exam.questionIds
-    .map(id => questionById.get(id))
+    .map(id => {
+      const fullQuestion = questionById.get(id);
+      if (fullQuestion) return fullQuestion;
+      const meta = previewMetaById.get(id);
+      if (!meta) return undefined;
+      return {
+        id: meta.id,
+        subjectId: exam.subjectId,
+        topicId: meta.topicId,
+        questionTypeId: meta.questionTypeId,
+        responseType: meta.responseType,
+        cognitiveLevel: meta.cognitiveLevel,
+        difficulty: meta.difficulty ?? 'medium',
+        points: meta.points,
+        competency: meta.competency,
+        content: '',
+        correctAnswer: '',
+        sourceType: 'official_exam',
+      } satisfies Question;
+    })
     .filter((q): q is Question => Boolean(q));
 
   const sections = buildExamSections(examQuestions, blueprint);

@@ -5,6 +5,7 @@ import { progressService } from '../../services/progressService';
 import { aiService } from '../../services/aiService';
 import { getTopics, getQuestionTypes, getQuestions, getSolutions, getAssessmentBlueprints } from '../../data';
 import { useRoadmapBundle } from '../../services/roadmapService';
+import { examDataService } from '../../services/examDataService';
 import { Card, CardHeader, CardTitle, CardContent } from '../../components/ui/card';
 import { Button } from '../../components/ui/button';
 import { LatexRenderer } from '../../components/common/LatexRenderer';
@@ -229,10 +230,20 @@ export const MistakeNotebook: React.FC = () => {
       }
     }
 
-    const filtered = list
-      .filter(m => m.reviewStatus !== 'fixed')
+    const activeRawMistakes = list.filter(m => m.reviewStatus !== 'fixed');
+    const baseQuestions = getQuestions(selectedGrade, selectedSubject);
+    const baseQuestionIdSet = new Set(baseQuestions.map(q => q.id));
+    const missingQuestionIds = activeRawMistakes
+      .filter(m => !baseQuestionIdSet.has(m.questionId))
+      .map(m => m.questionId);
+    if (missingQuestionIds.length > 0) {
+      await examDataService.ensurePackagesForQuestionIds(selectedGrade, selectedSubject, missingQuestionIds);
+    }
+    const latestQuestions = getQuestions(selectedGrade, selectedSubject);
+
+    const filtered = activeRawMistakes
       .map(m => {
-        const q = questions.find(item => item.id === m.questionId);
+        const q = latestQuestions.find(item => item.id === m.questionId);
         const type = questionTypes.find(t => t.id === m.questionTypeId);
         const topicMeta = enrichQuestionWithTopic(type, topicMetaMap, q?.topicId);
         return {
@@ -248,7 +259,7 @@ export const MistakeNotebook: React.FC = () => {
       .filter((m): m is EnrichedMistake => m.question !== undefined);
 
     setMistakes(filtered);
-  }, [user, questions, questionTypes, topicMetaMap]);
+  }, [user, questions, questionTypes, topicMetaMap, selectedGrade, selectedSubject]);
 
   // Chỉ reset phiên ôn và bộ lọc học kỳ khi học sinh đổi môn học hoặc khối lớp
   useEffect(() => {
@@ -328,7 +339,10 @@ export const MistakeNotebook: React.FC = () => {
       setReSubmitError(null);
       setLatestAttempt(null);
 
-      const sol = solutions.find(s => s.questionId === mistake.questionId);
+      const sol =
+        examDataService.getCachedSolutionByQuestionId(selectedGrade, selectedSubject, mistake.questionId) ??
+        getSolutions(selectedGrade, selectedSubject).find(s => s.questionId === mistake.questionId) ??
+        solutions.find(s => s.questionId === mistake.questionId);
       if (!sol && mistake.id.startsWith('demo-')) {
         setReSolution({
           questionId: mistake.questionId,
@@ -350,7 +364,7 @@ export const MistakeNotebook: React.FC = () => {
         setReSolution(sol || null);
       }
     },
-    [solutions]
+    [solutions, selectedGrade, selectedSubject]
   );
 
   const startReviewSession = (queue: EnrichedMistake[], startIndex = 0) => {

@@ -124,6 +124,13 @@ const suites = [
     subject: 'physics',
     name: 'Runtime kiểm định bài tập Vật lý',
     scripts: ['scripts/validators/rules/validatePhysicsPracticeRuntime.mjs']
+  },
+  {
+    id: 'external-exams',
+    grade: 'all',
+    subject: 'all',
+    name: 'Đề thi Tỉnh/Trường R2 (External Exams)',
+    scripts: ['scripts/validators/validateExternalExams.mjs']
   }
 ];
 

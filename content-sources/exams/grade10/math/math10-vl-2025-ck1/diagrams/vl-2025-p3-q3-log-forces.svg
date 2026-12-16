@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 400" role="img" aria-labelledby="title desc">
+  <title id="title">Kéo khúc gỗ dọc theo bờ sông bằng hai dây</title>
+  <desc id="desc">Khúc gỗ nằm giữa hai bờ sông song song chịu lực kéo F1 tạo góc 30 độ và F2 tạo góc 45 độ so với phương dọc bờ sông.</desc>
+  <rect width="760" height="400" rx="24" fill="#f8fafc"/>
+  <defs>
+    <marker id="arrowBlue" markerWidth="10" markerHeight="10" refX="8" refY="3.5" orient="auto">
+      <polygon points="0 0, 9 3.5, 0 7" fill="#1d4ed8"/>
+    </marker>
+    <marker id="arrowRed" markerWidth="10" markerHeight="10" refX="8" refY="3.5" orient="auto">
+      <polygon points="0 0, 9 3.5, 0 7" fill="#dc2626"/>
+    </marker>
+  </defs>
+  <g font-family="Arial,sans-serif">
+    <rect x="60" y="42" width="640" height="52" fill="#d6b49c" stroke="#9a7b64" stroke-width="2"/>
+    <rect x="60" y="306" width="640" height="52" fill="#d6b49c" stroke="#9a7b64" stroke-width="2"/>
+    <rect x="60" y="94" width="640" height="212" fill="#e0f2fe" fill-opacity="0.45"/>
+    <text x="180" y="74" text-anchor="middle" font-size="16" font-weight="700" fill="#451a03">bờ sông</text>
+    <text x="580" y="74" text-anchor="middle" font-size="16" font-weight="700" fill="#451a03">bờ sông</text>
+    <text x="180" y="338" text-anchor="middle" font-size="16" font-weight="700" fill="#451a03">bờ sông</text>
+    <text x="580" y="338" text-anchor="middle" font-size="16" font-weight="700" fill="#451a03">bờ sông</text>
+    <line x1="85" y1="200" x2="675" y2="200" stroke="#334155" stroke-width="2" stroke-dasharray="7 6"/>
+    <rect x="165" y="172" width="125" height="56" rx="4" fill="#6b8e78" stroke="#1f2937" stroke-width="2"/>
+    <text x="227" y="206" text-anchor="middle" font-size="16" font-weight="700" fill="#ffffff">khúc gỗ</text>
+    <line x1="290" y1="200" x2="425" y2="65" stroke="#1d4ed8" stroke-width="3.5" marker-end="url(#arrowBlue)"/>
+    <line x1="290" y1="200" x2="555" y2="318" stroke="#dc2626" stroke-width="3.5" marker-end="url(#arrowRed)"/>
+    <path d="M338,200 A48,48 0 0,0 324,166" fill="none" stroke="#1d4ed8" stroke-width="2"/>
+    <path d="M348,200 A58,58 0 0,1 342,223" fill="none" stroke="#dc2626" stroke-width="2"/>
+    <text x="342" y="185" font-size="15" font-weight="700" fill="#1d4ed8">45°</text>
+    <text x="354" y="223" font-size="15" font-weight="700" fill="#dc2626">30°</text>
+    <text x="338" y="128" font-size="18" font-weight="700" fill="#1d4ed8">F₂</text>
+    <text x="380" y="275" font-size="18" font-weight="700" fill="#dc2626">F₁ = 400 N</text>
+  </g>
+</svg>

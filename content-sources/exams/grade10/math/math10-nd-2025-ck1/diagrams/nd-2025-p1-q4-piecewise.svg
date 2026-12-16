@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 420" role="img" aria-labelledby="title desc">
+  <title id="title">Đồ thị hàm số y = f(x) trên đoạn [-2; 3]</title>
+  <desc id="desc">Nhánh parabol trên đoạn âm 2 đến 1 đi từ (-2;-2) qua (0;2) đến (1;1), nối đoạn thẳng từ (1;1) đến (3;3).</desc>
+  <rect width="640" height="420" rx="24" fill="#f8fafc"/>
+  <g transform="translate(240 230)" font-family="Arial,sans-serif">
+    <path d="M-190 0H265M0 165V-195" stroke="#334155" stroke-width="2.5"/>
+    <path d="M265 0l-11-6v12zM0-195l-6 11h12z" fill="#334155"/>
+    <!-- scale 1 unit = 64px: (-2,-2)=(-128,128), control(-0.5,4)=(-32,-256), (1,1)=(64,-64), (3,3)=(192,-192) -->
+    <path d="M-128,128 Q-32,-256 64,-64 L192,-192" fill="none" stroke="#2563eb" stroke-width="3.5" stroke-linejoin="round"/>
+    <g stroke="#64748b" stroke-width="1.8" stroke-dasharray="6 5">
+      <line x1="-128" y1="0" x2="-128" y2="128"/>
+      <line x1="0" y1="128" x2="-128" y2="128"/>
+      <line x1="64" y1="0" x2="64" y2="-64"/>
+      <line x1="0" y1="-64" x2="64" y2="-64"/>
+      <line x1="192" y1="0" x2="192" y2="-192"/>
+      <line x1="0" y1="-192" x2="192" y2="-192"/>
+    </g>
+    <g fill="#0f172a" font-size="16" font-weight="700">
+      <text x="-22" y="22">O</text>
+      <text x="-138" y="-12">-2</text>
+      <text x="60" y="22">1</text>
+      <text x="187" y="22">3</text>
+      <text x="10" y="133">-2</text>
+      <text x="-20" y="-58">1</text>
+      <text x="-20" y="-186">3</text>
+      <text x="270" y="18">x</text>
+      <text x="-20" y="-185">y</text>
+    </g>
+  </g>
+</svg>

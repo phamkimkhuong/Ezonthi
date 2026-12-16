@@ -1,3 +1,5 @@
+import type { ExamPreviewQuestionMeta } from './examContract';
+
 export type SubjectCode = 'math' | 'english' | 'physics' | 'chemistry' | 'biology' | 'history';
 export type GradeCode = 'grade9' | 'grade10' | 'grade11' | 'grade12';
 
@@ -554,6 +556,12 @@ export interface MockExam {
   assessmentVersion?: string;
   /** Danh sách ảnh đề gốc / hướng dẫn chấm (nếu có) để học sinh đối chiếu độ xác thực. */
   sourceDocuments?: ExamSourceDocument[];
+  /** Nguồn dữ liệu câu hỏi/lời giải: mặc định đóng gói sẵn ('bundled') hoặc tải lười từ R2 ('r2'). */
+  dataSource?: 'bundled' | 'r2';
+  /** Đường dẫn tương đối đến file exam.json trên R2 (khi dataSource === 'r2'). */
+  externalDataPath?: string;
+  /** Tóm tắt phân loại từng câu dùng dựng modal xem trước cấu trúc trước khi tải gói đề. */
+  previewQuestionSummaries?: ExamPreviewQuestionMeta[];
 }
 
 export interface ExamResult {
@@ -687,3 +695,4 @@ export interface AffiliateValidationResult {
 }
 
 export * from './roadmapContract';
+export * from './examContract';

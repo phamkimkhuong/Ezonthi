@@ -2,6 +2,7 @@ import React from 'react';
 import { Maximize2, Pause, Play, RotateCcw, X } from 'lucide-react';
 import type { Question, QuestionMedia } from '../../types';
 import { cn } from '../../utils/cn';
+import { resolveQuestionMediaSrc, resolveR2AssetUrl } from '../../utils/r2Assets';
 import { LatexRenderer } from './LatexRenderer';
 
 interface QuestionStimulusRendererProps {
@@ -12,21 +13,39 @@ interface QuestionStimulusRendererProps {
 const MediaFigure: React.FC<{
   media: QuestionMedia;
   onZoom: (media: QuestionMedia) => void;
-}> = ({ media, onZoom }) => (
+}> = ({ media, onZoom }) => {
+  const initialSrc = resolveQuestionMediaSrc(media.src);
+  const [resolvedSrc, setResolvedSrc] = React.useState(initialSrc);
+
+  React.useEffect(() => {
+    setResolvedSrc(resolveQuestionMediaSrc(media.src));
+  }, [media.src]);
+
+  const handleImageError = () => {
+    if (resolvedSrc.startsWith('/__local-r2/')) {
+      const r2Fallback = resolveR2AssetUrl(media.src);
+      if (r2Fallback && r2Fallback !== resolvedSrc) {
+        setResolvedSrc(r2Fallback);
+      }
+    }
+  };
+
+  return (
   <figure className="overflow-hidden rounded-2xl border border-border/50 bg-card shadow-sm">
     <button
       type="button"
-      onClick={() => onZoom(media)}
+      onClick={() => onZoom({ ...media, src: resolvedSrc })}
       aria-label={`Phóng to hình: ${media.alt}`}
       className="group relative block min-h-11 w-full cursor-zoom-in overflow-hidden bg-white focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary/60 focus-visible:ring-inset dark:bg-slate-950"
     >
       <img
-        src={media.src}
+        src={resolvedSrc}
         alt={media.alt}
         width={media.width}
         height={media.height}
         loading="lazy"
         decoding="async"
+        onError={handleImageError}
         className="h-auto max-h-[28rem] w-full object-contain transition-transform duration-200 group-hover:scale-[1.01] motion-reduce:transition-none motion-reduce:transform-none"
       />
       <span className="absolute right-3 top-3 flex min-h-11 min-w-11 items-center justify-center rounded-xl border border-white/70 bg-slate-950/70 text-white shadow-lg backdrop-blur-sm">
@@ -49,6 +68,8 @@ const MediaFigure: React.FC<{
     )}
   </figure>
 );
+
+};
 
 export const QuestionStimulusRenderer: React.FC<QuestionStimulusRendererProps> = ({ question, className }) => {
   const [activeMedia, setActiveMedia] = React.useState<QuestionMedia | null>(null);

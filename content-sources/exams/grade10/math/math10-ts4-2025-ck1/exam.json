@@ -1,0 +1,1498 @@
+{
+  "schemaVersion": "1.0.0",
+  "exam": {
+    "id": "math10-ts4-2025-ck1",
+    "subjectId": "math",
+    "title": "Đề cuối học kì I – Toán 10 · THPT Triệu Sơn 4",
+    "duration": 90,
+    "kind": "final",
+    "focus": "mixed",
+    "semester": 1,
+    "province": "Thanh Hóa",
+    "sourceOrganization": "Trường THPT Triệu Sơn 4",
+    "academicYear": "2024–2025",
+    "examOrigin": "official_reference",
+    "scopeTopicIds": [
+      "math10-t1",
+      "math10-t2",
+      "math10-t3",
+      "math10-t4",
+      "math10-t5",
+      "math10-t7"
+    ],
+    "totalPoints": 10,
+    "formCode": "102",
+    "blueprintId": "math10-blueprint-trieu-son-4-2025-ck1",
+    "assessmentVersion": "1.0.0",
+    "resultReleasePolicy": "after_submit",
+    "sourceDocuments": [
+      {
+        "id": "page-1",
+        "label": "Trang 1",
+        "path": "exams/grade10/math/math10-ts4-2025-ck1/page-1.webp",
+        "kind": "exam_page",
+        "pageNumber": 1
+      },
+      {
+        "id": "page-2",
+        "label": "Trang 2",
+        "path": "exams/grade10/math/math10-ts4-2025-ck1/page-2.webp",
+        "kind": "exam_page",
+        "pageNumber": 2
+      },
+      {
+        "id": "page-3",
+        "label": "Trang 3",
+        "path": "exams/grade10/math/math10-ts4-2025-ck1/page-3.webp",
+        "kind": "exam_page",
+        "pageNumber": 3
+      }
+    ],
+    "instructions": [
+      "Đề chính thức Trường THPT Triệu Sơn 4 (Thanh Hóa), thi ngày 04/01/2025 – Mã đề 102.",
+      "Phần I (3,0 điểm): 12 câu trắc nghiệm nhiều lựa chọn (0,25 điểm/câu).",
+      "Phần II (4,0 điểm): 4 câu Đúng/Sai (mỗi câu gồm 4 ý a, b, c, d; chọn Đúng/Sai độc lập từng ý).",
+      "Phần III (3,0 điểm): 6 câu trắc nghiệm trả lời ngắn (0,5 điểm/câu; điền giá trị số theo yêu cầu làm tròn)."
+    ],
+    "questionIds": [
+      "math10-ts4-2025-q01",
+      "math10-ts4-2025-q02",
+      "math10-ts4-2025-q03",
+      "math10-ts4-2025-q04",
+      "math10-ts4-2025-q05",
+      "math10-ts4-2025-q06",
+      "math10-ts4-2025-q07",
+      "math10-ts4-2025-q08",
+      "math10-ts4-2025-q09",
+      "math10-ts4-2025-q10",
+      "math10-ts4-2025-q11",
+      "math10-ts4-2025-q12",
+      "math10-ts4-2025-q13",
+      "math10-ts4-2025-q14",
+      "math10-ts4-2025-q15",
+      "math10-ts4-2025-q16",
+      "math10-ts4-2025-q17",
+      "math10-ts4-2025-q18",
+      "math10-ts4-2025-q19",
+      "math10-ts4-2025-q20",
+      "math10-ts4-2025-q21",
+      "math10-ts4-2025-q22"
+    ],
+    "createdAt": "2026-12-16T06:00:00.000Z",
+    "dataSource": "r2",
+    "externalDataPath": "exams/grade10/math/math10-ts4-2025-ck1/exam.json"
+  },
+  "blueprint": {
+    "id": "math10-blueprint-trieu-son-4-2025-ck1",
+    "subjectId": "math",
+    "title": "Đề đánh giá Cuối học kì I – THPT Triệu Sơn 4, Thanh Hóa (2024–2025)",
+    "kind": "final",
+    "focus": "mixed",
+    "semester": 1,
+    "duration": 90,
+    "totalPoints": 10,
+    "scopeTopicIds": [
+      "math10-t1",
+      "math10-t2",
+      "math10-t3",
+      "math10-t4",
+      "math10-t5",
+      "math10-t7"
+    ],
+    "topicWeights": {
+      "math10-t1": 0.125,
+      "math10-t2": 0.175,
+      "math10-t3": 0.05,
+      "math10-t4": 0.2,
+      "math10-t5": 0.35,
+      "math10-t7": 0.1
+    },
+    "outcomeIds": [
+      "MATH10-M1-O01",
+      "MATH10-M1-O02",
+      "MATH10-M1-O03",
+      "MATH10-M2-O01",
+      "MATH10-M2-O02",
+      "MATH10-M2-O03",
+      "MATH10-M4-O01",
+      "MATH10-M4-O02",
+      "MATH10-M4-O03",
+      "MATH10-M5-O01",
+      "MATH10-M5-O02",
+      "MATH10-M5-O03",
+      "MATH10-M7-O02"
+    ],
+    "competencyWeights": {
+      "mathematical_reasoning": 0.4,
+      "mathematical_modeling": 0.25,
+      "mathematical_problem_solving": 0.35
+    },
+    "difficultyWeights": {
+      "easy": 0.35,
+      "medium": 0.45,
+      "hard": 0.2
+    },
+    "sections": [
+      {
+        "id": "mcq",
+        "title": "Phần I. Trắc nghiệm nhiều lựa chọn",
+        "itemCount": 12,
+        "points": 3,
+        "responseType": "multiple_choice"
+      },
+      {
+        "id": "tf",
+        "title": "Phần II. Trắc nghiệm Đúng/Sai",
+        "itemCount": 4,
+        "points": 4,
+        "responseType": "true_false_cluster"
+      },
+      {
+        "id": "short",
+        "title": "Phần III. Trả lời ngắn",
+        "itemCount": 6,
+        "points": 3,
+        "responseType": "short_answer"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "math10-ts4-2025-q01",
+      "subjectId": "math",
+      "topicId": "math10-t5",
+      "questionTypeId": "math10-qt5",
+      "content": "Trong hệ tọa độ $Oxy$, cho ba điểm $A(0; -3)$, $B(2; 1)$ và $D(5; 5)$. Tìm tọa độ điểm $C$ để tứ giác $ABCD$ là hình bình hành.",
+      "options": [
+        "A. $C(-3; -1)$",
+        "B. $C(3; 1)$",
+        "C. $C(7; 9)$",
+        "D. $C(-7; -9)$"
+      ],
+      "responseType": "single_choice",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Thanh Hóa",
+      "year": 2025,
+      "correctAnswer": "C",
+      "acceptedAnswers": [
+        "C",
+        "c"
+      ],
+      "validatorType": "choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "MATH10-M5-O02"
+      ],
+      "competency": "mathematical_problem_solving",
+      "cognitiveLevel": "application",
+      "estimatedSeconds": 50
+    },
+    {
+      "id": "math10-ts4-2025-q02",
+      "subjectId": "math",
+      "topicId": "math10-t1",
+      "questionTypeId": "math10-qt17",
+      "content": "Lập mệnh đề phủ định của mệnh đề \"$\\forall x \\in \\mathbb{R}: x^2 + x + 2024 > 0$\".",
+      "options": [
+        "A. $\\forall x \\in \\mathbb{R}: x^2 + x + 2024 < 0$",
+        "B. $\\forall x \\in \\mathbb{R}: x^2 + x + 2024 \\le 0$",
+        "C. $\\exists x \\in \\mathbb{R}: x^2 + x + 2024 \\le 0$",
+        "D. $\\exists x \\in \\mathbb{R}: x^2 + x + 2024 < 0$"
+      ],
+      "responseType": "single_choice",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Thanh Hóa",
+      "year": 2025,
+      "correctAnswer": "C",
+      "acceptedAnswers": [
+        "C",
+        "c"
+      ],
+      "validatorType": "choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "MATH10-M1-O01"
+      ],
+      "competency": "mathematical_reasoning",
+      "cognitiveLevel": "recognition",
+      "estimatedSeconds": 30
+    },
+    {
+      "id": "math10-ts4-2025-q03",
+      "subjectId": "math",
+      "topicId": "math10-t4",
+      "questionTypeId": "math10-qt6",
+      "content": "Xét tam giác $ABC$ tùy ý có $BC = a$, $AC = b$, $AB = c$. Mệnh đề nào dưới đây đúng?",
+      "options": [
+        "A. $a^2 = b^2 + c^2 - bc\\cos A$",
+        "B. $a^2 = b^2 + c^2 + bc\\cos A$",
+        "C. $a^2 = b^2 + c^2 - 2bc\\cos A$",
+        "D. $a^2 = b^2 + c^2 + 2bc\\cos A$"
+      ],
+      "responseType": "single_choice",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Thanh Hóa",
+      "year": 2025,
+      "correctAnswer": "C",
+      "acceptedAnswers": [
+        "C",
+        "c"
+      ],
+      "validatorType": "choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "MATH10-M4-O02"
+      ],
+      "competency": "mathematical_reasoning",
+      "cognitiveLevel": "recognition",
+      "estimatedSeconds": 25
+    },
+    {
+      "id": "math10-ts4-2025-q04",
+      "subjectId": "math",
+      "topicId": "math10-t1",
+      "questionTypeId": "math10-qt1",
+      "content": "Sử dụng các kí hiệu khoảng, đoạn để viết tập hợp $A = \\{x \\in \\mathbb{R} \\mid x \\le 9\\}$, ta được:",
+      "options": [
+        "A. $A = (9; +\\infty)$",
+        "B. $A = (-\\infty; 9)$",
+        "C. $A = (-\\infty; 9]$",
+        "D. $A = [9; -\\infty)$"
+      ],
+      "responseType": "single_choice",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Thanh Hóa",
+      "year": 2025,
+      "correctAnswer": "C",
+      "acceptedAnswers": [
+        "C",
+        "c"
+      ],
+      "validatorType": "choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "MATH10-M1-O02"
+      ],
+      "competency": "mathematical_reasoning",
+      "cognitiveLevel": "recognition",
+      "estimatedSeconds": 25
+    },
+    {
+      "id": "math10-ts4-2025-q05",
+      "subjectId": "math",
+      "topicId": "math10-t7",
+      "questionTypeId": "math10-qt11",
+      "content": "Thời gian chạy $50\\text{ m}$ của $20$ học sinh được ghi lại trong bảng dưới đây:\n\n| Thời gian (giây) | 8,3 | 8,4 | 8,5 | 8,7 | 8,8 |\n| --- | --- | --- | --- | --- | --- |\n| Tần số | 2 | 3 | 9 | 5 | 1 |\n\nHỏi trung bình mỗi học sinh chạy $50\\text{ m}$ hết bao lâu?",
+      "options": [
+        "A. $8{,}53$",
+        "B. $8{,}50$",
+        "C. $4$",
+        "D. $8{,}54$"
+      ],
+      "responseType": "single_choice",
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "Thanh Hóa",
+      "year": 2025,
+      "correctAnswer": "A",
+      "acceptedAnswers": [
+        "A",
+        "a"
+      ],
+      "validatorType": "choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "MATH10-M7-O02"
+      ],
+      "competency": "mathematical_problem_solving",
+      "cognitiveLevel": "application",
+      "estimatedSeconds": 50
+    },
+    {
+      "id": "math10-ts4-2025-q06",
+      "subjectId": "math",
+      "topicId": "math10-t5",
+      "questionTypeId": "math10-qt7",
+      "content": "Trong mặt phẳng với hệ tọa độ $Oxy$, cho $\\vec{m} = (3; -4)$. Khi đó $|\\vec{m}|$ bằng:",
+      "options": [
+        "A. $25$",
+        "B. $(3; 4)$",
+        "C. $5$",
+        "D. $-1$"
+      ],
+      "responseType": "single_choice",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Thanh Hóa",
+      "year": 2025,
+      "correctAnswer": "C",
+      "acceptedAnswers": [
+        "C",
+        "c"
+      ],
+      "validatorType": "choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "MATH10-M5-O03"
+      ],
+      "competency": "mathematical_problem_solving",
+      "cognitiveLevel": "recognition",
+      "estimatedSeconds": 30
+    },
+    {
+      "id": "math10-ts4-2025-q07",
+      "subjectId": "math",
+      "topicId": "math10-t4",
+      "questionTypeId": "math10-qt19",
+      "content": "Giá trị của $\\cos 30^\\circ + \\sin 60^\\circ$ bằng bao nhiêu?",
+      "options": [
+        "A. $1$",
+        "B. $\\sqrt{3}$",
+        "C. $\\dfrac{\\sqrt{3}}{3}$",
+        "D. $\\dfrac{\\sqrt{3}}{2}$"
+      ],
+      "responseType": "single_choice",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Thanh Hóa",
+      "year": 2025,
+      "correctAnswer": "B",
+      "acceptedAnswers": [
+        "B",
+        "b"
+      ],
+      "validatorType": "choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "MATH10-M4-O01"
+      ],
+      "competency": "mathematical_problem_solving",
+      "cognitiveLevel": "recognition",
+      "estimatedSeconds": 30
+    },
+    {
+      "id": "math10-ts4-2025-q08",
+      "subjectId": "math",
+      "topicId": "math10-t5",
+      "questionTypeId": "math10-qt5",
+      "content": "Cho ba điểm phân biệt $A, B, C$. Trong các khẳng định sau, khẳng định nào **sai**?",
+      "options": [
+        "A. $\\overrightarrow{CB} + \\overrightarrow{AC} = \\overrightarrow{BA}$",
+        "B. $\\overrightarrow{AC} + \\overrightarrow{CB} = \\overrightarrow{AB}$",
+        "C. $\\overrightarrow{CA} + \\overrightarrow{BC} = \\overrightarrow{BA}$",
+        "D. $\\overrightarrow{AB} + \\overrightarrow{BC} = \\overrightarrow{AC}$"
+      ],
+      "responseType": "single_choice",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Thanh Hóa",
+      "year": 2025,
+      "correctAnswer": "A",
+      "acceptedAnswers": [
+        "A",
+        "a"
+      ],
+      "validatorType": "choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "MATH10-M5-O01"
+      ],
+      "competency": "mathematical_reasoning",
+      "cognitiveLevel": "understanding",
+      "estimatedSeconds": 35
+    },
+    {
+      "id": "math10-ts4-2025-q09",
+      "subjectId": "math",
+      "topicId": "math10-t5",
+      "questionTypeId": "math10-qt5",
+      "content": "Trong mặt phẳng tọa độ $Oxy$, cho các điểm $M(4; -3)$ và $N(-2; 0)$. Tọa độ của vectơ $\\overrightarrow{MN}$ là:",
+      "options": [
+        "A. $(-2; 3)$",
+        "B. $(-6; 3)$",
+        "C. $(6; -3)$",
+        "D. $(2; -3)$"
+      ],
+      "responseType": "single_choice",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Thanh Hóa",
+      "year": 2025,
+      "correctAnswer": "B",
+      "acceptedAnswers": [
+        "B",
+        "b"
+      ],
+      "validatorType": "choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "MATH10-M5-O02"
+      ],
+      "competency": "mathematical_problem_solving",
+      "cognitiveLevel": "recognition",
+      "estimatedSeconds": 30
+    },
+    {
+      "id": "math10-ts4-2025-q10",
+      "subjectId": "math",
+      "topicId": "math10-t2",
+      "questionTypeId": "math10-qt22",
+      "content": "Bất phương trình nào sau đây là bất phương trình bậc nhất hai ẩn?",
+      "options": [
+        "A. $x^2 + y^2 < 2$",
+        "B. $2x^2 + 3y > 0$",
+        "C. $x + y^2 \\ge 0$",
+        "D. $x + y \\ge 0$"
+      ],
+      "responseType": "single_choice",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Thanh Hóa",
+      "year": 2025,
+      "correctAnswer": "D",
+      "acceptedAnswers": [
+        "D",
+        "d"
+      ],
+      "validatorType": "choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "MATH10-M2-O01"
+      ],
+      "competency": "mathematical_reasoning",
+      "cognitiveLevel": "recognition",
+      "estimatedSeconds": 20
+    },
+    {
+      "id": "math10-ts4-2025-q11",
+      "subjectId": "math",
+      "topicId": "math10-t7",
+      "questionTypeId": "math10-qt11",
+      "content": "Điểm thi toán cuối năm của một nhóm gồm $7$ học sinh lớp 10 là $1; 3; 4; 5; 7; 8; 9$. Số trung vị của dãy số liệu đã cho là:",
+      "options": [
+        "A. $5$",
+        "B. $4$",
+        "C. $6$",
+        "D. $7$"
+      ],
+      "responseType": "single_choice",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Thanh Hóa",
+      "year": 2025,
+      "correctAnswer": "A",
+      "acceptedAnswers": [
+        "A",
+        "a"
+      ],
+      "validatorType": "choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "MATH10-M7-O02"
+      ],
+      "competency": "mathematical_problem_solving",
+      "cognitiveLevel": "recognition",
+      "estimatedSeconds": 25
+    },
+    {
+      "id": "math10-ts4-2025-q12",
+      "subjectId": "math",
+      "topicId": "math10-t5",
+      "questionTypeId": "math10-qt7",
+      "content": "Trong hệ tọa độ $Oxy$, cho $\\vec{u} = \\vec{i} + 3\\vec{j}$ và $\\vec{v} = (2; -1)$. Tính $\\vec{u} \\cdot \\vec{v}$.",
+      "options": [
+        "A. $\\vec{u} \\cdot \\vec{v} = -1$",
+        "B. $\\vec{u} \\cdot \\vec{v} = (2; -3)$",
+        "C. $\\vec{u} \\cdot \\vec{v} = 5\\sqrt{2}$",
+        "D. $\\vec{u} \\cdot \\vec{v} = 1$"
+      ],
+      "responseType": "single_choice",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Thanh Hóa",
+      "year": 2025,
+      "correctAnswer": "A",
+      "acceptedAnswers": [
+        "A",
+        "a"
+      ],
+      "validatorType": "choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "MATH10-M5-O03"
+      ],
+      "competency": "mathematical_problem_solving",
+      "cognitiveLevel": "application",
+      "estimatedSeconds": 35
+    },
+    {
+      "id": "math10-ts4-2025-q13",
+      "subjectId": "math",
+      "topicId": "math10-t5",
+      "questionTypeId": "math10-qt7",
+      "content": "Cho hình vuông $ABCD$ tâm $O$, có cạnh bằng $2$. Biết $M$ là trung điểm của $AB$. Xét tính đúng sai của các khẳng định sau:",
+      "difficulty": "hard",
+      "sourceType": "official_exam",
+      "province": "Thanh Hóa",
+      "year": 2025,
+      "responseType": "true_false_cluster",
+      "points": 1,
+      "outcomeIds": [
+        "MATH10-M5-O01",
+        "MATH10-M5-O03"
+      ],
+      "competency": "mathematical_reasoning",
+      "cognitiveLevel": "application",
+      "estimatedSeconds": 180,
+      "correctAnswer": "a: Đ; b: S; c: Đ; d: Đ",
+      "acceptedAnswers": [
+        "a: Đ; b: S; c: Đ; d: Đ",
+        "ĐSĐĐ",
+        "DSDD"
+      ],
+      "validatorType": "exact",
+      "answerSchema": {
+        "type": "true-false-cluster",
+        "proofImageRequired": false,
+        "autoCheckMode": "exact",
+        "scoringMode": "per_field",
+        "fieldWeights": {
+          "a": 1,
+          "b": 1,
+          "c": 1,
+          "d": 1
+        },
+        "fields": [
+          {
+            "key": "a",
+            "label": "a) $\\overrightarrow{AD} + \\overrightarrow{BD} = -2\\overrightarrow{DM}$.",
+            "valueType": "choice",
+            "required": true
+          },
+          {
+            "key": "b",
+            "label": "b) $(\\overrightarrow{AB}, \\overrightarrow{BD}) = 45^\\circ$.",
+            "valueType": "choice",
+            "required": true
+          },
+          {
+            "key": "c",
+            "label": "c) $\\overrightarrow{AB} + \\overrightarrow{BD} = \\overrightarrow{AD}$.",
+            "valueType": "choice",
+            "required": true
+          },
+          {
+            "key": "d",
+            "label": "d) $\\overrightarrow{AD} \\cdot \\overrightarrow{BD} + \\overrightarrow{OM} \\cdot \\overrightarrow{AC} = 2$.",
+            "valueType": "choice",
+            "required": true
+          }
+        ]
+      },
+      "correctFinalAnswer": {
+        "a": "Đ",
+        "b": "S",
+        "c": "Đ",
+        "d": "Đ"
+      },
+      "acceptedFinalAnswers": [
+        {
+          "a": "Đ",
+          "b": "S",
+          "c": "Đ",
+          "d": "Đ"
+        },
+        {
+          "a": "D",
+          "b": "S",
+          "c": "D",
+          "d": "D"
+        }
+      ]
+    },
+    {
+      "id": "math10-ts4-2025-q14",
+      "subjectId": "math",
+      "topicId": "math10-t4",
+      "questionTypeId": "math10-qt19",
+      "content": "Cho $\\cos \\alpha = -\\dfrac{1}{3}$ và $90^\\circ < \\alpha < 180^\\circ$. Các khẳng định sau đúng hay sai?",
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "Thanh Hóa",
+      "year": 2025,
+      "responseType": "true_false_cluster",
+      "points": 1,
+      "outcomeIds": [
+        "MATH10-M4-O01"
+      ],
+      "competency": "mathematical_problem_solving",
+      "cognitiveLevel": "understanding",
+      "estimatedSeconds": 140,
+      "correctAnswer": "a: Đ; b: S; c: Đ; d: Đ",
+      "acceptedAnswers": [
+        "a: Đ; b: S; c: Đ; d: Đ",
+        "ĐSĐĐ",
+        "DSDD"
+      ],
+      "validatorType": "exact",
+      "answerSchema": {
+        "type": "true-false-cluster",
+        "proofImageRequired": false,
+        "autoCheckMode": "exact",
+        "scoringMode": "per_field",
+        "fieldWeights": {
+          "a": 1,
+          "b": 1,
+          "c": 1,
+          "d": 1
+        },
+        "fields": [
+          {
+            "key": "a",
+            "label": "a) $\\sin \\alpha > 0$.",
+            "valueType": "choice",
+            "required": true
+          },
+          {
+            "key": "b",
+            "label": "b) $\\cot(180^\\circ - \\alpha) = -\\dfrac{\\sqrt{2}}{4}$.",
+            "valueType": "choice",
+            "required": true
+          },
+          {
+            "key": "c",
+            "label": "c) $\\tan \\alpha = \\dfrac{\\sin \\alpha}{\\cos \\alpha}$.",
+            "valueType": "choice",
+            "required": true
+          },
+          {
+            "key": "d",
+            "label": "d) $\\sin \\alpha = \\dfrac{2\\sqrt{2}}{3}$.",
+            "valueType": "choice",
+            "required": true
+          }
+        ]
+      },
+      "correctFinalAnswer": {
+        "a": "Đ",
+        "b": "S",
+        "c": "Đ",
+        "d": "Đ"
+      },
+      "acceptedFinalAnswers": [
+        {
+          "a": "Đ",
+          "b": "S",
+          "c": "Đ",
+          "d": "Đ"
+        },
+        {
+          "a": "D",
+          "b": "S",
+          "c": "D",
+          "d": "D"
+        }
+      ]
+    },
+    {
+      "id": "math10-ts4-2025-q15",
+      "subjectId": "math",
+      "topicId": "math10-t2",
+      "questionTypeId": "math10-qt3",
+      "content": "Cho hệ bất phương trình $\\begin{cases} x - 2y \\le 0 \\\\ 5x - y \\ge -4 \\\\ x + 2y \\le 5 \\end{cases}$ và biểu thức $F = 3x + 5y$. Các mệnh đề sau đúng hay sai?",
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "Thanh Hóa",
+      "year": 2025,
+      "responseType": "true_false_cluster",
+      "points": 1,
+      "outcomeIds": [
+        "MATH10-M2-O02",
+        "MATH10-M2-O03"
+      ],
+      "competency": "mathematical_problem_solving",
+      "cognitiveLevel": "application",
+      "estimatedSeconds": 180,
+      "correctAnswer": "a: Đ; b: Đ; c: Đ; d: S",
+      "acceptedAnswers": [
+        "a: Đ; b: Đ; c: Đ; d: S",
+        "ĐĐĐS",
+        "DDDS"
+      ],
+      "validatorType": "exact",
+      "answerSchema": {
+        "type": "true-false-cluster",
+        "proofImageRequired": false,
+        "autoCheckMode": "exact",
+        "scoringMode": "per_field",
+        "fieldWeights": {
+          "a": 1,
+          "b": 1,
+          "c": 1,
+          "d": 1
+        },
+        "fields": [
+          {
+            "key": "a",
+            "label": "a) Điểm $B\\left(\\dfrac{5}{2}; \\dfrac{5}{4}\\right)$ là điểm thuộc miền nghiệm của hệ bất phương trình thỏa mãn $F = 3x + 5y$ đạt giá trị lớn nhất.",
+            "valueType": "choice",
+            "required": true
+          },
+          {
+            "key": "b",
+            "label": "b) Miền nghiệm của hệ bất phương trình là miền tam giác.",
+            "valueType": "choice",
+            "required": true
+          },
+          {
+            "key": "c",
+            "label": "c) Miền nghiệm của bất phương trình $5x - y \\ge -4$ là nửa mặt phẳng bờ là $d: 5x - y = -4$ và chứa gốc tọa độ $O$, kể cả bờ.",
+            "valueType": "choice",
+            "required": true
+          },
+          {
+            "key": "d",
+            "label": "d) Điểm $M(1; 2024)$ thỏa mãn miền nghiệm của hệ bất phương trình.",
+            "valueType": "choice",
+            "required": true
+          }
+        ]
+      },
+      "correctFinalAnswer": {
+        "a": "Đ",
+        "b": "Đ",
+        "c": "Đ",
+        "d": "S"
+      },
+      "acceptedFinalAnswers": [
+        {
+          "a": "Đ",
+          "b": "Đ",
+          "c": "Đ",
+          "d": "S"
+        },
+        {
+          "a": "D",
+          "b": "D",
+          "c": "D",
+          "d": "S"
+        }
+      ]
+    },
+    {
+      "id": "math10-ts4-2025-q16",
+      "subjectId": "math",
+      "topicId": "math10-t1",
+      "questionTypeId": "math10-qt1",
+      "content": "Cho đoạn $A = [-5; -2]$ và tập hợp $B = \\{x \\in \\mathbb{R} \\mid -3 < x < 2\\}$. Các khẳng định sau đúng hay sai?",
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "Thanh Hóa",
+      "year": 2025,
+      "responseType": "true_false_cluster",
+      "points": 1,
+      "outcomeIds": [
+        "MATH10-M1-O02"
+      ],
+      "competency": "mathematical_reasoning",
+      "cognitiveLevel": "understanding",
+      "estimatedSeconds": 120,
+      "correctAnswer": "a: Đ; b: S; c: Đ; d: Đ",
+      "acceptedAnswers": [
+        "a: Đ; b: S; c: Đ; d: Đ",
+        "ĐSĐĐ",
+        "DSDD"
+      ],
+      "validatorType": "exact",
+      "answerSchema": {
+        "type": "true-false-cluster",
+        "proofImageRequired": false,
+        "autoCheckMode": "exact",
+        "scoringMode": "per_field",
+        "fieldWeights": {
+          "a": 1,
+          "b": 1,
+          "c": 1,
+          "d": 1
+        },
+        "fields": [
+          {
+            "key": "a",
+            "label": "a) $A \\setminus B = [-5; -3]$.",
+            "valueType": "choice",
+            "required": true
+          },
+          {
+            "key": "b",
+            "label": "b) $A \\cap B = (-3; -2)$.",
+            "valueType": "choice",
+            "required": true
+          },
+          {
+            "key": "c",
+            "label": "c) $A \\cup B = [-5; 2)$.",
+            "valueType": "choice",
+            "required": true
+          },
+          {
+            "key": "d",
+            "label": "d) $B = (-3; 2)$.",
+            "valueType": "choice",
+            "required": true
+          }
+        ]
+      },
+      "correctFinalAnswer": {
+        "a": "Đ",
+        "b": "S",
+        "c": "Đ",
+        "d": "Đ"
+      },
+      "acceptedFinalAnswers": [
+        {
+          "a": "Đ",
+          "b": "S",
+          "c": "Đ",
+          "d": "Đ"
+        },
+        {
+          "a": "D",
+          "b": "S",
+          "c": "D",
+          "d": "D"
+        }
+      ]
+    },
+    {
+      "id": "math10-ts4-2025-q17",
+      "subjectId": "math",
+      "topicId": "math10-t5",
+      "questionTypeId": "math10-qt7",
+      "content": "Cho tam giác $ABC$ cân tại $A$, $\\widehat{A} = 120^\\circ$ và $AB = 2$. Tính tích vô hướng $\\overrightarrow{BA} \\cdot \\overrightarrow{CA}$ (chỉ điền giá trị số).",
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "Thanh Hóa",
+      "year": 2025,
+      "responseType": "short_answer",
+      "points": 0.5,
+      "outcomeIds": [
+        "MATH10-M5-O03"
+      ],
+      "competency": "mathematical_problem_solving",
+      "cognitiveLevel": "application",
+      "estimatedSeconds": 90,
+      "correctAnswer": "-2",
+      "acceptedAnswers": [
+        "-2"
+      ],
+      "validatorType": "number"
+    },
+    {
+      "id": "math10-ts4-2025-q18",
+      "subjectId": "math",
+      "topicId": "math10-t5",
+      "questionTypeId": "math10-qt7",
+      "content": "Trong mặt phẳng tọa độ $Oxy$, cho các điểm $A(1; -4)$, $B(-2; 2)$ và $C(-5; 4)$. Biết rằng tồn tại điểm $M(a; b)$ thuộc trục $Ox$ thỏa mãn $|\\overrightarrow{MA} + 2\\overrightarrow{MB} + 3\\overrightarrow{MC}|$ nhỏ nhất. Tính giá trị biểu thức $T = 2a + b$.",
+      "difficulty": "hard",
+      "sourceType": "official_exam",
+      "province": "Thanh Hóa",
+      "year": 2025,
+      "responseType": "short_answer",
+      "points": 0.5,
+      "outcomeIds": [
+        "MATH10-M5-O02",
+        "MATH10-M5-O03"
+      ],
+      "competency": "mathematical_problem_solving",
+      "cognitiveLevel": "application",
+      "estimatedSeconds": 180,
+      "correctAnswer": "-6",
+      "acceptedAnswers": [
+        "-6"
+      ],
+      "validatorType": "number"
+    },
+    {
+      "id": "math10-ts4-2025-q19",
+      "subjectId": "math",
+      "topicId": "math10-t2",
+      "questionTypeId": "math10-qt3",
+      "content": "Một xưởng sản xuất có hai máy, sản xuất ra hai loại sản phẩm I và II. Một tấn sản phẩm loại I lãi $300$ nghìn đồng, một tấn sản phẩm loại II lãi $400$ nghìn đồng. Để sản xuất một tấn sản phẩm loại I cần máy thứ nhất làm việc trong $1$ giờ và máy thứ hai làm việc trong $2$ giờ. Để sản xuất một tấn sản phẩm loại II cần máy thứ nhất làm việc trong $2$ giờ và máy thứ hai làm việc trong $1$ giờ. Mỗi máy không đồng thời làm hai loại sản phẩm cùng lúc. Một ngày máy thứ nhất làm việc không quá $5$ giờ, máy thứ hai làm việc không quá $4$ giờ. Hỏi một ngày tiền lãi lớn nhất bằng bao nhiêu nghìn đồng? (chỉ điền giá trị số).",
+      "difficulty": "hard",
+      "sourceType": "official_exam",
+      "province": "Thanh Hóa",
+      "year": 2025,
+      "responseType": "short_answer",
+      "points": 0.5,
+      "outcomeIds": [
+        "MATH10-M2-O03"
+      ],
+      "competency": "mathematical_modeling",
+      "cognitiveLevel": "application",
+      "estimatedSeconds": 200,
+      "correctAnswer": "1100",
+      "acceptedAnswers": [
+        "1100"
+      ],
+      "validatorType": "number"
+    },
+    {
+      "id": "math10-ts4-2025-q20",
+      "subjectId": "math",
+      "topicId": "math10-t7",
+      "questionTypeId": "math10-qt12",
+      "content": "Cho bảng số liệu thống kê điểm kiểm tra định kì môn Toán của $42$ học sinh như sau:\n\n| Điểm | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 |\n| --- | --- | --- | --- | --- | --- | --- | --- | --- |\n| Số học sinh | 2 | 3 | 7 | 14 | 8 | 4 | 3 | 1 |\n\nTìm khoảng tứ phân vị của mẫu số liệu (chỉ điền giá trị số).",
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "Thanh Hóa",
+      "year": 2025,
+      "responseType": "short_answer",
+      "points": 0.5,
+      "outcomeIds": [
+        "MATH10-M7-O02"
+      ],
+      "competency": "mathematical_problem_solving",
+      "cognitiveLevel": "application",
+      "estimatedSeconds": 150,
+      "correctAnswer": "2",
+      "acceptedAnswers": [
+        "2"
+      ],
+      "validatorType": "number"
+    },
+    {
+      "id": "math10-ts4-2025-q21",
+      "subjectId": "math",
+      "topicId": "math10-t1",
+      "questionTypeId": "math10-qt1",
+      "content": "Một lớp học có $25$ học sinh chơi bóng đá, $23$ học sinh chơi bóng bàn, $14$ học sinh chơi cả bóng đá và bóng bàn, $6$ học sinh không chơi môn nào. Tìm số học sinh chỉ chơi một môn thể thao (chỉ điền giá trị số).",
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "Thanh Hóa",
+      "year": 2025,
+      "responseType": "short_answer",
+      "points": 0.5,
+      "outcomeIds": [
+        "MATH10-M1-O03"
+      ],
+      "competency": "mathematical_modeling",
+      "cognitiveLevel": "application",
+      "estimatedSeconds": 100,
+      "correctAnswer": "20",
+      "acceptedAnswers": [
+        "20"
+      ],
+      "validatorType": "number"
+    },
+    {
+      "id": "math10-ts4-2025-q22",
+      "subjectId": "math",
+      "topicId": "math10-t4",
+      "questionTypeId": "math10-qt6",
+      "content": "Trong vườn nhà ông An có trồng một cây xanh $AB$ có chiều cao $h$ (tham khảo hình vẽ). Mùa mưa bão sắp đến, để đảm bảo an toàn cho ngôi nhà của mình, ông An cần đo chiều cao của cây như sau: Từ vị trí $D$ cách mặt đất $1{,}5\\text{ m}$, ông An dùng giác kế tự chế để nhìn ngọn $B$ của cây $AB$ dưới góc $60^\\circ$ so với phương nằm ngang. Sau đó ông An lùi ra điểm $F$ cách $D$ một khoảng $2\\text{ m}$ và nhìn ngọn $B$ dưới góc $50^\\circ$ so với phương nằm ngang. Hãy tính chiều cao $h$ (mét) của cây $AB$, giả sử cây $AB$ vuông góc với mặt đất (kết quả làm tròn đến hàng phần mười, chỉ điền giá trị số).",
+      "media": [
+        {
+          "id": "math10-ts4-2025-q22-img",
+          "type": "diagram",
+          "src": "exams/grade10/math/math10-ts4-2025-ck1/diagrams/ts4-2025-p3-q6-tree.svg",
+          "alt": "Sơ đồ đo chiều cao cây AB từ hai vị trí F và D cao 1,5 m cách nhau 2 m",
+          "caption": "Sơ đồ đo gián tiếp chiều cao cây xanh AB bằng giác kế.",
+          "width": 760,
+          "height": 420
+        }
+      ],
+      "difficulty": "hard",
+      "sourceType": "official_exam",
+      "province": "Thanh Hóa",
+      "year": 2025,
+      "responseType": "short_answer",
+      "points": 0.5,
+      "outcomeIds": [
+        "MATH10-M4-O03"
+      ],
+      "competency": "mathematical_modeling",
+      "cognitiveLevel": "application",
+      "estimatedSeconds": 180,
+      "correctAnswer": "9,1",
+      "acceptedAnswers": [
+        "9,1",
+        "9.1"
+      ],
+      "validatorType": "number"
+    }
+  ],
+  "solutions": [
+    {
+      "id": "sol-math10-ts4-2025-q01",
+      "questionId": "math10-ts4-2025-q01",
+      "recognition": "Tìm tọa độ đỉnh thứ tư của hình bình hành $ABCD$ bằng điều kiện hai vectơ bằng nhau.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Thiết lập đẳng thức vectơ",
+          "explanation": "Tứ giác $ABCD$ là hình bình hành khi và chỉ khi $\\overrightarrow{AB} = \\overrightarrow{DC}$. Với $A(0;-3)$, $B(2;1)$, $D(5;5)$ và $C(x_C; y_C)$, ta có $\\overrightarrow{AB} = (2; 4)$ và $\\overrightarrow{DC} = (x_C - 5; y_C - 5)$."
+        },
+        {
+          "order": 2,
+          "title": "Giải hệ tọa độ",
+          "explanation": "Suy ra $\\begin{cases} x_C - 5 = 2 \\\\ y_C - 5 = 4 \\end{cases} \\Leftrightarrow \\begin{cases} x_C = 7 \\\\ y_C = 9 \\end{cases}$. Vậy $C(7; 9)$. Chọn C."
+        }
+      ],
+      "finalAnswer": "C",
+      "commonMistakes": [
+        "Lấy nhầm $\\overrightarrow{AB} = \\overrightarrow{CD}$ dẫn đến điểm $C(3; 1)$."
+      ],
+      "reviewSuggestions": [
+        "Vẽ nhanh thứ tự 4 đỉnh $A - B - C - D$ theo một chiều vòng để viết đúng cặp vectơ bằng nhau."
+      ]
+    },
+    {
+      "id": "sol-math10-ts4-2025-q02",
+      "questionId": "math10-ts4-2025-q02",
+      "recognition": "Phủ định mệnh đề chứa lượng từ phổ biến $\\forall$.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Đổi lượng từ và dấu bất đẳng thức",
+          "explanation": "Phủ định của $\\forall x \\in \\mathbb{R}$ là $\\exists x \\in \\mathbb{R}$, và phủ định của quan hệ $> 0$ là $\\le 0$. Do đó mệnh đề phủ định là \"$\\exists x \\in \\mathbb{R}: x^2 + x + 2024 \\le 0$\". Chọn C."
+        }
+      ],
+      "finalAnswer": "C",
+      "commonMistakes": [
+        "Phủ định dấu $>$ thành $<$ mà quên mất dấu bằng ($\\le$)."
+      ],
+      "reviewSuggestions": [
+        "Ôn quy tắc phủ định mệnh đề $\\neg(\\forall x, P(x)) \\equiv \\exists x, \\neg P(x)$."
+      ]
+    },
+    {
+      "id": "sol-math10-ts4-2025-q03",
+      "questionId": "math10-ts4-2025-q03",
+      "recognition": "Nhận biết công thức định lí côsin trong tam giác $ABC$.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Áp dụng định lí côsin",
+          "explanation": "Trong tam giác $ABC$ bất kì có $a^2 = b^2 + c^2 - 2bc\\cos A$. Chọn C."
+        }
+      ],
+      "finalAnswer": "C",
+      "commonMistakes": [
+        "Nhầm dấu trừ trước $2bc\\cos A$ thành dấu cộng hoặc thiếu hệ số $2$."
+      ],
+      "reviewSuggestions": [
+        "Nhớ lại trường hợp đặc biệt $A = 90^\\circ$ suy ra định lí Pythagore."
+      ]
+    },
+    {
+      "id": "sol-math10-ts4-2025-q04",
+      "questionId": "math10-ts4-2025-q04",
+      "recognition": "Biểu diễn tập hợp số thực dưới dạng nửa khoảng.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Đọc điều kiện bất đẳng thức",
+          "explanation": "Điều kiện $x \\le 9$ lấy toàn bộ các số thực nhỏ hơn $9$ và lấy cả điểm mút $9$, nên $A = (-\\infty; 9]$. Chọn C."
+        }
+      ],
+      "finalAnswer": "C",
+      "commonMistakes": [
+        "Nhầm dấu $\\le$ thành ngoặc tròn $(-\\infty; 9)$."
+      ],
+      "reviewSuggestions": [
+        "Kiểm tra lại sự khác biệt giữa ngoặc vuông (lấy đầu mút) và ngoặc tròn (không lấy)."
+      ]
+    },
+    {
+      "id": "sol-math10-ts4-2025-q05",
+      "questionId": "math10-ts4-2025-q05",
+      "recognition": "Tính số trung bình cộng từ bảng phân bố tần số.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Tính tổng thời gian và chia cho tổng số học sinh",
+          "explanation": "Ta có $\\bar{x} = \\dfrac{8{,}3 \\cdot 2 + 8{,}4 \\cdot 3 + 8{,}5 \\cdot 9 + 8{,}7 \\cdot 5 + 8{,}8 \\cdot 1}{20} = \\dfrac{170{,}6}{20} = 8{,}53$ giây. Chọn A."
+        }
+      ],
+      "finalAnswer": "A",
+      "commonMistakes": [
+        "Cộng $5$ mốc thời gian rồi chia $5$ thay vì nhân trọng số theo tần số."
+      ],
+      "reviewSuggestions": [
+        "Kiểm tra tổng tần số dưới mẫu ($2+3+9+5+1=20$) trước khi chia."
+      ]
+    },
+    {
+      "id": "sol-math10-ts4-2025-q06",
+      "questionId": "math10-ts4-2025-q06",
+      "recognition": "Tính độ dài vectơ từ tọa độ trong mặt phẳng $Oxy$.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Áp dụng công thức độ dài vectơ",
+          "explanation": "Với $\\vec{m} = (3; -4)$, độ dài $|\\vec{m}| = \\sqrt{3^2 + (-4)^2} = \\sqrt{25} = 5$. Chọn C."
+        }
+      ],
+      "finalAnswer": "C",
+      "commonMistakes": [
+        "Quên lấy căn bậc hai dẫn đến đáp án $25$."
+      ],
+      "reviewSuggestions": [
+        "Ghi nhớ bộ ba Pythagore $(3; 4; 5)$ để nhẩm nhanh."
+      ]
+    },
+    {
+      "id": "sol-math10-ts4-2025-q07",
+      "questionId": "math10-ts4-2025-q07",
+      "recognition": "Tính tổng giá trị lượng giác của các góc đặc biệt $30^\\circ$ và $60^\\circ$.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Thay giá trị lượng giác đặc biệt",
+          "explanation": "Ta có $\\cos 30^\\circ = \\dfrac{\\sqrt{3}}{2}$ và $\\sin 60^\\circ = \\dfrac{\\sqrt{3}}{2}$, nên $\\cos 30^\\circ + \\sin 60^\\circ = \\dfrac{\\sqrt{3}}{2} + \\dfrac{\\sqrt{3}}{2} = \\sqrt{3}$. Chọn B."
+        }
+      ],
+      "finalAnswer": "B",
+      "commonMistakes": [
+        "Nhầm $\\cos 30^\\circ = \\frac{1}{2}$ hoặc quên rút gọn hệ số $2$ dưới mẫu."
+      ],
+      "reviewSuggestions": [
+        "Hai góc phụ nhau có $\\sin 60^\\circ = \\cos 30^\\circ = \\frac{\\sqrt{3}}{2}$."
+      ]
+    },
+    {
+      "id": "sol-math10-ts4-2025-q08",
+      "questionId": "math10-ts4-2025-q08",
+      "recognition": "Kiểm tra quy tắc cộng ba điểm cho hai vectơ.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Dùng tính chất giao hoán và quy tắc ba điểm",
+          "explanation": "Ở phương án A, $\\overrightarrow{CB} + \\overrightarrow{AC} = \\overrightarrow{AC} + \\overrightarrow{CB} = \\overrightarrow{AB} \\neq \\overrightarrow{BA}$. Do đó A là khẳng định sai. Chọn A."
+        }
+      ],
+      "finalAnswer": "A",
+      "commonMistakes": [
+        "Đọc lướt điểm đầu điểm cuối nên tưởng $\\overrightarrow{CB} + \\overrightarrow{AC} = \\overrightarrow{BA}$."
+      ],
+      "reviewSuggestions": [
+        "Sắp xếp lại phép cộng để điểm cuối vectơ trước trùng điểm đầu vectơ sau."
+      ]
+    },
+    {
+      "id": "sol-math10-ts4-2025-q09",
+      "questionId": "math10-ts4-2025-q09",
+      "recognition": "Tìm tọa độ vectơ $\\overrightarrow{MN}$ khi biết tọa độ hai đầu mút.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Lấy tọa độ điểm cuối trừ điểm đầu",
+          "explanation": "$\\overrightarrow{MN} = (x_N - x_M; y_N - y_M) = (-2 - 4; 0 - (-3)) = (-6; 3)$. Chọn B."
+        }
+      ],
+      "finalAnswer": "B",
+      "commonMistakes": [
+        "Lấy điểm đầu trừ điểm cuối tạo ra kết quả ngược dấu $(6; -3)$."
+      ],
+      "reviewSuggestions": [
+        "Ghi nhớ quy tắc “sau trừ trước”: $\\overrightarrow{MN} = N - M$."
+      ]
+    },
+    {
+      "id": "sol-math10-ts4-2025-q10",
+      "questionId": "math10-ts4-2025-q10",
+      "recognition": "Nhận dạng bất phương trình bậc nhất hai ẩn $ax + by \\le c$ (hoặc $<, >, \\ge$).",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Kiểm tra bậc của $x$ và $y$",
+          "explanation": "Các bất phương trình A, B, C đều chứa $x^2$ hoặc $y^2$ (bậc hai). Chỉ có $x + y \\ge 0$ có bậc nhất đối với cả $x$ và $y$. Chọn D."
+        }
+      ],
+      "finalAnswer": "D",
+      "commonMistakes": [
+        "Nhìn lướt bỏ sót số mũ $2$ ở $2x^2 + 3y > 0$."
+      ],
+      "reviewSuggestions": [
+        "Kiểm tra kĩ bậc của từng biến trước khi chọn."
+      ]
+    },
+    {
+      "id": "sol-math10-ts4-2025-q11",
+      "questionId": "math10-ts4-2025-q11",
+      "recognition": "Tìm số trung vị $M_e$ của mẫu số liệu có số phần tử lẻ.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Xác định phần tử chính giữa",
+          "explanation": "Mẫu có $n = 7$ số liệu đã được sắp theo thứ tự tăng dần: $1; 3; 4; 5; 7; 8; 9$. Phần tử đứng chính giữa (vị trí thứ $4$) là $5$. Chọn A."
+        }
+      ],
+      "finalAnswer": "A",
+      "commonMistakes": [
+        "Lấy số trung bình cộng hoặc đếm sai vị trí số chính giữa."
+      ],
+      "reviewSuggestions": [
+        "Với $n$ lẻ, trung vị nằm ở vị trí thứ $\\frac{n+1}{2}$ sau khi đã sắp xếp tăng dần."
+      ]
+    },
+    {
+      "id": "sol-math10-ts4-2025-q12",
+      "questionId": "math10-ts4-2025-q12",
+      "recognition": "Tính tích vô hướng $\\vec{u} \\cdot \\vec{v}$ từ khai triển theo vectơ đơn vị $\\vec{i}, \\vec{j}$.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Đọc tọa độ của $\\vec{u}$ và tính tích vô hướng",
+          "explanation": "Vì $\\vec{u} = \\vec{i} + 3\\vec{j}$ nên $\\vec{u} = (1; 3)$. Kết hợp với $\\vec{v} = (2; -1)$, ta có $\\vec{u} \\cdot \\vec{v} = 1 \\cdot 2 + 3 \\cdot (-1) = 2 - 3 = -1$. Chọn A."
+        }
+      ],
+      "finalAnswer": "A",
+      "commonMistakes": [
+        "Nhầm tích vô hướng là một vectơ $(2; -3)$ thay vì một số thực."
+      ],
+      "reviewSuggestions": [
+        "Tích vô hướng của hai vectơ luôn cho kết quả là một số thực."
+      ]
+    },
+    {
+      "id": "sol-math10-ts4-2025-q13",
+      "questionId": "math10-ts4-2025-q13",
+      "recognition": "Vận dụng tính chất hình vuông, quy tắc vectơ và tích vô hướng.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Xét phát biểu a)",
+          "explanation": "Vì $M$ là trung điểm của $AB$ nên $\\overrightarrow{DA} + \\overrightarrow{DB} = 2\\overrightarrow{DM} \\Rightarrow \\overrightarrow{AD} + \\overrightarrow{BD} = -(\\overrightarrow{DA} + \\overrightarrow{DB}) = -2\\overrightarrow{DM}$. Suy ra a) **Đúng**."
+        },
+        {
+          "order": 2,
+          "title": "Xét phát biểu b)",
+          "explanation": "Đưa về chung gốc: $(\\overrightarrow{AB}, \\overrightarrow{BD}) = 180^\\circ - (\\overrightarrow{BA}, \\overrightarrow{BD}) = 180^\\circ - 45^\\circ = 135^\\circ \\neq 45^\\circ$. Suy ra b) **Sai**."
+        },
+        {
+          "order": 3,
+          "title": "Xét phát biểu c)",
+          "explanation": "Theo quy tắc ba điểm, $\\overrightarrow{AB} + \\overrightarrow{BD} = \\overrightarrow{AD}$. Suy ra c) **Đúng**."
+        },
+        {
+          "order": 4,
+          "title": "Xét phát biểu d)",
+          "explanation": "Gắn hệ trục $D(0;0), C(2;0), A(0;2), B(2;2), O(1;1), M(1;2)$. Ta có $\\overrightarrow{AD} = (0;-2)$, $\\overrightarrow{BD} = (-2;-2)$, $\\overrightarrow{OM} = (0;1)$, $\\overrightarrow{AC} = (2;-2)$. Khi đó $\\overrightarrow{AD}\\cdot\\overrightarrow{BD} + \\overrightarrow{OM}\\cdot\\overrightarrow{AC} = 4 + (-2) = 2$. Suy ra d) **Đúng**."
+        }
+      ],
+      "finalAnswer": "a: Đ; b: S; c: Đ; d: Đ",
+      "commonMistakes": [
+        "Ở ý b) quên đổi hướng vectơ $\\overrightarrow{AB}$ và $\\overrightarrow{BD}$ về chung gốc trước khi đọc góc $45^\\circ$."
+      ],
+      "reviewSuggestions": [
+        "Với bài hình vuông hay hình chữ nhật, chọn hệ trục tọa độ gắn tại một đỉnh giúp kiểm tra tích vô hướng rất nhanh và chính xác."
+      ]
+    },
+    {
+      "id": "sol-math10-ts4-2025-q14",
+      "questionId": "math10-ts4-2025-q14",
+      "recognition": "Tính các giá trị lượng giác của góc tù ($90^\\circ < \\alpha < 180^\\circ$) khi biết $\\cos \\alpha$.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Kiểm tra dấu và tính $\\sin\\alpha$",
+          "explanation": "Với $90^\\circ < \\alpha < 180^\\circ$, $\\sin\\alpha > 0$ nên a) **Đúng**. Từ $\\sin^2\\alpha = 1 - \\cos^2\\alpha = 1 - \\dfrac{1}{9} = \\dfrac{8}{9}$ suy ra $\\sin\\alpha = \\dfrac{2\\sqrt{2}}{3}$, nên d) **Đúng**."
+        },
+        {
+          "order": 2,
+          "title": "Kiểm tra $\\tan\\alpha$ và $\\cot(180^\\circ - \\alpha)$",
+          "explanation": "c) $\\tan\\alpha = \\dfrac{\\sin\\alpha}{\\cos\\alpha}$ luôn đúng khi $\\cos\\alpha \\neq 0$, nên c) **Đúng**. Ta có $\\cot\\alpha = \\dfrac{\\cos\\alpha}{\\sin\\alpha} = -\\dfrac{\\sqrt{2}}{4}$, nên $\\cot(180^\\circ - \\alpha) = -\\cot\\alpha = \\dfrac{\\sqrt{2}}{4} \\neq -\\dfrac{\\sqrt{2}}{4}$, suy ra b) **Sai**."
+        }
+      ],
+      "finalAnswer": "a: Đ; b: S; c: Đ; d: Đ",
+      "commonMistakes": [
+        "Quên công thức góc bù $\\cot(180^\\circ - \\alpha) = -\\cot\\alpha$."
+      ],
+      "reviewSuggestions": [
+        "Trong khoảng $(90^\\circ; 180^\\circ)$, chỉ $\\sin\\alpha$ dương, còn $\\cos\\alpha, \\tan\\alpha, \\cot\\alpha$ đều âm."
+      ]
+    },
+    {
+      "id": "sol-math10-ts4-2025-q15",
+      "questionId": "math10-ts4-2025-q15",
+      "recognition": "Xác định miền nghiệm của hệ bất phương trình bậc nhất hai ẩn và tìm cực trị của biểu thức tuyến tính $F$.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Tìm tọa độ các đỉnh miền nghiệm",
+          "explanation": "Ba đường biên cắt nhau tại $A\\left(-\\dfrac{8}{9}; -\\dfrac{4}{9}\\right)$, $B\\left(\\dfrac{5}{2}; \\dfrac{5}{4}\\right)$ và $C\\left(-\\dfrac{3}{11}; \\dfrac{29}{11}\\right)$. Vì $O(0;0)$ thỏa mãn cả ba bất phương trình nên miền nghiệm là miền tam giác $ABC$, suy ra b) **Đúng**."
+        },
+        {
+          "order": 2,
+          "title": "Tính giá trị $F = 3x + 5y$ tại các đỉnh và kiểm tra điểm",
+          "explanation": "Tại $B\\left(\\dfrac{5}{2}; \\dfrac{5}{4}\\right)$ có $F = \\dfrac{55}{4} = 13{,}75$ là lớn nhất so với $F(C) = \\dfrac{136}{11} \\approx 12{,}36$ và $F(A) < 0$, nên a) **Đúng**. Thử $O(0;0)$ vào $5x - y \\ge -4$ thấy $0 \\ge -4$ (đúng), nên c) **Đúng**. Thử $M(1; 2024)$ vào $x + 2y \\le 5$ thấy $1 + 4048 = 4049 > 5$, không thỏa mãn, nên d) **Sai**."
+        }
+      ],
+      "finalAnswer": "a: Đ; b: Đ; c: Đ; d: S",
+      "commonMistakes": [
+        "Không tính đủ tọa độ cả 3 đỉnh để so sánh giá trị $F$ tại $B$ và $C$."
+      ],
+      "reviewSuggestions": [
+        "Kiểm tra lại điểm thử $O(0;0)$ cho từng bất phương trình để xác định nhanh miền nghiệm không bị gạch."
+      ]
+    },
+    {
+      "id": "sol-math10-ts4-2025-q16",
+      "questionId": "math10-ts4-2025-q16",
+      "recognition": "Thực hiện phép hợp, giao, hiệu trên khoảng và đoạn số thực.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Xác định lại hai tập hợp và thực hiện các phép toán",
+          "explanation": "$A = [-5; -2]$ và $B = (-3; 2)$ nên d) **Đúng**.\\n- $A \\setminus B$: gồm các phần tử thuộc $A$ nhưng không thuộc $(-3; 2)$, được $[-5; -3]$ (lấy $-3$ vì $-3 \\notin B$), nên a) **Đúng**.\\n- $A \\cap B = (-3; -2]$ (vì $-2$ thuộc cả $A$ và $B$), trong khi ý b) viết $(-3; -2)$, nên b) **Sai**.\\n- $A \\cup B = [-5; 2)$, nên c) **Đúng**."
+        }
+      ],
+      "finalAnswer": "a: Đ; b: S; c: Đ; d: Đ",
+      "commonMistakes": [
+        "Bỏ qua đầu mút $-2$ khi tìm giao của đoạn $[-5; -2]$ và khoảng $(-3; 2)$."
+      ],
+      "reviewSuggestions": [
+        "Luôn kiểm tra từng điểm biên (ngoặc vuông hay tròn) thuộc tập nào trước khi kết luận hợp, giao, hiệu."
+      ]
+    },
+    {
+      "id": "sol-math10-ts4-2025-q17",
+      "questionId": "math10-ts4-2025-q17",
+      "recognition": "Tính tích vô hướng hai vectơ $\\overrightarrow{BA}$ và $\\overrightarrow{CA}$ đưa về chung điểm đầu.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Đưa hai vectơ về chung gốc $A$",
+          "explanation": "Vì tam giác $ABC$ cân tại $A$ nên $AC = AB = 2$. Ta có $\\overrightarrow{BA} \\cdot \\overrightarrow{CA} = (-\\overrightarrow{AB}) \\cdot (-\\overrightarrow{AC}) = \\overrightarrow{AB} \\cdot \\overrightarrow{AC} = AB \\cdot AC \\cdot \\cos \\widehat{BAC} = 2 \\cdot 2 \\cdot \\cos 120^\\circ = 4 \\cdot \\left(-\\dfrac{1}{2}\\right) = -2$."
+        }
+      ],
+      "finalAnswer": "-2",
+      "commonMistakes": [
+        "Lấy góc bằng $60^\\circ$ hoặc sai dấu âm khi $\\cos 120^\\circ = -\\frac{1}{2}$."
+      ],
+      "reviewSuggestions": [
+        "Đổi dấu đồng thời cả hai vectơ để có chung gốc $A$, tích vô hướng không đổi dấu."
+      ]
+    },
+    {
+      "id": "sol-math10-ts4-2025-q18",
+      "questionId": "math10-ts4-2025-q18",
+      "recognition": "Tìm điểm $M \\in Ox$ tối thiểu hóa độ dài tổ hợp vectơ $|\\overrightarrow{MA} + 2\\overrightarrow{MB} + 3\\overrightarrow{MC}|$ bằng tâm tỉ cự.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Xác định tâm tỉ cự $I$",
+          "explanation": "Gọi $I(x_I; y_I)$ thỏa $\\overrightarrow{IA} + 2\\overrightarrow{IB} + 3\\overrightarrow{IC} = \\vec{0}$. Khi đó:\\n$x_I = \\dfrac{1 + 2(-2) + 3(-5)}{1 + 2 + 3} = \\dfrac{-18}{6} = -3$; $y_I = \\dfrac{-4 + 2(2) + 3(4)}{6} = \\dfrac{12}{6} = 2 \\Rightarrow I(-3; 2)$."
+        },
+        {
+          "order": 2,
+          "title": "Tìm hình chiếu vuông góc lên $Ox$",
+          "explanation": "Ta có $|\\overrightarrow{MA} + 2\\overrightarrow{MB} + 3\\overrightarrow{MC}| = |6\\overrightarrow{MI}| = 6MI$, nhỏ nhất khi $M$ là hình chiếu của $I(-3; 2)$ xuống $Ox$. Suy ra $M(-3; 0)$, tức $a = -3, b = 0$, do đó $T = 2(-3) + 0 = -6$."
+        }
+      ],
+      "finalAnswer": "-6",
+      "commonMistakes": [
+        "Quên chia tổng hệ số $1 + 2 + 3 = 6$ khi tính tọa độ điểm $I$."
+      ],
+      "reviewSuggestions": [
+        "Hình chiếu của $I(x_0; y_0)$ lên trục $Ox$ luôn là $(x_0; 0)$."
+      ]
+    },
+    {
+      "id": "sol-math10-ts4-2025-q19",
+      "questionId": "math10-ts4-2025-q19",
+      "recognition": "Bài toán quy hoạch tuyến tính tối ưu lợi nhuận sản xuất bằng hệ bất phương trình bậc nhất hai ẩn.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Lập hệ bất phương trình và hàm mục tiêu",
+          "explanation": "Gọi $x, y \\ge 0$ lần lượt là số tấn sản phẩm loại I và loại II sản xuất trong ngày. Ta cần tối đa hóa tiền lãi $L = 300x + 400y$ (nghìn đồng) với điều kiện:\\n$\\begin{cases} x + 2y \\le 5 \\\\ 2x + y \\le 4 \\\\ x \\ge 0, y \\ge 0 \\end{cases}$."
+        },
+        {
+          "order": 2,
+          "title": "Tính giá trị $L$ tại các đỉnh của miền nghiệm tứ giác",
+          "explanation": "Miền nghiệm có các đỉnh $O(0;0)$, $A\\left(0; \\dfrac{5}{2}\\right)$, $B(1; 2)$ và $C(2; 0)$. Tính giá trị lần lượt: $L(O)=0$, $L(A)=1000$, $L(B)=300\\cdot 1 + 400\\cdot 2 = 1100$, $L(C)=600$. Vậy tiền lãi lớn nhất là $1100$ nghìn đồng."
+        }
+      ],
+      "finalAnswer": "1100",
+      "commonMistakes": [
+        "Lập nhầm cột giờ máy thứ nhất và máy thứ hai cho hai loại sản phẩm."
+      ],
+      "reviewSuggestions": [
+        "Lập bảng tóm tắt số giờ từng máy theo từng loại sản phẩm trước khi viết hệ."
+      ]
+    },
+    {
+      "id": "sol-math10-ts4-2025-q20",
+      "questionId": "math10-ts4-2025-q20",
+      "recognition": "Tìm khoảng tứ phân vị $\\Delta_Q = Q_3 - Q_1$ từ bảng tần số.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Tìm vị trí $Q_1$ và $Q_3$ cho $N = 42$",
+          "explanation": "Mẫu có $N = 42$ số liệu (chẵn), nửa dưới gồm $21$ giá trị đầu ($x_1$ đến $x_{21}$) và nửa trên gồm $21$ giá trị cuối ($x_{22}$ đến $x_{42}$).\\n- $Q_1$ là trung vị của $21$ số đầu, tức giá trị thứ $11$ ($x_{11}$). Cộng tần số tích lũy: $2 + 3 = 5$, thêm điểm $5$ có $5 + 7 = 12$, nên $x_{11} = 5 \\Rightarrow Q_1 = 5$.\\n- $Q_3$ là trung vị của $21$ số cuối, tức giá trị thứ $32$ ($x_{32}$). Tần số tích lũy tới điểm $6$ là $12 + 14 = 26$, tới điểm $7$ là $26 + 8 = 34$, nên $x_{32} = 7 \\Rightarrow Q_3 = 7$."
+        },
+        {
+          "order": 2,
+          "title": "Tính khoảng tứ phân vị",
+          "explanation": "$\\Delta_Q = Q_3 - Q_1 = 7 - 5 = 2$."
+        }
+      ],
+      "finalAnswer": "2",
+      "commonMistakes": [
+        "Đếm sai chỉ số vị trí $Q_1$ hoặc $Q_3$ khi cộng tần số tích lũy."
+      ],
+      "reviewSuggestions": [
+        "Viết cột tần số tích lũy bên dưới bảng tần số để xác định nhanh $x_k$."
+      ]
+    },
+    {
+      "id": "sol-math10-ts4-2025-q21",
+      "questionId": "math10-ts4-2025-q21",
+      "recognition": "Vận dụng công thức đếm phần tử của hợp hai tập hợp (sơ đồ Ven).",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Loại trừ phần giao hai lần để tính số học sinh chỉ chơi một môn",
+          "explanation": "Số học sinh chỉ chơi bóng đá là $25 - 14 = 11$. Số học sinh chỉ chơi bóng bàn là $23 - 14 = 9$. Tổng số học sinh chỉ chơi đúng một môn là $11 + 9 = 20$ (dữ kiện $6$ học sinh không chơi môn nào không tham gia vào phép tính này)."
+        }
+      ],
+      "finalAnswer": "20",
+      "commonMistakes": [
+        "Tính nhầm tổng số học sinh của lớp ($25+23-14+6 = 40$) hoặc chỉ trừ một lần $14$ ($25+23-14 = 34$)."
+      ],
+      "reviewSuggestions": [
+        "Vẽ sơ đồ Ven hai vòng tròn giao nhau để tách rõ vùng \"chỉ A\" và \"chỉ B\"."
+      ]
+    },
+    {
+      "id": "sol-math10-ts4-2025-q22",
+      "questionId": "math10-ts4-2025-q22",
+      "recognition": "Ứng dụng định lí sin và tam giác vuông vào bài toán đo chiều cao gián tiếp.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Tính đoạn $BD$ bằng định lí sin trong $\\Delta BFD$",
+          "explanation": "Trong $\\Delta BFD$, ta có $\\widehat{BFD} = 50^\\circ$, $\\widehat{BDF} = 180^\\circ - 60^\\circ = 120^\\circ$, suy ra $\\widehat{FBD} = 180^\\circ - 50^\\circ - 120^\\circ = 10^\\circ$.\\nTheo định lí sin: $\\dfrac{BD}{\\sin 50^\\circ} = \\dfrac{FD}{\\sin 10^\\circ} \\Rightarrow BD = \\dfrac{2\\sin 50^\\circ}{\\sin 10^\\circ}$."
+        },
+        {
+          "order": 2,
+          "title": "Tính $BM$ và cộng thêm chiều cao giác kế $1{,}5\\text{ m}$",
+          "explanation": "Trong $\\Delta BDM$ vuông tại $M$: $BM = BD \\cdot \\sin 60^\\circ = \\dfrac{2\\sin 50^\\circ}{\\sin 10^\\circ} \\cdot \\dfrac{\\sqrt{3}}{2} \\approx 7{,}64\\text{ m}$.\\nChiều cao cây $h = BM + MA = 7{,}64 + 1{,}5 \\approx 9{,}1\\text{ m}$."
+        }
+      ],
+      "finalAnswer": "9,1",
+      "commonMistakes": [
+        "Quên cộng chiều cao mắt ngắm $1{,}5\\text{ m}$ ($MA$) hoặc để máy tính ở chế độ Radian."
+      ],
+      "reviewSuggestions": [
+        "Luôn kiểm tra chế độ Độ (`D`/`DEG`) trên máy tính cầm tay khi tính các góc theo độ."
+      ]
+    }
+  ]
+}

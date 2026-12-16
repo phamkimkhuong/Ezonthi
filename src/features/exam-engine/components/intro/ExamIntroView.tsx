@@ -67,8 +67,10 @@ export interface ExamIntroViewProps {
   selectedExamId: string;
   setSelectedExamId: (id: string) => void;
   isLoadingReview: boolean;
-  onStartExam: () => void;
-  onResumeExam: (session?: ActiveExamSession) => void;
+  isLoadingExamPackage?: boolean;
+  examLoadError?: string | null;
+  onStartExam: () => void | Promise<void>;
+  onResumeExam: (session?: ActiveExamSession) => void | Promise<void>;
   onDiscardActiveSession: (sourceExamId?: string) => void;
   onReviewPastResult: (examId: string, resultExamId?: string) => Promise<void>;
 }
@@ -100,6 +102,8 @@ export const ExamIntroView: React.FC<ExamIntroViewProps> = ({
   selectedExamId,
   setSelectedExamId,
   isLoadingReview,
+  isLoadingExamPackage = false,
+  examLoadError = null,
   onStartExam,
   onResumeExam,
   onDiscardActiveSession,
@@ -349,10 +353,11 @@ export const ExamIntroView: React.FC<ExamIntroViewProps> = ({
                     </div>
                     <div className="flex items-center gap-1.5 shrink-0">
                       <Button
-                        onClick={() => onResumeExam(session)}
-                        className="font-bold text-xs py-1.5 px-3 bg-primary hover:bg-primary/90 text-primary-foreground rounded-lg shadow-2xs cursor-pointer flex items-center gap-1.5"
+                        disabled={isLoadingExamPackage}
+                        onClick={() => void onResumeExam(session)}
+                        className="font-bold text-xs py-1.5 px-3 bg-primary hover:bg-primary/90 text-primary-foreground rounded-lg shadow-2xs cursor-pointer flex items-center gap-1.5 disabled:opacity-60"
                       >
-                        <Play size={11} className="fill-current" /> Tiếp tục ({formatTime(session.timeLeft)})
+                        <Play size={11} className="fill-current" /> {isLoadingExamPackage ? 'Đang tải...' : `Tiếp tục (${formatTime(session.timeLeft)})`}
                       </Button>
                       <Button
                         variant="ghost"
@@ -902,6 +907,12 @@ export const ExamIntroView: React.FC<ExamIntroViewProps> = ({
                 </div>
 
                 {/* CTA Action Area */}
+                {examLoadError && (
+                  <div className="rounded-xl border border-rose-500/30 bg-rose-500/10 px-3.5 py-2.5 text-xs font-medium text-rose-700 dark:text-rose-300">
+                    {examLoadError}
+                  </div>
+                )}
+
                 {activeSessionForSelectedExam ? (
                   <div className="space-y-2 pt-1">
                     <div className="p-3 rounded-xl border border-border/70 bg-secondary/30 flex items-center justify-between">
@@ -918,15 +929,17 @@ export const ExamIntroView: React.FC<ExamIntroViewProps> = ({
                     </div>
 
                     <Button
-                      onClick={() => onResumeExam(activeSessionForSelectedExam)}
-                      className="h-12 w-full font-bold text-xs sm:text-sm bg-primary hover:bg-primary/90 text-primary-foreground shadow-md shadow-primary/20 flex items-center justify-center gap-2 rounded-xl cursor-pointer"
+                      disabled={isLoadingExamPackage}
+                      onClick={() => void onResumeExam(activeSessionForSelectedExam)}
+                      className="h-12 w-full font-bold text-xs sm:text-sm bg-primary hover:bg-primary/90 text-primary-foreground shadow-md shadow-primary/20 flex items-center justify-center gap-2 rounded-xl cursor-pointer disabled:opacity-60"
                     >
-                      <Play size={14} className="fill-current" /> Tiếp tục làm bài ({formatTime(activeSessionForSelectedExam.timeLeft)})
+                      <Play size={14} className="fill-current" /> {isLoadingExamPackage ? 'Đang tải gói đề...' : `Tiếp tục làm bài (${formatTime(activeSessionForSelectedExam.timeLeft)})`}
                     </Button>
                     <Button
+                      disabled={isLoadingExamPackage}
                       variant="ghost"
-                      onClick={onStartExam}
-                      className="w-full font-semibold text-xs py-2 text-muted-foreground hover:text-foreground cursor-pointer flex items-center justify-center gap-1.5"
+                      onClick={() => void onStartExam()}
+                      className="w-full font-semibold text-xs py-2 text-muted-foreground hover:text-foreground cursor-pointer flex items-center justify-center gap-1.5 disabled:opacity-60"
                     >
                       <RotateCcw size={13} /> Hủy bài cũ & Thi lại từ đầu
                     </Button>
@@ -934,10 +947,11 @@ export const ExamIntroView: React.FC<ExamIntroViewProps> = ({
                 ) : currentExamSummary ? (
                   <div className="space-y-2 pt-1">
                     <Button
-                      onClick={onStartExam}
-                      className="h-12 w-full font-bold text-xs sm:text-sm bg-primary hover:bg-primary/90 text-primary-foreground shadow-md shadow-primary/20 hover:shadow-primary/30 flex items-center justify-center gap-2 rounded-xl cursor-pointer transition-all"
+                      disabled={isLoadingExamPackage}
+                      onClick={() => void onStartExam()}
+                      className="h-12 w-full font-bold text-xs sm:text-sm bg-primary hover:bg-primary/90 text-primary-foreground shadow-md shadow-primary/20 hover:shadow-primary/30 flex items-center justify-center gap-2 rounded-xl cursor-pointer transition-all disabled:opacity-60"
                     >
-                      <RotateCcw size={14} /> Làm lại đề thi này (Lần {currentExamSummary.attemptsCount + 1})
+                      <RotateCcw size={14} /> {isLoadingExamPackage ? 'Đang tải gói đề...' : `Làm lại đề thi này (Lần ${currentExamSummary.attemptsCount + 1})`}
                     </Button>
                     <p className="text-center text-[10px] text-muted-foreground font-normal flex items-center justify-center gap-1">
                       <ShieldCheck size={12} className="text-emerald-600 dark:text-emerald-400" />
@@ -947,10 +961,11 @@ export const ExamIntroView: React.FC<ExamIntroViewProps> = ({
                 ) : (
                   <div className="space-y-2 pt-1">
                     <Button
-                      onClick={onStartExam}
-                      className="h-12 w-full font-bold text-xs sm:text-sm bg-primary hover:bg-primary/90 text-primary-foreground shadow-md shadow-primary/20 hover:shadow-primary/30 flex items-center justify-center gap-2 rounded-xl cursor-pointer transition-all"
+                      disabled={isLoadingExamPackage}
+                      onClick={() => void onStartExam()}
+                      className="h-12 w-full font-bold text-xs sm:text-sm bg-primary hover:bg-primary/90 text-primary-foreground shadow-md shadow-primary/20 hover:shadow-primary/30 flex items-center justify-center gap-2 rounded-xl cursor-pointer transition-all disabled:opacity-60"
                     >
-                      <Play size={14} className="fill-current" /> {currentExam.focus === 'theory' ? 'Bắt đầu kiểm tra lý thuyết' : 'Bắt đầu tính giờ thi thử'}
+                      <Play size={14} className="fill-current" /> {isLoadingExamPackage ? 'Đang tải gói đề...' : (currentExam.focus === 'theory' ? 'Bắt đầu kiểm tra lý thuyết' : 'Bắt đầu tính giờ thi thử')}
                     </Button>
                     <p className="text-center text-[10px] text-muted-foreground font-normal flex items-center justify-center gap-1">
                       <ShieldCheck size={12} className="text-emerald-600 dark:text-emerald-400" />
@@ -988,9 +1003,9 @@ export const ExamIntroView: React.FC<ExamIntroViewProps> = ({
         onStartOrResumeExam={() => {
           setIsPreviewModalOpen(false);
           if (activeSessionForSelectedExam) {
-            onResumeExam(activeSessionForSelectedExam);
+            void onResumeExam(activeSessionForSelectedExam);
           } else {
-            onStartExam();
+            void onStartExam();
           }
         }}
       />

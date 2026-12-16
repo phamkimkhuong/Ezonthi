@@ -28,6 +28,8 @@ export const ExamEngine: React.FC = () => {
         selectedExamId={engine.selectedExamId}
         setSelectedExamId={engine.setSelectedExamId}
         isLoadingReview={engine.isLoadingReview}
+        isLoadingExamPackage={engine.isLoadingExamPackage}
+        examLoadError={engine.examLoadError}
         onStartExam={engine.handleStartExam}
         onResumeExam={engine.handleResumeExam}
         onDiscardActiveSession={engine.handleDiscardActiveSession}

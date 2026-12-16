@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 440" role="img" aria-labelledby="title desc">
+  <title id="title">Miền nghiệm bất phương trình bậc nhất hai ẩn</title>
+  <desc id="desc">Đường thẳng đi qua điểm 100 không và không 150, phần không tô đậm chứa gốc tọa độ O.</desc>
+  <rect width="680" height="440" rx="24" fill="#f8fafc"/>
+  <defs>
+    <pattern id="hatchRegion" width="12" height="12" patternTransform="rotate(45)" patternUnits="userSpaceOnUse">
+      <line x1="0" y1="0" x2="0" y2="12" stroke="#94a3b8" stroke-width="2.2"/>
+    </pattern>
+  </defs>
+  <g transform="translate(180 280)" font-family="Arial,sans-serif">
+    <!-- 50 units = 70px -> (100,0)=(140,0), (0,150)=(0,-210), (-50,0)=(-70,0) -->
+    <!-- Line 3x+2y=300 in svg coords: y_px = (3*x_math - 300)/2 * 1.4 = 1.5*x_px - 210 -->
+    <!-- At x_px=-40: y_px=-270; at x_px=260: y_px=180 -->
+    <polygon points="-40,-270 360,-270 360,120 220,120" fill="#cbd5e1" fill-opacity="0.4"/>
+    <polygon points="-40,-270 360,-270 360,120 220,120" fill="url(#hatchRegion)" fill-opacity="0.65"/>
+    <path d="M-120 0H365M0 125V-250" stroke="#334155" stroke-width="2.5"/>
+    <path d="M365 0l-11-6v12zM0-250l-6 11h12z" fill="#334155"/>
+    <line x1="-40" y1="-270" x2="220" y2="120" stroke="#0f172a" stroke-width="3"/>
+    <g fill="#0f172a" font-size="15" font-weight="700">
+      <circle cx="0" cy="0" r="4"/><text x="-20" y="20">O</text>
+      <text x="-84" y="20">-50</text>
+      <circle cx="70" cy="0" r="3"/><text x="61" y="20">50</text>
+      <circle cx="140" cy="0" r="4.5" fill="#2563eb"/><text x="132" y="22">100</text>
+      <text x="-38" y="75">-50</text>
+      <circle cx="0" cy="-70" r="3"/><text x="-26" y="-65">50</text>
+      <circle cx="0" cy="-210" r="4.5" fill="#2563eb"/><text x="-35" y="-205">150</text>
+      <text x="368" y="18">x</text>
+      <text x="12" y="-242">y</text>
+    </g>
+    <text x="-95" y="-100" fill="#0369a1" font-size="14" font-weight="700">Miền nghiệm</text>
+    <text x="-95" y="-80" fill="#0369a1" font-size="13">(không tô đậm)</text>
+  </g>
+</svg>

@@ -17,6 +17,7 @@ import type {
 } from './schema';
 import { normalizeLegacySubjectData, toSubjectRuntimeData } from './schema';
 import { loadRegisteredCourseBundle } from './courseRegistry';
+import { examDataService } from '@/services/examDataService';
 
 // Interface cho cấu trúc bộ nhớ đệm (Cache) của từng môn học
 export type SubjectDataCache = SubjectRuntimeData;
@@ -28,6 +29,7 @@ const dataCache: Record<string, SubjectDataCache> = {};
 export const loadSubjectData = async (grade: GradeCode, subject: SubjectCode): Promise<SubjectDataCache> => {
   const cacheKey = `${grade}-${subject}`;
   if (dataCache[cacheKey]) {
+    void examDataService.ensureCourseManifestLoaded(grade, subject);
     return dataCache[cacheKey];
   }
 
@@ -35,6 +37,7 @@ export const loadSubjectData = async (grade: GradeCode, subject: SubjectCode): P
   if (registeredCourse) {
     const registeredData = toSubjectRuntimeData(registeredCourse);
     dataCache[cacheKey] = registeredData;
+    void examDataService.ensureCourseManifestLoaded(grade, subject);
     return registeredData;
   }
 
@@ -291,6 +294,7 @@ export const loadSubjectData = async (grade: GradeCode, subject: SubjectCode): P
 
   const normalizedData = normalizeLegacySubjectData(data);
   dataCache[cacheKey] = normalizedData;
+  await examDataService.ensureCourseManifestLoaded(grade, subject);
   return normalizedData;
 };
 
@@ -305,9 +309,18 @@ export const getQuestionTypes = (grade: GradeCode, subject: SubjectCode): Questi
   return dataCache[cacheKey]?.questionTypes || [];
 };
 
+const mergeById = <T extends { id: string }>(bundled: readonly T[], external: readonly T[]): T[] => {
+  if (external.length === 0) return [...bundled];
+  const seen = new Set(bundled.map(item => item.id));
+  return [...bundled, ...external.filter(item => !seen.has(item.id))];
+};
+
 export const getQuestions = (grade: GradeCode, subject: SubjectCode): Question[] => {
   const cacheKey = `${grade}-${subject}`;
-  return dataCache[cacheKey]?.questions || [];
+  return mergeById(
+    dataCache[cacheKey]?.questions || [],
+    examDataService.getCachedQuestions(grade, subject)
+  );
 };
 
 /**
@@ -336,17 +349,27 @@ export const getPracticeQuestions = (grade: GradeCode, subject: SubjectCode): Qu
 
 export const getSolutions = (grade: GradeCode, subject: SubjectCode): Solution[] => {
   const cacheKey = `${grade}-${subject}`;
-  return dataCache[cacheKey]?.solutions || [];
+  const bundled = dataCache[cacheKey]?.solutions || [];
+  const external = examDataService.getCachedSolutions(grade, subject);
+  if (external.length === 0) return bundled;
+  const seenQ = new Set(bundled.map(item => item.questionId));
+  return [...bundled, ...external.filter(item => !seenQ.has(item.questionId))];
 };
 
 export const getMockExams = (grade: GradeCode, subject: SubjectCode): MockExam[] => {
   const cacheKey = `${grade}-${subject}`;
-  return dataCache[cacheKey]?.mockExams || [];
+  return mergeById(
+    dataCache[cacheKey]?.mockExams || [],
+    examDataService.getExternalExams(grade, subject)
+  );
 };
 
 export const getAssessmentBlueprints = (grade: GradeCode, subject: SubjectCode): AssessmentBlueprint[] => {
   const cacheKey = `${grade}-${subject}`;
-  return dataCache[cacheKey]?.assessmentBlueprints || [];
+  return mergeById(
+    dataCache[cacheKey]?.assessmentBlueprints || [],
+    examDataService.getExternalBlueprints(grade, subject)
+  );
 };
 
 export const getLearningOutcomes = (grade: GradeCode, subject: SubjectCode): LearningOutcome[] => {

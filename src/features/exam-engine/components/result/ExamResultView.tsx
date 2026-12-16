@@ -6,6 +6,7 @@ import { QuestionStimulusRenderer } from '@/components/common/QuestionStimulusRe
 import { AiEvaluation, ExamResult, GradeCode, MockExam, ProofImage, Question, QuestionType, SubjectCode, Topic } from '@/types';
 import type { User } from 'firebase/auth';
 import { getSolutions } from '@/data';
+import { examDataService } from '@/services/examDataService';
 import { aiService } from '@/services/aiService';
 import { authService } from '@/services/authService';
 import { calculateExamAnalysis, calculateTopicAnalysis } from '../../utils/examAnalysis';
@@ -69,7 +70,7 @@ export interface ExamResultViewProps {
       userAnswer?: string;
     }
   ) => void;
-  onStartExam: () => void;
+  onStartExam: () => void | Promise<void>;
   onBackToIntro: () => void;
 }
 
@@ -113,7 +114,10 @@ export const ExamResultView: React.FC<ExamResultViewProps> = ({
   };
 
   const getSolutionForQuestion = (questionId: string) => {
-    return getSolutions(selectedGrade, selectedSubject).find(s => s.questionId === questionId);
+    return (
+      examDataService.getCachedSolutionByQuestionId(selectedGrade, selectedSubject, questionId) ??
+      getSolutions(selectedGrade, selectedSubject).find(s => s.questionId === questionId)
+    );
   };
 
   const fetchImageAsBase64 = async (url: string): Promise<{ data: string; mimeType: string }> => {
@@ -291,7 +295,7 @@ export const ExamResultView: React.FC<ExamResultViewProps> = ({
           <Button
             variant="outline"
             size="sm"
-            onClick={onStartExam}
+            onClick={() => void onStartExam()}
             className="text-xs font-bold gap-1.5 h-9 rounded-xl border-border/80 hover:bg-secondary cursor-pointer shadow-2xs"
           >
             <RotateCcw size={14} /> Làm lại đề này
@@ -1200,7 +1204,7 @@ export const ExamResultView: React.FC<ExamResultViewProps> = ({
         </Button>
 
         <Button
-          onClick={onStartExam}
+          onClick={() => void onStartExam()}
           className="w-full sm:w-auto font-bold px-6 py-2.5 text-xs rounded-xl shadow-sm cursor-pointer flex items-center justify-center gap-1.5"
         >
           <RotateCcw size={14} /> Làm lại đề thi này

@@ -375,7 +375,7 @@ export const ExamSourceDocumentModal: React.FC<ExamSourceDocumentModalProps> = (
           {isLoadingImage && !hasImageError && (
             <div className="flex flex-col items-center justify-center gap-2 py-16 text-muted-foreground">
               <Loader2 size={24} className="animate-spin text-primary" />
-              <span className="text-xs font-semibold">Đang tải ảnh đề từ Cloudflare R2...</span>
+              <span className="text-xs font-semibold">Đang tải ảnh đề</span>
             </div>
           )}
 
