@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 200" width="380" height="200" role="img" aria-label="Vận động viên bóng chuyền phát bóng ngang ở độ cao 3,53 m qua lưới cao 2,43 m">
+  <rect width="380" height="200" rx="10" fill="#ffffff"/>
+  <defs><marker id="arR" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#dc2626"/></marker></defs>
+  <rect x="20" y="168" width="340" height="14" rx="2" fill="#f59e0b"/>
+  <line x1="20" y1="168" x2="360" y2="168" stroke="#0f172a" stroke-width="2"/>
+  <!-- Cột lưới -->
+  <line x1="300" y1="168" x2="300" y2="75" stroke="#1d4ed8" stroke-width="4"/>
+  <rect x="295" y="73" width="10" height="26" rx="2" fill="#facc15" stroke="#b45309" stroke-width="1"/>
+  <!-- Vị trí phát bóng và quỹ đạo -->
+  <line x1="95" y1="36" x2="95" y2="168" stroke="#94a3b8" stroke-width="1.2" stroke-dasharray="4 3"/>
+  <circle cx="95" cy="36" r="10" fill="#facc15" stroke="#b45309" stroke-width="1.8"/>
+  <line x1="107" y1="36" x2="162" y2="36" stroke="#dc2626" stroke-width="2.5" marker-end="url(#arR)"/>
+  <text x="134" y="25" text-anchor="middle" font-family="Arial,sans-serif" font-size="12" font-weight="700" fill="#dc2626">v₀ = 20 m/s</text>
+  <path d="M 105 36 Q 210 38 295 73" fill="none" stroke="#2563eb" stroke-width="2" stroke-dasharray="5 4"/>
+  <!-- Kích thước h = 3,53m và 2,43m -->
+  <line x1="48" y1="36" x2="48" y2="167" stroke="#dc2626" stroke-width="1.8" marker-start="url(#arR)" marker-end="url(#arR)"/>
+  <text x="42" y="106" text-anchor="end" font-family="Arial,sans-serif" font-size="12" font-weight="700" fill="#dc2626">3,53 m</text>
+  <line x1="322" y1="73" x2="322" y2="167" stroke="#dc2626" stroke-width="1.8" marker-start="url(#arR)" marker-end="url(#arR)"/>
+  <text x="328" y="124" font-family="Arial,sans-serif" font-size="12" font-weight="700" fill="#dc2626">2,43 m</text>
+  <line x1="97" y1="158" x2="296" y2="158" stroke="#dc2626" stroke-width="1.8" marker-start="url(#arR)" marker-end="url(#arR)"/>
+  <text x="196" y="152" text-anchor="middle" font-family="Arial,sans-serif" font-size="12" font-weight="700" fill="#dc2626">x = ?</text>
+</svg>

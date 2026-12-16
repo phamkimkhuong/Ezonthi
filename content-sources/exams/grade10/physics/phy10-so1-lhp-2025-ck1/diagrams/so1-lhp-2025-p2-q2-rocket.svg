@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 210" width="240" height="210" role="img" aria-label="Thiết bị vũ trụ cất cánh thẳng đứng từ bề mặt Mặt Trăng">
+  <rect width="240" height="210" rx="10" fill="#ffffff"/>
+  <defs>
+    <marker id="arUp" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#2563eb"/></marker>
+    <marker id="arDn" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#dc2626"/></marker>
+  </defs>
+  <rect x="10" y="10" width="220" height="190" rx="10" fill="#0f172a"/>
+  <path d="M 10 172 Q 120 156 230 172 L 230 200 L 10 200 Z" fill="#94a3b8"/>
+  <!-- Tên lửa -->
+  <path d="M 105 142 L 105 72 Q 120 42 135 72 L 135 142 Z" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+  <polygon points="105,126 92,146 105,142" fill="#64748b"/>
+  <polygon points="135,126 148,146 135,142" fill="#64748b"/>
+  <polygon points="111,142 120,164 129,142" fill="#f97316"/>
+  <!-- Lực nâng F và Trọng lực P -->
+  <line x1="120" y1="68" x2="120" y2="22" stroke="#38bdf8" stroke-width="2.5" marker-end="url(#arUp)"/>
+  <text x="130" y="34" font-family="Arial,sans-serif" font-size="11" font-weight="700" fill="#38bdf8">F = 500 N</text>
+  <line x1="158" y1="100" x2="158" y2="140" stroke="#f87171" stroke-width="2.2" marker-end="url(#arDn)"/>
+  <text x="166" y="138" font-family="Arial,sans-serif" font-size="11" font-weight="700" fill="#f87171">P⃗</text>
+</svg>

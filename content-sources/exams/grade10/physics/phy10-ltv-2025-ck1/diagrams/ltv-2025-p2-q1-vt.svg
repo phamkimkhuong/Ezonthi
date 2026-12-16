@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 205" width="320" height="205" role="img" aria-label="Đồ thị vận tốc theo thời gian giảm thẳng từ 5 m/s tại t = 0 về 0 tại t = 10 s">
+  <rect width="320" height="205" rx="10" fill="#ffffff"/>
+  <defs><marker id="arVt" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#0f172a"/></marker></defs>
+  <g stroke="#cbd5e1" stroke-width="1" stroke-dasharray="3 3">
+    <line x1="55" y1="55" x2="255" y2="55"/><line x1="55" y1="77" x2="255" y2="77"/><line x1="55" y1="99" x2="255" y2="99"/><line x1="55" y1="121" x2="255" y2="121"/><line x1="55" y1="143" x2="255" y2="143"/>
+    <line x1="95" y1="55" x2="95" y2="165"/><line x1="135" y1="55" x2="135" y2="165"/><line x1="155" y1="55" x2="155" y2="165"/><line x1="175" y1="55" x2="175" y2="165"/><line x1="215" y1="55" x2="215" y2="165"/><line x1="255" y1="55" x2="255" y2="165"/>
+  </g>
+  <line x1="45" y1="165" x2="290" y2="165" stroke="#0f172a" stroke-width="2" marker-end="url(#arVt)"/>
+  <line x1="55" y1="175" x2="55" y2="25" stroke="#0f172a" stroke-width="2" marker-end="url(#arVt)"/>
+  <line x1="55" y1="55" x2="255" y2="165" stroke="#2563eb" stroke-width="2.8"/>
+  <text x="64" y="26" font-family="Arial,sans-serif" font-size="13" font-weight="700" fill="#0f172a">v (m/s)</text>
+  <text x="292" y="169" font-family="Arial,sans-serif" font-size="13" font-weight="700" fill="#0f172a">t (s)</text>
+  <text x="45" y="60" text-anchor="end" font-family="Arial,sans-serif" font-size="12" font-weight="600" fill="#334155">5</text>
+  <text x="45" y="179" text-anchor="end" font-family="Arial,sans-serif" font-size="12" font-weight="600" fill="#334155">O</text>
+  <text x="155" y="182" text-anchor="middle" font-family="Arial,sans-serif" font-size="12" font-weight="600" fill="#334155">5</text>
+  <text x="255" y="182" text-anchor="middle" font-family="Arial,sans-serif" font-size="12" font-weight="600" fill="#334155">10</text>
+</svg>

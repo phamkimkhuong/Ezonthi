@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 185" width="260" height="185" role="img" aria-label="Đồ thị độ dịch chuyển d theo thời gian t hình thang với các mốc t1, t2, t3">
+  <rect width="260" height="185" rx="10" fill="#ffffff"/>
+  <defs><marker id="arLtv" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#0f172a"/></marker></defs>
+  <line x1="40" y1="145" x2="230" y2="145" stroke="#0f172a" stroke-width="2" marker-end="url(#arLtv)"/>
+  <line x1="40" y1="152" x2="40" y2="25" stroke="#0f172a" stroke-width="2" marker-end="url(#arLtv)"/>
+  <polyline points="40,145 88,52 152,52 195,145" fill="none" stroke="#0f172a" stroke-width="2.5" stroke-linejoin="round"/>
+  <line x1="88" y1="52" x2="88" y2="145" stroke="#64748b" stroke-width="1.3" stroke-dasharray="4 3"/>
+  <line x1="152" y1="52" x2="152" y2="145" stroke="#64748b" stroke-width="1.3" stroke-dasharray="4 3"/>
+  <text x="29" y="30" font-family="Arial,sans-serif" font-size="13" font-style="italic" font-weight="700" fill="#0f172a">d</text>
+  <text x="234" y="149" font-family="Arial,sans-serif" font-size="13" font-style="italic" font-weight="700" fill="#0f172a">t</text>
+  <text x="30" y="159" font-family="Arial,sans-serif" font-size="12" fill="#0f172a">O</text>
+  <text x="88" y="162" text-anchor="middle" font-family="Arial,sans-serif" font-size="12" font-style="italic" fill="#0f172a">t₁</text>
+  <text x="152" y="162" text-anchor="middle" font-family="Arial,sans-serif" font-size="12" font-style="italic" fill="#0f172a">t₂</text>
+  <text x="195" y="162" text-anchor="middle" font-family="Arial,sans-serif" font-size="12" font-style="italic" fill="#0f172a">t₃</text>
+</svg>

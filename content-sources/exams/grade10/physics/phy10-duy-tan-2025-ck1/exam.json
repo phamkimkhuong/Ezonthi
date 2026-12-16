@@ -1,0 +1,1360 @@
+{
+  "schemaVersion": "1.0.0",
+  "exam": {
+    "id": "phy10-duy-tan-2025-ck1",
+    "subjectId": "physics",
+    "title": "Kiểm tra, đánh giá Cuối kỳ I",
+    "duration": 45,
+    "kind": "final",
+    "focus": "mixed",
+    "semester": 1,
+    "province": "Quảng Ngãi",
+    "sourceOrganization": "Trường THPT Duy Tân",
+    "academicYear": "2025–2026",
+    "examOrigin": "official_reference",
+    "seriesOrder": 3,
+    "scopeTopicIds": [
+      "phy10-t0",
+      "phy10-t1",
+      "phy10-t2"
+    ],
+    "totalPoints": 10,
+    "formCode": "101",
+    "blueprintId": "phy10-blueprint-duy-tan-2025-ck1",
+    "assessmentVersion": "1.0.0",
+    "resultReleasePolicy": "after_submit",
+    "sourceDocuments": [
+      {
+        "id": "page-1",
+        "label": "Trang 1",
+        "path": "exams/grade10/physics/phy10-duy-tan-2025-ck1/page-1.webp",
+        "kind": "exam_page",
+        "pageNumber": 1
+      },
+      {
+        "id": "page-2",
+        "label": "Trang 2",
+        "path": "exams/grade10/physics/phy10-duy-tan-2025-ck1/page-2.webp",
+        "kind": "exam_page",
+        "pageNumber": 2
+      },
+      {
+        "id": "page-3",
+        "label": "Trang 3",
+        "path": "exams/grade10/physics/phy10-duy-tan-2025-ck1/page-3.webp",
+        "kind": "exam_page",
+        "pageNumber": 3
+      }
+    ],
+    "instructions": [
+      "Thời gian làm bài: 45 phút (Đề chính thức KHTN — Mã đề 101).",
+      "Phần I (3,0 điểm): 12 câu trắc nghiệm nhiều lựa chọn (0,25 điểm/câu).",
+      "Phần II (2,0 điểm): 2 câu Đúng/Sai (1,0 điểm/câu; chọn Đúng/Sai độc lập từng ý).",
+      "Phần III (2,0 điểm): 4 câu trả lời ngắn (0,5 điểm/câu).",
+      "Phần IV (3,0 điểm): 2 câu Tự luận (trình bày ra giấy rồi đối chiếu Barem chấm sau khi nộp bài)."
+    ],
+    "questionIds": [
+      "phy10-dt-2025-q01",
+      "phy10-dt-2025-q02",
+      "phy10-dt-2025-q03",
+      "phy10-dt-2025-q04",
+      "phy10-dt-2025-q05",
+      "phy10-dt-2025-q06",
+      "phy10-dt-2025-q07",
+      "phy10-dt-2025-q08",
+      "phy10-dt-2025-q09",
+      "phy10-dt-2025-q10",
+      "phy10-dt-2025-q11",
+      "phy10-dt-2025-q12",
+      "phy10-dt-2025-q13",
+      "phy10-dt-2025-q14",
+      "phy10-dt-2025-q15",
+      "phy10-dt-2025-q16",
+      "phy10-dt-2025-q17",
+      "phy10-dt-2025-q18",
+      "phy10-dt-2025-q19",
+      "phy10-dt-2025-q20"
+    ],
+    "createdAt": "2026-12-16T00:00:00.000Z",
+    "dataSource": "r2",
+    "externalDataPath": "exams/grade10/physics/phy10-duy-tan-2025-ck1/exam.json"
+  },
+  "blueprint": {
+    "id": "phy10-blueprint-duy-tan-2025-ck1",
+    "subjectId": "physics",
+    "title": "Kiểm tra, đánh giá Cuối kỳ I – Trường THPT Duy Tân, Quảng Ngãi (2025–2026)",
+    "kind": "final",
+    "focus": "mixed",
+    "semester": 1,
+    "duration": 45,
+    "totalPoints": 10,
+    "scopeTopicIds": [
+      "phy10-t0",
+      "phy10-t1",
+      "phy10-t2"
+    ],
+    "topicWeights": {
+      "phy10-t0": 0.05,
+      "phy10-t1": 0.425,
+      "phy10-t2": 0.525
+    },
+    "outcomeIds": [
+      "PHY10-M0-O01",
+      "PHY10-M0-O04",
+      "PHY10-M1-O02",
+      "PHY10-M1-O03",
+      "PHY10-M1-O05",
+      "PHY10-M1-O06",
+      "PHY10-M1-O07",
+      "PHY10-M1-O09",
+      "PHY10-M1-O10",
+      "PHY10-M2-O03",
+      "PHY10-M2-O04",
+      "PHY10-M2-O05",
+      "PHY10-M2-O06",
+      "PHY10-M2-O08",
+      "PHY10-M2-O09",
+      "PHY10-M2-O10"
+    ],
+    "competencyWeights": {
+      "physical_cognition": 0.5,
+      "physical_application": 0.5
+    },
+    "difficultyWeights": {
+      "easy": 0.85,
+      "medium": 0.15,
+      "hard": 0
+    },
+    "sections": [
+      {
+        "id": "mcq",
+        "title": "Phần I. Trắc nghiệm nhiều lựa chọn",
+        "itemCount": 12,
+        "points": 3,
+        "responseType": "multiple_choice"
+      },
+      {
+        "id": "tf",
+        "title": "Phần II. Trắc nghiệm Đúng/Sai",
+        "itemCount": 2,
+        "points": 2,
+        "responseType": "true_false_cluster"
+      },
+      {
+        "id": "short",
+        "title": "Phần III. Trắc nghiệm trả lời ngắn",
+        "itemCount": 4,
+        "points": 2,
+        "responseType": "short_answer"
+      },
+      {
+        "id": "essay",
+        "title": "Phần IV. Tự luận",
+        "itemCount": 2,
+        "points": 3,
+        "responseType": "constructed_response"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "phy10-dt-2025-q01",
+      "subjectId": "physics",
+      "topicId": "phy10-t2",
+      "questionTypeId": "phy10-qt24",
+      "content": "Phát biểu nào sau đây là đúng khi nói về phương, chiều của trọng lực?",
+      "options": [
+        "A. Trọng lực có phương nằm ngang và có chiều hướng về phía Trái Đất.",
+        "B. Trọng lực có phương thẳng đứng và có chiều hướng ra xa Trái Đất.",
+        "C. Trọng lực có phương thẳng đứng và có chiều hướng về phía Trái Đất.",
+        "D. Trọng lực có phương nằm ngang và có chiều hướng ra xa Trái Đất."
+      ],
+      "responseType": "single_choice",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Quảng Ngãi",
+      "year": 2025,
+      "correctAnswer": "C",
+      "acceptedAnswers": [
+        "C",
+        "c"
+      ],
+      "validatorType": "choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "PHY10-M2-O06"
+      ],
+      "competency": "physical_cognition",
+      "cognitiveLevel": "recognition",
+      "estimatedSeconds": 40
+    },
+    {
+      "id": "phy10-dt-2025-q02",
+      "subjectId": "physics",
+      "topicId": "phy10-t1",
+      "questionTypeId": "phy10-qt17",
+      "content": "Vật chuyển động ném ngang từ độ cao $H$ và vận tốc ban đầu $v_0$. Thời gian rơi đến khi chạm đất là",
+      "options": [
+        "A. $t = \\sqrt{\\frac{H}{2g}}$",
+        "B. $t = \\sqrt{\\frac{H}{g}}$",
+        "C. $t = \\sqrt{2Hg}$",
+        "D. $t = \\sqrt{\\frac{2H}{g}}$"
+      ],
+      "responseType": "single_choice",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Quảng Ngãi",
+      "year": 2025,
+      "correctAnswer": "D",
+      "acceptedAnswers": [
+        "D",
+        "d"
+      ],
+      "validatorType": "choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "PHY10-M1-O10"
+      ],
+      "competency": "physical_cognition",
+      "cognitiveLevel": "recognition",
+      "estimatedSeconds": 40
+    },
+    {
+      "id": "phy10-dt-2025-q03",
+      "subjectId": "physics",
+      "topicId": "phy10-t1",
+      "questionTypeId": "phy10-qt14",
+      "content": "Lúc $8\\text{ h}$ một chất điểm bắt đầu chuyển động thẳng nhanh dần đều với gia tốc $1\\text{ m/s}^2$. Lúc $8\\text{ h } 5\\text{ s}$ vận tốc của chất điểm là",
+      "options": [
+        "A. $v = 1\\text{ m/s}$.",
+        "B. $v = 5\\text{ m/s}$.",
+        "C. $v = 0\\text{ m/s}$.",
+        "D. $v = 8\\text{ m/s}$."
+      ],
+      "responseType": "single_choice",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Quảng Ngãi",
+      "year": 2025,
+      "correctAnswer": "B",
+      "acceptedAnswers": [
+        "B",
+        "b"
+      ],
+      "validatorType": "choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "PHY10-M1-O07"
+      ],
+      "competency": "physical_application",
+      "cognitiveLevel": "application",
+      "estimatedSeconds": 40
+    },
+    {
+      "id": "phy10-dt-2025-q04",
+      "subjectId": "physics",
+      "topicId": "phy10-t2",
+      "questionTypeId": "phy10-qt21",
+      "content": "Một vật đang chuyển động bỗng nhiên các lực tác dụng lên nó mất đi thì",
+      "options": [
+        "A. Vật tiếp tục chuyển động theo hướng cũ với vận tốc ban đầu.",
+        "B. Vật chuyển động chậm dần rồi dừng lại.",
+        "C. Vật đổi hướng chuyển động.",
+        "D. Vật dừng lại ngay."
+      ],
+      "responseType": "single_choice",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Quảng Ngãi",
+      "year": 2025,
+      "correctAnswer": "A",
+      "acceptedAnswers": [
+        "A",
+        "a"
+      ],
+      "validatorType": "choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "PHY10-M2-O03"
+      ],
+      "competency": "physical_cognition",
+      "cognitiveLevel": "recognition",
+      "estimatedSeconds": 40
+    },
+    {
+      "id": "phy10-dt-2025-q05",
+      "subjectId": "physics",
+      "topicId": "phy10-t1",
+      "questionTypeId": "phy10-qt12",
+      "content": "Cho đồ thị độ dịch chuyển – thời gian của một vật như hình vẽ. Chọn phát biểu đúng.",
+      "media": [
+        {
+          "id": "phy10-dt-2025-q05-img",
+          "type": "diagram",
+          "src": "exams/grade10/physics/phy10-duy-tan-2025-ck1/diagrams/duy-tan-2025-p1-q5-dt.svg",
+          "alt": "Đồ thị d-t dốc thẳng đi xuống từ trục d cắt trục t",
+          "caption": "Đồ thị d–t đi xuống thẳng đều.",
+          "width": 240,
+          "height": 185
+        }
+      ],
+      "options": [
+        "A. Vật đang chuyển động thẳng đều theo chiều dương.",
+        "B. Vật đang đứng yên.",
+        "C. Vật đang chuyển động thẳng đều theo chiều âm.",
+        "D. Vật chuyển động thẳng đều theo chiều dương rồi đổi chiều chuyển động ngược lại."
+      ],
+      "responseType": "single_choice",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Quảng Ngãi",
+      "year": 2025,
+      "correctAnswer": "C",
+      "acceptedAnswers": [
+        "C",
+        "c"
+      ],
+      "validatorType": "choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "PHY10-M1-O05"
+      ],
+      "competency": "physical_cognition",
+      "cognitiveLevel": "recognition",
+      "estimatedSeconds": 40
+    },
+    {
+      "id": "phy10-dt-2025-q06",
+      "subjectId": "physics",
+      "topicId": "phy10-t1",
+      "questionTypeId": "phy10-qt10",
+      "content": "Gọi $s$ là quãng đường vật đi được, $d$ là độ dịch chuyển và $t$ là khoảng thời gian vật chuyển động tương ứng. Biểu thức nào sau đây xác định giá trị vận tốc trung bình?",
+      "options": [
+        "A. $\\frac{s}{t}$.",
+        "B. $dt$.",
+        "C. $\\frac{v}{t}$.",
+        "D. $\\frac{d}{t}$."
+      ],
+      "responseType": "single_choice",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Quảng Ngãi",
+      "year": 2025,
+      "correctAnswer": "D",
+      "acceptedAnswers": [
+        "D",
+        "d"
+      ],
+      "validatorType": "choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "PHY10-M1-O03"
+      ],
+      "competency": "physical_cognition",
+      "cognitiveLevel": "recognition",
+      "estimatedSeconds": 40
+    },
+    {
+      "id": "phy10-dt-2025-q07",
+      "subjectId": "physics",
+      "topicId": "phy10-t0",
+      "questionTypeId": "phy10-qt4",
+      "content": "Công thức tính sai số tỉ đối là",
+      "options": [
+        "A. $\\delta A = \\frac{\\Delta A}{\\bar{A}}\\cdot 100\\%$",
+        "B. $\\delta A = \\frac{\\Delta A}{A}\\cdot 100\\%$",
+        "C. $\\delta A = \\frac{\\bar{A}}{\\Delta A}\\cdot 100\\%$",
+        "D. $\\delta A = \\frac{\\Delta A}{\\bar{A}}$"
+      ],
+      "responseType": "single_choice",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Quảng Ngãi",
+      "year": 2025,
+      "correctAnswer": "A",
+      "acceptedAnswers": [
+        "A",
+        "a"
+      ],
+      "validatorType": "choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "PHY10-M0-O04"
+      ],
+      "competency": "physical_cognition",
+      "cognitiveLevel": "recognition",
+      "estimatedSeconds": 40
+    },
+    {
+      "id": "phy10-dt-2025-q08",
+      "subjectId": "physics",
+      "topicId": "phy10-t2",
+      "questionTypeId": "phy10-qt24",
+      "content": "Một vật có khối lượng $500\\text{ g}$, trọng lượng của nó có giá trị gần đúng là",
+      "options": [
+        "A. $5\\text{ N}$.",
+        "B. $5000\\text{ N}$.",
+        "C. $500\\text{ N}$.",
+        "D. $50\\text{ N}$."
+      ],
+      "responseType": "single_choice",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Quảng Ngãi",
+      "year": 2025,
+      "correctAnswer": "A",
+      "acceptedAnswers": [
+        "A",
+        "a"
+      ],
+      "validatorType": "choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "PHY10-M2-O06"
+      ],
+      "competency": "physical_application",
+      "cognitiveLevel": "application",
+      "estimatedSeconds": 35
+    },
+    {
+      "id": "phy10-dt-2025-q09",
+      "subjectId": "physics",
+      "topicId": "phy10-t2",
+      "questionTypeId": "phy10-qt26",
+      "content": "Lực ma sát trượt của vật chuyển động trên mặt phẳng ngang tỉ lệ với",
+      "options": [
+        "A. Diện tích mặt tiếp xúc.",
+        "B. Tốc độ của vật.",
+        "C. Lực ép vuông góc giữa các bề mặt.",
+        "D. Thời gian chuyển động."
+      ],
+      "responseType": "single_choice",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Quảng Ngãi",
+      "year": 2025,
+      "correctAnswer": "C",
+      "acceptedAnswers": [
+        "C",
+        "c"
+      ],
+      "validatorType": "choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "PHY10-M2-O08"
+      ],
+      "competency": "physical_cognition",
+      "cognitiveLevel": "recognition",
+      "estimatedSeconds": 40
+    },
+    {
+      "id": "phy10-dt-2025-q10",
+      "subjectId": "physics",
+      "topicId": "phy10-t0",
+      "questionTypeId": "phy10-qt1",
+      "content": "Biển báo sau mang ý nghĩa là",
+      "media": [
+        {
+          "id": "phy10-dt-2025-q10-img",
+          "type": "diagram",
+          "src": "exams/grade10/physics/phy10-duy-tan-2025-ck1/diagrams/duy-tan-2025-p1-q10-hazard.svg",
+          "alt": "Biển báo hình tam giác nền vàng có biểu tượng tia sét màu đen",
+          "caption": "Biển báo an toàn phòng thí nghiệm.",
+          "width": 180,
+          "height": 155
+        }
+      ],
+      "options": [
+        "A. cẩn thận sét đánh.",
+        "B. lưu ý cẩn thận.",
+        "C. nơi nguy hiểm về điện.",
+        "D. cảnh báo tia laser."
+      ],
+      "responseType": "single_choice",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Quảng Ngãi",
+      "year": 2025,
+      "correctAnswer": "C",
+      "acceptedAnswers": [
+        "C",
+        "c"
+      ],
+      "validatorType": "choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "PHY10-M0-O01"
+      ],
+      "competency": "physical_cognition",
+      "cognitiveLevel": "recognition",
+      "estimatedSeconds": 40
+    },
+    {
+      "id": "phy10-dt-2025-q11",
+      "subjectId": "physics",
+      "topicId": "phy10-t2",
+      "questionTypeId": "phy10-qt28",
+      "content": "Chọn phương án đúng. Muốn cho một vật đứng yên thì",
+      "options": [
+        "A. các lực đặt vào vật phải đồng quy.",
+        "B. hai lực đặt vào vật ngược chiều.",
+        "C. hợp lực của các lực đặt vào vật bằng $0$.",
+        "D. hợp lực của các lực đặt vào vật không đổi."
+      ],
+      "responseType": "single_choice",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Quảng Ngãi",
+      "year": 2025,
+      "correctAnswer": "C",
+      "acceptedAnswers": [
+        "C",
+        "c"
+      ],
+      "validatorType": "choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "PHY10-M2-O10"
+      ],
+      "competency": "physical_cognition",
+      "cognitiveLevel": "recognition",
+      "estimatedSeconds": 40
+    },
+    {
+      "id": "phy10-dt-2025-q12",
+      "subjectId": "physics",
+      "topicId": "phy10-t1",
+      "questionTypeId": "phy10-qt9",
+      "content": "Đối với một vật chuyển động, đặc điểm nào sau đây chỉ là của độ dịch chuyển, không phải của quãng đường đi được?",
+      "options": [
+        "A. Có giá trị dương.",
+        "B. Có thể có độ lớn bằng tốc độ nhân thời gian.",
+        "C. Có đơn vị đo là mét.",
+        "D. Có phương và chiều xác định."
+      ],
+      "responseType": "single_choice",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Quảng Ngãi",
+      "year": 2025,
+      "correctAnswer": "D",
+      "acceptedAnswers": [
+        "D",
+        "d"
+      ],
+      "validatorType": "choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "PHY10-M1-O02"
+      ],
+      "competency": "physical_cognition",
+      "cognitiveLevel": "recognition",
+      "estimatedSeconds": 40
+    },
+    {
+      "id": "phy10-dt-2025-q13",
+      "subjectId": "physics",
+      "topicId": "phy10-t2",
+      "questionTypeId": "phy10-qt23",
+      "content": "Một quyển sách đặt nằm yên trên bàn có các lực tác dụng như hình vẽ (với $\\vec{P}$ là lực hút Trái Đất tác dụng lên sách, $\\vec{P}'$ là lực hấp dẫn sách tác dụng lên Trái Đất, $\\vec{N}$ là phản lực mặt bàn tác dụng lên sách, $\\vec{Q}$ là áp lực sách nén lên mặt bàn). Xác định tính Đúng/Sai của các nhận xét sau:",
+      "media": [
+        {
+          "id": "phy10-dt-2025-q13-img",
+          "type": "diagram",
+          "src": "exams/grade10/physics/phy10-duy-tan-2025-ck1/diagrams/duy-tan-2025-p2-q1-book-earth.svg",
+          "alt": "Quyển sách nằm yên trên mặt bàn và Trái Đất với bốn vectơ N, P, Q và P phẩy",
+          "caption": "Các cặp lực tác dụng giữa quyển sách, mặt bàn và Trái Đất.",
+          "width": 280,
+          "height": 235
+        }
+      ],
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "Quảng Ngãi",
+      "year": 2025,
+      "responseType": "true_false_cluster",
+      "points": 1,
+      "outcomeIds": [
+        "PHY10-M2-O05",
+        "PHY10-M2-O09"
+      ],
+      "competency": "physical_application",
+      "cognitiveLevel": "application",
+      "estimatedSeconds": 180,
+      "correctAnswer": "a:Đ|b:S|c:S|d:Đ",
+      "acceptedAnswers": [
+        "a:Đ|b:S|c:S|d:Đ",
+        "ĐSSĐ",
+        "DSSD"
+      ],
+      "validatorType": "exact",
+      "answerSchema": {
+        "type": "true-false-cluster",
+        "proofImageRequired": false,
+        "autoCheckMode": "exact",
+        "scoringMode": "per_field",
+        "fieldWeights": {
+          "a": 1,
+          "b": 1,
+          "c": 1,
+          "d": 1
+        },
+        "fields": [
+          {
+            "key": "a",
+            "label": "a) Cặp lực $\\vec{P}$ và $\\vec{N}$ không phải là cặp lực – phản lực vì chúng cùng đặt vào một vật (quyển sách).",
+            "valueType": "choice",
+            "required": true
+          },
+          {
+            "key": "b",
+            "label": "b) Quyển sách nằm yên vì có $2$ lực là $\\vec{N}$ và $\\vec{Q}$ cân bằng nhau nên triệt tiêu lẫn nhau.",
+            "valueType": "choice",
+            "required": true
+          },
+          {
+            "key": "c",
+            "label": "c) Lực hấp dẫn giữa cuốn sách và Trái Đất $\\vec{P}$ và $\\vec{P}'$ là hai lực cân bằng vì chúng cùng độ lớn và ngược chiều.",
+            "valueType": "choice",
+            "required": true
+          },
+          {
+            "key": "d",
+            "label": "d) Lực hấp dẫn giữa cuốn sách và Trái Đất $\\vec{P}$ và $\\vec{P}'$ là cặp lực – phản lực, lực ép $\\vec{Q}$ và $\\vec{N}$ giữa cuốn sách và mặt bàn là cặp lực – phản lực.",
+            "valueType": "choice",
+            "required": true
+          }
+        ]
+      },
+      "correctFinalAnswer": {
+        "a": "Đ",
+        "b": "S",
+        "c": "S",
+        "d": "Đ"
+      },
+      "acceptedFinalAnswers": [
+        {
+          "a": "Đ",
+          "b": "S",
+          "c": "S",
+          "d": "Đ"
+        },
+        {
+          "a": "D",
+          "b": "S",
+          "c": "S",
+          "d": "D"
+        }
+      ]
+    },
+    {
+      "id": "phy10-dt-2025-q14",
+      "subjectId": "physics",
+      "topicId": "phy10-t1",
+      "questionTypeId": "phy10-qt16",
+      "content": "Xét các nhận định sau về sự rơi tự do của các vật gần mặt đất:",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Quảng Ngãi",
+      "year": 2025,
+      "responseType": "true_false_cluster",
+      "points": 1,
+      "outcomeIds": [
+        "PHY10-M1-O09"
+      ],
+      "competency": "physical_application",
+      "cognitiveLevel": "application",
+      "estimatedSeconds": 180,
+      "correctAnswer": "a:S|b:Đ|c:Đ|d:S",
+      "acceptedAnswers": [
+        "a:S|b:Đ|c:Đ|d:S",
+        "SĐĐS",
+        "SDDS"
+      ],
+      "validatorType": "exact",
+      "answerSchema": {
+        "type": "true-false-cluster",
+        "proofImageRequired": false,
+        "autoCheckMode": "exact",
+        "scoringMode": "per_field",
+        "fieldWeights": {
+          "a": 1,
+          "b": 1,
+          "c": 1,
+          "d": 1
+        },
+        "fields": [
+          {
+            "key": "a",
+            "label": "a) Gia tốc rơi tự do không phụ thuộc vào vĩ độ địa lí và độ cao.",
+            "valueType": "choice",
+            "required": true
+          },
+          {
+            "key": "b",
+            "label": "b) Rơi tự do có phương rơi thẳng đứng, chiều rơi từ trên xuống dưới.",
+            "valueType": "choice",
+            "required": true
+          },
+          {
+            "key": "c",
+            "label": "c) Sự rơi tự do là sự rơi chỉ dưới tác dụng của trọng lực.",
+            "valueType": "choice",
+            "required": true
+          },
+          {
+            "key": "d",
+            "label": "d) Ở cùng một nơi trên Trái Đất, mọi vật rơi tự do với gia tốc khác nhau.",
+            "valueType": "choice",
+            "required": true
+          }
+        ]
+      },
+      "correctFinalAnswer": {
+        "a": "S",
+        "b": "Đ",
+        "c": "Đ",
+        "d": "S"
+      },
+      "acceptedFinalAnswers": [
+        {
+          "a": "S",
+          "b": "Đ",
+          "c": "Đ",
+          "d": "S"
+        },
+        {
+          "a": "S",
+          "b": "D",
+          "c": "D",
+          "d": "S"
+        }
+      ]
+    },
+    {
+      "id": "phy10-dt-2025-q15",
+      "subjectId": "physics",
+      "topicId": "phy10-t2",
+      "questionTypeId": "phy10-qt22",
+      "content": "Một quả bóng đang nằm yên trên mặt đất thì bị một cầu thủ đá bằng một lực $20\\text{ N}$ và bóng thu được gia tốc $25\\text{ m/s}^2$. Bỏ qua mọi ma sát. Khối lượng của bóng là bao nhiêu $\\text{kg}$?",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Quảng Ngãi",
+      "year": 2025,
+      "responseType": "short_answer",
+      "points": 0.5,
+      "outcomeIds": [
+        "PHY10-M2-O04"
+      ],
+      "competency": "physical_application",
+      "cognitiveLevel": "application",
+      "estimatedSeconds": 100,
+      "correctAnswer": "0,8",
+      "acceptedAnswers": [
+        "0,8",
+        "0.8"
+      ],
+      "validatorType": "number"
+    },
+    {
+      "id": "phy10-dt-2025-q16",
+      "subjectId": "physics",
+      "topicId": "phy10-t1",
+      "questionTypeId": "phy10-qt10",
+      "content": "Bạn An đi học từ nhà đến trường theo lộ trình $ABC$ vuông góc tại $B$ như hình vẽ. Biết bạn An đi đoạn đường $AB = 1200\\text{ m}$ hết $6\\text{ phút}$, đoạn đường $BC = 900\\text{ m}$ hết $4\\text{ phút}$. Vận tốc trung bình của bạn An khi đi từ nhà đến trường là bao nhiêu $\\text{m/s}$?",
+      "media": [
+        {
+          "id": "phy10-dt-2025-q16-img",
+          "type": "diagram",
+          "src": "exams/grade10/physics/phy10-duy-tan-2025-ck1/diagrams/duy-tan-2025-p3-q2-route.svg",
+          "alt": "Lộ trình vuông góc từ A qua B (1200 m) lên C (900 m)",
+          "caption": "Sơ đồ đường đi từ nhà A tới trường C.",
+          "width": 380,
+          "height": 210
+        }
+      ],
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "Quảng Ngãi",
+      "year": 2025,
+      "responseType": "short_answer",
+      "points": 0.5,
+      "outcomeIds": [
+        "PHY10-M1-O02",
+        "PHY10-M1-O03"
+      ],
+      "competency": "physical_application",
+      "cognitiveLevel": "application",
+      "estimatedSeconds": 100,
+      "correctAnswer": "2,5",
+      "acceptedAnswers": [
+        "2,5",
+        "2.5"
+      ],
+      "validatorType": "number"
+    },
+    {
+      "id": "phy10-dt-2025-q17",
+      "subjectId": "physics",
+      "topicId": "phy10-t2",
+      "questionTypeId": "phy10-qt27",
+      "content": "Một bóng đèn có khối lượng $500\\text{ g}$ được treo thẳng đứng vào trần nhà bằng một sợi dây và đang ở trạng thái cân bằng. Hỏi độ lớn của lực căng là bao nhiêu $\\text{N}$? (Lấy $g = 9{,}8\\text{ m/s}^2$)",
+      "media": [
+        {
+          "id": "phy10-dt-2025-q17-img",
+          "type": "diagram",
+          "src": "exams/grade10/physics/phy10-duy-tan-2025-ck1/diagrams/duy-tan-2025-p3-q3-bulb.svg",
+          "alt": "Bóng đèn treo thẳng đứng vào trần nhà bằng sợi dây",
+          "caption": "Bóng đèn cân bằng ở đầu dây treo.",
+          "width": 200,
+          "height": 185
+        }
+      ],
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Quảng Ngãi",
+      "year": 2025,
+      "responseType": "short_answer",
+      "points": 0.5,
+      "outcomeIds": [
+        "PHY10-M2-O09"
+      ],
+      "competency": "physical_application",
+      "cognitiveLevel": "application",
+      "estimatedSeconds": 100,
+      "correctAnswer": "4,9",
+      "acceptedAnswers": [
+        "4,9",
+        "4.9"
+      ],
+      "validatorType": "number"
+    },
+    {
+      "id": "phy10-dt-2025-q18",
+      "subjectId": "physics",
+      "topicId": "phy10-t2",
+      "questionTypeId": "phy10-qt26",
+      "content": "Một xe ô tô có khối lượng $500\\text{ kg}$ đang chuyển động trên đường nằm ngang, hệ số ma sát của xe ô tô với mặt đường là $0{,}1$. Lấy $g = 10\\text{ m/s}^2$. Độ lớn lực ma sát là bao nhiêu $\\text{N}$?",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Quảng Ngãi",
+      "year": 2025,
+      "responseType": "short_answer",
+      "points": 0.5,
+      "outcomeIds": [
+        "PHY10-M2-O08"
+      ],
+      "competency": "physical_application",
+      "cognitiveLevel": "application",
+      "estimatedSeconds": 100,
+      "correctAnswer": "500",
+      "acceptedAnswers": [
+        "500"
+      ],
+      "validatorType": "number"
+    },
+    {
+      "id": "phy10-dt-2025-q19",
+      "subjectId": "physics",
+      "topicId": "phy10-t1",
+      "questionTypeId": "phy10-qt14",
+      "content": "Một ô tô tải đang chạy trên đường thẳng với tốc độ $5\\text{ m/s}$ thì tăng tốc chuyển động nhanh dần đều. Sau $10\\text{ s}$, ô tô đạt được tốc độ $10\\text{ m/s}$.\n\na) Tính gia tốc của ô tô.\nb) Tính quãng đường ô tô đi được sau $20\\text{ giây}$ kể từ lúc bắt đầu tăng tốc.",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Quảng Ngãi",
+      "year": 2025,
+      "responseType": "constructed_response",
+      "points": 1.5,
+      "outcomeIds": [
+        "PHY10-M1-O06",
+        "PHY10-M1-O07"
+      ],
+      "competency": "physical_application",
+      "cognitiveLevel": "application",
+      "estimatedSeconds": 300,
+      "correctAnswer": "a) $a = 0{,}5\\text{ m/s}^2$; b) $s = 200\\text{ m}$.",
+      "acceptedAnswers": [
+        "a) $a = 0{,}5\\text{ m/s}^2$; b) $s = 200\\text{ m}$."
+      ],
+      "validatorType": "manual"
+    },
+    {
+      "id": "phy10-dt-2025-q20",
+      "subjectId": "physics",
+      "topicId": "phy10-t2",
+      "questionTypeId": "phy10-qt22",
+      "content": "Một vật có khối lượng $15\\text{ kg}$ được kéo trượt trên mặt phẳng nằm ngang bằng lực kéo $45\\text{ N}$ theo phương ngang kể từ trạng thái nghỉ. Hệ số ma sát trượt giữa vật và mặt phẳng ngang là $\\mu = 0{,}05$. Lấy $g = 10\\text{ m/s}^2$.\n\na) Tính độ lớn của lực ma sát trượt tác dụng lên vật.\nb) Tính tốc độ của vật sau $10\\text{ giây}$ kể từ lúc bắt đầu chuyển động.",
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "Quảng Ngãi",
+      "year": 2025,
+      "responseType": "constructed_response",
+      "points": 1.5,
+      "outcomeIds": [
+        "PHY10-M2-O04",
+        "PHY10-M2-O08"
+      ],
+      "competency": "physical_application",
+      "cognitiveLevel": "application",
+      "estimatedSeconds": 300,
+      "correctAnswer": "a) $F_{\\text{ms}} = 7{,}5\\text{ N}$; b) $v_t = 25\\text{ m/s}$.",
+      "acceptedAnswers": [
+        "a) $F_{\\text{ms}} = 7{,}5\\text{ N}$; b) $v_t = 25\\text{ m/s}$."
+      ],
+      "validatorType": "manual"
+    }
+  ],
+  "solutions": [
+    {
+      "id": "solution-phy10-dt-2025-q01",
+      "questionId": "phy10-dt-2025-q01",
+      "recognition": "Nhận biết đặc điểm phương và chiều của trọng lực.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Áp dụng kiến thức trọng lực",
+          "explanation": "Trọng lực là lực hấp dẫn của Trái Đất tác dụng lên vật, có phương thẳng đứng và chiều hướng về phía tâm Trái Đất. Chọn C."
+        }
+      ],
+      "finalAnswer": "C",
+      "reviewSuggestions": [
+        "Trọng lực, khối lượng và trọng lượng"
+      ]
+    },
+    {
+      "id": "solution-phy10-dt-2025-q02",
+      "questionId": "phy10-dt-2025-q02",
+      "recognition": "Nhớ công thức thời gian chạm đất của chuyển động ném ngang.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Giải phương trình rơi tự do theo phương thẳng đứng",
+          "explanation": "Từ $H = \\frac{1}{2}gt^2 \\Rightarrow t = \\sqrt{\\frac{2H}{g}}$. Chọn D."
+        }
+      ],
+      "finalAnswer": "D",
+      "reviewSuggestions": [
+        "Chuyển động ném"
+      ]
+    },
+    {
+      "id": "solution-phy10-dt-2025-q03",
+      "questionId": "phy10-dt-2025-q03",
+      "recognition": "Áp dụng công thức $v = v_0 + at$ với vật bắt đầu chuyển động ($v_0 = 0$).",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Tính thời gian chuyển động",
+          "explanation": "$\\Delta t = (8\\text{ h } 5\\text{ s}) - 8\\text{ h} = 5\\text{ s}$."
+        },
+        {
+          "order": 2,
+          "title": "Tính vận tốc",
+          "explanation": "$v = 0 + 1 \\cdot 5 = 5\\text{ m/s}$. Chọn B."
+        }
+      ],
+      "finalAnswer": "B",
+      "reviewSuggestions": [
+        "Chuyển động thẳng biến đổi đều"
+      ]
+    },
+    {
+      "id": "solution-phy10-dt-2025-q04",
+      "questionId": "phy10-dt-2025-q04",
+      "recognition": "Vận dụng định luật I Newton.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Áp dụng định luật I Newton",
+          "explanation": "Khi mất hết lực tác dụng (hợp lực bằng $0$), vật đang chuyển động tiếp tục giữ nguyên trạng thái chuyển động thẳng đều theo hướng cũ với vận tốc đang có. Chọn A."
+        }
+      ],
+      "finalAnswer": "A",
+      "reviewSuggestions": [
+        "Định luật I Newton và quán tính"
+      ]
+    },
+    {
+      "id": "solution-phy10-dt-2025-q05",
+      "questionId": "phy10-dt-2025-q05",
+      "recognition": "Đọc chiều chuyển động từ hệ số góc đồ thị $d - t$.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Xét độ dốc đường thẳng",
+          "explanation": "Đồ thị là đường thẳng dốc xuống (hệ số góc $v < 0$), nghĩa là độ dịch chuyển giảm đều theo thời gian: vật chuyển động thẳng đều theo chiều âm. Chọn C."
+        }
+      ],
+      "finalAnswer": "C",
+      "reviewSuggestions": [
+        "Đồ thị độ dịch chuyển–thời gian"
+      ]
+    },
+    {
+      "id": "solution-phy10-dt-2025-q06",
+      "questionId": "phy10-dt-2025-q06",
+      "recognition": "Phân biệt công thức tốc độ trung bình ($s/t$) và vận tốc trung bình ($d/t$).",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Nhắc lại định nghĩa",
+          "explanation": "Vận tốc trung bình được xác định bằng thương số giữa độ dịch chuyển $d$ và thời gian $t$: $v = \\frac{d}{t}$. Chọn D."
+        }
+      ],
+      "finalAnswer": "D",
+      "reviewSuggestions": [
+        "Tốc độ và vận tốc"
+      ]
+    },
+    {
+      "id": "solution-phy10-dt-2025-q07",
+      "questionId": "phy10-dt-2025-q07",
+      "recognition": "Nhận biết kí hiệu giá trị trung bình $\\bar{A}$ và đơn vị phần trăm trong công thức sai số tỉ đối.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Kiểm tra công thức chuẩn",
+          "explanation": "Sai số tỉ đối tính theo phần trăm là $\\delta A = \\frac{\\Delta A}{\\bar{A}}\\cdot 100\\%$, với $\\bar{A}$ là giá trị trung bình. Chọn A."
+        }
+      ],
+      "finalAnswer": "A",
+      "reviewSuggestions": [
+        "Sai số tuyệt đối và sai số tỉ đối"
+      ]
+    },
+    {
+      "id": "solution-phy10-dt-2025-q08",
+      "questionId": "phy10-dt-2025-q08",
+      "recognition": "Đổi khối lượng sang $\\text{kg}$ và áp dụng $P = mg$ ($g \\approx 10\\text{ m/s}^2$).",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Tính trọng lượng",
+          "explanation": "$m = 500\\text{ g} = 0{,}5\\text{ kg} \\Rightarrow P = m g \\approx 0{,}5 \\times 10 = 5\\text{ N}$. Chọn A."
+        }
+      ],
+      "finalAnswer": "A",
+      "reviewSuggestions": [
+        "Trọng lực, khối lượng và trọng lượng"
+      ]
+    },
+    {
+      "id": "solution-phy10-dt-2025-q09",
+      "questionId": "phy10-dt-2025-q09",
+      "recognition": "Nhớ công thức lực ma sát trượt $F_{\\text{ms}} = \\mu N$.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Phân tích công thức",
+          "explanation": "Độ lớn $F_{\\text{ms}} = \\mu N$ tỉ lệ thuận với áp lực $N$ (lực ép vuông góc giữa hai mặt tiếp xúc), không phụ thuộc diện tích tiếp xúc hay tốc độ. Chọn C."
+        }
+      ],
+      "finalAnswer": "C",
+      "reviewSuggestions": [
+        "Lực ma sát và lực cản"
+      ]
+    },
+    {
+      "id": "solution-phy10-dt-2025-q10",
+      "questionId": "phy10-dt-2025-q10",
+      "recognition": "Nhận biết biển báo an toàn điện trong phòng thực hành.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Đối chiếu kí hiệu",
+          "explanation": "Tam giác viền đen nền vàng có hình tia sét là biển cảnh báo nơi nguy hiểm về điện (điện cao áp). Chọn C."
+        }
+      ],
+      "finalAnswer": "C",
+      "reviewSuggestions": [
+        "Phương pháp Vật lí và an toàn thực hành"
+      ]
+    },
+    {
+      "id": "solution-phy10-dt-2025-q11",
+      "questionId": "phy10-dt-2025-q11",
+      "recognition": "Điều kiện cân bằng của chất điểm.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Áp dụng điều kiện cân bằng",
+          "explanation": "Vật đứng yên giữ trạng thái cân bằng khi hợp lực của tất cả các lực tác dụng lên vật bằng $0$. Chọn C."
+        }
+      ],
+      "finalAnswer": "C",
+      "reviewSuggestions": [
+        "Cân bằng lực đồng quy"
+      ]
+    },
+    {
+      "id": "solution-phy10-dt-2025-q12",
+      "questionId": "phy10-dt-2025-q12",
+      "recognition": "Phân biệt đại lượng vectơ (độ dịch chuyển) và đại lượng vô hướng (quãng đường).",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "So sánh tính chất",
+          "explanation": "Độ dịch chuyển là đại lượng vectơ nên có phương và chiều xác định, trong khi quãng đường là đại lượng vô hướng không âm. Chọn D."
+        }
+      ],
+      "finalAnswer": "D",
+      "reviewSuggestions": [
+        "Quãng đường và độ dịch chuyển"
+      ]
+    },
+    {
+      "id": "solution-phy10-dt-2025-q13",
+      "questionId": "phy10-dt-2025-q13",
+      "recognition": "Phân biệt chính xác \"hai lực cân bằng\" (cùng đặt vào 1 vật) và \"cặp lực – phản lực\" (đặt vào 2 vật tương tác).",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Ý a) — Đúng",
+          "explanation": "Hai lực $\\vec{P}$ và $\\vec{N}$ đều đặt lên quyển sách nên chúng là hai lực cân bằng, không phải lực – phản lực."
+        },
+        {
+          "order": 2,
+          "title": "Ý b) — Sai",
+          "explanation": "$\\vec{N}$ đặt lên sách còn $\\vec{Q}$ đặt lên bàn, hai lực đặt vào hai vật khác nhau nên không triệt tiêu nhau. Sách đứng yên vì $\\vec{P}$ và $\\vec{N}$ cân bằng."
+        },
+        {
+          "order": 3,
+          "title": "Ý c) — Sai",
+          "explanation": "$\\vec{P}$ đặt lên sách còn $\\vec{P}'$ đặt lên Trái Đất nên đây là cặp lực – phản lực, không phải hai lực cân bằng."
+        },
+        {
+          "order": 4,
+          "title": "Ý d) — Đúng",
+          "explanation": "($\\vec{P}, \\vec{P}'$) và ($\\vec{Q}, \\vec{N}$) đều là các cặp lực tương tác giữa hai vật khác nhau theo định luật III Newton."
+        }
+      ],
+      "finalAnswer": "Đ – S – S – Đ",
+      "reviewSuggestions": [
+        "Định luật III Newton"
+      ]
+    },
+    {
+      "id": "solution-phy10-dt-2025-q14",
+      "questionId": "phy10-dt-2025-q14",
+      "recognition": "Kiểm tra đặc điểm và gia tốc của sự rơi tự do.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Ý a) — Sai",
+          "explanation": "Gia tốc rơi tự do $g$ thay đổi theo vĩ độ địa lí (tăng từ xích đạo về hai cực) và giảm theo độ cao."
+        },
+        {
+          "order": 2,
+          "title": "Ý b) — Đúng",
+          "explanation": "Đặc trưng phương thẳng đứng, chiều từ trên xuống dưới."
+        },
+        {
+          "order": 3,
+          "title": "Ý c) — Đúng",
+          "explanation": "Đúng định nghĩa sự rơi tự do."
+        },
+        {
+          "order": 4,
+          "title": "Ý d) — Sai",
+          "explanation": "Ở cùng một nơi trên Trái Đất, mọi vật đều rơi tự do với cùng một gia tốc $g$."
+        }
+      ],
+      "finalAnswer": "S – Đ – Đ – S",
+      "reviewSuggestions": [
+        "Rơi tự do"
+      ]
+    },
+    {
+      "id": "solution-phy10-dt-2025-q15",
+      "questionId": "phy10-dt-2025-q15",
+      "recognition": "Áp dụng định luật II Newton $m = \\frac{F}{a}$.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Tính khối lượng",
+          "explanation": "$m = \\frac{F}{a} = \\frac{20}{25} = 0{,}8\\text{ kg}$."
+        }
+      ],
+      "finalAnswer": "0,8",
+      "reviewSuggestions": [
+        "Định luật II Newton"
+      ]
+    },
+    {
+      "id": "solution-phy10-dt-2025-q16",
+      "questionId": "phy10-dt-2025-q16",
+      "recognition": "Tính độ lớn độ dịch chuyển tổng hợp $AC$ rồi chia cho tổng thời gian.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Tính độ lớn độ dịch chuyển",
+          "explanation": "$d = AC = \\sqrt{AB^2 + BC^2} = \\sqrt{1200^2 + 900^2} = 1500\\text{ m}$."
+        },
+        {
+          "order": 2,
+          "title": "Tính vận tốc trung bình",
+          "explanation": "Tổng thời gian $t = (6 + 4)\\text{ phút} = 600\\text{ s} \\Rightarrow v = \\frac{1500}{600} = 2{,}5\\text{ m/s}$."
+        }
+      ],
+      "finalAnswer": "2,5",
+      "commonMistakes": [
+        "Lấy tổng quãng đường $2100\\text{ m}$ chia cho $600\\text{ s}$ ra tốc độ trung bình $3{,}5\\text{ m/s}$ thay vì vận tốc trung bình."
+      ],
+      "reviewSuggestions": [
+        "Tốc độ và vận tốc",
+        "Quãng đường và độ dịch chuyển"
+      ]
+    },
+    {
+      "id": "solution-phy10-dt-2025-q17",
+      "questionId": "phy10-dt-2025-q17",
+      "recognition": "Tính lực căng dây cân bằng với trọng lực $T = P = mg$.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Đổi khối lượng và tính",
+          "explanation": "$m = 0{,}5\\text{ kg} \\Rightarrow T = P = 0{,}5 \\times 9{,}8 = 4{,}9\\text{ N}$."
+        }
+      ],
+      "finalAnswer": "4,9",
+      "reviewSuggestions": [
+        "Lực căng dây và phản lực liên kết"
+      ]
+    },
+    {
+      "id": "solution-phy10-dt-2025-q18",
+      "questionId": "phy10-dt-2025-q18",
+      "recognition": "Áp dụng công thức lực ma sát trượt trên mặt phẳng ngang $F_{\\text{ms}} = \\mu mg$.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Tính lực ma sát",
+          "explanation": "$F_{\\text{ms}} = \\mu m g = 0{,}1 \\times 500 \\times 10 = 500\\text{ N}$."
+        }
+      ],
+      "finalAnswer": "500",
+      "reviewSuggestions": [
+        "Lực ma sát và lực cản"
+      ]
+    },
+    {
+      "id": "solution-phy10-dt-2025-q19",
+      "questionId": "phy10-dt-2025-q19",
+      "recognition": "Áp dụng công thức gia tốc và công thức quãng đường chuyển động thẳng nhanh dần đều.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "a) Gia tốc của ô tô (0,5 điểm)",
+          "explanation": "$a = \\frac{v_t - v_0}{t} = \\frac{10 - 5}{10} = 0{,}5\\text{ m/s}^2$."
+        },
+        {
+          "order": 2,
+          "title": "b) Quãng đường đi được sau $20\\text{ s}$ (1,0 điểm)",
+          "explanation": "$s = v_0 t + \\frac{1}{2}at^2 = 5\\cdot 20 + \\frac{1}{2}\\cdot 0{,}5 \\cdot 20^2 = 100 + 100 = 200\\text{ m}$."
+        }
+      ],
+      "finalAnswer": "a) $a = 0{,}5\\text{ m/s}^2$; b) $s = 200\\text{ m}$.",
+      "rubric": [
+        {
+          "id": "dt-tl1-a1",
+          "description": "Viết đúng công thức gia tốc $a = \\frac{v_t - v_0}{t}$",
+          "points": 0.25,
+          "evidence": [
+            "a = (vt - v0)/t"
+          ]
+        },
+        {
+          "id": "dt-tl1-a2",
+          "description": "Thay số tính đúng $a = 0{,}5\\text{ m/s}^2$",
+          "points": 0.25,
+          "evidence": [
+            "a = 0,5 m/s^2"
+          ]
+        },
+        {
+          "id": "dt-tl1-b1",
+          "description": "Viết đúng công thức quãng đường $s = v_0 t + \\frac{1}{2}at^2$",
+          "points": 0.5,
+          "evidence": [
+            "s = v0*t + 0.5*a*t^2"
+          ]
+        },
+        {
+          "id": "dt-tl1-b2",
+          "description": "Thay số với $t = 20\\text{ s}$ và tính đúng $s = 200\\text{ m}$",
+          "points": 0.5,
+          "evidence": [
+            "s = 200 m"
+          ]
+        }
+      ],
+      "reviewSuggestions": [
+        "Chuyển động thẳng biến đổi đều"
+      ]
+    },
+    {
+      "id": "solution-phy10-dt-2025-q20",
+      "questionId": "phy10-dt-2025-q20",
+      "recognition": "Tính lực ma sát trượt rồi dùng định luật II Newton tìm gia tốc và vận tốc sau $10\\text{ s}$.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "a) Độ lớn lực ma sát trượt (0,5 điểm)",
+          "explanation": "$F_{\\text{ms}} = \\mu N = \\mu m g = 0{,}05 \\times 15 \\times 10 = 7{,}5\\text{ N}$."
+        },
+        {
+          "order": 2,
+          "title": "b) Gia tốc và tốc độ sau $10\\text{ s}$ (1,0 điểm)",
+          "explanation": "Áp dụng định luật II Newton: $\\vec{F} + \\vec{N} + \\vec{P} + \\vec{F}_{\\text{ms}} = m\\vec{a}$.\nChiếu lên phương chuyển động: $F - F_{\\text{ms}} = ma \\Rightarrow a = \\frac{45 - 7{,}5}{15} = 2{,}5\\text{ m/s}^2$.\nTốc độ sau $10\\text{ s}$: $v_t = v_0 + at = 0 + 2{,}5 \\times 10 = 25\\text{ m/s}$."
+        }
+      ],
+      "finalAnswer": "a) $F_{\\text{ms}} = 7{,}5\\text{ N}$; b) $v_t = 25\\text{ m/s}$.",
+      "rubric": [
+        {
+          "id": "dt-tl2-a1",
+          "description": "Nêu công thức $F_{\\text{ms}} = \\mu mg$",
+          "points": 0.25,
+          "evidence": [
+            "Fms = mu*m*g"
+          ]
+        },
+        {
+          "id": "dt-tl2-a2",
+          "description": "Tính đúng $F_{\\text{ms}} = 7{,}5\\text{ N}$",
+          "points": 0.25,
+          "evidence": [
+            "Fms = 7,5 N"
+          ]
+        },
+        {
+          "id": "dt-tl2-b1",
+          "description": "Viết phương trình định luật II Newton dạng vectơ và chiếu đúng $F - F_{\\text{ms}} = ma$",
+          "points": 0.5,
+          "evidence": [
+            "ĐL II Newton + chiếu F - Fms = ma"
+          ]
+        },
+        {
+          "id": "dt-tl2-b2",
+          "description": "Tính đúng $a = 2{,}5\\text{ m/s}^2$",
+          "points": 0.25,
+          "evidence": [
+            "a = 2,5 m/s^2"
+          ]
+        },
+        {
+          "id": "dt-tl2-b3",
+          "description": "Tính đúng tốc độ sau $10\\text{ s}$: $v_t = 25\\text{ m/s}$",
+          "points": 0.25,
+          "evidence": [
+            "v = 25 m/s"
+          ]
+        }
+      ],
+      "reviewSuggestions": [
+        "Định luật II Newton",
+        "Lực ma sát và lực cản"
+      ]
+    }
+  ]
+}
