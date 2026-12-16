@@ -1,0 +1,1352 @@
+{
+  "schemaVersion": "1.0.0",
+  "exam": {
+    "id": "bio10-duy-tan-2025-ck1",
+    "subjectId": "biology",
+    "title": "Đề kiểm tra Cuối kì I",
+    "duration": 45,
+    "kind": "final",
+    "focus": "mixed",
+    "semester": 1,
+    "province": "Quảng Ngãi",
+    "sourceOrganization": "THPT Duy Tân",
+    "academicYear": "2025–2026",
+    "examOrigin": "official_reference",
+    "seriesOrder": 3,
+    "scopeTopicIds": [
+      "bio10-t0",
+      "bio10-t1",
+      "bio10-t2",
+      "bio10-t3",
+      "bio10-t4"
+    ],
+    "totalPoints": 10,
+    "formCode": "101",
+    "blueprintId": "bio10-blueprint-duy-tan-2025-ck1",
+    "assessmentVersion": "1.0.0",
+    "resultReleasePolicy": "after_submit",
+    "sourceDocuments": [
+      {
+        "id": "page-1",
+        "label": "Trang 1",
+        "path": "exams/grade10/biology/bio10-duy-tan-2025-ck1/page-1.webp",
+        "kind": "exam_page",
+        "pageNumber": 1
+      },
+      {
+        "id": "page-2",
+        "label": "Trang 2",
+        "path": "exams/grade10/biology/bio10-duy-tan-2025-ck1/page-2.webp",
+        "kind": "exam_page",
+        "pageNumber": 2
+      },
+      {
+        "id": "page-3",
+        "label": "Trang 3",
+        "path": "exams/grade10/biology/bio10-duy-tan-2025-ck1/page-3.webp",
+        "kind": "exam_page",
+        "pageNumber": 3
+      }
+    ],
+    "instructions": [
+      "Thời gian làm bài: 45 phút (Đề chính thức THPT Duy Tân, Quảng Ngãi — Mã đề 101).",
+      "Phần I (3,0 điểm): 12 câu trắc nghiệm nhiều phương án lựa chọn (0,25 điểm/câu).",
+      "Phần II (3,0 điểm): 3 câu trắc nghiệm Đúng/Sai (1,0 điểm/câu).",
+      "Phần III (1,0 điểm): 4 câu trả lời ngắn bằng số (0,25 điểm/câu).",
+      "Phần IV (3,0 điểm): 2 câu Tự luận (1,5 điểm/câu; có thang điểm chấm chi tiết từng ý)."
+    ],
+    "questionIds": [
+      "bio10-dt-2025-q01",
+      "bio10-dt-2025-q02",
+      "bio10-dt-2025-q03",
+      "bio10-dt-2025-q04",
+      "bio10-dt-2025-q05",
+      "bio10-dt-2025-q06",
+      "bio10-dt-2025-q07",
+      "bio10-dt-2025-q08",
+      "bio10-dt-2025-q09",
+      "bio10-dt-2025-q10",
+      "bio10-dt-2025-q11",
+      "bio10-dt-2025-q12",
+      "bio10-dt-2025-q13",
+      "bio10-dt-2025-q14",
+      "bio10-dt-2025-q15",
+      "bio10-dt-2025-q16",
+      "bio10-dt-2025-q17",
+      "bio10-dt-2025-q18",
+      "bio10-dt-2025-q19",
+      "bio10-dt-2025-q20",
+      "bio10-dt-2025-q21"
+    ],
+    "createdAt": "2026-12-16T00:00:00.000Z",
+    "dataSource": "r2",
+    "externalDataPath": "exams/grade10/biology/bio10-duy-tan-2025-ck1/exam.json"
+  },
+  "blueprint": {
+    "id": "bio10-blueprint-duy-tan-2025-ck1",
+    "subjectId": "biology",
+    "title": "Đề kiểm tra Cuối kì I – THPT Duy Tân, Quảng Ngãi (2025–2026)",
+    "kind": "final",
+    "focus": "mixed",
+    "semester": 1,
+    "duration": 45,
+    "totalPoints": 10,
+    "scopeTopicIds": [
+      "bio10-t0",
+      "bio10-t1",
+      "bio10-t2",
+      "bio10-t3",
+      "bio10-t4"
+    ],
+    "topicWeights": {
+      "bio10-t0": 0.075,
+      "bio10-t1": 0.175,
+      "bio10-t2": 0.375,
+      "bio10-t3": 0.2,
+      "bio10-t4": 0.175
+    },
+    "outcomeIds": [
+      "BIO10-M3-O02",
+      "BIO10-M4-O01",
+      "BIO10-M2-O02",
+      "BIO10-M0-O06",
+      "BIO10-M1-O01",
+      "BIO10-M0-O01",
+      "BIO10-M2-O05",
+      "BIO10-M0-O03",
+      "BIO10-M2-O01",
+      "BIO10-M1-O07",
+      "BIO10-M4-O02",
+      "BIO10-M1-O06",
+      "BIO10-M3-O03",
+      "BIO10-M1-O02",
+      "BIO10-M2-O03",
+      "BIO10-M2-O04",
+      "BIO10-M3-O07"
+    ],
+    "competencyWeights": {
+      "biological_application": 0.2,
+      "biological_cognition": 0.75,
+      "biological_inquiry": 0.05
+    },
+    "difficultyWeights": {
+      "easy": 0.325,
+      "medium": 0.675
+    },
+    "sections": [
+      {
+        "id": "mcq",
+        "title": "Phần I. Câu trắc nghiệm nhiều phương án lựa chọn",
+        "itemCount": 12,
+        "points": 3,
+        "responseType": "multiple_choice"
+      },
+      {
+        "id": "tf",
+        "title": "Phần II. Câu trắc nghiệm đúng sai",
+        "itemCount": 3,
+        "points": 3,
+        "responseType": "true_false_cluster"
+      },
+      {
+        "id": "short",
+        "title": "Phần III. Câu trắc nghiệm trả lời ngắn",
+        "itemCount": 4,
+        "points": 1,
+        "responseType": "short_answer"
+      },
+      {
+        "id": "essay",
+        "title": "Phần IV. Tự luận",
+        "itemCount": 2,
+        "points": 3,
+        "responseType": "constructed_response"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "bio10-dt-2025-q01",
+      "subjectId": "biology",
+      "topicId": "bio10-t3",
+      "questionTypeId": "bio10-qt4",
+      "content": "Tại sao khi ngâm mơ với đường sau một thời gian thì quả mơ teo lại, có vị ngọt và chua, đồng thời nước mơ cũng có vị ngọt và chua?",
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "Quảng Ngãi",
+      "year": 2025,
+      "responseType": "single_choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "BIO10-M3-O02"
+      ],
+      "competency": "biological_application",
+      "cognitiveLevel": "understanding",
+      "options": [
+        "A. Khi ngâm mơ với đường, nồng độ chất tan bên ngoài cao hơn trong quả mơ nên nước trong mơ thẩm thấu ra ngoài, còn dung dịch đi vào nên mơ có vị ngọt và teo lại do mất nước.",
+        "B. Khi ngâm mơ với đường, nồng độ chất tan bên ngoài thấp hơn trong quả mơ nên nước trong mơ thẩm thấu ra ngoài.",
+        "C. Khi ngâm mơ với đường, nồng độ chất tan bên ngoài thấp hơn trong quả mơ nên nước trong mơ thẩm thấu ra ngoài, còn dung dịch đi vào nên mơ có vị ngọt và teo lại do mất nước.",
+        "D. Khi ngâm mơ với đường, nồng độ chất tan bên ngoài cao hơn trong quả mơ nên nước trong mơ khuếch tán ra ngoài, còn dung dịch đi vào nên mơ có vị ngọt và teo lại do mất nước."
+      ],
+      "correctAnswer": "A",
+      "acceptedAnswers": [
+        "A",
+        "a"
+      ]
+    },
+    {
+      "id": "bio10-dt-2025-q02",
+      "subjectId": "biology",
+      "topicId": "bio10-t4",
+      "questionTypeId": "bio10-qt32",
+      "content": "Tập hợp các phản ứng sinh hóa diễn ra bên trong tế bào, kết hợp với quá trình vận chuyển chất có chọn lọc qua màng tế bào, được gọi là",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Quảng Ngãi",
+      "year": 2025,
+      "responseType": "single_choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "BIO10-M4-O01"
+      ],
+      "competency": "biological_cognition",
+      "cognitiveLevel": "recognition",
+      "options": [
+        "A. trao đổi chất ở tế bào.",
+        "B. bài tiết ở tế bào.",
+        "C. quá trình dị hóa.",
+        "D. quá trình đồng hóa."
+      ],
+      "correctAnswer": "A",
+      "acceptedAnswers": [
+        "A",
+        "a"
+      ]
+    },
+    {
+      "id": "bio10-dt-2025-q03",
+      "subjectId": "biology",
+      "topicId": "bio10-t2",
+      "questionTypeId": "bio10-qt22",
+      "content": "Cấu tạo chung của tế bào nhân sơ bao gồm 3 thành phần chính là",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Quảng Ngãi",
+      "year": 2025,
+      "responseType": "single_choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "BIO10-M2-O02"
+      ],
+      "competency": "biological_cognition",
+      "cognitiveLevel": "recognition",
+      "options": [
+        "A. màng tế bào, chất tế bào, vùng nhân.",
+        "B. màng sinh chất, thành tế bào, vùng nhân.",
+        "C. thành tế bào, màng sinh chất, nhân.",
+        "D. thành tế bào, tế bào chất, nhân."
+      ],
+      "correctAnswer": "A",
+      "acceptedAnswers": [
+        "A",
+        "a"
+      ]
+    },
+    {
+      "id": "bio10-dt-2025-q04",
+      "subjectId": "biology",
+      "topicId": "bio10-t0",
+      "questionTypeId": "bio10-qt1",
+      "content": "Tập hợp các cấp tổ chức từ nhỏ nhất đến lớn nhất trong thế giới sống, được gọi là",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Quảng Ngãi",
+      "year": 2025,
+      "responseType": "single_choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "BIO10-M0-O06"
+      ],
+      "competency": "biological_cognition",
+      "cognitiveLevel": "recognition",
+      "options": [
+        "A. đơn vị sống.",
+        "B. quần thể sinh vật.",
+        "C. cấp độ tổ chức sống.",
+        "D. quần xã sinh vật."
+      ],
+      "correctAnswer": "C",
+      "acceptedAnswers": [
+        "C",
+        "c"
+      ]
+    },
+    {
+      "id": "bio10-dt-2025-q05",
+      "subjectId": "biology",
+      "topicId": "bio10-t1",
+      "questionTypeId": "bio10-qt14",
+      "content": "Các nguyên tố hoá học chính trong cơ thể bao gồm:",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Quảng Ngãi",
+      "year": 2025,
+      "responseType": "single_choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "BIO10-M1-O01"
+      ],
+      "competency": "biological_cognition",
+      "cognitiveLevel": "recognition",
+      "options": [
+        "A. $\\text{C}, \\text{O}, \\text{N}, \\text{H}$.",
+        "B. $\\text{C}, \\text{H}, \\text{O}, \\text{Si}$.",
+        "C. $\\text{C}, \\text{H}, \\text{N}, \\text{S}$.",
+        "D. $\\text{O}, \\text{N}, \\text{I}, \\text{P}$."
+      ],
+      "correctAnswer": "A",
+      "acceptedAnswers": [
+        "A",
+        "a"
+      ]
+    },
+    {
+      "id": "bio10-dt-2025-q06",
+      "subjectId": "biology",
+      "topicId": "bio10-t0",
+      "questionTypeId": "bio10-qt9",
+      "content": "Sự phát triển nhằm thỏa mãn nhu cầu của thế hệ hiện tại nhưng không ảnh hưởng đến khả năng thỏa mãn nhu cầu của các thế hệ tương lai, được gọi là",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Quảng Ngãi",
+      "year": 2025,
+      "responseType": "single_choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "BIO10-M0-O01"
+      ],
+      "competency": "biological_cognition",
+      "cognitiveLevel": "recognition",
+      "options": [
+        "A. phát triển công nghệ.",
+        "B. phát triển sinh học ứng dụng.",
+        "C. phát triển kinh tế.",
+        "D. phát triển bền vững."
+      ],
+      "correctAnswer": "D",
+      "acceptedAnswers": [
+        "D",
+        "d"
+      ]
+    },
+    {
+      "id": "bio10-dt-2025-q07",
+      "subjectId": "biology",
+      "topicId": "bio10-t2",
+      "questionTypeId": "bio10-qt3",
+      "content": "Khi nói đến cấu trúc, vai trò các bào quan của tế bào, phát biểu nào sau đây đúng?",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Quảng Ngãi",
+      "year": 2025,
+      "responseType": "single_choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "BIO10-M2-O05"
+      ],
+      "competency": "biological_cognition",
+      "cognitiveLevel": "understanding",
+      "options": [
+        "A. Ty thể là nơi tổng hợp ADP.",
+        "B. Lục lạp là nơi hấp thụ $\\text{CO}_2$.",
+        "C. Ty thể là nơi phân giải ATP.",
+        "D. Ty thể là nơi tổng hợp AMP."
+      ],
+      "correctAnswer": "B",
+      "acceptedAnswers": [
+        "B",
+        "b"
+      ]
+    },
+    {
+      "id": "bio10-dt-2025-q08",
+      "subjectId": "biology",
+      "topicId": "bio10-t0",
+      "questionTypeId": "bio10-qt13",
+      "content": "Cho các thiết bị, dụng cụ sau đây:\n(I) Micropipetter.  (II) Kính hiển vi quang học.  (III) Ống nghe.  (IV) Kính lúp cầm tay.  (V) Mô hình.\nSố thiết bị, dụng cụ thường được sử dụng trong nghiên cứu môn Sinh học là",
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "Quảng Ngãi",
+      "year": 2025,
+      "responseType": "single_choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "BIO10-M0-O03"
+      ],
+      "competency": "biological_inquiry",
+      "cognitiveLevel": "recognition",
+      "options": [
+        "A. $5$.",
+        "B. $2$.",
+        "C. $3$.",
+        "D. $4$."
+      ],
+      "correctAnswer": "A",
+      "acceptedAnswers": [
+        "A",
+        "a"
+      ]
+    },
+    {
+      "id": "bio10-dt-2025-q09",
+      "subjectId": "biology",
+      "topicId": "bio10-t4",
+      "questionTypeId": "bio10-qt32",
+      "content": "Sự biến đổi từ dạng năng lượng này sang dạng năng lượng khác được gọi là",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Quảng Ngãi",
+      "year": 2025,
+      "responseType": "single_choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "BIO10-M4-O01"
+      ],
+      "competency": "biological_cognition",
+      "cognitiveLevel": "recognition",
+      "options": [
+        "A. sự chuyển hóa năng lượng.",
+        "B. sự tích lũy năng lượng.",
+        "C. sự đồng hóa năng lượng.",
+        "D. sự dị hóa năng lượng."
+      ],
+      "correctAnswer": "A",
+      "acceptedAnswers": [
+        "A",
+        "a"
+      ]
+    },
+    {
+      "id": "bio10-dt-2025-q10",
+      "subjectId": "biology",
+      "topicId": "bio10-t2",
+      "questionTypeId": "bio10-qt21",
+      "content": "Đâu **không** phải là nội dung của học thuyết tế bào?",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Quảng Ngãi",
+      "year": 2025,
+      "responseType": "single_choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "BIO10-M2-O01"
+      ],
+      "competency": "biological_cognition",
+      "cognitiveLevel": "understanding",
+      "options": [
+        "A. Tất cả các tế bào được sinh ra từ các tế bào trước đó bằng cách phân chia tế bào.",
+        "B. Chỉ có một số sinh vật được cấu tạo từ tế bào.",
+        "C. Các tế bào có thành phần hoá học tương tự nhau, có vật chất di truyền là DNA.",
+        "D. Hoạt động sống của tế bào là sự phối hợp hoạt động của các bào quan trong tế bào."
+      ],
+      "correctAnswer": "B",
+      "acceptedAnswers": [
+        "B",
+        "b"
+      ]
+    },
+    {
+      "id": "bio10-dt-2025-q11",
+      "subjectId": "biology",
+      "topicId": "bio10-t1",
+      "questionTypeId": "bio10-qt19",
+      "content": "Nguồn cung cấp tinh bột nhiều nhất cho con người và vật nuôi là",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Quảng Ngãi",
+      "year": 2025,
+      "responseType": "single_choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "BIO10-M1-O07"
+      ],
+      "competency": "biological_application",
+      "cognitiveLevel": "recognition",
+      "options": [
+        "A. các loại rau củ, trái cây, sữa, trứng.",
+        "B. các loại hạt ngũ cốc, các loại củ.",
+        "C. các loại rau xanh, trái cây.",
+        "D. thịt các động vật nhỏ, sữa, trứng."
+      ],
+      "correctAnswer": "B",
+      "acceptedAnswers": [
+        "B",
+        "b"
+      ]
+    },
+    {
+      "id": "bio10-dt-2025-q12",
+      "subjectId": "biology",
+      "topicId": "bio10-t4",
+      "questionTypeId": "bio10-qt5",
+      "content": "Đặc điểm nào sau đây **không** phải là vai trò của enzyme?",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Quảng Ngãi",
+      "year": 2025,
+      "responseType": "single_choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "BIO10-M4-O02"
+      ],
+      "competency": "biological_cognition",
+      "cognitiveLevel": "understanding",
+      "options": [
+        "A. Là chất xúc tác sinh học.",
+        "B. Là hợp chất cao năng.",
+        "C. Được tổng hợp trong các tế bào sống.",
+        "D. Chỉ làm tăng tốc độ phản ứng mà không bị biến đổi sau phản ứng."
+      ],
+      "correctAnswer": "B",
+      "acceptedAnswers": [
+        "B",
+        "b"
+      ]
+    },
+    {
+      "id": "bio10-dt-2025-q13",
+      "subjectId": "biology",
+      "topicId": "bio10-t1",
+      "questionTypeId": "bio10-qt18",
+      "content": "Mỗi nhận định sau đây là đúng hay sai khi nói về các phân tử sinh học trong tế bào?",
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "Quảng Ngãi",
+      "year": 2025,
+      "responseType": "true_false_cluster",
+      "points": 1,
+      "outcomeIds": [
+        "BIO10-M1-O06"
+      ],
+      "competency": "biological_cognition",
+      "cognitiveLevel": "understanding",
+      "correctAnswer": "ĐĐSĐ",
+      "acceptedAnswers": [
+        "ĐĐSĐ",
+        "DDSD"
+      ],
+      "validatorType": "exact",
+      "answerSchema": {
+        "type": "true-false-cluster",
+        "proofImageRequired": false,
+        "autoCheckMode": "exact",
+        "fields": [
+          {
+            "key": "a",
+            "label": "a) Trình tự amino acid quyết định cấu trúc và chức năng của protein.",
+            "valueType": "choice",
+            "placeholder": "Đ hoặc S",
+            "hint": "Chọn Đúng hoặc Sai"
+          },
+          {
+            "key": "b",
+            "label": "b) Carbohydrate được cấu tạo chủ yếu từ các nguyên tố $\\text{C}, \\text{H}$ và $\\text{O}$.",
+            "valueType": "choice",
+            "placeholder": "Đ hoặc S",
+            "hint": "Chọn Đúng hoặc Sai"
+          },
+          {
+            "key": "c",
+            "label": "c) Trong giám định huyết thống, DNA của con mang $100\\%$ vật chất di truyền của mẹ và không có từ bố.",
+            "valueType": "choice",
+            "placeholder": "Đ hoặc S",
+            "hint": "Chọn Đúng hoặc Sai"
+          },
+          {
+            "key": "d",
+            "label": "d) Sự bổ sung giữa các base ($\\text{A–T}, \\text{G–C}$) quyết định tính chính xác khi nhân đôi DNA.",
+            "valueType": "choice",
+            "placeholder": "Đ hoặc S",
+            "hint": "Chọn Đúng hoặc Sai"
+          }
+        ]
+      },
+      "correctFinalAnswer": {
+        "a": "Đ",
+        "b": "Đ",
+        "c": "S",
+        "d": "Đ"
+      },
+      "acceptedFinalAnswers": [
+        {
+          "a": "Đ",
+          "b": "Đ",
+          "c": "S",
+          "d": "Đ"
+        },
+        {
+          "a": "D",
+          "b": "D",
+          "c": "S",
+          "d": "D"
+        }
+      ]
+    },
+    {
+      "id": "bio10-dt-2025-q14",
+      "subjectId": "biology",
+      "topicId": "bio10-t4",
+      "questionTypeId": "bio10-qt5",
+      "content": "Mỗi nhận định sau đây là đúng hay sai khi nói về chuyển hóa vật chất và năng lượng trong tế bào?",
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "Quảng Ngãi",
+      "year": 2025,
+      "responseType": "true_false_cluster",
+      "points": 1,
+      "outcomeIds": [
+        "BIO10-M4-O02"
+      ],
+      "competency": "biological_cognition",
+      "cognitiveLevel": "understanding",
+      "correctAnswer": "SĐSĐ",
+      "acceptedAnswers": [
+        "SĐSĐ",
+        "SDSD"
+      ],
+      "validatorType": "exact",
+      "answerSchema": {
+        "type": "true-false-cluster",
+        "proofImageRequired": false,
+        "autoCheckMode": "exact",
+        "fields": [
+          {
+            "key": "a",
+            "label": "a) Năng lượng ánh sáng chỉ được sử dụng bởi sinh vật tự dưỡng, không tham gia vào chuyển hoá năng lượng tế bào.",
+            "valueType": "choice",
+            "placeholder": "Đ hoặc S",
+            "hint": "Chọn Đúng hoặc Sai"
+          },
+          {
+            "key": "b",
+            "label": "b) Liên kết cao năng của ATP được giải phóng giúp tế bào thực hiện các hoạt động như vận chuyển chủ động và co cơ.",
+            "valueType": "choice",
+            "placeholder": "Đ hoặc S",
+            "hint": "Chọn Đúng hoặc Sai"
+          },
+          {
+            "key": "c",
+            "label": "c) Nếu không có enzyme, tất cả phản ứng sinh hóa trong tế bào sẽ vẫn xảy ra với tốc độ đủ cho sự sống.",
+            "valueType": "choice",
+            "placeholder": "Đ hoặc S",
+            "hint": "Chọn Đúng hoặc Sai"
+          },
+          {
+            "key": "d",
+            "label": "d) Enzyme là chất xúc tác sinh học làm tăng tốc độ phản ứng trao đổi chất.",
+            "valueType": "choice",
+            "placeholder": "Đ hoặc S",
+            "hint": "Chọn Đúng hoặc Sai"
+          }
+        ]
+      },
+      "correctFinalAnswer": {
+        "a": "S",
+        "b": "Đ",
+        "c": "S",
+        "d": "Đ"
+      },
+      "acceptedFinalAnswers": [
+        {
+          "a": "S",
+          "b": "Đ",
+          "c": "S",
+          "d": "Đ"
+        },
+        {
+          "a": "S",
+          "b": "D",
+          "c": "S",
+          "d": "D"
+        }
+      ]
+    },
+    {
+      "id": "bio10-dt-2025-q15",
+      "subjectId": "biology",
+      "topicId": "bio10-t2",
+      "questionTypeId": "bio10-qt3",
+      "content": "Mỗi nhận định sau đây là đúng hay sai khi nói về tế bào nhân thực?",
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "Quảng Ngãi",
+      "year": 2025,
+      "responseType": "true_false_cluster",
+      "points": 1,
+      "outcomeIds": [
+        "BIO10-M2-O05"
+      ],
+      "competency": "biological_cognition",
+      "cognitiveLevel": "understanding",
+      "correctAnswer": "SSĐĐ",
+      "acceptedAnswers": [
+        "SSĐĐ",
+        "SSDD"
+      ],
+      "validatorType": "exact",
+      "answerSchema": {
+        "type": "true-false-cluster",
+        "proofImageRequired": false,
+        "autoCheckMode": "exact",
+        "fields": [
+          {
+            "key": "a",
+            "label": "a) Tất cả các bào quan trong tế bào chất của tế bào nhân thực đều có màng bao bọc.",
+            "valueType": "choice",
+            "placeholder": "Đ hoặc S",
+            "hint": "Chọn Đúng hoặc Sai"
+          },
+          {
+            "key": "b",
+            "label": "b) Nhân tế bào chỉ có chức năng lưu trữ thông tin di truyền, không có chức năng điều hòa hoạt động tế bào.",
+            "valueType": "choice",
+            "placeholder": "Đ hoặc S",
+            "hint": "Chọn Đúng hoặc Sai"
+          },
+          {
+            "key": "c",
+            "label": "c) Trong nhân có chất nhiễm sắc chứa DNA và protein histon.",
+            "valueType": "choice",
+            "placeholder": "Đ hoặc S",
+            "hint": "Chọn Đúng hoặc Sai"
+          },
+          {
+            "key": "d",
+            "label": "d) Ti thể được bao bọc bởi lớp màng kép, chứa DNA và ribosome và có vai trò cung cấp năng lượng cho các hoạt động sống của tế bào.",
+            "valueType": "choice",
+            "placeholder": "Đ hoặc S",
+            "hint": "Chọn Đúng hoặc Sai"
+          }
+        ]
+      },
+      "correctFinalAnswer": {
+        "a": "S",
+        "b": "S",
+        "c": "Đ",
+        "d": "Đ"
+      },
+      "acceptedFinalAnswers": [
+        {
+          "a": "S",
+          "b": "S",
+          "c": "Đ",
+          "d": "Đ"
+        },
+        {
+          "a": "S",
+          "b": "S",
+          "c": "D",
+          "d": "D"
+        }
+      ]
+    },
+    {
+      "id": "bio10-dt-2025-q16",
+      "subjectId": "biology",
+      "topicId": "bio10-t3",
+      "questionTypeId": "bio10-qt28",
+      "content": "Hình mô tả sự vận chuyển các chất qua màng sinh chất sau đây. Có bao nhiêu vị trí trên sơ đồ vận chuyển các chất qua màng theo cơ chế chủ động?",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Quảng Ngãi",
+      "year": 2025,
+      "responseType": "short_answer",
+      "points": 0.25,
+      "outcomeIds": [
+        "BIO10-M3-O03"
+      ],
+      "competency": "biological_inquiry",
+      "cognitiveLevel": "understanding",
+      "media": [
+        {
+          "id": "bio10-dt-2025-q16-img",
+          "type": "diagram",
+          "src": "exams/grade10/biology/bio10-duy-tan-2025-ck1/diagrams/dt-2025-p3-q1-transport.webp",
+          "alt": "Sơ đồ 3 con đường vận chuyển qua màng [1] khuếch tán qua lớp kép, [2] qua kênh protein, [3] bơm tiêu tốn ATP",
+          "width": 203,
+          "height": 219
+        }
+      ],
+      "correctAnswer": "1",
+      "acceptedAnswers": [
+        "1"
+      ],
+      "validatorType": "number"
+    },
+    {
+      "id": "bio10-dt-2025-q17",
+      "subjectId": "biology",
+      "topicId": "bio10-t2",
+      "questionTypeId": "bio10-qt22",
+      "content": "Có bao nhiêu đặc điểm sau đây thuộc về tế bào nhân sơ?\n(1) Có kích thước bé.\n(2) Các bào quan có màng bao bọc.\n(3) Cơ thể đa bào.\n(4) Chưa có nhân chính thức (vùng nhân).",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Quảng Ngãi",
+      "year": 2025,
+      "responseType": "short_answer",
+      "points": 0.25,
+      "outcomeIds": [
+        "BIO10-M2-O02"
+      ],
+      "competency": "biological_cognition",
+      "cognitiveLevel": "recognition",
+      "correctAnswer": "2",
+      "acceptedAnswers": [
+        "2"
+      ],
+      "validatorType": "number"
+    },
+    {
+      "id": "bio10-dt-2025-q18",
+      "subjectId": "biology",
+      "topicId": "bio10-t1",
+      "questionTypeId": "bio10-qt15",
+      "content": "Cho các phát biểu sau:\n(1) Liên kết giữa các phân tử nước được gọi là liên kết hydrogen.\n(2) Nhờ tính phân cực mà các phân tử nước liên kết với nhau giúp tạo nên các cột nước liên tục giúp cho quá trình vận chuyển nước trong thân.\n(3) Nước là dung môi, là môi trường cho các phản ứng, hoạt động trao đổi chất trong cơ thể.\n(4) Trong phân tử nước, nguyên tử $\\text{O}$ mang điện tích dương, nguyên tử $\\text{H}$ mang điện tích âm.\nSố phát biểu đúng về đặc điểm cấu tạo phân tử nước và vai trò sinh học của nước trong tế bào?",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Quảng Ngãi",
+      "year": 2025,
+      "responseType": "short_answer",
+      "points": 0.25,
+      "outcomeIds": [
+        "BIO10-M1-O02"
+      ],
+      "competency": "biological_cognition",
+      "cognitiveLevel": "understanding",
+      "correctAnswer": "3",
+      "acceptedAnswers": [
+        "3"
+      ],
+      "validatorType": "number"
+    },
+    {
+      "id": "bio10-dt-2025-q19",
+      "subjectId": "biology",
+      "topicId": "bio10-t2",
+      "questionTypeId": "bio10-qt23",
+      "content": "Ở tế bào nhân thực, có bao nhiêu phát biểu sau đây đúng về màng sinh chất?\n(1) Màng tế bào được cấu tạo từ thành phần chính là lớp kép phospholipid và các loại protein.\n(2) Các phân tử phospholipid và protein trên màng không cố định tại một vị trí và tạo nên tính động của màng.\n(3) Các phân tử cholesterol trên màng ở tế bào động vật đóng vai trò là thụ thể truyền tín hiệu.\n(4) Lớp kép phospholipid có cấu trúc lỏng lẻo. Nhờ đó, các phân tử protein màng dễ dàng di chuyển và tế bào cũng dễ dàng biến đổi hình dạng khi cần.",
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "Quảng Ngãi",
+      "year": 2025,
+      "responseType": "short_answer",
+      "points": 0.25,
+      "outcomeIds": [
+        "BIO10-M2-O03"
+      ],
+      "competency": "biological_cognition",
+      "cognitiveLevel": "understanding",
+      "correctAnswer": "3",
+      "acceptedAnswers": [
+        "3"
+      ],
+      "validatorType": "number"
+    },
+    {
+      "id": "bio10-dt-2025-q20",
+      "subjectId": "biology",
+      "topicId": "bio10-t2",
+      "questionTypeId": "bio10-qt24",
+      "content": "**Câu 1 (1,5 điểm):**\n**a.** Ribosome của tế bào nhân sơ có cấu tạo và chức năng gì?\n**b.** Hãy giải thích vì sao nhân được xem là trung tâm điều khiển mọi hoạt động sống của tế bào.",
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "Quảng Ngãi",
+      "year": 2025,
+      "responseType": "constructed_response",
+      "points": 1.5,
+      "outcomeIds": [
+        "BIO10-M2-O02",
+        "BIO10-M2-O04"
+      ],
+      "competency": "biological_cognition",
+      "cognitiveLevel": "understanding",
+      "correctAnswer": "a) Không màng, loại 70S (rRNA và protein), chức năng tổng hợp protein. b) Nhân chứa NST/DNA mang gen, thông tin gen phiên mã thành RNA ra ribosome tổng hợp protein điều phối mọi hoạt động sống.",
+      "acceptedAnswers": [
+        "a) Không màng, loại 70S (rRNA và protein), chức năng tổng hợp protein. b) Nhân chứa NST/DNA mang gen, thông tin gen phiên mã thành RNA ra ribosome tổng hợp protein điều phối mọi hoạt động sống."
+      ],
+      "validatorType": "manual"
+    },
+    {
+      "id": "bio10-dt-2025-q21",
+      "subjectId": "biology",
+      "topicId": "bio10-t3",
+      "questionTypeId": "bio10-qt4",
+      "content": "**Câu 2 (1,5 điểm):**\n**a.** Dựa vào hình vẽ sau cho biết các hình thức vận chuyển qua màng sinh chất tương ứng?\n**b.** Tại sao khi muối dưa, cà thì sản phẩm sau khi muối có vị mặn và nhăn nheo?",
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "Quảng Ngãi",
+      "year": 2025,
+      "responseType": "constructed_response",
+      "points": 1.5,
+      "outcomeIds": [
+        "BIO10-M3-O02",
+        "BIO10-M3-O03",
+        "BIO10-M3-O07"
+      ],
+      "competency": "biological_application",
+      "cognitiveLevel": "understanding",
+      "media": [
+        {
+          "id": "bio10-dt-2025-tl2-img",
+          "type": "diagram",
+          "src": "exams/grade10/biology/bio10-duy-tan-2025-ck1/diagrams/dt-2025-tl2-membrane.svg",
+          "alt": "Hình 1 màng sinh chất có ba đường vận chuyển (1) xuyên qua lớp kép, (2) qua kênh protein xanh lá, (3) qua bơm protein xanh dương có tia ATP",
+          "caption": "Hình 1. Các hình thức vận chuyển qua màng sinh chất.",
+          "width": 560,
+          "height": 215
+        }
+      ],
+      "correctAnswer": "a) (1) Khuếch tán qua lớp phospholipid kép, (2) Khuếch tán qua kênh protein, (3) Vận chuyển chủ động. b) Nước muối là môi trường ưu trương: muối đi vào dưa cà làm có vị mặn, nước thẩm thấu ra ngoài làm mất nước nên nhăn nheo.",
+      "acceptedAnswers": [
+        "a) (1) Khuếch tán qua lớp phospholipid kép, (2) Khuếch tán qua kênh protein, (3) Vận chuyển chủ động. b) Nước muối là môi trường ưu trương: muối đi vào dưa cà làm có vị mặn, nước thẩm thấu ra ngoài làm mất nước nên nhăn nheo."
+      ],
+      "validatorType": "manual"
+    }
+  ],
+  "solutions": [
+    {
+      "id": "sol-bio10-dt-2025-q01",
+      "questionId": "bio10-dt-2025-q01",
+      "recognition": "Nước di chuyển ra ngoài bằng **thẩm thấu** khi môi trường ngoài ưu trương.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Phân tích 2 chiều di chuyển",
+          "explanation": "Nước đường bên ngoài có nồng độ chất tan cao hơn (ưu trương) → nước từ tế bào mơ **thẩm thấu** ra ngoài làm quả teo lại và nước mơ có vị chua; đồng thời đường khuếch tán từ ngoài vào trong mơ làm quả có vị ngọt."
+        }
+      ],
+      "finalAnswer": "A"
+    },
+    {
+      "id": "sol-bio10-dt-2025-q02",
+      "questionId": "bio10-dt-2025-q02",
+      "recognition": "Định nghĩa trao đổi chất tế bào (gồm đồng hóa + dị hóa + vận chuyển qua màng).",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Xác định khái niệm",
+          "explanation": "Tập hợp phản ứng sinh hóa trong tế bào và vận chuyển chất qua màng gọi là **trao đổi chất ở tế bào**."
+        }
+      ],
+      "finalAnswer": "A"
+    },
+    {
+      "id": "sol-bio10-dt-2025-q03",
+      "questionId": "bio10-dt-2025-q03",
+      "recognition": "Theo chương trình GDPT 2018 (bộ Chân trời sáng tạo / Kết nối), 3 phần cốt lõi của tế bào nhân sơ (không tính vỏ/thành phụ) là màng tế bào, tế bào chất và vùng nhân.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Loại trừ phương án sai",
+          "explanation": "Phương án C, D có \"nhân\" hoàn chỉnh là sai ở tế bào nhân sơ; B thiếu tế bào chất. Vậy đáp án đúng là **A**."
+        }
+      ],
+      "finalAnswer": "A"
+    },
+    {
+      "id": "sol-bio10-dt-2025-q04",
+      "questionId": "bio10-dt-2025-q04",
+      "recognition": "Thuật ngữ chỉ hệ thống phân bậc từ nguyên tử/phân tử đến sinh quyển.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Định nghĩa",
+          "explanation": "Các cấp bậc cấu trúc sống xếp từ thấp đến cao gọi chung là **cấp độ tổ chức sống**."
+        }
+      ],
+      "finalAnswer": "C"
+    },
+    {
+      "id": "sol-bio10-dt-2025-q05",
+      "questionId": "bio10-dt-2025-q05",
+      "recognition": "4 nguyên tố đại lượng chiếm tới ~96% khối lượng cơ thể sống.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Nhận diện bộ 4 nguyên tố chính",
+          "explanation": "$\\text{C}, \\text{H}, \\text{O}, \\text{N}$ là 4 nguyên tố cơ bản tạo nên bộ khung các đại phân tử sinh học."
+        }
+      ],
+      "finalAnswer": "A"
+    },
+    {
+      "id": "sol-bio10-dt-2025-q06",
+      "questionId": "bio10-dt-2025-q06",
+      "recognition": "Định nghĩa chuẩn về phát triển bền vững (Bài 1 Sinh học 10).",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Chọn đáp án",
+          "explanation": "Đáp ứng nhu cầu hiện tại mà không làm tổn hại thế hệ tương lai gọi là **phát triển bền vững**."
+        }
+      ],
+      "finalAnswer": "D"
+    },
+    {
+      "id": "sol-bio10-dt-2025-q07",
+      "questionId": "bio10-dt-2025-q07",
+      "recognition": "Ti thể tổng hợp ATP (không phải ADP/AMP hay phân giải ATP); lục lạp thực hiện quang hợp cố định $\\text{CO}_2$.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Kiểm tra từng câu",
+          "explanation": "Lục lạp thực hiện quang hợp sử dụng $\\text{CO}_2$ và $\\text{H}_2\\text{O}$ để tổng hợp chất hữu cơ → **B đúng**."
+        }
+      ],
+      "finalAnswer": "B"
+    },
+    {
+      "id": "sol-bio10-dt-2025-q08",
+      "questionId": "bio10-dt-2025-q08",
+      "recognition": "Theo đáp án chính thức Mã đề 101 của trường THPT Duy Tân.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Đếm theo đáp án chính thức",
+          "explanation": "Cả 5 dụng cụ/thiết bị mô tả đều có thể được dùng trong quan sát, đo đạc, khám nghiệm hoặc mô phỏng sinh học/y sinh học → **5** (chọn **A**)."
+        }
+      ],
+      "finalAnswer": "A"
+    },
+    {
+      "id": "sol-bio10-dt-2025-q09",
+      "questionId": "bio10-dt-2025-q09",
+      "recognition": "Khái niệm chuyển hóa năng lượng.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Xác định khái niệm",
+          "explanation": "Biến đổi năng lượng từ dạng này sang dạng khác là **sự chuyển hóa năng lượng**."
+        }
+      ],
+      "finalAnswer": "A"
+    },
+    {
+      "id": "sol-bio10-dt-2025-q10",
+      "questionId": "bio10-dt-2025-q10",
+      "recognition": "Tất cả mọi sinh vật (kể cả đơn bào lẫn đa bào, trừ thực thể chưa có cấu tạo tế bào là virus) đều cấu tạo từ tế bào.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Tìm phát biểu sai",
+          "explanation": "\"Chỉ có một số sinh vật được cấu tạo từ tế bào\" là **sai** vì **mọi sinh vật** đều cấu tạo từ tế bào."
+        }
+      ],
+      "finalAnswer": "B"
+    },
+    {
+      "id": "sol-bio10-dt-2025-q11",
+      "questionId": "bio10-dt-2025-q11",
+      "recognition": "Lúa, ngô, khoai, sắn rất giàu tinh bột.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Chọn nguồn tinh bột",
+          "explanation": "Các loại hạt ngũ cốc (gạo, lúa mì, ngô) và các loại củ (khoai tây, sắn) dự trữ lượng lớn tinh bột."
+        }
+      ],
+      "finalAnswer": "B"
+    },
+    {
+      "id": "sol-bio10-dt-2025-q12",
+      "questionId": "bio10-dt-2025-q12",
+      "recognition": "Hợp chất cao năng là ATP, không phải enzyme.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Phân biệt enzyme và ATP",
+          "explanation": "ATP mới là \"đồng tiền năng lượng\" (hợp chất cao năng); enzyme là chất xúc tác sinh học có bản chất chủ yếu là protein."
+        }
+      ],
+      "finalAnswer": "B"
+    },
+    {
+      "id": "sol-bio10-dt-2025-q13",
+      "questionId": "bio10-dt-2025-q13",
+      "recognition": "Kiểm tra protein, carbohydrate và DNA.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Ý a) Đúng",
+          "explanation": "Trình tự sắp xếp các amino acid (cấu trúc bậc 1) quyết định các bậc cấu trúc không gian và chức năng sinh học của protein."
+        },
+        {
+          "order": 2,
+          "title": "Ý b) Đúng",
+          "explanation": "Carbohydrate chứa 3 nguyên tố chính là $\\text{C}, \\text{H}, \\text{O}$ (tỉ lệ H:O thường là 2:1)."
+        },
+        {
+          "order": 3,
+          "title": "Ý c) Sai",
+          "explanation": "DNA trong nhân của con nhận một nửa từ bố (qua tinh trùng) và một nửa từ mẹ (qua trứng), nên có thể xét nghiệm huyết thống cha–con và mẹ–con."
+        },
+        {
+          "order": 4,
+          "title": "Ý d) Đúng",
+          "explanation": "Nguyên tắc bổ sung ($\\text{A–T}, \\text{G–C}$) đảm bảo 2 phân tử DNA con giống hệt nhau và giống DNA mẹ."
+        }
+      ],
+      "finalAnswer": "a) Đúng, b) Đúng, c) Sai, d) Đúng"
+    },
+    {
+      "id": "sol-bio10-dt-2025-q14",
+      "questionId": "bio10-dt-2025-q14",
+      "recognition": "Quang năng được tế bào thực vật chuyển thành hóa năng trong quá trình quang hợp.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Ý a) Sai",
+          "explanation": "Ánh sáng tham gia trực tiếp vào chuyển hóa năng lượng tế bào (quang hợp ở thực vật, tảo, vi khuẩn quang hợp biến quang năng thành hóa năng)."
+        },
+        {
+          "order": 2,
+          "title": "Ý b) Đúng",
+          "explanation": "Phá vỡ liên kết cao năng của ATP cung cấp năng lượng tức thời cho vận chuyển chủ động, sinh tổng hợp, công cơ học (co cơ)."
+        },
+        {
+          "order": 3,
+          "title": "Ý c) Sai",
+          "explanation": "Không có enzyme, tốc độ phản ứng sinh hóa diễn ra quá chậm, tế bào không thể duy trì sự sống."
+        },
+        {
+          "order": 4,
+          "title": "Ý d) Đúng",
+          "explanation": "Enzyme làm giảm năng lượng hoạt hóa nên tăng tốc độ phản ứng trao đổi chất lên hàng triệu lần."
+        }
+      ],
+      "finalAnswer": "a) Sai, b) Đúng, c) Sai, d) Đúng"
+    },
+    {
+      "id": "sol-bio10-dt-2025-q15",
+      "questionId": "bio10-dt-2025-q15",
+      "recognition": "Ribosome và trung thể ở tế bào nhân thực không có màng bao bọc.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Ý a) Sai",
+          "explanation": "Tế bào nhân thực vẫn có các bào quan **không có màng bao bọc** như ribosome và trung thể."
+        },
+        {
+          "order": 2,
+          "title": "Ý b) Sai",
+          "explanation": "Nhân vừa lưu trữ thông tin di truyền vừa điều khiển, điều hòa mọi hoạt động sống của tế bào qua tổng hợp RNA và protein."
+        },
+        {
+          "order": 3,
+          "title": "Ý c) Đúng",
+          "explanation": "Sợi nhiễm sắc trong nhân tế bào nhân thực cấu tạo từ DNA liên kết với protein histone."
+        },
+        {
+          "order": 4,
+          "title": "Ý d) Đúng",
+          "explanation": "Ti thể có 2 lớp màng, có DNA vòng riêng, ribosome 70S và tạo phần lớn ATP cho tế bào."
+        }
+      ],
+      "finalAnswer": "a) Sai, b) Sai, c) Đúng, d) Đúng"
+    },
+    {
+      "id": "sol-bio10-dt-2025-q16",
+      "questionId": "bio10-dt-2025-q16",
+      "recognition": "Quan sát ký hiệu ATP và chiều nồng độ chất tan (từ thấp sang cao).",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Đếm vị trí dùng ATP",
+          "explanation": "- [1] Khuếch tán trực tiếp (từ cao sang thấp).\n- [2] Khuếch tán qua kênh protein.\n- **[3]** Vận chuyển chủ động (ngược gradient nồng độ và tiêu tốn **ATP**). Vậy chỉ có **1** vị trí."
+        }
+      ],
+      "finalAnswer": "1"
+    },
+    {
+      "id": "sol-bio10-dt-2025-q17",
+      "questionId": "bio10-dt-2025-q17",
+      "recognition": "Tế bào nhân sơ thường đơn bào, kích thước bé, không có màng nhân và các bào quan có màng.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Chọn ý đúng",
+          "explanation": "Các đặc điểm của tế bào nhân sơ là **(1) Có kích thước bé** và **(4) Chưa có nhân chính thức (vùng nhân)** → có **2** đặc điểm."
+        }
+      ],
+      "finalAnswer": "2"
+    },
+    {
+      "id": "sol-bio10-dt-2025-q18",
+      "questionId": "bio10-dt-2025-q18",
+      "recognition": "O có độ âm điện lớn hơn hút electron về phía mình.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Xét từng phát biểu",
+          "explanation": "- (1), (2), (3) đều **đúng**.\n- (4) **Sai** vì nguyên tử $\\text{O}$ mang một phần điện tích **âm** ($\\delta^-$), còn $\\text{H}$ mang một phần điện tích **dương** ($\\delta^+$).\nVậy có **3** phát biểu đúng."
+        }
+      ],
+      "finalAnswer": "3"
+    },
+    {
+      "id": "sol-bio10-dt-2025-q19",
+      "questionId": "bio10-dt-2025-q19",
+      "recognition": "Cholesterol ổn định tính lỏng của màng động vật, không phải thụ thể truyền tín hiệu.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Đánh giá 4 ý",
+          "explanation": "- (1), (2), (4) **đúng** về mô hình khảm động của màng sinh chất.\n- (3) **Sai** vì glycoprotein/protein màng mới làm thụ thể truyền tín hiệu; cholesterol giúp ổn định cấu trúc màng ở tế bào động vật.\nCó **3** phát biểu đúng."
+        }
+      ],
+      "finalAnswer": "3"
+    },
+    {
+      "id": "sol-bio10-dt-2025-q20",
+      "questionId": "bio10-dt-2025-q20",
+      "recognition": "Áp dụng thang điểm chi tiết trường THPT Duy Tân (0,75đ mỗi câu).",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "a) Cấu tạo & chức năng ribosome nhân sơ (0,75đ)",
+          "explanation": "- **Cấu tạo**: Không có màng bao bọc, thuộc loại 70S (`0,25đ`); thành phần hóa học chính gồm rRNA và protein (`0,25đ`).\n- **Chức năng**: Tổng hợp protein cho tế bào (`0,25đ`)."
+        },
+        {
+          "order": 2,
+          "title": "b) Giải thích vai trò điều khiển của nhân (0,75đ)",
+          "explanation": "- Nhân chứa nhiễm sắc thể mang DNA (các gene) chứa thông tin di truyền quy định xây dựng và vận hành tế bào (`0,25đ`).\n- Thông tin từ gene trong nhân được phiên mã thành RNA, đi ra tế bào chất để ribosome tổng hợp protein — phân tử thực hiện mọi chức năng sống (`0,25đ`).\n- Nhờ thông tin di truyền và kiểm soát tổng hợp protein, nhân điều phối các quá trình trao đổi chất, sinh trưởng, phân chia và phản ứng với môi trường (`0,25đ`)."
+        }
+      ],
+      "finalAnswer": "a) Không màng, loại 70S (rRNA và protein), chức năng tổng hợp protein. b) Nhân chứa NST/DNA mang gen, thông tin gen phiên mã thành RNA ra ribosome tổng hợp protein điều phối mọi hoạt động sống.",
+      "rubric": [
+        {
+          "id": "dt-tl1-a1",
+          "description": "a) Nêu được ribosome không có màng bao bọc, loại 70S",
+          "points": 0.25,
+          "evidence": [
+            "70S",
+            "không có màng"
+          ]
+        },
+        {
+          "id": "dt-tl1-a2",
+          "description": "a) Nêu được thành phần gồm rRNA và protein",
+          "points": 0.25,
+          "evidence": [
+            "rRNA",
+            "protein"
+          ]
+        },
+        {
+          "id": "dt-tl1-a3",
+          "description": "a) Nêu đúng chức năng tổng hợp protein cho tế bào",
+          "points": 0.25,
+          "evidence": [
+            "tổng hợp protein"
+          ]
+        },
+        {
+          "id": "dt-tl1-b1",
+          "description": "b) Nêu được nhân chứa NST/gen (DNA) mang thông tin di truyền của tế bào",
+          "points": 0.25,
+          "evidence": [
+            "nhiễm sắc thể",
+            "DNA"
+          ]
+        },
+        {
+          "id": "dt-tl1-b2",
+          "description": "b) Giải thích thông tin từ gene phiên mã thành RNA → tổng hợp protein thực hiện chức năng sống",
+          "points": 0.25,
+          "evidence": [
+            "phiên mã",
+            "RNA",
+            "protein"
+          ]
+        },
+        {
+          "id": "dt-tl1-b3",
+          "description": "b) Kết luận nhân điều phối quá trình trao đổi chất, sinh trưởng, phân chia và phản ứng của tế bào",
+          "points": 0.25,
+          "evidence": [
+            "điều phối"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sol-bio10-dt-2025-q21",
+      "questionId": "bio10-dt-2025-q21",
+      "recognition": "Áp dụng thang điểm chi tiết trường THPT Duy Tân.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "a) Gọi tên 3 hình thức vận chuyển (0,75đ)",
+          "explanation": "- **(1):** Khuếch tán qua lớp phospholipid kép (`0,25đ`).\n- **(2):** Khuếch tán qua kênh protein (`0,25đ`).\n- **(3):** Vận chuyển chủ động (`0,25đ`)."
+        },
+        {
+          "order": 2,
+          "title": "b) Giải thích hiện tượng muối dưa, cà (0,75đ)",
+          "explanation": "- Khi ngâm dưa, cà trong nước muối có nồng độ cao → tạo môi trường **ưu trương** (`0,25đ`).\n- Muối khuếch tán từ ngoài vào trong tế bào dưa, cà làm sản phẩm có **vị mặn** (`0,25đ`).\n- Nước từ trong tế bào dưa, cà thẩm thấu ra ngoài môi trường làm tế bào mất nước, co nguyên sinh dẫn đến **nhăn nheo** (`0,25đ`)."
+        }
+      ],
+      "finalAnswer": "a) (1) Khuếch tán qua lớp phospholipid kép, (2) Khuếch tán qua kênh protein, (3) Vận chuyển chủ động. b) Nước muối là môi trường ưu trương: muối đi vào dưa cà làm có vị mặn, nước thẩm thấu ra ngoài làm mất nước nên nhăn nheo.",
+      "rubric": [
+        {
+          "id": "dt-tl2-a1",
+          "description": "a) (1) Khuếch tán qua lớp phospholipid kép",
+          "points": 0.25,
+          "evidence": [
+            "lớp phospholipid kép"
+          ]
+        },
+        {
+          "id": "dt-tl2-a2",
+          "description": "a) (2) Khuếch tán qua kênh protein",
+          "points": 0.25,
+          "evidence": [
+            "kênh protein"
+          ]
+        },
+        {
+          "id": "dt-tl2-a3",
+          "description": "a) (3) Vận chuyển chủ động",
+          "points": 0.25,
+          "evidence": [
+            "vận chuyển chủ động"
+          ]
+        },
+        {
+          "id": "dt-tl2-b1",
+          "description": "b) Xác định được dung dịch muối tạo môi trường ưu trương",
+          "points": 0.25,
+          "evidence": [
+            "ưu trương"
+          ]
+        },
+        {
+          "id": "dt-tl2-b2",
+          "description": "b) Nêu được muối khuếch tán vào trong dưa, cà làm có vị mặn",
+          "points": 0.25,
+          "evidence": [
+            "vị mặn"
+          ]
+        },
+        {
+          "id": "dt-tl2-b3",
+          "description": "b) Nêu được nước trong dưa, cà thẩm thấu ra ngoài làm tế bào mất nước và nhăn nheo",
+          "points": 0.25,
+          "evidence": [
+            "mất nước",
+            "nhăn nheo"
+          ]
+        }
+      ]
+    }
+  ]
+}

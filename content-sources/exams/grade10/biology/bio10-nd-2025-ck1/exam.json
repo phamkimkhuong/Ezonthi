@@ -1,0 +1,1555 @@
+{
+  "schemaVersion": "1.0.0",
+  "exam": {
+    "id": "bio10-nd-2025-ck1",
+    "subjectId": "biology",
+    "title": "Đề thi khảo sát chất lượng Học kỳ I",
+    "duration": 50,
+    "kind": "final",
+    "focus": "mixed",
+    "semester": 1,
+    "province": "Nam Định",
+    "sourceOrganization": "Sở GD&ĐT Nam Định",
+    "academicYear": "2024–2025",
+    "examOrigin": "official_reference",
+    "seriesOrder": 2,
+    "scopeTopicIds": [
+      "bio10-t0",
+      "bio10-t1",
+      "bio10-t2",
+      "bio10-t3"
+    ],
+    "totalPoints": 10,
+    "formCode": "202",
+    "blueprintId": "bio10-blueprint-nd-2025-ck1",
+    "assessmentVersion": "1.0.0",
+    "resultReleasePolicy": "after_submit",
+    "sourceDocuments": [
+      {
+        "id": "page-1",
+        "label": "Trang 1",
+        "path": "exams/grade10/biology/bio10-nd-2025-ck1/page-1.webp",
+        "kind": "exam_page",
+        "pageNumber": 1
+      },
+      {
+        "id": "page-2",
+        "label": "Trang 2",
+        "path": "exams/grade10/biology/bio10-nd-2025-ck1/page-2.webp",
+        "kind": "exam_page",
+        "pageNumber": 2
+      },
+      {
+        "id": "page-3",
+        "label": "Trang 3",
+        "path": "exams/grade10/biology/bio10-nd-2025-ck1/page-3.webp",
+        "kind": "exam_page",
+        "pageNumber": 3
+      }
+    ],
+    "instructions": [
+      "Thời gian làm bài: 50 phút (Đề thi khảo sát chất lượng chính thức Sở GD&ĐT Nam Định — Mã đề 202).",
+      "Phần I (4,5 điểm): 18 câu trắc nghiệm nhiều phương án lựa chọn (0,25 điểm/câu).",
+      "Phần II (2,0 điểm): 2 câu Đúng/Sai (1,0 điểm/câu).",
+      "Phần III (1,5 điểm): 6 câu trả lời ngắn (0,25 điểm/câu).",
+      "Phần IV (2,0 điểm): 2 câu Tự luận (1,0 điểm/câu; có thang điểm chấm chi tiết của Sở)."
+    ],
+    "questionIds": [
+      "bio10-nd-2025-q01",
+      "bio10-nd-2025-q02",
+      "bio10-nd-2025-q03",
+      "bio10-nd-2025-q04",
+      "bio10-nd-2025-q05",
+      "bio10-nd-2025-q06",
+      "bio10-nd-2025-q07",
+      "bio10-nd-2025-q08",
+      "bio10-nd-2025-q09",
+      "bio10-nd-2025-q10",
+      "bio10-nd-2025-q11",
+      "bio10-nd-2025-q12",
+      "bio10-nd-2025-q13",
+      "bio10-nd-2025-q14",
+      "bio10-nd-2025-q15",
+      "bio10-nd-2025-q16",
+      "bio10-nd-2025-q17",
+      "bio10-nd-2025-q18",
+      "bio10-nd-2025-q19",
+      "bio10-nd-2025-q20",
+      "bio10-nd-2025-q21",
+      "bio10-nd-2025-q22",
+      "bio10-nd-2025-q23",
+      "bio10-nd-2025-q24",
+      "bio10-nd-2025-q25",
+      "bio10-nd-2025-q26",
+      "bio10-nd-2025-q27",
+      "bio10-nd-2025-q28"
+    ],
+    "createdAt": "2026-12-16T00:00:00.000Z",
+    "dataSource": "r2",
+    "externalDataPath": "exams/grade10/biology/bio10-nd-2025-ck1/exam.json"
+  },
+  "blueprint": {
+    "id": "bio10-blueprint-nd-2025-ck1",
+    "subjectId": "biology",
+    "title": "Đề thi khảo sát chất lượng Học kỳ I – Sở GD&ĐT Nam Định, Nam Định (2024–2025)",
+    "kind": "final",
+    "focus": "mixed",
+    "semester": 1,
+    "duration": 50,
+    "totalPoints": 10,
+    "scopeTopicIds": [
+      "bio10-t0",
+      "bio10-t1",
+      "bio10-t2",
+      "bio10-t3"
+    ],
+    "topicWeights": {
+      "bio10-t0": 0.075,
+      "bio10-t1": 0.45,
+      "bio10-t2": 0.2,
+      "bio10-t3": 0.275
+    },
+    "outcomeIds": [
+      "BIO10-M0-O06",
+      "BIO10-M2-O01",
+      "BIO10-M1-O01",
+      "BIO10-M1-O02",
+      "BIO10-M1-O07",
+      "BIO10-M1-O03",
+      "BIO10-M1-O05",
+      "BIO10-M2-O03",
+      "BIO10-M2-O08",
+      "BIO10-M2-O06",
+      "BIO10-M3-O03",
+      "BIO10-M1-O06",
+      "BIO10-M3-O02",
+      "BIO10-M2-O05",
+      "BIO10-M1-O08"
+    ],
+    "competencyWeights": {
+      "biological_application": 0.325,
+      "biological_cognition": 0.375,
+      "biological_inquiry": 0.3
+    },
+    "difficultyWeights": {
+      "easy": 0.4,
+      "hard": 0.125,
+      "medium": 0.475
+    },
+    "sections": [
+      {
+        "id": "mcq",
+        "title": "Phần I. Câu trắc nghiệm nhiều phương án lựa chọn",
+        "itemCount": 18,
+        "points": 4.5,
+        "responseType": "multiple_choice"
+      },
+      {
+        "id": "tf",
+        "title": "Phần II. Câu trắc nghiệm đúng sai",
+        "itemCount": 2,
+        "points": 2,
+        "responseType": "true_false_cluster"
+      },
+      {
+        "id": "short",
+        "title": "Phần III. Câu trắc nghiệm trả lời ngắn",
+        "itemCount": 6,
+        "points": 1.5,
+        "responseType": "short_answer"
+      },
+      {
+        "id": "essay",
+        "title": "Phần IV. Câu tự luận",
+        "itemCount": 2,
+        "points": 2,
+        "responseType": "constructed_response"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "bio10-nd-2025-q01",
+      "subjectId": "biology",
+      "topicId": "bio10-t0",
+      "questionTypeId": "bio10-qt1",
+      "content": "Cấp độ tổ chức sống còn thiếu trong ô trống của hình dưới đây là",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Nam Định",
+      "year": 2024,
+      "responseType": "single_choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "BIO10-M0-O06"
+      ],
+      "competency": "biological_cognition",
+      "cognitiveLevel": "recognition",
+      "media": [
+        {
+          "id": "bio10-nd-2025-q01-img",
+          "type": "diagram",
+          "src": "exams/grade10/biology/bio10-nd-2025-ck1/diagrams/nd-2025-p1-q1-levels.webp",
+          "alt": "Sơ đồ cấp độ tổ chức: tế bào -> ô trống -> phổi (cơ quan) -> hệ hô hấp -> cơ thể",
+          "width": 575,
+          "height": 148
+        }
+      ],
+      "options": [
+        "A. tế bào.",
+        "B. cơ thể.",
+        "C. bào quan.",
+        "D. mô."
+      ],
+      "correctAnswer": "D",
+      "acceptedAnswers": [
+        "D",
+        "d"
+      ]
+    },
+    {
+      "id": "bio10-nd-2025-q02",
+      "subjectId": "biology",
+      "topicId": "bio10-t0",
+      "questionTypeId": "bio10-qt1",
+      "content": "Sau khi ăn xong, lượng đường trong máu tăng cao, tuyến tụy tiết insulin để chuyển glucose thành glycogen. Đây là ví dụ minh chứng cho đặc điểm nào của các cấp độ tổ chức sống?",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Nam Định",
+      "year": 2024,
+      "responseType": "single_choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "BIO10-M0-O06"
+      ],
+      "competency": "biological_cognition",
+      "cognitiveLevel": "understanding",
+      "options": [
+        "A. Tổ chức theo nguyên tắc thứ bậc.",
+        "B. Là một hệ thống mở.",
+        "C. Thế giới sống liên tục tiến hoá.",
+        "D. Có khả năng tự điều chỉnh."
+      ],
+      "correctAnswer": "D",
+      "acceptedAnswers": [
+        "D",
+        "d"
+      ]
+    },
+    {
+      "id": "bio10-nd-2025-q03",
+      "subjectId": "biology",
+      "topicId": "bio10-t2",
+      "questionTypeId": "bio10-qt21",
+      "content": "Hình bên mô tả cho nội dung nào trong học thuyết tế bào?",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Nam Định",
+      "year": 2024,
+      "responseType": "single_choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "BIO10-M2-O01"
+      ],
+      "competency": "biological_cognition",
+      "cognitiveLevel": "understanding",
+      "media": [
+        {
+          "id": "bio10-nd-2025-q03-img",
+          "type": "diagram",
+          "src": "exams/grade10/biology/bio10-nd-2025-ck1/diagrams/nd-2025-p1-q3-celldiv.svg",
+          "alt": "Sơ đồ từ 1 tế bào phân chia 3 lần tạo 2, 4 và 8 tế bào mới",
+          "width": 540,
+          "height": 245
+        }
+      ],
+      "options": [
+        "A. Tất cả các sinh vật đều được cấu tạo từ tế bào.",
+        "B. Tế bào là đơn vị cấu trúc của sự sống.",
+        "C. Tế bào là đơn vị chức năng của sự sống.",
+        "D. Tế bào được sinh ra từ tế bào trước đó."
+      ],
+      "correctAnswer": "D",
+      "acceptedAnswers": [
+        "D",
+        "d"
+      ]
+    },
+    {
+      "id": "bio10-nd-2025-q04",
+      "subjectId": "biology",
+      "topicId": "bio10-t1",
+      "questionTypeId": "bio10-qt14",
+      "content": "Ở người, bệnh loãng xương là do cơ thể thiếu nguyên tố",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Nam Định",
+      "year": 2024,
+      "responseType": "single_choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "BIO10-M1-O01"
+      ],
+      "competency": "biological_cognition",
+      "cognitiveLevel": "recognition",
+      "options": [
+        "A. Hydrogen ($\\text{H}$).",
+        "B. Iron ($\\text{Fe}$).",
+        "C. Calcium ($\\text{Ca}$).",
+        "D. Copper ($\\text{Cu}$)."
+      ],
+      "correctAnswer": "C",
+      "acceptedAnswers": [
+        "C",
+        "c"
+      ]
+    },
+    {
+      "id": "bio10-nd-2025-q05",
+      "subjectId": "biology",
+      "topicId": "bio10-t1",
+      "questionTypeId": "bio10-qt15",
+      "content": "Nhờ có nhiệt bay hơi cao nên nước bay hơi sẽ lấy một lượng lớn nhiệt độ từ cơ thể sinh vật giúp làm giảm nhiệt độ cơ thể. Khi nước bay hơi, loại liên kết nào bị phá vỡ?",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Nam Định",
+      "year": 2024,
+      "responseType": "single_choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "BIO10-M1-O02"
+      ],
+      "competency": "biological_cognition",
+      "cognitiveLevel": "understanding",
+      "options": [
+        "A. Liên kết ion.",
+        "B. Liên kết cộng hoá trị.",
+        "C. Liên kết hydrogen.",
+        "D. Liên kết peptide."
+      ],
+      "correctAnswer": "C",
+      "acceptedAnswers": [
+        "C",
+        "c"
+      ]
+    },
+    {
+      "id": "bio10-nd-2025-q06",
+      "subjectId": "biology",
+      "topicId": "bio10-t1",
+      "questionTypeId": "bio10-qt19",
+      "content": "Các nhà dinh dưỡng học khuyến khích việc thay đổi món ăn giữa các bữa và đa dạng hóa nhiều món trong một bữa ăn để",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Nam Định",
+      "year": 2024,
+      "responseType": "single_choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "BIO10-M1-O07"
+      ],
+      "competency": "biological_application",
+      "cognitiveLevel": "understanding",
+      "options": [
+        "A. kích thích vị giác và ăn ngon miệng hơn.",
+        "B. tạo ra bữa ăn hấp dẫn, không gây nhàm chán.",
+        "C. cung cấp đầy đủ các chất dinh dưỡng cần thiết cho cơ thể.",
+        "D. bổ sung các nguyên tố vi lượng thiết yếu cho cơ thể."
+      ],
+      "correctAnswer": "C",
+      "acceptedAnswers": [
+        "C",
+        "c"
+      ]
+    },
+    {
+      "id": "bio10-nd-2025-q07",
+      "subjectId": "biology",
+      "topicId": "bio10-t1",
+      "questionTypeId": "bio10-qt16",
+      "content": "Cellulose là thành phần chính của thành tế bào thực vật. Dựa vào chức năng này, cellulose có thể được phân loại vào nhóm đại phân tử nào sau đây?",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Nam Định",
+      "year": 2024,
+      "responseType": "single_choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "BIO10-M1-O03"
+      ],
+      "competency": "biological_cognition",
+      "cognitiveLevel": "recognition",
+      "options": [
+        "A. Lipid.",
+        "B. Protein.",
+        "C. Nucleic acid.",
+        "D. Carbohydrate."
+      ],
+      "correctAnswer": "D",
+      "acceptedAnswers": [
+        "D",
+        "d"
+      ]
+    },
+    {
+      "id": "bio10-nd-2025-q08",
+      "subjectId": "biology",
+      "topicId": "bio10-t1",
+      "questionTypeId": "bio10-qt16",
+      "content": "Trong tự nhiên, sucrose (đường mía) thường được tìm thấy với hàm lượng cao nhất trong",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Nam Định",
+      "year": 2024,
+      "responseType": "single_choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "BIO10-M1-O03"
+      ],
+      "competency": "biological_cognition",
+      "cognitiveLevel": "recognition",
+      "options": [
+        "A. nước ép mía.",
+        "B. sữa động vật.",
+        "C. mật ong rừng.",
+        "D. cà chua xanh."
+      ],
+      "correctAnswer": "A",
+      "acceptedAnswers": [
+        "A",
+        "a"
+      ]
+    },
+    {
+      "id": "bio10-nd-2025-q09",
+      "subjectId": "biology",
+      "topicId": "bio10-t1",
+      "questionTypeId": "bio10-qt2",
+      "content": "Glucagon là một hormone có một chuỗi polypeptide, có thể có tối đa bao nhiêu bậc cấu trúc không gian?",
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "Nam Định",
+      "year": 2024,
+      "responseType": "single_choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "BIO10-M1-O05"
+      ],
+      "competency": "biological_cognition",
+      "cognitiveLevel": "understanding",
+      "options": [
+        "A. $1$.",
+        "B. $4$.",
+        "C. $3$.",
+        "D. $2$."
+      ],
+      "correctAnswer": "C",
+      "acceptedAnswers": [
+        "C",
+        "c"
+      ]
+    },
+    {
+      "id": "bio10-nd-2025-q10",
+      "subjectId": "biology",
+      "topicId": "bio10-t1",
+      "questionTypeId": "bio10-qt19",
+      "content": "Loại thực phẩm chứa nhiều protein (chất đạm) nhất là",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Nam Định",
+      "year": 2024,
+      "responseType": "single_choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "BIO10-M1-O07"
+      ],
+      "competency": "biological_application",
+      "cognitiveLevel": "recognition",
+      "options": [
+        "A. rau, củ, quả.",
+        "B. thịt, trứng, sữa.",
+        "C. bánh kẹo.",
+        "D. nước ngọt."
+      ],
+      "correctAnswer": "B",
+      "acceptedAnswers": [
+        "B",
+        "b"
+      ]
+    },
+    {
+      "id": "bio10-nd-2025-q11",
+      "subjectId": "biology",
+      "topicId": "bio10-t1",
+      "questionTypeId": "bio10-qt16",
+      "content": "Phân tử hữu cơ có cấu tạo như hình dưới đây thuộc loại phân tử sinh học nào?",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Nam Định",
+      "year": 2024,
+      "responseType": "single_choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "BIO10-M1-O03"
+      ],
+      "competency": "biological_cognition",
+      "cognitiveLevel": "understanding",
+      "media": [
+        {
+          "id": "bio10-nd-2025-q11-img",
+          "type": "diagram",
+          "src": "exams/grade10/biology/bio10-nd-2025-ck1/diagrams/nd-2025-p1-q11-sucrose.webp",
+          "alt": "Công thức cấu tạo phân tử gồm hai gốc đường vòng 6 cạnh và 5 cạnh nối qua cầu O",
+          "width": 275,
+          "height": 121
+        }
+      ],
+      "options": [
+        "A. đường đơn (monosaccharide).",
+        "B. đường đôi (disaccharide).",
+        "C. đường đa (polysaccharide).",
+        "D. protein (polypeptide)."
+      ],
+      "correctAnswer": "B",
+      "acceptedAnswers": [
+        "B",
+        "b"
+      ]
+    },
+    {
+      "id": "bio10-nd-2025-q12",
+      "subjectId": "biology",
+      "topicId": "bio10-t2",
+      "questionTypeId": "bio10-qt23",
+      "content": "Cơ thể người nhận ghép tạng có khả năng nhận biết và đào thải các mô, cơ quan ghép do sự khác biệt về thành phần nào trên màng sinh chất của tế bào?",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Nam Định",
+      "year": 2024,
+      "responseType": "single_choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "BIO10-M2-O03"
+      ],
+      "competency": "biological_application",
+      "cognitiveLevel": "understanding",
+      "options": [
+        "A. Glycoprotein.",
+        "B. Carbohydrate.",
+        "C. Phospholipid.",
+        "D. Cholesterol."
+      ],
+      "correctAnswer": "A",
+      "acceptedAnswers": [
+        "A",
+        "a"
+      ]
+    },
+    {
+      "id": "bio10-nd-2025-q13",
+      "subjectId": "biology",
+      "topicId": "bio10-t2",
+      "questionTypeId": "bio10-qt27",
+      "content": "Hình dưới đây mô tả loại tế bào nào?",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Nam Định",
+      "year": 2024,
+      "responseType": "single_choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "BIO10-M2-O08"
+      ],
+      "competency": "biological_cognition",
+      "cognitiveLevel": "recognition",
+      "media": [
+        {
+          "id": "bio10-nd-2025-q13-img",
+          "type": "diagram",
+          "src": "exams/grade10/biology/bio10-nd-2025-ck1/diagrams/nd-2025-p1-q13-plantcell.webp",
+          "alt": "Hình tế bào có thành dày màu xanh lục, không bào trung tâm lớn, nhiều lục lạp xanh và nhân màu tím",
+          "width": 168,
+          "height": 126
+        }
+      ],
+      "options": [
+        "A. Vi khuẩn.",
+        "B. Nấm.",
+        "C. Thực vật.",
+        "D. Động vật."
+      ],
+      "correctAnswer": "C",
+      "acceptedAnswers": [
+        "C",
+        "c"
+      ]
+    },
+    {
+      "id": "bio10-nd-2025-q14",
+      "subjectId": "biology",
+      "topicId": "bio10-t2",
+      "questionTypeId": "bio10-qt25",
+      "content": "Trong các loại tế bào sau, tế bào nào thường được chọn làm mẫu nghiên cứu tốt nhất để tìm hiểu về chức năng và cấu trúc của lysosome?",
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "Nam Định",
+      "year": 2024,
+      "responseType": "single_choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "BIO10-M2-O06"
+      ],
+      "competency": "biological_inquiry",
+      "cognitiveLevel": "understanding",
+      "options": [
+        "A. Tế bào vi khuẩn.",
+        "B. Tế bào lá cây.",
+        "C. Tế bào thần kinh.",
+        "D. Tế bào bạch cầu."
+      ],
+      "correctAnswer": "D",
+      "acceptedAnswers": [
+        "D",
+        "d"
+      ]
+    },
+    {
+      "id": "bio10-nd-2025-q15",
+      "subjectId": "biology",
+      "topicId": "bio10-t3",
+      "questionTypeId": "bio10-qt28",
+      "content": "Bệnh xơ nang là một bệnh di truyền liên quan đến sự di chuyển của muối giữa trong và ngoài tế bào làm tổn thương phổi và hệ tiêu hoá. Thành phần nào của màng sinh chất trong tế bào của người bệnh bị khiếm khuyết?",
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "Nam Định",
+      "year": 2024,
+      "responseType": "single_choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "BIO10-M3-O03"
+      ],
+      "competency": "biological_application",
+      "cognitiveLevel": "understanding",
+      "options": [
+        "A. Cholesterol.",
+        "B. Phospholipid.",
+        "C. Glycolipid.",
+        "D. Protein."
+      ],
+      "correctAnswer": "D",
+      "acceptedAnswers": [
+        "D",
+        "d"
+      ]
+    },
+    {
+      "id": "bio10-nd-2025-q16",
+      "subjectId": "biology",
+      "topicId": "bio10-t1",
+      "questionTypeId": "bio10-qt18",
+      "content": "Một đoạn phân tử DNA ở sinh vật nhân sơ có trình tự nucleotide như sau:\n\n$$3'\\ldots \\text{AAACAATGGGGA}\\ldots 5'$$\n\nTrình tự nucleotide trên mạch còn lại của đoạn DNA này là",
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "Nam Định",
+      "year": 2024,
+      "responseType": "single_choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "BIO10-M1-O06"
+      ],
+      "competency": "biological_inquiry",
+      "cognitiveLevel": "application",
+      "options": [
+        "A. $3'\\ldots \\text{TTTGTTACCCCT}\\ldots 5'$.",
+        "B. $5'\\ldots \\text{TTTGTTACCCCT}\\ldots 3'$.",
+        "C. $3'\\ldots \\text{UUUGUUACCCCU}\\ldots 5'$.",
+        "D. $5'\\ldots \\text{UUUGUUACCCCU}\\ldots 3'$."
+      ],
+      "correctAnswer": "B",
+      "acceptedAnswers": [
+        "B",
+        "b"
+      ]
+    },
+    {
+      "id": "bio10-nd-2025-q17",
+      "subjectId": "biology",
+      "topicId": "bio10-t3",
+      "questionTypeId": "bio10-qt4",
+      "content": "Hiện tượng nào là ví dụ điển hình cho cơ chế vận chuyển thụ động qua màng tế bào?",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Nam Định",
+      "year": 2024,
+      "responseType": "single_choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "BIO10-M3-O02"
+      ],
+      "competency": "biological_cognition",
+      "cognitiveLevel": "understanding",
+      "options": [
+        "A. Khi nhai cơm lâu ta cảm thấy ngọt.",
+        "B. Sự tái hấp thụ các chất trong ống thận.",
+        "C. Khuếch tán oxygen qua thành mao mạch.",
+        "D. Tim bơm máu vào động mạch chủ."
+      ],
+      "correctAnswer": "C",
+      "acceptedAnswers": [
+        "C",
+        "c"
+      ]
+    },
+    {
+      "id": "bio10-nd-2025-q18",
+      "subjectId": "biology",
+      "topicId": "bio10-t2",
+      "questionTypeId": "bio10-qt3",
+      "content": "Cyanua là một chất độc mạnh, ức chế quá trình hô hấp tế bào bằng cách liên kết với một thành phần quan trọng trong chuỗi truyền electron. Nếu tế bào bị nhiễm cyanua, phần lớn cyanua sẽ tích tụ ở",
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "Nam Định",
+      "year": 2024,
+      "responseType": "single_choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "BIO10-M2-O05"
+      ],
+      "competency": "biological_application",
+      "cognitiveLevel": "understanding",
+      "options": [
+        "A. ribosome.",
+        "B. lysosome.",
+        "C. ti thể.",
+        "D. lưới nội chất."
+      ],
+      "correctAnswer": "C",
+      "acceptedAnswers": [
+        "C",
+        "c"
+      ]
+    },
+    {
+      "id": "bio10-nd-2025-q19",
+      "subjectId": "biology",
+      "topicId": "bio10-t1",
+      "questionTypeId": "bio10-qt20",
+      "content": "Bạn An làm thí nghiệm nhận biết protein trong lòng trắng trứng bằng dung dịch biuret ($\\text{CuSO}_4$ và $\\text{NaOH}$). Sau khi nhỏ biuret, dung dịch chuyển sang màu tím. An đưa ra các nhận định sau:",
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "Nam Định",
+      "year": 2024,
+      "responseType": "true_false_cluster",
+      "points": 1,
+      "outcomeIds": [
+        "BIO10-M1-O08"
+      ],
+      "competency": "biological_inquiry",
+      "cognitiveLevel": "understanding",
+      "correctAnswer": "ĐSĐS",
+      "acceptedAnswers": [
+        "ĐSĐS",
+        "DSDS"
+      ],
+      "validatorType": "exact",
+      "answerSchema": {
+        "type": "true-false-cluster",
+        "proofImageRequired": false,
+        "autoCheckMode": "exact",
+        "fields": [
+          {
+            "key": "a",
+            "label": "a) Hiện tượng màu tím chứng tỏ lòng trắng trứng có chứa protein.",
+            "valueType": "choice",
+            "placeholder": "Đ hoặc S",
+            "hint": "Chọn Đúng hoặc Sai"
+          },
+          {
+            "key": "b",
+            "label": "b) Màu tím xuất hiện do liên kết peptide phản ứng với $\\text{Na}^+$.",
+            "valueType": "choice",
+            "placeholder": "Đ hoặc S",
+            "hint": "Chọn Đúng hoặc Sai"
+          },
+          {
+            "key": "c",
+            "label": "c) Trong môi trường kiềm, các liên kết peptide trong phân tử protein tương tác với $\\text{Cu}^{2+}$.",
+            "valueType": "choice",
+            "placeholder": "Đ hoặc S",
+            "hint": "Chọn Đúng hoặc Sai"
+          },
+          {
+            "key": "d",
+            "label": "d) Nếu tăng lượng lòng trắng trứng thì màu dung dịch sẽ không thay đổi.",
+            "valueType": "choice",
+            "placeholder": "Đ hoặc S",
+            "hint": "Chọn Đúng hoặc Sai"
+          }
+        ]
+      },
+      "correctFinalAnswer": {
+        "a": "Đ",
+        "b": "S",
+        "c": "Đ",
+        "d": "S"
+      },
+      "acceptedFinalAnswers": [
+        {
+          "a": "Đ",
+          "b": "S",
+          "c": "Đ",
+          "d": "S"
+        },
+        {
+          "a": "D",
+          "b": "S",
+          "c": "D",
+          "d": "S"
+        }
+      ]
+    },
+    {
+      "id": "bio10-nd-2025-q20",
+      "subjectId": "biology",
+      "topicId": "bio10-t3",
+      "questionTypeId": "bio10-qt4",
+      "content": "Nhóm bạn Mai tiến hành muối dưa, quan sát thấy hiện tượng rau bị mềm đi và ra nước.",
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "Nam Định",
+      "year": 2024,
+      "responseType": "true_false_cluster",
+      "points": 1,
+      "outcomeIds": [
+        "BIO10-M3-O02"
+      ],
+      "competency": "biological_application",
+      "cognitiveLevel": "understanding",
+      "correctAnswer": "ĐSĐS",
+      "acceptedAnswers": [
+        "ĐSĐS",
+        "DSDS"
+      ],
+      "validatorType": "exact",
+      "answerSchema": {
+        "type": "true-false-cluster",
+        "proofImageRequired": false,
+        "autoCheckMode": "exact",
+        "fields": [
+          {
+            "key": "a",
+            "label": "a) Muối trong dung dịch tạo môi trường ưu trương, làm nước trong tế bào rau thoát ra ngoài qua thẩm thấu, khiến rau mất nước và mềm.",
+            "valueType": "choice",
+            "placeholder": "Đ hoặc S",
+            "hint": "Chọn Đúng hoặc Sai"
+          },
+          {
+            "key": "b",
+            "label": "b) Nước từ tế bào rau chảy ra ngoài do hiện tượng xuất bào, làm dung dịch muối dưa có thêm nước.",
+            "valueType": "choice",
+            "placeholder": "Đ hoặc S",
+            "hint": "Chọn Đúng hoặc Sai"
+          },
+          {
+            "key": "c",
+            "label": "c) Hiện tượng nước từ trong tế bào rau ra ngoài là hình thức vận chuyển thụ động.",
+            "valueType": "choice",
+            "placeholder": "Đ hoặc S",
+            "hint": "Chọn Đúng hoặc Sai"
+          },
+          {
+            "key": "d",
+            "label": "d) Rau ra nước khi muối dưa minh họa hiện tượng chủ động vận chuyển nước qua màng sinh chất.",
+            "valueType": "choice",
+            "placeholder": "Đ hoặc S",
+            "hint": "Chọn Đúng hoặc Sai"
+          }
+        ]
+      },
+      "correctFinalAnswer": {
+        "a": "Đ",
+        "b": "S",
+        "c": "Đ",
+        "d": "S"
+      },
+      "acceptedFinalAnswers": [
+        {
+          "a": "Đ",
+          "b": "S",
+          "c": "Đ",
+          "d": "S"
+        },
+        {
+          "a": "D",
+          "b": "S",
+          "c": "D",
+          "d": "S"
+        }
+      ]
+    },
+    {
+      "id": "bio10-nd-2025-q21",
+      "subjectId": "biology",
+      "topicId": "bio10-t0",
+      "questionTypeId": "bio10-qt1",
+      "content": "Sắp xếp các tổ chức sống sau theo thứ tự từ thấp đến cao: (1) Một con cá chép; (2) Tập hợp các loài sinh vật sống ở Hồ Tây; (3) Các sinh vật cùng các yếu tố môi trường trong Hồ Tây; (4) Tập hợp đàn cá chép trong Hồ Tây. Hãy viết liền các số tương ứng với các cấp tổ chức sống.",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Nam Định",
+      "year": 2024,
+      "responseType": "short_answer",
+      "points": 0.25,
+      "outcomeIds": [
+        "BIO10-M0-O06"
+      ],
+      "competency": "biological_cognition",
+      "cognitiveLevel": "understanding",
+      "correctAnswer": "1423",
+      "acceptedAnswers": [
+        "1423"
+      ],
+      "validatorType": "number"
+    },
+    {
+      "id": "bio10-nd-2025-q22",
+      "subjectId": "biology",
+      "topicId": "bio10-t1",
+      "questionTypeId": "bio10-qt18",
+      "content": "Một phân tử nucleic acid DNA mạch kép có tỉ lệ phần trăm từng loại nitrogenous base của từng mạch như sau: Mạch 1: $\\text{A}=10\\%, \\text{T}=30\\%$; Mạch 2: $\\text{G}=40\\%$. Theo lý thuyết, guanine ($\\text{G}$) ở mạch 1 chiếm tỉ lệ bao nhiêu phần trăm?",
+      "difficulty": "hard",
+      "sourceType": "official_exam",
+      "province": "Nam Định",
+      "year": 2024,
+      "responseType": "short_answer",
+      "points": 0.25,
+      "outcomeIds": [
+        "BIO10-M1-O06"
+      ],
+      "competency": "biological_inquiry",
+      "cognitiveLevel": "application",
+      "correctAnswer": "20",
+      "acceptedAnswers": [
+        "20",
+        "20%"
+      ],
+      "validatorType": "number"
+    },
+    {
+      "id": "bio10-nd-2025-q23",
+      "subjectId": "biology",
+      "topicId": "bio10-t2",
+      "questionTypeId": "bio10-qt23",
+      "content": "Hình dưới đây mô tả cấu trúc màng sinh chất của một tế bào động vật. Chú thích các thành phần: glycoprotein, protein xuyên màng, glycolipid, cholesterol lần lượt tương ứng với đánh số nào trên hình (viết liền 4 chữ số)?",
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "Nam Định",
+      "year": 2024,
+      "responseType": "short_answer",
+      "points": 0.25,
+      "outcomeIds": [
+        "BIO10-M2-O03"
+      ],
+      "competency": "biological_cognition",
+      "cognitiveLevel": "understanding",
+      "media": [
+        {
+          "id": "bio10-nd-2025-q23-img",
+          "type": "diagram",
+          "src": "exams/grade10/biology/bio10-nd-2025-ck1/diagrams/nd-2025-p3-q3-membrane.webp",
+          "alt": "Hình cấu trúc khảm động của màng sinh chất đánh số 1, 2, 3, 4",
+          "width": 714,
+          "height": 166
+        }
+      ],
+      "correctAnswer": "2134",
+      "acceptedAnswers": [
+        "2134"
+      ],
+      "validatorType": "number"
+    },
+    {
+      "id": "bio10-nd-2025-q24",
+      "subjectId": "biology",
+      "topicId": "bio10-t2",
+      "questionTypeId": "bio10-qt3",
+      "content": "Trong số các bào quan: ti thể, ribosome, lục lạp, không bào, có bao nhiêu bào quan có màng bao bọc?",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Nam Định",
+      "year": 2024,
+      "responseType": "short_answer",
+      "points": 0.25,
+      "outcomeIds": [
+        "BIO10-M2-O05"
+      ],
+      "competency": "biological_cognition",
+      "cognitiveLevel": "recognition",
+      "correctAnswer": "3",
+      "acceptedAnswers": [
+        "3"
+      ],
+      "validatorType": "number"
+    },
+    {
+      "id": "bio10-nd-2025-q25",
+      "subjectId": "biology",
+      "topicId": "bio10-t3",
+      "questionTypeId": "bio10-qt4",
+      "content": "Người ta tiến hành nghiên cứu khả năng khuếch tán của một số chất/ion qua một loại màng tế bào và một loại lớp kép phospholipid trong cùng điều kiện thí nghiệm. Kết quả nghiên cứu được thể hiện ở bảng bên:\n\n| Chất/ion | $\\text{Cl}^-$ | $\\text{Na}^+$ | $\\text{K}^+$ | Glycerol | $\\text{H}_2\\text{O}$ | $\\text{CO}_2$ | $\\text{O}_2$ |\n| :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: |\n| Tốc độ khuếch tán qua màng tế bào (cm/giây) | $0{,}0001$ | $0{,}001$ | $0{,}01$ | $0{,}01$ | $100$ | $100$ | $15000$ |\n| Tốc độ khuếch tán qua lớp lipid (cm/giây) | $0$ | $0$ | $0$ | $0{,}01$ | $0$ | $100$ | $15000$ |\n\nTrong số các chất/ion trên, có bao nhiêu chất khuếch tán qua màng nhờ kênh protein?",
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "Nam Định",
+      "year": 2024,
+      "responseType": "short_answer",
+      "points": 0.25,
+      "outcomeIds": [
+        "BIO10-M3-O02"
+      ],
+      "competency": "biological_inquiry",
+      "cognitiveLevel": "application",
+      "correctAnswer": "4",
+      "acceptedAnswers": [
+        "4"
+      ],
+      "validatorType": "number"
+    },
+    {
+      "id": "bio10-nd-2025-q26",
+      "subjectId": "biology",
+      "topicId": "bio10-t2",
+      "questionTypeId": "bio10-qt3",
+      "content": "Insulin, một hormone quan trọng điều hòa lượng đường trong máu, được tổng hợp và tiết ra từ các tế bào tuyến tụy. Trong quá trình này, insulin di chuyển qua một loạt các bào quan trong tế bào. Hãy sắp xếp các bào quan sau theo đúng thứ tự mà insulin đi qua, từ nơi tổng hợp đến khi được tiết ra ngoài tế bào:\n(1) Màng sinh chất; (2) Lưới nội chất hạt; (3) Bộ máy Golgi.",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Nam Định",
+      "year": 2024,
+      "responseType": "short_answer",
+      "points": 0.25,
+      "outcomeIds": [
+        "BIO10-M2-O05"
+      ],
+      "competency": "biological_cognition",
+      "cognitiveLevel": "understanding",
+      "correctAnswer": "231",
+      "acceptedAnswers": [
+        "231"
+      ],
+      "validatorType": "number"
+    },
+    {
+      "id": "bio10-nd-2025-q27",
+      "subjectId": "biology",
+      "topicId": "bio10-t1",
+      "questionTypeId": "bio10-qt2",
+      "content": "**Câu 1 (1,0 điểm):** Giải thích tại sao thịt lợn và thịt bò đều là protein nhưng lại có nhiều đặc điểm khác nhau về dinh dưỡng và cấu trúc.",
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "Nam Định",
+      "year": 2024,
+      "responseType": "constructed_response",
+      "points": 1,
+      "outcomeIds": [
+        "BIO10-M1-O05",
+        "BIO10-M1-O07"
+      ],
+      "competency": "biological_application",
+      "cognitiveLevel": "understanding",
+      "correctAnswer": "Thịt lợn và thịt bò khác nhau về số lượng, thành phần, trình tự sắp xếp amino acid (cấu trúc bậc 1) cũng như cấu trúc không gian bậc 2, bậc 3, bậc 4 của protein, quy định độ dai, mềm và hương vị khác nhau.",
+      "acceptedAnswers": [
+        "Thịt lợn và thịt bò khác nhau về số lượng, thành phần, trình tự sắp xếp amino acid (cấu trúc bậc 1) cũng như cấu trúc không gian bậc 2, bậc 3, bậc 4 của protein, quy định độ dai, mềm và hương vị khác nhau."
+      ],
+      "validatorType": "manual"
+    },
+    {
+      "id": "bio10-nd-2025-q28",
+      "subjectId": "biology",
+      "topicId": "bio10-t3",
+      "questionTypeId": "bio10-qt4",
+      "content": "**Câu 2 (1,0 điểm):** Một tế bào nhân tạo chứa dung dịch bên trong gồm $0{,}03\\text{ M}$ sucrose và $0{,}02\\text{ M}$ glucose được ngâm trong cốc chứa dung dịch $0{,}01\\text{ M}$ sucrose; $0{,}01\\text{ M}$ glucose và $0{,}01\\text{ M}$ fructose. Màng tế bào có tính thấm chọn lọc chỉ cho phép nước, glucose và fructose đi qua; không cho sucrose thấm qua.\nHãy trả lời các câu hỏi sau:\na) Dựa trên tính chất của màng tế bào, giải thích hiện tượng thẩm thấu của nước trong hệ thống này.\nb) Từ thí nghiệm trên, hãy nêu ý nghĩa của việc màng sinh chất có tính thấm chọn lọc đối với tế bào sống.",
+      "difficulty": "hard",
+      "sourceType": "official_exam",
+      "province": "Nam Định",
+      "year": 2024,
+      "responseType": "constructed_response",
+      "points": 1,
+      "outcomeIds": [
+        "BIO10-M2-O03",
+        "BIO10-M3-O02"
+      ],
+      "competency": "biological_inquiry",
+      "cognitiveLevel": "application",
+      "correctAnswer": "a) Nước di chuyển từ dung dịch ngoài (tổng 0,03M) vào trong tế bào nhân tạo (tổng 0,05M) do bên trong ưu trương hơn (thế nước thấp hơn). b) Giúp kiểm soát chất vào/ra duy trì nội môi, hấp thu chất cần thiết (nước, glucose) và ngăn chất độc/bảo vệ tế bào.",
+      "acceptedAnswers": [
+        "a) Nước di chuyển từ dung dịch ngoài (tổng 0,03M) vào trong tế bào nhân tạo (tổng 0,05M) do bên trong ưu trương hơn (thế nước thấp hơn). b) Giúp kiểm soát chất vào/ra duy trì nội môi, hấp thu chất cần thiết (nước, glucose) và ngăn chất độc/bảo vệ tế bào."
+      ],
+      "validatorType": "manual"
+    }
+  ],
+  "solutions": [
+    {
+      "id": "sol-bio10-nd-2025-q01",
+      "questionId": "bio10-nd-2025-q01",
+      "recognition": "Cấp độ ngay sau tế bào và ngay trước cơ quan (lá phổi).",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Điền bậc tổ chức còn thiếu",
+          "explanation": "Tế bào → **mô** → cơ quan (phổi) → hệ cơ quan → cơ thể."
+        }
+      ],
+      "finalAnswer": "D"
+    },
+    {
+      "id": "sol-bio10-nd-2025-q02",
+      "questionId": "bio10-nd-2025-q02",
+      "recognition": "Cơ thể giữ cân bằng đường huyết quanh mức ổn định.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Nhận diện nguyên tắc",
+          "explanation": "Khi đường huyết tăng cao, insulin điều hòa chuyển glucose thành glycogen dự trữ để đưa đường huyết về cân bằng → đặc điểm **có khả năng tự điều chỉnh**."
+        }
+      ],
+      "finalAnswer": "D"
+    },
+    {
+      "id": "sol-bio10-nd-2025-q03",
+      "questionId": "bio10-nd-2025-q03",
+      "recognition": "Hình vẽ biểu diễn quá trình 1 tế bào phân chia tạo 2, 4, 8 tế bào con.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Liên hệ học thuyết tế bào",
+          "explanation": "Sự phân chia liên tiếp minh họa nội dung: tế bào mới được sinh ra từ tế bào có trước."
+        }
+      ],
+      "finalAnswer": "D"
+    },
+    {
+      "id": "sol-bio10-nd-2025-q04",
+      "questionId": "bio10-nd-2025-q04",
+      "recognition": "Calcium là thành phần khoáng cấu tạo nên xương và răng.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Xác định nguyên tố",
+          "explanation": "Thiếu Calcium ($\\text{Ca}$) làm giảm mật độ khoáng xương, gây bệnh loãng xương."
+        }
+      ],
+      "finalAnswer": "C"
+    },
+    {
+      "id": "sol-bio10-nd-2025-q05",
+      "questionId": "bio10-nd-2025-q05",
+      "recognition": "Nước bay hơi cần năng lượng để bẻ gãy các liên kết yếu giữa các phân tử $\\text{H}_2\\text{O}$.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Xác định liên kết bị phá vỡ",
+          "explanation": "Khi nước chuyển từ lỏng sang hơi, các **liên kết hydrogen** giữa các phân tử nước bị bẻ gãy, thu nhiệt và làm mát cơ thể."
+        }
+      ],
+      "finalAnswer": "C"
+    },
+    {
+      "id": "sol-bio10-nd-2025-q06",
+      "questionId": "bio10-nd-2025-q06",
+      "recognition": "Không có một loại thực phẩm đơn lẻ nào chứa đủ toàn bộ chất dinh dưỡng cần thiết.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Ý nghĩa đa dạng bữa ăn",
+          "explanation": "Đa dạng món ăn giúp bổ sung đầy đủ cả 4 nhóm chất dinh dưỡng thiết yếu, các amino acid không thay thế, vitamin và khoáng chất."
+        }
+      ],
+      "finalAnswer": "C"
+    },
+    {
+      "id": "sol-bio10-nd-2025-q07",
+      "questionId": "bio10-nd-2025-q07",
+      "recognition": "Cellulose là polysaccharide (đường đa).",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Phân loại đại phân tử",
+          "explanation": "Cellulose cấu tạo từ các đơn phân glucose liên kết với nhau, thuộc nhóm **Carbohydrate**."
+        }
+      ],
+      "finalAnswer": "D"
+    },
+    {
+      "id": "sol-bio10-nd-2025-q08",
+      "questionId": "bio10-nd-2025-q08",
+      "recognition": "Tên gọi thông dụng là đường mía (disaccharide).",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Đối chiếu nguồn tự nhiên",
+          "explanation": "Sucrose tập trung nhiều nhất trong thân cây mía và củ cải đường (sữa có lactose, mật ong giàu fructose/glucose)."
+        }
+      ],
+      "finalAnswer": "A"
+    },
+    {
+      "id": "sol-bio10-nd-2025-q09",
+      "questionId": "bio10-nd-2025-q09",
+      "recognition": "Cấu trúc bậc 4 chỉ hình thành khi protein gồm từ 2 chuỗi polypeptide trở lên.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Xác định bậc cấu trúc tối đa",
+          "explanation": "Glucagon chỉ gồm **1 chuỗi polypeptide** nên chỉ có thể cuộn xoắn đạt tối đa cấu trúc **bậc 3** (không có cấu trúc bậc 4)."
+        }
+      ],
+      "finalAnswer": "C"
+    },
+    {
+      "id": "sol-bio10-nd-2025-q10",
+      "questionId": "bio10-nd-2025-q10",
+      "recognition": "Nguồn đạm động vật phong phú.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Chọn nhóm thực phẩm giàu protein",
+          "explanation": "Thịt, cá, trứng, sữa, các loại đậu là nguồn cung cấp protein dồi dào nhất."
+        }
+      ],
+      "finalAnswer": "B"
+    },
+    {
+      "id": "sol-bio10-nd-2025-q11",
+      "questionId": "bio10-nd-2025-q11",
+      "recognition": "Hình vẽ gồm đúng 2 phân tử đường đơn nối với nhau bằng liên kết glycosidic.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Đếm số đơn phân đường",
+          "explanation": "Có $1$ gốc $\\alpha$-glucose ($6$ cạnh) nối với $1$ gốc $\\beta$-fructose ($5$ cạnh) tạo thành sucrose → **đường đôi (disaccharide)**."
+        }
+      ],
+      "finalAnswer": "B"
+    },
+    {
+      "id": "sol-bio10-nd-2025-q12",
+      "questionId": "bio10-nd-2025-q12",
+      "recognition": "Dấu chuẩn nhận diện \"tế bào lạ - quen\" trên màng.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Vai trò dấu chuẩn màng",
+          "explanation": "Các phân tử **glycoprotein** đóng vai trò là \"dấu chuẩn\" đặc trưng cho từng loại tế bào của mỗi cá thể, giúp hệ miễn dịch nhận biết tế bào lạ để đào thải."
+        }
+      ],
+      "finalAnswer": "A"
+    },
+    {
+      "id": "sol-bio10-nd-2025-q13",
+      "questionId": "bio10-nd-2025-q13",
+      "recognition": "Quan sát thành tế bào, lục lạp và không bào lớn.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Nhận diện bào quan đặc trưng",
+          "explanation": "Tế bào có thành cứng màu xanh góc cạnh, nhiều lục lạp xanh và một không bào trung tâm lớn → **tế bào thực vật**."
+        }
+      ],
+      "finalAnswer": "C"
+    },
+    {
+      "id": "sol-bio10-nd-2025-q14",
+      "questionId": "bio10-nd-2025-q14",
+      "recognition": "Tế bào thực bào chứa rất nhiều lysosome để tiêu hóa vi khuẩn.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Liên hệ cấu tạo – chức năng",
+          "explanation": "Tế bào **bạch cầu** chuyên thực bào bắt và tiêu hủy vi sinh vật gây bệnh nên có số lượng lysosome phát triển rất mạnh (lưu ý: vi khuẩn và tế bào thực vật không có lysosome)."
+        }
+      ],
+      "finalAnswer": "D"
+    },
+    {
+      "id": "sol-bio10-nd-2025-q15",
+      "questionId": "bio10-nd-2025-q15",
+      "recognition": "Ion muối ($\\text{Cl}^-, \\text{Na}^+$) không đi qua được lớp kép lipid mà phải qua kênh màng.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Xác định thành phần vận chuyển ion",
+          "explanation": "Muối (ion khoáng) được vận chuyển qua màng nhờ các **protein** kênh/bơm xuyên màng; khi kênh protein vận chuyển $\\text{Cl}^-$ bị hỏng sẽ gây tích tụ dịch nhầy ở bệnh xơ nang."
+        }
+      ],
+      "finalAnswer": "D"
+    },
+    {
+      "id": "sol-bio10-nd-2025-q16",
+      "questionId": "bio10-nd-2025-q16",
+      "recognition": "Hai mạch DNA song song ngược chiều và bổ sung $\\text{A–T}, \\text{G–C}$ (không có U).",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Viết mạch bổ sung theo nguyên tắc ngược chiều",
+          "explanation": "Mạch đã cho: $3'\\ldots \\text{AAACAATGGGGA}\\ldots 5'$\nMạch bổ sung: $5'\\ldots \\text{TTTGTTACCCCT}\\ldots 3'$."
+        }
+      ],
+      "finalAnswer": "B"
+    },
+    {
+      "id": "sol-bio10-nd-2025-q17",
+      "questionId": "bio10-nd-2025-q17",
+      "recognition": "Phân biệt khuếch tán khí với tiêu hóa (A), vận chuyển chủ động (B) và đẩy máu cơ học (D).",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Loại trừ từng đáp án",
+          "explanation": "A: thủy phân tinh bột nhờ amylase; B: tái hấp thụ ngược gradient ở ống thận (chủ động); D: hoạt động cơ tim; C: khuếch tán $\\text{O}_2$ từ phế nang nồng độ cao sang máu nồng độ thấp → thụ động."
+        }
+      ],
+      "finalAnswer": "C"
+    },
+    {
+      "id": "sol-bio10-nd-2025-q18",
+      "questionId": "bio10-nd-2025-q18",
+      "recognition": "Chuỗi truyền electron hô hấp ở tế bào nhân thực nằm trên màng trong ti thể.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Xác định vị trí chuỗi truyền electron",
+          "explanation": "Giai đoạn chuỗi truyền electron của hô hấp tế bào diễn ra ở màng trong **ti thể**, do đó cyanua gắn và tích tụ chủ yếu tại ti thể."
+        }
+      ],
+      "finalAnswer": "C"
+    },
+    {
+      "id": "sol-bio10-nd-2025-q19",
+      "questionId": "bio10-nd-2025-q19",
+      "recognition": "Phản ứng màu biuret tạo phức màu tím đặc trưng giữa $\\text{Cu}^{2+}$ và liên kết peptide trong môi trường kiềm.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Ý a) Đúng",
+          "explanation": "Dung dịch chuyển màu tím đặc trưng khi có phản ứng biuret chứng minh mẫu thử chứa protein."
+        },
+        {
+          "order": 2,
+          "title": "Ý b) Sai",
+          "explanation": "Liên kết peptide phản ứng tạo phức với ion đồng $\\text{Cu}^{2+}$ (từ $\\text{CuSO}_4$), không phải $\\text{Na}^+$."
+        },
+        {
+          "order": 3,
+          "title": "Ý c) Đúng",
+          "explanation": "$\\text{NaOH}$ tạo môi trường kiềm giúp các liên kết peptide tương tác với $\\text{Cu}^{2+}$ tạo phức tím."
+        },
+        {
+          "order": 4,
+          "title": "Ý d) Sai",
+          "explanation": "Khi tăng nồng độ protein (lượng lòng trắng trứng) thì lượng phức tạo thành nhiều hơn, màu tím sẽ đậm dần lên."
+        }
+      ],
+      "finalAnswer": "a) Đúng, b) Sai, c) Đúng, d) Sai"
+    },
+    {
+      "id": "sol-bio10-nd-2025-q20",
+      "questionId": "bio10-nd-2025-q20",
+      "recognition": "Nước di chuyển ra khỏi tế bào rau trong nước muối đặc theo cơ chế thẩm thấu (thụ động).",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Ý a) Đúng",
+          "explanation": "Nước muối có nồng độ chất tan cao hơn dịch tế bào → môi trường ưu trương làm nước thẩm thấu ra ngoài khiến rau mềm/xẹp lại."
+        },
+        {
+          "order": 2,
+          "title": "Ý b) Sai",
+          "explanation": "Nước thoát ra ngoài bằng **thẩm thấu** qua màng sinh chất và kênh aquaporin, không phải xuất bào (biến dạng màng bọc túi)."
+        },
+        {
+          "order": 3,
+          "title": "Ý c) Đúng",
+          "explanation": "Thẩm thấu là một dạng vận chuyển thụ động không tiêu tốn ATP."
+        },
+        {
+          "order": 4,
+          "title": "Ý d) Sai",
+          "explanation": "Vận chuyển nước qua màng diễn ra theo gradient thế nước, không phải vận chuyển chủ động."
+        }
+      ],
+      "finalAnswer": "a) Đúng, b) Sai, c) Đúng, d) Sai"
+    },
+    {
+      "id": "sol-bio10-nd-2025-q21",
+      "questionId": "bio10-nd-2025-q21",
+      "recognition": "Cá thể → Quần thể → Quần xã → Hệ sinh thái.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Xếp tăng dần",
+          "explanation": "(1) Cơ thể → (4) Quần thể → (2) Quần xã → (3) Hệ sinh thái. Dãy đúng: `1423`."
+        }
+      ],
+      "finalAnswer": "1423"
+    },
+    {
+      "id": "sol-bio10-nd-2025-q22",
+      "questionId": "bio10-nd-2025-q22",
+      "recognition": "Áp dụng nguyên tắc bổ sung giữa 2 mạch DNA: $A_1=T_2, T_1=A_2, G_1=C_2, C_1=G_2$.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Tính tỉ lệ các base trên mạch 2",
+          "explanation": "$T_2 = A_1 = 10\\%$, $A_2 = T_1 = 30\\%$, $G_2 = 40\\%$."
+        },
+        {
+          "order": 2,
+          "title": "Suy ra $\\%G_1$",
+          "explanation": "Trên mạch 2 có tổng $A_2+T_2+G_2+C_2 = 100\\% \\Rightarrow C_2 = 100\\% - (30\\%+10\\%+40\\%) = 20\\%$. Vì bổ sung nên $\\%G_1 = \\%C_2 = 20\\%$."
+        }
+      ],
+      "finalAnswer": "20"
+    },
+    {
+      "id": "sol-bio10-nd-2025-q23",
+      "questionId": "bio10-nd-2025-q23",
+      "recognition": "Nhận diện chuỗi carbohydrate gắn trên protein (2) hay gắn trên lipid (3).",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Đọc chú thích trên hình",
+          "explanation": "- **Glycoprotein**: chuỗi đường màu xanh gắn trên phân tử protein xuyên màng → số **2**.\n- **Protein xuyên màng**: chuỗi xoắn xuyên qua 2 lớp lipid → số **1**.\n- **Glycolipid**: chuỗi đường gắn vào đầu ưa nước lipid màng → số **3**.\n- **Cholesterol**: phân tử màu vàng xen kẽ bên trong lớp kép → số **4**.\nThứ tự tương ứng là `2134`."
+        }
+      ],
+      "finalAnswer": "2134"
+    },
+    {
+      "id": "sol-bio10-nd-2025-q24",
+      "questionId": "bio10-nd-2025-q24",
+      "recognition": "Ribosome là bào quan không màng.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Đếm bào quan có màng",
+          "explanation": "Ti thể (màng kép), lục lạp (màng kép) và không bào (màng đơn) đều có màng bao bọc; chỉ ribosome không có màng → có **3** bào quan."
+        }
+      ],
+      "finalAnswer": "3"
+    },
+    {
+      "id": "sol-bio10-nd-2025-q25",
+      "questionId": "bio10-nd-2025-q25",
+      "recognition": "Chất không đi qua được lớp kép phospholipid (= 0) nhưng đi qua được màng tế bào (> 0) là những chất đi qua kênh protein.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "So sánh hai hàng bảng số liệu",
+          "explanation": "- Glycerol, $\\text{CO}_2, \\text{O}_2$ có tốc độ qua lớp lipid bằng đúng qua màng tế bào ($0{,}01; 100; 15000$) → đi thẳng qua lớp kép lipid.\n- $\\text{Cl}^-, \\text{Na}^+, \\text{K}^+, \\text{H}_2\\text{O}$ không qua được lớp kép lipid ($=0$) nhưng qua được màng tế bào → đi qua **kênh protein** (có **4** chất/ion)."
+        }
+      ],
+      "finalAnswer": "4"
+    },
+    {
+      "id": "sol-bio10-nd-2025-q26",
+      "questionId": "bio10-nd-2025-q26",
+      "recognition": "Con đường tiết protein nội bào.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Xếp trình tự",
+          "explanation": "Tổng hợp tại ribosome trên **Lưới nội chất hạt (2)** → đóng gói, hoàn thiện ở **Bộ máy Golgi (3)** → túi tiết dung hợp với **Màng sinh chất (1)** xuất bào ra ngoài. Dãy đúng: `231`."
+        }
+      ],
+      "finalAnswer": "231"
+    },
+    {
+      "id": "sol-bio10-nd-2025-q27",
+      "questionId": "bio10-nd-2025-q27",
+      "recognition": "Áp dụng Hướng dẫn chấm chính thức Sở GD&ĐT Nam Định.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Khác nhau ở cấu trúc bậc 1 (0,5đ)",
+          "explanation": "Protein trong thịt lợn và thịt bò khác nhau về số lượng, thành phần và trình tự sắp xếp các đơn phân amino acid (tạo nên tính đa dạng và đặc thù về thành phần dinh dưỡng)."
+        },
+        {
+          "order": 2,
+          "title": "Khác nhau ở cấu trúc bậc cao (0,5đ)",
+          "explanation": "Sự khác biệt ở cấu trúc bậc 1 dẫn đến cấu trúc bậc 2, bậc 3 và bậc 4 khác nhau (mạch cuộn xoắn, sợi cơ, cấu hình không gian), làm độ dai, độ mềm và hương vị của thịt khác nhau. *(Ngoài ra thành phần chất béo kèm theo cũng góp phần tạo hương vị và năng lượng nhưng không nằm trong khung tính điểm chính của protein).*"
+        }
+      ],
+      "finalAnswer": "Thịt lợn và thịt bò khác nhau về số lượng, thành phần, trình tự sắp xếp amino acid (cấu trúc bậc 1) cũng như cấu trúc không gian bậc 2, bậc 3, bậc 4 của protein, quy định độ dai, mềm và hương vị khác nhau.",
+      "rubric": [
+        {
+          "id": "nd-tl1-1",
+          "description": "Nêu được thịt lợn và thịt bò khác nhau về số lượng, thành phần và trình tự sắp xếp các amino acid (cấu trúc bậc 1)",
+          "points": 0.5,
+          "evidence": [
+            "cấu trúc bậc 1",
+            "amino acid"
+          ]
+        },
+        {
+          "id": "nd-tl1-2",
+          "description": "Nêu được cấu trúc bậc 2, 3, 4 của protein khác nhau ảnh hưởng đến độ dai, mềm và hương vị thịt",
+          "points": 0.5,
+          "evidence": [
+            "bậc hai",
+            "bậc ba",
+            "bậc bốn"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sol-bio10-nd-2025-q28",
+      "questionId": "bio10-nd-2025-q28",
+      "recognition": "Áp dụng Hướng dẫn chấm chính thức Sở GD&ĐT Nam Định.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "a) Giải thích chiều thẩm thấu của nước (0,25đ)",
+          "explanation": "- Tổng nồng độ chất tan trong tế bào: $0{,}03 + 0{,}02 = 0{,}05\\text{ M}$.\n- Tổng nồng độ chất tan ngoài cốc: $0{,}01 + 0{,}01 + 0{,}01 = 0{,}03\\text{ M}$.\n- Vì nồng độ chất tan bên trong cao hơn bên ngoài nên thế nước bên trong thấp hơn bên ngoài → **nước sẽ thẩm thấu từ dung dịch ngoài vào trong tế bào nhân tạo** (`0,25đ`)."
+        },
+        {
+          "order": 2,
+          "title": "b) Nêu 3 ý nghĩa của tính thấm chọn lọc (0,75đ)",
+          "explanation": "- Cho phép tế bào kiểm soát sự di chuyển các chất ra vào, duy trì ổn định nội môi (`0,25đ`).\n- Vận chuyển các chất cần thiết (như nước, glucose) qua màng cung cấp năng lượng và hỗ trợ hoạt động sống (`0,25đ`).\n- Ngăn giữ chất độc hại hoặc không cần thiết ở bên ngoài, bảo vệ tế bào khỏi tổn thương (`0,25đ`)."
+        }
+      ],
+      "finalAnswer": "a) Nước di chuyển từ dung dịch ngoài (tổng 0,03M) vào trong tế bào nhân tạo (tổng 0,05M) do bên trong ưu trương hơn (thế nước thấp hơn). b) Giúp kiểm soát chất vào/ra duy trì nội môi, hấp thu chất cần thiết (nước, glucose) và ngăn chất độc/bảo vệ tế bào.",
+      "rubric": [
+        {
+          "id": "nd-tl2-a",
+          "description": "a) Tính được nồng độ trong tế bào (0,05M) > ngoài (0,03M) và kết luận nước đi từ dung dịch ngoài vào trong tế bào nhân tạo",
+          "points": 0.25,
+          "evidence": [
+            "ngoài vào trong"
+          ]
+        },
+        {
+          "id": "nd-tl2-b1",
+          "description": "b) Nêu ý nghĩa kiểm soát chất ra vào, duy trì ổn định nội môi tế bào",
+          "points": 0.25,
+          "evidence": [
+            "ổn định nội môi"
+          ]
+        },
+        {
+          "id": "nd-tl2-b2",
+          "description": "b) Nêu ý nghĩa cho các chất cần thiết (nước, glucose) qua màng cung cấp năng lượng và nguyên liệu",
+          "points": 0.25,
+          "evidence": [
+            "chất cần thiết"
+          ]
+        },
+        {
+          "id": "nd-tl2-b3",
+          "description": "b) Nêu ý nghĩa ngăn chất độc hại hoặc không cần thiết xâm nhập để bảo vệ tế bào",
+          "points": 0.25,
+          "evidence": [
+            "bảo vệ tế bào"
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 245" width="540" height="245" role="img" aria-label="Sơ đồ phân chia tế bào từ 1 tế bào thành 2, 4 và 8 tế bào">
+  <rect width="540" height="245" rx="12" fill="#ffffff" />
+  <defs>
+    <marker id="cdArr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#475569" />
+    </marker>
+  </defs>
+  <g stroke="#64748b" stroke-width="1.6" marker-end="url(#cdArr)">
+    <line x1="196" y1="36" x2="122" y2="70" />
+    <line x1="214" y1="36" x2="288" y2="70" />
+    <line x1="106" y1="96" x2="64" y2="128" />
+    <line x1="120" y1="96" x2="160" y2="128" />
+    <line x1="290" y1="96" x2="250" y2="128" />
+    <line x1="304" y1="96" x2="346" y2="128" />
+    <line x1="54" y1="154" x2="34" y2="188" /><line x1="64" y1="154" x2="84" y2="188" />
+    <line x1="154" y1="154" x2="134" y2="188" /><line x1="164" y1="154" x2="184" y2="188" />
+    <line x1="246" y1="154" x2="226" y2="188" /><line x1="256" y1="154" x2="276" y2="188" />
+    <line x1="342" y1="154" x2="322" y2="188" /><line x1="352" y1="154" x2="372" y2="188" />
+  </g>
+  <g fill="#dbeafe" stroke="#3b82f6" stroke-width="1.6">
+    <circle cx="205" cy="24" r="14" />
+    <circle cx="112" cy="82" r="13" /><circle cx="297" cy="82" r="13" />
+    <circle cx="58" cy="140" r="13" /><circle cx="160" cy="140" r="13" /><circle cx="250" cy="140" r="13" /><circle cx="348" cy="140" r="13" />
+    <circle cx="30" cy="202" r="12" /><circle cx="84" cy="202" r="12" /><circle cx="132" cy="202" r="12" /><circle cx="184" cy="202" r="12" />
+    <circle cx="226" cy="202" r="12" /><circle cx="276" cy="202" r="12" /><circle cx="322" cy="202" r="12" /><circle cx="374" cy="202" r="12" />
+  </g>
+  <g fill="#f8b4b4" stroke="#ef4444" stroke-width="1">
+    <circle cx="205" cy="24" r="5" />
+    <circle cx="112" cy="82" r="5" /><circle cx="297" cy="82" r="5" />
+    <circle cx="58" cy="140" r="5" /><circle cx="160" cy="140" r="5" /><circle cx="250" cy="140" r="5" /><circle cx="348" cy="140" r="5" />
+    <circle cx="30" cy="202" r="4.5" /><circle cx="84" cy="202" r="4.5" /><circle cx="132" cy="202" r="4.5" /><circle cx="184" cy="202" r="4.5" />
+    <circle cx="226" cy="202" r="4.5" /><circle cx="276" cy="202" r="4.5" /><circle cx="322" cy="202" r="4.5" /><circle cx="374" cy="202" r="4.5" />
+  </g>
+  <g stroke="#334155" stroke-width="1.4" fill="none">
+    <polyline points="410,24 422,24 422,82 410,82" />
+    <polyline points="410,86 422,86 422,140 410,140" />
+    <polyline points="410,144 422,144 422,202 410,202" />
+  </g>
+  <g font-family="Arial, sans-serif" font-size="13" font-weight="600" fill="#0f172a">
+    <text x="432" y="57">Phân chia lần 1</text>
+    <text x="432" y="117">Phân chia lần 2</text>
+    <text x="432" y="177">Phân chia lần 3</text>
+  </g>
+</svg>

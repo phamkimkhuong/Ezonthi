@@ -1,0 +1,1420 @@
+{
+  "schemaVersion": "1.0.0",
+  "exam": {
+    "id": "bio10-bac-ninh-2025-ck1",
+    "subjectId": "biology",
+    "title": "Kiểm tra Cuối học kỳ I",
+    "duration": 45,
+    "kind": "final",
+    "focus": "mixed",
+    "semester": 1,
+    "province": "Bắc Ninh",
+    "sourceOrganization": "Sở GD&ĐT Bắc Ninh",
+    "academicYear": "2025–2026",
+    "examOrigin": "official_reference",
+    "seriesOrder": 1,
+    "scopeTopicIds": [
+      "bio10-t0",
+      "bio10-t1",
+      "bio10-t2",
+      "bio10-t3",
+      "bio10-t4"
+    ],
+    "totalPoints": 10,
+    "blueprintId": "bio10-blueprint-bac-ninh-2025-ck1",
+    "assessmentVersion": "1.0.0",
+    "resultReleasePolicy": "after_submit",
+    "sourceDocuments": [
+      {
+        "id": "page-1",
+        "label": "Trang 1",
+        "path": "exams/grade10/biology/bio10-bac-ninh-2025-ck1/page-1.webp",
+        "kind": "exam_page",
+        "pageNumber": 1
+      },
+      {
+        "id": "page-2",
+        "label": "Trang 2",
+        "path": "exams/grade10/biology/bio10-bac-ninh-2025-ck1/page-2.webp",
+        "kind": "exam_page",
+        "pageNumber": 2
+      },
+      {
+        "id": "page-3",
+        "label": "Trang 3",
+        "path": "exams/grade10/biology/bio10-bac-ninh-2025-ck1/page-3.webp",
+        "kind": "exam_page",
+        "pageNumber": 3
+      }
+    ],
+    "instructions": [
+      "Thời gian làm bài: 45 phút (Đề kiểm tra chính thức Sở GD&ĐT Bắc Ninh).",
+      "A. Trắc nghiệm (7,0 điểm): Phần I gồm 18 câu nhiều lựa chọn (4,5 điểm), Phần II gồm 2 câu Đúng/Sai (2,0 điểm — theo HDC Sở, mỗi ý đúng được 0,25 điểm), Phần III gồm 2 câu trả lời ngắn (0,5 điểm).",
+      "B. Tự luận (3,0 điểm): 2 câu (Câu 1: 2,0 điểm; Câu 2: 1,0 điểm), chấm đối chiếu theo từng ý của Hướng dẫn chấm chính thức."
+    ],
+    "questionIds": [
+      "bio10-bn-2025-q01",
+      "bio10-bn-2025-q02",
+      "bio10-bn-2025-q03",
+      "bio10-bn-2025-q04",
+      "bio10-bn-2025-q05",
+      "bio10-bn-2025-q06",
+      "bio10-bn-2025-q07",
+      "bio10-bn-2025-q08",
+      "bio10-bn-2025-q09",
+      "bio10-bn-2025-q10",
+      "bio10-bn-2025-q11",
+      "bio10-bn-2025-q12",
+      "bio10-bn-2025-q13",
+      "bio10-bn-2025-q14",
+      "bio10-bn-2025-q15",
+      "bio10-bn-2025-q16",
+      "bio10-bn-2025-q17",
+      "bio10-bn-2025-q18",
+      "bio10-bn-2025-q19",
+      "bio10-bn-2025-q20",
+      "bio10-bn-2025-q21",
+      "bio10-bn-2025-q22",
+      "bio10-bn-2025-q23",
+      "bio10-bn-2025-q24"
+    ],
+    "createdAt": "2026-12-16T00:00:00.000Z",
+    "dataSource": "r2",
+    "externalDataPath": "exams/grade10/biology/bio10-bac-ninh-2025-ck1/exam.json"
+  },
+  "blueprint": {
+    "id": "bio10-blueprint-bac-ninh-2025-ck1",
+    "subjectId": "biology",
+    "title": "Kiểm tra Cuối học kỳ I – Sở GD&ĐT Bắc Ninh, Bắc Ninh (2025–2026)",
+    "kind": "final",
+    "focus": "mixed",
+    "semester": 1,
+    "duration": 45,
+    "totalPoints": 10,
+    "scopeTopicIds": [
+      "bio10-t0",
+      "bio10-t1",
+      "bio10-t2",
+      "bio10-t3",
+      "bio10-t4"
+    ],
+    "topicWeights": {
+      "bio10-t0": 0.05,
+      "bio10-t1": 0.05,
+      "bio10-t2": 0.1,
+      "bio10-t3": 0.45,
+      "bio10-t4": 0.35
+    },
+    "outcomeIds": [
+      "BIO10-M3-O02",
+      "BIO10-M0-O06",
+      "BIO10-M1-O01",
+      "BIO10-M2-O02",
+      "BIO10-M1-O02",
+      "BIO10-M4-O01",
+      "BIO10-M4-O02",
+      "BIO10-M4-O04",
+      "BIO10-M2-O05",
+      "BIO10-M2-O03",
+      "BIO10-M3-O04"
+    ],
+    "competencyWeights": {
+      "biological_application": 0.2,
+      "biological_cognition": 0.5,
+      "biological_inquiry": 0.3
+    },
+    "difficultyWeights": {
+      "easy": 0.45,
+      "hard": 0.2,
+      "medium": 0.35
+    },
+    "sections": [
+      {
+        "id": "mcq",
+        "title": "Phần I. Câu hỏi trắc nghiệm nhiều phương án lựa chọn",
+        "itemCount": 18,
+        "points": 4.5,
+        "responseType": "multiple_choice"
+      },
+      {
+        "id": "tf",
+        "title": "Phần II. Câu trắc nghiệm đúng, sai",
+        "itemCount": 2,
+        "points": 2,
+        "responseType": "true_false_cluster"
+      },
+      {
+        "id": "short",
+        "title": "Phần III. Câu trắc nghiệm trả lời ngắn",
+        "itemCount": 2,
+        "points": 0.5,
+        "responseType": "short_answer"
+      },
+      {
+        "id": "essay",
+        "title": "B. Phần Tự luận",
+        "itemCount": 2,
+        "points": 3,
+        "responseType": "constructed_response"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "bio10-bn-2025-q01",
+      "subjectId": "biology",
+      "topicId": "bio10-t3",
+      "questionTypeId": "bio10-qt4",
+      "content": "Vận chuyển thụ động",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Bắc Ninh",
+      "year": 2025,
+      "responseType": "single_choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "BIO10-M3-O02"
+      ],
+      "competency": "biological_cognition",
+      "cognitiveLevel": "recognition",
+      "options": [
+        "A. cần tiêu tốn năng lượng.",
+        "B. không cần tiêu tốn năng lượng.",
+        "C. cần có các kênh protein.",
+        "D. cần có các bơm chuyên biệt trên màng."
+      ],
+      "correctAnswer": "B",
+      "acceptedAnswers": [
+        "B",
+        "b"
+      ]
+    },
+    {
+      "id": "bio10-bn-2025-q02",
+      "subjectId": "biology",
+      "topicId": "bio10-t0",
+      "questionTypeId": "bio10-qt1",
+      "content": "Tập hợp nhiều tế bào cùng loại và cùng thực hiện một chức năng nhất định tạo thành",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Bắc Ninh",
+      "year": 2025,
+      "responseType": "single_choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "BIO10-M0-O06"
+      ],
+      "competency": "biological_cognition",
+      "cognitiveLevel": "recognition",
+      "options": [
+        "A. hệ cơ quan.",
+        "B. mô.",
+        "C. cơ thể.",
+        "D. cơ quan."
+      ],
+      "correctAnswer": "B",
+      "acceptedAnswers": [
+        "B",
+        "b"
+      ]
+    },
+    {
+      "id": "bio10-bn-2025-q03",
+      "subjectId": "biology",
+      "topicId": "bio10-t1",
+      "questionTypeId": "bio10-qt14",
+      "content": "Nguyên tố vi lượng trong cơ thể sống **không** có đặc điểm nào dưới đây?",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Bắc Ninh",
+      "year": 2025,
+      "responseType": "single_choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "BIO10-M1-O01"
+      ],
+      "competency": "biological_cognition",
+      "cognitiveLevel": "understanding",
+      "options": [
+        "A. Chiếm tỉ lệ nhỏ hơn $0{,}01\\%$ khối lượng chất sống của cơ thể.",
+        "B. Chỉ cần cho thực vật ở giai đoạn sinh trưởng.",
+        "C. Thường tham gia cấu tạo nên enzyme trong tế bào.",
+        "D. Là nguyên tố mà sinh vật chỉ cần một lượng rất nhỏ."
+      ],
+      "correctAnswer": "B",
+      "acceptedAnswers": [
+        "B",
+        "b"
+      ]
+    },
+    {
+      "id": "bio10-bn-2025-q04",
+      "subjectId": "biology",
+      "topicId": "bio10-t0",
+      "questionTypeId": "bio10-qt1",
+      "content": "Thứ tự sắp xếp các cấp độ tổ chức sống từ thấp đến cao là",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Bắc Ninh",
+      "year": 2025,
+      "responseType": "single_choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "BIO10-M0-O06"
+      ],
+      "competency": "biological_cognition",
+      "cognitiveLevel": "recognition",
+      "options": [
+        "A. quần xã, quần thể, hệ sinh thái, cơ thể.",
+        "B. cơ thể, quần thể, hệ sinh thái, quần xã.",
+        "C. quần thể, quần xã, cơ thể, hệ sinh thái.",
+        "D. cơ thể, quần thể, quần xã, hệ sinh thái."
+      ],
+      "correctAnswer": "D",
+      "acceptedAnswers": [
+        "D",
+        "d"
+      ]
+    },
+    {
+      "id": "bio10-bn-2025-q05",
+      "subjectId": "biology",
+      "topicId": "bio10-t2",
+      "questionTypeId": "bio10-qt22",
+      "content": "Tế bào nhân sơ được cấu tạo bởi các thành phần chính là",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Bắc Ninh",
+      "year": 2025,
+      "responseType": "single_choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "BIO10-M2-O02"
+      ],
+      "competency": "biological_cognition",
+      "cognitiveLevel": "recognition",
+      "options": [
+        "A. thành tế bào, màng tế bào, tế bào chất, vùng nhân.",
+        "B. thành tế bào, màng tế bào, tế bào chất, nhân.",
+        "C. màng ngoài, màng tế bào, tế bào chất, vùng nhân.",
+        "D. màng tế bào, tế bào chất, vùng nhân, lông và roi."
+      ],
+      "correctAnswer": "A",
+      "acceptedAnswers": [
+        "A",
+        "a"
+      ]
+    },
+    {
+      "id": "bio10-bn-2025-q06",
+      "subjectId": "biology",
+      "topicId": "bio10-t3",
+      "questionTypeId": "bio10-qt4",
+      "content": "Dung dịch có nồng độ chất tan bằng nồng độ chất tan trong tế bào thì được gọi là dung dịch",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Bắc Ninh",
+      "year": 2025,
+      "responseType": "single_choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "BIO10-M3-O02"
+      ],
+      "competency": "biological_cognition",
+      "cognitiveLevel": "recognition",
+      "options": [
+        "A. ưu trương.",
+        "B. nhược trương.",
+        "C. đẳng trương.",
+        "D. bão hòa."
+      ],
+      "correctAnswer": "C",
+      "acceptedAnswers": [
+        "C",
+        "c"
+      ]
+    },
+    {
+      "id": "bio10-bn-2025-q07",
+      "subjectId": "biology",
+      "topicId": "bio10-t1",
+      "questionTypeId": "bio10-qt15",
+      "content": "Liên kết hóa học được hình thành trong phân tử nước là",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Bắc Ninh",
+      "year": 2025,
+      "responseType": "single_choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "BIO10-M1-O02"
+      ],
+      "competency": "biological_cognition",
+      "cognitiveLevel": "recognition",
+      "options": [
+        "A. liên kết cộng hóa trị.",
+        "B. liên kết hydrogen.",
+        "C. liên kết ion.",
+        "D. liên kết photphodiester."
+      ],
+      "correctAnswer": "A",
+      "acceptedAnswers": [
+        "A",
+        "a"
+      ]
+    },
+    {
+      "id": "bio10-bn-2025-q08",
+      "subjectId": "biology",
+      "topicId": "bio10-t4",
+      "questionTypeId": "bio10-qt32",
+      "content": "Sự chuyển hoá năng lượng trong tế bào là quá trình biến đổi",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Bắc Ninh",
+      "year": 2025,
+      "responseType": "single_choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "BIO10-M4-O01"
+      ],
+      "competency": "biological_cognition",
+      "cognitiveLevel": "recognition",
+      "options": [
+        "A. năng lượng từ dạng này sang dạng khác.",
+        "B. dạng năng lượng hóa năng thành dạng năng lượng nhiệt năng.",
+        "C. năng lượng trong hợp chất này thành năng lượng trong hợp chất khác.",
+        "D. năng lượng hóa năng thành dạng năng lượng quang năng."
+      ],
+      "correctAnswer": "A",
+      "acceptedAnswers": [
+        "A",
+        "a"
+      ]
+    },
+    {
+      "id": "bio10-bn-2025-q09",
+      "subjectId": "biology",
+      "topicId": "bio10-t2",
+      "questionTypeId": "bio10-qt22",
+      "content": "Dựa vào cấu trúc nào sau đây để phân biệt vi khuẩn Gram dương ($\\text{Gram }+$) và vi khuẩn Gram âm ($\\text{Gram }-$)?",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Bắc Ninh",
+      "year": 2025,
+      "responseType": "single_choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "BIO10-M2-O02"
+      ],
+      "competency": "biological_cognition",
+      "cognitiveLevel": "understanding",
+      "options": [
+        "A. Thành tế bào.",
+        "B. Vùng nhân.",
+        "C. Màng sinh chất.",
+        "D. Plasmid."
+      ],
+      "correctAnswer": "A",
+      "acceptedAnswers": [
+        "A",
+        "a"
+      ]
+    },
+    {
+      "id": "bio10-bn-2025-q10",
+      "subjectId": "biology",
+      "topicId": "bio10-t3",
+      "questionTypeId": "bio10-qt4",
+      "content": "Các hình thức trao đổi chất qua màng gồm",
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "Bắc Ninh",
+      "year": 2025,
+      "responseType": "single_choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "BIO10-M3-O02"
+      ],
+      "competency": "biological_cognition",
+      "cognitiveLevel": "recognition",
+      "options": [
+        "A. khuếch tán và thẩm thấu.",
+        "B. vận chuyển chủ động và xuất nhập bào.",
+        "C. vận chuyển thụ động và vận chuyển chủ động.",
+        "D. vận chuyển thụ động và xuất nhập bào."
+      ],
+      "correctAnswer": "C",
+      "acceptedAnswers": [
+        "C",
+        "c"
+      ]
+    },
+    {
+      "id": "bio10-bn-2025-q11",
+      "subjectId": "biology",
+      "topicId": "bio10-t4",
+      "questionTypeId": "bio10-qt32",
+      "content": "Hóa năng là dạng năng lượng",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Bắc Ninh",
+      "year": 2025,
+      "responseType": "single_choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "BIO10-M4-O01"
+      ],
+      "competency": "biological_cognition",
+      "cognitiveLevel": "recognition",
+      "options": [
+        "A. tạo ra khi có sự chênh lệch nồng độ các ion trái dấu ở hai phía của màng tế bào.",
+        "B. được sinh ra trong quá trình co cơ.",
+        "C. được sinh ra trong quá trình chuyển hóa các chất.",
+        "D. dự trữ trong các liên kết hóa học."
+      ],
+      "correctAnswer": "D",
+      "acceptedAnswers": [
+        "D",
+        "d"
+      ]
+    },
+    {
+      "id": "bio10-bn-2025-q12",
+      "subjectId": "biology",
+      "topicId": "bio10-t4",
+      "questionTypeId": "bio10-qt5",
+      "content": "Chất tham gia phản ứng do enzyme xúc tác được gọi là",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Bắc Ninh",
+      "year": 2025,
+      "responseType": "single_choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "BIO10-M4-O02"
+      ],
+      "competency": "biological_cognition",
+      "cognitiveLevel": "recognition",
+      "options": [
+        "A. chất xúc tác.",
+        "B. phức hợp enzyme - cơ chất.",
+        "C. trung tâm hoạt động.",
+        "D. cơ chất."
+      ],
+      "correctAnswer": "D",
+      "acceptedAnswers": [
+        "D",
+        "d"
+      ]
+    },
+    {
+      "id": "bio10-bn-2025-q13",
+      "subjectId": "biology",
+      "topicId": "bio10-t3",
+      "questionTypeId": "bio10-qt4",
+      "content": "Các chất hòa tan được trong lipid được vận chuyển vào bên trong tế bào qua",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Bắc Ninh",
+      "year": 2025,
+      "responseType": "single_choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "BIO10-M3-O02"
+      ],
+      "competency": "biological_cognition",
+      "cognitiveLevel": "understanding",
+      "options": [
+        "A. kênh protein đặc biệt.",
+        "B. các lỗ trên màng.",
+        "C. lớp kép phospholipid.",
+        "D. kênh protein xuyên màng."
+      ],
+      "correctAnswer": "C",
+      "acceptedAnswers": [
+        "C",
+        "c"
+      ]
+    },
+    {
+      "id": "bio10-bn-2025-q14",
+      "subjectId": "biology",
+      "topicId": "bio10-t4",
+      "questionTypeId": "bio10-qt34",
+      "content": "Tổng hợp các chất trong tế bào là quá trình sử dụng nguyên liệu là những chất",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Bắc Ninh",
+      "year": 2025,
+      "responseType": "single_choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "BIO10-M4-O04"
+      ],
+      "competency": "biological_cognition",
+      "cognitiveLevel": "recognition",
+      "options": [
+        "A. đơn giản để hình thành những chất phức tạp diễn ra trong tế bào với sự xúc tác của enzyme.",
+        "B. phức tạp để hình thành những chất đơn giản diễn ra trong tế bào với sự xúc tác của enzyme.",
+        "C. đơn giản để hình thành những chất phức tạp diễn ra ngoài tế bào với sự xúc tác của enzyme.",
+        "D. phức tạp để hình thành những chất đơn giản diễn ra ngoài tế bào với sự xúc tác của enzyme."
+      ],
+      "correctAnswer": "A",
+      "acceptedAnswers": [
+        "A",
+        "a"
+      ]
+    },
+    {
+      "id": "bio10-bn-2025-q15",
+      "subjectId": "biology",
+      "topicId": "bio10-t3",
+      "questionTypeId": "bio10-qt4",
+      "content": "Chất nào dưới đây có thể khuếch tán trực tiếp qua lớp phospholipid kép của màng tế bào?",
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "Bắc Ninh",
+      "year": 2025,
+      "responseType": "single_choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "BIO10-M3-O02"
+      ],
+      "competency": "biological_cognition",
+      "cognitiveLevel": "understanding",
+      "options": [
+        "A. $\\text{O}_2, \\text{CO}_2$.",
+        "B. $\\text{Ca}^{2+}$.",
+        "C. $\\text{K}^+$.",
+        "D. $\\text{H}_2\\text{O}$."
+      ],
+      "correctAnswer": "A",
+      "acceptedAnswers": [
+        "A",
+        "a"
+      ]
+    },
+    {
+      "id": "bio10-bn-2025-q16",
+      "subjectId": "biology",
+      "topicId": "bio10-t2",
+      "questionTypeId": "bio10-qt3",
+      "content": "Bào quan được xem là \"nhà máy năng lượng\" của tế bào là",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Bắc Ninh",
+      "year": 2025,
+      "responseType": "single_choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "BIO10-M2-O05"
+      ],
+      "competency": "biological_cognition",
+      "cognitiveLevel": "recognition",
+      "options": [
+        "A. lục lạp.",
+        "B. ti thể.",
+        "C. lưới nội chất.",
+        "D. lysosome."
+      ],
+      "correctAnswer": "B",
+      "acceptedAnswers": [
+        "B",
+        "b"
+      ]
+    },
+    {
+      "id": "bio10-bn-2025-q17",
+      "subjectId": "biology",
+      "topicId": "bio10-t2",
+      "questionTypeId": "bio10-qt23",
+      "content": "Chức năng của thành tế bào thực vật là",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Bắc Ninh",
+      "year": 2025,
+      "responseType": "single_choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "BIO10-M2-O03"
+      ],
+      "competency": "biological_cognition",
+      "cognitiveLevel": "understanding",
+      "options": [
+        "A. bảo vệ, tạo hình dạng đặc trưng và tham gia điều chỉnh lượng nước đi vào tế bào.",
+        "B. tham gia hô hấp tế bào giúp tạo ra phần lớn ATP cho các hoạt động sống của tế bào.",
+        "C. tham gia quang hợp giúp tổng hợp các chất hữu cơ để tích lũy năng lượng và xây dựng tế bào.",
+        "D. sửa đổi, phân loại, đóng gói và vận chuyển các sản phẩm tổng hợp từ lưới nội chất đến các bào quan khác hay xuất ra màng."
+      ],
+      "correctAnswer": "A",
+      "acceptedAnswers": [
+        "A",
+        "a"
+      ]
+    },
+    {
+      "id": "bio10-bn-2025-q18",
+      "subjectId": "biology",
+      "topicId": "bio10-t4",
+      "questionTypeId": "bio10-qt5",
+      "content": "Enzyme là chất xúc tác",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Bắc Ninh",
+      "year": 2025,
+      "responseType": "single_choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "BIO10-M4-O02"
+      ],
+      "competency": "biological_cognition",
+      "cognitiveLevel": "recognition",
+      "options": [
+        "A. sinh học đặc hiệu làm tăng tốc độ phản ứng, không bị biến đổi khi kết thúc phản ứng.",
+        "B. hoá học đặc hiệu làm tăng tốc độ phản ứng, không bị biến đổi khi kết thúc phản ứng.",
+        "C. sinh học đặc hiệu làm tăng tốc độ phản ứng, bị biến đổi khi kết thúc phản ứng.",
+        "D. hóa học đặc hiệu làm tăng tốc độ phản ứng, bị biến đổi khi kết thúc phản ứng."
+      ],
+      "correctAnswer": "A",
+      "acceptedAnswers": [
+        "A",
+        "a"
+      ]
+    },
+    {
+      "id": "bio10-bn-2025-q19",
+      "subjectId": "biology",
+      "topicId": "bio10-t3",
+      "questionTypeId": "bio10-qt4",
+      "content": "Giả sử nồng độ chất tan trong một tế bào nhân tạo (có màng sinh chất như ở tế bào sống) gồm $0{,}06\\text{ M}$ saccharose, $0{,}04\\text{ M}$ glucose và $0{,}001\\text{ M}$ fructose. Đặt tế bào nhân tạo trong một ống nghiệm chứa dung dịch gồm $0{,}03\\text{ M}$ saccharose, $0{,}02\\text{ M}$ glucose và $0{,}01\\text{ M}$ fructose.",
+      "difficulty": "hard",
+      "sourceType": "official_exam",
+      "province": "Bắc Ninh",
+      "year": 2025,
+      "responseType": "true_false_cluster",
+      "points": 1,
+      "outcomeIds": [
+        "BIO10-M3-O02"
+      ],
+      "competency": "biological_inquiry",
+      "cognitiveLevel": "application",
+      "correctAnswer": "ĐSSS",
+      "acceptedAnswers": [
+        "ĐSSS",
+        "DSSS"
+      ],
+      "validatorType": "exact",
+      "answerSchema": {
+        "type": "true-false-cluster",
+        "proofImageRequired": false,
+        "autoCheckMode": "exact",
+        "fields": [
+          {
+            "key": "a",
+            "label": "a) Kích thước của tế bào sẽ tăng lên.",
+            "valueType": "choice",
+            "placeholder": "Đ hoặc S",
+            "hint": "Chọn Đúng hoặc Sai"
+          },
+          {
+            "key": "b",
+            "label": "b) Môi trường trong ống nghiệm là môi trường ưu trương.",
+            "valueType": "choice",
+            "placeholder": "Đ hoặc S",
+            "hint": "Chọn Đúng hoặc Sai"
+          },
+          {
+            "key": "c",
+            "label": "c) Glucose đi từ ngoài môi trường vào trong tế bào.",
+            "valueType": "choice",
+            "placeholder": "Đ hoặc S",
+            "hint": "Chọn Đúng hoặc Sai"
+          },
+          {
+            "key": "d",
+            "label": "d) Fructose đi từ trong tế bào ra ngoài môi trường.",
+            "valueType": "choice",
+            "placeholder": "Đ hoặc S",
+            "hint": "Chọn Đúng hoặc Sai"
+          }
+        ]
+      },
+      "correctFinalAnswer": {
+        "a": "Đ",
+        "b": "S",
+        "c": "S",
+        "d": "S"
+      },
+      "acceptedFinalAnswers": [
+        {
+          "a": "Đ",
+          "b": "S",
+          "c": "S",
+          "d": "S"
+        },
+        {
+          "a": "D",
+          "b": "S",
+          "c": "S",
+          "d": "S"
+        }
+      ]
+    },
+    {
+      "id": "bio10-bn-2025-q20",
+      "subjectId": "biology",
+      "topicId": "bio10-t4",
+      "questionTypeId": "bio10-qt5",
+      "content": "Sơ đồ 2 minh họa cơ chế ức chế ngược của enzyme. Hãy xác định mỗi nhận định sau đây là Đúng hay Sai:",
+      "difficulty": "hard",
+      "sourceType": "official_exam",
+      "province": "Bắc Ninh",
+      "year": 2025,
+      "responseType": "true_false_cluster",
+      "points": 1,
+      "outcomeIds": [
+        "BIO10-M4-O02"
+      ],
+      "competency": "biological_inquiry",
+      "cognitiveLevel": "application",
+      "media": [
+        {
+          "id": "bio10-bn-2025-q20-img",
+          "type": "diagram",
+          "src": "exams/grade10/biology/bio10-bac-ninh-2025-ck1/diagrams/bn-2025-p2-q2-feedback.svg",
+          "alt": "Sơ đồ 2 chuỗi chuyển hóa A sang B, C, E, F; A sang H; C sang D, G kèm các mũi tên ức chế ngược nét đứt",
+          "caption": "Sơ đồ 2 — Cơ chế ức chế ngược của enzyme.",
+          "width": 560,
+          "height": 220
+        }
+      ],
+      "correctAnswer": "ĐSĐĐ",
+      "acceptedAnswers": [
+        "ĐSĐĐ",
+        "DSDD"
+      ],
+      "validatorType": "exact",
+      "answerSchema": {
+        "type": "true-false-cluster",
+        "proofImageRequired": false,
+        "autoCheckMode": "exact",
+        "fields": [
+          {
+            "key": "a",
+            "label": "a) Ức chế ngược là một quá trình điều hòa trong đó sản phẩm của con đường chuyển hóa quay lại tác động như một chất ức chế làm bất hoạt enzyme xúc tác cho phản ứng ở đầu con đường chuyển hóa.",
+            "valueType": "choice",
+            "placeholder": "Đ hoặc S",
+            "hint": "Chọn Đúng hoặc Sai"
+          },
+          {
+            "key": "b",
+            "label": "b) Nếu không có ức chế ngược thì chất D sẽ bị dư thừa do hoạt động xúc tác của enzyme trong chuỗi phản ứng chuyển hóa diễn ra liên tục nên chất D được tạo ra ngày càng nhiều dẫn đến dư thừa.",
+            "valueType": "choice",
+            "placeholder": "Đ hoặc S",
+            "hint": "Chọn Đúng hoặc Sai"
+          },
+          {
+            "key": "c",
+            "label": "c) Nồng độ G và F cao dẫn tới ức chế 2 enzyme xúc tác cho phản ứng từ $\\text{C} \\rightarrow \\text{D}$ và $\\text{C} \\rightarrow \\text{E}$ do đó làm nồng độ chất C tăng lên.",
+            "valueType": "choice",
+            "placeholder": "Đ hoặc S",
+            "hint": "Chọn Đúng hoặc Sai"
+          },
+          {
+            "key": "d",
+            "label": "d) Giả sử chất G và F đang ở tình trạng dư thừa trong tế bào thì nồng độ chất H sẽ tăng nhiều nhất.",
+            "valueType": "choice",
+            "placeholder": "Đ hoặc S",
+            "hint": "Chọn Đúng hoặc Sai"
+          }
+        ]
+      },
+      "correctFinalAnswer": {
+        "a": "Đ",
+        "b": "S",
+        "c": "Đ",
+        "d": "Đ"
+      },
+      "acceptedFinalAnswers": [
+        {
+          "a": "Đ",
+          "b": "S",
+          "c": "Đ",
+          "d": "Đ"
+        },
+        {
+          "a": "D",
+          "b": "S",
+          "c": "D",
+          "d": "D"
+        }
+      ]
+    },
+    {
+      "id": "bio10-bn-2025-q21",
+      "subjectId": "biology",
+      "topicId": "bio10-t4",
+      "questionTypeId": "bio10-qt34",
+      "content": "Cho các chất: (1) $\\text{O}_2$, (2) $\\text{CO}_2$, (3) protein, (4) $\\text{H}_2\\text{O}$, (5) $\\text{C}_6\\text{H}_{12}\\text{O}_6$. Hãy viết liên tiếp theo thứ tự từ nhỏ đến lớn những chất là nguyên liệu của quá trình quang hợp.",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Bắc Ninh",
+      "year": 2025,
+      "responseType": "short_answer",
+      "points": 0.25,
+      "outcomeIds": [
+        "BIO10-M4-O04"
+      ],
+      "competency": "biological_cognition",
+      "cognitiveLevel": "understanding",
+      "correctAnswer": "24",
+      "acceptedAnswers": [
+        "24"
+      ],
+      "validatorType": "number"
+    },
+    {
+      "id": "bio10-bn-2025-q22",
+      "subjectId": "biology",
+      "topicId": "bio10-t3",
+      "questionTypeId": "bio10-qt4",
+      "content": "Cho các môi trường sau: (1) môi trường có nồng độ chất tan cao hơn so với nồng độ chất tan trong tế bào, (2) môi trường có nồng độ chất tan bằng với nồng độ chất tan trong tế bào, (3) môi trường có nồng độ chất tan thấp hơn so với nồng độ chất tan trong tế bào. Hãy xếp thứ tự liên tiếp các môi trường nhược trương, ưu trương, đẳng trương.",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Bắc Ninh",
+      "year": 2025,
+      "responseType": "short_answer",
+      "points": 0.25,
+      "outcomeIds": [
+        "BIO10-M3-O02"
+      ],
+      "competency": "biological_cognition",
+      "cognitiveLevel": "recognition",
+      "correctAnswer": "312",
+      "acceptedAnswers": [
+        "312"
+      ],
+      "validatorType": "number"
+    },
+    {
+      "id": "bio10-bn-2025-q23",
+      "subjectId": "biology",
+      "topicId": "bio10-t3",
+      "questionTypeId": "bio10-qt29",
+      "content": "**Câu 1 (2,0 điểm):**\n**2.1.** Nêu sự khác nhau về tốc độ vận chuyển theo con đường khuếch tán nhờ kênh protein với khuếch tán trực tiếp. Giải thích tại sao tốc độ vận chuyển các chất qua kênh protein tăng đến một giá trị nhất định rồi sau đó giữ ở mức ổn định.\n**2.2.** Xác định tên gọi hình thức vận chuyển các chất qua màng tế bào thể hiện trong **hình 1.2a** và **hình 1.2b**. Phân biệt 2 hình thức vận chuyển đó.",
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "Bắc Ninh",
+      "year": 2025,
+      "responseType": "constructed_response",
+      "points": 2,
+      "outcomeIds": [
+        "BIO10-M3-O02",
+        "BIO10-M3-O04"
+      ],
+      "competency": "biological_application",
+      "cognitiveLevel": "understanding",
+      "media": [
+        {
+          "id": "bio10-bn-2025-tl1-img",
+          "type": "diagram",
+          "src": "exams/grade10/biology/bio10-bac-ninh-2025-ck1/diagrams/bn-2025-tl1-endo-exo.webp",
+          "alt": "Hình 1.2a và 1.2b minh họa màng sinh chất lõm vào tạo túi vận chuyển vào tế bào và túi vận chuyển hòa màng đẩy chất ra ngoài",
+          "caption": "Hình 1.2a và Hình 1.2b — Vận chuyển qua màng nhờ biến dạng màng sinh chất.",
+          "width": 591,
+          "height": 251
+        }
+      ],
+      "correctAnswer": "2.1) Khuếch tán qua kênh protein nhanh hơn trực tiếp nhưng bão hòa khi toàn bộ kênh đã tham gia vận chuyển. 2.2) Hình 1.2a: Nhập bào; Hình 1.2b: Xuất bào.",
+      "acceptedAnswers": [
+        "2.1) Khuếch tán qua kênh protein nhanh hơn trực tiếp nhưng bão hòa khi toàn bộ kênh đã tham gia vận chuyển. 2.2) Hình 1.2a: Nhập bào; Hình 1.2b: Xuất bào."
+      ],
+      "validatorType": "manual"
+    },
+    {
+      "id": "bio10-bn-2025-q24",
+      "subjectId": "biology",
+      "topicId": "bio10-t4",
+      "questionTypeId": "bio10-qt5",
+      "content": "**Câu 2 (1,0 điểm):** Quan sát Hình 2 cho biết: nhiệt độ và độ pH ảnh hưởng như thế nào đến hoạt tính của enzyme?",
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "Bắc Ninh",
+      "year": 2025,
+      "responseType": "constructed_response",
+      "points": 1,
+      "outcomeIds": [
+        "BIO10-M4-O02"
+      ],
+      "competency": "biological_inquiry",
+      "cognitiveLevel": "application",
+      "media": [
+        {
+          "id": "bio10-bn-2025-tl2-img",
+          "type": "diagram",
+          "src": "exams/grade10/biology/bio10-bac-ninh-2025-ck1/diagrams/bn-2025-tl2-enzyme-curves.svg",
+          "alt": "Hình 2 hai đồ thị tốc độ phản ứng của enzyme theo nhiệt độ (tối ưu gần 40 độ C) và theo độ pH (tối ưu khoảng 7,0 - 7,3)",
+          "caption": "Hình 2 — Ảnh hưởng của nhiệt độ và độ pH đến tốc độ phản ứng của enzyme.",
+          "width": 600,
+          "height": 265
+        }
+      ],
+      "correctAnswer": "Khi tăng nhiệt độ từ 0°C tới gần 40°C tốc độ phản ứng tăng đạt cực đại tại nhiệt độ tối ưu (~40°C), vượt quá ngưỡng này tốc độ giảm dần. Tương tự với pH từ 2 đến khoảng 7,0–7,3 tốc độ tăng đến tối ưu rồi giảm khi vượt quá pH tối ưu.",
+      "acceptedAnswers": [
+        "Khi tăng nhiệt độ từ 0°C tới gần 40°C tốc độ phản ứng tăng đạt cực đại tại nhiệt độ tối ưu (~40°C), vượt quá ngưỡng này tốc độ giảm dần. Tương tự với pH từ 2 đến khoảng 7,0–7,3 tốc độ tăng đến tối ưu rồi giảm khi vượt quá pH tối ưu."
+      ],
+      "validatorType": "manual"
+    }
+  ],
+  "solutions": [
+    {
+      "id": "sol-bio10-bn-2025-q01",
+      "questionId": "bio10-bn-2025-q01",
+      "recognition": "Vận chuyển thụ động diễn ra theo chiều gradient nồng độ.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Bản chất vận chuyển thụ động",
+          "explanation": "Các chất đi từ nơi có nồng độ cao sang nơi có nồng độ thấp nên tế bào không cần tiêu tốn năng lượng ATP."
+        }
+      ],
+      "finalAnswer": "B"
+    },
+    {
+      "id": "sol-bio10-bn-2025-q02",
+      "questionId": "bio10-bn-2025-q02",
+      "recognition": "Thứ bậc tổ chức của cơ thể đa bào: tế bào → mô → cơ quan → hệ cơ quan → cơ thể.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Định nghĩa mô",
+          "explanation": "Mô là tập hợp các tế bào giống nhau cùng phối hợp thực hiện một chức năng nhất định."
+        }
+      ],
+      "finalAnswer": "B"
+    },
+    {
+      "id": "sol-bio10-bn-2025-q03",
+      "questionId": "bio10-bn-2025-q03",
+      "recognition": "Mọi sinh vật (vi khuẩn, thực vật, động vật, con người) đều cần nguyên tố vi lượng trong suốt đời sống.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Nhận diện phát biểu sai",
+          "explanation": "Nguyên tố vi lượng cần thiết cho mọi loài sinh vật ở mọi giai đoạn sống (cấu tạo enzyme, hormone, vitamin...), không chỉ riêng thực vật ở giai đoạn sinh trưởng."
+        }
+      ],
+      "finalAnswer": "B"
+    },
+    {
+      "id": "sol-bio10-bn-2025-q04",
+      "questionId": "bio10-bn-2025-q04",
+      "recognition": "Thang bậc sinh thái sau cấp độ cơ thể.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Xếp theo thứ tự tăng dần",
+          "explanation": "Cơ thể → Quần thể → Quần xã → Hệ sinh thái (→ Sinh quyển)."
+        }
+      ],
+      "finalAnswer": "D"
+    },
+    {
+      "id": "sol-bio10-bn-2025-q05",
+      "questionId": "bio10-bn-2025-q05",
+      "recognition": "Tế bào nhân sơ chưa có nhân hoàn chỉnh mà chỉ có vùng nhân.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Liệt kê 4 thành phần chính",
+          "explanation": "Thành tế bào, màng tế bào (màng sinh chất), tế bào chất và vùng nhân."
+        }
+      ],
+      "finalAnswer": "A"
+    },
+    {
+      "id": "sol-bio10-bn-2025-q06",
+      "questionId": "bio10-bn-2025-q06",
+      "recognition": "Phân loại môi trường theo độ trương (tonicity).",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Định nghĩa đẳng trương",
+          "explanation": "Khi nồng độ chất tan bên ngoài bằng bên trong tế bào (thế nước cân bằng), dung dịch gọi là đẳng trương."
+        }
+      ],
+      "finalAnswer": "C"
+    },
+    {
+      "id": "sol-bio10-bn-2025-q07",
+      "questionId": "bio10-bn-2025-q07",
+      "recognition": "Phân biệt liên kết nội phân tử nước với liên kết giữa các phân tử nước.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Xác định liên kết trong $\\text{H}_2\\text{O}$",
+          "explanation": "Một nguyên tử O liên kết với 2 nguyên tử H bằng **liên kết cộng hóa trị phân cực** (chú ý: liên kết hydrogen là liên kết yếu *giữa* các phân tử nước)."
+        }
+      ],
+      "finalAnswer": "A"
+    },
+    {
+      "id": "sol-bio10-bn-2025-q08",
+      "questionId": "bio10-bn-2025-q08",
+      "recognition": "Khái niệm chuyển hóa năng lượng trong sinh học tế bào.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Định nghĩa chung",
+          "explanation": "Chuyển hóa năng lượng là sự biến đổi năng lượng từ dạng này sang dạng khác (VD: quang năng → hóa năng, hóa năng → cơ năng/nhiệt năng/điện năng...)."
+        }
+      ],
+      "finalAnswer": "A"
+    },
+    {
+      "id": "sol-bio10-bn-2025-q09",
+      "questionId": "bio10-bn-2025-q09",
+      "recognition": "Phương pháp nhuộm Gram dựa vào độ dày lớp peptidoglycan.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Cơ sở phân biệt",
+          "explanation": "Vi khuẩn $\\text{Gram }+$ có thành peptidoglycan dày giữ màu tím; $\\text{Gram }-$ có thành peptidoglycan mỏng và lớp màng ngoài nên bắt màu đỏ/hồng."
+        }
+      ],
+      "finalAnswer": "A"
+    },
+    {
+      "id": "sol-bio10-bn-2025-q10",
+      "questionId": "bio10-bn-2025-q10",
+      "recognition": "Theo đáp án chính thức của Sở GD&ĐT Bắc Ninh (xét hai cơ chế vận chuyển trực tiếp xuyên màng theo/ngược gradient).",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Phân chia theo nhu cầu năng lượng qua màng",
+          "explanation": "Trao đổi chất qua màng sinh chất được chia làm 2 hình thức chính: vận chuyển thụ động (không tốn ATP) và vận chuyển chủ động (tốn ATP)."
+        }
+      ],
+      "finalAnswer": "C"
+    },
+    {
+      "id": "sol-bio10-bn-2025-q11",
+      "questionId": "bio10-bn-2025-q11",
+      "recognition": "Khái niệm hóa năng trong tế bào.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Nhận diện định nghĩa",
+          "explanation": "Hóa năng là năng lượng tiềm ẩn dự trữ trong các liên kết hóa học của phân tử hữu cơ (glucose, lipid, ATP...)."
+        }
+      ],
+      "finalAnswer": "D"
+    },
+    {
+      "id": "sol-bio10-bn-2025-q12",
+      "questionId": "bio10-bn-2025-q12",
+      "recognition": "Các thành phần của phản ứng enzyme.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Định nghĩa cơ chất",
+          "explanation": "Chất chịu tác động của enzyme trong phản ứng sinh hóa được gọi là cơ chất ($\\text{S}$)."
+        }
+      ],
+      "finalAnswer": "D"
+    },
+    {
+      "id": "sol-bio10-bn-2025-q13",
+      "questionId": "bio10-bn-2025-q13",
+      "recognition": "Vùng kị nước (đuôi acid béo) của lớp kép phospholipid cho các chất tan trong lipid đi qua trực tiếp.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Con đường vận chuyển",
+          "explanation": "Các chất không phân cực, tan trong lipid (vitamin A, D, E, K, hormone steroid...) khuếch tán trực tiếp qua lớp kép phospholipid."
+        }
+      ],
+      "finalAnswer": "C"
+    },
+    {
+      "id": "sol-bio10-bn-2025-q14",
+      "questionId": "bio10-bn-2025-q14",
+      "recognition": "Khái niệm quá trình tổng hợp (đồng hóa) ở tế bào.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Phân tích 3 yếu tố",
+          "explanation": "Nguyên liệu: chất đơn giản → sản phẩm: chất phức tạp; nơi diễn ra: bên trong tế bào nhờ xúc tác của enzyme và sử dụng năng lượng."
+        }
+      ],
+      "finalAnswer": "A"
+    },
+    {
+      "id": "sol-bio10-bn-2025-q15",
+      "questionId": "bio10-bn-2025-q15",
+      "recognition": "Các phân tử khí nhỏ, không phân cực dễ dàng xuyên thẳng qua lớp kép lipid.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Loại trừ các ion và phân tử phân cực",
+          "explanation": "Các ion $\\text{Ca}^{2+}, \\text{K}^+$ mang điện và nước $\\text{H}_2\\text{O}$ phân cực đi qua kênh protein xuyên màng (aquaporin). Chỉ $\\text{O}_2, \\text{CO}_2$ không phân cực khuếch tán trực tiếp qua lớp kép phospholipid."
+        }
+      ],
+      "finalAnswer": "A"
+    },
+    {
+      "id": "sol-bio10-bn-2025-q16",
+      "questionId": "bio10-bn-2025-q16",
+      "recognition": "Ti thể thực hiện hô hấp tế bào cung cấp ATP.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Xác định chức năng ti thể",
+          "explanation": "Ti thể tổng hợp phần lớn ATP cung cấp cho mọi hoạt động sống của tế bào nhân thực."
+        }
+      ],
+      "finalAnswer": "B"
+    },
+    {
+      "id": "sol-bio10-bn-2025-q17",
+      "questionId": "bio10-bn-2025-q17",
+      "recognition": "Phân biệt chức năng thành cellulose (A) với ti thể (B), lục lạp (C), bộ máy Golgi (D).",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Đối chiếu từng bào quan",
+          "explanation": "Thành tế bào bằng cellulose có tính cứng cáp, bảo vệ, quy định hình dạng và tạo sức trương chống vỡ khi tế bào hút nước."
+        }
+      ],
+      "finalAnswer": "A"
+    },
+    {
+      "id": "sol-bio10-bn-2025-q18",
+      "questionId": "bio10-bn-2025-q18",
+      "recognition": "Định nghĩa chuẩn về enzyme.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Xác định đặc điểm",
+          "explanation": "Enzyme là chất xúc tác sinh học được tổng hợp trong tế bào sống, có tính đặc hiệu cao, làm tăng tốc độ phản ứng bằng cách giảm năng lượng hoạt hóa và không bị biến đổi sau phản ứng."
+        }
+      ],
+      "finalAnswer": "A"
+    },
+    {
+      "id": "sol-bio10-bn-2025-q19",
+      "questionId": "bio10-bn-2025-q19",
+      "recognition": "Tổng nồng độ chất tan trong tế bào ($0{,}101\\text{ M}$) cao hơn ngoài ống nghiệm ($0{,}06\\text{ M}$).",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Ý a) Đúng",
+          "explanation": "Tổng nồng độ bên trong ($0{,}06 + 0{,}04 + 0{,}001 = 0{,}101\\text{ M}$) > bên ngoài ($0{,}03 + 0{,}02 + 0{,}01 = 0{,}06\\text{ M}$), nên nước thẩm thấu từ ngoài vào trong làm tế bào trương lên (tăng kích thước)."
+        },
+        {
+          "order": 2,
+          "title": "Ý b) Sai",
+          "explanation": "Nồng độ chất tan bên ngoài thấp hơn bên trong nên môi trường ống nghiệm là **nhược trương**, không phải ưu trương."
+        },
+        {
+          "order": 3,
+          "title": "Ý c) Sai",
+          "explanation": "Nồng độ glucose trong tế bào ($0{,}04\\text{ M}$) lớn hơn bên ngoài ($0{,}02\\text{ M}$) nên glucose khuếch tán từ trong tế bào ra ngoài (nếu màng cho phép qua)."
+        },
+        {
+          "order": 4,
+          "title": "Ý d) Sai",
+          "explanation": "Nồng độ fructose ngoài ống nghiệm ($0{,}01\\text{ M}$) lớn hơn trong tế bào ($0{,}001\\text{ M}$) nên fructose đi từ ngoài vào trong."
+        }
+      ],
+      "finalAnswer": "a) Đúng, b) Sai, c) Sai, d) Sai"
+    },
+    {
+      "id": "sol-bio10-bn-2025-q20",
+      "questionId": "bio10-bn-2025-q20",
+      "recognition": "Đọc sơ đồ nhánh chuyển hóa và tác động của mũi tên nét đứt.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Ý a) Đúng",
+          "explanation": "Đúng định nghĩa cơ chế điều hòa bằng ức chế ngược (feedback inhibition)."
+        },
+        {
+          "order": 2,
+          "title": "Ý b) Sai",
+          "explanation": "Nhìn Sơ đồ 2, chất cuối của nhánh dưới là **G** (không phải sản phẩm trung gian D); chất G mới là chất gây ức chế ngược và có nguy cơ dư thừa/được tích lũy ở cuối nhánh nếu phản ứng $\\text{D} \\rightarrow \\text{G}$ diễn ra liên tục."
+        },
+        {
+          "order": 3,
+          "title": "Ý c) Đúng",
+          "explanation": "Khi G và F tăng cao sẽ ức chế ngược phản ứng $\\text{C} \\rightarrow \\text{D}$ và $\\text{C} \\rightarrow \\text{E}$, làm chất $\\text{C}$ không chuyển hóa tiếp và tăng nồng độ."
+        },
+        {
+          "order": 4,
+          "title": "Ý d) Đúng",
+          "explanation": "Khi G và F dư thừa làm $\\text{C}$ tăng; theo nhánh trên cùng, $\\text{C}$ lại ức chế phản ứng $\\text{A} \\rightarrow \\text{B}$, nên chất đầu $\\text{A}$ chuyển hướng mạnh sang nhánh $\\text{A} \\rightarrow \\text{H}$, làm nồng độ $\\text{H}$ tăng nhiều nhất."
+        }
+      ],
+      "finalAnswer": "a) Đúng, b) Sai, c) Đúng, d) Đúng"
+    },
+    {
+      "id": "sol-bio10-bn-2025-q21",
+      "questionId": "bio10-bn-2025-q21",
+      "recognition": "Phương trình tổng quát quang hợp: $6\\text{CO}_2 + 6\\text{H}_2\\text{O} \\xrightarrow{\\text{Ánh sáng}} \\text{C}_6\\text{H}_{12}\\text{O}_6 + 6\\text{O}_2$.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Xác định nguyên liệu",
+          "explanation": "Hai nguyên liệu đầu vào của quang hợp là $\\text{CO}_2$ (2) và $\\text{H}_2\\text{O}$ (4). Viết liên tiếp từ nhỏ đến lớn: `24`."
+        }
+      ],
+      "finalAnswer": "24"
+    },
+    {
+      "id": "sol-bio10-bn-2025-q22",
+      "questionId": "bio10-bn-2025-q22",
+      "recognition": "Nhược trương = nồng độ ngoài thấp hơn; Ưu trương = cao hơn; Đẳng trương = bằng nhau.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Ghép thứ tự yêu cầu",
+          "explanation": "- Nhược trương: (3)\n- Ưu trương: (1)\n- Đẳng trương: (2)\nXếp liên tiếp thu được `312`."
+        }
+      ],
+      "finalAnswer": "312"
+    },
+    {
+      "id": "sol-bio10-bn-2025-q23",
+      "questionId": "bio10-bn-2025-q23",
+      "recognition": "Áp dụng đúng Hướng dẫn chấm chính thức Sở GD&ĐT Bắc Ninh (2,0 điểm).",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "2.1 — So sánh tốc độ khuếch tán (0,5đ)",
+          "explanation": "- Tốc độ khuếch tán nhờ kênh protein **nhanh hơn** khuếch tán trực tiếp (`0,25đ`).\n- Khuếch tán trực tiếp: tốc độ tỉ lệ thuận với chênh lệch nồng độ chất tan nhưng chậm vì chịu cản trở của lớp màng kép phospholipid (`0,125đ`).\n- Khuếch tán qua kênh protein: tạo con đường vận chuyển riêng cho chất phân cực/ion nên tốc độ ban đầu rất nhanh (`0,125đ`)."
+        },
+        {
+          "order": 2,
+          "title": "2.1 — Giải thích hiện tượng bão hòa (0,25đ)",
+          "explanation": "Khi nồng độ chất tan tăng đến một mức nhất định, toàn bộ số lượng kênh protein trên màng đều đã tham gia vận chuyển (trạng thái bão hòa) nên tốc độ giữ ở mức ổn định (`0,25đ`)."
+        },
+        {
+          "order": 3,
+          "title": "2.2 — Gọi tên & phân biệt nhập bào, xuất bào (1,25đ)",
+          "explanation": "- **Hình 1.2a**: Nhập bào (`0,25đ`); **Hình 1.2b**: Xuất bào (`0,25đ`).\n- **Hướng di chuyển** (`0,25đ`): Nhập bào đưa chất từ ngoài môi trường vào trong tế bào; Xuất bào đưa chất từ trong tế bào ra ngoài.\n- **Cơ chế hoạt động** (`0,5đ`): Nhập bào gồm thực bào (chân giả bao hạt rắn tạo túi) và ẩm bào (màng lõm vào bao chất lỏng/tan); Xuất bào bao gói chất thải/sản phẩm trong túi vận chuyển rồi dung hợp với màng tế bào để đẩy ra ngoài."
+        }
+      ],
+      "finalAnswer": "2.1) Khuếch tán qua kênh protein nhanh hơn trực tiếp nhưng bão hòa khi toàn bộ kênh đã tham gia vận chuyển. 2.2) Hình 1.2a: Nhập bào; Hình 1.2b: Xuất bào.",
+      "rubric": [
+        {
+          "id": "bn-tl1-1a",
+          "description": "2.1: Nêu được tốc độ khuếch tán qua kênh protein nhanh hơn khuếch tán trực tiếp",
+          "points": 0.25,
+          "evidence": [
+            "kênh protein nhanh hơn"
+          ]
+        },
+        {
+          "id": "bn-tl1-1b",
+          "description": "2.1: Giải thích đúng khuếch tán trực tiếp chậm vì sự cản trở của màng kép",
+          "points": 0.125,
+          "evidence": [
+            "cản trở của màng"
+          ]
+        },
+        {
+          "id": "bn-tl1-1c",
+          "description": "2.1: Giải thích đúng kênh protein tạo con đường vận chuyển riêng nên nhanh hơn",
+          "points": 0.125,
+          "evidence": [
+            "con đường vận chuyển riêng"
+          ]
+        },
+        {
+          "id": "bn-tl1-1d",
+          "description": "2.1: Giải thích đúng hiện tượng bão hòa khi toàn bộ kênh protein đều đang tham gia vận chuyển",
+          "points": 0.25,
+          "evidence": [
+            "bão hòa"
+          ]
+        },
+        {
+          "id": "bn-tl1-2a",
+          "description": "2.2: Xác định đúng Hình 1.2a là Nhập bào",
+          "points": 0.25,
+          "evidence": [
+            "1.2a",
+            "Nhập bào"
+          ]
+        },
+        {
+          "id": "bn-tl1-2b",
+          "description": "2.2: Xác định đúng Hình 1.2b là Xuất bào",
+          "points": 0.25,
+          "evidence": [
+            "1.2b",
+            "Xuất bào"
+          ]
+        },
+        {
+          "id": "bn-tl1-2c",
+          "description": "2.2: Phân biệt đúng hướng di chuyển của chất ở nhập bào (vào tế bào) và xuất bào (ra ngoài)",
+          "points": 0.25,
+          "evidence": [
+            "từ ngoài vào trong",
+            "từ trong ra ngoài"
+          ]
+        },
+        {
+          "id": "bn-tl1-2d",
+          "description": "2.2: Trình bày đúng cơ chế hoạt động của nhập bào (thực bào, ẩm bào) và xuất bào (túi dung hợp màng)",
+          "points": 0.5,
+          "evidence": [
+            "thực bào",
+            "ẩm bào",
+            "liên kết với màng"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sol-bio10-bn-2025-q24",
+      "questionId": "bio10-bn-2025-q24",
+      "recognition": "Đọc số liệu mốc cụ thể trực tiếp từ đồ thị (tránh nhận xét chung chung).",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Ảnh hưởng của nhiệt độ (0,5đ)",
+          "explanation": "Theo đồ thị, khi nhiệt độ tăng từ $0^\\circ\\text{C}$ tới gần $40^\\circ\\text{C}$ thì tốc độ phản ứng tăng dần và đạt cực đại ở nhiệt độ tối ưu (gần $40^\\circ\\text{C}$). Khi vượt quá nhiệt độ tối ưu, tốc độ phản ứng giảm nhanh (enzyme mất hoạt tính/biến tính ở khoảng $60^\\circ\\text{C}$). *(Lưu ý HDC: nếu chỉ nhận xét khái quát không nêu khoảng $0$–$40^\\circ\\text{C}$ được $0{,}375$ đ).*"
+        },
+        {
+          "order": 2,
+          "title": "Ảnh hưởng của độ pH (0,5đ)",
+          "explanation": "Theo đồ thị, khi pH tăng từ $2$ đến khoảng $7{,}0 - 7{,}3$ thì tốc độ phản ứng tăng dần và đạt cực đại ở pH tối ưu ($\\approx 7{,}0 - 7{,}3$). Vượt quá pH tối ưu, tốc độ phản ứng giảm dần đến $0$ khoảng pH $12$."
+        }
+      ],
+      "finalAnswer": "Khi tăng nhiệt độ từ 0°C tới gần 40°C tốc độ phản ứng tăng đạt cực đại tại nhiệt độ tối ưu (~40°C), vượt quá ngưỡng này tốc độ giảm dần. Tương tự với pH từ 2 đến khoảng 7,0–7,3 tốc độ tăng đến tối ưu rồi giảm khi vượt quá pH tối ưu.",
+      "rubric": [
+        {
+          "id": "bn-tl2-temp",
+          "description": "Nhận xét đầy đủ ảnh hưởng của nhiệt độ kèm khoảng giá trị trên đồ thị ($0^\\circ\\text{C}$ tới tối ưu gần $40^\\circ\\text{C}$ rồi giảm)",
+          "points": 0.5,
+          "evidence": [
+            "40°C",
+            "nhiệt độ tối ưu"
+          ]
+        },
+        {
+          "id": "bn-tl2-ph",
+          "description": "Nhận xét đầy đủ ảnh hưởng của độ pH kèm khoảng giá trị trên đồ thị ($2$ tới pH tối ưu khoảng $7{,}0 - 7{,}3$ rồi giảm)",
+          "points": 0.5,
+          "evidence": [
+            "pH tối ưu",
+            "7"
+          ]
+        }
+      ]
+    }
+  ]
+}

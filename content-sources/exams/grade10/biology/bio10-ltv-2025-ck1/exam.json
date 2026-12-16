@@ -1,0 +1,1524 @@
+{
+  "schemaVersion": "1.0.0",
+  "exam": {
+    "id": "bio10-ltv-2025-ck1",
+    "subjectId": "biology",
+    "title": "Kiểm tra Cuối kỳ 1",
+    "duration": 45,
+    "kind": "final",
+    "focus": "mixed",
+    "semester": 1,
+    "province": "TP.HCM",
+    "sourceOrganization": "THPT Lương Thế Vinh",
+    "academicYear": "2025–2026",
+    "examOrigin": "official_reference",
+    "seriesOrder": 7,
+    "scopeTopicIds": [
+      "bio10-t2",
+      "bio10-t3",
+      "bio10-t4"
+    ],
+    "totalPoints": 10,
+    "formCode": "5101",
+    "blueprintId": "bio10-blueprint-ltv-2025-ck1",
+    "assessmentVersion": "1.0.0",
+    "resultReleasePolicy": "after_submit",
+    "sourceDocuments": [
+      {
+        "id": "page-1",
+        "label": "Trang 1",
+        "path": "exams/grade10/biology/bio10-ltv-2025-ck1/page-1.webp",
+        "kind": "exam_page",
+        "pageNumber": 1
+      },
+      {
+        "id": "page-2",
+        "label": "Trang 2",
+        "path": "exams/grade10/biology/bio10-ltv-2025-ck1/page-2.webp",
+        "kind": "exam_page",
+        "pageNumber": 2
+      },
+      {
+        "id": "page-3",
+        "label": "Trang 3",
+        "path": "exams/grade10/biology/bio10-ltv-2025-ck1/page-3.webp",
+        "kind": "exam_page",
+        "pageNumber": 3
+      },
+      {
+        "id": "page-4",
+        "label": "Trang 4",
+        "path": "exams/grade10/biology/bio10-ltv-2025-ck1/page-4.webp",
+        "kind": "exam_page",
+        "pageNumber": 4
+      }
+    ],
+    "instructions": [
+      "Thời gian làm bài: 45 phút (Đề chính thức Trường THPT Lương Thế Vinh, TP.HCM — Mã đề 5101).",
+      "A. Trắc nghiệm (8,5 điểm): Phần I gồm 18 câu nhiều lựa chọn (4,5 điểm); Phần II gồm 4 câu Đúng/Sai (4,0 điểm).",
+      "B. Tự luận (1,5 điểm): 3 câu tự luận ứng dụng thực tế (0,5 điểm/câu; chấm đối chiếu theo Barem chuẩn đề lẻ 5101)."
+    ],
+    "questionIds": [
+      "bio10-ltv-2025-q01",
+      "bio10-ltv-2025-q02",
+      "bio10-ltv-2025-q03",
+      "bio10-ltv-2025-q04",
+      "bio10-ltv-2025-q05",
+      "bio10-ltv-2025-q06",
+      "bio10-ltv-2025-q07",
+      "bio10-ltv-2025-q08",
+      "bio10-ltv-2025-q09",
+      "bio10-ltv-2025-q10",
+      "bio10-ltv-2025-q11",
+      "bio10-ltv-2025-q12",
+      "bio10-ltv-2025-q13",
+      "bio10-ltv-2025-q14",
+      "bio10-ltv-2025-q15",
+      "bio10-ltv-2025-q16",
+      "bio10-ltv-2025-q17",
+      "bio10-ltv-2025-q18",
+      "bio10-ltv-2025-q19",
+      "bio10-ltv-2025-q20",
+      "bio10-ltv-2025-q21",
+      "bio10-ltv-2025-q22",
+      "bio10-ltv-2025-q23",
+      "bio10-ltv-2025-q24",
+      "bio10-ltv-2025-q25"
+    ],
+    "createdAt": "2026-12-16T00:00:00.000Z",
+    "dataSource": "r2",
+    "externalDataPath": "exams/grade10/biology/bio10-ltv-2025-ck1/exam.json"
+  },
+  "blueprint": {
+    "id": "bio10-blueprint-ltv-2025-ck1",
+    "subjectId": "biology",
+    "title": "Kiểm tra Cuối kỳ 1 – THPT Lương Thế Vinh, TP.HCM (2025–2026)",
+    "kind": "final",
+    "focus": "mixed",
+    "semester": 1,
+    "duration": 45,
+    "totalPoints": 10,
+    "scopeTopicIds": [
+      "bio10-t2",
+      "bio10-t3",
+      "bio10-t4"
+    ],
+    "topicWeights": {
+      "bio10-t2": 0.6,
+      "bio10-t3": 0.15,
+      "bio10-t4": 0.25
+    },
+    "outcomeIds": [
+      "BIO10-M3-O02",
+      "BIO10-M2-O06",
+      "BIO10-M4-O01",
+      "BIO10-M2-O03",
+      "BIO10-M4-O02",
+      "BIO10-M2-O07",
+      "BIO10-M2-O02",
+      "BIO10-M2-O04",
+      "BIO10-M2-O05"
+    ],
+    "competencyWeights": {
+      "biological_application": 0.175,
+      "biological_cognition": 0.825
+    },
+    "difficultyWeights": {
+      "easy": 0.6,
+      "hard": 0.1,
+      "medium": 0.3
+    },
+    "sections": [
+      {
+        "id": "mcq",
+        "title": "Phần I. Câu trắc nghiệm nhiều phương án lựa chọn",
+        "itemCount": 18,
+        "points": 4.5,
+        "responseType": "multiple_choice"
+      },
+      {
+        "id": "tf",
+        "title": "Phần II. Câu trắc nghiệm đúng sai",
+        "itemCount": 4,
+        "points": 4,
+        "responseType": "true_false_cluster"
+      },
+      {
+        "id": "essay",
+        "title": "B. Phần Tự luận",
+        "itemCount": 3,
+        "points": 1.5,
+        "responseType": "constructed_response"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "bio10-ltv-2025-q01",
+      "subjectId": "biology",
+      "topicId": "bio10-t3",
+      "questionTypeId": "bio10-qt4",
+      "content": "Các chất được vận chuyển thụ động theo cơ chế",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "TP.HCM",
+      "year": 2025,
+      "responseType": "single_choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "BIO10-M3-O02"
+      ],
+      "competency": "biological_cognition",
+      "cognitiveLevel": "recognition",
+      "options": [
+        "A. thẩm thấu.",
+        "B. thực bào.",
+        "C. khuếch tán.",
+        "D. xuất - nhập bào."
+      ],
+      "correctAnswer": "C",
+      "acceptedAnswers": [
+        "C",
+        "c"
+      ]
+    },
+    {
+      "id": "bio10-ltv-2025-q02",
+      "subjectId": "biology",
+      "topicId": "bio10-t2",
+      "questionTypeId": "bio10-qt25",
+      "content": "Ở người, loại tế bào nào sau đây chứa nhiều ti thể nhất?",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "TP.HCM",
+      "year": 2025,
+      "responseType": "single_choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "BIO10-M2-O06"
+      ],
+      "competency": "biological_application",
+      "cognitiveLevel": "recognition",
+      "options": [
+        "A. Tế bào gan.",
+        "B. Tế bào hồng cầu.",
+        "C. Tế bào thần kinh.",
+        "D. Tế bào cơ tim."
+      ],
+      "correctAnswer": "D",
+      "acceptedAnswers": [
+        "D",
+        "d"
+      ]
+    },
+    {
+      "id": "bio10-ltv-2025-q03",
+      "subjectId": "biology",
+      "topicId": "bio10-t4",
+      "questionTypeId": "bio10-qt32",
+      "content": "Trong tế bào, dạng năng lượng được sử dụng chủ yếu cho các hoạt động sống là",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "TP.HCM",
+      "year": 2025,
+      "responseType": "single_choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "BIO10-M4-O01"
+      ],
+      "competency": "biological_cognition",
+      "cognitiveLevel": "recognition",
+      "options": [
+        "A. nhiệt năng.",
+        "B. hóa năng.",
+        "C. cơ năng.",
+        "D. điện năng."
+      ],
+      "correctAnswer": "B",
+      "acceptedAnswers": [
+        "B",
+        "b"
+      ]
+    },
+    {
+      "id": "bio10-ltv-2025-q04",
+      "subjectId": "biology",
+      "topicId": "bio10-t2",
+      "questionTypeId": "bio10-qt23",
+      "content": "Nơi diễn ra các phản ứng hoá sinh của tế bào là",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "TP.HCM",
+      "year": 2025,
+      "responseType": "single_choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "BIO10-M2-O03"
+      ],
+      "competency": "biological_cognition",
+      "cognitiveLevel": "recognition",
+      "options": [
+        "A. Tế bào chất.",
+        "B. Thành tế bào.",
+        "C. Nhân.",
+        "D. Màng tế bào."
+      ],
+      "correctAnswer": "A",
+      "acceptedAnswers": [
+        "A",
+        "a"
+      ]
+    },
+    {
+      "id": "bio10-ltv-2025-q05",
+      "subjectId": "biology",
+      "topicId": "bio10-t4",
+      "questionTypeId": "bio10-qt5",
+      "content": "Vai trò của enzyme là",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "TP.HCM",
+      "year": 2025,
+      "responseType": "single_choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "BIO10-M4-O02"
+      ],
+      "competency": "biological_cognition",
+      "cognitiveLevel": "recognition",
+      "options": [
+        "A. cung cấp năng lượng, giúp cơ thể hoạt động bình thường.",
+        "B. tăng tốc độ phản ứng, nhờ đó hoạt động sống được duy trì.",
+        "C. vận chuyển oxygen và chất dinh dưỡng cho cơ thể.",
+        "D. tổng hợp các chất cần thiết cho tế bào và cơ thể."
+      ],
+      "correctAnswer": "B",
+      "acceptedAnswers": [
+        "B",
+        "b"
+      ]
+    },
+    {
+      "id": "bio10-ltv-2025-q06",
+      "subjectId": "biology",
+      "topicId": "bio10-t4",
+      "questionTypeId": "bio10-qt32",
+      "content": "Chuyển hóa năng lượng trong tế bào là",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "TP.HCM",
+      "year": 2025,
+      "responseType": "single_choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "BIO10-M4-O01"
+      ],
+      "competency": "biological_cognition",
+      "cognitiveLevel": "recognition",
+      "options": [
+        "A. sự truyền năng lượng từ cơ thể này sang cơ thể khác.",
+        "B. sự biến đổi năng lượng từ cơ thể này sang cơ thể khác.",
+        "C. sự biến đổi năng lượng từ dạng này sang dạng khác.",
+        "D. sự biến đổi năng lượng từ tế bào này sang tế bào khác."
+      ],
+      "correctAnswer": "C",
+      "acceptedAnswers": [
+        "C",
+        "c"
+      ]
+    },
+    {
+      "id": "bio10-ltv-2025-q07",
+      "subjectId": "biology",
+      "topicId": "bio10-t2",
+      "questionTypeId": "bio10-qt26",
+      "content": "Gọi là tế bào nhân thực vì",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "TP.HCM",
+      "year": 2025,
+      "responseType": "single_choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "BIO10-M2-O07"
+      ],
+      "competency": "biological_cognition",
+      "cognitiveLevel": "recognition",
+      "options": [
+        "A. có kích thước lớn.",
+        "B. có hệ thống nội màng.",
+        "C. có vật chất di truyền là DNA.",
+        "D. có màng nhân bao bọc vật chất di truyền."
+      ],
+      "correctAnswer": "D",
+      "acceptedAnswers": [
+        "D",
+        "d"
+      ]
+    },
+    {
+      "id": "bio10-ltv-2025-q08",
+      "subjectId": "biology",
+      "topicId": "bio10-t2",
+      "questionTypeId": "bio10-qt22",
+      "content": "Bào quan duy nhất của tế bào nhân sơ là",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "TP.HCM",
+      "year": 2025,
+      "responseType": "single_choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "BIO10-M2-O02"
+      ],
+      "competency": "biological_cognition",
+      "cognitiveLevel": "recognition",
+      "options": [
+        "A. Ribosome $80\\text{S}$",
+        "B. Plasmid.",
+        "C. Ribosome $70\\text{S}$",
+        "D. Nhân"
+      ],
+      "correctAnswer": "C",
+      "acceptedAnswers": [
+        "C",
+        "c"
+      ]
+    },
+    {
+      "id": "bio10-ltv-2025-q09",
+      "subjectId": "biology",
+      "topicId": "bio10-t3",
+      "questionTypeId": "bio10-qt4",
+      "content": "Có hai con đường vận chuyển thụ động các chất qua màng là",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "TP.HCM",
+      "year": 2025,
+      "responseType": "single_choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "BIO10-M3-O02"
+      ],
+      "competency": "biological_cognition",
+      "cognitiveLevel": "recognition",
+      "options": [
+        "A. qua lớp phospholipid và cầu sinh chất.",
+        "B. qua lớp phospholipid và kênh glycoprotein.",
+        "C. qua lớp phospholipid và các mối nối.",
+        "D. qua lớp phospholipid và kênh protein."
+      ],
+      "correctAnswer": "D",
+      "acceptedAnswers": [
+        "D",
+        "d"
+      ]
+    },
+    {
+      "id": "bio10-ltv-2025-q10",
+      "subjectId": "biology",
+      "topicId": "bio10-t4",
+      "questionTypeId": "bio10-qt5",
+      "content": "Enzyme là",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "TP.HCM",
+      "year": 2025,
+      "responseType": "single_choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "BIO10-M4-O02"
+      ],
+      "competency": "biological_cognition",
+      "cognitiveLevel": "recognition",
+      "options": [
+        "A. chất xúc tác sinh học do tế bào chết tiết ra.",
+        "B. chất xúc tác sinh học do tế bào sống tổng hợp.",
+        "C. chất điều hòa sinh trưởng tế bào tổng hợp.",
+        "D. chất hữu cơ thể sản sinh để chống lại virus."
+      ],
+      "correctAnswer": "B",
+      "acceptedAnswers": [
+        "B",
+        "b"
+      ]
+    },
+    {
+      "id": "bio10-ltv-2025-q11",
+      "subjectId": "biology",
+      "topicId": "bio10-t2",
+      "questionTypeId": "bio10-qt23",
+      "content": "Khi ghép các mô và cơ quan từ người này sang người kia thì cơ thể người nhận lại có thể nhận biết các cơ quan \"lạ\" và đào thải các cơ quan đó là nhờ phân tử",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "TP.HCM",
+      "year": 2025,
+      "responseType": "single_choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "BIO10-M2-O03"
+      ],
+      "competency": "biological_application",
+      "cognitiveLevel": "understanding",
+      "options": [
+        "A. glycoprotein",
+        "B. phospholipid",
+        "C. cholesterol.",
+        "D. carbohydrate"
+      ],
+      "correctAnswer": "A",
+      "acceptedAnswers": [
+        "A",
+        "a"
+      ]
+    },
+    {
+      "id": "bio10-ltv-2025-q12",
+      "subjectId": "biology",
+      "topicId": "bio10-t2",
+      "questionTypeId": "bio10-qt24",
+      "content": "Nhân tế bào điều khiển mọi hoạt động sống của tế bào bằng cách nào?",
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "TP.HCM",
+      "year": 2025,
+      "responseType": "single_choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "BIO10-M2-O04"
+      ],
+      "competency": "biological_cognition",
+      "cognitiveLevel": "understanding",
+      "options": [
+        "A. Thực hiện tự nhân đôi DNA và nhân đôi NST để tiến hành phân bào.",
+        "B. Thực hiện phân chia vật chất di truyền một cách đồng đều cho tế bào con.",
+        "C. Ra lệnh cho các bộ phận, các bào quan ở trong tế bào hoạt động.",
+        "D. Điều hòa sinh tổng hợp protein, protein sẽ thực hiện các chức năng."
+      ],
+      "correctAnswer": "D",
+      "acceptedAnswers": [
+        "D",
+        "d"
+      ]
+    },
+    {
+      "id": "bio10-ltv-2025-q13",
+      "subjectId": "biology",
+      "topicId": "bio10-t2",
+      "questionTypeId": "bio10-qt3",
+      "content": "Chức năng của lưới nội chất trơn là",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "TP.HCM",
+      "year": 2025,
+      "responseType": "single_choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "BIO10-M2-O05"
+      ],
+      "competency": "biological_cognition",
+      "cognitiveLevel": "recognition",
+      "options": [
+        "A. Tổng hợp các loại protein nội bào và protein tiết.",
+        "B. Mang, bảo quản và lưu trữ thông tin di truyền cho tế bào.",
+        "C. Tổng hợp lipid, chuyển hóa đường và khử độc cho tế bào.",
+        "D. Lắp ráp, đóng gói và phân phối các sản phẩm của tế bào."
+      ],
+      "correctAnswer": "C",
+      "acceptedAnswers": [
+        "C",
+        "c"
+      ]
+    },
+    {
+      "id": "bio10-ltv-2025-q14",
+      "subjectId": "biology",
+      "topicId": "bio10-t2",
+      "questionTypeId": "bio10-qt22",
+      "content": "Tế bào nhân sơ có đặc điểm nào sau đây?",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "TP.HCM",
+      "year": 2025,
+      "responseType": "single_choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "BIO10-M2-O02"
+      ],
+      "competency": "biological_cognition",
+      "cognitiveLevel": "recognition",
+      "options": [
+        "A. Kích thước nhỏ, có nhân hoàn chỉnh, có rất ít bào quan.",
+        "B. Kích thước nhỏ, chưa có nhân hoàn chỉnh, có nhiều bào quan.",
+        "C. Kích thước nhỏ, có nhân hoàn chỉnh, có nhiều bào quan.",
+        "D. Kích thước nhỏ, chưa có nhân hoàn chỉnh, có rất ít bào quan."
+      ],
+      "correctAnswer": "D",
+      "acceptedAnswers": [
+        "D",
+        "d"
+      ]
+    },
+    {
+      "id": "bio10-ltv-2025-q15",
+      "subjectId": "biology",
+      "topicId": "bio10-t2",
+      "questionTypeId": "bio10-qt3",
+      "content": "Màng trong ti thể chứa nhiều",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "TP.HCM",
+      "year": 2025,
+      "responseType": "single_choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "BIO10-M2-O05"
+      ],
+      "competency": "biological_cognition",
+      "cognitiveLevel": "recognition",
+      "options": [
+        "A. enzyme hô hấp.",
+        "B. hormone.",
+        "C. enzyme quang hợp.",
+        "D. vitamin."
+      ],
+      "correctAnswer": "A",
+      "acceptedAnswers": [
+        "A",
+        "a"
+      ]
+    },
+    {
+      "id": "bio10-ltv-2025-q16",
+      "subjectId": "biology",
+      "topicId": "bio10-t2",
+      "questionTypeId": "bio10-qt3",
+      "content": "Chức năng của lục lạp là",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "TP.HCM",
+      "year": 2025,
+      "responseType": "single_choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "BIO10-M2-O05"
+      ],
+      "competency": "biological_cognition",
+      "cognitiveLevel": "recognition",
+      "options": [
+        "A. tổng hợp lipid.",
+        "B. dịch mã.",
+        "C. quang hợp.",
+        "D. hô hấp tế bào."
+      ],
+      "correctAnswer": "C",
+      "acceptedAnswers": [
+        "C",
+        "c"
+      ]
+    },
+    {
+      "id": "bio10-ltv-2025-q17",
+      "subjectId": "biology",
+      "topicId": "bio10-t2",
+      "questionTypeId": "bio10-qt22",
+      "content": "Thành tế bào vi khuẩn cấu tạo từ",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "TP.HCM",
+      "year": 2025,
+      "responseType": "single_choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "BIO10-M2-O02"
+      ],
+      "competency": "biological_cognition",
+      "cognitiveLevel": "recognition",
+      "options": [
+        "A. peptidoglican.",
+        "B. polysaccharide.",
+        "C. kitin.",
+        "D. cellulose."
+      ],
+      "correctAnswer": "A",
+      "acceptedAnswers": [
+        "A",
+        "a"
+      ]
+    },
+    {
+      "id": "bio10-ltv-2025-q18",
+      "subjectId": "biology",
+      "topicId": "bio10-t2",
+      "questionTypeId": "bio10-qt3",
+      "content": "Testosteron là hormone sinh dục nam. Bào quan tổng hợp thành phần để tạo hormone này là",
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "TP.HCM",
+      "year": 2025,
+      "responseType": "single_choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "BIO10-M2-O05"
+      ],
+      "competency": "biological_application",
+      "cognitiveLevel": "understanding",
+      "options": [
+        "A. lưới nội chất trơn.",
+        "B. lưới nội chất hạt.",
+        "C. ribosome.",
+        "D. bộ máy Golgi."
+      ],
+      "correctAnswer": "A",
+      "acceptedAnswers": [
+        "A",
+        "a"
+      ]
+    },
+    {
+      "id": "bio10-ltv-2025-q19",
+      "subjectId": "biology",
+      "topicId": "bio10-t4",
+      "questionTypeId": "bio10-qt5",
+      "content": "Mỗi nhận định sau đây là Đúng hay Sai khi nói về enzyme?",
+      "difficulty": "hard",
+      "sourceType": "official_exam",
+      "province": "TP.HCM",
+      "year": 2025,
+      "responseType": "true_false_cluster",
+      "points": 1,
+      "outcomeIds": [
+        "BIO10-M4-O02"
+      ],
+      "competency": "biological_cognition",
+      "cognitiveLevel": "understanding",
+      "correctAnswer": "ĐSĐS",
+      "acceptedAnswers": [
+        "ĐSĐS",
+        "DSDS"
+      ],
+      "validatorType": "exact",
+      "answerSchema": {
+        "type": "true-false-cluster",
+        "proofImageRequired": false,
+        "autoCheckMode": "exact",
+        "fields": [
+          {
+            "key": "a",
+            "label": "a) Bản chất enzyme là protein hoặc protein kết hợp với các chất khác không phải là protein.",
+            "valueType": "choice",
+            "placeholder": "Đ hoặc S",
+            "hint": "Chọn Đúng hoặc Sai"
+          },
+          {
+            "key": "b",
+            "label": "b) Enzyme làm tăng tốc độ phản ứng và sẽ bị phân hủy sau khi tham gia vào phản ứng.",
+            "valueType": "choice",
+            "placeholder": "Đ hoặc S",
+            "hint": "Chọn Đúng hoặc Sai"
+          },
+          {
+            "key": "c",
+            "label": "c) Enzyme là thành phần không thể thiếu trong sản phẩm của phản ứng sinh hóa mà nó xúc tác.",
+            "valueType": "choice",
+            "placeholder": "Đ hoặc S",
+            "hint": "Chọn Đúng hoặc Sai"
+          },
+          {
+            "key": "d",
+            "label": "d) Nhiệt độ thấp và nồng độ chất tan cao làm biến tính enzyme, khiến chúng mất khả năng xúc tác.",
+            "valueType": "choice",
+            "placeholder": "Đ hoặc S",
+            "hint": "Chọn Đúng hoặc Sai"
+          }
+        ]
+      },
+      "correctFinalAnswer": {
+        "a": "Đ",
+        "b": "S",
+        "c": "Đ",
+        "d": "S"
+      },
+      "acceptedFinalAnswers": [
+        {
+          "a": "Đ",
+          "b": "S",
+          "c": "Đ",
+          "d": "S"
+        },
+        {
+          "a": "D",
+          "b": "S",
+          "c": "D",
+          "d": "S"
+        }
+      ]
+    },
+    {
+      "id": "bio10-ltv-2025-q20",
+      "subjectId": "biology",
+      "topicId": "bio10-t3",
+      "questionTypeId": "bio10-qt4",
+      "content": "Mỗi nhận định sau đây là Đúng hay Sai khi nói về phương thức vận chuyển các chất qua màng tế bào?",
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "TP.HCM",
+      "year": 2025,
+      "responseType": "true_false_cluster",
+      "points": 1,
+      "outcomeIds": [
+        "BIO10-M3-O02"
+      ],
+      "competency": "biological_cognition",
+      "cognitiveLevel": "understanding",
+      "correctAnswer": "SĐSĐ",
+      "acceptedAnswers": [
+        "SĐSĐ",
+        "SDSD"
+      ],
+      "validatorType": "exact",
+      "answerSchema": {
+        "type": "true-false-cluster",
+        "proofImageRequired": false,
+        "autoCheckMode": "exact",
+        "fields": [
+          {
+            "key": "a",
+            "label": "a) Sự vận chuyển các chất qua màng tế bào chủ yếu nhờ phương thức vận chuyển thụ động.",
+            "valueType": "choice",
+            "placeholder": "Đ hoặc S",
+            "hint": "Chọn Đúng hoặc Sai"
+          },
+          {
+            "key": "b",
+            "label": "b) Glucose được tái hấp thu vào máu từ dịch lọc cầu thận nhờ cơ chế vận chuyển chủ động.",
+            "valueType": "choice",
+            "placeholder": "Đ hoặc S",
+            "hint": "Chọn Đúng hoặc Sai"
+          },
+          {
+            "key": "c",
+            "label": "c) Nhờ cơ chế vận chuyển thụ động rễ cây có thể hấp thụ chất dinh dưỡng từ môi trường đất và có tiêu tốn năng lượng.",
+            "valueType": "choice",
+            "placeholder": "Đ hoặc S",
+            "hint": "Chọn Đúng hoặc Sai"
+          },
+          {
+            "key": "d",
+            "label": "d) Xuất bào và nhập bào là kiểu vận chuyển các chất thông qua sự biến dạng của màng sinh chất.",
+            "valueType": "choice",
+            "placeholder": "Đ hoặc S",
+            "hint": "Chọn Đúng hoặc Sai"
+          }
+        ]
+      },
+      "correctFinalAnswer": {
+        "a": "S",
+        "b": "Đ",
+        "c": "S",
+        "d": "Đ"
+      },
+      "acceptedFinalAnswers": [
+        {
+          "a": "S",
+          "b": "Đ",
+          "c": "S",
+          "d": "Đ"
+        },
+        {
+          "a": "S",
+          "b": "D",
+          "c": "S",
+          "d": "D"
+        }
+      ]
+    },
+    {
+      "id": "bio10-ltv-2025-q21",
+      "subjectId": "biology",
+      "topicId": "bio10-t2",
+      "questionTypeId": "bio10-qt22",
+      "content": "Mỗi nhận định sau đây là Đúng hay Sai khi nói về tế bào nhân sơ?",
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "TP.HCM",
+      "year": 2025,
+      "responseType": "true_false_cluster",
+      "points": 1,
+      "outcomeIds": [
+        "BIO10-M2-O02"
+      ],
+      "competency": "biological_cognition",
+      "cognitiveLevel": "understanding",
+      "correctAnswer": "ĐSĐS",
+      "acceptedAnswers": [
+        "ĐSĐS",
+        "DSDS"
+      ],
+      "validatorType": "exact",
+      "answerSchema": {
+        "type": "true-false-cluster",
+        "proofImageRequired": false,
+        "autoCheckMode": "exact",
+        "fields": [
+          {
+            "key": "a",
+            "label": "a) Plasmid đóng vai trò là phương tiện (vector) để đưa DNA ngoại lai vào tế bào chủ.",
+            "valueType": "choice",
+            "placeholder": "Đ hoặc S",
+            "hint": "Chọn Đúng hoặc Sai"
+          },
+          {
+            "key": "b",
+            "label": "b) Vùng nhân của tế bào nhân sơ chứa phân tử DNA dạng vòng và Plasmid.",
+            "valueType": "choice",
+            "placeholder": "Đ hoặc S",
+            "hint": "Chọn Đúng hoặc Sai"
+          },
+          {
+            "key": "c",
+            "label": "c) Plasmid có thể chứa các gen kháng thuốc, giúp vi khuẩn tồn tại trong môi trường có kháng sinh.",
+            "valueType": "choice",
+            "placeholder": "Đ hoặc S",
+            "hint": "Chọn Đúng hoặc Sai"
+          },
+          {
+            "key": "d",
+            "label": "d) Tế bào nhân sơ chưa có nhân hoàn chỉnh và đã xuất hiện 1 số bào quan có màng bao bọc.",
+            "valueType": "choice",
+            "placeholder": "Đ hoặc S",
+            "hint": "Chọn Đúng hoặc Sai"
+          }
+        ]
+      },
+      "correctFinalAnswer": {
+        "a": "Đ",
+        "b": "S",
+        "c": "Đ",
+        "d": "S"
+      },
+      "acceptedFinalAnswers": [
+        {
+          "a": "Đ",
+          "b": "S",
+          "c": "Đ",
+          "d": "S"
+        },
+        {
+          "a": "D",
+          "b": "S",
+          "c": "D",
+          "d": "S"
+        }
+      ]
+    },
+    {
+      "id": "bio10-ltv-2025-q22",
+      "subjectId": "biology",
+      "topicId": "bio10-t2",
+      "questionTypeId": "bio10-qt23",
+      "content": "Mỗi nhận định sau đây là Đúng hay Sai khi nói về màng sinh chất?",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "TP.HCM",
+      "year": 2025,
+      "responseType": "true_false_cluster",
+      "points": 1,
+      "outcomeIds": [
+        "BIO10-M2-O03"
+      ],
+      "competency": "biological_cognition",
+      "cognitiveLevel": "understanding",
+      "correctAnswer": "ĐSSĐ",
+      "acceptedAnswers": [
+        "ĐSSĐ",
+        "DSSD"
+      ],
+      "validatorType": "exact",
+      "answerSchema": {
+        "type": "true-false-cluster",
+        "proofImageRequired": false,
+        "autoCheckMode": "exact",
+        "fields": [
+          {
+            "key": "a",
+            "label": "a) Màng tế bào đóng vai trò như một \"cánh cổng\" kiểm soát chặt chẽ các chất di chuyển qua màng.",
+            "valueType": "choice",
+            "placeholder": "Đ hoặc S",
+            "hint": "Chọn Đúng hoặc Sai"
+          },
+          {
+            "key": "b",
+            "label": "b) Các phân tử protein chỉ bám ở mặt ngoài của lớp kép phospholipid.",
+            "valueType": "choice",
+            "placeholder": "Đ hoặc S",
+            "hint": "Chọn Đúng hoặc Sai"
+          },
+          {
+            "key": "c",
+            "label": "c) Trên màng tế bào thực vật có các phân tử cholesterol xen kẽ vào lớp kép phospholipid.",
+            "valueType": "choice",
+            "placeholder": "Đ hoặc S",
+            "hint": "Chọn Đúng hoặc Sai"
+          },
+          {
+            "key": "d",
+            "label": "d) Hai lớp phospholipid tạo cho màng có tính mềm dẻo tương đối.",
+            "valueType": "choice",
+            "placeholder": "Đ hoặc S",
+            "hint": "Chọn Đúng hoặc Sai"
+          }
+        ]
+      },
+      "correctFinalAnswer": {
+        "a": "Đ",
+        "b": "S",
+        "c": "S",
+        "d": "Đ"
+      },
+      "acceptedFinalAnswers": [
+        {
+          "a": "Đ",
+          "b": "S",
+          "c": "S",
+          "d": "Đ"
+        },
+        {
+          "a": "D",
+          "b": "S",
+          "c": "S",
+          "d": "D"
+        }
+      ]
+    },
+    {
+      "id": "bio10-ltv-2025-q23",
+      "subjectId": "biology",
+      "topicId": "bio10-t2",
+      "questionTypeId": "bio10-qt22",
+      "content": "**Câu 1 (0,5 điểm):** Vì sao nói thành tế bào của vi khuẩn là thành phần quan trọng giúp nhà vi khuẩn học người Đan Mạch Hans Christian Joachim Gram phát hiện ra $2$ loại vi khuẩn là Gram âm và Gram dương?",
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "TP.HCM",
+      "year": 2025,
+      "responseType": "constructed_response",
+      "points": 0.5,
+      "outcomeIds": [
+        "BIO10-M2-O02"
+      ],
+      "competency": "biological_application",
+      "cognitiveLevel": "understanding",
+      "correctAnswer": "Thành phần hóa học chủ yếu là peptidoglycan. Lớp peptidoglycan cấu tạo nên thành tế bào vi khuẩn có độ dày mỏng khác nhau; dựa vào đặc tính bắt màu nhuộm khác nhau này Gram đã phân loại được vi khuẩn Gram âm và Gram dương.",
+      "acceptedAnswers": [
+        "Thành phần hóa học chủ yếu là peptidoglycan. Lớp peptidoglycan cấu tạo nên thành tế bào vi khuẩn có độ dày mỏng khác nhau; dựa vào đặc tính bắt màu nhuộm khác nhau này Gram đã phân loại được vi khuẩn Gram âm và Gram dương."
+      ],
+      "validatorType": "manual"
+    },
+    {
+      "id": "bio10-ltv-2025-q24",
+      "subjectId": "biology",
+      "topicId": "bio10-t2",
+      "questionTypeId": "bio10-qt3",
+      "content": "**Câu 2 (0,5 điểm):** So sánh sự khác nhau cơ bản về **cấu trúc màng** của ti thể và lục lạp ở tế bào nhân thực.\n\n| Bào quan | Điểm khác nhau về cấu trúc màng |\n| :--- | :--- |\n| **Ti thể** | ... |\n| **Lục lạp** | ... |",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "TP.HCM",
+      "year": 2025,
+      "responseType": "constructed_response",
+      "points": 0.5,
+      "outcomeIds": [
+        "BIO10-M2-O05"
+      ],
+      "competency": "biological_cognition",
+      "cognitiveLevel": "understanding",
+      "correctAnswer": "Cả hai đều có màng kép: Lục lạp có 2 lớp màng ngoài và trong đều trơn nhẵn; Ti thể có màng ngoài trơn nhẵn nhưng màng trong gấp nếp tạo thành các mào (cristae).",
+      "acceptedAnswers": [
+        "Cả hai đều có màng kép: Lục lạp có 2 lớp màng ngoài và trong đều trơn nhẵn; Ti thể có màng ngoài trơn nhẵn nhưng màng trong gấp nếp tạo thành các mào (cristae)."
+      ],
+      "validatorType": "manual"
+    },
+    {
+      "id": "bio10-ltv-2025-q25",
+      "subjectId": "biology",
+      "topicId": "bio10-t4",
+      "questionTypeId": "bio10-qt5",
+      "content": "**Câu 3 (0,5 điểm):** Móng giò hầm đu đủ xanh là một món ăn không chỉ thơm ngon, bổ dưỡng mà còn giúp các bà mẹ sau sinh có nhiều sữa. Một điều thú vị hơn là khi hầm móng giò với đu đủ xanh thì móng giò sẽ mềm hơn so với khi hầm với các loại rau, củ khác. Giải thích nguyên nhân dẫn đến hiện tượng trên?",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "TP.HCM",
+      "year": 2025,
+      "responseType": "constructed_response",
+      "points": 0.5,
+      "outcomeIds": [
+        "BIO10-M4-O02"
+      ],
+      "competency": "biological_application",
+      "cognitiveLevel": "understanding",
+      "correctAnswer": "Trong quả đu đủ xanh có chứa enzyme papain có khả năng xúc tác phân giải protein trong thịt móng giò thành các đoạn ngắn hơn, giúp thịt mau mềm.",
+      "acceptedAnswers": [
+        "Trong quả đu đủ xanh có chứa enzyme papain có khả năng xúc tác phân giải protein trong thịt móng giò thành các đoạn ngắn hơn, giúp thịt mau mềm."
+      ],
+      "validatorType": "manual"
+    }
+  ],
+  "solutions": [
+    {
+      "id": "sol-bio10-ltv-2025-q01",
+      "questionId": "bio10-ltv-2025-q01",
+      "recognition": "Theo đáp án Mã 5101: vận chuyển thụ động các chất hòa tan/khí theo cơ chế khuếch tán.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Chọn đáp án",
+          "explanation": "Các chất được vận chuyển thụ động qua màng theo nguyên lý **khuếch tán** (từ nơi có nồng độ cao sang nơi nồng độ thấp; còn nước đi theo thẩm thấu)."
+        }
+      ],
+      "finalAnswer": "C"
+    },
+    {
+      "id": "sol-bio10-ltv-2025-q02",
+      "questionId": "bio10-ltv-2025-q02",
+      "recognition": "Tim co bóp không ngừng suốt đời (hồng cầu trưởng thành ở người không có ti thể).",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "So sánh nhu cầu năng lượng",
+          "explanation": "**Tế bào cơ tim** hoạt động co bóp liên tục không nghỉ nên mật độ ti thể cao nhất (tới ~40% thể tích tế bào)."
+        }
+      ],
+      "finalAnswer": "D"
+    },
+    {
+      "id": "sol-bio10-ltv-2025-q03",
+      "questionId": "bio10-ltv-2025-q03",
+      "recognition": "Năng lượng dự trữ trong ATP và hợp chất hữu cơ.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Chọn đáp án",
+          "explanation": "Dạng năng lượng chủ yếu cho mọi quá trình sinh tổng hợp, vận chuyển, co cơ là **hóa năng**."
+        }
+      ],
+      "finalAnswer": "B"
+    },
+    {
+      "id": "sol-bio10-ltv-2025-q04",
+      "questionId": "bio10-ltv-2025-q04",
+      "recognition": "Tế bào chất (bào tương + các bào quan) là trung tâm diễn ra các phản ứng chuyển hóa.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Xác định vị trí",
+          "explanation": "**Tế bào chất** chứa bào tương (nhiều enzyme, nguyên liệu) và các bào quan là nơi diễn ra hầu hết phản ứng hóa sinh của tế bào."
+        }
+      ],
+      "finalAnswer": "A"
+    },
+    {
+      "id": "sol-bio10-ltv-2025-q05",
+      "questionId": "bio10-ltv-2025-q05",
+      "recognition": "Enzyme là chất xúc tác sinh học làm tăng tốc độ phản ứng.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Chọn đáp án",
+          "explanation": "Enzyme không trực tiếp cấp năng lượng mà làm giảm năng lượng hoạt hóa để **tăng tốc độ phản ứng sinh hóa**, duy trì hoạt động sống bình thường."
+        }
+      ],
+      "finalAnswer": "B"
+    },
+    {
+      "id": "sol-bio10-ltv-2025-q06",
+      "questionId": "bio10-ltv-2025-q06",
+      "recognition": "Định nghĩa chuyển hóa năng lượng.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Chọn đáp án",
+          "explanation": "Là **sự biến đổi năng lượng từ dạng này sang dạng khác** (VD: quang năng → hóa năng → cơ năng, nhiệt năng)."
+        }
+      ],
+      "finalAnswer": "C"
+    },
+    {
+      "id": "sol-bio10-ltv-2025-q07",
+      "questionId": "bio10-ltv-2025-q07",
+      "recognition": "Nhân thực = đã có nhân chính thức được bọc màng nhân.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Chọn đáp án",
+          "explanation": "Tế bào nhân thực có nhân hoàn chỉnh vì **có màng nhân bao bọc vật chất di truyền**."
+        }
+      ],
+      "finalAnswer": "D"
+    },
+    {
+      "id": "sol-bio10-ltv-2025-q08",
+      "questionId": "bio10-ltv-2025-q08",
+      "recognition": "Vi khuẩn có ribosome kích thước $70\\text{S}$ (nhỏ hơn ribosome $80\\text{S}$ ở bào tương tế bào nhân thực).",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Phân biệt $70\\text{S}$ vs $80\\text{S}$",
+          "explanation": "Bào quan duy nhất ở tế bào nhân sơ là **ribosome $70\\text{S}$**."
+        }
+      ],
+      "finalAnswer": "C"
+    },
+    {
+      "id": "sol-bio10-ltv-2025-q09",
+      "questionId": "bio10-ltv-2025-q09",
+      "recognition": "Hai con đường qua màng: khuếch tán trực tiếp và khuếch tán tăng cường.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Chọn đáp án",
+          "explanation": "Hai con đường thụ động qua màng là **qua lớp kép phospholipid** (chất nhỏ, kị nước) và **qua kênh protein** xuyên màng (chất phân cực, ion)."
+        }
+      ],
+      "finalAnswer": "D"
+    },
+    {
+      "id": "sol-bio10-ltv-2025-q10",
+      "questionId": "bio10-ltv-2025-q10",
+      "recognition": "Enzyme được tổng hợp bên trong tế bào sống.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Chọn đáp án",
+          "explanation": "Enzyme là **chất xúc tác sinh học do tế bào sống tổng hợp**."
+        }
+      ],
+      "finalAnswer": "B"
+    },
+    {
+      "id": "sol-bio10-ltv-2025-q11",
+      "questionId": "bio10-ltv-2025-q11",
+      "recognition": "Dấu chuẩn phân biệt bản thân và mô lạ trên màng.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Chọn đáp án",
+          "explanation": "Phân tử **glycoprotein** đóng vai trò \"dấu chuẩn\" nhận diện tế bào để hệ miễn dịch phát hiện mô ghép lạ."
+        }
+      ],
+      "finalAnswer": "A"
+    },
+    {
+      "id": "sol-bio10-ltv-2025-q12",
+      "questionId": "bio10-ltv-2025-q12",
+      "recognition": "Gene trong nhân quy định tổng hợp protein; protein trực tiếp đảm nhiệm chức năng cấu tạo, enzyme, tín hiệu...",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Giải thích cơ chế phân tử",
+          "explanation": "Nhân điều khiển tế bào thông qua việc **điều hòa tổng hợp các loại protein** (từ DNA → RNA → protein), chính các phân tử protein thực hiện chức năng sống."
+        }
+      ],
+      "finalAnswer": "D"
+    },
+    {
+      "id": "sol-bio10-ltv-2025-q13",
+      "questionId": "bio10-ltv-2025-q13",
+      "recognition": "Chứa các enzyme tổng hợp lipid, chuyển hóa đường và giải độc.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Phân biệt chức năng bào quan",
+          "explanation": "A: lưới nội chất hạt/ribosome; B: nhân; **C: lưới nội chất trơn**; D: bộ máy Golgi."
+        }
+      ],
+      "finalAnswer": "C"
+    },
+    {
+      "id": "sol-bio10-ltv-2025-q14",
+      "questionId": "bio10-ltv-2025-q14",
+      "recognition": "Nhỏ ($1$–$5\\text{ }\\mu\\text{m}$), chưa có màng nhân và hầu như chỉ có ribosome.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Chọn đáp án",
+          "explanation": "Tế bào nhân sơ có **kích thước nhỏ, chưa có nhân hoàn chỉnh và có rất ít bào quan** (chỉ có ribosome $70\\text{S}$)."
+        }
+      ],
+      "finalAnswer": "D"
+    },
+    {
+      "id": "sol-bio10-ltv-2025-q15",
+      "questionId": "bio10-ltv-2025-q15",
+      "recognition": "Các mào trên màng trong ti thể gắn hệ enzyme tổng hợp ATP của hô hấp.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Chọn đáp án",
+          "explanation": "Màng trong ti thể gấp nếp tạo các mào nhằm tăng diện tích chứa các **enzyme hô hấp** và phức hệ ATP synthase."
+        }
+      ],
+      "finalAnswer": "A"
+    },
+    {
+      "id": "sol-bio10-ltv-2025-q16",
+      "questionId": "bio10-ltv-2025-q16",
+      "recognition": "Lục lạp chứa sắc tố diệp lục ở thực vật.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Chọn đáp án",
+          "explanation": "Lục lạp có chức năng thực hiện quá trình **quang hợp**, chuyển hóa quang năng thành hóa năng."
+        }
+      ],
+      "finalAnswer": "C"
+    },
+    {
+      "id": "sol-bio10-ltv-2025-q17",
+      "questionId": "bio10-ltv-2025-q17",
+      "recognition": "Peptidoglycan (hoặc ghi là peptidoglican) đặc trưng cho thành vi khuẩn.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Phân biệt thành tế bào các giới",
+          "explanation": "Thành vi khuẩn: **peptidoglican**; nấm: chitin; thực vật: cellulose."
+        }
+      ],
+      "finalAnswer": "A"
+    },
+    {
+      "id": "sol-bio10-ltv-2025-q18",
+      "questionId": "bio10-ltv-2025-q18",
+      "recognition": "Testosterone thuộc nhóm hormone steroid (bản chất lipid).",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Liên hệ bản chất lipid",
+          "explanation": "Hormone sinh dục (testosterone, estrogen) có bản chất là steroid (thuộc lipid), do đó được tổng hợp ở **lưới nội chất trơn**."
+        }
+      ],
+      "finalAnswer": "A"
+    },
+    {
+      "id": "sol-bio10-ltv-2025-q19",
+      "questionId": "bio10-ltv-2025-q19",
+      "recognition": "Chú ý bám đúng đáp án chính thức Mã `5101` (`DSDS`) đối với câu c.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Ý a) Đúng",
+          "explanation": "Có enzyme chỉ gồm protein thuần và có enzyme gồm phần protein kết hợp cofactor không phải protein (ion kim loại, coenzyme)."
+        },
+        {
+          "order": 2,
+          "title": "Ý b) Sai",
+          "explanation": "Enzyme không bị tiêu hao hay phân hủy sau phản ứng mà được giải phóng nguyên vẹn để tiếp tục xúc tác."
+        },
+        {
+          "order": 3,
+          "title": "Ý c) Đúng (theo Đáp án 5101)",
+          "explanation": "Theo bảng đáp án chính thức Mã `5101` câu II.1 ghi nhận `DSDS` (nếu xét nghiêm ngặt hóa sinh, enzyme không nằm trong sản phẩm cuối mà giữ nguyên sau phản ứng; tuy nhiên trong khóa chấm trường Lương Thế Vinh Mã 5101 ý c được đánh `D`)."
+        },
+        {
+          "order": 4,
+          "title": "Ý d) Sai",
+          "explanation": "Nhiệt độ thấp chỉ làm **ức chế tạm thời** hoạt tính (giảm chuyển động phân tử) chứ không làm biến tính hỏng enzyme."
+        }
+      ],
+      "finalAnswer": "a) Đúng, b) Sai, c) Đúng, d) Sai"
+    },
+    {
+      "id": "sol-bio10-ltv-2025-q20",
+      "questionId": "bio10-ltv-2025-q20",
+      "recognition": "Tế bào chủ yếu kiểm soát chọn lọc nồng độ ngược gradient bằng vận chuyển chủ động; thụ động không tốn năng lượng.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Ý a) Sai",
+          "explanation": "Trong cơ thể sống, rất nhiều ion và chất dinh dưỡng được tế bào hấp thu/duy trì chênh lệch nồng độ chủ yếu bằng vận chuyển có chọn lọc/chủ động (không phải chủ yếu thụ động)."
+        },
+        {
+          "order": 2,
+          "title": "Ý b) Đúng",
+          "explanation": "Ở ống thận, glucose được tái hấp thu gần như hoàn toàn trở lại máu ngược chiều gradient nhờ bơm đồng vận chuyển (chủ động)."
+        },
+        {
+          "order": 3,
+          "title": "Ý c) Sai",
+          "explanation": "Vận chuyển thụ động thì **không tiêu tốn năng lượng** ATP."
+        },
+        {
+          "order": 4,
+          "title": "Ý d) Đúng",
+          "explanation": "Xuất – nhập bào đều phải lõm/dung hợp làm biến dạng màng sinh chất để tạo túi."
+        }
+      ],
+      "finalAnswer": "a) Sai, b) Đúng, c) Sai, d) Đúng"
+    },
+    {
+      "id": "sol-bio10-ltv-2025-q21",
+      "questionId": "bio10-ltv-2025-q21",
+      "recognition": "Plasmid nằm tự do trong tế bào chất (ngoài vùng nhân); nhân sơ không có bào quan có màng.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Ý a) Đúng",
+          "explanation": "Trong công nghệ sinh học, plasmid thường dùng làm vector chuyển gene."
+        },
+        {
+          "order": 2,
+          "title": "Ý b) Sai",
+          "explanation": "Vùng nhân chỉ chứa 1 phân tử DNA NST dạng vòng; các phân tử **plasmid nằm phân tán trong tế bào chất** ngoài vùng nhân."
+        },
+        {
+          "order": 3,
+          "title": "Ý c) Đúng",
+          "explanation": "Plasmid thường mang các gene quy định tính kháng kháng sinh giúp vi khuẩn thích nghi."
+        },
+        {
+          "order": 4,
+          "title": "Ý d) Sai",
+          "explanation": "Tế bào nhân sơ hoàn toàn **chưa có các bào quan có màng bao bọc**."
+        }
+      ],
+      "finalAnswer": "a) Đúng, b) Sai, c) Đúng, d) Sai"
+    },
+    {
+      "id": "sol-bio10-ltv-2025-q22",
+      "questionId": "bio10-ltv-2025-q22",
+      "recognition": "Cholesterol chỉ có ở màng tế bào động vật; thực vật không có cholesterol (mà có phytosterol).",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Ý a) Đúng",
+          "explanation": "Nhờ tính thấm chọn lọc, màng sinh chất kiểm soát sự ra vào của các chất."
+        },
+        {
+          "order": 2,
+          "title": "Ý b) Sai",
+          "explanation": "Protein màng gồm protein xuyên màng (xuyên suốt 2 lớp) và protein bám màng (bám mặt ngoài hoặc mặt trong)."
+        },
+        {
+          "order": 3,
+          "title": "Ý c) Sai",
+          "explanation": "Phân tử **cholesterol** ổn định màng chỉ có ở màng **tế bào động vật** (không có ở thực vật)."
+        },
+        {
+          "order": 4,
+          "title": "Ý d) Đúng",
+          "explanation": "Các phân tử phospholipid liên kết lỏng lẻo và chuyển động liên tục tạo nên cấu trúc động, mềm dẻo cho màng."
+        }
+      ],
+      "finalAnswer": "a) Đúng, b) Sai, c) Sai, d) Đúng"
+    },
+    {
+      "id": "sol-bio10-ltv-2025-q23",
+      "questionId": "bio10-ltv-2025-q23",
+      "recognition": "Áp dụng Barem Đề lẻ Mã 5101 Trường THPT Lương Thế Vinh (`0,25đ + 0,25đ`).",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Thành phần hóa học (0,25đ)",
+          "explanation": "Thành phần hóa học chủ yếu cấu tạo nên thành tế bào vi khuẩn là **peptidoglycan**."
+        },
+        {
+          "order": 2,
+          "title": "Khác biệt độ dày & bắt màu nhuộm (0,25đ)",
+          "explanation": "Lớp peptidoglycan của các nhóm vi khuẩn có **độ dày mỏng khác nhau** (Gram $+$ dày giữ màu tím, Gram $-$ mỏng kèm màng ngoài bắt màu hồng/đỏ); nhờ đó Gram đã phát hiện và phân biệt được hai nhóm vi khuẩn bằng phương pháp nhuộm Gram."
+        }
+      ],
+      "finalAnswer": "Thành phần hóa học chủ yếu là peptidoglycan. Lớp peptidoglycan cấu tạo nên thành tế bào vi khuẩn có độ dày mỏng khác nhau; dựa vào đặc tính bắt màu nhuộm khác nhau này Gram đã phân loại được vi khuẩn Gram âm và Gram dương.",
+      "rubric": [
+        {
+          "id": "ltv-tl1-1",
+          "description": "Nêu được thành phần hóa học chủ yếu của thành tế bào vi khuẩn là peptidoglycan",
+          "points": 0.25,
+          "evidence": [
+            "peptidoglycan"
+          ]
+        },
+        {
+          "id": "ltv-tl1-2",
+          "description": "Giải thích lớp peptidoglycan có độ dày mỏng khác nhau giúp phân biệt vi khuẩn Gram âm và Gram dương khi nhuộm Gram",
+          "points": 0.25,
+          "evidence": [
+            "độ dày mỏng khác nhau",
+            "nhuộm Gram"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sol-bio10-ltv-2025-q24",
+      "questionId": "bio10-ltv-2025-q24",
+      "recognition": "Áp dụng Barem Đề lẻ Mã 5101 Trường THPT Lương Thế Vinh (`0,25đ + 0,25đ`).",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Lục lạp (0,25đ)",
+          "explanation": "Được bao bọc bởi **màng kép** (màng ngoài và màng trong đều **trơn nhẵn**; bên trong chất nền chứa hệ thống túi dẹt thylakoid xếp thành chồng grana)."
+        },
+        {
+          "order": 2,
+          "title": "Ti thể (0,25đ)",
+          "explanation": "Được bao bọc bởi **màng kép**, trong đó **màng ngoài trơn nhẵn** còn **màng trong gấp nếp** tạo thành các mào ăn sâu vào chất nền làm tăng diện tích tiếp xúc chứa enzyme hô hấp."
+        }
+      ],
+      "finalAnswer": "Cả hai đều có màng kép: Lục lạp có 2 lớp màng ngoài và trong đều trơn nhẵn; Ti thể có màng ngoài trơn nhẵn nhưng màng trong gấp nếp tạo thành các mào (cristae).",
+      "rubric": [
+        {
+          "id": "ltv-tl2-1",
+          "description": "Nêu được lục lạp bao bọc bởi màng kép (màng trong và ngoài trơn nhẵn)",
+          "points": 0.25,
+          "evidence": [
+            "Lục lạp",
+            "màng kép"
+          ]
+        },
+        {
+          "id": "ltv-tl2-2",
+          "description": "Nêu được ti thể bao bọc bởi màng kép có màng ngoài trơn nhẵn, màng trong gấp nếp",
+          "points": 0.25,
+          "evidence": [
+            "Ti thể",
+            "màng ngoài trơn",
+            "màng trong gấp nếp"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sol-bio10-ltv-2025-q25",
+      "questionId": "bio10-ltv-2025-q25",
+      "recognition": "Áp dụng Barem Đề lẻ Mã 5101 Trường THPT Lương Thế Vinh.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Nhận diện enzyme thực vật (0,25đ)",
+          "explanation": "Trong nhựa/quả đu đủ xanh có chứa nhiều **enzyme papain** (một loại enzyme protease)."
+        },
+        {
+          "order": 2,
+          "title": "Cơ chế làm mềm thịt (0,25đ)",
+          "explanation": "Enzyme papain có khả năng xúc tác **phân giải các sợi protein của thịt** móng giò thành những đoạn ngắn, dễ mềm rã hơn khi nấu so với hầm với rau củ khác."
+        }
+      ],
+      "finalAnswer": "Trong quả đu đủ xanh có chứa enzyme papain có khả năng xúc tác phân giải protein trong thịt móng giò thành các đoạn ngắn hơn, giúp thịt mau mềm.",
+      "rubric": [
+        {
+          "id": "ltv-tl3-1",
+          "description": "Nêu được trong quả đu đủ xanh có chứa enzyme papain",
+          "points": 0.25,
+          "evidence": [
+            "enzyme Papain"
+          ]
+        },
+        {
+          "id": "ltv-tl3-2",
+          "description": "Giải thích enzyme papain có khả năng phân giải protein thịt làm móng giò nhanh mềm",
+          "points": 0.25,
+          "evidence": [
+            "phân giải protein"
+          ]
+        }
+      ]
+    }
+  ]
+}
