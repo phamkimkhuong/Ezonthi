@@ -19,6 +19,7 @@ const normalizeAnswerText = (value: string): string => {
     .replace(/\bcan\s*\(([^()]+)\)/g, 'sqrt($1)')
     .replace(/\bcan\s+([a-z0-9]+)/g, 'sqrt($1)')
     .replace(/[–—−]/g, '-')
+    .replace(/[’‘`]/g, "'")
     .replace(/\\cup|∪/g, 'u')
     .replace(/\\cap|∩/g, 'n')
     .replace(/\\setminus|\\|∖/g, 'setminus')
@@ -61,11 +62,20 @@ export const isStructuredAnswer = (value: AnswerInput): value is StructuredAnswe
   return typeof value === 'object' && value !== null && !Array.isArray(value);
 };
 
+const stripTrailingEnglishPunctuation = (normalizedValue: string): string => {
+  return /[a-z]/.test(normalizedValue) ? normalizedValue.replace(/[.!?]+$/g, '') : normalizedValue;
+};
+
 const matchesNormalizedCandidate = (question: Question, userAnswer: string): boolean => {
   const normalizedUser = normalizeAnswerText(userAnswer);
   if (!normalizedUser) return false;
+  const relaxedUser = stripTrailingEnglishPunctuation(normalizedUser);
 
-  return answerCandidates(question).some(candidate => normalizeAnswerText(candidate) === normalizedUser);
+  return answerCandidates(question).some(candidate => {
+    const normalizedCandidate = normalizeAnswerText(candidate);
+    return normalizedCandidate === normalizedUser
+      || (/[a-z]/.test(normalizedCandidate) && stripTrailingEnglishPunctuation(normalizedCandidate) === relaxedUser);
+  });
 };
 
 export const parseStrictNumber = (rawValue: string): number | null => {
@@ -269,7 +279,10 @@ const normalizeStructuredFieldText = (field: AnswerField, value: string): string
 const compareTextValue = (field: AnswerField, userValue: string, candidateValue: string): boolean => {
   const normalizedUser = normalizeStructuredFieldText(field, userValue);
   const normalizedCandidate = normalizeStructuredFieldText(field, candidateValue);
-  return normalizedUser.length > 0 && normalizedCandidate.length > 0 && normalizedUser === normalizedCandidate;
+  if (normalizedUser.length === 0 || normalizedCandidate.length === 0) return false;
+  if (normalizedUser === normalizedCandidate) return true;
+  return /[a-z]/.test(normalizedCandidate)
+    && stripTrailingEnglishPunctuation(normalizedUser) === stripTrailingEnglishPunctuation(normalizedCandidate);
 };
 
 const compareFieldWithAliases = (

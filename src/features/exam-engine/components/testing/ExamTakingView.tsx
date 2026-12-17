@@ -23,7 +23,8 @@ import {
   BookOpen,
   Maximize2,
   Check,
-  ShieldCheck
+  ShieldCheck,
+  Volume2
 } from 'lucide-react';
 
 export interface ExamTakingViewProps {
@@ -261,6 +262,7 @@ export const ExamTakingView: React.FC<ExamTakingViewProps> = ({
                       q.stimulus &&
                       section.entries.filter(e => e.question.stimulus?.id && e.question.stimulus.id === q.stimulus?.id).length > 1
                     );
+                    const isAudioShared = Boolean(isSharedStimulus && q.stimulus?.audioText);
                     const sharedGroupEntries = isSharedStimulus
                       ? section.entries.filter(e => e.question.stimulus?.id === q.stimulus?.id)
                       : [];
@@ -280,51 +282,55 @@ export const ExamTakingView: React.FC<ExamTakingViewProps> = ({
                             <div className="flex flex-wrap items-center justify-between gap-3 pb-3 border-b border-border/60">
                               <div className="flex items-center gap-2">
                                 <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-xl bg-primary/10 text-primary text-xs font-black uppercase tracking-wider border border-primary/20">
-                                  <BookOpen size={14} className="text-primary" />
-                                  Đoạn văn đọc hiểu · Câu {firstNum} – Câu {lastNum}
+                                  {isAudioShared ? <Volume2 size={14} className="text-primary" /> : <BookOpen size={14} className="text-primary" />}
+                                  {isAudioShared ? `Bài nghe · Câu ${firstNum} – Câu ${lastNum}` : `Đoạn văn đọc hiểu · Câu ${firstNum} – Câu ${lastNum}`}
                                 </span>
                               </div>
 
-                              <div className="flex items-center gap-2">
-                                <div className="flex items-center border border-border/70 rounded-lg bg-secondary/40 p-0.5 text-xs font-bold text-muted-foreground">
+                              {(!isAudioShared || q.stimulus.content) && (
+                                <div className="flex items-center gap-2">
+                                  <div className="flex items-center border border-border/70 rounded-lg bg-secondary/40 p-0.5 text-xs font-bold text-muted-foreground">
+                                    <button
+                                      type="button"
+                                      onClick={() => setPassageFontSize(prev => Math.max(prev - 1, 13))}
+                                      className="px-2 py-0.5 hover:bg-card hover:text-foreground rounded transition-colors cursor-pointer"
+                                      title="Thu nhỏ cỡ chữ"
+                                    >
+                                      A-
+                                    </button>
+                                    <span className="px-1.5 text-[11px] font-semibold select-none">Cỡ chữ</span>
+                                    <button
+                                      type="button"
+                                      onClick={() => setPassageFontSize(prev => Math.min(prev + 1, 19))}
+                                      className="px-2 py-0.5 hover:bg-card hover:text-foreground rounded transition-colors cursor-pointer"
+                                      title="Phóng to cỡ chữ"
+                                    >
+                                      A+
+                                    </button>
+                                  </div>
+
                                   <button
                                     type="button"
-                                    onClick={() => setPassageFontSize(prev => Math.max(prev - 1, 13))}
-                                    className="px-2 py-0.5 hover:bg-card hover:text-foreground rounded transition-colors cursor-pointer"
-                                    title="Thu nhỏ cỡ chữ"
+                                    onClick={() => setActiveReadingModalStimulus({
+                                      stimulus: q.stimulus!,
+                                      startNum: firstNum,
+                                      endNum: lastNum
+                                    })}
+                                    className="inline-flex items-center gap-1.5 px-3 py-1 text-xs font-bold text-primary bg-primary/10 hover:bg-primary/20 border border-primary/25 rounded-lg transition-colors cursor-pointer"
+                                    title={isAudioShared ? 'Mở nội dung bài nghe trong cửa sổ riêng để dễ đối chiếu' : 'Mở bài đọc trong cửa sổ riêng để dễ đối chiếu'}
                                   >
-                                    A-
-                                  </button>
-                                  <span className="px-1.5 text-[11px] font-semibold select-none">Cỡ chữ</span>
-                                  <button
-                                    type="button"
-                                    onClick={() => setPassageFontSize(prev => Math.min(prev + 1, 19))}
-                                    className="px-2 py-0.5 hover:bg-card hover:text-foreground rounded transition-colors cursor-pointer"
-                                    title="Phóng to cỡ chữ"
-                                  >
-                                    A+
+                                    <Maximize2 size={13} />
+                                    <span className="hidden sm:inline">{isAudioShared ? 'Mở khung ghi chú' : 'Cửa sổ đọc nổi'}</span>
                                   </button>
                                 </div>
-
-                                <button
-                                  type="button"
-                                  onClick={() => setActiveReadingModalStimulus({
-                                    stimulus: q.stimulus!,
-                                    startNum: firstNum,
-                                    endNum: lastNum
-                                  })}
-                                  className="inline-flex items-center gap-1.5 px-3 py-1 text-xs font-bold text-primary bg-primary/10 hover:bg-primary/20 border border-primary/25 rounded-lg transition-colors cursor-pointer"
-                                  title="Mở bài đọc trong cửa sổ riêng để dễ đối chiếu"
-                                >
-                                  <Maximize2 size={13} />
-                                  <span className="hidden sm:inline">Cửa sổ đọc nổi</span>
-                                </button>
-                              </div>
+                              )}
                             </div>
 
-                            <p className="text-xs sm:text-sm font-medium italic text-muted-foreground leading-relaxed">
-                              Read the following passage and mark the letter A, B, C, or D on your answer sheet to indicate the correct answer to each of the questions from {firstNum} to {lastNum}.
-                            </p>
+                            {!isAudioShared && (
+                              <p className="text-xs sm:text-sm font-medium italic text-muted-foreground leading-relaxed">
+                                Read the following passage and mark the letter A, B, C, or D on your answer sheet to indicate the correct answer to each of the questions from {firstNum} to {lastNum}.
+                              </p>
+                            )}
 
                             {q.stimulus.title && (
                               <div className="py-2 text-center">
@@ -334,6 +340,8 @@ export const ExamTakingView: React.FC<ExamTakingViewProps> = ({
                                 <div className="w-16 h-0.5 bg-primary/40 mx-auto mt-2 rounded-full" />
                               </div>
                             )}
+
+                            {isAudioShared && <QuestionStimulusRenderer question={q} hideTextHeader />}
 
                             {q.stimulus.content && (
                               <div
@@ -378,6 +386,10 @@ export const ExamTakingView: React.FC<ExamTakingViewProps> = ({
                                 <button
                                   type="button"
                                   onClick={() => {
+                                    if (isAudioShared && !q.stimulus?.content) {
+                                      document.getElementById(`exam-passage-${q.stimulus!.id}`)?.scrollIntoView({ behavior: 'smooth', block: 'start' });
+                                      return;
+                                    }
                                     setActiveReadingModalStimulus({
                                       stimulus: q.stimulus!,
                                       startNum: firstNum,
@@ -385,10 +397,10 @@ export const ExamTakingView: React.FC<ExamTakingViewProps> = ({
                                     });
                                   }}
                                   className="inline-flex items-center gap-1 text-[11px] font-bold text-primary hover:text-primary/80 transition-colors cursor-pointer bg-primary/10 hover:bg-primary/15 px-2.5 py-1 rounded-lg border border-primary/25"
-                                  title="Mở bài đọc để đối chiếu khi làm câu hỏi này"
+                                  title={isAudioShared ? 'Quay lên trình phát bài nghe / nội dung điền từ' : 'Mở bài đọc để đối chiếu khi làm câu hỏi này'}
                                 >
-                                  <BookOpen size={12} />
-                                  <span>Xem bài đọc</span>
+                                  {isAudioShared ? <Volume2 size={12} /> : <BookOpen size={12} />}
+                                  <span>{isAudioShared ? (q.stimulus?.content ? 'Xem khung bài nghe' : 'Nghe lại đoạn audio') : 'Xem bài đọc'}</span>
                                 </button>
                               )}
 

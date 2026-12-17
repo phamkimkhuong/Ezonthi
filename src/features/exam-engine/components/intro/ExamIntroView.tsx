@@ -584,7 +584,7 @@ export const ExamIntroView: React.FC<ExamIntroViewProps> = ({
                                   <span>Mã {exam.formCode}</span>
                                   {variantSummary && (
                                     <span className="text-[9px] text-emerald-600 dark:text-emerald-400 font-extrabold">
-                                      ({variantSummary.bestScore.toFixed(1)})
+                                      ({((variantSummary.bestScore / 10) * (exam.totalPoints ?? 10)).toFixed(1)}/{exam.totalPoints ?? 10})
                                     </span>
                                   )}
                                 </button>
@@ -691,18 +691,27 @@ export const ExamIntroView: React.FC<ExamIntroViewProps> = ({
                     </div>
 
                     <div className="grid grid-cols-2 gap-2 text-xs">
-                      <div className="p-2.5 rounded-lg bg-card/80 border border-border/50">
-                        <span className="text-[10px] text-muted-foreground block font-medium">Điểm cao nhất</span>
-                        <div className="text-base font-black text-emerald-600 dark:text-emerald-400">
-                          {currentExamSummary.bestScore.toFixed(1)} <span className="text-[10px] font-normal text-muted-foreground">/ 10</span>
-                        </div>
-                      </div>
-                      <div className="p-2.5 rounded-lg bg-card/80 border border-border/50">
-                        <span className="text-[10px] text-muted-foreground block font-medium">Lần thi gần nhất</span>
-                        <div className="text-base font-black text-foreground">
-                          {currentExamSummary.lastScore.toFixed(1)} <span className="text-[10px] font-normal text-muted-foreground">/ 10</span>
-                        </div>
-                      </div>
+                      {(() => {
+                        const scaleMax = currentExam.totalPoints ?? currentBlueprint?.totalPoints ?? 10;
+                        const displayBest = ((currentExamSummary.bestScore / 10) * scaleMax).toFixed(1);
+                        const displayLast = ((currentExamSummary.lastScore / 10) * scaleMax).toFixed(1);
+                        return (
+                          <>
+                            <div className="p-2.5 rounded-lg bg-card/80 border border-border/50">
+                              <span className="text-[10px] text-muted-foreground block font-medium">Điểm cao nhất</span>
+                              <div className="text-base font-black text-emerald-600 dark:text-emerald-400">
+                                {displayBest} <span className="text-[10px] font-normal text-muted-foreground">/ {scaleMax}</span>
+                              </div>
+                            </div>
+                            <div className="p-2.5 rounded-lg bg-card/80 border border-border/50">
+                              <span className="text-[10px] text-muted-foreground block font-medium">Lần thi gần nhất</span>
+                              <div className="text-base font-black text-foreground">
+                                {displayLast} <span className="text-[10px] font-normal text-muted-foreground">/ {scaleMax}</span>
+                              </div>
+                            </div>
+                          </>
+                        );
+                      })()}
                     </div>
 
                     <div className="flex items-center justify-between text-[11px] text-muted-foreground px-0.5">
@@ -884,7 +893,11 @@ export const ExamIntroView: React.FC<ExamIntroViewProps> = ({
                     </Button>
                     <p className="text-center text-[10px] text-muted-foreground font-normal flex items-center justify-center gap-1">
                       <ShieldCheck size={12} className="text-emerald-600 dark:text-emerald-400" />
-                      Điểm cao nhất hiện tại: <strong className="text-foreground">{currentExamSummary.bestScore.toFixed(1)}/10</strong>
+                      {(() => {
+                        const scaleMax = currentExam.totalPoints ?? currentBlueprint?.totalPoints ?? 10;
+                        const displayBest = ((currentExamSummary.bestScore / 10) * scaleMax).toFixed(1);
+                        return <>Điểm cao nhất hiện tại: <strong className="text-foreground">{displayBest}/{scaleMax}</strong></>;
+                      })()}
                     </p>
                   </div>
                 ) : (

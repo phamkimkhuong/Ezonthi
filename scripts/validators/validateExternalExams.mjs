@@ -5,6 +5,24 @@ import { pathToFileURL } from 'node:url';
 import { createServer } from 'vite';
 import { loadAllExternalExamPackages } from './lib/loadExternalExams.mjs';
 
+const COMPETENCY_BY_SECTION_ID = {
+  language: ['english_language_knowledge'],
+  reading: ['english_reading'],
+  listening: ['english_listening'],
+  writing: ['english_writing'],
+  speaking: ['english_speaking', 'english_interaction'],
+};
+
+function matchesBlueprintSection(question, section) {
+  const expectedCompetencies = COMPETENCY_BY_SECTION_ID[section.id];
+  if (expectedCompetencies && question.competency) {
+    return expectedCompetencies.includes(question.competency);
+  }
+  return section.responseType === 'multiple_choice'
+    ? question.responseType === 'single_choice'
+    : question.responseType === section.responseType;
+}
+
 const LATEX_CONTROL_REGEX = /[\x00\x08\x09\x0A\x0C\x0D]/g;
 const LATEX_MATH_REGEX = /\$\$(.*?)\$\$|\$([^$]+)\$/g;
 
@@ -214,11 +232,14 @@ export async function validateExternalExamPackages(rootDir = process.cwd()) {
         }
 
         if (q.responseType === 'single_choice') {
-          if (!Array.isArray(q.options) || q.options.length !== 4) {
-            errors.push(`${q.id}: câu single_choice phải có đúng 4 phương án.`);
-          }
-          if (!['A', 'B', 'C', 'D'].includes(String(q.correctAnswer).toUpperCase())) {
-            errors.push(`${q.id}: correctAnswer của single_choice phải là A/B/C/D.`);
+          const minOptions = subject === 'english' ? 2 : 4;
+          if (!Array.isArray(q.options) || q.options.length < minOptions || q.options.length > 4) {
+            errors.push(`${q.id}: câu single_choice phải có ${minOptions === 4 ? 'đúng 4' : `${minOptions}–4`} phương án.`);
+          } else {
+            const validLetters = ['A', 'B', 'C', 'D'].slice(0, q.options.length);
+            if (!validLetters.includes(String(q.correctAnswer).toUpperCase())) {
+              errors.push(`${q.id}: correctAnswer của single_choice phải thuộc ${validLetters.join('/')}.`);
+            }
           }
         }
 
@@ -303,12 +324,14 @@ export async function validateExternalExamPackages(rootDir = process.cwd()) {
         if (typeof blueprint.totalPoints === 'number' && Math.abs(calculatedPoints - blueprint.totalPoints) > 1e-6) {
           errors.push(`${exam.id}: tổng điểm câu (${calculatedPoints}) khác blueprint.totalPoints (${blueprint.totalPoints}).`);
         }
+        const assignedQuestionIds = new Set();
         for (const section of blueprint.sections ?? []) {
-          const matched = questions.filter((q) => (
-            section.responseType === 'multiple_choice'
-              ? q.responseType === 'single_choice'
-              : q.responseType === section.responseType
-          ));
+          const matched = questions.filter((q) => {
+            if (assignedQuestionIds.has(q.id)) return false;
+            if (!matchesBlueprintSection(q, section)) return false;
+            assignedQuestionIds.add(q.id);
+            return true;
+          });
           const sectionPoints = matched.reduce((sum, q) => sum + (q.points ?? 1), 0);
           if (matched.length !== section.itemCount) {
             errors.push(`${exam.id}/${section.id}: cần ${section.itemCount} câu, hiện có ${matched.length}.`);
@@ -316,6 +339,10 @@ export async function validateExternalExamPackages(rootDir = process.cwd()) {
           if (Math.abs(sectionPoints - (section.points ?? 0)) > 1e-6) {
             errors.push(`${exam.id}/${section.id}: cần ${section.points} điểm, hiện có ${sectionPoints}.`);
           }
+        }
+        if ((blueprint.sections?.length ?? 0) > 0 && assignedQuestionIds.size !== questions.length) {
+          const unmatchedIds = questions.filter(q => !assignedQuestionIds.has(q.id)).map(q => q.id);
+          errors.push(`${exam.id}: có ${unmatchedIds.length} câu chưa khớp section nào trong blueprint (${unmatchedIds.slice(0, 3).join(', ')}).`);
         }
       }
     }

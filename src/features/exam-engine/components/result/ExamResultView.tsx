@@ -41,7 +41,8 @@ import {
   Maximize2,
   MessageCircle,
   ExternalLink,
-  Image as ImageIcon
+  Image as ImageIcon,
+  Volume2
 } from 'lucide-react';
 
 export interface ExamResultViewProps {
@@ -182,6 +183,8 @@ export const ExamResultView: React.FC<ExamResultViewProps> = ({
   const pendingCount = examQuestions.filter(q => examResult.attempts[q.id]?.gradingStatus === 'pending').length;
   const earnedClean = Math.round((examResult.earnedPoints ?? 0) * 100) / 100;
   const gradedMaxClean = Math.round((examResult.gradedMaxPoints ?? 0) * 100) / 100;
+  const totalMaxClean = Math.round((examResult.maxPoints ?? currentExam?.totalPoints ?? 10) * 100) / 100;
+  const isCustomScale = totalMaxClean > 0 && Math.abs(totalMaxClean - 10) > 1e-4;
   const gradedTotal = examResult.gradedCount ?? examResult.totalCount;
   const accuracyPercent = gradedTotal > 0
     ? Math.round((examResult.correctCount / gradedTotal) * 100)
@@ -356,12 +359,17 @@ export const ExamResultView: React.FC<ExamResultViewProps> = ({
               </span>
               <div className="flex items-baseline gap-2">
                 <span className="text-5xl sm:text-6xl font-black text-foreground tracking-tight">
-                  {hasPending ? earnedClean : finalScore}
+                  {hasPending || isCustomScale ? earnedClean : finalScore}
                 </span>
                 <span className="text-base sm:text-lg font-bold text-muted-foreground">
-                  / {hasPending ? `${gradedMaxClean} điểm đã chấm` : '10 điểm'}
+                  / {hasPending ? `${gradedMaxClean} điểm đã chấm` : `${isCustomScale ? totalMaxClean : 10} điểm`}
                 </span>
               </div>
+              {isCustomScale && !hasPending && (
+                <p className="mt-1.5 text-[11px] font-semibold text-muted-foreground">
+                  Thang điểm thực tế của bài viết là <strong className="text-foreground">{totalMaxClean} điểm</strong> (quy đổi hệ 10: <strong className="text-foreground">{finalScore}/10</strong>).
+                </p>
+              )}
               {hasPending && (
                 <div className="mt-2.5 rounded-xl border border-amber-500/30 bg-amber-500/10 p-3 flex flex-wrap items-center justify-between gap-2">
                   <p className="text-[11px] font-bold text-amber-800 dark:text-amber-300 flex items-center gap-1.5">
@@ -770,6 +778,7 @@ export const ExamResultView: React.FC<ExamResultViewProps> = ({
                 q.stimulus &&
                 examQuestions.filter(item => item.stimulus?.id && item.stimulus.id === q.stimulus?.id).length > 1
               );
+              const isAudioShared = Boolean(isSharedStimulus && q.stimulus?.audioText);
               const sharedQuestionsInExam = isSharedStimulus
                 ? examQuestions.filter(item => item.stimulus?.id === q.stimulus?.id)
                 : [];
@@ -792,26 +801,29 @@ export const ExamResultView: React.FC<ExamResultViewProps> = ({
                     >
                       <div className="flex items-center justify-between pb-2.5 border-b border-border/50">
                         <span className="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-lg bg-primary/10 text-primary text-xs font-black uppercase tracking-wider">
-                          <BookOpen size={13} />
-                          Ngữ liệu bài đọc · Câu {firstNum} – Câu {lastNum}
+                          {isAudioShared ? <Volume2 size={13} /> : <BookOpen size={13} />}
+                          {isAudioShared ? `Ngữ liệu bài nghe · Câu ${firstNum} – Câu ${lastNum}` : `Ngữ liệu bài đọc · Câu ${firstNum} – Câu ${lastNum}`}
                         </span>
-                        <button
-                          type="button"
-                          onClick={() => setActiveReadingModalStimulus({
-                            stimulus: q.stimulus!,
-                            startNum: firstNum,
-                            endNum: lastNum
-                          })}
-                          className="inline-flex items-center gap-1 px-2.5 py-1 text-xs font-bold text-primary hover:text-primary/80 transition-colors cursor-pointer"
-                        >
-                          <Maximize2 size={12} /> Cửa sổ đọc nổi
-                        </button>
+                        {(!isAudioShared || q.stimulus.content) && (
+                          <button
+                            type="button"
+                            onClick={() => setActiveReadingModalStimulus({
+                              stimulus: q.stimulus!,
+                              startNum: firstNum,
+                              endNum: lastNum
+                            })}
+                            className="inline-flex items-center gap-1 px-2.5 py-1 text-xs font-bold text-primary hover:text-primary/80 transition-colors cursor-pointer"
+                          >
+                            <Maximize2 size={12} /> {isAudioShared ? 'Mở khung ghi chú' : 'Cửa sổ đọc nổi'}
+                          </button>
+                        )}
                       </div>
                       {q.stimulus.title && (
                         <h4 className="text-center font-black text-sm sm:text-base uppercase tracking-wide text-foreground">
                           {q.stimulus.title}
                         </h4>
                       )}
+                      {isAudioShared && <QuestionStimulusRenderer question={q} hideTextHeader />}
                       {q.stimulus.content && (
                         <div className="text-xs sm:text-sm leading-relaxed sm:leading-6 text-foreground/90 space-y-2.5 select-text">
                           {q.stimulus.content.split(/\n\s*\n/).map((para, pIdx) => (
@@ -843,15 +855,22 @@ export const ExamResultView: React.FC<ExamResultViewProps> = ({
                         {isSharedStimulus && (
                           <button
                             type="button"
-                            onClick={() => setActiveReadingModalStimulus({
-                              stimulus: q.stimulus!,
-                              startNum: firstNum,
-                              endNum: lastNum
-                            })}
+                            onClick={() => {
+                              if (isAudioShared && !q.stimulus?.content) {
+                                document.getElementById(`review-passage-${q.stimulus!.id}`)?.scrollIntoView({ behavior: 'smooth', block: 'start' });
+                                return;
+                              }
+                              setActiveReadingModalStimulus({
+                                stimulus: q.stimulus!,
+                                startNum: firstNum,
+                                endNum: lastNum
+                              });
+                            }}
                             className="inline-flex items-center gap-1 text-[11px] font-bold text-primary hover:text-primary/80 transition-colors cursor-pointer bg-primary/10 hover:bg-primary/15 px-2.5 py-1 rounded-lg border border-primary/25"
-                            title="Mở bài đọc để đối chiếu lời giải"
+                            title={isAudioShared ? 'Xem khung bài nghe để đối chiếu' : 'Mở bài đọc để đối chiếu lời giải'}
                           >
-                            <BookOpen size={12} /> Xem bài đọc
+                            {isAudioShared ? <Volume2 size={12} /> : <BookOpen size={12} />}
+                            {isAudioShared ? (q.stimulus?.content ? 'Xem khung nghe' : 'Nghe lại') : 'Xem bài đọc'}
                           </button>
                         )}
                         {isPendingEssay ? (

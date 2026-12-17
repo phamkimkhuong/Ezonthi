@@ -23,7 +23,7 @@ try {
   for (const { pkg } of loadAllExternalExamPackages(root)) {
     for (const q of pkg.questions ?? []) {
       const item = Object.fromEntries(keys.filter(key => q[key] !== undefined).map(key => [key, q[key]]));
-      if (q.options) item.options = ['A', 'B', 'C', 'D'];
+      if (q.options) item.options = q.options.map((_, idx) => String.fromCharCode(65 + idx));
       if (catalog[q.id] && JSON.stringify(catalog[q.id]) !== JSON.stringify(item)) throw new Error(`Conflicting external exam question ID: ${q.id}`);
       catalog[q.id] = item;
     }

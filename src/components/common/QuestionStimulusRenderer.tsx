@@ -8,6 +8,7 @@ import { LatexRenderer } from './LatexRenderer';
 interface QuestionStimulusRendererProps {
   question: Question;
   className?: string;
+  hideTextHeader?: boolean;
 }
 
 const MediaFigure: React.FC<{
@@ -71,10 +72,11 @@ const MediaFigure: React.FC<{
 
 };
 
-export const QuestionStimulusRenderer: React.FC<QuestionStimulusRendererProps> = ({ question, className }) => {
+export const QuestionStimulusRenderer: React.FC<QuestionStimulusRendererProps> = ({ question, className, hideTextHeader = false }) => {
   const [activeMedia, setActiveMedia] = React.useState<QuestionMedia | null>(null);
   const [isAudioPlaying, setIsAudioPlaying] = React.useState(false);
   const [audioPlayCount, setAudioPlayCount] = React.useState(0);
+  const [audioError, setAudioError] = React.useState<string | null>(null);
   const closeButtonRef = React.useRef<HTMLButtonElement>(null);
   const stimulus = question.stimulus;
   const mediaItems = [...(stimulus?.media ?? []), ...(question.media ?? [])];
@@ -97,20 +99,39 @@ export const QuestionStimulusRenderer: React.FC<QuestionStimulusRendererProps> =
     };
   }, [activeMedia]);
 
-  React.useEffect(() => () => {
-    if (typeof window !== 'undefined' && 'speechSynthesis' in window) {
-      window.speechSynthesis.cancel();
-    }
+  React.useEffect(() => {
+    setIsAudioPlaying(false);
+    setAudioError(null);
+    return () => {
+      if (typeof window !== 'undefined' && 'speechSynthesis' in window) {
+        window.speechSynthesis.cancel();
+      }
+    };
   }, [question.id]);
 
   const playAudio = () => {
-    if (!stimulus?.audioText || typeof window === 'undefined' || !('speechSynthesis' in window)) return;
+    if (!stimulus?.audioText) return;
+    if (typeof window === 'undefined' || !('speechSynthesis' in window) || typeof SpeechSynthesisUtterance === 'undefined') {
+      setAudioError('Trình duyệt hiện tại chưa hỗ trợ phát giọng đọc tự động. Sau khi nộp bài, phần Lời giải sẽ hiển thị đầy đủ Transcript để bạn đối chiếu.');
+      return;
+    }
+    setAudioError(null);
     window.speechSynthesis.cancel();
     const utterance = new SpeechSynthesisUtterance(stimulus.audioText);
-    utterance.lang = stimulus.audioLanguage ?? 'en-US';
+    const targetLang = stimulus.audioLanguage ?? 'en-US';
+    utterance.lang = targetLang;
     utterance.rate = stimulus.audioPlaybackRate ?? 0.92;
+    const voices = window.speechSynthesis.getVoices?.() ?? [];
+    const exactVoice = voices.find(v => v.lang.toLowerCase() === targetLang.toLowerCase())
+      ?? voices.find(v => v.lang.toLowerCase().startsWith(targetLang.slice(0, 2).toLowerCase()));
+    if (exactVoice) {
+      utterance.voice = exactVoice;
+    }
     utterance.onend = () => setIsAudioPlaying(false);
-    utterance.onerror = () => setIsAudioPlaying(false);
+    utterance.onerror = () => {
+      setIsAudioPlaying(false);
+      setAudioError('Không thể phát âm thanh trên thiết bị này. Sau khi nộp bài, bạn vẫn có thể xem toàn bộ Transcript ở phần Lời giải.');
+    };
     setIsAudioPlaying(true);
     setAudioPlayCount(count => count + 1);
     window.speechSynthesis.speak(utterance);
@@ -131,7 +152,7 @@ export const QuestionStimulusRenderer: React.FC<QuestionStimulusRendererProps> =
         aria-label={stimulus?.title ?? 'Ngữ liệu câu hỏi'}
         className={cn('space-y-4 rounded-2xl border border-sky-500/20 bg-sky-500/5 p-4 sm:p-5', className)}
       >
-        {(stimulus?.title || stimulus?.content) && (
+        {!hideTextHeader && (stimulus?.title || stimulus?.content) && (
           <div className="space-y-2">
             {stimulus.title && <h3 className="text-sm font-black text-foreground">{stimulus.title}</h3>}
             {stimulus.content && (
@@ -143,24 +164,31 @@ export const QuestionStimulusRenderer: React.FC<QuestionStimulusRendererProps> =
         )}
 
         {stimulus?.audioText && (
-          <div className="flex flex-wrap items-center gap-3 rounded-xl border border-indigo-500/20 bg-indigo-500/5 p-3">
-            <button
-              type="button"
-              onClick={isAudioPlaying ? stopAudio : playAudio}
-              className="inline-flex min-h-11 items-center gap-2 rounded-xl bg-indigo-600 px-4 py-2 text-xs font-black text-white shadow-sm transition-colors hover:bg-indigo-700 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-indigo-500/60"
-            >
-              {isAudioPlaying ? <Pause size={17} aria-hidden="true" /> : <Play size={17} aria-hidden="true" />}
-              {isAudioPlaying ? 'Tạm dừng' : audioPlayCount > 0 ? 'Nghe lại' : 'Phát bài nghe'}
-            </button>
-            {audioPlayCount > 0 && !isAudioPlaying && (
-              <span className="inline-flex items-center gap-1.5 text-[11px] font-bold text-muted-foreground">
-                <RotateCcw size={14} aria-hidden="true" />
-                Đã phát {audioPlayCount} lần
+          <div className="space-y-2">
+            <div className="flex flex-wrap items-center gap-3 rounded-xl border border-indigo-500/20 bg-indigo-500/5 p-3">
+              <button
+                type="button"
+                onClick={isAudioPlaying ? stopAudio : playAudio}
+                className="inline-flex min-h-11 items-center gap-2 rounded-xl bg-indigo-600 px-4 py-2 text-xs font-black text-white shadow-sm transition-colors hover:bg-indigo-700 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-indigo-500/60 cursor-pointer"
+              >
+                {isAudioPlaying ? <Pause size={17} aria-hidden="true" /> : <Play size={17} aria-hidden="true" />}
+                {isAudioPlaying ? 'Tạm dừng' : audioPlayCount > 0 ? 'Nghe lại' : 'Phát bài nghe'}
+              </button>
+              {audioPlayCount > 0 && !isAudioPlaying && (
+                <span className="inline-flex items-center gap-1.5 text-[11px] font-bold text-muted-foreground">
+                  <RotateCcw size={14} aria-hidden="true" />
+                  Đã phát {audioPlayCount} lần
+                </span>
+              )}
+              <span className="text-[11px] font-semibold text-muted-foreground">
+                Nghe trọn đoạn trước khi chọn đáp án. Transcript chỉ xuất hiện trong lời giải.
               </span>
+            </div>
+            {audioError && (
+              <p role="alert" className="text-[11px] font-semibold text-amber-700 dark:text-amber-300 px-1">
+                {audioError}
+              </p>
             )}
-            <span className="text-[11px] font-semibold text-muted-foreground">
-              Nghe trọn đoạn trước khi chọn đáp án. Transcript chỉ xuất hiện trong lời giải.
-            </span>
           </div>
         )}
 

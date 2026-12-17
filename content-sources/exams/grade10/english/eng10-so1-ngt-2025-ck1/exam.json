@@ -1,0 +1,1442 @@
+{
+  "schemaVersion": "1.0.0",
+  "exam": {
+    "id": "eng10-so1-ngt-2025-ck1",
+    "subjectId": "english",
+    "title": "Kiểm tra Cuối học kỳ I (Mã 001)",
+    "duration": 40,
+    "kind": "final",
+    "focus": "mixed",
+    "semester": 1,
+    "province": "Đắk Lắk",
+    "sourceOrganization": "THPT Số 1 Ngô Gia Tự",
+    "academicYear": "2025–2026",
+    "examOrigin": "official_reference",
+    "seriesOrder": 3,
+    "formCode": "001",
+    "scopeTopicIds": [
+      "eng10-listening-extension",
+      "eng10-t1",
+      "eng10-t2",
+      "eng10-t3",
+      "eng10-t4",
+      "eng10-t5"
+    ],
+    "totalPoints": 8,
+    "blueprintId": "eng10-blueprint-so1-ngt-2025-ck1",
+    "assessmentVersion": "1.0.0",
+    "resultReleasePolicy": "after_submit",
+    "sourceDocuments": [
+      {
+        "id": "page-1",
+        "label": "Trang 1",
+        "path": "exams/grade10/english/eng10-so1-ngt-2025-ck1/page-1.webp",
+        "kind": "exam_page",
+        "pageNumber": 1
+      },
+      {
+        "id": "page-2",
+        "label": "Trang 2",
+        "path": "exams/grade10/english/eng10-so1-ngt-2025-ck1/page-2.webp",
+        "kind": "exam_page",
+        "pageNumber": 2
+      }
+    ],
+    "instructions": [
+      "Đề kiểm tra Cuối học kỳ I chính thức của Trường THPT Số 1 Ngô Gia Tự, Đắk Lắk (Mã đề 001, năm học 2025–2026), thời gian làm bài 40 phút.",
+      "Phần thi viết gồm 28 câu với tổng điểm 8,0 điểm (24 câu trắc nghiệm × 0,25đ + 4 câu tự luận viết câu × 0,5đ; phần Speaking 2,0đ kiểm tra riêng).",
+      "Hai bài nghe đi kèm trình phát âm thanh từ lời thoại gốc và hệ thống tự động chấm cả 4 câu viết lại câu sau khi nộp bài."
+    ],
+    "questionIds": [
+      "eng10-ngt-2025-q01",
+      "eng10-ngt-2025-q02",
+      "eng10-ngt-2025-q03",
+      "eng10-ngt-2025-q04",
+      "eng10-ngt-2025-q05",
+      "eng10-ngt-2025-q06",
+      "eng10-ngt-2025-q07",
+      "eng10-ngt-2025-q08",
+      "eng10-ngt-2025-q09",
+      "eng10-ngt-2025-q10",
+      "eng10-ngt-2025-q11",
+      "eng10-ngt-2025-q12",
+      "eng10-ngt-2025-q13",
+      "eng10-ngt-2025-q14",
+      "eng10-ngt-2025-q15",
+      "eng10-ngt-2025-q16",
+      "eng10-ngt-2025-q17",
+      "eng10-ngt-2025-q18",
+      "eng10-ngt-2025-q19",
+      "eng10-ngt-2025-q20",
+      "eng10-ngt-2025-q21",
+      "eng10-ngt-2025-q22",
+      "eng10-ngt-2025-q23",
+      "eng10-ngt-2025-q24",
+      "eng10-ngt-2025-q25",
+      "eng10-ngt-2025-q26",
+      "eng10-ngt-2025-q27",
+      "eng10-ngt-2025-q28"
+    ],
+    "createdAt": "2026-12-16T00:00:00.000Z",
+    "dataSource": "r2",
+    "externalDataPath": "exams/grade10/english/eng10-so1-ngt-2025-ck1/exam.json"
+  },
+  "blueprint": {
+    "id": "eng10-blueprint-so1-ngt-2025-ck1",
+    "subjectId": "english",
+    "title": "Kiểm tra Cuối học kỳ I (Mã 001) – THPT Số 1 Ngô Gia Tự (2025–2026)",
+    "kind": "final",
+    "focus": "mixed",
+    "semester": 1,
+    "duration": 40,
+    "totalPoints": 8,
+    "scopeTopicIds": [
+      "eng10-listening-extension",
+      "eng10-t1",
+      "eng10-t2",
+      "eng10-t3",
+      "eng10-t4",
+      "eng10-t5"
+    ],
+    "topicWeights": {
+      "eng10-listening-extension": 0.25,
+      "eng10-t4": 0.156,
+      "eng10-t1": 0.031,
+      "eng10-t5": 0.219,
+      "eng10-t3": 0.094,
+      "eng10-t2": 0.25
+    },
+    "outcomeIds": [
+      "eng10-lo-u4-listening",
+      "eng10-lo-u5-listening",
+      "eng10-lo-u2-reading",
+      "eng10-lo-u4-writing"
+    ],
+    "competencyWeights": {
+      "english_listening": 0.25,
+      "english_language_knowledge": 0.25,
+      "english_reading": 0.25,
+      "english_writing": 0.25
+    },
+    "difficultyWeights": {
+      "easy": 0.531,
+      "medium": 0.406,
+      "hard": 0.063
+    },
+    "sections": [
+      {
+        "id": "listening",
+        "title": "A. Listening (Task 1–2)",
+        "itemCount": 8,
+        "points": 2,
+        "responseType": "multiple_choice"
+      },
+      {
+        "id": "language",
+        "title": "A. Language & Vocabulary (Task 3)",
+        "itemCount": 8,
+        "points": 2,
+        "responseType": "multiple_choice"
+      },
+      {
+        "id": "reading",
+        "title": "A. Reading (Task 4–5)",
+        "itemCount": 8,
+        "points": 2,
+        "responseType": "multiple_choice"
+      },
+      {
+        "id": "writing",
+        "title": "B. Writing Section",
+        "itemCount": 4,
+        "points": 2,
+        "responseType": "short_answer"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "eng10-ngt-2025-q01",
+      "subjectId": "english",
+      "topicId": "eng10-listening-extension",
+      "questionTypeId": "eng10-skill-qt-u4-listening",
+      "content": "Decide whether the statement is True (A) or False (B):\nHeart to Heart Charity is a non-profit organisation.",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Đắk Lắk",
+      "year": 2025,
+      "responseType": "single_choice",
+      "points": 0.25,
+      "outcomeIds": [],
+      "competency": "english_listening",
+      "cognitiveLevel": "recognition",
+      "stimulus": {
+        "id": "eng10-ngt-2025-stim-l1",
+        "title": "Listening Task 1: Heart to Heart Charity Announcement (Questions 1–4)",
+        "audioText": "This is a public service announcement for the Heart to Heart Charity. We are a non-profit organisation that helps people in need. As the Tet holiday approaches, we are asking you to think of those in our community who need help. Even today, we have unbelievable problems in our community. Many children and adults are hungry, cold and sick every day. Our goal here at Heart to Heart Charity is to help those people. To do this, we need your help. To help, you can do one of three easy things. First, you can donate food and clothes to our organisation. Your food and clothing will go straight to someone who needs it. Second, you can donate money to our organisation. We will only use your money to buy food, clothes, and medicine for the needy. Or last, you can donate your time and work in the office. We always need new volunteers. Your donation of any kind will always be welcome. So please contact us at 15 Ha Thanh Street. We are open from 8.30 a.m. to 10 p.m. every day.",
+        "audioLanguage": "en-US",
+        "audioPlaybackRate": 0.92
+      },
+      "options": [
+        "A. True",
+        "B. False"
+      ],
+      "correctAnswer": "A",
+      "acceptedAnswers": [
+        "A",
+        "a"
+      ]
+    },
+    {
+      "id": "eng10-ngt-2025-q02",
+      "subjectId": "english",
+      "topicId": "eng10-listening-extension",
+      "questionTypeId": "eng10-skill-qt-u4-listening",
+      "content": "Decide whether the statement is True (A) or False (B):\nFew children or adults in our community are hungry, cold, or sick nowadays.",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Đắk Lắk",
+      "year": 2025,
+      "responseType": "single_choice",
+      "points": 0.25,
+      "outcomeIds": [],
+      "competency": "english_listening",
+      "cognitiveLevel": "recognition",
+      "stimulus": {
+        "id": "eng10-ngt-2025-stim-l1",
+        "title": "Listening Task 1: Heart to Heart Charity Announcement (Questions 1–4)",
+        "audioText": "This is a public service announcement for the Heart to Heart Charity. We are a non-profit organisation that helps people in need. As the Tet holiday approaches, we are asking you to think of those in our community who need help. Even today, we have unbelievable problems in our community. Many children and adults are hungry, cold and sick every day. Our goal here at Heart to Heart Charity is to help those people. To do this, we need your help. To help, you can do one of three easy things. First, you can donate food and clothes to our organisation. Your food and clothing will go straight to someone who needs it. Second, you can donate money to our organisation. We will only use your money to buy food, clothes, and medicine for the needy. Or last, you can donate your time and work in the office. We always need new volunteers. Your donation of any kind will always be welcome. So please contact us at 15 Ha Thanh Street. We are open from 8.30 a.m. to 10 p.m. every day.",
+        "audioLanguage": "en-US",
+        "audioPlaybackRate": 0.92
+      },
+      "options": [
+        "A. True",
+        "B. False"
+      ],
+      "correctAnswer": "B",
+      "acceptedAnswers": [
+        "B",
+        "b"
+      ]
+    },
+    {
+      "id": "eng10-ngt-2025-q03",
+      "subjectId": "english",
+      "topicId": "eng10-listening-extension",
+      "questionTypeId": "eng10-skill-qt-u4-listening",
+      "content": "Decide whether the statement is True (A) or False (B):\nYou can donate food but not clothes.",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Đắk Lắk",
+      "year": 2025,
+      "responseType": "single_choice",
+      "points": 0.25,
+      "outcomeIds": [],
+      "competency": "english_listening",
+      "cognitiveLevel": "recognition",
+      "stimulus": {
+        "id": "eng10-ngt-2025-stim-l1",
+        "title": "Listening Task 1: Heart to Heart Charity Announcement (Questions 1–4)",
+        "audioText": "This is a public service announcement for the Heart to Heart Charity. We are a non-profit organisation that helps people in need. As the Tet holiday approaches, we are asking you to think of those in our community who need help. Even today, we have unbelievable problems in our community. Many children and adults are hungry, cold and sick every day. Our goal here at Heart to Heart Charity is to help those people. To do this, we need your help. To help, you can do one of three easy things. First, you can donate food and clothes to our organisation. Your food and clothing will go straight to someone who needs it. Second, you can donate money to our organisation. We will only use your money to buy food, clothes, and medicine for the needy. Or last, you can donate your time and work in the office. We always need new volunteers. Your donation of any kind will always be welcome. So please contact us at 15 Ha Thanh Street. We are open from 8.30 a.m. to 10 p.m. every day.",
+        "audioLanguage": "en-US",
+        "audioPlaybackRate": 0.92
+      },
+      "options": [
+        "A. True",
+        "B. False"
+      ],
+      "correctAnswer": "B",
+      "acceptedAnswers": [
+        "B",
+        "b"
+      ]
+    },
+    {
+      "id": "eng10-ngt-2025-q04",
+      "subjectId": "english",
+      "topicId": "eng10-listening-extension",
+      "questionTypeId": "eng10-skill-qt-u4-listening",
+      "content": "Decide whether the statement is True (A) or False (B):\nYou can donate time and work in the office of this organisation.",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Đắk Lắk",
+      "year": 2025,
+      "responseType": "single_choice",
+      "points": 0.25,
+      "outcomeIds": [],
+      "competency": "english_listening",
+      "cognitiveLevel": "recognition",
+      "stimulus": {
+        "id": "eng10-ngt-2025-stim-l1",
+        "title": "Listening Task 1: Heart to Heart Charity Announcement (Questions 1–4)",
+        "audioText": "This is a public service announcement for the Heart to Heart Charity. We are a non-profit organisation that helps people in need. As the Tet holiday approaches, we are asking you to think of those in our community who need help. Even today, we have unbelievable problems in our community. Many children and adults are hungry, cold and sick every day. Our goal here at Heart to Heart Charity is to help those people. To do this, we need your help. To help, you can do one of three easy things. First, you can donate food and clothes to our organisation. Your food and clothing will go straight to someone who needs it. Second, you can donate money to our organisation. We will only use your money to buy food, clothes, and medicine for the needy. Or last, you can donate your time and work in the office. We always need new volunteers. Your donation of any kind will always be welcome. So please contact us at 15 Ha Thanh Street. We are open from 8.30 a.m. to 10 p.m. every day.",
+        "audioLanguage": "en-US",
+        "audioPlaybackRate": 0.92
+      },
+      "options": [
+        "A. True",
+        "B. False"
+      ],
+      "correctAnswer": "A",
+      "acceptedAnswers": [
+        "A",
+        "a"
+      ]
+    },
+    {
+      "id": "eng10-ngt-2025-q05",
+      "subjectId": "english",
+      "topicId": "eng10-listening-extension",
+      "questionTypeId": "eng10-skill-qt-u5-listening",
+      "content": "When was the first long-distance network between two computers created?",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Đắk Lắk",
+      "year": 2025,
+      "responseType": "single_choice",
+      "points": 0.25,
+      "outcomeIds": [],
+      "competency": "english_listening",
+      "cognitiveLevel": "recognition",
+      "stimulus": {
+        "id": "eng10-ngt-2025-stim-l2",
+        "title": "Listening Task 2: History of the Internet (Questions 5–8)",
+        "audioText": "Throughout history, humans have invented many things to make our lives easier. We invented computers to help us do complicated tasks. Later, the internet was invented to help connect people more easily. Originally, the idea of creating the internet came about in the 1960s. In 1969, two research teams at the University of California and Stanford Research Institute in the USA created a long-distance network between two computers. A message saying “login” was sent from one computer to the other. It wasn't a total success. Only the letters “i” and “o” were sent, and then the system crashed. An hour later, however, they tried again, and the full message was sent successfully. In 1974, American scientists, Vinton Cerf and Bob Kahn, developed the first internet protocol, which is a set of rules that allow computers to communicate with each other. This was the basis for the internet as we know it today. In 1989, British scientist Tim Berners-Lee invented the World Wide Web or WWW. This allowed everyone to share information easily on the internet. When you use the internet, it's very likely that you're using his invention to access the information.",
+        "audioLanguage": "en-US",
+        "audioPlaybackRate": 0.92
+      },
+      "options": [
+        "A. 1959",
+        "B. 1969",
+        "C. 1974",
+        "D. 1989"
+      ],
+      "correctAnswer": "B",
+      "acceptedAnswers": [
+        "B",
+        "b"
+      ]
+    },
+    {
+      "id": "eng10-ngt-2025-q06",
+      "subjectId": "english",
+      "topicId": "eng10-listening-extension",
+      "questionTypeId": "eng10-skill-qt-u5-listening",
+      "content": "What happened when the message “login” was first sent?",
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "Đắk Lắk",
+      "year": 2025,
+      "responseType": "single_choice",
+      "points": 0.25,
+      "outcomeIds": [],
+      "competency": "english_listening",
+      "cognitiveLevel": "understanding",
+      "stimulus": {
+        "id": "eng10-ngt-2025-stim-l2",
+        "title": "Listening Task 2: History of the Internet (Questions 5–8)",
+        "audioText": "Throughout history, humans have invented many things to make our lives easier. We invented computers to help us do complicated tasks. Later, the internet was invented to help connect people more easily. Originally, the idea of creating the internet came about in the 1960s. In 1969, two research teams at the University of California and Stanford Research Institute in the USA created a long-distance network between two computers. A message saying “login” was sent from one computer to the other. It wasn't a total success. Only the letters “i” and “o” were sent, and then the system crashed. An hour later, however, they tried again, and the full message was sent successfully. In 1974, American scientists, Vinton Cerf and Bob Kahn, developed the first internet protocol, which is a set of rules that allow computers to communicate with each other. This was the basis for the internet as we know it today. In 1989, British scientist Tim Berners-Lee invented the World Wide Web or WWW. This allowed everyone to share information easily on the internet. When you use the internet, it's very likely that you're using his invention to access the information.",
+        "audioLanguage": "en-US",
+        "audioPlaybackRate": 0.92
+      },
+      "options": [
+        "A. The whole message was sent successfully.",
+        "B. No letters were sent.",
+        "C. Only part of the message was sent before the system crashed.",
+        "D. The computers stopped working permanently."
+      ],
+      "correctAnswer": "C",
+      "acceptedAnswers": [
+        "C",
+        "c"
+      ]
+    },
+    {
+      "id": "eng10-ngt-2025-q07",
+      "subjectId": "english",
+      "topicId": "eng10-listening-extension",
+      "questionTypeId": "eng10-skill-qt-u5-listening",
+      "content": "Who invented the World Wide Web (WWW)?",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Đắk Lắk",
+      "year": 2025,
+      "responseType": "single_choice",
+      "points": 0.25,
+      "outcomeIds": [],
+      "competency": "english_listening",
+      "cognitiveLevel": "recognition",
+      "stimulus": {
+        "id": "eng10-ngt-2025-stim-l2",
+        "title": "Listening Task 2: History of the Internet (Questions 5–8)",
+        "audioText": "Throughout history, humans have invented many things to make our lives easier. We invented computers to help us do complicated tasks. Later, the internet was invented to help connect people more easily. Originally, the idea of creating the internet came about in the 1960s. In 1969, two research teams at the University of California and Stanford Research Institute in the USA created a long-distance network between two computers. A message saying “login” was sent from one computer to the other. It wasn't a total success. Only the letters “i” and “o” were sent, and then the system crashed. An hour later, however, they tried again, and the full message was sent successfully. In 1974, American scientists, Vinton Cerf and Bob Kahn, developed the first internet protocol, which is a set of rules that allow computers to communicate with each other. This was the basis for the internet as we know it today. In 1989, British scientist Tim Berners-Lee invented the World Wide Web or WWW. This allowed everyone to share information easily on the internet. When you use the internet, it's very likely that you're using his invention to access the information.",
+        "audioLanguage": "en-US",
+        "audioPlaybackRate": 0.92
+      },
+      "options": [
+        "A. Vinton Cerf",
+        "B. Bob Kahn",
+        "C. A research team at Stanford",
+        "D. Tim Berners-Lee"
+      ],
+      "correctAnswer": "D",
+      "acceptedAnswers": [
+        "D",
+        "d"
+      ]
+    },
+    {
+      "id": "eng10-ngt-2025-q08",
+      "subjectId": "english",
+      "topicId": "eng10-listening-extension",
+      "questionTypeId": "eng10-skill-qt-u5-listening",
+      "content": "What is the purpose of the internet protocol developed in 1974?",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Đắk Lắk",
+      "year": 2025,
+      "responseType": "single_choice",
+      "points": 0.25,
+      "outcomeIds": [],
+      "competency": "english_listening",
+      "cognitiveLevel": "recognition",
+      "stimulus": {
+        "id": "eng10-ngt-2025-stim-l2",
+        "title": "Listening Task 2: History of the Internet (Questions 5–8)",
+        "audioText": "Throughout history, humans have invented many things to make our lives easier. We invented computers to help us do complicated tasks. Later, the internet was invented to help connect people more easily. Originally, the idea of creating the internet came about in the 1960s. In 1969, two research teams at the University of California and Stanford Research Institute in the USA created a long-distance network between two computers. A message saying “login” was sent from one computer to the other. It wasn't a total success. Only the letters “i” and “o” were sent, and then the system crashed. An hour later, however, they tried again, and the full message was sent successfully. In 1974, American scientists, Vinton Cerf and Bob Kahn, developed the first internet protocol, which is a set of rules that allow computers to communicate with each other. This was the basis for the internet as we know it today. In 1989, British scientist Tim Berners-Lee invented the World Wide Web or WWW. This allowed everyone to share information easily on the internet. When you use the internet, it's very likely that you're using his invention to access the information.",
+        "audioLanguage": "en-US",
+        "audioPlaybackRate": 0.92
+      },
+      "options": [
+        "A. To help computers communicate",
+        "B. To store information",
+        "C. To repair computer networks",
+        "D. To create new websites"
+      ],
+      "correctAnswer": "A",
+      "acceptedAnswers": [
+        "A",
+        "a"
+      ]
+    },
+    {
+      "id": "eng10-ngt-2025-q09",
+      "subjectId": "english",
+      "topicId": "eng10-t4",
+      "questionTypeId": "eng10-qt5",
+      "content": "Last summer, while I ________ the shopping mall, I ________ an advertisement for volunteers.",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Đắk Lắk",
+      "year": 2025,
+      "responseType": "single_choice",
+      "points": 0.25,
+      "outcomeIds": [],
+      "competency": "english_language_knowledge",
+      "cognitiveLevel": "recognition",
+      "options": [
+        "A. am going to /see",
+        "B. went/saw",
+        "C. was going to/saw",
+        "D. go to/see"
+      ],
+      "correctAnswer": "C",
+      "acceptedAnswers": [
+        "C",
+        "c"
+      ]
+    },
+    {
+      "id": "eng10-ngt-2025-q10",
+      "subjectId": "english",
+      "topicId": "eng10-t1",
+      "questionTypeId": "eng10-qt1",
+      "content": "Monica ________ with her sister at the moment until she finds a flat.",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Đắk Lắk",
+      "year": 2025,
+      "responseType": "single_choice",
+      "points": 0.25,
+      "outcomeIds": [],
+      "competency": "english_language_knowledge",
+      "cognitiveLevel": "recognition",
+      "options": [
+        "A. stays",
+        "B. is staying",
+        "C. will stay",
+        "D. is going to stay"
+      ],
+      "correctAnswer": "B",
+      "acceptedAnswers": [
+        "B",
+        "b"
+      ]
+    },
+    {
+      "id": "eng10-ngt-2025-q11",
+      "subjectId": "english",
+      "topicId": "eng10-t5",
+      "questionTypeId": "eng10-qt6",
+      "content": "J.K. Rowling’s “Harry Potter” books ________ in many countries so far.",
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "Đắk Lắk",
+      "year": 2025,
+      "responseType": "single_choice",
+      "points": 0.25,
+      "outcomeIds": [],
+      "competency": "english_language_knowledge",
+      "cognitiveLevel": "understanding",
+      "options": [
+        "A. has been published",
+        "B. have been published",
+        "C. was published",
+        "D. were published"
+      ],
+      "correctAnswer": "B",
+      "acceptedAnswers": [
+        "B",
+        "b"
+      ]
+    },
+    {
+      "id": "eng10-ngt-2025-q12",
+      "subjectId": "english",
+      "topicId": "eng10-t3",
+      "questionTypeId": "eng10-qt4",
+      "content": "Mai and Lan decided ________ an online course on Information Technology.",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Đắk Lắk",
+      "year": 2025,
+      "responseType": "single_choice",
+      "points": 0.25,
+      "outcomeIds": [],
+      "competency": "english_language_knowledge",
+      "cognitiveLevel": "recognition",
+      "options": [
+        "A. to take",
+        "B. taking",
+        "C. take",
+        "D. to taking"
+      ],
+      "correctAnswer": "A",
+      "acceptedAnswers": [
+        "A",
+        "a"
+      ]
+    },
+    {
+      "id": "eng10-ngt-2025-q13",
+      "subjectId": "english",
+      "topicId": "eng10-t4",
+      "questionTypeId": "eng10-qt12",
+      "content": "People say that artists need to be more ________ when receiving donations from their fans.",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Đắk Lắk",
+      "year": 2025,
+      "responseType": "single_choice",
+      "points": 0.25,
+      "outcomeIds": [],
+      "competency": "english_language_knowledge",
+      "cognitiveLevel": "recognition",
+      "options": [
+        "A. careful",
+        "B. careless",
+        "C. carelessly",
+        "D. carefully"
+      ],
+      "correctAnswer": "A",
+      "acceptedAnswers": [
+        "A",
+        "a"
+      ]
+    },
+    {
+      "id": "eng10-ngt-2025-q14",
+      "subjectId": "english",
+      "topicId": "eng10-t5",
+      "questionTypeId": "eng10-qt13",
+      "content": "You need to install a new ________ to view these files on your laptop.",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Đắk Lắk",
+      "year": 2025,
+      "responseType": "single_choice",
+      "points": 0.25,
+      "outcomeIds": [],
+      "competency": "english_language_knowledge",
+      "cognitiveLevel": "recognition",
+      "options": [
+        "A. software",
+        "B. tablet",
+        "C. hardware",
+        "D. device"
+      ],
+      "correctAnswer": "A",
+      "acceptedAnswers": [
+        "A",
+        "a"
+      ]
+    },
+    {
+      "id": "eng10-ngt-2025-q15",
+      "subjectId": "english",
+      "topicId": "eng10-t4",
+      "questionTypeId": "eng10-qt12",
+      "content": "Volunteer work is a great way to ________ experience in a broad range of fields.",
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "Đắk Lắk",
+      "year": 2025,
+      "responseType": "single_choice",
+      "points": 0.25,
+      "outcomeIds": [],
+      "competency": "english_language_knowledge",
+      "cognitiveLevel": "understanding",
+      "options": [
+        "A. take",
+        "B. gain",
+        "C. do",
+        "D. take"
+      ],
+      "correctAnswer": "B",
+      "acceptedAnswers": [
+        "B",
+        "b"
+      ]
+    },
+    {
+      "id": "eng10-ngt-2025-q16",
+      "subjectId": "english",
+      "topicId": "eng10-t5",
+      "questionTypeId": "eng10-qt13",
+      "content": "________ intelligence allows computers to copy human behaviour.",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Đắk Lắk",
+      "year": 2025,
+      "responseType": "single_choice",
+      "points": 0.25,
+      "outcomeIds": [],
+      "competency": "english_language_knowledge",
+      "cognitiveLevel": "recognition",
+      "options": [
+        "A. Valuable",
+        "B. Useful",
+        "C. Artificial",
+        "D. Helpful"
+      ],
+      "correctAnswer": "C",
+      "acceptedAnswers": [
+        "C",
+        "c"
+      ]
+    },
+    {
+      "id": "eng10-ngt-2025-q17",
+      "subjectId": "english",
+      "topicId": "eng10-t2",
+      "questionTypeId": "eng10-skill-qt-u2-reading",
+      "content": "Choose the option that best fits blank (17) in \"Natural Disasters in Vietnam\".",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Đắk Lắk",
+      "year": 2025,
+      "responseType": "single_choice",
+      "points": 0.25,
+      "outcomeIds": [],
+      "competency": "english_reading",
+      "cognitiveLevel": "recognition",
+      "stimulus": {
+        "id": "eng10-ngt-2025-stim-r1",
+        "title": "Natural Disasters in Vietnam",
+        "content": "Vietnam has endured a very difficult year with (17)________ weather. From early 2025 to the present, a lot of storms, floods and landslides have hit many areas from the north to the south, including Ha Giang, Thai Nguyen, Bac Ninh, Ha Noi, Thanh Hoa, Nghe An, Quang Tri, Hue, Da Nang, Quang Ngai, Gia Lai, Dak Lak, Khanh Hoa, and Lam Dong. The latest numbers show that 409 people are dead or missing and 727 others are injured. (18)________, over 337,000 houses and 553,417 hectares of rice and crops and 376,792 hectares of other plantations have been destroyed. Total economic losses are (19)________ at 85.099 trillion VND. For comparison, the year 2024 had more deaths (519 people), but the cost of the damage was much lower (3.9 trillion VND).\n\nAs of late November 2025, nineteen storms have entered the East Sea this year. Fourteen of them were strong typhoons. This number is almost a record. The last record was (20)________ 2017."
+      },
+      "options": [
+        "A. nice",
+        "B. good",
+        "C. bad",
+        "D. lovely"
+      ],
+      "correctAnswer": "C",
+      "acceptedAnswers": [
+        "C",
+        "c"
+      ]
+    },
+    {
+      "id": "eng10-ngt-2025-q18",
+      "subjectId": "english",
+      "topicId": "eng10-t2",
+      "questionTypeId": "eng10-skill-qt-u2-reading",
+      "content": "Choose the option that best fits blank (18) in \"Natural Disasters in Vietnam\".",
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "Đắk Lắk",
+      "year": 2025,
+      "responseType": "single_choice",
+      "points": 0.25,
+      "outcomeIds": [],
+      "competency": "english_reading",
+      "cognitiveLevel": "understanding",
+      "stimulus": {
+        "id": "eng10-ngt-2025-stim-r1",
+        "title": "Natural Disasters in Vietnam",
+        "content": "Vietnam has endured a very difficult year with (17)________ weather. From early 2025 to the present, a lot of storms, floods and landslides have hit many areas from the north to the south, including Ha Giang, Thai Nguyen, Bac Ninh, Ha Noi, Thanh Hoa, Nghe An, Quang Tri, Hue, Da Nang, Quang Ngai, Gia Lai, Dak Lak, Khanh Hoa, and Lam Dong. The latest numbers show that 409 people are dead or missing and 727 others are injured. (18)________, over 337,000 houses and 553,417 hectares of rice and crops and 376,792 hectares of other plantations have been destroyed. Total economic losses are (19)________ at 85.099 trillion VND. For comparison, the year 2024 had more deaths (519 people), but the cost of the damage was much lower (3.9 trillion VND).\n\nAs of late November 2025, nineteen storms have entered the East Sea this year. Fourteen of them were strong typhoons. This number is almost a record. The last record was (20)________ 2017."
+      },
+      "options": [
+        "A. Moreover",
+        "B. Because",
+        "C. Although",
+        "D. However"
+      ],
+      "correctAnswer": "A",
+      "acceptedAnswers": [
+        "A",
+        "a"
+      ]
+    },
+    {
+      "id": "eng10-ngt-2025-q19",
+      "subjectId": "english",
+      "topicId": "eng10-t2",
+      "questionTypeId": "eng10-skill-qt-u2-reading",
+      "content": "Choose the option that best fits blank (19) in \"Natural Disasters in Vietnam\".",
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "Đắk Lắk",
+      "year": 2025,
+      "responseType": "single_choice",
+      "points": 0.25,
+      "outcomeIds": [],
+      "competency": "english_reading",
+      "cognitiveLevel": "understanding",
+      "stimulus": {
+        "id": "eng10-ngt-2025-stim-r1",
+        "title": "Natural Disasters in Vietnam",
+        "content": "Vietnam has endured a very difficult year with (17)________ weather. From early 2025 to the present, a lot of storms, floods and landslides have hit many areas from the north to the south, including Ha Giang, Thai Nguyen, Bac Ninh, Ha Noi, Thanh Hoa, Nghe An, Quang Tri, Hue, Da Nang, Quang Ngai, Gia Lai, Dak Lak, Khanh Hoa, and Lam Dong. The latest numbers show that 409 people are dead or missing and 727 others are injured. (18)________, over 337,000 houses and 553,417 hectares of rice and crops and 376,792 hectares of other plantations have been destroyed. Total economic losses are (19)________ at 85.099 trillion VND. For comparison, the year 2024 had more deaths (519 people), but the cost of the damage was much lower (3.9 trillion VND).\n\nAs of late November 2025, nineteen storms have entered the East Sea this year. Fourteen of them were strong typhoons. This number is almost a record. The last record was (20)________ 2017."
+      },
+      "options": [
+        "A. planted",
+        "B. damaged",
+        "C. polluted",
+        "D. estimated"
+      ],
+      "correctAnswer": "D",
+      "acceptedAnswers": [
+        "D",
+        "d"
+      ]
+    },
+    {
+      "id": "eng10-ngt-2025-q20",
+      "subjectId": "english",
+      "topicId": "eng10-t2",
+      "questionTypeId": "eng10-skill-qt-u2-reading",
+      "content": "Choose the option that best fits blank (20) in \"Natural Disasters in Vietnam\".",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Đắk Lắk",
+      "year": 2025,
+      "responseType": "single_choice",
+      "points": 0.25,
+      "outcomeIds": [],
+      "competency": "english_reading",
+      "cognitiveLevel": "recognition",
+      "stimulus": {
+        "id": "eng10-ngt-2025-stim-r1",
+        "title": "Natural Disasters in Vietnam",
+        "content": "Vietnam has endured a very difficult year with (17)________ weather. From early 2025 to the present, a lot of storms, floods and landslides have hit many areas from the north to the south, including Ha Giang, Thai Nguyen, Bac Ninh, Ha Noi, Thanh Hoa, Nghe An, Quang Tri, Hue, Da Nang, Quang Ngai, Gia Lai, Dak Lak, Khanh Hoa, and Lam Dong. The latest numbers show that 409 people are dead or missing and 727 others are injured. (18)________, over 337,000 houses and 553,417 hectares of rice and crops and 376,792 hectares of other plantations have been destroyed. Total economic losses are (19)________ at 85.099 trillion VND. For comparison, the year 2024 had more deaths (519 people), but the cost of the damage was much lower (3.9 trillion VND).\n\nAs of late November 2025, nineteen storms have entered the East Sea this year. Fourteen of them were strong typhoons. This number is almost a record. The last record was (20)________ 2017."
+      },
+      "options": [
+        "A. in",
+        "B. on",
+        "C. to",
+        "D. at"
+      ],
+      "correctAnswer": "A",
+      "acceptedAnswers": [
+        "A",
+        "a"
+      ]
+    },
+    {
+      "id": "eng10-ngt-2025-q21",
+      "subjectId": "english",
+      "topicId": "eng10-t2",
+      "questionTypeId": "eng10-skill-qt-u2-reading",
+      "content": "What is the main idea of this text?",
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "Đắk Lắk",
+      "year": 2025,
+      "responseType": "single_choice",
+      "points": 0.25,
+      "outcomeIds": [],
+      "competency": "english_reading",
+      "cognitiveLevel": "understanding",
+      "stimulus": {
+        "id": "eng10-ngt-2025-stim-r2",
+        "title": "Living Green",
+        "content": "Every day, we have chances to help the environment. Small actions can make a big difference. Here are some easy ways to improve the environment.\n\nFirstly, we should try to reduce, reuse, and recycle. Reducing waste by using fewer plastic bags and bottles is an easy start. Instead, we should use reusable bags and water bottles. **Recycling** paper, plastic, and glass items is another great way to reduce waste.\n\nSecondly, we can help by saving energy. We should turn off lights and unplug electronics when they are not in use. This saves energy and reduces pollution from power plants. Walking, biking, or using public transport instead of driving can also reduce air pollution.\n\nAnother way to protect the environment is to plant trees. Trees clean the air, give shade, and provide homes for animals. You could even plant a tree in your garden or help in a local park.\n\nFinally, let's support eco-friendly products. Try to buy things that are made from recycled materials or that have minimal packaging. By supporting these products, we encourage companies to care for the planet.\n\nIn conclusion, everyone can help improve the environment by making small changes in daily life. These simple actions can lead to a cleaner, healthier planet."
+      },
+      "options": [
+        "A. We should drive more to save energy",
+        "B. People should use plastic bags more often",
+        "C. We can help the environment with small actions",
+        "D. Recycling is not important"
+      ],
+      "correctAnswer": "C",
+      "acceptedAnswers": [
+        "C",
+        "c"
+      ]
+    },
+    {
+      "id": "eng10-ngt-2025-q22",
+      "subjectId": "english",
+      "topicId": "eng10-t2",
+      "questionTypeId": "eng10-skill-qt-u2-reading",
+      "content": "What is one way to reduce waste?",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Đắk Lắk",
+      "year": 2025,
+      "responseType": "single_choice",
+      "points": 0.25,
+      "outcomeIds": [],
+      "competency": "english_reading",
+      "cognitiveLevel": "recognition",
+      "stimulus": {
+        "id": "eng10-ngt-2025-stim-r2",
+        "title": "Living Green",
+        "content": "Every day, we have chances to help the environment. Small actions can make a big difference. Here are some easy ways to improve the environment.\n\nFirstly, we should try to reduce, reuse, and recycle. Reducing waste by using fewer plastic bags and bottles is an easy start. Instead, we should use reusable bags and water bottles. **Recycling** paper, plastic, and glass items is another great way to reduce waste.\n\nSecondly, we can help by saving energy. We should turn off lights and unplug electronics when they are not in use. This saves energy and reduces pollution from power plants. Walking, biking, or using public transport instead of driving can also reduce air pollution.\n\nAnother way to protect the environment is to plant trees. Trees clean the air, give shade, and provide homes for animals. You could even plant a tree in your garden or help in a local park.\n\nFinally, let's support eco-friendly products. Try to buy things that are made from recycled materials or that have minimal packaging. By supporting these products, we encourage companies to care for the planet.\n\nIn conclusion, everyone can help improve the environment by making small changes in daily life. These simple actions can lead to a cleaner, healthier planet."
+      },
+      "options": [
+        "A. Using more plastic bags",
+        "B. Using reusable bags",
+        "C. Buying more paper",
+        "D. Drinking bottled water"
+      ],
+      "correctAnswer": "B",
+      "acceptedAnswers": [
+        "B",
+        "b"
+      ]
+    },
+    {
+      "id": "eng10-ngt-2025-q23",
+      "subjectId": "english",
+      "topicId": "eng10-t2",
+      "questionTypeId": "eng10-skill-qt-u2-reading",
+      "content": "The word “recycling” in paragraph 2 is CLOSEST in meaning to ________.",
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "Đắk Lắk",
+      "year": 2025,
+      "responseType": "single_choice",
+      "points": 0.25,
+      "outcomeIds": [],
+      "competency": "english_reading",
+      "cognitiveLevel": "understanding",
+      "stimulus": {
+        "id": "eng10-ngt-2025-stim-r2",
+        "title": "Living Green",
+        "content": "Every day, we have chances to help the environment. Small actions can make a big difference. Here are some easy ways to improve the environment.\n\nFirstly, we should try to reduce, reuse, and recycle. Reducing waste by using fewer plastic bags and bottles is an easy start. Instead, we should use reusable bags and water bottles. **Recycling** paper, plastic, and glass items is another great way to reduce waste.\n\nSecondly, we can help by saving energy. We should turn off lights and unplug electronics when they are not in use. This saves energy and reduces pollution from power plants. Walking, biking, or using public transport instead of driving can also reduce air pollution.\n\nAnother way to protect the environment is to plant trees. Trees clean the air, give shade, and provide homes for animals. You could even plant a tree in your garden or help in a local park.\n\nFinally, let's support eco-friendly products. Try to buy things that are made from recycled materials or that have minimal packaging. By supporting these products, we encourage companies to care for the planet.\n\nIn conclusion, everyone can help improve the environment by making small changes in daily life. These simple actions can lead to a cleaner, healthier planet."
+      },
+      "options": [
+        "A. Throwing things away",
+        "B. Using things just once",
+        "C. Making new things from old items",
+        "D. Buying new items"
+      ],
+      "correctAnswer": "C",
+      "acceptedAnswers": [
+        "C",
+        "c"
+      ]
+    },
+    {
+      "id": "eng10-ngt-2025-q24",
+      "subjectId": "english",
+      "topicId": "eng10-t2",
+      "questionTypeId": "eng10-skill-qt-u2-reading",
+      "content": "Why is using public transport suggested?",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Đắk Lắk",
+      "year": 2025,
+      "responseType": "single_choice",
+      "points": 0.25,
+      "outcomeIds": [],
+      "competency": "english_reading",
+      "cognitiveLevel": "recognition",
+      "stimulus": {
+        "id": "eng10-ngt-2025-stim-r2",
+        "title": "Living Green",
+        "content": "Every day, we have chances to help the environment. Small actions can make a big difference. Here are some easy ways to improve the environment.\n\nFirstly, we should try to reduce, reuse, and recycle. Reducing waste by using fewer plastic bags and bottles is an easy start. Instead, we should use reusable bags and water bottles. **Recycling** paper, plastic, and glass items is another great way to reduce waste.\n\nSecondly, we can help by saving energy. We should turn off lights and unplug electronics when they are not in use. This saves energy and reduces pollution from power plants. Walking, biking, or using public transport instead of driving can also reduce air pollution.\n\nAnother way to protect the environment is to plant trees. Trees clean the air, give shade, and provide homes for animals. You could even plant a tree in your garden or help in a local park.\n\nFinally, let's support eco-friendly products. Try to buy things that are made from recycled materials or that have minimal packaging. By supporting these products, we encourage companies to care for the planet.\n\nIn conclusion, everyone can help improve the environment by making small changes in daily life. These simple actions can lead to a cleaner, healthier planet."
+      },
+      "options": [
+        "A. It costs a lot of money",
+        "B. It reduces air pollution",
+        "C. It is faster than driving",
+        "D. It uses more energy"
+      ],
+      "correctAnswer": "B",
+      "acceptedAnswers": [
+        "B",
+        "b"
+      ]
+    },
+    {
+      "id": "eng10-ngt-2025-q25",
+      "subjectId": "english",
+      "topicId": "eng10-t5",
+      "questionTypeId": "eng10-qt6",
+      "content": "Rewrite the sentence using the given suggestion so that the meaning remains unchanged (only fill in after \"They have\"):\nThey started collecting rubbish three hours ago.\n=> They have ________.",
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "Đắk Lắk",
+      "year": 2025,
+      "responseType": "short_answer",
+      "validatorType": "exact",
+      "points": 0.5,
+      "outcomeIds": [],
+      "competency": "english_writing",
+      "cognitiveLevel": "understanding",
+      "correctAnswer": "collected rubbish for three hours",
+      "acceptedAnswers": [
+        "collected rubbish for three hours",
+        "collected rubbish for 3 hours",
+        "been collecting rubbish for three hours",
+        "been collecting rubbish for 3 hours",
+        "They have collected rubbish for three hours"
+      ]
+    },
+    {
+      "id": "eng10-ngt-2025-q26",
+      "subjectId": "english",
+      "topicId": "eng10-t5",
+      "questionTypeId": "eng10-qt8",
+      "content": "Rewrite the sentence using the given suggestion (only fill in after \"She suggests\"):\nLet’s take part in the local charity organization!\n=> She suggests ________.",
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "Đắk Lắk",
+      "year": 2025,
+      "responseType": "short_answer",
+      "validatorType": "exact",
+      "points": 0.5,
+      "outcomeIds": [],
+      "competency": "english_writing",
+      "cognitiveLevel": "understanding",
+      "correctAnswer": "taking part in the local charity organization",
+      "acceptedAnswers": [
+        "taking part in the local charity organization",
+        "taking part in the local charity organisation",
+        "that we take part in the local charity organization",
+        "we take part in the local charity organization",
+        "She suggests taking part in the local charity organization"
+      ]
+    },
+    {
+      "id": "eng10-ngt-2025-q27",
+      "subjectId": "english",
+      "topicId": "eng10-t4",
+      "questionTypeId": "eng10-skill-qt-u4-writing",
+      "content": "Make a full sentence using the cues given:\nWhile Mary/search/ for employment opportunities, she/find/ a job she/like/ in the advertisement section/ the newspaper.",
+      "difficulty": "hard",
+      "sourceType": "official_exam",
+      "province": "Đắk Lắk",
+      "year": 2025,
+      "responseType": "short_answer",
+      "validatorType": "exact",
+      "points": 0.5,
+      "outcomeIds": [],
+      "competency": "english_writing",
+      "cognitiveLevel": "application",
+      "correctAnswer": "While Mary was searching for employment opportunities, she found a job she liked in the advertisement section of the newspaper.",
+      "acceptedAnswers": [
+        "While Mary was searching for employment opportunities, she found a job she liked in the advertisement section of the newspaper.",
+        "While Mary was searching for employment opportunities, she found a job she liked in the advertisement section of the newspaper",
+        "While Mary was searching for employment opportunities, she found a job that she liked in the advertisement section of the newspaper."
+      ]
+    },
+    {
+      "id": "eng10-ngt-2025-q28",
+      "subjectId": "english",
+      "topicId": "eng10-t3",
+      "questionTypeId": "eng10-qt4",
+      "content": "Make a full sentence using the cues given:\nIt/ be/ not easy/understand how this machine/be/use.",
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "Đắk Lắk",
+      "year": 2025,
+      "responseType": "short_answer",
+      "validatorType": "exact",
+      "points": 0.5,
+      "outcomeIds": [],
+      "competency": "english_writing",
+      "cognitiveLevel": "understanding",
+      "correctAnswer": "It is not easy to understand how this machine is used.",
+      "acceptedAnswers": [
+        "It is not easy to understand how this machine is used.",
+        "It is not easy to understand how this machine is used",
+        "It isn't easy to understand how this machine is used.",
+        "It's not easy to understand how this machine is used."
+      ]
+    }
+  ],
+  "solutions": [
+    {
+      "id": "sol-eng10-ngt-2025-q01",
+      "questionId": "eng10-ngt-2025-q01",
+      "recognition": "Xác định từ khóa ngữ pháp/từ vựng hoặc thông tin trong bài.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Phân tích và đối chiếu đáp án",
+          "explanation": "Trong thông báo nghe có câu: \"We are a non-profit organisation that helps people in need.\" → True (A).\n\nTranscript đối chiếu:\nThis is a public service announcement for the Heart to Heart Charity. We are a non-profit organisation that helps people in need. As the Tet holiday approaches, we are asking you to think of those in our community who need help. Even today, we have unbelievable problems in our community. Many children and adults are hungry, cold and sick every day. Our goal here at Heart to Heart Charity is to help those people. To do this, we need your help. To help, you can do one of three easy things. First, you can donate food and clothes to our organisation. Your food and clothing will go straight to someone who needs it. Second, you can donate money to our organisation. We will only use your money to buy food, clothes, and medicine for the needy. Or last, you can donate your time and work in the office. We always need new volunteers. Your donation of any kind will always be welcome. So please contact us at 15 Ha Thanh Street. We are open from 8.30 a.m. to 10 p.m. every day.",
+          "result": "Chọn A."
+        }
+      ],
+      "finalAnswer": "A",
+      "commonMistakes": [],
+      "reviewSuggestions": []
+    },
+    {
+      "id": "sol-eng10-ngt-2025-q02",
+      "questionId": "eng10-ngt-2025-q02",
+      "recognition": "Xác định từ khóa ngữ pháp/từ vựng hoặc thông tin trong bài.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Phân tích và đối chiếu đáp án",
+          "explanation": "Người nói nêu rõ: \"Many children and adults are hungry, cold and sick every day\" chứ không phải \"Few\" → False (B).",
+          "result": "Chọn B."
+        }
+      ],
+      "finalAnswer": "B",
+      "commonMistakes": [],
+      "reviewSuggestions": []
+    },
+    {
+      "id": "sol-eng10-ngt-2025-q03",
+      "questionId": "eng10-ngt-2025-q03",
+      "recognition": "Xác định từ khóa ngữ pháp/từ vựng hoặc thông tin trong bài.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Phân tích và đối chiếu đáp án",
+          "explanation": "Thông báo mời: \"First, you can donate food and clothes to our organisation.\" (quyên góp cả đồ ăn lẫn quần áo) → False (B).",
+          "result": "Chọn B."
+        }
+      ],
+      "finalAnswer": "B",
+      "commonMistakes": [],
+      "reviewSuggestions": []
+    },
+    {
+      "id": "sol-eng10-ngt-2025-q04",
+      "questionId": "eng10-ngt-2025-q04",
+      "recognition": "Xác định từ khóa ngữ pháp/từ vựng hoặc thông tin trong bài.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Phân tích và đối chiếu đáp án",
+          "explanation": "Người nói đề cập cách thứ ba: \"Or last, you can donate your time and work in the office.\" → True (A).",
+          "result": "Chọn A."
+        }
+      ],
+      "finalAnswer": "A",
+      "commonMistakes": [],
+      "reviewSuggestions": []
+    },
+    {
+      "id": "sol-eng10-ngt-2025-q05",
+      "questionId": "eng10-ngt-2025-q05",
+      "recognition": "Xác định từ khóa ngữ pháp/từ vựng hoặc thông tin trong bài.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Phân tích và đối chiếu đáp án",
+          "explanation": "Trong đoạn nghe: \"In 1969, two research teams at the University of California and Stanford Research Institute in the USA created a long-distance network between two computers.\" → B.\n\nTranscript đối chiếu:\nThroughout history, humans have invented many things to make our lives easier. We invented computers to help us do complicated tasks. Later, the internet was invented to help connect people more easily. Originally, the idea of creating the internet came about in the 1960s. In 1969, two research teams at the University of California and Stanford Research Institute in the USA created a long-distance network between two computers. A message saying “login” was sent from one computer to the other. It wasn't a total success. Only the letters “i” and “o” were sent, and then the system crashed. An hour later, however, they tried again, and the full message was sent successfully. In 1974, American scientists, Vinton Cerf and Bob Kahn, developed the first internet protocol, which is a set of rules that allow computers to communicate with each other. This was the basis for the internet as we know it today. In 1989, British scientist Tim Berners-Lee invented the World Wide Web or WWW. This allowed everyone to share information easily on the internet. When you use the internet, it's very likely that you're using his invention to access the information.",
+          "result": "Chọn B."
+        }
+      ],
+      "finalAnswer": "B",
+      "commonMistakes": [],
+      "reviewSuggestions": []
+    },
+    {
+      "id": "sol-eng10-ngt-2025-q06",
+      "questionId": "eng10-ngt-2025-q06",
+      "recognition": "Xác định từ khóa ngữ pháp/từ vựng hoặc thông tin trong bài.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Phân tích và đối chiếu đáp án",
+          "explanation": "Bản nghe kể: \"Only the letters 'l' and 'o' were sent, and then the system crashed\" (chỉ một phần thông điệp được gửi trước khi hệ thống sập) → C.",
+          "result": "Chọn C."
+        }
+      ],
+      "finalAnswer": "C",
+      "commonMistakes": [],
+      "reviewSuggestions": []
+    },
+    {
+      "id": "sol-eng10-ngt-2025-q07",
+      "questionId": "eng10-ngt-2025-q07",
+      "recognition": "Xác định từ khóa ngữ pháp/từ vựng hoặc thông tin trong bài.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Phân tích và đối chiếu đáp án",
+          "explanation": "Bài nghe nêu: \"In 1989, British scientist Tim Berners-Lee invented the World Wide Web or WWW.\" → D.",
+          "result": "Chọn D."
+        }
+      ],
+      "finalAnswer": "D",
+      "commonMistakes": [],
+      "reviewSuggestions": []
+    },
+    {
+      "id": "sol-eng10-ngt-2025-q08",
+      "questionId": "eng10-ngt-2025-q08",
+      "recognition": "Xác định từ khóa ngữ pháp/từ vựng hoặc thông tin trong bài.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Phân tích và đối chiếu đáp án",
+          "explanation": "Trong bài nghe: \"developed the first internet protocol, which is a set of rules that allow computers to communicate with each other\" → A.",
+          "result": "Chọn A."
+        }
+      ],
+      "finalAnswer": "A",
+      "commonMistakes": [],
+      "reviewSuggestions": []
+    },
+    {
+      "id": "sol-eng10-ngt-2025-q09",
+      "questionId": "eng10-ngt-2025-q09",
+      "recognition": "Xác định từ khóa ngữ pháp/từ vựng hoặc thông tin trong bài.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Phân tích và đối chiếu đáp án",
+          "explanation": "\"Last summer\" chỉ quá khứ; \"while\" đi với hành động đang diễn ra (was going to) và hành động cắt ngang ở quá khứ đơn (saw) → C.",
+          "result": "Chọn C."
+        }
+      ],
+      "finalAnswer": "C",
+      "commonMistakes": [],
+      "reviewSuggestions": []
+    },
+    {
+      "id": "sol-eng10-ngt-2025-q10",
+      "questionId": "eng10-ngt-2025-q10",
+      "recognition": "Xác định từ khóa ngữ pháp/từ vựng hoặc thông tin trong bài.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Phân tích và đối chiếu đáp án",
+          "explanation": "\"at the moment\" diễn tả trạng thái/tình huống tạm thời ở hiện tại → hiện tại tiếp diễn \"is staying\" → B.",
+          "result": "Chọn B."
+        }
+      ],
+      "finalAnswer": "B",
+      "commonMistakes": [],
+      "reviewSuggestions": []
+    },
+    {
+      "id": "sol-eng10-ngt-2025-q11",
+      "questionId": "eng10-ngt-2025-q11",
+      "recognition": "Xác định từ khóa ngữ pháp/từ vựng hoặc thông tin trong bài.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Phân tích và đối chiếu đáp án",
+          "explanation": "\"so far\" (tính đến nay) dùng thì hiện tại hoàn thành; chủ ngữ số nhiều \"books\" + nghĩa bị động (được xuất bản) → \"have been published\" → B.",
+          "result": "Chọn B."
+        }
+      ],
+      "finalAnswer": "B",
+      "commonMistakes": [],
+      "reviewSuggestions": []
+    },
+    {
+      "id": "sol-eng10-ngt-2025-q12",
+      "questionId": "eng10-ngt-2025-q12",
+      "recognition": "Xác định từ khóa ngữ pháp/từ vựng hoặc thông tin trong bài.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Phân tích và đối chiếu đáp án",
+          "explanation": "Cấu trúc cố định: decide + to-V (quyết định làm gì) → to take → A.",
+          "result": "Chọn A."
+        }
+      ],
+      "finalAnswer": "A",
+      "commonMistakes": [],
+      "reviewSuggestions": []
+    },
+    {
+      "id": "sol-eng10-ngt-2025-q13",
+      "questionId": "eng10-ngt-2025-q13",
+      "recognition": "Xác định từ khóa ngữ pháp/từ vựng hoặc thông tin trong bài.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Phân tích và đối chiếu đáp án",
+          "explanation": "Sau động từ \"to be\" cần tính từ; xét nghĩa cần \"cẩn trọng hơn\" khi nhận tiền quyên góp từ người hâm mộ → careful → A.",
+          "result": "Chọn A."
+        }
+      ],
+      "finalAnswer": "A",
+      "commonMistakes": [],
+      "reviewSuggestions": []
+    },
+    {
+      "id": "sol-eng10-ngt-2025-q14",
+      "questionId": "eng10-ngt-2025-q14",
+      "recognition": "Xác định từ khóa ngữ pháp/từ vựng hoặc thông tin trong bài.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Phân tích và đối chiếu đáp án",
+          "explanation": "Động từ \"install\" (cài đặt) để xem tệp trên laptop đi với danh từ \"software\" (phần mềm) → A.",
+          "result": "Chọn A."
+        }
+      ],
+      "finalAnswer": "A",
+      "commonMistakes": [],
+      "reviewSuggestions": []
+    },
+    {
+      "id": "sol-eng10-ngt-2025-q15",
+      "questionId": "eng10-ngt-2025-q15",
+      "recognition": "Xác định từ khóa ngữ pháp/từ vựng hoặc thông tin trong bài.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Phân tích và đối chiếu đáp án",
+          "explanation": "Collocation chuẩn: gain experience (tích lũy kinh nghiệm) → B.",
+          "result": "Chọn B."
+        }
+      ],
+      "finalAnswer": "B",
+      "commonMistakes": [],
+      "reviewSuggestions": []
+    },
+    {
+      "id": "sol-eng10-ngt-2025-q16",
+      "questionId": "eng10-ngt-2025-q16",
+      "recognition": "Xác định từ khóa ngữ pháp/từ vựng hoặc thông tin trong bài.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Phân tích và đối chiếu đáp án",
+          "explanation": "Cụm danh từ cố định: Artificial Intelligence (AI — trí tuệ nhân tạo) → C.",
+          "result": "Chọn C."
+        }
+      ],
+      "finalAnswer": "C",
+      "commonMistakes": [],
+      "reviewSuggestions": []
+    },
+    {
+      "id": "sol-eng10-ngt-2025-q17",
+      "questionId": "eng10-ngt-2025-q17",
+      "recognition": "Xác định từ khóa ngữ pháp/từ vựng hoặc thông tin trong bài.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Phân tích và đối chiếu đáp án",
+          "explanation": "Câu đầu nói Việt Nam trải qua một năm rất khó khăn vì bão, lũ và sạt lở → thời tiết xấu (\"bad weather\") → C.",
+          "result": "Chọn C."
+        }
+      ],
+      "finalAnswer": "C",
+      "commonMistakes": [],
+      "reviewSuggestions": []
+    },
+    {
+      "id": "sol-eng10-ngt-2025-q18",
+      "questionId": "eng10-ngt-2025-q18",
+      "recognition": "Xác định từ khóa ngữ pháp/từ vựng hoặc thông tin trong bài.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Phân tích và đối chiếu đáp án",
+          "explanation": "Câu trước liệt kê thiệt hại về người; câu sau bổ sung thêm thiệt hại về nhà cửa và hoa màu, lại đứng trước dấu phẩy → từ nối bổ sung \"Moreover\" (Hơn nữa) → A.",
+          "result": "Chọn A."
+        }
+      ],
+      "finalAnswer": "A",
+      "commonMistakes": [],
+      "reviewSuggestions": []
+    },
+    {
+      "id": "sol-eng10-ngt-2025-q19",
+      "questionId": "eng10-ngt-2025-q19",
+      "recognition": "Xác định từ khóa ngữ pháp/từ vựng hoặc thông tin trong bài.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Phân tích và đối chiếu đáp án",
+          "explanation": "Cụm \"be estimated at + con số\": tổng thiệt hại kinh tế được ước tính ở mức 85,099 nghìn tỷ đồng → D.",
+          "result": "Chọn D."
+        }
+      ],
+      "finalAnswer": "D",
+      "commonMistakes": [],
+      "reviewSuggestions": []
+    },
+    {
+      "id": "sol-eng10-ngt-2025-q20",
+      "questionId": "eng10-ngt-2025-q20",
+      "recognition": "Xác định từ khóa ngữ pháp/từ vựng hoặc thông tin trong bài.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Phân tích và đối chiếu đáp án",
+          "explanation": "Trước năm (2017) dùng giới từ \"in\" → A.",
+          "result": "Chọn A."
+        }
+      ],
+      "finalAnswer": "A",
+      "commonMistakes": [],
+      "reviewSuggestions": []
+    },
+    {
+      "id": "sol-eng10-ngt-2025-q21",
+      "questionId": "eng10-ngt-2025-q21",
+      "recognition": "Xác định từ khóa ngữ pháp/từ vựng hoặc thông tin trong bài.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Phân tích và đối chiếu đáp án",
+          "explanation": "Câu mở đầu và kết luận đều nhấn mạnh: \"Small actions can make a big difference... everyone can help improve the environment by making small changes in daily life\" → C.",
+          "result": "Chọn C."
+        }
+      ],
+      "finalAnswer": "C",
+      "commonMistakes": [],
+      "reviewSuggestions": []
+    },
+    {
+      "id": "sol-eng10-ngt-2025-q22",
+      "questionId": "eng10-ngt-2025-q22",
+      "recognition": "Xác định từ khóa ngữ pháp/từ vựng hoặc thông tin trong bài.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Phân tích và đối chiếu đáp án",
+          "explanation": "Đoạn 2 nêu: \"Instead, we should use reusable bags and water bottles.\" → B.",
+          "result": "Chọn B."
+        }
+      ],
+      "finalAnswer": "B",
+      "commonMistakes": [],
+      "reviewSuggestions": []
+    },
+    {
+      "id": "sol-eng10-ngt-2025-q23",
+      "questionId": "eng10-ngt-2025-q23",
+      "recognition": "Xác định từ khóa ngữ pháp/từ vựng hoặc thông tin trong bài.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Phân tích và đối chiếu đáp án",
+          "explanation": "\"Recycling\" nghĩa là tái chế — tạo ra sản phẩm/vật dụng mới từ đồ cũ (Making new things from old items) → C.",
+          "result": "Chọn C."
+        }
+      ],
+      "finalAnswer": "C",
+      "commonMistakes": [],
+      "reviewSuggestions": []
+    },
+    {
+      "id": "sol-eng10-ngt-2025-q24",
+      "questionId": "eng10-ngt-2025-q24",
+      "recognition": "Xác định từ khóa ngữ pháp/từ vựng hoặc thông tin trong bài.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Phân tích và đối chiếu đáp án",
+          "explanation": "Đoạn 3 nêu: \"Walking, biking, or using public transport instead of driving can also reduce air pollution.\" → B.",
+          "result": "Chọn B."
+        }
+      ],
+      "finalAnswer": "B",
+      "commonMistakes": [],
+      "reviewSuggestions": []
+    },
+    {
+      "id": "sol-eng10-ngt-2025-q25",
+      "questionId": "eng10-ngt-2025-q25",
+      "recognition": "Xác định dạng từ, cấu trúc câu hoặc từ khóa nghe cần điền.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Phân tích chi tiết",
+          "explanation": "Chuyển từ quá khứ đơn (started V-ing ... ago) sang hiện tại hoàn thành: S + have/has + V3/ed + for + khoảng thời gian → \"collected rubbish for three hours\".",
+          "result": "collected rubbish for three hours"
+        }
+      ],
+      "finalAnswer": "collected rubbish for three hours",
+      "commonMistakes": [],
+      "reviewSuggestions": []
+    },
+    {
+      "id": "sol-eng10-ngt-2025-q26",
+      "questionId": "eng10-ngt-2025-q26",
+      "recognition": "Xác định dạng từ, cấu trúc câu hoặc từ khóa nghe cần điền.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Phân tích chi tiết",
+          "explanation": "Cấu trúc gợi ý: \"suggest + V-ing\" → taking part in the local charity organization.",
+          "result": "taking part in the local charity organization"
+        }
+      ],
+      "finalAnswer": "taking part in the local charity organization",
+      "commonMistakes": [],
+      "reviewSuggestions": []
+    },
+    {
+      "id": "sol-eng10-ngt-2025-q27",
+      "questionId": "eng10-ngt-2025-q27",
+      "recognition": "Xác định dạng từ, cấu trúc câu hoặc từ khóa nghe cần điền.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Phân tích chi tiết",
+          "explanation": "Cấu trúc \"While + quá khứ tiếp diễn (was searching), quá khứ đơn (found ... liked)\" và cụm \"advertisement section of the newspaper\".",
+          "result": "While Mary was searching for employment opportunities, she found a job she liked in the advertisement section of the newspaper."
+        }
+      ],
+      "finalAnswer": "While Mary was searching for employment opportunities, she found a job she liked in the advertisement section of the newspaper.",
+      "commonMistakes": [],
+      "reviewSuggestions": []
+    },
+    {
+      "id": "sol-eng10-ngt-2025-q28",
+      "questionId": "eng10-ngt-2025-q28",
+      "recognition": "Xác định dạng từ, cấu trúc câu hoặc từ khóa nghe cần điền.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Phân tích chi tiết",
+          "explanation": "Cấu trúc \"It is not easy + to-V (to understand)\" kết hợp bị động hiện tại đơn \"how this machine is used\".",
+          "result": "It is not easy to understand how this machine is used."
+        }
+      ],
+      "finalAnswer": "It is not easy to understand how this machine is used.",
+      "commonMistakes": [],
+      "reviewSuggestions": []
+    }
+  ]
+}
