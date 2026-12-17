@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 235" width="380" height="235" role="img" aria-label="Đồ thị độ dịch chuyển theo thời gian của vật qua các điểm (0,0), (2,4), (4,4), (8,0), (9,-1), (10,-1)">
+  <rect width="380" height="235" rx="12" fill="#ffffff" />
+  <defs>
+    <marker id="arrNTP2Q1" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#1e293b" />
+    </marker>
+  </defs>
+  <!-- Gốc O(46, 174), scale t: 28px/s (t=0..10 => 46..326), scale d: 30px/m (d=-1..4 => 204..54) -->
+  <!-- Lưới ô vuông mờ -->
+  <g stroke="#e2e8f0" stroke-width="1">
+    <!-- Dọc t=1..10 -->
+    <line x1="74" y1="54" x2="74" y2="204" /><line x1="102" y1="54" x2="102" y2="204" />
+    <line x1="130" y1="54" x2="130" y2="204" /><line x1="158" y1="54" x2="158" y2="204" />
+    <line x1="186" y1="54" x2="186" y2="204" /><line x1="214" y1="54" x2="214" y2="204" />
+    <line x1="242" y1="54" x2="242" y2="204" /><line x1="270" y1="54" x2="270" y2="204" />
+    <line x1="298" y1="54" x2="298" y2="204" /><line x1="326" y1="54" x2="326" y2="204" />
+    <!-- Ngang d=4..1, -1 -->
+    <line x1="46" y1="54" x2="326" y2="54" /><line x1="46" y1="84" x2="326" y2="84" />
+    <line x1="46" y1="114" x2="326" y2="114" /><line x1="46" y1="144" x2="326" y2="144" />
+    <line x1="46" y1="204" x2="326" y2="204" />
+  </g>
+  <!-- Trục d và t -->
+  <line x1="46" y1="214" x2="46" y2="20" stroke="#1e293b" stroke-width="2" marker-end="url(#arrNTP2Q1)" />
+  <line x1="46" y1="174" x2="352" y2="174" stroke="#1e293b" stroke-width="2" marker-end="url(#arrNTP2Q1)" />
+  <text x="12" y="29" font-family="Arial, sans-serif" font-size="13" font-weight="700" fill="#0f172a">d (m)</text>
+  <text x="342" y="160" font-family="Arial, sans-serif" font-size="13" font-weight="700" fill="#0f172a">t (s)</text>
+
+  <!-- Đường đồ thị chính -->
+  <polyline points="46,174 102,54 158,54 270,174 298,204 326,204" fill="none" stroke="#0284c7" stroke-width="2.8" stroke-linejoin="round" stroke-linecap="round" />
+
+  <!-- Nhãn trục d -->
+  <g font-family="Arial, sans-serif" font-size="11.5" font-weight="600" fill="#1e293b" text-anchor="end">
+    <text x="39" y="58">4</text>
+    <text x="39" y="88">3</text>
+    <text x="39" y="118">2</text>
+    <text x="39" y="148">1</text>
+    <text x="39" y="178">0</text>
+    <text x="39" y="208">-1</text>
+  </g>
+  <!-- Nhãn trục t -->
+  <g font-family="Arial, sans-serif" font-size="11.5" font-weight="600" fill="#1e293b" text-anchor="middle">
+    <text x="74" y="191">1</text><text x="102" y="191">2</text><text x="130" y="191">3</text>
+    <text x="158" y="191">4</text><text x="186" y="191">5</text><text x="214" y="191">6</text>
+    <text x="242" y="191">7</text><text x="270" y="191">8</text><text x="298" y="191">9</text>
+    <text x="326" y="191">10</text>
+  </g>
+</svg>

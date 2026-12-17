@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 185" width="280" height="185" role="img" aria-label="Đồ thị tọa độ - thời gian x theo t của xe 1 đi lên từ O và xe 2 đi xuống về trục t">
+  <rect width="280" height="185" rx="12" fill="#ffffff" />
+  <defs>
+    <marker id="arrHVP2Q1" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#1e293b" />
+    </marker>
+  </defs>
+  <line x1="44" y1="154" x2="44" y2="18" stroke="#1e293b" stroke-width="2" marker-end="url(#arrHVP2Q1)" />
+  <line x1="44" y1="154" x2="256" y2="154" stroke="#1e293b" stroke-width="2" marker-end="url(#arrHVP2Q1)" />
+  <text x="52" y="25" font-family="Arial, sans-serif" font-size="13.5" font-weight="700" fill="#0f172a">x (km)</text>
+  <text x="242" y="172" font-family="Arial, sans-serif" font-size="13.5" font-weight="700" fill="#0f172a">t (h)</text>
+  <text x="29" y="168" font-family="Arial, sans-serif" font-size="13" font-weight="700" fill="#0f172a">O</text>
+  <!-- Đường gióng cuối khoảng thời gian tại x=224 -->
+  <line x1="224" y1="100" x2="224" y2="154" stroke="#94a3b8" stroke-width="1.6" stroke-dasharray="4 3" />
+  <!-- Xe (1) từ O(44, 154) đến (224, 100) -->
+  <line x1="44" y1="154" x2="224" y2="100" stroke="#2563eb" stroke-width="2.6" stroke-linecap="round" />
+  <text x="210" y="92" font-family="Arial, sans-serif" font-size="13.5" font-weight="700" fill="#2563eb">(1)</text>
+  <!-- Xe (2) từ (44, 38) đến (224, 154) -->
+  <line x1="44" y1="38" x2="224" y2="154" stroke="#dc2626" stroke-width="2.6" stroke-linecap="round" />
+  <text x="196" y="128" font-family="Arial, sans-serif" font-size="13.5" font-weight="700" fill="#dc2626">(2)</text>
+</svg>

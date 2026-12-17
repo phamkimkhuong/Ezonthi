@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 235" width="360" height="235" role="img" aria-label="Đồ thị vận tốc - thời gian hình thang cân hai đoạn dốc tại t=5 và t=25 ứng với v=10 m/s và đỉnh v=30 m/s">
+  <rect width="360" height="235" rx="12" fill="#ffffff" />
+  <defs>
+    <marker id="arrNTP2Q2" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#1e293b" />
+    </marker>
+  </defs>
+  <!-- Gốc O(56, 188), scale t: 8.4px/s (t=0..30 => 56..308), scale v: 4.5px/(m/s) (v=10->143, 20->98, 30->53) -->
+  <line x1="56" y1="188" x2="56" y2="20" stroke="#1e293b" stroke-width="2" marker-end="url(#arrNTP2Q2)" />
+  <line x1="56" y1="188" x2="334" y2="188" stroke="#1e293b" stroke-width="2" marker-end="url(#arrNTP2Q2)" />
+  <text x="14" y="29" font-family="Arial, sans-serif" font-size="13" font-weight="700" fill="#0f172a">v (m/s)</text>
+  <text x="318" y="207" font-family="Arial, sans-serif" font-size="13" font-weight="700" fill="#0f172a">t (s)</text>
+  <text x="41" y="202" font-family="Arial, sans-serif" font-size="12" font-weight="700" fill="#0f172a">0</text>
+
+  <!-- Đường gióng đứt nét -->
+  <g stroke="#94a3b8" stroke-width="1.3" stroke-dasharray="4 3">
+    <line x1="56" y1="53" x2="140" y2="53" />
+    <line x1="56" y1="143" x2="266" y2="143" />
+    <line x1="98" y1="143" x2="98" y2="188" />
+    <line x1="140" y1="53" x2="140" y2="188" />
+    <line x1="224" y1="53" x2="224" y2="188" />
+    <line x1="266" y1="143" x2="266" y2="188" />
+  </g>
+
+  <!-- Đồ thị v - t: (56,188) -> (98,143) -> (140,53) -> (224,53) -> (266,143) -> (308,188) -->
+  <polyline points="56,188 98,143 140,53 224,53 266,143 308,188" fill="none" stroke="#0f172a" stroke-width="2.5" stroke-linejoin="round" />
+
+  <!-- Kí hiệu góc alpha tại hai đầu -->
+  <path d="M 78 188 A 22 22 0 0 0 71 172" fill="none" stroke="#2563eb" stroke-width="1.5" />
+  <text x="80" y="182" font-family="Arial, sans-serif" font-size="12" font-style="italic" font-weight="700" fill="#2563eb">α</text>
+  <path d="M 286 188 A 22 22 0 0 1 293 172" fill="none" stroke="#2563eb" stroke-width="1.5" />
+  <text x="275" y="182" font-family="Arial, sans-serif" font-size="12" font-style="italic" font-weight="700" fill="#2563eb">α</text>
+
+  <!-- Nhãn trục v và t -->
+  <g font-family="Arial, sans-serif" font-size="12" font-weight="600" fill="#1e293b" text-anchor="end">
+    <text x="48" y="57">30</text>
+    <text x="48" y="102">20</text>
+    <text x="48" y="147">10</text>
+  </g>
+  <g font-family="Arial, sans-serif" font-size="12" font-weight="600" fill="#1e293b" text-anchor="middle">
+    <text x="140" y="205">10</text>
+    <text x="224" y="205">20</text>
+    <text x="308" y="205">30</text>
+  </g>
+</svg>

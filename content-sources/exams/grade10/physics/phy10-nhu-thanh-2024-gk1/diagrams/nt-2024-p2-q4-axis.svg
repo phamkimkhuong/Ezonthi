@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 110" width="360" height="110" role="img" aria-label="Trục tọa độ x(m) gồm các điểm B(-2), O(0), A(3)">
+  <rect width="360" height="110" rx="12" fill="#ffffff" />
+  <defs>
+    <marker id="arrNTP2Q4" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#1e293b" />
+    </marker>
+  </defs>
+  <!-- Trục Ox ngang y=58, scale 40px/m: -2->78, -1->118, 0->158, 1->198, 2->238, 3->278 -->
+  <line x1="36" y1="58" x2="328" y2="58" stroke="#1e293b" stroke-width="2.2" marker-end="url(#arrNTP2Q4)" />
+  <text x="318" y="42" font-family="Arial, sans-serif" font-size="14" font-weight="700" fill="#0f172a">x (m)</text>
+  <!-- Vạch chia -->
+  <g stroke="#334155" stroke-width="1.8">
+    <line x1="118" y1="53" x2="118" y2="63" />
+    <line x1="198" y1="53" x2="198" y2="63" />
+    <line x1="238" y1="53" x2="238" y2="63" />
+  </g>
+  <!-- Điểm B(-2), O(0), A(3) -->
+  <circle cx="78" cy="58" r="4.5" fill="#dc2626" />
+  <circle cx="158" cy="58" r="4.5" fill="#0f172a" />
+  <circle cx="278" cy="58" r="4.5" fill="#2563eb" />
+  <g font-family="Arial, sans-serif" font-size="14" font-weight="700" text-anchor="middle">
+    <text x="78" y="38" fill="#dc2626">B</text>
+    <text x="158" y="38" fill="#0f172a">O</text>
+    <text x="278" y="38" fill="#2563eb">A</text>
+  </g>
+  <g font-family="Arial, sans-serif" font-size="13" font-weight="600" fill="#334155" text-anchor="middle">
+    <text x="78" y="84">-2</text>
+    <text x="118" y="84">-1</text>
+    <text x="158" y="84">0</text>
+    <text x="198" y="84">1</text>
+    <text x="238" y="84">2</text>
+    <text x="278" y="84">3</text>
+  </g>
+</svg>
