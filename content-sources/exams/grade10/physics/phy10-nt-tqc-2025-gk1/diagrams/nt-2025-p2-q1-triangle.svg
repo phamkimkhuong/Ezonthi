@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 180" width="420" height="180" role="img" aria-label="Tam giác vuông ABC tại B với AB = 6 km và BC = 7 km mô tả đường đi của hai người">
+  <rect width="420" height="180" rx="12" fill="#ffffff" />
+  <defs>
+    <marker id="arrBlk" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#0f172a" />
+    </marker>
+    <marker id="arrRed" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#dc2626" />
+    </marker>
+  </defs>
+
+  <!-- A(55,44), B(335,44), C(335,148) -->
+  <polygon points="55,44 335,44 335,148" fill="none" stroke="#2563eb" stroke-width="2.2" />
+  <!-- Kí hiệu góc vuông tại B -->
+  <polyline points="321,44 321,58 335,58" fill="none" stroke="#0f172a" stroke-width="1.5" />
+
+  <!-- Mũi tên chỉ hướng người 1 (trên AB) và người 2 (trên AC) -->
+  <line x1="95" y1="44" x2="150" y2="44" stroke="#0f172a" stroke-width="2.4" marker-end="url(#arrBlk)" />
+  <line x1="92" y1="58" x2="144" y2="77" stroke="#dc2626" stroke-width="2.4" marker-end="url(#arrRed)" />
+
+  <text x="42" y="48" text-anchor="end" font-family="Arial, sans-serif" font-size="13" font-weight="700" fill="#0f172a">A</text>
+  <text x="344" y="42" text-anchor="start" font-family="Arial, sans-serif" font-size="13" font-weight="700" fill="#0f172a">B</text>
+  <text x="344" y="156" text-anchor="start" font-family="Arial, sans-serif" font-size="13" font-weight="700" fill="#0f172a">C</text>
+
+  <text x="115" y="32" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" font-weight="600" fill="#0f172a">Người thứ 1</text>
+  <text x="230" y="32" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" font-weight="600" fill="#0f172a">6 km</text>
+  <text x="346" y="102" font-family="Arial, sans-serif" font-size="12" font-weight="600" fill="#0f172a">7 km</text>
+  <text x="96" y="96" font-family="Arial, sans-serif" font-size="12" font-weight="600" fill="#dc2626" transform="rotate(20, 96, 96)">Người thứ 2</text>
+</svg>

@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 185" width="260" height="185" role="img" aria-label="Đồ thị độ dịch chuyển d(m) theo thời gian t(s) hợp góc 45 độ với trục Ot">
+  <rect width="260" height="185" rx="12" fill="#ffffff" />
+  <defs>
+    <marker id="arrDt45" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#0f172a" />
+    </marker>
+  </defs>
+
+  <line x1="48" y1="148" x2="230" y2="148" stroke="#0f172a" stroke-width="2" marker-end="url(#arrDt45)" />
+  <line x1="60" y1="158" x2="60" y2="24" stroke="#0f172a" stroke-width="2" marker-end="url(#arrDt45)" />
+
+  <!-- Đường thẳng nghiêng 45 độ: từ (60,148) đến (160,48) -->
+  <line x1="60" y1="148" x2="164" y2="44" stroke="#2563eb" stroke-width="2.6" stroke-linecap="round" />
+
+  <!-- Cung góc 45 độ bán kính 36px -->
+  <path d="M 96 148 A 36 36 0 0 0 85.5 122.5" fill="none" stroke="#475569" stroke-width="1.4" />
+  <text x="102" y="138" font-family="Arial, sans-serif" font-size="12" font-weight="600" fill="#0f172a">45°</text>
+
+  <text x="70" y="30" font-family="Arial, sans-serif" font-size="13" font-weight="700" fill="#0f172a">d(m)</text>
+  <text x="225" y="136" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" font-weight="700" fill="#0f172a">t(s)</text>
+  <text x="48" y="160" text-anchor="end" font-family="Arial, sans-serif" font-size="12" font-weight="600" fill="#334155">O</text>
+</svg>
