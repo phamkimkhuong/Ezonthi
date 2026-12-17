@@ -1,0 +1,1488 @@
+{
+  "schemaVersion": "1.0.0",
+  "exam": {
+    "id": "phy10-ndt-2024-gk1",
+    "subjectId": "physics",
+    "title": "Kiểm tra Giữa học kỳ I (Mã 101)",
+    "duration": 50,
+    "kind": "midterm",
+    "focus": "mixed",
+    "semester": 1,
+    "province": "Nam Định",
+    "sourceOrganization": "THPT Nguyễn Đức Thuận",
+    "academicYear": "2024–2025",
+    "examOrigin": "official_reference",
+    "seriesOrder": 11,
+    "formCode": "101",
+    "scopeTopicIds": [
+      "phy10-t0",
+      "phy10-t1"
+    ],
+    "totalPoints": 10,
+    "blueprintId": "phy10-blueprint-ndt-2024-gk1",
+    "assessmentVersion": "1.0.0",
+    "resultReleasePolicy": "after_submit",
+    "sourceDocuments": [
+      {
+        "id": "page-1",
+        "label": "Trang 1",
+        "path": "exams/grade10/physics/phy10-ndt-2024-gk1/page-1.webp",
+        "kind": "exam_page",
+        "pageNumber": 1
+      },
+      {
+        "id": "page-2",
+        "label": "Trang 2",
+        "path": "exams/grade10/physics/phy10-ndt-2024-gk1/page-2.webp",
+        "kind": "exam_page",
+        "pageNumber": 2
+      },
+      {
+        "id": "page-3",
+        "label": "Trang 3",
+        "path": "exams/grade10/physics/phy10-ndt-2024-gk1/page-3.webp",
+        "kind": "exam_page",
+        "pageNumber": 3
+      }
+    ],
+    "instructions": [
+      "Đề kiểm tra Giữa học kỳ I năm học 2024–2025 của Trường THPT Nguyễn Đức Thuận, tỉnh Nam Định (Mã đề 101), thời gian làm bài 50 phút.",
+      "Cấu trúc 24 câu (10,0 điểm): Phần I (16 câu trắc nghiệm × 0,25đ = 4,0đ), Phần II (2 câu Đúng/Sai × 1,0đ = 2,0đ), Phần III (4 câu trả lời ngắn × 0,25đ = 1,0đ), Phần IV (2 câu Tự luận × 1,5đ = 3,0đ).",
+      "Lưu ý đính chính: Câu 1 Phần I trong bảng đáp án in gốc ghi nhầm D, đáp án vật lí chính xác là A ($16\\text{ m/s}$)."
+    ],
+    "questionIds": [
+      "phy10-ndt-2024-q01",
+      "phy10-ndt-2024-q02",
+      "phy10-ndt-2024-q03",
+      "phy10-ndt-2024-q04",
+      "phy10-ndt-2024-q05",
+      "phy10-ndt-2024-q06",
+      "phy10-ndt-2024-q07",
+      "phy10-ndt-2024-q08",
+      "phy10-ndt-2024-q09",
+      "phy10-ndt-2024-q10",
+      "phy10-ndt-2024-q11",
+      "phy10-ndt-2024-q12",
+      "phy10-ndt-2024-q13",
+      "phy10-ndt-2024-q14",
+      "phy10-ndt-2024-q15",
+      "phy10-ndt-2024-q16",
+      "phy10-ndt-2024-q17",
+      "phy10-ndt-2024-q18",
+      "phy10-ndt-2024-q19",
+      "phy10-ndt-2024-q20",
+      "phy10-ndt-2024-q21",
+      "phy10-ndt-2024-q22",
+      "phy10-ndt-2024-q23",
+      "phy10-ndt-2024-q24"
+    ],
+    "createdAt": "2026-12-17T00:00:00.000Z",
+    "dataSource": "r2",
+    "externalDataPath": "exams/grade10/physics/phy10-ndt-2024-gk1/exam.json"
+  },
+  "blueprint": {
+    "id": "phy10-blueprint-ndt-2024-gk1",
+    "subjectId": "physics",
+    "title": "Kiểm tra Giữa học kỳ I – THPT Nguyễn Đức Thuận, Nam Định (2024–2025)",
+    "kind": "midterm",
+    "focus": "mixed",
+    "semester": 1,
+    "duration": 50,
+    "totalPoints": 10,
+    "scopeTopicIds": [
+      "phy10-t0",
+      "phy10-t1"
+    ],
+    "topicWeights": {
+      "phy10-t1": 0.95,
+      "phy10-t0": 0.05
+    },
+    "outcomeIds": [
+      "PHY10-M1-O07",
+      "PHY10-M1-O04",
+      "PHY10-M1-O02",
+      "PHY10-M0-O02",
+      "PHY10-M1-O03",
+      "PHY10-M1-O09",
+      "PHY10-M1-O08",
+      "PHY10-M0-O04",
+      "PHY10-M0-O05",
+      "PHY10-M1-O10",
+      "PHY10-M1-O06"
+    ],
+    "competencyWeights": {
+      "physical_application": 0.8,
+      "physical_cognition": 0.2
+    },
+    "difficultyWeights": {
+      "easy": 0.475,
+      "medium": 0.475,
+      "hard": 0.05
+    },
+    "sections": [
+      {
+        "id": "mcq",
+        "title": "Phần I. Trắc nghiệm nhiều lựa chọn",
+        "itemCount": 16,
+        "points": 4,
+        "responseType": "multiple_choice"
+      },
+      {
+        "id": "tf",
+        "title": "Phần II. Trắc nghiệm Đúng/Sai",
+        "itemCount": 2,
+        "points": 2,
+        "responseType": "true_false_cluster"
+      },
+      {
+        "id": "short",
+        "title": "Phần III. Trắc nghiệm trả lời ngắn",
+        "itemCount": 4,
+        "points": 1,
+        "responseType": "short_answer"
+      },
+      {
+        "id": "essay",
+        "title": "Phần IV. Tự luận",
+        "itemCount": 2,
+        "points": 3,
+        "responseType": "constructed_response"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "phy10-ndt-2024-q01",
+      "subjectId": "physics",
+      "topicId": "phy10-t1",
+      "questionTypeId": "phy10-qt14",
+      "content": "Một ô tô đang chạy thẳng đều với tốc độ $36\\text{ km/h}$ bỗng tăng ga chuyển động nhanh dần đều với gia tốc $1\\text{ m/s}^2$. Sau $6\\text{ s}$ thì tốc độ của ô tô là",
+      "options": [
+        "A. $16\\text{ m/s}$.",
+        "B. $24\\text{ m/s}$.",
+        "C. $4\\text{ m/s}$.",
+        "D. $8\\text{ m/s}$."
+      ],
+      "responseType": "single_choice",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Nam Định",
+      "year": 2024,
+      "correctAnswer": "A",
+      "acceptedAnswers": [
+        "A",
+        "a"
+      ],
+      "validatorType": "choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "PHY10-M1-O07"
+      ],
+      "competency": "physical_application",
+      "cognitiveLevel": "application",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "phy10-ndt-2024-q02",
+      "subjectId": "physics",
+      "topicId": "phy10-t1",
+      "questionTypeId": "phy10-qt11",
+      "content": "Một chiếc thuyền đi xuôi dòng từ bến A đến bến B. Biết rằng vận tốc thuyền trong nước yên lặng là $5\\text{ km/giờ}$, vận tốc nước chảy là $1\\text{ km/giờ}$. Vận tốc của thuyền so với bờ là:",
+      "options": [
+        "A. $4\\text{ m/s}$.",
+        "B. $6\\text{ m/s}$.",
+        "C. $4\\text{ km/h}$.",
+        "D. $6\\text{ km/h}$."
+      ],
+      "responseType": "single_choice",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Nam Định",
+      "year": 2024,
+      "correctAnswer": "D",
+      "acceptedAnswers": [
+        "D",
+        "d"
+      ],
+      "validatorType": "choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "PHY10-M1-O04"
+      ],
+      "competency": "physical_application",
+      "cognitiveLevel": "understanding",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "phy10-ndt-2024-q03",
+      "subjectId": "physics",
+      "topicId": "phy10-t1",
+      "questionTypeId": "phy10-qt9",
+      "content": "Một vật đi trên quỹ đạo giống hình. Độ dịch chuyển và quãng đường vật đi được",
+      "media": [
+        {
+          "id": "phy10-ndt-2024-q03-img",
+          "type": "diagram",
+          "src": "exams/grade10/physics/phy10-ndt-2024-gk1/diagrams/ndt-2024-p1-q3-path.svg",
+          "alt": "Quỹ đạo gồm nửa đường tròn trên OAB bán kính 1 m và nửa đường tròn dưới BCD bán kính 1,5 m",
+          "caption": "Quỹ đạo chuyển động gồm hai nửa đường tròn nối tiếp.",
+          "width": 360,
+          "height": 170
+        }
+      ],
+      "options": [
+        "A. $d = 2{,}5\\pi\\text{ m}$, $s = 2{,}5\\pi\\text{ m}$.",
+        "B. $d = 2{,}5\\pi\\text{ m}$, $s = 5\\text{ m}$.",
+        "C. $d = 5\\text{ m}$, $s = 5\\text{ m}$.",
+        "D. $d = 5\\text{ m}$, $s = 2{,}5\\pi\\text{ m}$."
+      ],
+      "responseType": "single_choice",
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "Nam Định",
+      "year": 2024,
+      "correctAnswer": "D",
+      "acceptedAnswers": [
+        "D",
+        "d"
+      ],
+      "validatorType": "choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "PHY10-M1-O02"
+      ],
+      "competency": "physical_application",
+      "cognitiveLevel": "understanding",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "phy10-ndt-2024-q04",
+      "subjectId": "physics",
+      "topicId": "phy10-t0",
+      "questionTypeId": "phy10-qt1",
+      "content": "Hoạt động nào sau đây **không được** làm sau khi kết thúc giờ thí nghiệm?",
+      "options": [
+        "A. Bỏ chất thải thí nghiệm vào nơi quy định.",
+        "B. Để các thiết bị nối với nguồn điện giúp duy trì năng lượng.",
+        "C. Sắp xếp gọn gàng các thiết bị và dụng cụ thí nghiệm.",
+        "D. Vệ sinh sạch sẽ phòng thí nghiệm."
+      ],
+      "responseType": "single_choice",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Nam Định",
+      "year": 2024,
+      "correctAnswer": "B",
+      "acceptedAnswers": [
+        "B",
+        "b"
+      ],
+      "validatorType": "choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "PHY10-M0-O02"
+      ],
+      "competency": "physical_cognition",
+      "cognitiveLevel": "recognition",
+      "estimatedSeconds": 30
+    },
+    {
+      "id": "phy10-ndt-2024-q05",
+      "subjectId": "physics",
+      "topicId": "phy10-t1",
+      "questionTypeId": "phy10-qt10",
+      "content": "Một ô tô chạy trên một đoạn đường thẳng từ địa điểm A đến địa điểm B phải mất một khoảng thời gian $t$. Tốc độ của ô tô trong một phần tư của khoảng thời gian này là $60\\text{ km/h}$ và trong phần còn lại là $40\\text{ km/h}$. Tốc độ trung bình của ô tô trên cả đoạn đường AB là",
+      "options": [
+        "A. $45\\text{ km/h}$.",
+        "B. $50\\text{ km/h}$.",
+        "C. $36\\text{ km/h}$.",
+        "D. $48\\text{ km/h}$."
+      ],
+      "responseType": "single_choice",
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "Nam Định",
+      "year": 2024,
+      "correctAnswer": "A",
+      "acceptedAnswers": [
+        "A",
+        "a"
+      ],
+      "validatorType": "choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "PHY10-M1-O03"
+      ],
+      "competency": "physical_application",
+      "cognitiveLevel": "application",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "phy10-ndt-2024-q06",
+      "subjectId": "physics",
+      "topicId": "phy10-t1",
+      "questionTypeId": "phy10-qt14",
+      "content": "Một đoàn tàu bắt đầu rời ga, chuyển động nhanh dần đều, sau $20\\text{ s}$ đạt vận tốc $36\\text{ km/h}$. Tàu đạt vận tốc $54\\text{ km/h}$ tại thời điểm",
+      "options": [
+        "A. $t = 54\\text{ s}$.",
+        "B. $t = 60\\text{ s}$.",
+        "C. $t = 30\\text{ s}$.",
+        "D. $t = 36\\text{ s}$."
+      ],
+      "responseType": "single_choice",
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "Nam Định",
+      "year": 2024,
+      "correctAnswer": "C",
+      "acceptedAnswers": [
+        "C",
+        "c"
+      ],
+      "validatorType": "choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "PHY10-M1-O07"
+      ],
+      "competency": "physical_application",
+      "cognitiveLevel": "application",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "phy10-ndt-2024-q07",
+      "subjectId": "physics",
+      "topicId": "phy10-t1",
+      "questionTypeId": "phy10-qt16",
+      "content": "Rơi tự do là một chuyển động",
+      "options": [
+        "A. nhanh dần.",
+        "B. thẳng đều.",
+        "C. thẳng nhanh dần đều.",
+        "D. chậm dần đều."
+      ],
+      "responseType": "single_choice",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Nam Định",
+      "year": 2024,
+      "correctAnswer": "C",
+      "acceptedAnswers": [
+        "C",
+        "c"
+      ],
+      "validatorType": "choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "PHY10-M1-O09"
+      ],
+      "competency": "physical_cognition",
+      "cognitiveLevel": "recognition",
+      "estimatedSeconds": 30
+    },
+    {
+      "id": "phy10-ndt-2024-q08",
+      "subjectId": "physics",
+      "topicId": "phy10-t1",
+      "questionTypeId": "phy10-qt10",
+      "content": "Một người chuyển động thẳng có độ dịch chuyển $d_1$ tại thời điểm $t_1$ và độ dịch chuyển $d_2$ tại thời điểm $t_2$. Vận tốc trung bình của vật trong khoảng thời gian từ $t_1$ đến $t_2$ là",
+      "options": [
+        "A. $v_{\\text{tb}} = \\dfrac{d_1 + d_2}{t_2 - t_1}$.",
+        "B. $v_{\\text{tb}} = \\dfrac{d_1 - d_2}{t_1 + t_2}$.",
+        "C. $v_{\\text{tb}} = \\dfrac{d_2 - d_1}{t_2 - t_1}$.",
+        "D. $v_{\\text{tb}} = \\dfrac{1}{2}\\left(\\dfrac{d_1}{t_1} + \\dfrac{d_2}{t_2}\\right)$."
+      ],
+      "responseType": "single_choice",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Nam Định",
+      "year": 2024,
+      "correctAnswer": "C",
+      "acceptedAnswers": [
+        "C",
+        "c"
+      ],
+      "validatorType": "choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "PHY10-M1-O03"
+      ],
+      "competency": "physical_cognition",
+      "cognitiveLevel": "recognition",
+      "estimatedSeconds": 30
+    },
+    {
+      "id": "phy10-ndt-2024-q09",
+      "subjectId": "physics",
+      "topicId": "phy10-t1",
+      "questionTypeId": "phy10-qt15",
+      "content": "Trong các đồ thị vận tốc – thời gian dưới đây, đồ thị nào mô tả chuyển động thẳng biến đổi đều?",
+      "media": [
+        {
+          "id": "phy10-ndt-2024-q09-img",
+          "type": "diagram",
+          "src": "exams/grade10/physics/phy10-ndt-2024-gk1/diagrams/ndt-2024-p1-q9-vt.svg",
+          "alt": "Bốn đồ thị v-t: Hình 1 nằm ngang, Hình 2 parabol úp, Hình 3 đường thẳng xiên đi lên, Hình 4 đường cong hypebol giảm",
+          "caption": "Bốn dạng đồ thị vận tốc – thời gian.",
+          "width": 540,
+          "height": 158
+        }
+      ],
+      "options": [
+        "A. Hình vẽ 1.",
+        "B. Hình vẽ 4.",
+        "C. Hình vẽ 3.",
+        "D. Hình vẽ 2."
+      ],
+      "responseType": "single_choice",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Nam Định",
+      "year": 2024,
+      "correctAnswer": "C",
+      "acceptedAnswers": [
+        "C",
+        "c"
+      ],
+      "validatorType": "choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "PHY10-M1-O08"
+      ],
+      "competency": "physical_cognition",
+      "cognitiveLevel": "understanding",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "phy10-ndt-2024-q10",
+      "subjectId": "physics",
+      "topicId": "phy10-t0",
+      "questionTypeId": "phy10-qt4",
+      "content": "Cho bảng số liệu thể hiện kết quả đo đường kính của một viên bi thép bằng thước kẹp có sai số dụng cụ là $0{,}02\\text{ mm}$:\n\n| Lần đo | 1 | 2 | 3 | 4 | 5 |\n| :--- | :---: | :---: | :---: | :---: | :---: |\n| $d\\text{ (mm)}$ | $6{,}32$ | $6{,}32$ | $6{,}34$ | $6{,}24$ | $6{,}32$ |\n\nSai số tuyệt đối trung bình của phép đo là",
+      "options": [
+        "A. $0{,}03\\text{ mm}$.",
+        "B. $0{,}04\\text{ mm}$.",
+        "C. $0{,}05\\text{ mm}$.",
+        "D. $0{,}02\\text{ mm}$."
+      ],
+      "responseType": "single_choice",
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "Nam Định",
+      "year": 2024,
+      "correctAnswer": "A",
+      "acceptedAnswers": [
+        "A",
+        "a"
+      ],
+      "validatorType": "choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "PHY10-M0-O04",
+        "PHY10-M0-O05"
+      ],
+      "competency": "physical_application",
+      "cognitiveLevel": "application",
+      "estimatedSeconds": 75
+    },
+    {
+      "id": "phy10-ndt-2024-q11",
+      "subjectId": "physics",
+      "topicId": "phy10-t1",
+      "questionTypeId": "phy10-qt10",
+      "content": "Tính chất nào sau đây là của vận tốc, **không phải** của tốc độ của một chuyển động?",
+      "options": [
+        "A. Có phương, chiều xác định.",
+        "B. Chỉ theo hướng của chuyển động.",
+        "C. Đặc trưng cho sự nhanh chậm của chuyển động.",
+        "D. Không thể có độ lớn bằng $0$."
+      ],
+      "responseType": "single_choice",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Nam Định",
+      "year": 2024,
+      "correctAnswer": "A",
+      "acceptedAnswers": [
+        "A",
+        "a"
+      ],
+      "validatorType": "choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "PHY10-M1-O03"
+      ],
+      "competency": "physical_cognition",
+      "cognitiveLevel": "recognition",
+      "estimatedSeconds": 30
+    },
+    {
+      "id": "phy10-ndt-2024-q12",
+      "subjectId": "physics",
+      "topicId": "phy10-t1",
+      "questionTypeId": "phy10-qt10",
+      "content": "Vào lúc $10\\text{ giờ}$, người lái xe nhìn vào tốc kế và thấy tốc kế chỉ $40\\text{ km/h}$. Số liệu này cho biết",
+      "options": [
+        "A. vận tốc trung bình của xe.",
+        "B. tốc độ tức thời của xe.",
+        "C. vận tốc tức thời của xe.",
+        "D. tốc độ trung bình của xe."
+      ],
+      "responseType": "single_choice",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Nam Định",
+      "year": 2024,
+      "correctAnswer": "B",
+      "acceptedAnswers": [
+        "B",
+        "b"
+      ],
+      "validatorType": "choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "PHY10-M1-O03"
+      ],
+      "competency": "physical_cognition",
+      "cognitiveLevel": "recognition",
+      "estimatedSeconds": 30
+    },
+    {
+      "id": "phy10-ndt-2024-q13",
+      "subjectId": "physics",
+      "topicId": "phy10-t1",
+      "questionTypeId": "phy10-qt16",
+      "content": "Tại cùng một vị trí xác định trên mặt đất, hai vật được thả rơi cùng một lúc và ở cùng độ cao, trong suốt quá trình rơi:",
+      "options": [
+        "A. vận tốc của hai vật không đổi.",
+        "B. hai vật rơi với cùng vận tốc.",
+        "C. vận tốc của vật nặng nhỏ hơn vận tốc của vật nhẹ.",
+        "D. vận tốc của vật nặng lớn hơn vận tốc của vật nhẹ."
+      ],
+      "responseType": "single_choice",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Nam Định",
+      "year": 2024,
+      "correctAnswer": "B",
+      "acceptedAnswers": [
+        "B",
+        "b"
+      ],
+      "validatorType": "choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "PHY10-M1-O09"
+      ],
+      "competency": "physical_cognition",
+      "cognitiveLevel": "understanding",
+      "estimatedSeconds": 30
+    },
+    {
+      "id": "phy10-ndt-2024-q14",
+      "subjectId": "physics",
+      "topicId": "phy10-t1",
+      "questionTypeId": "phy10-qt16",
+      "content": "Từ một sân thượng có độ cao $h = 80\\text{ m}$, một người thả tự do một hòn sỏi. Một giây sau cũng từ vị trí sân thượng, người này ném thẳng đứng hướng xuống một hòn sỏi thứ hai với vận tốc $v_0$, hai hòn sỏi chạm đất cùng lúc. Lấy $g = 10\\text{ m/s}^2$, $v_0$ có giá trị là",
+      "options": [
+        "A. $v_0 = 5{,}5\\text{ m/s}$.",
+        "B. $v_0 = 20{,}4\\text{ m/s}$.",
+        "C. $v_0 = 15{,}5\\text{ m/s}$.",
+        "D. $v_0 = 11{,}7\\text{ m/s}$."
+      ],
+      "responseType": "single_choice",
+      "difficulty": "hard",
+      "sourceType": "official_exam",
+      "province": "Nam Định",
+      "year": 2024,
+      "correctAnswer": "D",
+      "acceptedAnswers": [
+        "D",
+        "d"
+      ],
+      "validatorType": "choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "PHY10-M1-O09"
+      ],
+      "competency": "physical_application",
+      "cognitiveLevel": "application",
+      "estimatedSeconds": 90
+    },
+    {
+      "id": "phy10-ndt-2024-q15",
+      "subjectId": "physics",
+      "topicId": "phy10-t1",
+      "questionTypeId": "phy10-qt17",
+      "content": "Một vật được ném từ độ cao $h = 45\\text{ m}$ với vận tốc đầu $v_0 = 20\\text{ m/s}$ theo phương nằm ngang. Bỏ qua sức cản của không khí, lấy $g = 10\\text{ m/s}^2$. Tầm ném xa của vật là",
+      "options": [
+        "A. $60\\text{ m}$.",
+        "B. $90\\text{ m}$.",
+        "C. $180\\text{ m}$.",
+        "D. $30\\text{ m}$."
+      ],
+      "responseType": "single_choice",
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "Nam Định",
+      "year": 2024,
+      "correctAnswer": "A",
+      "acceptedAnswers": [
+        "A",
+        "a"
+      ],
+      "validatorType": "choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "PHY10-M1-O10"
+      ],
+      "competency": "physical_application",
+      "cognitiveLevel": "application",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "phy10-ndt-2024-q16",
+      "subjectId": "physics",
+      "topicId": "phy10-t1",
+      "questionTypeId": "phy10-qt9",
+      "content": "Độ dịch chuyển và quãng đường đi được của vật có độ lớn bằng nhau khi vật",
+      "options": [
+        "A. chuyển động thẳng và chỉ đổi chiều $2$ lần.",
+        "B. chuyển động thẳng và không đổi chiều.",
+        "C. chuyển động thẳng và chỉ đổi chiều $1$ lần.",
+        "D. chuyển động tròn."
+      ],
+      "responseType": "single_choice",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Nam Định",
+      "year": 2024,
+      "correctAnswer": "B",
+      "acceptedAnswers": [
+        "B",
+        "b"
+      ],
+      "validatorType": "choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "PHY10-M1-O02"
+      ],
+      "competency": "physical_cognition",
+      "cognitiveLevel": "recognition",
+      "estimatedSeconds": 30
+    },
+    {
+      "id": "phy10-ndt-2024-q17",
+      "subjectId": "physics",
+      "topicId": "phy10-t1",
+      "questionTypeId": "phy10-qt15",
+      "content": "Đồ thị bên dưới mô tả sự thay đổi vận tốc theo thời gian trong chuyển động của một vật đang chuyển động từ A đến B.",
+      "media": [
+        {
+          "id": "phy10-ndt-2024-q17-img",
+          "type": "diagram",
+          "src": "exams/grade10/physics/phy10-ndt-2024-gk1/diagrams/ndt-2024-p2-q1-vt.svg",
+          "alt": "Đồ thị v(m/s) theo t(s) qua (0,0), (4,20), (12,20), (20,0) và (28,-20)",
+          "caption": "Đồ thị vận tốc – thời gian của vật từ 0 đến 28 giây.",
+          "width": 420,
+          "height": 245
+        }
+      ],
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "Nam Định",
+      "year": 2024,
+      "responseType": "true_false_cluster",
+      "points": 1,
+      "outcomeIds": [
+        "PHY10-M1-O08",
+        "PHY10-M1-O06"
+      ],
+      "competency": "physical_application",
+      "cognitiveLevel": "understanding",
+      "estimatedSeconds": 180,
+      "correctAnswer": "a:Đ|b:S|c:Đ|d:S",
+      "acceptedAnswers": [
+        "a:Đ|b:S|c:Đ|d:S",
+        "ĐSĐS",
+        "DSDS"
+      ],
+      "validatorType": "exact",
+      "answerSchema": {
+        "type": "true-false-cluster",
+        "proofImageRequired": false,
+        "autoCheckMode": "exact",
+        "scoringMode": "per_field",
+        "fieldWeights": {
+          "a": 1,
+          "b": 1,
+          "c": 1,
+          "d": 1
+        },
+        "fields": [
+          {
+            "key": "a",
+            "label": "a) Vật chuyển động thẳng đều từ thời điểm $t = 4\\text{ s}$ đến thời điểm $t = 12\\text{ s}$.",
+            "valueType": "choice",
+            "required": true
+          },
+          {
+            "key": "b",
+            "label": "b) Vật chuyển động chậm dần từ giây thứ $12$ đến giây thứ $28$.",
+            "valueType": "choice",
+            "required": true
+          },
+          {
+            "key": "c",
+            "label": "c) Gia tốc của ô tô từ giây thứ $12$ đến giây thứ $20$ là $-2{,}5\\text{ m/s}^2$.",
+            "valueType": "choice",
+            "required": true
+          },
+          {
+            "key": "d",
+            "label": "d) Quãng đường ô tô đi được từ thời điểm $t = 0\\text{ s}$ đến thời điểm $t = 4\\text{ s}$ là $80\\text{ m}$.",
+            "valueType": "choice",
+            "required": true
+          }
+        ]
+      },
+      "correctFinalAnswer": {
+        "a": "Đ",
+        "b": "S",
+        "c": "Đ",
+        "d": "S"
+      },
+      "acceptedFinalAnswers": [
+        {
+          "a": "Đ",
+          "b": "S",
+          "c": "Đ",
+          "d": "S"
+        },
+        {
+          "a": "D",
+          "b": "S",
+          "c": "D",
+          "d": "S"
+        }
+      ]
+    },
+    {
+      "id": "phy10-ndt-2024-q18",
+      "subjectId": "physics",
+      "topicId": "phy10-t1",
+      "questionTypeId": "phy10-qt9",
+      "content": "Một người lái xe ô tô đi thẳng $6\\text{ km}$ theo hướng Tây, sau đó rẽ trái đi thẳng theo hướng Nam $4\\text{ km}$ rồi quay sang hướng Đông đi $3\\text{ km}$.",
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "Nam Định",
+      "year": 2024,
+      "responseType": "true_false_cluster",
+      "points": 1,
+      "outcomeIds": [
+        "PHY10-M1-O02"
+      ],
+      "competency": "physical_application",
+      "cognitiveLevel": "understanding",
+      "estimatedSeconds": 150,
+      "correctAnswer": "a:Đ|b:S|c:Đ|d:Đ",
+      "acceptedAnswers": [
+        "a:Đ|b:S|c:Đ|d:Đ",
+        "ĐSĐĐ",
+        "DSDD"
+      ],
+      "validatorType": "exact",
+      "answerSchema": {
+        "type": "true-false-cluster",
+        "proofImageRequired": false,
+        "autoCheckMode": "exact",
+        "scoringMode": "per_field",
+        "fieldWeights": {
+          "a": 1,
+          "b": 1,
+          "c": 1,
+          "d": 1
+        },
+        "fields": [
+          {
+            "key": "a",
+            "label": "a) Độ dịch chuyển là $1$ đại lượng vector, có thể có giá trị dương, âm hoặc bằng $0$.",
+            "valueType": "choice",
+            "required": true
+          },
+          {
+            "key": "b",
+            "label": "b) Quãng đường đi được là $1$ đại lượng có hướng, có giá trị không âm.",
+            "valueType": "choice",
+            "required": true
+          },
+          {
+            "key": "c",
+            "label": "c) Quãng đường đi được của ô tô trong cả quá trình là $13\\text{ km}$.",
+            "valueType": "choice",
+            "required": true
+          },
+          {
+            "key": "d",
+            "label": "d) Độ dịch chuyển của ô tô trong cả quá trình là $5\\text{ km}$.",
+            "valueType": "choice",
+            "required": true
+          }
+        ]
+      },
+      "correctFinalAnswer": {
+        "a": "Đ",
+        "b": "S",
+        "c": "Đ",
+        "d": "Đ"
+      },
+      "acceptedFinalAnswers": [
+        {
+          "a": "Đ",
+          "b": "S",
+          "c": "Đ",
+          "d": "Đ"
+        },
+        {
+          "a": "D",
+          "b": "S",
+          "c": "D",
+          "d": "D"
+        }
+      ]
+    },
+    {
+      "id": "phy10-ndt-2024-q19",
+      "subjectId": "physics",
+      "topicId": "phy10-t1",
+      "questionTypeId": "phy10-qt16",
+      "content": "Một vật rơi tự do từ độ cao $45\\text{ m}$ so với mặt đất (lấy $g = 10\\text{ m/s}^2$). Thời gian rơi của vật là bao nhiêu giây?",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Nam Định",
+      "year": 2024,
+      "responseType": "short_answer",
+      "points": 0.25,
+      "outcomeIds": [
+        "PHY10-M1-O09"
+      ],
+      "competency": "physical_application",
+      "cognitiveLevel": "application",
+      "estimatedSeconds": 60,
+      "correctAnswer": "3",
+      "acceptedAnswers": [
+        "3",
+        "3,0",
+        "3.0"
+      ],
+      "validatorType": "number",
+      "numericTolerance": 0.05
+    },
+    {
+      "id": "phy10-ndt-2024-q20",
+      "subjectId": "physics",
+      "topicId": "phy10-t1",
+      "questionTypeId": "phy10-qt14",
+      "content": "Một ô tô đang chuyển động với vận tốc $40\\text{ m/s}$ thì hãm phanh, chuyển động chậm dần đều với độ lớn gia tốc là $0{,}5\\text{ m/s}^2$. Sau $15\\text{ s}$ thì ô tô đạt vận tốc bao nhiêu $\\text{m/s}$? *(kết quả lấy đến một số sau dấu phẩy)*",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Nam Định",
+      "year": 2024,
+      "responseType": "short_answer",
+      "points": 0.25,
+      "outcomeIds": [
+        "PHY10-M1-O07"
+      ],
+      "competency": "physical_application",
+      "cognitiveLevel": "application",
+      "estimatedSeconds": 60,
+      "correctAnswer": "32,5",
+      "acceptedAnswers": [
+        "32,5",
+        "32.5"
+      ],
+      "validatorType": "number",
+      "numericTolerance": 0.05
+    },
+    {
+      "id": "phy10-ndt-2024-q21",
+      "subjectId": "physics",
+      "topicId": "phy10-t1",
+      "questionTypeId": "phy10-qt10",
+      "content": "Lúc $7\\text{ giờ}$, một ô tô đi từ Nam Định lên Hà Nội với vận tốc $60\\text{ km/h}$. Biết quãng đường từ Nam Định lên Hà Nội là $90\\text{ km}$ và coi chuyển động của ô tô là chuyển động đều. Ô tô lên tới Hà Nội lúc mấy giờ? *(kết quả lấy đến hàng phần mười)*",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Nam Định",
+      "year": 2024,
+      "responseType": "short_answer",
+      "points": 0.25,
+      "outcomeIds": [
+        "PHY10-M1-O03"
+      ],
+      "competency": "physical_application",
+      "cognitiveLevel": "application",
+      "estimatedSeconds": 60,
+      "correctAnswer": "8,5",
+      "acceptedAnswers": [
+        "8,5",
+        "8.5"
+      ],
+      "validatorType": "number",
+      "numericTolerance": 0.05
+    },
+    {
+      "id": "phy10-ndt-2024-q22",
+      "subjectId": "physics",
+      "topicId": "phy10-t1",
+      "questionTypeId": "phy10-qt17",
+      "content": "Ở một đồi cao $h_0 = 100\\text{ m}$ người ta đặt một súng cối nằm ngang và muốn bắn sao cho quả đạn rơi về phía bên kia của tòa nhà, gần bức tường $AB$ nhất. Biết tòa nhà cao $h = 20\\text{ m}$ và tường $AB$ cách đường thẳng đứng qua chỗ bắn là $l = 100\\text{ m}$. Lấy $g = 10\\text{ m/s}^2$. Coi chuyển động của quả đạn là chuyển động ném ngang. Khoảng cách từ chỗ viên đạn chạm đất đến chân tường $AB$ là bao nhiêu mét *(kết quả lấy $1$ chữ số sau dấu phẩy)*?",
+      "difficulty": "hard",
+      "sourceType": "official_exam",
+      "province": "Nam Định",
+      "year": 2024,
+      "responseType": "short_answer",
+      "points": 0.25,
+      "outcomeIds": [
+        "PHY10-M1-O10"
+      ],
+      "competency": "physical_application",
+      "cognitiveLevel": "application",
+      "estimatedSeconds": 180,
+      "correctAnswer": "11,8",
+      "acceptedAnswers": [
+        "11,8",
+        "11.8"
+      ],
+      "validatorType": "number",
+      "numericTolerance": 0.1
+    },
+    {
+      "id": "phy10-ndt-2024-q23",
+      "subjectId": "physics",
+      "topicId": "phy10-t1",
+      "questionTypeId": "phy10-qt10",
+      "content": "Lúc $10\\text{ giờ}$ có một ô tô xuất phát từ A chuyển động thẳng đều về B với vận tốc $60\\text{ km/h}$.\n\na) Tính quãng đường ô tô đi được sau $1{,}5\\text{ giờ}$?\nb) Cùng lúc đó, một xe máy xuất phát từ B đi về A chuyển động đều với vận tốc $40\\text{ km/h}$. Cho $AB = 200\\text{ km}$. Hai xe gặp nhau lúc mấy giờ và vị trí gặp nhau cách A bao xa?",
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "Nam Định",
+      "year": 2024,
+      "responseType": "constructed_response",
+      "points": 1.5,
+      "outcomeIds": [
+        "PHY10-M1-O03"
+      ],
+      "competency": "physical_application",
+      "cognitiveLevel": "application",
+      "estimatedSeconds": 300,
+      "correctAnswer": "a) $90\\text{ km}$; b) Gặp nhau lúc $12\\text{ giờ}$, cách A $120\\text{ km}$.",
+      "acceptedAnswers": [
+        "a) $90\\text{ km}$; b) Gặp nhau lúc $12\\text{ giờ}$, cách A $120\\text{ km}$."
+      ],
+      "validatorType": "manual"
+    },
+    {
+      "id": "phy10-ndt-2024-q24",
+      "subjectId": "physics",
+      "topicId": "phy10-t1",
+      "questionTypeId": "phy10-qt14",
+      "content": "Một xe máy đang chuyển động thẳng với tốc độ $8\\text{ m/s}$ thì tăng tốc. Sau $4\\text{ s}$ đạt tốc độ $12\\text{ m/s}$.\n\na) Tính gia tốc của xe?\nb) Tính vận tốc và quãng đường đi được của xe sau khi tăng tốc $6\\text{ giây}$?",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Nam Định",
+      "year": 2024,
+      "responseType": "constructed_response",
+      "points": 1.5,
+      "outcomeIds": [
+        "PHY10-M1-O06",
+        "PHY10-M1-O07"
+      ],
+      "competency": "physical_application",
+      "cognitiveLevel": "application",
+      "estimatedSeconds": 300,
+      "correctAnswer": "a) $a = 1\\text{ m/s}^2$; b) $v = 14\\text{ m/s}$, $s = 66\\text{ m}$.",
+      "acceptedAnswers": [
+        "a) $a = 1\\text{ m/s}^2$; b) $v = 14\\text{ m/s}$, $s = 66\\text{ m}$."
+      ],
+      "validatorType": "manual"
+    }
+  ],
+  "solutions": [
+    {
+      "id": "sol-phy10-ndt-2024-q01",
+      "questionId": "phy10-ndt-2024-q01",
+      "recognition": "Đổi $v_0$ từ $\\text{km/h}$ sang $\\text{m/s}$ rồi dùng $v = v_0 + at$.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Đổi đơn vị vận tốc ban đầu",
+          "explanation": "$v_0 = 36\\text{ km/h} = \\frac{36}{3{,}6} = 10\\text{ m/s}$."
+        },
+        {
+          "order": 2,
+          "title": "Tính tốc độ sau $6\\text{ s}$",
+          "explanation": "Vì xe chuyển động nhanh dần đều nên $a = +1\\text{ m/s}^2$. Do đó $v = v_0 + at = 10 + 1 \\cdot 6 = 16\\text{ m/s}$. *(Lưu ý: Bảng đáp án gốc in nhầm phương án D, kết quả vật lí chính xác là $16\\text{ m/s}$ — đáp án A.)*"
+        }
+      ],
+      "finalAnswer": "A",
+      "commonMistakes": [
+        "Quên đổi $36\\text{ km/h}$ sang $\\text{m/s}$."
+      ],
+      "reviewSuggestions": []
+    },
+    {
+      "id": "sol-phy10-ndt-2024-q02",
+      "questionId": "phy10-ndt-2024-q02",
+      "recognition": "Thuyền đi xuôi dòng nên $v_{\\text{tb}} = v_{\\text{tn}} + v_{\\text{nb}}$.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Áp dụng công thức cộng vận tốc cùng chiều",
+          "explanation": "$v_{\\text{thuyền/bờ}} = 5 + 1 = 6\\text{ km/h}$. Chú ý đúng đơn vị $\\text{km/h}$ (tránh nhầm sang $\\text{m/s}$ ở phương án B)."
+        }
+      ],
+      "finalAnswer": "D",
+      "commonMistakes": [],
+      "reviewSuggestions": []
+    },
+    {
+      "id": "sol-phy10-ndt-2024-q03",
+      "questionId": "phy10-ndt-2024-q03",
+      "recognition": "Quãng đường bằng tổng độ dài hai cung nửa tròn; độ dịch chuyển bằng đoạn thẳng nối $O$ và $D$.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Tính độ dịch chuyển $d$",
+          "explanation": "$d = OD = OB + BD = 2R_1 + 2R_2 = 2(1) + 2(1{,}5) = 5\\text{ m}$."
+        },
+        {
+          "order": 2,
+          "title": "Tính quãng đường $s$",
+          "explanation": "$s = \\pi R_1 + \\pi R_2 = \\pi(1 + 1{,}5) = 2{,}5\\pi\\text{ m}$."
+        }
+      ],
+      "finalAnswer": "D",
+      "commonMistakes": [],
+      "reviewSuggestions": []
+    },
+    {
+      "id": "sol-phy10-ndt-2024-q04",
+      "questionId": "phy10-ndt-2024-q04",
+      "recognition": "Quy tắc an toàn phòng thí nghiệm sau khi kết thúc thực hành.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Kiểm tra an toàn điện",
+          "explanation": "Sau giờ thí nghiệm bắt buộc phải ngắt toàn bộ thiết bị khỏi nguồn điện, không để thiết bị cắm điện duy trì năng lượng."
+        }
+      ],
+      "finalAnswer": "B",
+      "commonMistakes": [],
+      "reviewSuggestions": []
+    },
+    {
+      "id": "sol-phy10-ndt-2024-q05",
+      "questionId": "phy10-ndt-2024-q05",
+      "recognition": "Tính tổng quãng đường theo hai khoảng thời gian rồi chia cho $t$.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Tính quãng đường từng chặng",
+          "explanation": "$s_1 = 60 \\cdot \\frac{t}{4} = 15t$; $s_2 = 40 \\cdot \\frac{3t}{4} = 30t$."
+        },
+        {
+          "order": 2,
+          "title": "Tính tốc độ trung bình",
+          "explanation": "$v_{\\text{tb}} = \\frac{s_1 + s_2}{t} = \\frac{15t + 30t}{t} = 45\\text{ km/h}$."
+        }
+      ],
+      "finalAnswer": "A",
+      "commonMistakes": [],
+      "reviewSuggestions": []
+    },
+    {
+      "id": "sol-phy10-ndt-2024-q06",
+      "questionId": "phy10-ndt-2024-q06",
+      "recognition": "Đoàn tàu rời ga nên $v_0 = 0$; đổi đơn vị sang $\\text{m/s}$ rồi tìm $a$ và $t$.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Tìm gia tốc $a$",
+          "explanation": "$v_1 = 36\\text{ km/h} = 10\\text{ m/s} \\Rightarrow a = \\frac{10 - 0}{20} = 0{,}5\\text{ m/s}^2$."
+        },
+        {
+          "order": 2,
+          "title": "Tìm thời điểm đạt $54\\text{ km/h}$",
+          "explanation": "$v_2 = 54\\text{ km/h} = 15\\text{ m/s} \\Rightarrow t = \\frac{v_2 - v_0}{a} = \\frac{15}{0{,}5} = 30\\text{ s}$."
+        }
+      ],
+      "finalAnswer": "C",
+      "commonMistakes": [],
+      "reviewSuggestions": []
+    },
+    {
+      "id": "sol-phy10-ndt-2024-q07",
+      "questionId": "phy10-ndt-2024-q07",
+      "recognition": "Tính chất của chuyển động rơi tự do.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Nhận biết đặc điểm",
+          "explanation": "Sự rơi tự do là chuyển động thẳng nhanh dần đều theo phương thẳng đứng, chiều từ trên xuống dưới với gia tốc rơi tự do $g$."
+        }
+      ],
+      "finalAnswer": "C",
+      "commonMistakes": [],
+      "reviewSuggestions": []
+    },
+    {
+      "id": "sol-phy10-ndt-2024-q08",
+      "questionId": "phy10-ndt-2024-q08",
+      "recognition": "Định nghĩa vận tốc trung bình trên một khoảng thời gian.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Công thức chuẩn",
+          "explanation": "$v_{\\text{tb}} = \\frac{\\Delta d}{\\Delta t} = \\frac{d_2 - d_1}{t_2 - t_1}$."
+        }
+      ],
+      "finalAnswer": "C",
+      "commonMistakes": [],
+      "reviewSuggestions": []
+    },
+    {
+      "id": "sol-phy10-ndt-2024-q09",
+      "questionId": "phy10-ndt-2024-q09",
+      "recognition": "Trong chuyển động thẳng biến đổi đều, $v = v_0 + at$ là hàm bậc nhất theo $t$.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Nhận dạng đồ thị",
+          "explanation": "Đồ thị vận tốc – thời gian của chuyển động thẳng biến đổi đều là một đoạn đường thẳng xiên (Hình vẽ 3)."
+        }
+      ],
+      "finalAnswer": "C",
+      "commonMistakes": [],
+      "reviewSuggestions": []
+    },
+    {
+      "id": "sol-phy10-ndt-2024-q10",
+      "questionId": "phy10-ndt-2024-q10",
+      "recognition": "Tính giá trị trung bình $\\overline{d}$ rồi tính sai số ngẫu nhiên trung bình $\\overline{\\Delta d}$.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Giá trị trung bình",
+          "explanation": "$\\overline{d} = \\frac{6{,}32 + 6{,}32 + 6{,}34 + 6{,}24 + 6{,}32}{5} = 6{,}308 \\approx 6{,}31\\text{ mm}$."
+        },
+        {
+          "order": 2,
+          "title": "Sai số tuyệt đối trung bình",
+          "explanation": "$\\overline{\\Delta d} = \\frac{|6{,}31-6{,}32| + |6{,}31-6{,}32| + |6{,}31-6{,}34| + |6{,}31-6{,}24| + |6{,}31-6{,}32|}{5} = \\frac{0{,}13}{5} = 0{,}026 \\approx 0{,}03\\text{ mm}$."
+        }
+      ],
+      "finalAnswer": "A",
+      "commonMistakes": [],
+      "reviewSuggestions": []
+    },
+    {
+      "id": "sol-phy10-ndt-2024-q11",
+      "questionId": "phy10-ndt-2024-q11",
+      "recognition": "Phân biệt đại lượng vectơ (vận tốc) và đại lượng vô hướng (tốc độ).",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "So sánh tốc độ và vận tốc",
+          "explanation": "Vận tốc là đại lượng vectơ có phương, chiều xác định, còn tốc độ là đại lượng vô hướng không mang thông tin về phương, chiều."
+        }
+      ],
+      "finalAnswer": "A",
+      "commonMistakes": [],
+      "reviewSuggestions": []
+    },
+    {
+      "id": "sol-phy10-ndt-2024-q12",
+      "questionId": "phy10-ndt-2024-q12",
+      "recognition": "Số chỉ tốc kế trên xe tại một thời điểm cho biết tốc độ tức thời.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Ý nghĩa số chỉ tốc kế",
+          "explanation": "Tốc kế chỉ độ lớn vận tốc tại thời điểm đang xét nên là tốc độ tức thời của xe."
+        }
+      ],
+      "finalAnswer": "B",
+      "commonMistakes": [],
+      "reviewSuggestions": []
+    },
+    {
+      "id": "sol-phy10-ndt-2024-q13",
+      "questionId": "phy10-ndt-2024-q13",
+      "recognition": "Ở cùng một nơi, mọi vật rơi tự do có cùng gia tốc $g$ không phụ thuộc khối lượng.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "So sánh vận tốc rơi tự do",
+          "explanation": "Do $v = gt$ và hai vật thả cùng lúc cùng độ cao nên ở mọi thời điểm trước khi chạm đất, hai vật rơi với cùng vận tốc."
+        }
+      ],
+      "finalAnswer": "B",
+      "commonMistakes": [],
+      "reviewSuggestions": []
+    },
+    {
+      "id": "sol-phy10-ndt-2024-q14",
+      "questionId": "phy10-ndt-2024-q14",
+      "recognition": "Tìm thời gian rơi của hòn sỏi 1, suy ra thời gian rơi của hòn sỏi 2 ít hơn $1\\text{ s}$.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Thời gian rơi hòn sỏi thứ nhất",
+          "explanation": "$t_1 = \\sqrt{\\frac{2h}{g}} = \\sqrt{\\frac{2 \\cdot 80}{10}} = 4\\text{ s}$."
+        },
+        {
+          "order": 2,
+          "title": "Tính vận tốc ném $v_0$ hòn sỏi thứ hai",
+          "explanation": "Hòn sỏi thứ hai chuyển động trong $t_2 = 4 - 1 = 3\\text{ s}$. Áp dụng $h = v_0 t_2 + \\frac{1}{2}gt_2^2 \\Rightarrow 80 = 3v_0 + 5 \\cdot 3^2 \\Rightarrow 3v_0 = 35 \\Rightarrow v_0 \\approx 11{,}7\\text{ m/s}$."
+        }
+      ],
+      "finalAnswer": "D",
+      "commonMistakes": [],
+      "reviewSuggestions": []
+    },
+    {
+      "id": "sol-phy10-ndt-2024-q15",
+      "questionId": "phy10-ndt-2024-q15",
+      "recognition": "Dùng công thức tầm ném xa $L = v_0 \\sqrt{\\frac{2h}{g}}$.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Tính thời gian rơi và tầm xa",
+          "explanation": "$t = \\sqrt{\\frac{2h}{g}} = \\sqrt{\\frac{2 \\cdot 45}{10}} = 3\\text{ s} \\Rightarrow L = v_0 t = 20 \\cdot 3 = 60\\text{ m}$."
+        }
+      ],
+      "finalAnswer": "A",
+      "commonMistakes": [],
+      "reviewSuggestions": []
+    },
+    {
+      "id": "sol-phy10-ndt-2024-q16",
+      "questionId": "phy10-ndt-2024-q16",
+      "recognition": "Điều kiện để $|d| = s$.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Liên hệ giữa độ dịch chuyển và quãng đường",
+          "explanation": "Độ lớn độ dịch chuyển bằng quãng đường đi được khi và chỉ khi vật chuyển động thẳng và không đổi chiều."
+        }
+      ],
+      "finalAnswer": "B",
+      "commonMistakes": [],
+      "reviewSuggestions": []
+    },
+    {
+      "id": "sol-phy10-ndt-2024-q17",
+      "questionId": "phy10-ndt-2024-q17",
+      "recognition": "Đọc các giai đoạn chuyển động từ đồ thị $v - t$, tính gia tốc bằng độ dốc và quãng đường bằng diện tích dưới đồ thị.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Xét ý a) và b)",
+          "explanation": "Từ $t=4\\text{ s}$ đến $12\\text{ s}$, $v = 20\\text{ m/s}$ không đổi $\\Rightarrow$ thẳng đều (a Đúng). Từ $12\\text{ s}$ đến $20\\text{ s}$ vật chậm dần đều về $0$, sau đó từ $20\\text{ s}$ đến $28\\text{ s}$ tốc độ tăng từ $0$ lên $20\\text{ m/s}$ theo chiều âm (nhanh dần) nên b Sai."
+        },
+        {
+          "order": 2,
+          "title": "Xét ý c) và d)",
+          "explanation": "Từ $12\\text{ s}$ đến $20\\text{ s}$: $a = \\frac{0 - 20}{20 - 12} = -2{,}5\\text{ m/s}^2$ (c Đúng). Từ $0$ đến $4\\text{ s}$: $s = \\frac{1}{2} \\cdot 4 \\cdot 20 = 40\\text{ m} \\neq 80\\text{ m}$ (d Sai)."
+        }
+      ],
+      "finalAnswer": "a: Đ | b: S | c: Đ | d: S",
+      "commonMistakes": [],
+      "reviewSuggestions": []
+    },
+    {
+      "id": "sol-phy10-ndt-2024-q18",
+      "questionId": "phy10-ndt-2024-q18",
+      "recognition": "Phân biệt quãng đường và độ dịch chuyển theo hai phương vuông góc Tây–Đông và Nam.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Xét ý a) và b)",
+          "explanation": "Độ dịch chuyển là đại lượng vectơ (có thể âm, dương hoặc $0$) $\\Rightarrow$ a Đúng. Quãng đường là đại lượng vô hướng không âm $\\Rightarrow$ b Sai."
+        },
+        {
+          "order": 2,
+          "title": "Xét ý c) và d)",
+          "explanation": "Quãng đường: $s = 6 + 4 + 3 = 13\\text{ km}$ (c Đúng). Thành phần Tây–Đông còn $6 - 3 = 3\\text{ km}$ hướng Tây, thành phần Nam $4\\text{ km}$ $\\Rightarrow d = \\sqrt{3^2 + 4^2} = 5\\text{ km}$ (d Đúng)."
+        }
+      ],
+      "finalAnswer": "a: Đ | b: S | c: Đ | d: Đ",
+      "commonMistakes": [],
+      "reviewSuggestions": []
+    },
+    {
+      "id": "sol-phy10-ndt-2024-q19",
+      "questionId": "phy10-ndt-2024-q19",
+      "recognition": "Áp dụng công thức thời gian rơi tự do $t = \\sqrt{\\frac{2h}{g}}$.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Thay số",
+          "explanation": "$t = \\sqrt{\\frac{2 \\cdot 45}{10}} = \\sqrt{9} = 3\\text{ s}$."
+        }
+      ],
+      "finalAnswer": "3",
+      "commonMistakes": [],
+      "reviewSuggestions": []
+    },
+    {
+      "id": "sol-phy10-ndt-2024-q20",
+      "questionId": "phy10-ndt-2024-q20",
+      "recognition": "Chuyển động chậm dần đều: $a = -0{,}5\\text{ m/s}^2$, $v = v_0 + at$.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Tính vận tốc sau $15\\text{ s}$",
+          "explanation": "$v = 40 + (-0{,}5) \\cdot 15 = 32{,}5\\text{ m/s}$."
+        }
+      ],
+      "finalAnswer": "32,5",
+      "commonMistakes": [],
+      "reviewSuggestions": []
+    },
+    {
+      "id": "sol-phy10-ndt-2024-q21",
+      "questionId": "phy10-ndt-2024-q21",
+      "recognition": "Thời gian chuyển động thẳng đều $t = s/v$ cộng vào thời điểm khởi hành.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Tính thời điểm tới Hà Nội",
+          "explanation": "$t_{\\text{đi}} = \\frac{90}{60} = 1{,}5\\text{ giờ}$. Thời điểm đến nơi: $7 + 1{,}5 = 8{,}5\\text{ giờ}$ (tức $8\\text{ giờ } 30\\text{ phút}$)."
+        }
+      ],
+      "finalAnswer": "8,5",
+      "commonMistakes": [],
+      "reviewSuggestions": []
+    },
+    {
+      "id": "sol-phy10-ndt-2024-q22",
+      "questionId": "phy10-ndt-2024-q22",
+      "recognition": "Để viên đạn chạm đất ở phía bên kia và gần tường AB nhất, quỹ đạo vừa sượt qua mép trên bức tường AB.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Tìm vận tốc ban đầu $v_0$",
+          "explanation": "Khi đi hết quãng đường ngang $l = 100\\text{ m}$ tới đỉnh tường cao $h = 20\\text{ m}$, vật hạ xuống một đoạn $y_1 = h_0 - h = 100 - 20 = 80\\text{ m}$. Thời gian tới đỉnh tường: $t_1 = \\sqrt{\\frac{2y_1}{g}} = \\sqrt{\\frac{2 \\cdot 80}{10}} = 4\\text{ s} \\Rightarrow v_0 = \\frac{l}{t_1} = \\frac{100}{4} = 25\\text{ m/s}$."
+        },
+        {
+          "order": 2,
+          "title": "Tìm khoảng cách từ điểm rơi tới chân tường AB",
+          "explanation": "Tổng thời gian từ lúc bắn tới khi chạm đất: $t = \\sqrt{\\frac{2h_0}{g}} = \\sqrt{\\frac{2 \\cdot 100}{10}} = 2\\sqrt{5}\\text{ s}$. Tầm xa $L = v_0 t = 50\\sqrt{5} \\approx 111{,}8\\text{ m}$. Vậy điểm chạm đất cách chân tường AB một đoạn $\\Delta x = L - l = 111{,}8 - 100 = 11{,}8\\text{ m}$."
+        }
+      ],
+      "finalAnswer": "11,8",
+      "commonMistakes": [],
+      "reviewSuggestions": []
+    },
+    {
+      "id": "sol-phy10-ndt-2024-q23",
+      "questionId": "phy10-ndt-2024-q23",
+      "recognition": "Bài toán chuyển động thẳng đều và hai xe đi ngược chiều gặp nhau.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "a) Tính quãng đường sau $1{,}5\\text{ giờ}$",
+          "explanation": "$s = v \\cdot t = 60 \\cdot 1{,}5 = 90\\text{ km}$. *(Lưu ý: hướng dẫn chấm gốc ghi nhầm đơn vị `(m)`, đơn vị đúng theo $\\text{km/h}$ và giờ là $\\text{km}$.)*"
+        },
+        {
+          "order": 2,
+          "title": "b) Thời điểm và vị trí hai xe gặp nhau",
+          "explanation": "Gọi $t$ (giờ) là thời gian từ lúc $10\\text{ giờ}$ đến khi gặp nhau. Khi gặp nhau: $s_1 + s_2 = AB \\Rightarrow 60t + 40t = 200 \\Rightarrow t = 2\\text{ h}$. Hai xe gặp nhau lúc $10 + 2 = 12\\text{ giờ}$ tại vị trí cách A một đoạn $s_1 = 60 \\cdot 2 = 120\\text{ km}$."
+        }
+      ],
+      "finalAnswer": "a) 90 km; b) Lúc 12 giờ, cách A 120 km",
+      "commonMistakes": [],
+      "reviewSuggestions": [],
+      "rubric": [
+        {
+          "id": "ndt-tl1-a",
+          "description": "a) Tính đúng quãng đường ô tô đi được sau $1{,}5\\text{ giờ}$: $s = 60 \\cdot 1{,}5 = 90\\text{ km}$",
+          "points": 0.5,
+          "evidence": [
+            "s = v.t = 90 km"
+          ]
+        },
+        {
+          "id": "ndt-tl1-b1",
+          "description": "b) Thiết lập $s_1 + s_2 = AB$ và giải đúng $t = 2\\text{ giờ}$",
+          "points": 0.5,
+          "evidence": [
+            "60t + 40t = 200",
+            "t = 2h"
+          ]
+        },
+        {
+          "id": "ndt-tl1-b2",
+          "description": "b) Tính đúng thời điểm gặp nhau lúc $12\\text{ giờ}$",
+          "points": 0.25,
+          "evidence": [
+            "10 + 2 = 12h"
+          ]
+        },
+        {
+          "id": "ndt-tl1-b3",
+          "description": "b) Tính đúng vị trí gặp nhau cách A $120\\text{ km}$",
+          "points": 0.25,
+          "evidence": [
+            "s1 = 120 km"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sol-phy10-ndt-2024-q24",
+      "questionId": "phy10-ndt-2024-q24",
+      "recognition": "Áp dụng công thức vận tốc và quãng đường của chuyển động thẳng nhanh dần đều.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "a) Tính gia tốc của xe",
+          "explanation": "Áp dụng $v = v_0 + at \\Rightarrow 12 = 8 + a \\cdot 4 \\Rightarrow a = 1\\text{ m/s}^2$."
+        },
+        {
+          "order": 2,
+          "title": "b) Tính vận tốc và quãng đường sau $6\\text{ s}$",
+          "explanation": "Vận tốc sau $6\\text{ s}$: $v_6 = v_0 + at = 8 + 1 \\cdot 6 = 14\\text{ m/s}$. Quãng đường đi được: $s = v_0 t + \\frac{1}{2}at^2 = 8 \\cdot 6 + \\frac{1}{2} \\cdot 1 \\cdot 6^2 = 66\\text{ m}$."
+        }
+      ],
+      "finalAnswer": "a) a = 1 m/s^2; b) v = 14 m/s, s = 66 m",
+      "commonMistakes": [],
+      "reviewSuggestions": [],
+      "rubric": [
+        {
+          "id": "ndt-tl2-a",
+          "description": "a) Áp dụng $v = v_0 + at$ và tính đúng gia tốc $a = 1\\text{ m/s}^2$",
+          "points": 0.5,
+          "evidence": [
+            "a = 1 m/s^2"
+          ]
+        },
+        {
+          "id": "ndt-tl2-b1",
+          "description": "b) Tính đúng vận tốc sau $6\\text{ s}$ là $14\\text{ m/s}$",
+          "points": 0.5,
+          "evidence": [
+            "v = 14 m/s"
+          ]
+        },
+        {
+          "id": "ndt-tl2-b2",
+          "description": "b) Tính đúng quãng đường đi được sau $6\\text{ s}$ là $66\\text{ m}$",
+          "points": 0.5,
+          "evidence": [
+            "s = 66 m"
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 200" width="420" height="200" role="img" aria-label="Quỹ đạo chuyển động gồm hai nửa đường tròn nối tiếp O-A-B-C-D">
+  <rect width="420" height="200" rx="12" fill="#ffffff" />
+  <!-- Đường kính ngang O - B - D (tỉ lệ 1m = 56px -> OB = 112px, BD = 168px) -->
+  <!-- O=(70,100), B=(182,100), D=(350,100) -->
+  <line x1="70" y1="100" x2="350" y2="100" stroke="#0f172a" stroke-width="2" />
+
+  <!-- Nửa đường tròn trên tâm (126,100) bán kính 56px (1 m) -->
+  <path d="M 70 100 A 56 56 0 0 1 182 100" fill="none" stroke="#2563eb" stroke-width="2.5" />
+  <!-- Nửa đường tròn dưới tâm (266,100) bán kính 84px (1,5 m) -->
+  <path d="M 182 100 A 84 84 0 0 0 350 100" fill="none" stroke="#2563eb" stroke-width="2.5" />
+
+  <!-- Bán kính nét đứt -->
+  <line x1="126" y1="100" x2="164" y2="59" stroke="#475569" stroke-width="1.5" stroke-dasharray="4 3" />
+  <line x1="266" y1="100" x2="314" y2="169" stroke="#475569" stroke-width="1.5" stroke-dasharray="4 3" />
+
+  <!-- Điểm mốc -->
+  <circle cx="70" cy="100" r="3" fill="#0f172a" />
+  <circle cx="126" cy="44" r="3" fill="#0f172a" />
+  <circle cx="182" cy="100" r="3" fill="#0f172a" />
+  <circle cx="266" cy="184" r="3" fill="#0f172a" />
+  <circle cx="350" cy="100" r="3" fill="#0f172a" />
+
+  <!-- Nhãn điểm & bán kính -->
+  <text x="64" y="118" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" font-weight="700" fill="#0f172a">O</text>
+  <text x="126" y="34" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" font-weight="700" fill="#0f172a">A</text>
+  <text x="191" y="117" text-anchor="start" font-family="Arial, sans-serif" font-size="13" font-weight="700" fill="#0f172a">B</text>
+  <text x="266" y="196" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" font-weight="700" fill="#0f172a">C</text>
+  <text x="357" y="118" text-anchor="start" font-family="Arial, sans-serif" font-size="13" font-weight="700" fill="#0f172a">D</text>
+  <text x="148" y="88" font-family="Arial, sans-serif" font-size="12" font-weight="600" fill="#334155">1 m</text>
+  <text x="296" y="138" font-family="Arial, sans-serif" font-size="12" font-weight="600" fill="#334155">1,5 m</text>
+</svg>

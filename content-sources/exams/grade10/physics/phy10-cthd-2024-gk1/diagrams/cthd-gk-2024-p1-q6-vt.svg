@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 200" width="360" height="200" role="img" aria-label="Đồ thị vận tốc - thời gian M-N-O-P-Q">
+  <rect width="360" height="200" rx="12" fill="#ffffff" />
+  <defs>
+    <marker id="arrQ6" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#0f172a" />
+    </marker>
+  </defs>
+
+  <line x1="50" y1="168" x2="328" y2="168" stroke="#0f172a" stroke-width="2" marker-end="url(#arrQ6)" />
+  <line x1="50" y1="168" x2="50" y2="20" stroke="#0f172a" stroke-width="2" marker-end="url(#arrQ6)" />
+
+  <!-- M(50,60) -> N(115,60) -> O_pt(175,134) -> P(215,134) -> Q(302,102) -->
+  <polyline points="50,60 115,60 175,134 215,134 302,102" fill="none" stroke="#2563eb" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round" />
+
+  <circle cx="50" cy="60" r="3.5" fill="#dc2626" />
+  <circle cx="115" cy="60" r="3.5" fill="#dc2626" />
+  <circle cx="175" cy="134" r="3.5" fill="#dc2626" />
+  <circle cx="215" cy="134" r="3.5" fill="#dc2626" />
+  <circle cx="302" cy="102" r="3.5" fill="#dc2626" />
+
+  <text x="58" y="28" font-family="Arial, sans-serif" font-size="13" font-weight="700" fill="#0f172a">v(m/s)</text>
+  <text x="328" y="186" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" font-weight="700" fill="#0f172a">t(s)</text>
+  <text x="40" y="182" text-anchor="end" font-family="Arial, sans-serif" font-size="12" font-weight="600" fill="#334155">O</text>
+
+  <text x="36" y="64" text-anchor="end" font-family="Arial, sans-serif" font-size="13" font-weight="700" fill="#0f172a">M</text>
+  <text x="118" y="50" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" font-weight="700" fill="#0f172a">N</text>
+  <text x="176" y="122" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" font-weight="700" fill="#0f172a">O</text>
+  <text x="215" y="122" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" font-weight="700" fill="#0f172a">P</text>
+  <text x="304" y="92" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" font-weight="700" fill="#0f172a">Q</text>
+</svg>

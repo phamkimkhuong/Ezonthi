@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 200" width="280" height="200" role="img" aria-label="Đồ thị vận tốc theo thời gian từ 4 m/s về 0 trong 2 giây">
+  <rect width="280" height="200" rx="12" fill="#ffffff" />
+  <defs>
+    <marker id="arrQ7" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#0f172a" />
+    </marker>
+  </defs>
+
+  <line x1="56" y1="162" x2="245" y2="162" stroke="#0f172a" stroke-width="2" marker-end="url(#arrQ7)" />
+  <line x1="56" y1="162" x2="56" y2="22" stroke="#0f172a" stroke-width="2" marker-end="url(#arrQ7)" />
+
+  <line x1="56" y1="62" x2="176" y2="162" stroke="#2563eb" stroke-width="2.8" stroke-linecap="round" />
+  <circle cx="56" cy="62" r="3.5" fill="#2563eb" />
+  <circle cx="176" cy="162" r="3.5" fill="#2563eb" />
+
+  <text x="64" y="28" font-family="Arial, sans-serif" font-size="13" font-weight="700" fill="#0f172a">v (m/s)</text>
+  <text x="242" y="148" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" font-weight="700" fill="#0f172a">t (s)</text>
+  <text x="46" y="66" text-anchor="end" font-family="Arial, sans-serif" font-size="12" font-weight="600" fill="#334155">4</text>
+  <text x="46" y="172" text-anchor="end" font-family="Arial, sans-serif" font-size="12" font-weight="600" fill="#334155">0</text>
+  <text x="176" y="182" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" font-weight="600" fill="#334155">2</text>
+</svg>

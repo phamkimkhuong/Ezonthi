@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 190" width="360" height="190" role="img" aria-label="Thước đo có độ chia nhỏ nhất 1 mm với mốc 0, 1, 2, 3 cm">
+  <rect width="360" height="190" rx="12" fill="#ffffff" />
+  <!-- Thân thước: x=70..330, y=95..165. Vạch 0 tại x=100; 1 cm = 60px -> 3 cm tại x=280; 1 mm = 6px -->
+  <rect x="76" y="95" width="248" height="72" rx="4" fill="#d9f99d" stroke="#475569" stroke-width="1.5" />
+
+  <!-- Vạch chia mm: 0..33 mm -->
+  <g stroke="#0f172a">
+    <!-- 0 cm .. 3 cm vạch dài + số -->
+    <line x1="100" y1="95" x2="100" y2="123" stroke-width="1.8" />
+    <line x1="106" y1="95" x2="106" y2="110" stroke-width="1" />
+    <line x1="112" y1="95" x2="112" y2="110" stroke-width="1" />
+    <line x1="118" y1="95" x2="118" y2="110" stroke-width="1" />
+    <line x1="124" y1="95" x2="124" y2="110" stroke-width="1" />
+    <line x1="130" y1="95" x2="130" y2="117" stroke-width="1.3" />
+    <line x1="136" y1="95" x2="136" y2="110" stroke-width="1" />
+    <line x1="142" y1="95" x2="142" y2="110" stroke-width="1" />
+    <line x1="148" y1="95" x2="148" y2="110" stroke-width="1" />
+    <line x1="154" y1="95" x2="154" y2="110" stroke-width="1" />
+
+    <line x1="160" y1="95" x2="160" y2="123" stroke-width="1.8" />
+    <line x1="166" y1="95" x2="166" y2="110" stroke-width="1" />
+    <line x1="172" y1="95" x2="172" y2="110" stroke-width="1" />
+    <line x1="178" y1="95" x2="178" y2="110" stroke-width="1" />
+    <line x1="184" y1="95" x2="184" y2="110" stroke-width="1" />
+    <line x1="190" y1="95" x2="190" y2="117" stroke-width="1.3" />
+    <line x1="196" y1="95" x2="196" y2="110" stroke-width="1" />
+    <line x1="202" y1="95" x2="202" y2="110" stroke-width="1" />
+    <line x1="208" y1="95" x2="208" y2="110" stroke-width="1" />
+    <line x1="214" y1="95" x2="214" y2="110" stroke-width="1" />
+
+    <line x1="220" y1="95" x2="220" y2="123" stroke-width="1.8" />
+    <line x1="226" y1="95" x2="226" y2="110" stroke-width="1" />
+    <line x1="232" y1="95" x2="232" y2="110" stroke-width="1" />
+    <line x1="238" y1="95" x2="238" y2="110" stroke-width="1" />
+    <line x1="244" y1="95" x2="244" y2="110" stroke-width="1" />
+    <line x1="250" y1="95" x2="250" y2="117" stroke-width="1.3" />
+    <line x1="256" y1="95" x2="256" y2="110" stroke-width="1" />
+    <line x1="262" y1="95" x2="262" y2="110" stroke-width="1" />
+    <line x1="268" y1="95" x2="268" y2="110" stroke-width="1" />
+    <line x1="274" y1="95" x2="274" y2="110" stroke-width="1" />
+
+    <line x1="280" y1="95" x2="280" y2="123" stroke-width="1.8" />
+  </g>
+
+  <text x="100" y="142" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" font-weight="700" fill="#0f172a">0</text>
+  <text x="160" y="142" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" font-weight="700" fill="#0f172a">1</text>
+  <text x="220" y="142" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" font-weight="700" fill="#0f172a">2</text>
+  <text x="280" y="142" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" font-weight="700" fill="#0f172a">3</text>
+
+  <!-- Gióng kích thước 1 cm (từ 0 đến 1) -->
+  <line x1="100" y1="24" x2="100" y2="95" stroke="#475569" stroke-width="1" />
+  <line x1="160" y1="24" x2="160" y2="95" stroke="#475569" stroke-width="1" />
+  <line x1="100" y1="36" x2="160" y2="36" stroke="#dc2626" stroke-width="1.6" />
+  <text x="130" y="29" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" font-weight="700" fill="#0f172a">1 cm</text>
+
+  <!-- Gióng kích thước 1 mm (từ vạch 0 đến vạch 1 mm tại x=106) -->
+  <line x1="106" y1="54" x2="106" y2="95" stroke="#475569" stroke-width="1" />
+  <line x1="76" y1="64" x2="106" y2="64" stroke="#dc2626" stroke-width="1.6" />
+  <text x="48" y="68" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" font-weight="700" fill="#0f172a">1 mm</text>
+</svg>

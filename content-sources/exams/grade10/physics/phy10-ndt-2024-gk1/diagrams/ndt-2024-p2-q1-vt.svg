@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 270" width="460" height="270" role="img" aria-label="Đồ thị vận tốc theo thời gian của vật chuyển động từ 0 đến 28 giây">
+  <rect width="460" height="270" rx="12" fill="#ffffff" />
+  <defs>
+    <marker id="axisArrowNdt" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#0f172a" />
+    </marker>
+  </defs>
+
+  <g stroke="#cbd5e1" stroke-width="1" stroke-dasharray="4 3">
+    <line x1="75" y1="50" x2="397" y2="50" />
+    <line x1="75" y1="94" x2="397" y2="94" />
+    <line x1="75" y1="182" x2="397" y2="182" />
+    <line x1="75" y1="226" x2="397" y2="226" />
+    <line x1="121" y1="50" x2="121" y2="226" />
+    <line x1="167" y1="50" x2="167" y2="226" />
+    <line x1="213" y1="50" x2="213" y2="226" />
+    <line x1="259" y1="50" x2="259" y2="226" />
+    <line x1="305" y1="50" x2="305" y2="226" />
+    <line x1="351" y1="50" x2="351" y2="226" />
+    <line x1="397" y1="50" x2="397" y2="226" />
+  </g>
+
+  <line x1="65" y1="138" x2="428" y2="138" stroke="#0f172a" stroke-width="2" marker-end="url(#axisArrowNdt)" />
+  <line x1="75" y1="244" x2="75" y2="26" stroke="#0f172a" stroke-width="2" marker-end="url(#axisArrowNdt)" />
+
+  <polyline points="75,138 121,50 213,50 305,138 397,226" fill="none" stroke="#2563eb" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+
+  <circle cx="75" cy="138" r="3.5" fill="#2563eb" />
+  <circle cx="121" cy="50" r="3.5" fill="#2563eb" />
+  <circle cx="213" cy="50" r="3.5" fill="#2563eb" />
+  <circle cx="305" cy="138" r="3.5" fill="#2563eb" />
+  <circle cx="397" cy="226" r="3.5" fill="#2563eb" />
+
+  <text x="68" y="22" text-anchor="end" font-family="Arial, sans-serif" font-size="13" font-weight="700" fill="#0f172a">v (m/s)</text>
+  <text x="428" y="156" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" font-weight="700" fill="#0f172a">t (s)</text>
+
+  <text x="66" y="54" text-anchor="end" font-family="Arial, sans-serif" font-size="12" font-weight="600" fill="#334155">20</text>
+  <text x="66" y="98" text-anchor="end" font-family="Arial, sans-serif" font-size="12" font-weight="600" fill="#334155">10</text>
+  <text x="66" y="143" text-anchor="end" font-family="Arial, sans-serif" font-size="12" font-weight="600" fill="#334155">0</text>
+  <text x="66" y="186" text-anchor="end" font-family="Arial, sans-serif" font-size="12" font-weight="600" fill="#334155">-10</text>
+  <text x="66" y="230" text-anchor="end" font-family="Arial, sans-serif" font-size="12" font-weight="600" fill="#334155">-20</text>
+
+  <text x="121" y="154" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" font-weight="600" fill="#334155">4</text>
+  <text x="167" y="154" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" font-weight="600" fill="#334155">8</text>
+  <text x="213" y="154" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" font-weight="600" fill="#334155">12</text>
+  <text x="259" y="154" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" font-weight="600" fill="#334155">16</text>
+  <text x="305" y="154" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" font-weight="600" fill="#334155">20</text>
+  <text x="351" y="154" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" font-weight="600" fill="#334155">24</text>
+  <text x="397" y="154" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" font-weight="600" fill="#334155">28</text>
+</svg>

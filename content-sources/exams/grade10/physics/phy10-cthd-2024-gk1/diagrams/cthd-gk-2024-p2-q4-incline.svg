@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 185" width="420" height="185" role="img" aria-label="Quả cầu chuyển động xuống dốc A-B dài 100 m trong 10 s rồi lăn trên mặt ngang B-C dài 50 m">
+  <rect width="420" height="185" rx="12" fill="#ffffff" />
+  <!-- Dốc A(55,55) -> B(180,145) -> C(375,145) -->
+  <polyline points="55,55 180,145 385,145" fill="none" stroke="#475569" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+
+  <!-- Quả cầu tại A -->
+  <circle cx="72" cy="52" r="12" fill="#38bdf8" stroke="#0369a1" stroke-width="2" />
+  <!-- Điểm B và C -->
+  <circle cx="180" cy="145" r="3.5" fill="#0f172a" />
+  <circle cx="365" cy="145" r="3.5" fill="#0f172a" />
+
+  <!-- Nhãn -->
+  <text x="72" y="32" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" font-weight="700" fill="#0f172a">v<tspan dy="3" font-size="9">A</tspan><tspan dy="-3"> = 0</tspan></text>
+  <text x="48" y="72" text-anchor="end" font-family="Arial, sans-serif" font-size="13" font-weight="700" fill="#0f172a">A</text>
+  <text x="180" y="165" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" font-weight="700" fill="#0f172a">B</text>
+  <text x="365" y="165" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" font-weight="700" fill="#0f172a">C</text>
+
+  <text x="132" y="92" font-family="Arial, sans-serif" font-size="12" font-weight="600" fill="#334155">s<tspan dy="3" font-size="9">1</tspan><tspan dy="-3"> = 100 m</tspan></text>
+  <text x="68" y="120" font-family="Arial, sans-serif" font-size="12" font-weight="600" fill="#334155">t<tspan dy="3" font-size="9">1</tspan><tspan dy="-3"> = 10s</tspan></text>
+
+  <text x="272" y="132" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" font-weight="600" fill="#334155">s<tspan dy="3" font-size="9">2</tspan><tspan dy="-3"> = 50 m</tspan></text>
+  <text x="365" y="132" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" font-weight="700" fill="#0f172a">v<tspan dy="3" font-size="9">C</tspan><tspan dy="-3"> = 0</tspan></text>
+</svg>

@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 230" width="340" height="230" role="img" aria-label="Đồ thị độ dịch chuyển d-t của hai chất điểm (I) và (II)">
+  <rect width="340" height="230" rx="12" fill="#ffffff" />
+  <defs>
+    <marker id="arrP3Q3" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#0f172a" />
+    </marker>
+  </defs>
+
+  <!-- Gốc (70, 185); 1h = 62px -> 3h = 186px (x=256); 60km = 42px -> 180km = 126px (y=59) -->
+  <g stroke="#cbd5e1" stroke-width="1" stroke-dasharray="4 3">
+    <line x1="70" y1="59" x2="256" y2="59" />
+    <line x1="70" y1="101" x2="256" y2="101" />
+    <line x1="70" y1="143" x2="256" y2="143" />
+    <line x1="132" y1="59" x2="132" y2="185" />
+    <line x1="194" y1="59" x2="194" y2="185" />
+    <line x1="256" y1="59" x2="256" y2="185" />
+  </g>
+
+  <line x1="64" y1="185" x2="294" y2="185" stroke="#0f172a" stroke-width="2" marker-end="url(#arrP3Q3)" />
+  <line x1="70" y1="191" x2="70" y2="26" stroke="#0f172a" stroke-width="2" marker-end="url(#arrP3Q3)" />
+
+  <!-- Đường (I): (0,0) -> (3, 180) -->
+  <line x1="70" y1="185" x2="256" y2="59" stroke="#2563eb" stroke-width="2.6" stroke-linecap="round" />
+  <!-- Đường (II): (0,0) -> (3, 60) -->
+  <line x1="70" y1="185" x2="256" y2="143" stroke="#dc2626" stroke-width="2.6" stroke-linecap="round" />
+
+  <text x="80" y="34" font-family="Arial, sans-serif" font-size="13" font-style="italic" font-weight="700" fill="#0f172a">d(km)</text>
+  <text x="304" y="182" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" font-weight="700" fill="#0f172a">t (h)</text>
+
+  <text x="61" y="63" text-anchor="end" font-family="Arial, sans-serif" font-size="12" font-weight="600" fill="#334155">180</text>
+  <text x="61" y="105" text-anchor="end" font-family="Arial, sans-serif" font-size="12" font-weight="600" fill="#334155">120</text>
+  <text x="61" y="147" text-anchor="end" font-family="Arial, sans-serif" font-size="12" font-weight="600" fill="#334155">60</text>
+  <text x="61" y="201" text-anchor="end" font-family="Arial, sans-serif" font-size="12" font-weight="600" fill="#334155">O</text>
+
+  <text x="132" y="203" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" font-weight="600" fill="#334155">1</text>
+  <text x="194" y="203" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" font-weight="600" fill="#334155">2</text>
+  <text x="256" y="203" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" font-weight="600" fill="#334155">3</text>
+
+  <text x="262" y="61" font-family="Arial, sans-serif" font-size="12" font-weight="700" fill="#2563eb">(I)</text>
+  <text x="262" y="146" font-family="Arial, sans-serif" font-size="12" font-weight="700" fill="#dc2626">(II)</text>
+</svg>

@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 245" width="340" height="245" role="img" aria-label="Đồ thị độ dịch chuyển theo thời gian của ô tô đi qua (0,0) và (5 giờ, 90 km)">
+  <rect width="340" height="245" rx="12" fill="#ffffff" />
+  <defs>
+    <marker id="arrQ15" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#0f172a" />
+    </marker>
+  </defs>
+
+  <!-- Gốc (60, 200); mỗi ô ngang = 36px (1h -> 6 ô = 216px -> x=276); mỗi ô dọc = 26px (30km -> 6 ô = 156px -> y=44) -->
+  <g stroke="#cbd5e1" stroke-width="1" stroke-dasharray="4 3">
+    <line x1="60" y1="44" x2="276" y2="44" />
+    <line x1="60" y1="70" x2="276" y2="70" />
+    <line x1="60" y1="96" x2="276" y2="96" />
+    <line x1="60" y1="122" x2="276" y2="122" />
+    <line x1="60" y1="148" x2="276" y2="148" />
+    <line x1="60" y1="174" x2="276" y2="174" />
+
+    <line x1="96" y1="44" x2="96" y2="200" />
+    <line x1="132" y1="44" x2="132" y2="200" />
+    <line x1="168" y1="44" x2="168" y2="200" />
+    <line x1="204" y1="44" x2="204" y2="200" />
+    <line x1="240" y1="44" x2="240" y2="200" />
+    <line x1="276" y1="44" x2="276" y2="200" />
+  </g>
+
+  <line x1="54" y1="200" x2="300" y2="200" stroke="#0f172a" stroke-width="2" marker-end="url(#arrQ15)" />
+  <line x1="60" y1="206" x2="60" y2="24" stroke="#0f172a" stroke-width="2" marker-end="url(#arrQ15)" />
+
+  <!-- Đường d(t) đi qua (0,0) = (60,200) và (5h, 90km) = (240,122), kéo dài tới (5.5h, 99km) = (258, 114.2) -->
+  <line x1="60" y1="200" x2="258" y2="114.2" stroke="#2563eb" stroke-width="2.8" stroke-linecap="round" />
+  <circle cx="240" cy="122" r="3" fill="#2563eb" />
+
+  <text x="70" y="28" font-family="Arial, sans-serif" font-size="13" font-weight="700" fill="#0f172a">d (km)</text>
+  <text x="304" y="218" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" font-weight="700" fill="#0f172a">t (h)</text>
+  <text x="50" y="212" text-anchor="end" font-family="Arial, sans-serif" font-size="12" font-weight="600" fill="#334155">O</text>
+  <text x="96" y="218" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" font-weight="600" fill="#334155">1</text>
+  <text x="52" y="152" text-anchor="end" font-family="Arial, sans-serif" font-size="12" font-weight="600" fill="#334155">60</text>
+</svg>
