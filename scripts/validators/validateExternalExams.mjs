@@ -25,6 +25,7 @@ function matchesBlueprintSection(question, section) {
 
 const LATEX_CONTROL_REGEX = /[\x00\x08\x09\x0A\x0C\x0D]/g;
 const LATEX_MATH_REGEX = /\$\$(.*?)\$\$|\$([^$]+)\$/g;
+const LATEX_OUTSIDE_MATH_REGEX = /(?:^|[^\\])\\(?:quad|qquad|text|frac|dfrac|vec|overrightarrow|sqrt|pm|Delta|times|cdot|approx|Rightarrow|Leftrightarrow)\b/;
 
 function findBrokenLatexControlChars(value, contextPath, errors) {
   if (typeof value === 'string') {
@@ -37,6 +38,18 @@ function findBrokenLatexControlChars(value, contextPath, errors) {
         errors.push(`${contextPath}: phát hiện ký tự điều khiển lỗi escape trong công thức LaTeX ($...$).`);
         break;
       }
+    }
+
+    const withoutEscapedDollar = value.replace(/\\\$/g, '').replace(/\$\$[\s\S]*?\$\$/g, ' ');
+    const singleDollars = withoutEscapedDollar.match(/\$/g);
+    if (singleDollars && singleDollars.length % 2 !== 0) {
+      errors.push(`${contextPath}: phát hiện dấu $ mở/đóng công thức LaTeX không khớp cặp.`);
+    }
+
+    const withoutMath = value.replace(/\$\$[\s\S]*?\$\$|\$[^$]*?\$|\\\([\s\S]*?\\\)|\\\[[\s\S]*?\\\]/g, ' ');
+    const leakedCmd = withoutMath.match(LATEX_OUTSIDE_MATH_REGEX);
+    if (leakedCmd) {
+      errors.push(`${contextPath}: phát hiện lệnh LaTeX (${leakedCmd[0].trim()}) nằm ngoài cặp dấu $...$.`);
     }
     return;
   }

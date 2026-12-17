@@ -46,7 +46,7 @@ export const m1QuestionTypes: QuestionType[] = [
     topicId: 'chem10-t1',
     name: 'Nguyên tố hóa học & Kí hiệu nguyên tử (H10-A02)',
     slug: 'nguyen-to-hoa-hoc-ki-hieu-nguyen-tu',
-    description: 'Xác định số hiệu nguyên tử Z, số khối A và viết/đọc kí hiệu nguyên tử dưới dạng _{Z}^{A}\\text{X}$. Định nghĩa nguyên tố dựa trên số proton.',
+    description: 'Xác định số hiệu nguyên tử Z, số khối A và viết/đọc kí hiệu nguyên tử dưới dạng $_{Z}^{A}\\text{X}$. Định nghĩa nguyên tố dựa trên số proton.',
     exampleQuestionId: 'chem10-q2',
     difficulty: 'easy',
     examFrequency: 'high',
