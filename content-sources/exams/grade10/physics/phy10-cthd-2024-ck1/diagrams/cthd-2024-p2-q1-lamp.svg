@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 180" width="220" height="180" role="img" aria-label="Bóng đèn khối lượng 2 kg treo cân bằng trên trần nhà bằng sợi dây không dãn">
+  <rect width="220" height="180" rx="12" fill="#ffffff" />
+  <defs>
+    <pattern id="ceilHatchP2Q1" width="10" height="10" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <line x1="0" y1="0" x2="0" y2="10" stroke="#94a3b8" stroke-width="1.5" />
+    </pattern>
+  </defs>
+  <!-- Trần nhà -->
+  <rect x="44" y="14" width="132" height="14" fill="url(#ceilHatchP2Q1)" />
+  <line x1="44" y1="28" x2="176" y2="28" stroke="#1e293b" stroke-width="2.4" stroke-linecap="round" />
+  <!-- Dây treo -->
+  <line x1="110" y1="28" x2="110" y2="92" stroke="#334155" stroke-width="2.2" />
+  <!-- Đui đèn -->
+  <rect x="103" y="88" width="14" height="10" rx="2" fill="#475569" stroke="#1e293b" stroke-width="1.5" />
+  <!-- Chụp đèn lồng -->
+  <polygon points="94,98 126,98 144,142 76,142" fill="#f8fafc" stroke="#334155" stroke-width="2" />
+  <line x1="101" y1="98" x2="92" y2="142" stroke="#94a3b8" stroke-width="1.2" />
+  <line x1="119" y1="98" x2="128" y2="142" stroke="#94a3b8" stroke-width="1.2" />
+  <line x1="110" y1="98" x2="110" y2="142" stroke="#94a3b8" stroke-width="1.2" />
+  <!-- Bóng sáng bên trong -->
+  <circle cx="110" cy="122" r="9" fill="#fef08a" stroke="#eab308" stroke-width="1.6" />
+  <text x="110" y="164" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" font-weight="700" fill="#1e293b">m = 2 kg</text>
+</svg>

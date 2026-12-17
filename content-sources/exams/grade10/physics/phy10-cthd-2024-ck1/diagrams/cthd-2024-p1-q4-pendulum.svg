@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 175" width="220" height="175" role="img" aria-label="Quả cầu treo thẳng đứng trên sợi dây không dãn gắn vào trần">
+  <rect width="220" height="175" rx="12" fill="#ffffff" />
+  <defs>
+    <pattern id="ceilHatchQ4" width="10" height="10" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <line x1="0" y1="0" x2="0" y2="10" stroke="#94a3b8" stroke-width="1.5" />
+    </pattern>
+    <radialGradient id="ballGradQ4" cx="38%" cy="32%" r="65%">
+      <stop offset="0%" stop-color="#cbd5e1" />
+      <stop offset="55%" stop-color="#64748b" />
+      <stop offset="100%" stop-color="#1e293b" />
+    </radialGradient>
+  </defs>
+  <!-- Trần cố định -->
+  <rect x="46" y="14" width="128" height="14" fill="url(#ceilHatchQ4)" />
+  <line x1="46" y1="28" x2="174" y2="28" stroke="#1e293b" stroke-width="2.4" stroke-linecap="round" />
+  <!-- Điểm treo và dây -->
+  <circle cx="110" cy="28" r="3" fill="#1e293b" />
+  <line x1="110" y1="28" x2="110" y2="114" stroke="#334155" stroke-width="2.2" />
+  <!-- Quả cầu -->
+  <circle cx="110" cy="132" r="19" fill="url(#ballGradQ4)" stroke="#0f172a" stroke-width="1.6" />
+</svg>

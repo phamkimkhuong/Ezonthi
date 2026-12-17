@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 190" width="380" height="190" role="img" aria-label="Hai tàu kéo dùng dây cáp hợp nhau góc 30 độ kéo tàu chở hàng">
+  <rect width="380" height="190" rx="12" fill="#ffffff" />
+  <defs>
+    <marker id="arrowRedQ4" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#dc2626" />
+    </marker>
+  </defs>
+  <!-- Tàu chở hàng ở phải -->
+  <path d="M 272 78 L 334 78 L 322 108 L 284 108 Z" fill="#94a3b8" stroke="#1e293b" stroke-width="2" stroke-linejoin="round" />
+  <rect x="292" y="60" width="24" height="18" rx="2" fill="#e2e8f0" stroke="#1e293b" stroke-width="1.6" />
+  <!-- Điểm đặt hợp lực ở mũi tàu chở hàng (272, 92) -->
+  <circle cx="272" cy="92" r="3.5" fill="#dc2626" />
+  <!-- Đường trục đối xứng ngang nét đứt -->
+  <line x1="126" y1="92" x2="272" y2="92" stroke="#64748b" stroke-width="1.4" stroke-dasharray="5 4" />
+  <!-- Hai tàu kéo bên trái (chếch ±15° quanh trục ngang về bên trái) -->
+  <!-- Dây cáp từ tàu chở hàng (272,92) đến 2 tàu kéo -->
+  <line x1="272" y1="92" x2="108" y2="48" stroke="#475569" stroke-width="1.8" />
+  <line x1="272" y1="92" x2="108" y2="136" stroke="#475569" stroke-width="1.8" />
+  <!-- Vector lực kéo F1 và F2 hướng dọc dây cáp -->
+  <line x1="272" y1="92" x2="164" y2="63" stroke="#dc2626" stroke-width="2.6" marker-end="url(#arrowRedQ4)" />
+  <line x1="272" y1="92" x2="164" y2="121" stroke="#dc2626" stroke-width="2.6" marker-end="url(#arrowRedQ4)" />
+  <!-- Tàu kéo 1 (trên) và 2 (dưới) -->
+  <path d="M 52 38 L 106 38 L 96 58 L 62 58 Z" fill="#16a34a" stroke="#14532d" stroke-width="1.8" />
+  <path d="M 52 126 L 106 126 L 96 146 L 62 146 Z" fill="#16a34a" stroke="#14532d" stroke-width="1.8" />
+  <!-- Cung góc 30 độ giữa hai dây cáp -->
+  <path d="M 226 80 A 48 48 0 0 0 226 104" fill="none" stroke="#0f172a" stroke-width="1.6" />
+  <text x="206" y="96" font-family="Arial, sans-serif" font-size="13" font-weight="700" fill="#0f172a">30°</text>
+  <!-- Nhãn F1, F2 -->
+  <text x="166" y="50" font-family="Arial, sans-serif" font-size="14" font-weight="700" font-style="italic" fill="#dc2626">F₁ = 500 N</text>
+  <text x="166" y="148" font-family="Arial, sans-serif" font-size="14" font-weight="700" font-style="italic" fill="#dc2626">F₂ = 500 N</text>
+</svg>

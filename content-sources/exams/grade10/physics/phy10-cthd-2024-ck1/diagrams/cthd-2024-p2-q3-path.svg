@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 215" width="380" height="215" role="img" aria-label="Sơ đồ lộ trình ô tô từ A sang Đông 10 km đến B, xuống Nam 3 km đến C, sang Tây 6 km đến D">
+  <rect width="380" height="215" rx="12" fill="#ffffff" />
+  <defs>
+    <marker id="arrowDarkQ3" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#1e293b" />
+    </marker>
+    <marker id="arrowCompQ3" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#475569" />
+    </marker>
+  </defs>
+  <!-- A(70, 44) -> B(290, 44): 10 km => scale 22px/km -->
+  <line x1="70" y1="44" x2="286" y2="44" stroke="#1e293b" stroke-width="2.4" marker-end="url(#arrowDarkQ3)" />
+  <!-- B(290, 44) -> C(290, 110): 3 km -->
+  <line x1="290" y1="44" x2="290" y2="106" stroke="#1e293b" stroke-width="2.4" marker-end="url(#arrowDarkQ3)" />
+  <!-- C(290, 110) -> D(158, 110): 6 km -->
+  <line x1="290" y1="110" x2="162" y2="110" stroke="#1e293b" stroke-width="2.4" marker-end="url(#arrowDarkQ3)" />
+  <!-- Điểm A, B, C, D -->
+  <circle cx="70" cy="44" r="3.5" fill="#0f172a" />
+  <circle cx="290" cy="44" r="3.5" fill="#0f172a" />
+  <circle cx="290" cy="110" r="3.5" fill="#0f172a" />
+  <circle cx="158" cy="110" r="3.5" fill="#0f172a" />
+  <!-- Nhãn điểm & khoảng cách -->
+  <text x="56" y="40" font-family="Arial, sans-serif" font-size="14" font-weight="700" fill="#0f172a">A</text>
+  <text x="296" y="40" font-family="Arial, sans-serif" font-size="14" font-weight="700" fill="#0f172a">B</text>
+  <text x="296" y="122" font-family="Arial, sans-serif" font-size="14" font-weight="700" fill="#0f172a">C</text>
+  <text x="148" y="126" font-family="Arial, sans-serif" font-size="14" font-weight="700" fill="#0f172a">D</text>
+  <text x="180" y="34" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" font-weight="700" fill="#2563eb">10 km</text>
+  <text x="304" y="81" font-family="Arial, sans-serif" font-size="13" font-weight="700" fill="#2563eb">3 km</text>
+  <text x="224" y="102" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" font-weight="700" fill="#2563eb">6 km</text>
+  <!-- La bàn B - N - T - Đ -->
+  <g transform="translate(190, 170)">
+    <line x1="0" y1="0" x2="0" y2="-28" stroke="#475569" stroke-width="1.6" marker-end="url(#arrowCompQ3)" />
+    <line x1="0" y1="0" x2="0" y2="28" stroke="#475569" stroke-width="1.6" marker-end="url(#arrowCompQ3)" />
+    <line x1="0" y1="0" x2="-36" y2="0" stroke="#475569" stroke-width="1.6" marker-end="url(#arrowCompQ3)" />
+    <line x1="0" y1="0" x2="36" y2="0" stroke="#475569" stroke-width="1.6" marker-end="url(#arrowCompQ3)" />
+    <text x="0" y="-33" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" font-weight="700" fill="#334155">B</text>
+    <text x="0" y="40" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" font-weight="700" fill="#334155">N</text>
+    <text x="-47" y="4" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" font-weight="700" fill="#334155">T</text>
+    <text x="48" y="4" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" font-weight="700" fill="#334155">Đ</text>
+  </g>
+</svg>

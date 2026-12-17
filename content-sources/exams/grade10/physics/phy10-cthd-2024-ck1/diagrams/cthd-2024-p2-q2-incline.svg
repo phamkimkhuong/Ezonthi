@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 185" width="360" height="185" role="img" aria-label="Vận động viên trượt tuyết từ đỉnh A của dốc nghiêng góc 30 độ so với phương ngang">
+  <rect width="360" height="185" rx="12" fill="#ffffff" />
+  <defs>
+    <linearGradient id="snowGradP2Q2" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#e0f2fe" />
+      <stop offset="100%" stop-color="#f8fafc" />
+    </linearGradient>
+    <marker id="arrowBlueP2Q2" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#2563eb" />
+    </marker>
+  </defs>
+  <!-- Mặt phẳng ngang -->
+  <line x1="28" y1="154" x2="334" y2="154" stroke="#64748b" stroke-width="2" stroke-dasharray="5 4" />
+  <!-- Dốc nghiêng 30 độ: cạnh đáy 210, cao 121 -> từ (68, 33) tới (278, 154) -->
+  <polygon points="68,154 68,38 269,154" fill="url(#snowGradP2Q2)" stroke="#1e293b" stroke-width="2.2" stroke-linejoin="round" />
+  <!-- Góc 30 độ tại chân dốc -->
+  <path d="M 225 154 A 44 44 0 0 1 231 132" fill="none" stroke="#0f172a" stroke-width="1.6" />
+  <text x="195" y="145" font-family="Arial, sans-serif" font-size="14" font-weight="700" fill="#0f172a">30°</text>
+  <!-- Đỉnh A -->
+  <text x="53" y="34" font-family="Arial, sans-serif" font-size="15" font-weight="700" fill="#0f172a">A</text>
+  <circle cx="68" cy="38" r="3" fill="#0f172a" />
+  <!-- Vận động viên trên ván trượt gần đỉnh -->
+  <g transform="translate(96, 54) rotate(30)">
+    <line x1="-18" y1="0" x2="18" y2="0" stroke="#0f172a" stroke-width="3" stroke-linecap="round" />
+    <rect x="-10" y="-16" width="20" height="14" rx="3" fill="#2563eb" stroke="#1e3a8a" stroke-width="1.4" />
+    <circle cx="4" cy="-22" r="5" fill="#1e293b" />
+  </g>
+  <!-- Mũi tên hướng trượt xuống dốc -->
+  <line x1="128" y1="62" x2="188" y2="97" stroke="#2563eb" stroke-width="2.4" marker-end="url(#arrowBlueP2Q2)" />
+  <text x="168" y="68" font-family="Arial, sans-serif" font-size="12.5" font-weight="600" fill="#2563eb">v₀ = 0, μ = 0,5</text>
+</svg>

@@ -1,0 +1,1453 @@
+{
+  "schemaVersion": "1.0.0",
+  "exam": {
+    "id": "chem10-cbh-nb-2025-ck1",
+    "subjectId": "chemistry",
+    "title": "Kiểm tra Cuối học kỳ I (Mã 3003)",
+    "duration": 60,
+    "kind": "final",
+    "focus": "mixed",
+    "semester": 1,
+    "province": "Ninh Bình",
+    "sourceOrganization": "THPT Chuyên Biên Hòa",
+    "academicYear": "2025–2026",
+    "examOrigin": "official_reference",
+    "seriesOrder": 9,
+    "formCode": "3003",
+    "scopeTopicIds": [
+      "chem10-t1",
+      "chem10-t2",
+      "chem10-t3"
+    ],
+    "totalPoints": 10,
+    "blueprintId": "chem10-blueprint-cbh-nb-2025-ck1",
+    "assessmentVersion": "1.0.0",
+    "resultReleasePolicy": "after_submit",
+    "sourceDocuments": [
+      {
+        "id": "page-1",
+        "label": "Trang 1",
+        "path": "exams/grade10/chemistry/chem10-cbh-nb-2025-ck1/page-1.webp",
+        "kind": "exam_page",
+        "pageNumber": 1
+      },
+      {
+        "id": "page-2",
+        "label": "Trang 2",
+        "path": "exams/grade10/chemistry/chem10-cbh-nb-2025-ck1/page-2.webp",
+        "kind": "exam_page",
+        "pageNumber": 2
+      },
+      {
+        "id": "page-3",
+        "label": "Trang 3",
+        "path": "exams/grade10/chemistry/chem10-cbh-nb-2025-ck1/page-3.webp",
+        "kind": "exam_page",
+        "pageNumber": 3
+      },
+      {
+        "id": "page-4",
+        "label": "Trang 4",
+        "path": "exams/grade10/chemistry/chem10-cbh-nb-2025-ck1/page-4.webp",
+        "kind": "exam_page",
+        "pageNumber": 4
+      }
+    ],
+    "instructions": [
+      "Đề kiểm tra Cuối học kỳ I của Trường THPT Chuyên Biên Hòa, tỉnh Ninh Bình (Mã đề 3003, năm học 2025–2026), thời gian làm bài 60 phút.",
+      "Thí sinh không được sử dụng bảng tuần hoàn các nguyên tố hóa học.",
+      "Cấu trúc chuẩn hóa 10,0 điểm theo 4 trang đề gốc: Phần I (12 câu MCQ · 3,0đ), Phần II (2 câu Đúng/Sai hiện trên trang 2 · 2,0đ), Phần III (6 câu trả lời ngắn · 1,5đ), Phần IV Tự luận (3 câu · 3,5đ — tự trình bày rồi đối chiếu Barem chi tiết sau khi nộp bài)."
+    ],
+    "questionIds": [
+      "chem10-cbh-2025-q01",
+      "chem10-cbh-2025-q02",
+      "chem10-cbh-2025-q03",
+      "chem10-cbh-2025-q04",
+      "chem10-cbh-2025-q05",
+      "chem10-cbh-2025-q06",
+      "chem10-cbh-2025-q07",
+      "chem10-cbh-2025-q08",
+      "chem10-cbh-2025-q09",
+      "chem10-cbh-2025-q10",
+      "chem10-cbh-2025-q11",
+      "chem10-cbh-2025-q12",
+      "chem10-cbh-2025-q13",
+      "chem10-cbh-2025-q14",
+      "chem10-cbh-2025-q15",
+      "chem10-cbh-2025-q16",
+      "chem10-cbh-2025-q17",
+      "chem10-cbh-2025-q18",
+      "chem10-cbh-2025-q19",
+      "chem10-cbh-2025-q20",
+      "chem10-cbh-2025-q21",
+      "chem10-cbh-2025-q22",
+      "chem10-cbh-2025-q23"
+    ],
+    "createdAt": "2026-12-17T00:00:00.000Z",
+    "dataSource": "r2",
+    "externalDataPath": "exams/grade10/chemistry/chem10-cbh-nb-2025-ck1/exam.json"
+  },
+  "blueprint": {
+    "id": "chem10-blueprint-cbh-nb-2025-ck1",
+    "subjectId": "chemistry",
+    "title": "Kiểm tra Cuối học kỳ I – THPT Chuyên Biên Hòa, Ninh Bình (2025–2026)",
+    "kind": "final",
+    "focus": "mixed",
+    "semester": 1,
+    "duration": 60,
+    "totalPoints": 10,
+    "scopeTopicIds": [
+      "chem10-t1",
+      "chem10-t2",
+      "chem10-t3"
+    ],
+    "topicWeights": {
+      "chem10-t3": 0.375,
+      "chem10-t1": 0.25,
+      "chem10-t2": 0.375
+    },
+    "outcomeIds": [
+      "chem10-bond-intermolecular",
+      "chem10-atom-particles",
+      "chem10-bond-covalent",
+      "chem10-bond-ionic",
+      "chem10-periodic-compounds",
+      "chem10-atom-symbol",
+      "chem10-periodic-position",
+      "chem10-atom-isotope",
+      "chem10-bond-octet-ion",
+      "chem10-atom-configuration",
+      "chem10-atom-property",
+      "chem10-bond-polarity",
+      "chem10-periodic-radius"
+    ],
+    "competencyWeights": {
+      "chemical_cognition": 0.425,
+      "chemical_application": 0.575
+    },
+    "difficultyWeights": {
+      "easy": 0.225,
+      "medium": 0.575,
+      "hard": 0.2
+    },
+    "sections": [
+      {
+        "id": "mcq",
+        "title": "Phần I. Trắc nghiệm nhiều lựa chọn",
+        "itemCount": 12,
+        "points": 3,
+        "responseType": "multiple_choice"
+      },
+      {
+        "id": "tf",
+        "title": "Phần II. Trắc nghiệm Đúng/Sai",
+        "itemCount": 2,
+        "points": 2,
+        "responseType": "true_false_cluster"
+      },
+      {
+        "id": "short",
+        "title": "Phần III. Trắc nghiệm trả lời ngắn",
+        "itemCount": 6,
+        "points": 1.5,
+        "responseType": "short_answer"
+      },
+      {
+        "id": "essay",
+        "title": "Phần IV. Tự luận",
+        "itemCount": 3,
+        "points": 3.5,
+        "responseType": "constructed_response"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "chem10-cbh-2025-q01",
+      "subjectId": "chemistry",
+      "topicId": "chem10-t3",
+      "questionTypeId": "chem10-qt17",
+      "content": "Vì sao $\\text{HF}$ có nhiệt độ sôi cao hơn hẳn so với $\\text{HCl}, \\text{HBr}$ và $\\text{HI}$?",
+      "options": [
+        "A. $\\text{HF}$ có tương tác van der Waals lớn nhất.",
+        "B. $\\text{HF}$ là hợp chất phân cực nhất.",
+        "C. $\\text{HF}$ có liên kết hydrogen.",
+        "D. $\\text{HF}$ có phân tử khối lớn nhất."
+      ],
+      "responseType": "single_choice",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Ninh Bình",
+      "year": 2025,
+      "correctAnswer": "C",
+      "acceptedAnswers": [
+        "C",
+        "c"
+      ],
+      "validatorType": "choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "chem10-bond-intermolecular"
+      ],
+      "competency": "chemical_cognition",
+      "cognitiveLevel": "recognition",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "chem10-cbh-2025-q02",
+      "subjectId": "chemistry",
+      "topicId": "chem10-t1",
+      "questionTypeId": "chem10-qt1",
+      "content": "Đặc điểm của electron là:",
+      "options": [
+        "A. không mang điện và có khối lượng.",
+        "B. mang điện tích âm và không có khối lượng.",
+        "C. mang điện tích dương và có khối lượng.",
+        "D. mang điện tích âm và có khối lượng."
+      ],
+      "responseType": "single_choice",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Ninh Bình",
+      "year": 2025,
+      "correctAnswer": "D",
+      "acceptedAnswers": [
+        "D",
+        "d"
+      ],
+      "validatorType": "choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "chem10-atom-particles"
+      ],
+      "competency": "chemical_cognition",
+      "cognitiveLevel": "recognition",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "chem10-cbh-2025-q03",
+      "subjectId": "chemistry",
+      "topicId": "chem10-t3",
+      "questionTypeId": "chem10-qt17",
+      "content": "Cho các phát biểu về các loại liên kết:\n(a) Liên kết hydrogen yếu hơn liên kết ion và liên kết cộng hoá trị.\n(b) Liên kết hydrogen mạnh hơn liên kết ion và liên kết cộng hoá trị.\n(c) Tương tác van der Waals yếu hơn liên kết hydrogen.\n(d) Giữa các phân tử $\\text{H}_2\\text{S}$ không có tương tác van der Waals.\nSố phát biểu đúng là:",
+      "options": [
+        "A. 3.",
+        "B. 2.",
+        "C. 1.",
+        "D. 4."
+      ],
+      "responseType": "single_choice",
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "Ninh Bình",
+      "year": 2025,
+      "correctAnswer": "B",
+      "acceptedAnswers": [
+        "B",
+        "b"
+      ],
+      "validatorType": "choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "chem10-bond-intermolecular"
+      ],
+      "competency": "chemical_cognition",
+      "cognitiveLevel": "understanding",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "chem10-cbh-2025-q04",
+      "subjectId": "chemistry",
+      "topicId": "chem10-t3",
+      "questionTypeId": "chem10-qt15",
+      "content": "Dãy nào sau đây gồm các chất chỉ có liên kết cộng hóa trị?",
+      "options": [
+        "A. $\\text{SO}_3, \\text{H}_2\\text{S}, \\text{H}_2\\text{O}$.",
+        "B. $\\text{CaCl}_2, \\text{F}_2\\text{O}, \\text{HCl}$.",
+        "C. $\\text{BaCl}_2, \\text{NaCl}, \\text{NO}_2$.",
+        "D. $\\text{SO}_2, \\text{CO}_2, \\text{Na}_2\\text{O}$."
+      ],
+      "responseType": "single_choice",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Ninh Bình",
+      "year": 2025,
+      "correctAnswer": "A",
+      "acceptedAnswers": [
+        "A",
+        "a"
+      ],
+      "validatorType": "choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "chem10-bond-covalent",
+        "chem10-bond-ionic"
+      ],
+      "competency": "chemical_cognition",
+      "cognitiveLevel": "recognition",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "chem10-cbh-2025-q05",
+      "subjectId": "chemistry",
+      "topicId": "chem10-t2",
+      "questionTypeId": "chem10-qt12",
+      "content": "Y là hydroxide của nguyên tố X nhóm IA. Nó được sử dụng nhiều trong các ngành công nghiệp giấy, dệt, nhuộm, xà phòng và chất tẩy rửa. Y cũng được sử dụng chủ yếu trong các phòng thí nghiệm. Thành phần phần trăm khối lượng của nguyên tố oxygen trong Y là $40\\%$. Công thức phân tử của Y là",
+      "options": [
+        "A. $\\text{LiOH}$.",
+        "B. $\\text{KOH}$.",
+        "C. $\\text{MgO}$.",
+        "D. $\\text{NaOH}$."
+      ],
+      "responseType": "single_choice",
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "Ninh Bình",
+      "year": 2025,
+      "correctAnswer": "D",
+      "acceptedAnswers": [
+        "D",
+        "d"
+      ],
+      "validatorType": "choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "chem10-periodic-compounds"
+      ],
+      "competency": "chemical_application",
+      "cognitiveLevel": "application",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "chem10-cbh-2025-q06",
+      "subjectId": "chemistry",
+      "topicId": "chem10-t1",
+      "questionTypeId": "chem10-qt2",
+      "content": "Kí hiệu nguyên tử biểu thị đầy đủ đặc trưng cho một nguyên tử của một nguyên tố hóa học vì nó cho biết:",
+      "options": [
+        "A. số khối",
+        "B. nguyên tử khối của nguyên tử.",
+        "C. số khối $A$ và số hiệu nguyên tử $Z$.",
+        "D. số hiệu nguyên tử $Z$."
+      ],
+      "responseType": "single_choice",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Ninh Bình",
+      "year": 2025,
+      "correctAnswer": "C",
+      "acceptedAnswers": [
+        "C",
+        "c"
+      ],
+      "validatorType": "choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "chem10-atom-symbol"
+      ],
+      "competency": "chemical_cognition",
+      "cognitiveLevel": "recognition",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "chem10-cbh-2025-q07",
+      "subjectId": "chemistry",
+      "topicId": "chem10-t2",
+      "questionTypeId": "chem10-qt9",
+      "content": "Chromium ($\\text{Cr}$) được sử dụng nhiều trong luyện kim để chế tạo hợp kim chống ăn mòn và đánh bóng bề mặt. Nguyên tử chromium có cấu hình electron viết gọn là $[\\text{Ar}]3d^5 4s^1$. Vị trí của $\\text{Cr}$ trong bảng tuần hoàn là:",
+      "options": [
+        "A. ô số 17, chu kì 4, nhóm IA.",
+        "B. ô số 24, chu kì 3, nhóm VIB.",
+        "C. ô số 27, chu kì 4, nhóm VIB.",
+        "D. ô số 24, chu kì 4, nhóm VIB."
+      ],
+      "responseType": "single_choice",
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "Ninh Bình",
+      "year": 2025,
+      "correctAnswer": "D",
+      "acceptedAnswers": [
+        "D",
+        "d"
+      ],
+      "validatorType": "choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "chem10-periodic-position"
+      ],
+      "competency": "chemical_cognition",
+      "cognitiveLevel": "understanding",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "chem10-cbh-2025-q08",
+      "subjectId": "chemistry",
+      "topicId": "chem10-t1",
+      "questionTypeId": "chem10-qt2",
+      "content": "Cho các phát biểu sau:\n(a) Những nguyên tử có cùng số proton thuộc cùng một nguyên tố hóa học.\n(b) Hai nguyên tử A và B đều có số khối là $14$. Vậy hai nguyên tử này thuộc cùng một nguyên tố hóa học.\n(c) Những nguyên tử có cùng số neutron thuộc cùng một nguyên tố hóa học.\n(d) Hai ion đơn nguyên tử có điện tích lần lượt là $+2$ và $+3$, đều có $26$ proton. Vậy hai ion này thuộc cùng một nguyên tố hóa học.\nSố phát biểu đúng là:",
+      "options": [
+        "A. 3.",
+        "B. 1.",
+        "C. 4.",
+        "D. 2."
+      ],
+      "responseType": "single_choice",
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "Ninh Bình",
+      "year": 2025,
+      "correctAnswer": "D",
+      "acceptedAnswers": [
+        "D",
+        "d"
+      ],
+      "validatorType": "choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "chem10-atom-symbol",
+        "chem10-atom-isotope"
+      ],
+      "competency": "chemical_cognition",
+      "cognitiveLevel": "understanding",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "chem10-cbh-2025-q09",
+      "subjectId": "chemistry",
+      "topicId": "chem10-t3",
+      "questionTypeId": "chem10-qt14",
+      "content": "Cho các phát biểu sau về hợp chất ion:\n(1) Dẫn điện khi nóng chảy hoặc khi tan trong nước.\n(2) Khá mềm, là chất rắn ở điều kiện thường.\n(3) Có nhiệt độ nóng chảy và nhiệt độ sôi cao.\n(4) Khó tan trong nước và các dung môi phân cực.\nSố phát biểu đúng là",
+      "options": [
+        "A. 3.",
+        "B. 4.",
+        "C. 2.",
+        "D. 1."
+      ],
+      "responseType": "single_choice",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Ninh Bình",
+      "year": 2025,
+      "correctAnswer": "C",
+      "acceptedAnswers": [
+        "C",
+        "c"
+      ],
+      "validatorType": "choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "chem10-bond-ionic"
+      ],
+      "competency": "chemical_cognition",
+      "cognitiveLevel": "recognition",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "chem10-cbh-2025-q10",
+      "subjectId": "chemistry",
+      "topicId": "chem10-t1",
+      "questionTypeId": "chem10-qt1",
+      "content": "Điều nào dưới đây đúng khi nói về ion $\\text{S}^{2-}$ ($Z_{\\text{S}} = 16$)?",
+      "options": [
+        "A. Có chứa $18$ proton.",
+        "B. Trung hòa về điện.",
+        "C. Được tạo thành khi S nhận vào $2$ proton.",
+        "D. Có chứa $18$ electron."
+      ],
+      "responseType": "single_choice",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Ninh Bình",
+      "year": 2025,
+      "correctAnswer": "D",
+      "acceptedAnswers": [
+        "D",
+        "d"
+      ],
+      "validatorType": "choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "chem10-atom-particles",
+        "chem10-bond-octet-ion"
+      ],
+      "competency": "chemical_cognition",
+      "cognitiveLevel": "recognition",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "chem10-cbh-2025-q11",
+      "subjectId": "chemistry",
+      "topicId": "chem10-t3",
+      "questionTypeId": "chem10-qt15",
+      "content": "Liên kết trong phân tử nào sau đây được hình thành nhờ sự xen phủ orbital $p - p$?",
+      "options": [
+        "A. $\\text{HCl}$.",
+        "B. $\\text{H}_2$.",
+        "C. $\\text{NH}_3$.",
+        "D. $\\text{Cl}_2$."
+      ],
+      "responseType": "single_choice",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Ninh Bình",
+      "year": 2025,
+      "correctAnswer": "D",
+      "acceptedAnswers": [
+        "D",
+        "d"
+      ],
+      "validatorType": "choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "chem10-bond-covalent"
+      ],
+      "competency": "chemical_cognition",
+      "cognitiveLevel": "recognition",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "chem10-cbh-2025-q12",
+      "subjectId": "chemistry",
+      "topicId": "chem10-t3",
+      "questionTypeId": "chem10-qt13",
+      "content": "Nguyên tử nguyên tố nào sau đây có xu hướng nhận thêm $1$ electron khi hình thành liên kết hóa học?",
+      "options": [
+        "A. Helium.",
+        "B. Boron.",
+        "C. Potassium.",
+        "D. Fluorine."
+      ],
+      "responseType": "single_choice",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Ninh Bình",
+      "year": 2025,
+      "correctAnswer": "D",
+      "acceptedAnswers": [
+        "D",
+        "d"
+      ],
+      "validatorType": "choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "chem10-bond-octet-ion"
+      ],
+      "competency": "chemical_cognition",
+      "cognitiveLevel": "recognition",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "chem10-cbh-2025-q13",
+      "subjectId": "chemistry",
+      "topicId": "chem10-t3",
+      "questionTypeId": "chem10-qt17",
+      "content": "Dưới đây là cấu trúc mạng tinh thể của kim cương và than chì:",
+      "media": [
+        {
+          "id": "chem10-cbh-2025-q13-img",
+          "type": "diagram",
+          "src": "exams/grade10/chemistry/chem10-cbh-nb-2025-ck1/diagrams/cbh-2025-p2-q1-diamond-graphite.svg",
+          "alt": "Cấu trúc tinh thể kim cương tứ diện và than chì cấu trúc lớp",
+          "caption": "Cấu trúc tinh thể Kim cương và Than chì.",
+          "width": 440,
+          "height": 210
+        }
+      ],
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "Ninh Bình",
+      "year": 2025,
+      "responseType": "true_false_cluster",
+      "points": 1,
+      "outcomeIds": [
+        "chem10-bond-covalent",
+        "chem10-bond-intermolecular"
+      ],
+      "competency": "chemical_cognition",
+      "cognitiveLevel": "understanding",
+      "estimatedSeconds": 180,
+      "correctAnswer": "a:Đ|b:Đ|c:Đ|d:S",
+      "acceptedAnswers": [
+        "a:Đ|b:Đ|c:Đ|d:S",
+        "ĐĐĐS",
+        "DDDS"
+      ],
+      "validatorType": "exact",
+      "answerSchema": {
+        "type": "true-false-cluster",
+        "proofImageRequired": false,
+        "autoCheckMode": "exact",
+        "scoringMode": "per_field",
+        "fieldWeights": {
+          "a": 1,
+          "b": 1,
+          "c": 1,
+          "d": 1
+        },
+        "fields": [
+          {
+            "key": "a",
+            "label": "a) Do có liên kết yếu giữa các lớp nên than chì mềm, dễ tách lớp.",
+            "valueType": "choice",
+            "required": true
+          },
+          {
+            "key": "b",
+            "label": "b) Trong tinh thể kim cương, mỗi nguyên tử carbon liên kết với $4$ nguyên tử carbon khác bằng liên kết $\\sigma$.",
+            "valueType": "choice",
+            "required": true
+          },
+          {
+            "key": "c",
+            "label": "c) Liên kết mạnh là liên kết cộng hoá trị không cực.",
+            "valueType": "choice",
+            "required": true
+          },
+          {
+            "key": "d",
+            "label": "d) Liên kết yếu là liên kết hydrogen.",
+            "valueType": "choice",
+            "required": true
+          }
+        ]
+      },
+      "correctFinalAnswer": {
+        "a": "Đ",
+        "b": "Đ",
+        "c": "Đ",
+        "d": "S"
+      },
+      "acceptedFinalAnswers": [
+        {
+          "a": "Đ",
+          "b": "Đ",
+          "c": "Đ",
+          "d": "S"
+        },
+        {
+          "a": "D",
+          "b": "D",
+          "c": "D",
+          "d": "S"
+        }
+      ]
+    },
+    {
+      "id": "chem10-cbh-2025-q14",
+      "subjectId": "chemistry",
+      "topicId": "chem10-t1",
+      "questionTypeId": "chem10-qt7",
+      "content": "Nguyên tố $X$ được sử dụng rộng rãi để chống đóng băng và khử băng như một chất bảo quản. Nguyên tố $Y$ là nguyên tố thiết yếu cho các cơ thể sống, đồng thời nó được sử dụng nhiều trong việc sản xuất phân bón. Nguyên tử của nguyên tố $X$ có electron ở mức năng lượng cao nhất là $3p$. Nguyên tử của nguyên tố $Y$ có một electron ở lớp ngoài cùng $4s$. Nguyên tử $X$ và $Y$ có số electron hơn kém nhau là $3$.",
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "Ninh Bình",
+      "year": 2025,
+      "responseType": "true_false_cluster",
+      "points": 1,
+      "outcomeIds": [
+        "chem10-atom-configuration",
+        "chem10-atom-property"
+      ],
+      "competency": "chemical_application",
+      "cognitiveLevel": "application",
+      "estimatedSeconds": 180,
+      "correctAnswer": "a:Đ|b:S|c:S|d:S",
+      "acceptedAnswers": [
+        "a:Đ|b:S|c:S|d:S",
+        "ĐSSS",
+        "DSSS"
+      ],
+      "validatorType": "exact",
+      "answerSchema": {
+        "type": "true-false-cluster",
+        "proofImageRequired": false,
+        "autoCheckMode": "exact",
+        "scoringMode": "per_field",
+        "fieldWeights": {
+          "a": 1,
+          "b": 1,
+          "c": 1,
+          "d": 1
+        },
+        "fields": [
+          {
+            "key": "a",
+            "label": "a) Nguyên tử $Y$ có thể nhường $1$ electron tạo ra ion $Y^+$ có cấu hình electron của khí hiếm.",
+            "valueType": "choice",
+            "required": true
+          },
+          {
+            "key": "b",
+            "label": "b) Nguyên tử $X$ có $4$ electron lớp ngoài cùng.",
+            "valueType": "choice",
+            "required": true
+          },
+          {
+            "key": "c",
+            "label": "c) Ở trạng thái cơ bản số electron độc thân trong nguyên tử $X$ và $Y$ đều bằng $1$.",
+            "valueType": "choice",
+            "required": true
+          },
+          {
+            "key": "d",
+            "label": "d) $X$ là kim loại và $Y$ là phi kim.",
+            "valueType": "choice",
+            "required": true
+          }
+        ]
+      },
+      "correctFinalAnswer": {
+        "a": "Đ",
+        "b": "S",
+        "c": "S",
+        "d": "S"
+      },
+      "acceptedFinalAnswers": [
+        {
+          "a": "Đ",
+          "b": "S",
+          "c": "S",
+          "d": "S"
+        },
+        {
+          "a": "D",
+          "b": "S",
+          "c": "S",
+          "d": "S"
+        }
+      ]
+    },
+    {
+      "id": "chem10-cbh-2025-q15",
+      "subjectId": "chemistry",
+      "topicId": "chem10-t3",
+      "questionTypeId": "chem10-qt15",
+      "content": "Cho các phát biểu sau về phân tử $\\text{SO}_2$:\n(a) Liên kết giữa hai nguyên tử $\\text{S}$ và $\\text{O}$ là liên kết cộng hoá trị phân cực.\n(b) Phân tử $\\text{SO}_2$ có cấu trúc góc.\n(c) Nếu không áp dụng quy tắc octet cho $\\text{S}$ thì phân tử $\\text{SO}_2$ có $5$ electron hoá trị riêng.\n(d) $\\text{SO}_2$ là một oxide acid.\n(e) Trong phân tử $\\text{SO}_2$ có $3$ liên kết $\\sigma$ và $1$ liên kết $\\pi$.\n(g) Phân tử $\\text{SO}_2$ là phân tử phân cực nên tan tốt trong nước.\n(h) Trong phân tử $\\text{SO}_2$ có $1$ liên kết $\\sigma$ và $3$ liên kết $\\pi$.\nSố phát biểu đúng là bao nhiêu?",
+      "difficulty": "hard",
+      "sourceType": "official_exam",
+      "province": "Ninh Bình",
+      "year": 2025,
+      "responseType": "short_answer",
+      "points": 0.25,
+      "outcomeIds": [
+        "chem10-bond-covalent",
+        "chem10-bond-polarity"
+      ],
+      "competency": "chemical_cognition",
+      "cognitiveLevel": "understanding",
+      "estimatedSeconds": 120,
+      "correctAnswer": "4",
+      "acceptedAnswers": [
+        "4"
+      ],
+      "validatorType": "number",
+      "numericTolerance": 0.01
+    },
+    {
+      "id": "chem10-cbh-2025-q16",
+      "subjectId": "chemistry",
+      "topicId": "chem10-t2",
+      "questionTypeId": "chem10-qt12",
+      "content": "$X$ có cấu hình electron ở lớp ngoài cùng là $ns^2 np^1$. Trong công thức oxide cao nhất của $X$, nguyên tố $X$ chiếm $52{,}94\\%$ về khối lượng. Khi cho $m$ gam oxide cao nhất của $X$ phản ứng hết với dung dịch $\\text{HCl } 1\\text{M}$ thì thể tích dung dịch $\\text{HCl}$ đã dùng $150\\text{ mL}$. Giá trị của $m$ là bao nhiêu?",
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "Ninh Bình",
+      "year": 2025,
+      "responseType": "short_answer",
+      "points": 0.25,
+      "outcomeIds": [
+        "chem10-periodic-compounds"
+      ],
+      "competency": "chemical_application",
+      "cognitiveLevel": "application",
+      "estimatedSeconds": 120,
+      "correctAnswer": "2,55",
+      "acceptedAnswers": [
+        "2,55",
+        "2.55"
+      ],
+      "validatorType": "number",
+      "numericTolerance": 0.02
+    },
+    {
+      "id": "chem10-cbh-2025-q17",
+      "subjectId": "chemistry",
+      "topicId": "chem10-t1",
+      "questionTypeId": "chem10-qt3",
+      "content": "Đồng (Copper) có hai đồng vị bền là $^{65}_{29}\\text{Cu}$ và $^{63}_{29}\\text{Cu}$. Cho $M_{\\text{Cl}} = 35{,}5\\text{ amu}$. Nguyên tử khối trung bình của đồng là $63{,}54$. Số nguyên tử của $^{65}_{29}\\text{Cu}$ trong $20{,}181\\text{ gam }\\text{CuCl}_2$ bằng $a\\cdot 10^{22}$. Giá trị của $a$ bằng bao nhiêu? *(làm tròn đến hàng phần trăm)*",
+      "difficulty": "hard",
+      "sourceType": "official_exam",
+      "province": "Ninh Bình",
+      "year": 2025,
+      "responseType": "short_answer",
+      "points": 0.25,
+      "outcomeIds": [
+        "chem10-atom-isotope"
+      ],
+      "competency": "chemical_application",
+      "cognitiveLevel": "application",
+      "estimatedSeconds": 120,
+      "correctAnswer": "2,44",
+      "acceptedAnswers": [
+        "2,44",
+        "2.44"
+      ],
+      "validatorType": "number",
+      "numericTolerance": 0.02
+    },
+    {
+      "id": "chem10-cbh-2025-q18",
+      "subjectId": "chemistry",
+      "topicId": "chem10-t2",
+      "questionTypeId": "chem10-qt12",
+      "content": "Nguyên tố $X$ thuộc chu kì 3 trong bảng tuần hoàn các nguyên tố hóa học. Công thức hydroxide ứng với hóa trị cao nhất của $X$ là $\\text{H}_2 X \\text{O}_4$. Khi cho $0{,}15\\text{ mol}$ oxide cao nhất của $X$ tác dụng với dung dịch $\\text{NaOH}$ dư thì số mol $\\text{NaOH}$ phản ứng là bao nhiêu?",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Ninh Bình",
+      "year": 2025,
+      "responseType": "short_answer",
+      "points": 0.25,
+      "outcomeIds": [
+        "chem10-periodic-compounds"
+      ],
+      "competency": "chemical_application",
+      "cognitiveLevel": "application",
+      "estimatedSeconds": 120,
+      "correctAnswer": "0,3",
+      "acceptedAnswers": [
+        "0,3",
+        "0.3",
+        "0,30",
+        "0.30"
+      ],
+      "validatorType": "number",
+      "numericTolerance": 0.01
+    },
+    {
+      "id": "chem10-cbh-2025-q19",
+      "subjectId": "chemistry",
+      "topicId": "chem10-t1",
+      "questionTypeId": "chem10-qt1",
+      "content": "Cho biết tổng số electron trong anion $\\text{AB}_3^{2-}$ là $42$. Trong các hạt nhân $A$ cũng như $B$ có số proton bằng số neutron. Số hiệu nguyên tử của $A$ là bao nhiêu?",
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "Ninh Bình",
+      "year": 2025,
+      "responseType": "short_answer",
+      "points": 0.25,
+      "outcomeIds": [
+        "chem10-atom-particles"
+      ],
+      "competency": "chemical_application",
+      "cognitiveLevel": "application",
+      "estimatedSeconds": 120,
+      "correctAnswer": "16",
+      "acceptedAnswers": [
+        "16"
+      ],
+      "validatorType": "number",
+      "numericTolerance": 0.01
+    },
+    {
+      "id": "chem10-cbh-2025-q20",
+      "subjectId": "chemistry",
+      "topicId": "chem10-t2",
+      "questionTypeId": "chem10-qt9",
+      "content": "Trong bảng tuần hoàn, nguyên tử của nguyên tố $X$ ở nhóm $\\text{VIIB}$, chu kỳ 4. Số electron độc thân của $X$ ở trạng thái cơ bản là bao nhiêu?",
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "Ninh Bình",
+      "year": 2025,
+      "responseType": "short_answer",
+      "points": 0.25,
+      "outcomeIds": [
+        "chem10-periodic-position",
+        "chem10-atom-configuration"
+      ],
+      "competency": "chemical_cognition",
+      "cognitiveLevel": "understanding",
+      "estimatedSeconds": 120,
+      "correctAnswer": "5",
+      "acceptedAnswers": [
+        "5"
+      ],
+      "validatorType": "number",
+      "numericTolerance": 0.01
+    },
+    {
+      "id": "chem10-cbh-2025-q21",
+      "subjectId": "chemistry",
+      "topicId": "chem10-t3",
+      "questionTypeId": "chem10-qt14",
+      "content": "**Câu 1 (Tự luận):** Cho $Z$ của: $\\text{K} = 19, \\text{Cl} = 17, \\text{Mg} = 12, \\text{O} = 8, \\text{Na} = 11$.\n**a)** Vận dụng quy tắc octet, trình bày sơ đồ mô tả sự hình thành phân tử potassium chloride ($\\text{KCl}$) từ nguyên tử của các nguyên tố potassium và chlorine.\n**b)** Giải thích vì sao bán kính nguyên tử $\\text{Na}, \\text{Mg}$ lớn hơn bán kính các ion kim loại tương ứng.\n**c)** Vì sao cả $\\text{Na}_2\\text{O}$ và $\\text{MgO}$ đều là chất rắn ở nhiệt độ thường?\n**d)** Vì sao nhiệt độ nóng chảy của $\\text{MgO}$ ($2852^\\circ\\text{C}$) cao hơn rất nhiều so với $\\text{Na}_2\\text{O}$ ($1132^\\circ\\text{C}$)?",
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "Ninh Bình",
+      "year": 2025,
+      "responseType": "constructed_response",
+      "points": 1,
+      "outcomeIds": [
+        "chem10-bond-octet-ion",
+        "chem10-bond-ionic"
+      ],
+      "competency": "chemical_application",
+      "cognitiveLevel": "application",
+      "estimatedSeconds": 360,
+      "correctAnswer": "Xem hướng dẫn giải chi tiết từng ý a, b, c, d theo Barem.",
+      "acceptedAnswers": [
+        "Xem hướng dẫn giải chi tiết từng ý a, b, c, d theo Barem."
+      ],
+      "validatorType": "manual"
+    },
+    {
+      "id": "chem10-cbh-2025-q22",
+      "subjectId": "chemistry",
+      "topicId": "chem10-t2",
+      "questionTypeId": "chem10-qt10",
+      "content": "**Câu 2 (Tự luận):** Ở trạng thái cơ bản, nguyên tử nguyên tố $X$ có $3$ lớp electron, số electron ở phân lớp ngoài cùng là $5$. Nguyên tố $X$ có hai đồng vị là $Y, Z$ (đồng vị $Z$ nhiều hơn đồng vị $Y$ $2$ hạt neutron). Trong nguyên tử $Y$, số hạt mang điện nhiều hơn số hạt không mang điện là $16$ hạt. Tỉ lệ phần trăm số nguyên tử các đồng vị của nguyên tố $X$ được xác định theo phổ khối lượng ở hình bên. Hợp chất $E$ là hydroxide ứng với hóa trị cao nhất của nguyên tố $X$.\n**a)** Tính phần trăm khối lượng của đồng vị $Y$ trong hợp chất $E$?\n**b)** $A, X, R, Q$ và $T$ theo thứ tự là $5$ nguyên tố liên tiếp trong bảng tuần hoàn các nguyên tố hóa học; $A$ có điện tích hạt nhân nhỏ nhất.\n+ So sánh bán kính nguyên tử của $A, X, R, Q$ và $T$. Giải thích.\n+ So sánh bán kính của các ion và nguyên tử: $A^{2-}, X^-, R, Q^+, T^{2+}$. Giải thích.",
+      "media": [
+        {
+          "id": "chem10-cbh-2025-q22-img",
+          "type": "diagram",
+          "src": "exams/grade10/chemistry/chem10-cbh-nb-2025-ck1/diagrams/cbh-2025-p4-q2-ms.svg",
+          "alt": "Phổ khối lượng MS của nguyên tố X có 2 đỉnh tại m/z = 35 (75,77%) và m/z = 37 (24,23%)",
+          "caption": "Phổ khối lượng xác định tỉ lệ % số nguyên tử các đồng vị của X.",
+          "width": 380,
+          "height": 220
+        }
+      ],
+      "difficulty": "hard",
+      "sourceType": "official_exam",
+      "province": "Ninh Bình",
+      "year": 2025,
+      "responseType": "constructed_response",
+      "points": 1.5,
+      "outcomeIds": [
+        "chem10-atom-isotope",
+        "chem10-periodic-radius"
+      ],
+      "competency": "chemical_application",
+      "cognitiveLevel": "application",
+      "estimatedSeconds": 360,
+      "correctAnswer": "a) %m(Y) ≈ 26,39%; b) r(K) > r(Ca) > r(S) > r(Cl) > r(Ar); r(S2-) > r(Cl-) > r(Ar) > r(K+) > r(Ca2+).",
+      "acceptedAnswers": [
+        "a) %m(Y) ≈ 26,39%; b) r(K) > r(Ca) > r(S) > r(Cl) > r(Ar); r(S2-) > r(Cl-) > r(Ar) > r(K+) > r(Ca2+)."
+      ],
+      "validatorType": "manual"
+    },
+    {
+      "id": "chem10-cbh-2025-q23",
+      "subjectId": "chemistry",
+      "topicId": "chem10-t2",
+      "questionTypeId": "chem10-qt12",
+      "content": "**Câu 3 (Tự luận):** Cho $\\text{N} = 14, \\text{P} = 31, \\text{As} = 75, \\text{Na} = 23, \\text{K} = 39$.\n**a)** Ở trạng thái cơ bản, nguyên tử của nguyên tố $X$ có cấu hình electron lớp ngoài cùng là $4s^1$. Viết cấu hình electron, xác định vị trí của $X$ trong bảng tuần hoàn.\n**b)** Công thức hợp chất khí với hydrogen của một nguyên tố ứng với công thức $\\text{RH}_3$. Trong oxide cao nhất của nó chứa $56{,}34\\%$ oxygen theo khối lượng. Xác định tên nguyên tố $R$? Viết công thức hydroxide ứng với oxide cao nhất của $R$. Cho biết hydroxide tương ứng có tính gì? Viết phương trình phản ứng của hydroxide tương ứng với dung dịch $\\text{NaOH}$ dư.",
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "Ninh Bình",
+      "year": 2025,
+      "responseType": "constructed_response",
+      "points": 1,
+      "outcomeIds": [
+        "chem10-periodic-position",
+        "chem10-periodic-compounds"
+      ],
+      "competency": "chemical_application",
+      "cognitiveLevel": "application",
+      "estimatedSeconds": 360,
+      "correctAnswer": "a) K (Z=19), Cr (Z=24), Cu (Z=29); b) R là Phosphorus (P), hydroxide H3PO4 có tính acid, H3PO4 + 3NaOH -> Na3PO4 + 3H2O.",
+      "acceptedAnswers": [
+        "a) K (Z=19), Cr (Z=24), Cu (Z=29); b) R là Phosphorus (P), hydroxide H3PO4 có tính acid, H3PO4 + 3NaOH -> Na3PO4 + 3H2O."
+      ],
+      "validatorType": "manual"
+    }
+  ],
+  "solutions": [
+    {
+      "id": "sol-chem10-cbh-2025-q01",
+      "questionId": "chem10-cbh-2025-q01",
+      "recognition": "Nhiệt độ sôi bất thường cao của $\\text{HF}$ do liên kết hydrogen liên phân tử.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Giải thích tương tác liên phân tử",
+          "explanation": "Nguyên tử F có độ âm điện rất lớn và bán kính nhỏ nên giữa các phân tử $\\text{HF}$ hình thành **liên kết hydrogen** bền chặt ($\\cdots\\text{H}-\\text{F}\\cdots\\text{H}-\\text{F}\\cdots$), làm nhiệt độ sôi cao hơn hẳn $\\text{HCl}, \\text{HBr}, \\text{HI}$ (chỉ có tương tác van der Waals). Chọn C."
+        }
+      ],
+      "finalAnswer": "C",
+      "commonMistakes": [],
+      "reviewSuggestions": []
+    },
+    {
+      "id": "sol-chem10-cbh-2025-q02",
+      "questionId": "chem10-cbh-2025-q02",
+      "recognition": "Tính chất điện tích và khối lượng cơ bản của hạt electron.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Nhớ thông số electron",
+          "explanation": "Electron mang điện tích âm ($q_e = -1{,}602 \\times 10^{-19}\\text{ C}$, quy ước $-1$) và có khối lượng rất nhỏ ($m_e \\approx 9{,}11 \\times 10^{-31}\\text{ kg} \\approx 0{,}00055\\text{ amu}$). Chọn D."
+        }
+      ],
+      "finalAnswer": "D",
+      "commonMistakes": [],
+      "reviewSuggestions": []
+    },
+    {
+      "id": "sol-chem10-cbh-2025-q03",
+      "questionId": "chem10-cbh-2025-q03",
+      "recognition": "So sánh độ bền giữa liên kết hóa học (ion, cộng hóa trị) và tương tác liên phân tử (hydrogen, van der Waals).",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Xét từng phát biểu",
+          "explanation": "(a) Đúng — liên kết hydrogen chỉ là tương tác yếu liên phân tử.\n(b) Sai — mâu thuẫn với (a).\n(c) Đúng — thứ tự độ bền: liên kết ion/cộng hóa trị $\\gg$ liên kết hydrogen $>$ tương tác van der Waals.\n(d) Sai — tương tác van der Waals tồn tại giữa tất cả các phân tử (kể cả $\\text{H}_2\\text{S}$).\nVậy có 2 phát biểu đúng: (a), (c). Chọn B."
+        }
+      ],
+      "finalAnswer": "B",
+      "commonMistakes": [],
+      "reviewSuggestions": []
+    },
+    {
+      "id": "sol-chem10-cbh-2025-q04",
+      "questionId": "chem10-cbh-2025-q04",
+      "recognition": "Liên kết cộng hóa trị thường hình thành giữa các nguyên tử phi kim.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Loại trừ các hợp chất ion",
+          "explanation": "B có $\\text{CaCl}_2$, C có $\\text{BaCl}_2, \\text{NaCl}$, D có $\\text{Na}_2\\text{O}$ đều là hợp chất ion (kim loại điển hình – phi kim). Dãy A gồm $\\text{SO}_3, \\text{H}_2\\text{S}, \\text{H}_2\\text{O}$ đều tạo bởi các phi kim có liên kết cộng hóa trị. Chọn A."
+        }
+      ],
+      "finalAnswer": "A",
+      "commonMistakes": [],
+      "reviewSuggestions": []
+    },
+    {
+      "id": "sol-chem10-cbh-2025-q05",
+      "questionId": "chem10-cbh-2025-q05",
+      "recognition": "Hydroxide của nguyên tố nhóm IA có dạng $X\\text{OH}$.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Tính nguyên tử khối $M_X$",
+          "explanation": "$\\%m_{\\text{O}} = \\frac{16}{M_X + 17} \\cdot 100\\% = 40\\% \\Rightarrow M_X + 17 = 40 \\Rightarrow M_X = 23$ (Sodium, $\\text{Na}$). Vậy Y là $\\text{NaOH}$. Chọn D."
+        }
+      ],
+      "finalAnswer": "D",
+      "commonMistakes": [],
+      "reviewSuggestions": []
+    },
+    {
+      "id": "sol-chem10-cbh-2025-q06",
+      "questionId": "chem10-cbh-2025-q06",
+      "recognition": "Ý nghĩa của kí hiệu nguyên tử $^A_Z\\text{X}$.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Đọc thông tin từ $^A_Z\\text{X}$",
+          "explanation": "Kí hiệu nguyên tử $^A_Z\\text{X}$ cho biết cả số hiệu nguyên tử $Z$ (suy ra số p, e) và số khối $A$ (suy ra số n $= A - Z$). Chọn C."
+        }
+      ],
+      "finalAnswer": "C",
+      "commonMistakes": [],
+      "reviewSuggestions": []
+    },
+    {
+      "id": "sol-chem10-cbh-2025-q07",
+      "questionId": "chem10-cbh-2025-q07",
+      "recognition": "Xác định vị trí nguyên tố khối d ($[\\text{Ar}]3d^5 4s^1$, chu kì 4, nhóm B).",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Đọc ô, chu kì, nhóm",
+          "explanation": "Tổng số electron $Z = 18 + 5 + 1 = 24 \\Rightarrow$ ô số 24. Có 4 lớp electron ($4s^1$) $\\Rightarrow$ chu kì 4. Electron cuối cùng điền vào phân lớp $3d$ (chưa bão hòa) với tổng e hóa trị $5 + 1 = 6 \\Rightarrow$ nhóm VIB. Chọn D."
+        }
+      ],
+      "finalAnswer": "D",
+      "commonMistakes": [],
+      "reviewSuggestions": []
+    },
+    {
+      "id": "sol-chem10-cbh-2025-q08",
+      "questionId": "chem10-cbh-2025-q08",
+      "recognition": "Bản chất nguyên tố hóa học được xác định duy nhất bởi số đơn vị điện tích hạt nhân (số proton $Z$).",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Kiểm tra từng phát biểu",
+          "explanation": "(a) Đúng — định nghĩa nguyên tố hóa học.\n(b) Sai — hai nguyên tố khác nhau có thể cùng số khối (hiện tượng đồng khối, ví dụ $^{14}_6\\text{C}$ và $^{14}_7\\text{N}$).\n(c) Sai — cùng số neutron nhưng khác số proton là hai nguyên tố khác nhau (như $^{14}_6\\text{C}$ và $^{16}_8\\text{O}$ đều có 8 neutron).\n(d) Đúng — cùng có 26 proton (đều là nguyên tố $\\text{Fe}$: $\\text{Fe}^{2+}$ và $\\text{Fe}^{3+}$).\nCó 2 phát biểu đúng. Chọn D."
+        }
+      ],
+      "finalAnswer": "D",
+      "commonMistakes": [],
+      "reviewSuggestions": []
+    },
+    {
+      "id": "sol-chem10-cbh-2025-q09",
+      "questionId": "chem10-cbh-2025-q09",
+      "recognition": "Tính chất vật lí chung của tinh thể và hợp chất ion.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Xét 4 nhận định",
+          "explanation": "(1) Đúng — khi nóng chảy hoặc tan trong nước, các ion tách rời chuyển động tự do nên dẫn điện.\n(2) Sai — tinh thể ion rắn ở điều kiện thường nhưng **cứng và giòn**, không khá mềm.\n(3) Đúng — lực hút tĩnh điện giữa các ion trái dấu rất mạnh nên $t^\\circ_{\\text{nc}}, t^\\circ_s$ cao.\n(4) Sai — hợp chất ion thường dễ tan trong nước và dung môi phân cực.\nCó 2 phát biểu đúng: (1), (3). Chọn C."
+        }
+      ],
+      "finalAnswer": "C",
+      "commonMistakes": [],
+      "reviewSuggestions": []
+    },
+    {
+      "id": "sol-chem10-cbh-2025-q10",
+      "questionId": "chem10-cbh-2025-q10",
+      "recognition": "Quá trình tạo anion $X^{n-}$ làm thay đổi số electron, giữ nguyên số proton.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Xác định số hạt trong $\\text{S}^{2-}$",
+          "explanation": "Nguyên tử S ($Z = 16$) nhận thêm $2$ electron để tạo $\\text{S}^{2-}$ nên số proton vẫn là $16$, còn số electron là $16 + 2 = 18$. Chọn D."
+        }
+      ],
+      "finalAnswer": "D",
+      "commonMistakes": [],
+      "reviewSuggestions": []
+    },
+    {
+      "id": "sol-chem10-cbh-2025-q11",
+      "questionId": "chem10-cbh-2025-q11",
+      "recognition": "Xác định orbital chứa electron độc thân tham gia liên kết của từng nguyên tử.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Kiểm tra loại xen phủ",
+          "explanation": "Ở nguyên tử $\\text{Cl}$ ($[\\text{Ne}]3s^2 3p^5$), electron độc thân nằm trên orbital $3p$. Khi hai nguyên tử $\\text{Cl}$ tạo $\\text{Cl}_2$ xảy ra sự xen phủ trục $3p - 3p$. Trong khi $\\text{H}_2$ ($s-s$), $\\text{HCl}$ ($s-p$), $\\text{NH}_3$ ($s-p$). Chọn D."
+        }
+      ],
+      "finalAnswer": "D",
+      "commonMistakes": [],
+      "reviewSuggestions": []
+    },
+    {
+      "id": "sol-chem10-cbh-2025-q12",
+      "questionId": "chem10-cbh-2025-q12",
+      "recognition": "Áp dụng quy tắc octet để xét xu hướng nhường/nhận electron.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Xét số electron lớp ngoài cùng",
+          "explanation": "Fluorine ($Z = 9: 1s^2 2s^2 2p^5$) có $7$ electron lớp ngoài cùng nên rất dễ nhận thêm $1$ electron để đạt cấu hình bền vững của khí hiếm $\\text{Ne}$ (8e). Potassium ($1$e ngoài cùng) và Boron ($3$e) nhường e; Helium ($2$e) trơ. Chọn D."
+        }
+      ],
+      "finalAnswer": "D",
+      "commonMistakes": [],
+      "reviewSuggestions": []
+    },
+    {
+      "id": "sol-chem10-cbh-2025-q13",
+      "questionId": "chem10-cbh-2025-q13",
+      "recognition": "So sánh liên kết cộng hóa trị giữa các nguyên tử C và tương tác van der Waals giữa các lớp tinh thể than chì.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Xét tính chất kim cương và than chì (a, b)",
+          "explanation": "a) Các lớp nguyên tử carbon trong than chì liên kết yếu với nhau nên dễ trượt lên nhau và tách lớp (làm ruột bút chì) → Đúng.\nb) Trong tinh thể kim cương, mỗi C nằm ở tâm tứ diện liên kết cộng hóa trị đơn ($\\sigma$) với 4 nguyên tử C xung quanh → Đúng."
+        },
+        {
+          "order": 2,
+          "title": "Phân loại liên kết mạnh và liên kết yếu (c, d)",
+          "explanation": "c) Liên kết mạnh trong hai cấu trúc đều là liên kết C–C cộng hóa trị không cực ($\\Delta \\chi = 0$) → Đúng.\nd) Liên kết yếu giữa các lớp than chì là **tương tác van der Waals**, không phải liên kết hydrogen (do không chứa H liên kết với F, O, N) → Sai."
+        }
+      ],
+      "finalAnswer": "a) Đúng, b) Đúng, c) Đúng, d) Sai",
+      "commonMistakes": [],
+      "reviewSuggestions": []
+    },
+    {
+      "id": "sol-chem10-cbh-2025-q14",
+      "questionId": "chem10-cbh-2025-q14",
+      "recognition": "Từ phân lớp $3p$ của $X$ và lớp ngoài cùng $4s^1$ của $Y$ kết hợp $|Z_Y - Z_X| = 3$ để tìm đúng nguyên tố.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Xác định nguyên tố $X$ và $Y$",
+          "explanation": "Nguyên tố $X$ dừng ở phân lớp $3p$ nên $13 \\le Z_X \\le 18$. Nguyên tố $Y$ có lớp ngoài cùng $4s^1$ và chỉ hơn $X$ đúng 3 electron $\\Rightarrow Z_Y \\le 21 \\Rightarrow Y$ là Potassium ($Z_Y = 19: [\\text{Ar}]4s^1$). Suy ra $Z_X = 19 - 3 = 16$ (Sulfur, $\\text{S}: 1s^2 2s^2 2p^6 3s^2 3p^4$)."
+        },
+        {
+          "order": 2,
+          "title": "Kiểm tra 4 nhận định",
+          "explanation": "a) $\\text{K}$ ($[\\text{Ar}]4s^1$) nhường 1e tạo $\\text{K}^+$ có cấu hình khí hiếm $[\\text{Ar}]$ → Đúng.\nb) Nguyên tử $X$ ($3s^2 3p^4$) có $2 + 4 = 6$ electron lớp ngoài cùng (không phải 4) → Sai.\nc) Ở trạng thái cơ bản, $X$ ($3p^4$) có 2 electron độc thân, còn $Y$ ($4s^1$) có 1 electron độc thân → Sai.\nd) Ngược lại: $X$ ($\\text{S}$) là phi kim và $Y$ ($\\text{K}$) là kim loại → Sai."
+        }
+      ],
+      "finalAnswer": "a) Đúng, b) Sai, c) Sai, d) Sai",
+      "commonMistakes": [],
+      "reviewSuggestions": []
+    },
+    {
+      "id": "sol-chem10-cbh-2025-q15",
+      "questionId": "chem10-cbh-2025-q15",
+      "recognition": "Xác định cấu tạo Lewis, loại liên kết và tính phân cực của phân tử $\\text{SO}_2$.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Phân tích từng phát biểu",
+          "explanation": "(a) Đúng ($\\Delta\\chi_{\\text{O}-\\text{S}} = 3{,}44 - 2{,}58 = 0{,}86 \\in [0{,}4; 1{,}7)$).\n(b) Đúng (do S còn 1 cặp electron chưa liên kết nên $\\text{SO}_2$ có dạng gấp khúc/góc).\n(c) Sai — nếu viết $\\text{O}=\\text{S}=\\text{O}$ (không theo octet ở S), phân tử có **5 cặp** (tức 10) electron hóa trị riêng, không phải 5 electron.\n(d) Đúng ($\\text{SO}_2$ là acidic oxide)."
+        },
+        {
+          "order": 2,
+          "title": "Đếm tổng số phát biểu đúng",
+          "explanation": "(e) Sai và (h) Sai — giữa S và hai O có **2 liên kết $\\sigma$** (1 $\\sigma$ mỗi liên kết S–O), kèm 1 hoặc 2 liên kết $\\pi$.\n(g) Đúng — dạng góc khiến các moment lưỡng cực không triệt tiêu, phân tử phân cực nên tan tốt trong nước.\nTổng có 4 phát biểu đúng: (a), (b), (d), (g)."
+        }
+      ],
+      "finalAnswer": "4",
+      "commonMistakes": [],
+      "reviewSuggestions": []
+    },
+    {
+      "id": "sol-chem10-cbh-2025-q16",
+      "questionId": "chem10-cbh-2025-q16",
+      "recognition": "Từ cấu hình $ns^2 np^1$ suy ra nhóm IIIA, công thức oxide cao nhất là $X_2\\text{O}_3$.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Tìm nguyên tố $X$",
+          "explanation": "$\\%m_X = \\frac{2M_X}{2M_X + 48}\\cdot 100\\% = 52{,}94\\% \\Rightarrow M_X = 27$ (Aluminium, $\\text{Al}$). Oxide cao nhất là $\\text{Al}_2\\text{O}_3$ ($M = 102$)."
+        },
+        {
+          "order": 2,
+          "title": "Tính khối lượng $m$",
+          "explanation": "$n_{\\text{HCl}} = 0{,}15 \\cdot 1 = 0{,}15\\text{ mol}$. Phương trình: $\\text{Al}_2\\text{O}_3 + 6\\text{HCl} \\to 2\\text{AlCl}_3 + 3\\text{H}_2\\text{O} \\Rightarrow n_{\\text{Al}_2\\text{O}_3} = \\frac{0{,}15}{6} = 0{,}025\\text{ mol} \\Rightarrow m = 0{,}025 \\cdot 102 = 2{,}55\\text{ g}$."
+        }
+      ],
+      "finalAnswer": "2,55",
+      "commonMistakes": [],
+      "reviewSuggestions": []
+    },
+    {
+      "id": "sol-chem10-cbh-2025-q17",
+      "questionId": "chem10-cbh-2025-q17",
+      "recognition": "Tính % số nguyên tử đồng vị $^{65}_{29}\\text{Cu}$, tính số mol $\\text{CuCl}_2$ rồi nhân với hằng số Avogadro.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Tìm phần trăm đồng vị $^{65}\\text{Cu}$",
+          "explanation": "Gọi $x$ ($\\%$) là tỉ lệ $^{65}\\text{Cu}$: $65x + 63(100 - x) = 6354 \\Rightarrow 2x = 54 \\Rightarrow x = 27\\%$."
+        },
+        {
+          "order": 2,
+          "title": "Tính số nguyên tử $^{65}_{29}\\text{Cu}$",
+          "explanation": "$M_{\\text{CuCl}_2} = 63{,}54 + 2\\cdot 35{,}5 = 134{,}54\\text{ g/mol} \\Rightarrow n_{\\text{CuCl}_2} = \\frac{20{,}181}{134{,}54} = 0{,}15\\text{ mol}$. Số mol $^{65}\\text{Cu} = 0{,}15 \\cdot 27\\% = 0{,}0405\\text{ mol} \\Rightarrow N = 0{,}0405 \\cdot 6{,}022\\cdot 10^{23} \\approx 2{,}4389\\cdot 10^{22} \\Rightarrow a \\approx 2{,}44$."
+        }
+      ],
+      "finalAnswer": "2,44",
+      "commonMistakes": [],
+      "reviewSuggestions": []
+    },
+    {
+      "id": "sol-chem10-cbh-2025-q18",
+      "questionId": "chem10-cbh-2025-q18",
+      "recognition": "Từ $\\text{H}_2 X \\text{O}_4$ suy ra $X$ có hóa trị cao nhất VI ($\\text{S}$), oxide cao nhất là $\\text{SO}_3$.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Viết phương trình và tính mol $\\text{NaOH}$",
+          "explanation": "$\\text{H}_2\\text{SO}_4$ ứng với oxide cao nhất $\\text{SO}_3$. Khi phản ứng với $\\text{NaOH}$ dư: $\\text{SO}_3 + 2\\text{NaOH} \\to \\text{Na}_2\\text{SO}_4 + \\text{H}_2\\text{O} \\Rightarrow n_{\\text{NaOH}} = 2\\cdot 0{,}15 = 0{,}3\\text{ mol}$."
+        }
+      ],
+      "finalAnswer": "0,3",
+      "commonMistakes": [],
+      "reviewSuggestions": []
+    },
+    {
+      "id": "sol-chem10-cbh-2025-q19",
+      "questionId": "chem10-cbh-2025-q19",
+      "recognition": "Lập phương trình tổng số electron $Z_A + 3Z_B + 2 = 42$ và xét các nguyên tố nhẹ có $P = N$.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Giải nghiệm phù hợp",
+          "explanation": "Tổng số electron trong $\\text{AB}_3^{2-}$ là $Z_A + 3Z_B + 2 = 42 \\Rightarrow Z_A + 3Z_B = 40$. Xét các nguyên tố phổ biến có hạt nhân $P = N$ ($^4_2\\text{He}, ^{12}_6\\text{C}, ^{14}_7\\text{N}, ^{16}_8\\text{O}, ^{24}_{12}\\text{Mg}, ^{28}_{14}\\text{Si}, ^{32}_{16}\\text{S}, ^{40}_{20}\\text{Ca}$), cặp duy nhất tạo anion $\\text{AB}_3^{2-}$ là $Z_B = 8$ ($\\text{O}$) và $Z_A = 16$ ($\\text{S}$), ứng với ion $\\text{SO}_3^{2-}$. Vậy $Z_A = 16$."
+        }
+      ],
+      "finalAnswer": "16",
+      "commonMistakes": [],
+      "reviewSuggestions": []
+    },
+    {
+      "id": "sol-chem10-cbh-2025-q20",
+      "questionId": "chem10-cbh-2025-q20",
+      "recognition": "Từ chu kì 4, nhóm VIIB viết cấu hình electron lớp ngoài và sát ngoài cùng ($3d^5 4s^2$).",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Xác định cấu hình và đếm e độc thân",
+          "explanation": "Chu kì 4 (4 lớp), nhóm VIIB (nguyên tố d có tổng 7 electron hóa trị ở $3d$ và $4s$) $\\Rightarrow [\\text{Ar}]3d^5 4s^2$ ($\\text{Mn}, Z = 25$). Phân lớp $4s^2$ đã ghép đôi; phân lớp $3d^5$ có 5 electron phân bố vào 5 orbital theo quy tắc Hund $\\Rightarrow$ có $5$ electron độc thân."
+        }
+      ],
+      "finalAnswer": "5",
+      "commonMistakes": [],
+      "reviewSuggestions": []
+    },
+    {
+      "id": "sol-chem10-cbh-2025-q21",
+      "questionId": "chem10-cbh-2025-q21",
+      "recognition": "Vận dụng quy tắc octet, bán kính ion và năng lượng mạng tinh thể ion.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Ý a) Sự hình thành KCl theo quy tắc octet (0,25đ)",
+          "explanation": "$\\text{K}$ ($1s^2 2s^2 2p^6 3s^2 3p^6 4s^1$) có 1e ngoài cùng nên nhường 1e tạo $\\text{K}^+$ ($[\\text{Ar}]$ đạt 8e ngoài cùng): $\\text{K} \\to \\text{K}^+ + 1\\text{e}$. $\\text{Cl}$ ($[\\text{Ne}]3s^2 3p^5$) có 7e ngoài cùng nên nhận 1e tạo $\\text{Cl}^-$ ($[\\text{Ar}]$ đạt 8e ngoài cùng): $\\text{Cl} + 1\\text{e} \\to \\text{Cl}^-$. Hai ion mang điện tích trái dấu hút nhau bằng lực hút tĩnh điện tạo $\\text{KCl}$."
+        },
+        {
+          "order": 2,
+          "title": "Ý b) So sánh bán kính nguyên tử Na, Mg và ion kim loại tương ứng (0,25đ)",
+          "explanation": "Khi nhường toàn bộ electron lớp ngoài cùng ($3s^1$ ở $\\text{Na}$ hoặc $3s^2$ ở $\\text{Mg}$) tạo ion $\\text{Na}^+, \\text{Mg}^{2+}$, số lớp electron giảm từ 3 lớp xuống còn 2 lớp ($2s^2 2p^6$), trong khi điện tích hạt nhân giữ nguyên nên lực hút hạt nhân tác dụng lên các lớp electron còn lại mạnh hơn $\\Rightarrow r_{\\text{Na}} > r_{\\text{Na}^+}$ và $r_{\\text{Mg}} > r_{\\text{Mg}^{2+}}$."
+        },
+        {
+          "order": 3,
+          "title": "Ý c) Trạng thái rắn của Na2O và MgO ở nhiệt độ thường (0,25đ)",
+          "explanation": "$\\text{Na}_2\\text{O}$ và $\\text{MgO}$ đều là các hợp chất ion, trong đó các cation và anion sắp xếp trật tự tạo thành mạng tinh thể ion với lực hút tĩnh điện bền vững, vì vậy ở điều kiện thường chúng tồn tại ở thể rắn."
+        },
+        {
+          "order": 4,
+          "title": "Ý d) Nhiệt độ nóng chảy của MgO cao hơn Na2O (0,25đ)",
+          "explanation": "Trong tinh thể ion, lực hút tĩnh điện tăng khi điện tích ion lớn hơn và khoảng cách giữa tâm các ion nhỏ hơn. Ion $\\text{Mg}^{2+}$ có điện tích lớn hơn ($2+ > 1+$) và bán kính nhỏ hơn ion $\\text{Na}^+$, do đó lực hút tĩnh điện giữa $\\text{Mg}^{2+}$ và $\\text{O}^{2-}$ mạnh hơn nhiều so với giữa $\\text{Na}^+$ và $\\text{O}^{2-}$, khiến năng lượng mạng tinh thể $\\text{MgO}$ lớn hơn nhiều và nhiệt độ nóng chảy cao hơn hẳn."
+        }
+      ],
+      "finalAnswer": "Xem hướng dẫn giải chi tiết từng ý a, b, c, d theo Barem.",
+      "rubric": [
+        {
+          "id": "cbh-tl1-a",
+          "description": "Trình bày đúng quá trình cho – nhận electron tạo $\\text{K}^+, \\text{Cl}^-$ và phân tử $\\text{KCl}$ theo quy tắc octet",
+          "points": 0.25,
+          "evidence": [
+            "K -> K+ + 1e",
+            "Cl + 1e -> Cl-"
+          ]
+        },
+        {
+          "id": "cbh-tl1-b",
+          "description": "Giải thích đúng $r_{\\text{Na}} > r_{\\text{Na}^+}$ và $r_{\\text{Mg}} > r_{\\text{Mg}^{2+}}$ (giảm số lớp electron, điện tích hạt nhân giữ nguyên)",
+          "points": 0.25,
+          "evidence": [
+            "số lớp electron giảm"
+          ]
+        },
+        {
+          "id": "cbh-tl1-c",
+          "description": "Giải thích $\\text{Na}_2\\text{O}$ và $\\text{MgO}$ là tinh thể ion với lực hút tĩnh điện bền nên ở thể rắn ở điều kiện thường",
+          "points": 0.25,
+          "evidence": [
+            "mạng tinh thể ion"
+          ]
+        },
+        {
+          "id": "cbh-tl1-d",
+          "description": "Giải thích $t^\\circ_{\\text{nc}}(\\text{MgO}) > t^\\circ_{\\text{nc}}(\\text{Na}_2\\text{O})$ do điện tích $\\text{Mg}^{2+}$ lớn hơn và bán kính nhỏ hơn $\\text{Na}^+$",
+          "points": 0.25,
+          "evidence": [
+            "điện tích lớn hơn",
+            "bán kính nhỏ hơn"
+          ]
+        }
+      ],
+      "commonMistakes": [],
+      "reviewSuggestions": []
+    },
+    {
+      "id": "sol-chem10-cbh-2025-q22",
+      "questionId": "chem10-cbh-2025-q22",
+      "recognition": "Xác định nguyên tố $\\text{Cl}$ ($Z=17$) và tính % đồng vị trong hydroxide cao nhất $\\text{HClO}_4$; so sánh bán kính chu kì 3–4 và dãy đẳng electron 18e.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Xác định nguyên tố $X$, các đồng vị $Y, Z$ và tính ý a) (0,75đ)",
+          "explanation": "Nguyên tử $X$ có 3 lớp electron và phân lớp ngoài cùng $3p^5$ nên cấu hình là $1s^2 2s^2 2p^6 3s^2 3p^5$ ($Z = 17$, Chlorine $\\text{Cl}$). Trong nguyên tử $Y$: $2P - N_Y = 16 \\Rightarrow N_Y = 2\\cdot 17 - 16 = 18 \\Rightarrow A_Y = 17 + 18 = 35$ ($^{35}_{17}\\text{Cl}$), suy ra $N_Z = 20 \\Rightarrow A_Z = 37$ ($^{37}_{17}\\text{Cl}$).\nTừ phổ khối lượng: $^{35}\\text{Cl}$ chiếm $75{,}77\\%$, $^{37}\\text{Cl}$ chiếm $24{,}23\\%$. Nguyên tử khối trung bình $\\bar{A}_{\\text{Cl}} = 35\\cdot 0{,}7577 + 37\\cdot 0{,}2423 = 35{,}4846$.\nHợp chất $E$ là hydroxide cao nhất của Cl: $\\text{HClO}_4$ ($M_E = 1 + 35{,}4846 + 64 = 100{,}4846$). Trong 1 mol $\\text{HClO}_4$ có $0{,}7577\\text{ mol}$ đồng vị $^{35}\\text{Cl}$ $\\Rightarrow \\%m_Y = \\frac{35\\cdot 0{,}7577}{100{,}4846}\\cdot 100\\% \\approx 26{,}39\\%$."
+        },
+        {
+          "order": 2,
+          "title": "Ý b1) So sánh bán kính nguyên tử $A, X, R, Q, T$ (0,375đ)",
+          "explanation": "Năm nguyên tố liên tiếp là $A$ ($Z=16, \\text{S}$), $X$ ($Z=17, \\text{Cl}$), $R$ ($Z=18, \\text{Ar}$), $Q$ ($Z=19, \\text{K}$), $T$ ($Z=20, \\text{Ca}$).\n- $\\text{K}, \\text{Ca}$ thuộc chu kì 4 (4 lớp electron) nên bán kính lớn hơn hẳn $\\text{S}, \\text{Cl}, \\text{Ar}$ ở chu kì 3 (3 lớp electron).\n- Trong cùng chu kì, theo chiều tăng điện tích hạt nhân $Z$, lực hút hạt nhân tăng nên bán kính giảm dần ($\\text{K} > \\text{Ca}$ và $\\text{S} > \\text{Cl} > \\text{Ar}$).\nSuy ra thứ tự giảm dần (theo quy luật chu kì): **$r_{\\text{K}} > r_{\\text{Ca}} > r_{\\text{S}} > r_{\\text{Cl}} > r_{\\text{Ar}}$** (tức $r_Q > r_T > r_A > r_X > r_R$; lưu ý nếu xét bán kính van der Waals cho khí hiếm thì $r_{\\text{Ar}}$ lớn hơn $r_{\\text{S}}, r_{\\text{Cl}}$)."
+        },
+        {
+          "order": 3,
+          "title": "Ý b2) So sánh bán kính dãy đẳng electron (0,375đ)",
+          "explanation": "Năm tiểu phân $A^{2-}$ ($\\text{S}^{2-}$), $X^-$ ($\\text{Cl}^-$), $R$ ($\\text{Ar}$), $Q^+$ ($\\text{K}^+$), $T^{2+}$ ($\\text{Ca}^{2+}$) đều có cùng số electron bằng **18** ($1s^2 2s^2 2p^6 3s^2 3p^6$, 3 lớp electron). Do số hiệu nguyên tử $Z$ tăng dần ($16 < 17 < 18 < 19 < 20$), lực hút hạt nhân tác dụng lên 18 electron tăng dần làm vỏ bị co lại $\\Rightarrow$ **$r(\\text{S}^{2-}) > r(\\text{Cl}^-) > r(\\text{Ar}) > r(\\text{K}^+) > r(\\text{Ca}^{2+})$** (hay $r_{A^{2-}} > r_{X^-} > r_R > r_{Q^+} > r_{T^{2+}}$)."
+        }
+      ],
+      "finalAnswer": "a) %m(Y) ≈ 26,39%; b) r(K) > r(Ca) > r(S) > r(Cl) > r(Ar); r(S2-) > r(Cl-) > r(Ar) > r(K+) > r(Ca2+).",
+      "rubric": [
+        {
+          "id": "cbh-tl2-a",
+          "description": "Xác định được $X$ là $^{35}_{17}\\text{Cl}$ ($75{,}77\\%$) và $^{37}_{17}\\text{Cl}$ ($24{,}23\\%$), tính đúng $\\%m_{^{35}\\text{Cl}}$ trong $\\text{HClO}_4$ bằng $\\approx 26{,}39\\%$",
+          "points": 0.75,
+          "evidence": [
+            "HClO4",
+            "26,39%"
+          ]
+        },
+        {
+          "id": "cbh-tl2-b1",
+          "description": "So sánh và giải thích đúng bán kính nguyên tử $Q (\\text{K}) > T (\\text{Ca}) > A (\\text{S}) > X (\\text{Cl}) > R (\\text{Ar})$",
+          "points": 0.375,
+          "evidence": [
+            "K > Ca > S > Cl > Ar"
+          ]
+        },
+        {
+          "id": "cbh-tl2-b2",
+          "description": "So sánh và giải thích đúng dãy đẳng electron $18\\text{e}$: $r(\\text{S}^{2-}) > r(\\text{Cl}^-) > r(\\text{Ar}) > r(\\text{K}^+) > r(\\text{Ca}^{2+})$",
+          "points": 0.375,
+          "evidence": [
+            "cùng 18 electron",
+            "Z tăng dần"
+          ]
+        }
+      ],
+      "commonMistakes": [],
+      "reviewSuggestions": []
+    },
+    {
+      "id": "sol-chem10-cbh-2025-q23",
+      "questionId": "chem10-cbh-2025-q23",
+      "recognition": "Nhận diện đủ 3 trường hợp có lớp ngoài cùng $4s^1$ và tìm nguyên tố $R$ nhóm VA từ phần trăm oxygen trong oxide cao nhất.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Ý a) Xét các cấu hình có lớp ngoài cùng 4s¹ (0,5đ)",
+          "explanation": "Vì lớp ngoài cùng là $4s^1$ nên có $3$ nguyên tố thỏa mãn:\n- TH1: $1s^2 2s^2 2p^6 3s^2 3p^6 4s^1$ ($Z = 19, \\text{K}$) $\\Rightarrow$ ô số $19$, chu kì $4$, nhóm $\\text{IA}$.\n- TH2: $1s^2 2s^2 2p^6 3s^2 3p^6 3d^5 4s^1$ ($Z = 24, \\text{Cr}$) $\\Rightarrow$ ô số $24$, chu kì $4$, nhóm $\\text{VIB}$.\n- TH3: $1s^2 2s^2 2p^6 3s^2 3p^6 3d^{10} 4s^1$ ($Z = 29, \\text{Cu}$) $\\Rightarrow$ ô số $29$, chu kì $4$, nhóm $\\text{IB}$."
+        },
+        {
+          "order": 2,
+          "title": "Ý b) Xác định R, hydroxide và PTHH với NaOH dư (0,5đ)",
+          "explanation": "Hợp chất khí là $\\text{RH}_3 \\Rightarrow R$ thuộc nhóm VA, công thức oxide cao nhất là $R_2\\text{O}_5$.\nTa có $\\%m_{\\text{O}} = \\frac{5\\cdot 16}{2M_R + 80}\\cdot 100\\% = 56{,}34\\% \\Rightarrow M_R = 31$ $\\Rightarrow R$ là **Phosphorus ($\\text{P}$)**.\nHydroxide ứng với oxide cao nhất của P là **$\\text{H}_3\\text{PO}_4$** (phosphoric acid), có **tính acid** (acid trung bình).\nPhương trình phản ứng với $\\text{NaOH}$ dư: $\\text{H}_3\\text{PO}_4 + 3\\text{NaOH} \\longrightarrow \\text{Na}_3\\text{PO}_4 + 3\\text{H}_2\\text{O}$."
+        }
+      ],
+      "finalAnswer": "a) K (Z=19), Cr (Z=24), Cu (Z=29); b) R là Phosphorus (P), hydroxide H3PO4 có tính acid, H3PO4 + 3NaOH -> Na3PO4 + 3H2O.",
+      "rubric": [
+        {
+          "id": "cbh-tl3-a",
+          "description": "Viết đúng cấu hình electron và vị trí của đủ 3 trường hợp $4s^1$: $\\text{K}$ ($Z=19$, CK4, IA), $\\text{Cr}$ ($Z=24$, CK4, VIB), $\\text{Cu}$ ($Z=29$, CK4, IB)",
+          "points": 0.5,
+          "evidence": [
+            "K (IA)",
+            "Cr (VIB)",
+            "Cu (IB)"
+          ]
+        },
+        {
+          "id": "cbh-tl3-b",
+          "description": "Tìm đúng $R$ là $\\text{P}$, hydroxide $\\text{H}_3\\text{PO}_4$ có tính acid và viết đúng PTHH $\\text{H}_3\\text{PO}_4 + 3\\text{NaOH} \\to \\text{Na}_3\\text{PO}_4 + 3\\text{H}_2\\text{O}$",
+          "points": 0.5,
+          "evidence": [
+            "P",
+            "H3PO4",
+            "Na3PO4"
+          ]
+        }
+      ],
+      "commonMistakes": [],
+      "reviewSuggestions": []
+    }
+  ]
+}
