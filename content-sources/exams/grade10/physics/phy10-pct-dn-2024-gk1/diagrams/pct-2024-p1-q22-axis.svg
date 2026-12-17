@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 95" width="380" height="95" role="img" aria-label="Trục Ox(m) với điểm B tại -100, mốc O tại 0 và điểm A tại 250">
+  <rect width="380" height="95" rx="12" fill="#ffffff" />
+  <defs>
+    <marker id="arrAxisPct" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#0f172a" />
+    </marker>
+  </defs>
+
+  <line x1="34" y1="50" x2="342" y2="50" stroke="#0f172a" stroke-width="2.2" marker-end="url(#arrAxisPct)" />
+
+  <!-- B=-100 (x=96), O=0 (x=156), A=250 (x=280) -->
+  <circle cx="96" cy="50" r="3.5" fill="#dc2626" />
+  <circle cx="156" cy="50" r="3.5" fill="#0f172a" />
+  <circle cx="280" cy="50" r="3.5" fill="#2563eb" />
+
+  <text x="96" y="32" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" font-weight="700" fill="#dc2626">B</text>
+  <text x="156" y="32" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" font-weight="700" fill="#0f172a">O</text>
+  <text x="280" y="32" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" font-weight="700" fill="#2563eb">A</text>
+
+  <text x="96" y="75" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" font-weight="600" fill="#334155">-100</text>
+  <text x="280" y="75" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" font-weight="600" fill="#334155">250</text>
+  <text x="348" y="42" font-family="Arial, sans-serif" font-size="13" font-weight="700" fill="#0f172a">x (m)</text>
+</svg>

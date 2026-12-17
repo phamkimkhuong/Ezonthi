@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 175" width="240" height="175" role="img" aria-label="Đồ thị độ dịch chuyển d theo thời gian t là đoạn thẳng đi xuống từ d dương cắt trục Ot">
+  <rect width="240" height="175" rx="12" fill="#ffffff" />
+  <defs>
+    <marker id="arrQ23Dt" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#0f172a" />
+    </marker>
+  </defs>
+
+  <line x1="34" y1="126" x2="218" y2="126" stroke="#0f172a" stroke-width="2" marker-end="url(#arrQ23Dt)" />
+  <line x1="56" y1="158" x2="56" y2="18" stroke="#0f172a" stroke-width="2" marker-end="url(#arrQ23Dt)" />
+
+  <!-- Đường thẳng đi xuống từ d0 > 0 cắt trục t -->
+  <line x1="56" y1="44" x2="182" y2="126" stroke="#2563eb" stroke-width="2.6" stroke-linecap="round" />
+
+  <text x="64" y="24" font-family="Arial, sans-serif" font-size="13" font-weight="700" fill="#0f172a">d</text>
+  <text x="216" y="114" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" font-weight="700" fill="#0f172a">t</text>
+  <text x="44" y="122" text-anchor="end" font-family="Arial, sans-serif" font-size="12" font-weight="600" fill="#334155">O</text>
+</svg>

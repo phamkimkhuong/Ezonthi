@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 220" width="460" height="220" role="img" aria-label="Sơ đồ thí nghiệm ống phóng điện tia âm cực của J. J. Thomson">
+  <rect width="460" height="220" rx="12" fill="#ffffff" />
+  <defs>
+    <marker id="arrCathode" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#16a34a" />
+    </marker>
+  </defs>
+
+  <!-- Ống thủy tinh chân không dạng loa về phía phải -->
+  <path d="M 76 58 L 280 58 L 418 32 L 418 112 L 280 86 L 76 86 Z" fill="#f1f5f9" stroke="#64748b" stroke-width="2" />
+  <!-- Màn phosphor ở đáy loa -->
+  <ellipse cx="418" cy="72" rx="7" ry="40" fill="#cbd5e1" stroke="#475569" stroke-width="1.8" />
+
+  <!-- Bản cực Cathode (-) và Anode (+) có khe hở -->
+  <rect x="94" y="61" width="10" height="22" rx="2" fill="#334155" />
+  <rect x="164" y="60" width="9" height="8" rx="1" fill="#0284c7" />
+  <rect x="164" y="76" width="9" height="8" rx="1" fill="#0284c7" />
+
+  <!-- Chùm tia âm cực phóng thẳng qua lỗ Anode tới màn phosphor -->
+  <line x1="104" y1="72" x2="404" y2="72" stroke="#16a34a" stroke-width="3" marker-end="url(#arrCathode)" />
+  <polygon points="173,70 412,62 412,82 173,74" fill="#22c55e" fill-opacity="0.22" />
+
+  <!-- Nguồn điện cao thế bên dưới -->
+  <rect x="108" y="160" width="60" height="36" rx="5" fill="#e2e8f0" stroke="#475569" stroke-width="1.8" />
+  <line x1="118" y1="160" x2="118" y2="152" stroke="#dc2626" stroke-width="3" />
+  <line x1="158" y1="160" x2="158" y2="152" stroke="#2563eb" stroke-width="3" />
+  <polyline points="99,83 99,152 118,152" fill="none" stroke="#475569" stroke-width="1.6" />
+  <polyline points="168,84 168,152 158,152" fill="none" stroke="#475569" stroke-width="1.6" />
+  <text x="106" y="146" font-family="Arial, sans-serif" font-size="13" font-weight="700" fill="#dc2626">-</text>
+  <text x="172" y="146" font-family="Arial, sans-serif" font-size="13" font-weight="700" fill="#2563eb">+</text>
+
+  <!-- Chú thích -->
+  <text x="200" y="26" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" font-weight="700" fill="#0f172a">Ống chân không</text>
+  <text x="86" y="46" text-anchor="middle" font-family="Arial, sans-serif" font-size="11" font-weight="600" fill="#334155">Cathode (cực âm)</text>
+  <text x="172" y="110" text-anchor="start" font-family="Arial, sans-serif" font-size="11" font-weight="600" fill="#0369a1">Anode (cực dương) có lỗ</text>
+  <text x="315" y="48" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" font-weight="700" fill="#15803d">Tia âm cực</text>
+  <text x="398" y="136" text-anchor="middle" font-family="Arial, sans-serif" font-size="11" font-weight="600" fill="#334155">Màn phosphor</text>
+  <text x="138" y="183" text-anchor="middle" font-family="Arial, sans-serif" font-size="11" font-weight="700" fill="#0f172a">Nguồn</text>
+</svg>

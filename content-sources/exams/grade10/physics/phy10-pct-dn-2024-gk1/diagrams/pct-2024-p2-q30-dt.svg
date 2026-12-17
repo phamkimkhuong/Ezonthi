@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 245" width="320" height="245" role="img" aria-label="Đồ thị độ dịch chuyển d(m) theo thời gian t(s) từ (0,0) qua (2,-12), (4,0) đến (6,12)">
+  <rect width="320" height="245" rx="12" fill="#ffffff" />
+  <defs>
+    <marker id="arrQ30Dt" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#0f172a" />
+    </marker>
+  </defs>
+
+  <!-- Gốc (65, 125); 2s = 56px -> 2 at 121, 4 at 177, 6 at 233; 12m = 68px -> +12 at 57, -12 at 193 -->
+  <line x1="56" y1="125" x2="292" y2="125" stroke="#0f172a" stroke-width="2" marker-end="url(#arrQ30Dt)" />
+  <line x1="65" y1="226" x2="65" y2="24" stroke="#0f172a" stroke-width="2" marker-end="url(#arrQ30Dt)" />
+
+  <!-- Đường gióng nét đứt -->
+  <g stroke="#2563eb" stroke-width="1.2" stroke-dasharray="4 3">
+    <line x1="65" y1="57" x2="233" y2="57" />
+    <line x1="233" y1="57" x2="233" y2="125" />
+    <line x1="65" y1="193" x2="121" y2="193" />
+    <line x1="121" y1="125" x2="121" y2="193" />
+  </g>
+
+  <!-- Đồ thị (0,0) -> (2,-12) -> (6,12) -->
+  <polyline points="65,125 121,193 233,57" fill="none" stroke="#0f172a" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round" />
+
+  <circle cx="65" cy="125" r="3" fill="#0f172a" />
+  <circle cx="121" cy="193" r="3" fill="#0f172a" />
+  <circle cx="177" cy="125" r="3" fill="#0f172a" />
+  <circle cx="233" cy="57" r="3" fill="#0f172a" />
+
+  <text x="74" y="30" font-family="Arial, sans-serif" font-size="13" font-weight="700" fill="#0f172a">d(m)</text>
+  <text x="296" y="130" font-family="Arial, sans-serif" font-size="13" font-weight="700" fill="#0f172a">t(s)</text>
+
+  <text x="55" y="61" text-anchor="end" font-family="Arial, sans-serif" font-size="12" font-weight="600" fill="#334155">12</text>
+  <text x="55" y="129" text-anchor="end" font-family="Arial, sans-serif" font-size="12" font-weight="600" fill="#334155">O</text>
+  <text x="55" y="197" text-anchor="end" font-family="Arial, sans-serif" font-size="12" font-weight="600" fill="#334155">-12</text>
+
+  <text x="121" y="117" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" font-weight="600" fill="#334155">2</text>
+  <text x="172" y="117" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" font-weight="600" fill="#334155">4</text>
+  <text x="233" y="142" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" font-weight="600" fill="#334155">6</text>
+</svg>

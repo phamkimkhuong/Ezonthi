@@ -1,0 +1,1698 @@
+{
+  "schemaVersion": "1.0.0",
+  "exam": {
+    "id": "chem10-tran-bien-2024-gk1",
+    "subjectId": "chemistry",
+    "title": "Kiểm tra Giữa học kỳ I (Mã 101)",
+    "duration": 45,
+    "kind": "midterm",
+    "focus": "mixed",
+    "semester": 1,
+    "province": "Đồng Nai",
+    "sourceOrganization": "THPT Trấn Biên",
+    "academicYear": "2024–2025",
+    "examOrigin": "official_reference",
+    "seriesOrder": 11,
+    "formCode": "101",
+    "scopeTopicIds": [
+      "chem10-t1",
+      "chem10-t2"
+    ],
+    "totalPoints": 10,
+    "blueprintId": "chem10-blueprint-tran-bien-2024-gk1",
+    "assessmentVersion": "1.0.0",
+    "resultReleasePolicy": "after_submit",
+    "sourceDocuments": [
+      {
+        "id": "page-1",
+        "label": "Trang 1",
+        "path": "exams/grade10/chemistry/chem10-tran-bien-2024-gk1/page-1.webp",
+        "kind": "exam_page",
+        "pageNumber": 1
+      },
+      {
+        "id": "page-2",
+        "label": "Trang 2",
+        "path": "exams/grade10/chemistry/chem10-tran-bien-2024-gk1/page-2.webp",
+        "kind": "exam_page",
+        "pageNumber": 2
+      },
+      {
+        "id": "page-3",
+        "label": "Trang 3",
+        "path": "exams/grade10/chemistry/chem10-tran-bien-2024-gk1/page-3.webp",
+        "kind": "exam_page",
+        "pageNumber": 3
+      }
+    ],
+    "instructions": [
+      "Đề kiểm tra Giữa học kỳ I năm học 2024–2025 của Trường THPT Trấn Biên, tỉnh Đồng Nai (Mã đề 101), thời gian làm bài 45 phút.",
+      "Cấu trúc 28 câu (10,0 điểm): Phần I (18 câu trắc nghiệm × 0,25đ = 4,5đ), Phần II (4 câu Đúng/Sai × 1,0đ = 4,0đ), Phần III (6 câu trả lời ngắn × 0,25đ = 1,5đ).",
+      "Đáp án và lời giải chi tiết được biên soạn chuẩn xác theo chương trình Hóa học 10 GDPT 2018."
+    ],
+    "questionIds": [
+      "chem10-tb-2024-q01",
+      "chem10-tb-2024-q02",
+      "chem10-tb-2024-q03",
+      "chem10-tb-2024-q04",
+      "chem10-tb-2024-q05",
+      "chem10-tb-2024-q06",
+      "chem10-tb-2024-q07",
+      "chem10-tb-2024-q08",
+      "chem10-tb-2024-q09",
+      "chem10-tb-2024-q10",
+      "chem10-tb-2024-q11",
+      "chem10-tb-2024-q12",
+      "chem10-tb-2024-q13",
+      "chem10-tb-2024-q14",
+      "chem10-tb-2024-q15",
+      "chem10-tb-2024-q16",
+      "chem10-tb-2024-q17",
+      "chem10-tb-2024-q18",
+      "chem10-tb-2024-q19",
+      "chem10-tb-2024-q20",
+      "chem10-tb-2024-q21",
+      "chem10-tb-2024-q22",
+      "chem10-tb-2024-q23",
+      "chem10-tb-2024-q24",
+      "chem10-tb-2024-q25",
+      "chem10-tb-2024-q26",
+      "chem10-tb-2024-q27",
+      "chem10-tb-2024-q28"
+    ],
+    "createdAt": "2026-12-17T00:00:00.000Z",
+    "dataSource": "r2",
+    "externalDataPath": "exams/grade10/chemistry/chem10-tran-bien-2024-gk1/exam.json"
+  },
+  "blueprint": {
+    "id": "chem10-blueprint-tran-bien-2024-gk1",
+    "subjectId": "chemistry",
+    "title": "Kiểm tra Giữa học kỳ I – THPT Trấn Biên, Đồng Nai (2024–2025)",
+    "kind": "midterm",
+    "focus": "mixed",
+    "semester": 1,
+    "duration": 45,
+    "totalPoints": 10,
+    "scopeTopicIds": [
+      "chem10-t1",
+      "chem10-t2"
+    ],
+    "topicWeights": {
+      "chem10-t1": 0.5,
+      "chem10-t2": 0.5
+    },
+    "outcomeIds": [
+      "chem10-atom-particles",
+      "chem10-periodic-structure",
+      "chem10-atom-configuration",
+      "chem10-atom-isotope",
+      "chem10-periodic-position",
+      "chem10-periodic-character",
+      "chem10-atom-symbol",
+      "chem10-periodic-compounds",
+      "chem10-atom-orbital",
+      "chem10-periodic-radius",
+      "chem10-atom-model",
+      "chem10-atom-spectrum",
+      "chem10-atom-property"
+    ],
+    "competencyWeights": {
+      "chemical_application": 0.5,
+      "chemical_cognition": 0.5
+    },
+    "difficultyWeights": {
+      "easy": 0.35,
+      "medium": 0.55,
+      "hard": 0.1
+    },
+    "sections": [
+      {
+        "id": "mcq",
+        "title": "Phần I. Trắc nghiệm nhiều lựa chọn",
+        "itemCount": 18,
+        "points": 4.5,
+        "responseType": "multiple_choice"
+      },
+      {
+        "id": "tf",
+        "title": "Phần II. Trắc nghiệm Đúng/Sai",
+        "itemCount": 4,
+        "points": 4,
+        "responseType": "true_false_cluster"
+      },
+      {
+        "id": "short",
+        "title": "Phần III. Trắc nghiệm trả lời ngắn",
+        "itemCount": 6,
+        "points": 1.5,
+        "responseType": "short_answer"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "chem10-tb-2024-q01",
+      "subjectId": "chemistry",
+      "topicId": "chem10-t1",
+      "questionTypeId": "chem10-qt1",
+      "content": "Lớp vỏ của nguyên tử nguyên tố X có $11$ electron. Điện tích hạt nhân nguyên tử X là",
+      "options": [
+        "A. $-1{,}76 \\cdot 10^{-18}\\text{ C}$",
+        "B. $-1{,}826 \\cdot 10^{-18}\\text{ C}$",
+        "C. $+1{,}826 \\cdot 10^{-18}\\text{ C}$",
+        "D. $+1{,}76 \\cdot 10^{-18}\\text{ C}$"
+      ],
+      "responseType": "single_choice",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Đồng Nai",
+      "year": 2024,
+      "correctAnswer": "D",
+      "acceptedAnswers": [
+        "D",
+        "d"
+      ],
+      "validatorType": "choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "chem10-atom-particles"
+      ],
+      "competency": "chemical_application",
+      "cognitiveLevel": "understanding",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "chem10-tb-2024-q02",
+      "subjectId": "chemistry",
+      "topicId": "chem10-t2",
+      "questionTypeId": "chem10-qt8",
+      "content": "Số nguyên tố trong chu kì $3$ và chu kì $5$ lần lượt là",
+      "options": [
+        "A. $18$ và $8$.",
+        "B. $18$ và $18$.",
+        "C. $8$ và $18$.",
+        "D. $8$ và $8$."
+      ],
+      "responseType": "single_choice",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Đồng Nai",
+      "year": 2024,
+      "correctAnswer": "C",
+      "acceptedAnswers": [
+        "C",
+        "c"
+      ],
+      "validatorType": "choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "chem10-periodic-structure"
+      ],
+      "competency": "chemical_cognition",
+      "cognitiveLevel": "recognition",
+      "estimatedSeconds": 30
+    },
+    {
+      "id": "chem10-tb-2024-q03",
+      "subjectId": "chemistry",
+      "topicId": "chem10-t1",
+      "questionTypeId": "chem10-qt1",
+      "content": "Các hạt cấu tạo nên hạt nhân nguyên tử là",
+      "options": [
+        "A. neutron và electron.",
+        "B. electron, proton và neutron.",
+        "C. electron và proton.",
+        "D. proton và neutron."
+      ],
+      "responseType": "single_choice",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Đồng Nai",
+      "year": 2024,
+      "correctAnswer": "D",
+      "acceptedAnswers": [
+        "D",
+        "d"
+      ],
+      "validatorType": "choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "chem10-atom-particles"
+      ],
+      "competency": "chemical_cognition",
+      "cognitiveLevel": "recognition",
+      "estimatedSeconds": 30
+    },
+    {
+      "id": "chem10-tb-2024-q04",
+      "subjectId": "chemistry",
+      "topicId": "chem10-t1",
+      "questionTypeId": "chem10-qt6",
+      "content": "Cấu hình electron của $\\text{Cr}$ ($Z = 24$) là",
+      "options": [
+        "A. $1s^2 2s^2 2p^6 3s^2 3p^6 3d^4 4s^2$",
+        "B. $1s^2 2s^2 2p^6 3s^2 3p^6 3d^6$",
+        "C. $1s^2 2s^2 2p^6 3s^2 3p^6 3d^6 4s^1$",
+        "D. $1s^2 2s^2 2p^6 3s^2 3p^6 3d^5 4s^1$"
+      ],
+      "responseType": "single_choice",
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "Đồng Nai",
+      "year": 2024,
+      "correctAnswer": "D",
+      "acceptedAnswers": [
+        "D",
+        "d"
+      ],
+      "validatorType": "choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "chem10-atom-configuration"
+      ],
+      "competency": "chemical_cognition",
+      "cognitiveLevel": "understanding",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "chem10-tb-2024-q05",
+      "subjectId": "chemistry",
+      "topicId": "chem10-t1",
+      "questionTypeId": "chem10-qt3",
+      "content": "Trong tự nhiên, Bromine có $2$ đồng vị ${}^{79}_{35}\\text{Br}$ (chiếm $54{,}5\\%$) và ${}^{81}_{35}\\text{Br}$. Số nguyên tử ${}^{81}_{35}\\text{Br}$ có trong $25{,}782\\text{ gam } \\text{HBrO}_3$ *(với $\\text{H}$ là đồng vị ${}^1_1\\text{H}$ và $\\text{O}$ là đồng vị ${}^{16}_8\\text{O}$)* là",
+      "options": [
+        "A. $6{,}5618 \\cdot 10^{23}$.",
+        "B. $5{,}4782 \\cdot 10^{22}$.",
+        "C. $5{,}4782 \\cdot 10^{23}$.",
+        "D. $6{,}5618 \\cdot 10^{22}$."
+      ],
+      "responseType": "single_choice",
+      "difficulty": "hard",
+      "sourceType": "official_exam",
+      "province": "Đồng Nai",
+      "year": 2024,
+      "correctAnswer": "B",
+      "acceptedAnswers": [
+        "B",
+        "b"
+      ],
+      "validatorType": "choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "chem10-atom-isotope"
+      ],
+      "competency": "chemical_application",
+      "cognitiveLevel": "application",
+      "estimatedSeconds": 120
+    },
+    {
+      "id": "chem10-tb-2024-q06",
+      "subjectId": "chemistry",
+      "topicId": "chem10-t2",
+      "questionTypeId": "chem10-qt9",
+      "content": "Silicon là một nguyên tố phổ biến và có nhiều ứng dụng trong cuộc sống. Silicon siêu tinh khiết là chất bán dẫn, được dùng trong kĩ thuật vô tuyến và điện tử. Ngoài ra, nguyên tố này còn được sử dụng để chế tạo pin mặt trời nhằm mục đích chuyển đổi năng lượng ánh sáng thành năng lượng điện để cung cấp cho các thiết bị trên tàu vũ trụ. Xác định vị trí của nguyên tố silicon ($Z = 14$) trong bảng tuần hoàn.",
+      "options": [
+        "A. Ô $14$, chu kì $3$, nhóm $\\text{IVA}$.",
+        "B. Ô $14$, chu kì $4$, nhóm $\\text{IVA}$.",
+        "C. Ô $14$, chu kì $4$, nhóm $\\text{IIIA}$.",
+        "D. Ô $14$, chu kì $3$, nhóm $\\text{IIIA}$."
+      ],
+      "responseType": "single_choice",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Đồng Nai",
+      "year": 2024,
+      "correctAnswer": "A",
+      "acceptedAnswers": [
+        "A",
+        "a"
+      ],
+      "validatorType": "choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "chem10-periodic-position"
+      ],
+      "competency": "chemical_application",
+      "cognitiveLevel": "understanding",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "chem10-tb-2024-q07",
+      "subjectId": "chemistry",
+      "topicId": "chem10-t2",
+      "questionTypeId": "chem10-qt11",
+      "content": "Nguyên tố phi kim có độ âm điện lớn nhất trong bảng tuần hoàn là:",
+      "options": [
+        "A. $\\text{I}$",
+        "B. $\\text{Cl}$",
+        "C. $\\text{O}$",
+        "D. $\\text{F}$"
+      ],
+      "responseType": "single_choice",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Đồng Nai",
+      "year": 2024,
+      "correctAnswer": "D",
+      "acceptedAnswers": [
+        "D",
+        "d"
+      ],
+      "validatorType": "choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "chem10-periodic-character"
+      ],
+      "competency": "chemical_cognition",
+      "cognitiveLevel": "recognition",
+      "estimatedSeconds": 30
+    },
+    {
+      "id": "chem10-tb-2024-q08",
+      "subjectId": "chemistry",
+      "topicId": "chem10-t1",
+      "questionTypeId": "chem10-qt6",
+      "content": "Sắp xếp các phân lớp sau theo thứ tự phân mức năng lượng tăng dần nào sau đây là đúng:",
+      "options": [
+        "A. $1s < 2s < 2p < 3s$",
+        "B. $1s < 2s < 3p < 3s$",
+        "C. $1s < 2s < 3s < 2p$",
+        "D. $3s < 3p < 3d < 4s$."
+      ],
+      "responseType": "single_choice",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Đồng Nai",
+      "year": 2024,
+      "correctAnswer": "A",
+      "acceptedAnswers": [
+        "A",
+        "a"
+      ],
+      "validatorType": "choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "chem10-atom-configuration"
+      ],
+      "competency": "chemical_cognition",
+      "cognitiveLevel": "recognition",
+      "estimatedSeconds": 30
+    },
+    {
+      "id": "chem10-tb-2024-q09",
+      "subjectId": "chemistry",
+      "topicId": "chem10-t1",
+      "questionTypeId": "chem10-qt2",
+      "content": "Khí chlorine ($\\text{Cl}_2$) được dùng phổ biến để diệt trùng nước sinh hoạt. Kí hiệu của nguyên tử chlorine có $17$ proton và $20$ neutron là",
+      "options": [
+        "A. ${}^{37}_{17}\\text{Cl}$.",
+        "B. ${}^{35}_{17}\\text{Cl}$.",
+        "C. ${}^{17}_{37}\\text{Cl}$.",
+        "D. ${}^{17}_{35}\\text{Cl}$."
+      ],
+      "responseType": "single_choice",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Đồng Nai",
+      "year": 2024,
+      "correctAnswer": "A",
+      "acceptedAnswers": [
+        "A",
+        "a"
+      ],
+      "validatorType": "choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "chem10-atom-symbol"
+      ],
+      "competency": "chemical_application",
+      "cognitiveLevel": "understanding",
+      "estimatedSeconds": 30
+    },
+    {
+      "id": "chem10-tb-2024-q10",
+      "subjectId": "chemistry",
+      "topicId": "chem10-t2",
+      "questionTypeId": "chem10-qt8",
+      "content": "Nhóm A bao gồm các nguyên tố",
+      "options": [
+        "A. Nguyên tố $s$.",
+        "B. Nguyên tố $p$.",
+        "C. Nguyên tố $d$ và $f$.",
+        "D. Nguyên tố $s$ và $p$."
+      ],
+      "responseType": "single_choice",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Đồng Nai",
+      "year": 2024,
+      "correctAnswer": "D",
+      "acceptedAnswers": [
+        "D",
+        "d"
+      ],
+      "validatorType": "choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "chem10-periodic-structure"
+      ],
+      "competency": "chemical_cognition",
+      "cognitiveLevel": "recognition",
+      "estimatedSeconds": 30
+    },
+    {
+      "id": "chem10-tb-2024-q11",
+      "subjectId": "chemistry",
+      "topicId": "chem10-t1",
+      "questionTypeId": "chem10-qt2",
+      "content": "Cho các nguyên tử sau: ${}^{26}_{13}\\text{X},\\;{}^{26}_{12}\\text{Y},\\;{}^{27}_{13}\\text{Z},\\;{}^{28}_{13}\\text{T}$. Phát biểu đúng là:",
+      "options": [
+        "A. X, Z và T là các đồng vị của nhau.",
+        "B. X và Y là hai đồng vị của nhau.",
+        "C. Y và Z là hai đồng vị của nhau.",
+        "D. Y, Z, T đều có cùng số nơtron."
+      ],
+      "responseType": "single_choice",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Đồng Nai",
+      "year": 2024,
+      "correctAnswer": "A",
+      "acceptedAnswers": [
+        "A",
+        "a"
+      ],
+      "validatorType": "choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "chem10-atom-symbol"
+      ],
+      "competency": "chemical_cognition",
+      "cognitiveLevel": "understanding",
+      "estimatedSeconds": 30
+    },
+    {
+      "id": "chem10-tb-2024-q12",
+      "subjectId": "chemistry",
+      "topicId": "chem10-t1",
+      "questionTypeId": "chem10-qt6",
+      "content": "Cấu hình electron của nguyên tử biểu diễn",
+      "options": [
+        "A. thứ tự các mức và phân mức năng lượng.",
+        "B. sự phân bố electron trên các phân lớp thuộc các lớp khác nhau.",
+        "C. thứ tự các lớp và phân lớp electron.",
+        "D. sự chuyển động của electron trong nguyên tử."
+      ],
+      "responseType": "single_choice",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Đồng Nai",
+      "year": 2024,
+      "correctAnswer": "B",
+      "acceptedAnswers": [
+        "B",
+        "b"
+      ],
+      "validatorType": "choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "chem10-atom-configuration"
+      ],
+      "competency": "chemical_cognition",
+      "cognitiveLevel": "recognition",
+      "estimatedSeconds": 30
+    },
+    {
+      "id": "chem10-tb-2024-q13",
+      "subjectId": "chemistry",
+      "topicId": "chem10-t1",
+      "questionTypeId": "chem10-qt1",
+      "content": "Năm $1897$, nhà vật lý người Anh Joseph John Thomson thực hiện thí nghiệm phóng điện trong ống thủy tinh gần như chân không với hiệu điện thế lớn ($15\\text{ kV}$). Mô hình thí nghiệm như hình vẽ bên. Nếu đặt một chong chóng nhẹ trên đường đi của tia âm cực thì chong chóng sẽ quay. Điều này chứng tỏ",
+      "media": [
+        {
+          "id": "chem10-tb-2024-q13-img",
+          "type": "diagram",
+          "src": "exams/grade10/chemistry/chem10-tran-bien-2024-gk1/diagrams/tb-2024-p1-q13-cathode.svg",
+          "alt": "Sơ đồ thí nghiệm ống phóng điện tia âm cực của Thomson với Cathode, Anode có lỗ và màn phosphor",
+          "caption": "Mô hình thí nghiệm tia âm cực của J. J. Thomson.",
+          "width": 420,
+          "height": 200
+        }
+      ],
+      "options": [
+        "A. tia âm cực mang điện tích âm.",
+        "B. tia âm cực là một loại ánh sáng trắng như ánh sáng mặt trời.",
+        "C. tia âm cực có phương truyền thẳng.",
+        "D. tia âm cực là chùm hạt vật chất chuyển động với vận tốc rất lớn."
+      ],
+      "responseType": "single_choice",
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "Đồng Nai",
+      "year": 2024,
+      "correctAnswer": "D",
+      "acceptedAnswers": [
+        "D",
+        "d"
+      ],
+      "validatorType": "choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "chem10-atom-particles"
+      ],
+      "competency": "chemical_cognition",
+      "cognitiveLevel": "understanding",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "chem10-tb-2024-q14",
+      "subjectId": "chemistry",
+      "topicId": "chem10-t2",
+      "questionTypeId": "chem10-qt12",
+      "content": "Xét ba nguyên tố có cấu hình electron lần lượt là:\n(X): $1s^2 2s^2 2p^6 3s^1$\\quad (Y): $1s^2 2s^2 2p^6 3s^2$\\quad (Z): $1s^2 2s^2 2p^6 3s^2 3p^1$\n\nHydroxide cao nhất của X, Y, Z theo thứ tự tính base giảm dần là:",
+      "options": [
+        "A. $\\text{Y(OH)}_2 > \\text{Z(OH)}_3 > \\text{XOH}$",
+        "B. $\\text{Z(OH)}_3 > \\text{Y(OH)}_2 > \\text{XOH}$",
+        "C. $\\text{XOH} > \\text{Y(OH)}_2 > \\text{Z(OH)}_3$",
+        "D. $\\text{Z(OH)}_3 > \\text{XOH} > \\text{Y(OH)}_2$"
+      ],
+      "responseType": "single_choice",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Đồng Nai",
+      "year": 2024,
+      "correctAnswer": "C",
+      "acceptedAnswers": [
+        "C",
+        "c"
+      ],
+      "validatorType": "choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "chem10-periodic-compounds"
+      ],
+      "competency": "chemical_application",
+      "cognitiveLevel": "understanding",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "chem10-tb-2024-q15",
+      "subjectId": "chemistry",
+      "topicId": "chem10-t2",
+      "questionTypeId": "chem10-qt9",
+      "content": "Nguyên tố calcium thuộc chu kì $4$, nhóm $\\text{IIA}$. Phát biểu **sai** là",
+      "options": [
+        "A. Calcium là nguyên tố $s$.",
+        "B. Hạt nhân nguyên tử calcium có $20$ electron.",
+        "C. Calcium có $4$ lớp electron.",
+        "D. Calcium là kim loại."
+      ],
+      "responseType": "single_choice",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Đồng Nai",
+      "year": 2024,
+      "correctAnswer": "B",
+      "acceptedAnswers": [
+        "B",
+        "b"
+      ],
+      "validatorType": "choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "chem10-periodic-position"
+      ],
+      "competency": "chemical_cognition",
+      "cognitiveLevel": "understanding",
+      "estimatedSeconds": 30
+    },
+    {
+      "id": "chem10-tb-2024-q16",
+      "subjectId": "chemistry",
+      "topicId": "chem10-t2",
+      "questionTypeId": "chem10-qt9",
+      "content": "Cation $\\text{R}^+$ có cấu hình electron $1s^2 2s^2 2p^6 3s^2 3p^6$. Vị trí của nguyên tố R trong bảng tuần hoàn các nguyên tố hóa học là",
+      "options": [
+        "A. chu kì $4$, nhóm $\\text{IIA}$.",
+        "B. chu kì $3$, nhóm $\\text{VIIIA}$.",
+        "C. chu kì $4$, nhóm $\\text{IA}$.",
+        "D. chu kì $3$, nhóm $\\text{VIIA}$."
+      ],
+      "responseType": "single_choice",
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "Đồng Nai",
+      "year": 2024,
+      "correctAnswer": "C",
+      "acceptedAnswers": [
+        "C",
+        "c"
+      ],
+      "validatorType": "choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "chem10-periodic-position"
+      ],
+      "competency": "chemical_application",
+      "cognitiveLevel": "understanding",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "chem10-tb-2024-q17",
+      "subjectId": "chemistry",
+      "topicId": "chem10-t1",
+      "questionTypeId": "chem10-qt5",
+      "content": "Số phân lớp, số orbital, số electron tối đa của lớp N lần lượt là",
+      "options": [
+        "A. $4, 9, 18$",
+        "B. $3, 6, 12$",
+        "C. $3, 9, 18$",
+        "D. $4, 16, 32$"
+      ],
+      "responseType": "single_choice",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Đồng Nai",
+      "year": 2024,
+      "correctAnswer": "D",
+      "acceptedAnswers": [
+        "D",
+        "d"
+      ],
+      "validatorType": "choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "chem10-atom-orbital"
+      ],
+      "competency": "chemical_cognition",
+      "cognitiveLevel": "recognition",
+      "estimatedSeconds": 30
+    },
+    {
+      "id": "chem10-tb-2024-q18",
+      "subjectId": "chemistry",
+      "topicId": "chem10-t1",
+      "questionTypeId": "chem10-qt3",
+      "content": "Biết hiđro có $3$ đồng vị ${}^1_1\\text{H},\\;{}^2_1\\text{H},\\;{}^3_1\\text{H}$ và oxi có $3$ đồng vị ${}^{16}_8\\text{O},\\;{}^{17}_8\\text{O},\\;{}^{18}_8\\text{O}$. Số phân tử $\\text{H}_2\\text{O}$ tạo thành từ các đồng vị của nguyên tố H và O là",
+      "options": [
+        "A. $18$.",
+        "B. $6$.",
+        "C. $12$.",
+        "D. $24$."
+      ],
+      "responseType": "single_choice",
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "Đồng Nai",
+      "year": 2024,
+      "correctAnswer": "A",
+      "acceptedAnswers": [
+        "A",
+        "a"
+      ],
+      "validatorType": "choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "chem10-atom-isotope"
+      ],
+      "competency": "chemical_application",
+      "cognitiveLevel": "application",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "chem10-tb-2024-q19",
+      "subjectId": "chemistry",
+      "topicId": "chem10-t2",
+      "questionTypeId": "chem10-qt12",
+      "content": "Sulfur ($\\text{S}$) là nguyên tố thuộc nhóm $\\text{VIA}$, chu kì $3$ trong bảng tuần hoàn.",
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "Đồng Nai",
+      "year": 2024,
+      "responseType": "true_false_cluster",
+      "points": 1,
+      "outcomeIds": [
+        "chem10-periodic-compounds",
+        "chem10-periodic-character"
+      ],
+      "competency": "chemical_application",
+      "cognitiveLevel": "understanding",
+      "estimatedSeconds": 150,
+      "correctAnswer": "a:S|b:Đ|c:S|d:Đ",
+      "acceptedAnswers": [
+        "a:S|b:Đ|c:S|d:Đ",
+        "SĐSĐ",
+        "SDSD"
+      ],
+      "validatorType": "exact",
+      "answerSchema": {
+        "type": "true-false-cluster",
+        "proofImageRequired": false,
+        "autoCheckMode": "exact",
+        "scoringMode": "per_field",
+        "fieldWeights": {
+          "a": 1,
+          "b": 1,
+          "c": 1,
+          "d": 1
+        },
+        "fields": [
+          {
+            "key": "a",
+            "label": "a) Nguyên tử $\\text{S}$ có $2$ lớp electron và có $6$ electron lớp ngoài cùng.",
+            "valueType": "choice",
+            "required": true
+          },
+          {
+            "key": "b",
+            "label": "b) Công thức oxide cao nhất của $\\text{S}$ có dạng $\\text{SO}_3$ và là acidic oxide.",
+            "valueType": "choice",
+            "required": true
+          },
+          {
+            "key": "c",
+            "label": "c) Nguyên tố $\\text{S}$ có tính phi kim mạnh hơn nguyên tố $\\text{O}$ ($Z = 8$).",
+            "valueType": "choice",
+            "required": true
+          },
+          {
+            "key": "d",
+            "label": "d) Hydroxide ứng với oxide cao nhất của $\\text{S}$ có dạng $\\text{H}_2\\text{SO}_4$ và có tính acid.",
+            "valueType": "choice",
+            "required": true
+          }
+        ]
+      },
+      "correctFinalAnswer": {
+        "a": "S",
+        "b": "Đ",
+        "c": "S",
+        "d": "Đ"
+      },
+      "acceptedFinalAnswers": [
+        {
+          "a": "S",
+          "b": "Đ",
+          "c": "S",
+          "d": "Đ"
+        },
+        {
+          "a": "S",
+          "b": "D",
+          "c": "S",
+          "d": "D"
+        }
+      ]
+    },
+    {
+      "id": "chem10-tb-2024-q20",
+      "subjectId": "chemistry",
+      "topicId": "chem10-t2",
+      "questionTypeId": "chem10-qt10",
+      "content": "Nitrogen ($Z = 7$) và oxygen ($Z = 8$) thuộc chu kì $2$ của bảng tuần hoàn.",
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "Đồng Nai",
+      "year": 2024,
+      "responseType": "true_false_cluster",
+      "points": 1,
+      "outcomeIds": [
+        "chem10-periodic-radius",
+        "chem10-periodic-character"
+      ],
+      "competency": "chemical_application",
+      "cognitiveLevel": "application",
+      "estimatedSeconds": 180,
+      "correctAnswer": "a:S|b:S|c:Đ|d:Đ",
+      "acceptedAnswers": [
+        "a:S|b:S|c:Đ|d:Đ",
+        "SSĐĐ",
+        "SSDD"
+      ],
+      "validatorType": "exact",
+      "answerSchema": {
+        "type": "true-false-cluster",
+        "proofImageRequired": false,
+        "autoCheckMode": "exact",
+        "scoringMode": "per_field",
+        "fieldWeights": {
+          "a": 1,
+          "b": 1,
+          "c": 1,
+          "d": 1
+        },
+        "fields": [
+          {
+            "key": "a",
+            "label": "a) $\\text{N}$ và $\\text{O}$ thuộc cùng chu kì $2$ vì đều có $2$ electron lớp ngoài cùng.",
+            "valueType": "choice",
+            "required": true
+          },
+          {
+            "key": "b",
+            "label": "b) $\\text{N}$ có độ âm điện lớn hơn $\\text{O}$.",
+            "valueType": "choice",
+            "required": true
+          },
+          {
+            "key": "c",
+            "label": "c) Bán kính của ion $\\text{N}^{3-}$ lớn hơn ion $\\text{O}^{2-}$.",
+            "valueType": "choice",
+            "required": true
+          },
+          {
+            "key": "d",
+            "label": "d) Ở trạng thái cơ bản, nguyên tử $\\text{N}$ có nhiều electron độc thân hơn nguyên tử $\\text{O}$.",
+            "valueType": "choice",
+            "required": true
+          }
+        ]
+      },
+      "correctFinalAnswer": {
+        "a": "S",
+        "b": "S",
+        "c": "Đ",
+        "d": "Đ"
+      },
+      "acceptedFinalAnswers": [
+        {
+          "a": "S",
+          "b": "S",
+          "c": "Đ",
+          "d": "Đ"
+        },
+        {
+          "a": "S",
+          "b": "S",
+          "c": "D",
+          "d": "D"
+        }
+      ]
+    },
+    {
+      "id": "chem10-tb-2024-q21",
+      "subjectId": "chemistry",
+      "topicId": "chem10-t2",
+      "questionTypeId": "chem10-qt8",
+      "content": "Nguyên tắc sắp xếp các nguyên tố vào bảng tuần hoàn:",
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "Đồng Nai",
+      "year": 2024,
+      "responseType": "true_false_cluster",
+      "points": 1,
+      "outcomeIds": [
+        "chem10-periodic-structure"
+      ],
+      "competency": "chemical_cognition",
+      "cognitiveLevel": "understanding",
+      "estimatedSeconds": 150,
+      "correctAnswer": "a:S|b:Đ|c:Đ|d:Đ",
+      "acceptedAnswers": [
+        "a:S|b:Đ|c:Đ|d:Đ",
+        "SĐĐĐ",
+        "SDDD"
+      ],
+      "validatorType": "exact",
+      "answerSchema": {
+        "type": "true-false-cluster",
+        "proofImageRequired": false,
+        "autoCheckMode": "exact",
+        "scoringMode": "per_field",
+        "fieldWeights": {
+          "a": 1,
+          "b": 1,
+          "c": 1,
+          "d": 1
+        },
+        "fields": [
+          {
+            "key": "a",
+            "label": "a) Các nguyên tố được sắp xếp theo chiều tăng dần của khối lượng nguyên tử.",
+            "valueType": "choice",
+            "required": true
+          },
+          {
+            "key": "b",
+            "label": "b) Các nguyên tố có cùng số lớp electron trong nguyên tử được xếp vào cùng một hàng.",
+            "valueType": "choice",
+            "required": true
+          },
+          {
+            "key": "c",
+            "label": "c) Các nguyên tố có cùng số electron hóa trị được xếp vào một cột.",
+            "valueType": "choice",
+            "required": true
+          },
+          {
+            "key": "d",
+            "label": "d) Số thứ tự của ô nguyên tố bằng số electron của nguyên tử nguyên tố đó.",
+            "valueType": "choice",
+            "required": true
+          }
+        ]
+      },
+      "correctFinalAnswer": {
+        "a": "S",
+        "b": "Đ",
+        "c": "Đ",
+        "d": "Đ"
+      },
+      "acceptedFinalAnswers": [
+        {
+          "a": "S",
+          "b": "Đ",
+          "c": "Đ",
+          "d": "Đ"
+        },
+        {
+          "a": "S",
+          "b": "D",
+          "c": "D",
+          "d": "D"
+        }
+      ]
+    },
+    {
+      "id": "chem10-tb-2024-q22",
+      "subjectId": "chemistry",
+      "topicId": "chem10-t1",
+      "questionTypeId": "chem10-qt5",
+      "content": "Nguyên tử là hạt vô cùng nhỏ tạo thành từ các hạt nhỏ hơn, gồm hạt nhân và vỏ nguyên tử.",
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "Đồng Nai",
+      "year": 2024,
+      "responseType": "true_false_cluster",
+      "points": 1,
+      "outcomeIds": [
+        "chem10-atom-orbital",
+        "chem10-atom-particles"
+      ],
+      "competency": "chemical_cognition",
+      "cognitiveLevel": "understanding",
+      "estimatedSeconds": 150,
+      "correctAnswer": "a:S|b:S|c:Đ|d:Đ",
+      "acceptedAnswers": [
+        "a:S|b:S|c:Đ|d:Đ",
+        "SSĐĐ",
+        "SSDD"
+      ],
+      "validatorType": "exact",
+      "answerSchema": {
+        "type": "true-false-cluster",
+        "proofImageRequired": false,
+        "autoCheckMode": "exact",
+        "scoringMode": "per_field",
+        "fieldWeights": {
+          "a": 1,
+          "b": 1,
+          "c": 1,
+          "d": 1
+        },
+        "fields": [
+          {
+            "key": "a",
+            "label": "a) Khối lượng nguyên tử tập trung ở hạt nhân do khối lượng của electron bằng không.",
+            "valueType": "choice",
+            "required": true
+          },
+          {
+            "key": "b",
+            "label": "b) Nguyên tố hóa học là tập hợp những nguyên tử có cùng số neutron trong hạt nhân.",
+            "valueType": "choice",
+            "required": true
+          },
+          {
+            "key": "c",
+            "label": "c) Nguyên tố mà nguyên tử đủ $8$ electron lớp ngoài cùng là khí hiếm.",
+            "valueType": "choice",
+            "required": true
+          },
+          {
+            "key": "d",
+            "label": "d) Trong lớp electron thứ $n$ có $n^2$ AO và chứa tối đa $2n^2$ electron ($n \\le 4$).",
+            "valueType": "choice",
+            "required": true
+          }
+        ]
+      },
+      "correctFinalAnswer": {
+        "a": "S",
+        "b": "S",
+        "c": "Đ",
+        "d": "Đ"
+      },
+      "acceptedFinalAnswers": [
+        {
+          "a": "S",
+          "b": "S",
+          "c": "Đ",
+          "d": "Đ"
+        },
+        {
+          "a": "S",
+          "b": "S",
+          "c": "D",
+          "d": "D"
+        }
+      ]
+    },
+    {
+      "id": "chem10-tb-2024-q23",
+      "subjectId": "chemistry",
+      "topicId": "chem10-t1",
+      "questionTypeId": "chem10-qt4",
+      "content": "Mô hình cấu tạo của nguyên tử Sodium được biểu diễn tại hình bên dưới. Số hạt proton trong hạt nhân nguyên tử $\\text{Na}$ là bao nhiêu?",
+      "media": [
+        {
+          "id": "chem10-tb-2024-q23-img",
+          "type": "diagram",
+          "src": "exams/grade10/chemistry/chem10-tran-bien-2024-gk1/diagrams/tb-2024-p3-q1-na-bohr.svg",
+          "alt": "Mô hình cấu tạo nguyên tử Sodium với 3 lớp lần lượt chứa 2, 8 và 1 electron",
+          "caption": "Mô hình cấu tạo của nguyên tử Sodium.",
+          "width": 210,
+          "height": 210
+        }
+      ],
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Đồng Nai",
+      "year": 2024,
+      "responseType": "short_answer",
+      "points": 0.25,
+      "outcomeIds": [
+        "chem10-atom-model"
+      ],
+      "competency": "chemical_cognition",
+      "cognitiveLevel": "understanding",
+      "estimatedSeconds": 45,
+      "correctAnswer": "11",
+      "acceptedAnswers": [
+        "11"
+      ],
+      "validatorType": "number",
+      "numericTolerance": 0.05
+    },
+    {
+      "id": "chem10-tb-2024-q24",
+      "subjectId": "chemistry",
+      "topicId": "chem10-t1",
+      "questionTypeId": "chem10-qt1",
+      "content": "Tổng số hạt cơ bản trong nguyên tử của nguyên tố X là $114$, trong đó số hạt mang điện nhiều hơn số hạt không mang điện là $26$. Xác định điện tích hạt nhân của X.",
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "Đồng Nai",
+      "year": 2024,
+      "responseType": "short_answer",
+      "points": 0.25,
+      "outcomeIds": [
+        "chem10-atom-particles"
+      ],
+      "competency": "chemical_application",
+      "cognitiveLevel": "application",
+      "estimatedSeconds": 90,
+      "correctAnswer": "35",
+      "acceptedAnswers": [
+        "35",
+        "+35"
+      ],
+      "validatorType": "number",
+      "numericTolerance": 0.05
+    },
+    {
+      "id": "chem10-tb-2024-q25",
+      "subjectId": "chemistry",
+      "topicId": "chem10-t1",
+      "questionTypeId": "chem10-qt3",
+      "content": "Trong tự nhiên copper có $2$ đồng vị là ${}^{63}_{29}\\text{Cu}$ và ${}^{65}_{29}\\text{Cu}$, trong đó đồng vị ${}^{65}_{29}\\text{Cu}$ chiếm $27\\%$ về số nguyên tử. Xác định phần trăm khối lượng của ${}^{63}_{29}\\text{Cu}$ trong phân tử $\\text{Cu}_2\\text{O}$ *(làm tròn đến hàng phần mười)* biết rằng nguyên tử khối của oxygen bằng $16$.",
+      "difficulty": "hard",
+      "sourceType": "official_exam",
+      "province": "Đồng Nai",
+      "year": 2024,
+      "responseType": "short_answer",
+      "points": 0.25,
+      "outcomeIds": [
+        "chem10-atom-isotope"
+      ],
+      "competency": "chemical_application",
+      "cognitiveLevel": "application",
+      "estimatedSeconds": 150,
+      "correctAnswer": "64,3",
+      "acceptedAnswers": [
+        "64,3",
+        "64.3",
+        "64,29",
+        "64.29"
+      ],
+      "validatorType": "number",
+      "numericTolerance": 0.05
+    },
+    {
+      "id": "chem10-tb-2024-q26",
+      "subjectId": "chemistry",
+      "topicId": "chem10-t1",
+      "questionTypeId": "chem10-qt3",
+      "content": "Nguyên tố lithium ($\\text{Li}$, $Z = 3$) được sử dụng để sản xuất pin lithium, loại pin sạc được dùng trong thiết bị điện tử (điện thoại, máy tính,...), phương tiện di chuyển dùng điện (xe đạp điện, xe máy điện,...) và kĩ thuật hàng không. Phổ khối lượng của lithium cho dưới đây.\n\nLithium là kim loại nhẹ nhất trong số các kim loại. Nếu coi mỗi nguyên tử $\\text{Li}$ là một quả cầu thì trong $0{,}554\\text{ gam } \\text{Li}$ có bao nhiêu $X \\cdot 10^{22}$ quả cầu? Cho $N_A = 6{,}02 \\cdot 10^{23}$. *(Tìm $X$, làm tròn $X$ đến hàng phần trăm)*",
+      "media": [
+        {
+          "id": "chem10-tb-2024-q26-img",
+          "type": "diagram",
+          "src": "exams/grade10/chemistry/chem10-tran-bien-2024-gk1/diagrams/tb-2024-p3-q4-li-spectrum.svg",
+          "alt": "Phổ khối lượng của lithium có hai đỉnh tại m/z = 6 (7,5%) và m/z = 7 (92,5%)",
+          "caption": "Phổ khối lượng của lithium.",
+          "width": 350,
+          "height": 245
+        }
+      ],
+      "difficulty": "hard",
+      "sourceType": "official_exam",
+      "province": "Đồng Nai",
+      "year": 2024,
+      "responseType": "short_answer",
+      "points": 0.25,
+      "outcomeIds": [
+        "chem10-atom-spectrum",
+        "chem10-atom-isotope"
+      ],
+      "competency": "chemical_application",
+      "cognitiveLevel": "application",
+      "estimatedSeconds": 180,
+      "correctAnswer": "4,82",
+      "acceptedAnswers": [
+        "4,82",
+        "4.82"
+      ],
+      "validatorType": "number",
+      "numericTolerance": 0.02
+    },
+    {
+      "id": "chem10-tb-2024-q27",
+      "subjectId": "chemistry",
+      "topicId": "chem10-t1",
+      "questionTypeId": "chem10-qt7",
+      "content": "Cho các cấu hình electron của một số nguyên tử nguyên tố như sau:\n\n(1) $1s^2 2s^2 2p^6$\n(2) $1s^2 2s^2 2p^6 3s^2$\n(3) $1s^2 2s^2 2p^6 3s^2 3p^6 3d^6 4s^2$\n(4) $1s^2 2s^2 2p^6 3s^2 3p^6 3d^{10} 4s^2$\n(5) $1s^2 2s^2 2p^6 3s^2 3p^4$\n(6) $1s^2 2s^2 2p^6 3s^2 3p^5$\n\nSố lượng các nguyên tố kim loại trong số các nguyên tố ở trên là bao nhiêu?",
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "Đồng Nai",
+      "year": 2024,
+      "responseType": "short_answer",
+      "points": 0.25,
+      "outcomeIds": [
+        "chem10-atom-property"
+      ],
+      "competency": "chemical_application",
+      "cognitiveLevel": "understanding",
+      "estimatedSeconds": 90,
+      "correctAnswer": "3",
+      "acceptedAnswers": [
+        "3"
+      ],
+      "validatorType": "number",
+      "numericTolerance": 0.05
+    },
+    {
+      "id": "chem10-tb-2024-q28",
+      "subjectId": "chemistry",
+      "topicId": "chem10-t2",
+      "questionTypeId": "chem10-qt11",
+      "content": "Hòa tan hoàn toàn $20\\text{ gam}$ hỗn hợp $2$ kim loại kiềm thổ A và B thuộc $2$ chu kì liên tiếp ($M_A < M_B$) vào dung dịch $\\text{HCl}$ dư thu được $17{,}353\\text{ lít}$ khí (đkc). Xác định thành phần $\\%$ về khối lượng của kim loại A.",
+      "difficulty": "hard",
+      "sourceType": "official_exam",
+      "province": "Đồng Nai",
+      "year": 2024,
+      "responseType": "short_answer",
+      "points": 0.25,
+      "outcomeIds": [
+        "chem10-periodic-character"
+      ],
+      "competency": "chemical_application",
+      "cognitiveLevel": "application",
+      "estimatedSeconds": 180,
+      "correctAnswer": "60",
+      "acceptedAnswers": [
+        "60",
+        "60%"
+      ],
+      "validatorType": "number",
+      "numericTolerance": 0.05
+    }
+  ],
+  "solutions": [
+    {
+      "id": "sol-chem10-tb-2024-q01",
+      "questionId": "chem10-tb-2024-q01",
+      "recognition": "Điện tích hạt nhân bằng $+Z \\cdot e$ với $Z = 11$ và $e = 1{,}6 \\cdot 10^{-19}\\text{ C}$.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Tính điện tích hạt nhân theo Coulomb",
+          "explanation": "Vì nguyên tử trung hòa nên $Z = 11$. Hạt nhân mang điện dương: $q = +11 \\times 1{,}6 \\cdot 10^{-19} = +1{,}76 \\cdot 10^{-18}\\text{ C}$."
+        }
+      ],
+      "finalAnswer": "D",
+      "commonMistakes": [],
+      "reviewSuggestions": []
+    },
+    {
+      "id": "sol-chem10-tb-2024-q02",
+      "questionId": "chem10-tb-2024-q02",
+      "recognition": "Số nguyên tố ở các chu kì trong bảng tuần hoàn hiện đại.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Nhắc lại số nguyên tố từng chu kì",
+          "explanation": "Chu kì $1, 2, 3$ lần lượt có $2, 8, 8$ nguyên tố; chu kì $4, 5$ đều có $18$ nguyên tố. Vậy chu kì $3$ có $8$ và chu kì $5$ có $18$ nguyên tố."
+        }
+      ],
+      "finalAnswer": "C",
+      "commonMistakes": [],
+      "reviewSuggestions": []
+    },
+    {
+      "id": "sol-chem10-tb-2024-q03",
+      "questionId": "chem10-tb-2024-q03",
+      "recognition": "Thành phần cấu tạo hạt nhân nguyên tử.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Cấu tạo hạt nhân",
+          "explanation": "Hạt nhân nguyên tử được cấu tạo từ hai loại hạt là proton và neutron (electron chuyển động ở lớp vỏ)."
+        }
+      ],
+      "finalAnswer": "D",
+      "commonMistakes": [],
+      "reviewSuggestions": []
+    },
+    {
+      "id": "sol-chem10-tb-2024-q04",
+      "questionId": "chem10-tb-2024-q04",
+      "recognition": "Trường hợp bán bão hòa $3d^5 4s^1$ ở $\\text{Cr}$ ($Z = 24$).",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Viết cấu hình chuẩn bền của Chromium",
+          "explanation": "Với $Z = 24$, $1$ electron chuyển từ $4s$ sang $3d$ để đạt cấu hình bán bão hòa bền vững: $1s^2 2s^2 2p^6 3s^2 3p^6 3d^5 4s^1$."
+        }
+      ],
+      "finalAnswer": "D",
+      "commonMistakes": [],
+      "reviewSuggestions": []
+    },
+    {
+      "id": "sol-chem10-tb-2024-q05",
+      "questionId": "chem10-tb-2024-q05",
+      "recognition": "Tính nguyên tử khối trung bình của $\\text{Br}$, số mol $\\text{HBrO}_3$ và nhân với tỉ lệ đồng vị ${}^{81}_{35}\\text{Br}$ và hằng số Avogadro.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Tính $\\overline{A}_{\\text{Br}}$ và $M_{\\text{HBrO}_3}$",
+          "explanation": "$\\overline{A}_{\\text{Br}} = 79 \\cdot 0{,}545 + 81 \\cdot 0{,}455 = 79{,}91$. Do đó $M_{\\text{HBrO}_3} = 1 + 79{,}91 + 3 \\cdot 16 = 128{,}91\\text{ g/mol}$."
+        },
+        {
+          "order": 2,
+          "title": "Tính số nguyên tử ${}^{81}_{35}\\text{Br}$",
+          "explanation": "$n_{\\text{HBrO}_3} = \\frac{25{,}782}{128{,}91} = 0{,}2\\text{ mol} \\Rightarrow n_{{}^{81}\\text{Br}} = 0{,}2 \\cdot 0{,}455 = 0{,}091\\text{ mol}$. Số nguyên tử $= 0{,}091 \\times 6{,}02 \\cdot 10^{23} = 5{,}4782 \\cdot 10^{22}$."
+        }
+      ],
+      "finalAnswer": "B",
+      "commonMistakes": [],
+      "reviewSuggestions": []
+    },
+    {
+      "id": "sol-chem10-tb-2024-q06",
+      "questionId": "chem10-tb-2024-q06",
+      "recognition": "Từ $Z = 14$ viết cấu hình electron và xác định ô, chu kì, nhóm.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Phân tích cấu hình $\\text{Si}$ ($Z = 14$)",
+          "explanation": "Cấu hình: $1s^2 2s^2 2p^6 3s^2 3p^2$. Có $Z = 14$ (ô $14$), $3$ lớp electron (chu kì $3$) và $4$ electron hóa trị thuộc nguyên tố $p$ (nhóm $\\text{IVA}$)."
+        }
+      ],
+      "finalAnswer": "A",
+      "commonMistakes": [],
+      "reviewSuggestions": []
+    },
+    {
+      "id": "sol-chem10-tb-2024-q07",
+      "questionId": "chem10-tb-2024-q07",
+      "recognition": "Fluorine ($\\text{F}$) là nguyên tố có độ âm điện lớn nhất ($3{,}98$).",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Quy luật độ âm điện",
+          "explanation": "Trong bảng tuần hoàn, fluorine ($\\text{F}$) có bán kính nhỏ nhất nhóm $\\text{VIIA}$ ở chu kì $2$ nên có độ âm điện lớn nhất."
+        }
+      ],
+      "finalAnswer": "D",
+      "commonMistakes": [],
+      "reviewSuggestions": []
+    },
+    {
+      "id": "sol-chem10-tb-2024-q08",
+      "questionId": "chem10-tb-2024-q08",
+      "recognition": "Thứ tự các mức năng lượng theo quy tắc Klechkovskii.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Đối chiếu từng dãy",
+          "explanation": "Thứ tự năng lượng tăng dần đúng là $1s < 2s < 2p < 3s < 3p < 4s < 3d$. Phương án D sai ở vị trí $3d < 4s$, nên A đúng."
+        }
+      ],
+      "finalAnswer": "A",
+      "commonMistakes": [],
+      "reviewSuggestions": []
+    },
+    {
+      "id": "sol-chem10-tb-2024-q09",
+      "questionId": "chem10-tb-2024-q09",
+      "recognition": "Kí hiệu nguyên tử ${}^A_Z\\text{X}$ với $A = Z + N$.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Tính số khối $A$",
+          "explanation": "Ta có $Z = 17$, $N = 20 \\Rightarrow A = 17 + 20 = 37$. Kí hiệu là ${}^{37}_{17}\\text{Cl}$."
+        }
+      ],
+      "finalAnswer": "A",
+      "commonMistakes": [],
+      "reviewSuggestions": []
+    },
+    {
+      "id": "sol-chem10-tb-2024-q10",
+      "questionId": "chem10-tb-2024-q10",
+      "recognition": "Phân loại các nguyên tố theo khối phân lớp và nhóm A/B.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Khối nguyên tố thuộc nhóm A",
+          "explanation": "Các nguyên tố nhóm A gồm các nguyên tố họ $s$ (nhóm IA, IIA) và họ $p$ (nhóm IIIA đến VIIIA); nhóm B gồm các nguyên tố $d$ và $f$."
+        }
+      ],
+      "finalAnswer": "D",
+      "commonMistakes": [],
+      "reviewSuggestions": []
+    },
+    {
+      "id": "sol-chem10-tb-2024-q11",
+      "questionId": "chem10-tb-2024-q11",
+      "recognition": "Đồng vị là các nguyên tử có cùng số proton ($Z$) nhưng khác số neutron ($N$, hay khác số khối $A$).",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "So sánh chỉ số dưới $Z$",
+          "explanation": "Các nguyên tử $\\text{X},\\;\\text{Z},\\;\\text{T}$ đều có $Z = 13$ nhưng có số khối lần lượt là $26, 27, 28$ nên chúng là các đồng vị của cùng một nguyên tố."
+        }
+      ],
+      "finalAnswer": "A",
+      "commonMistakes": [],
+      "reviewSuggestions": []
+    },
+    {
+      "id": "sol-chem10-tb-2024-q12",
+      "questionId": "chem10-tb-2024-q12",
+      "recognition": "Khái niệm cấu hình electron nguyên tử.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Ý nghĩa cấu hình electron",
+          "explanation": "Cấu hình electron nguyên tử biểu diễn sự phân bố các electron trên các phân lớp thuộc các lớp khác nhau theo thứ tự lớp $1, 2, 3,\\dots$"
+        }
+      ],
+      "finalAnswer": "B",
+      "commonMistakes": [],
+      "reviewSuggestions": []
+    },
+    {
+      "id": "sol-chem10-tb-2024-q13",
+      "questionId": "chem10-tb-2024-q13",
+      "recognition": "Hiện tượng tác dụng cơ học làm quay chong chóng chứng tỏ tia âm cực mang động lượng (là chùm hạt vật chất có khối lượng và vận tốc lớn).",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Phân tích kết quả thí nghiệm",
+          "explanation": "Ánh sáng thông thường không đủ lực làm quay chong chóng; việc chong chóng quay khi đặt trên đường đi tia âm cực chứng tỏ tia âm cực gồm các hạt vật chất có khối lượng chuyển động với vận tốc rất lớn."
+        }
+      ],
+      "finalAnswer": "D",
+      "commonMistakes": [],
+      "reviewSuggestions": []
+    },
+    {
+      "id": "sol-chem10-tb-2024-q14",
+      "questionId": "chem10-tb-2024-q14",
+      "recognition": "Trong cùng chu kì $3$, theo chiều tăng điện tích hạt nhân tính kim loại giảm nên tính base của hydroxide giảm dần.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Xác định X, Y, Z thuộc chu kì $3$",
+          "explanation": "X ($Z=11, \\text{Na}$), Y ($Z=12, \\text{Mg}$), Z ($Z=13, \\text{Al}$). Tính base giảm dần: $\\text{XOH} > \\text{Y(OH)}_2 > \\text{Z(OH)}_3$."
+        }
+      ],
+      "finalAnswer": "C",
+      "commonMistakes": [],
+      "reviewSuggestions": []
+    },
+    {
+      "id": "sol-chem10-tb-2024-q15",
+      "questionId": "chem10-tb-2024-q15",
+      "recognition": "Hạt nhân nguyên tử không chứa electron.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Chỉ ra lỗi sai",
+          "explanation": "Nguyên tử calcium có $20$ electron ở **lớp vỏ**, còn hạt nhân chứa $20$ proton và các neutron (không chứa electron)."
+        }
+      ],
+      "finalAnswer": "B",
+      "commonMistakes": [],
+      "reviewSuggestions": []
+    },
+    {
+      "id": "sol-chem10-tb-2024-q16",
+      "questionId": "chem10-tb-2024-q16",
+      "recognition": "Từ cấu hình của ion $\\text{R}^+$ cộng thêm $1$ electron để tìm cấu hình và vị trí nguyên tử R.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Tìm cấu hình nguyên tử R",
+          "explanation": "$\\text{R}^+$ có $18$ electron $\\Rightarrow$ R có $19$ electron: $1s^2 2s^2 2p^6 3s^2 3p^6 4s^1$. R có $4$ lớp electron (chu kì $4$) và $1\\text{e}$ lớp ngoài cùng ở phân lớp $s$ (nhóm $\\text{IA}$)."
+        }
+      ],
+      "finalAnswer": "C",
+      "commonMistakes": [],
+      "reviewSuggestions": []
+    },
+    {
+      "id": "sol-chem10-tb-2024-q17",
+      "questionId": "chem10-tb-2024-q17",
+      "recognition": "Lớp N tương ứng $n = 4$: có $n$ phân lớp, $n^2$ AO và tối đa $2n^2$ electron.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Thay $n = 4$",
+          "explanation": "Số phân lớp $= 4$ ($4s, 4p, 4d, 4f$); số orbital $= 4^2 = 16$; số electron tối đa $= 2 \\cdot 4^2 = 32$."
+        }
+      ],
+      "finalAnswer": "D",
+      "commonMistakes": [],
+      "reviewSuggestions": []
+    },
+    {
+      "id": "sol-chem10-tb-2024-q18",
+      "questionId": "chem10-tb-2024-q18",
+      "recognition": "Đếm số cách chọn $2$ nguyên tử H từ $3$ đồng vị (không phân biệt thứ tự) nhân với $3$ cách chọn O.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Tổ hợp phân tử nước từ các đồng vị",
+          "explanation": "Với mỗi nguyên tử $\\text{O}$ có $6$ cách ghép cặp H: $({}^1\\text{H},{}^1\\text{H})$, $({}^2\\text{H},{}^2\\text{H})$, $({}^3\\text{H},{}^3\\text{H})$, $({}^1\\text{H},{}^2\\text{H})$, $({}^1\\text{H},{}^3\\text{H})$, $({}^2\\text{H},{}^3\\text{H})$. Có $3$ đồng vị O nên tạo được $3 \\times 6 = 18$ loại phân tử $\\text{H}_2\\text{O}$."
+        }
+      ],
+      "finalAnswer": "A",
+      "commonMistakes": [],
+      "reviewSuggestions": []
+    },
+    {
+      "id": "sol-chem10-tb-2024-q19",
+      "questionId": "chem10-tb-2024-q19",
+      "recognition": "Liên hệ vị trí của $\\text{S}$ (chu kì $3$, nhóm $\\text{VIA}$) với cấu tạo lớp vỏ, tính chất oxide/hydroxide cao nhất và so sánh với $\\text{O}$.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Xét ý a) và b)",
+          "explanation": "S thuộc chu kì $3$ nên có $3$ lớp electron (a Sai). Ở nhóm VIA nên oxide cao nhất là $\\text{SO}_3$, đây là acidic oxide (b Đúng)."
+        },
+        {
+          "order": 2,
+          "title": "Xét ý c) và d)",
+          "explanation": "Trong nhóm VIA từ $\\text{O}$ xuống $\\text{S}$, tính phi kim giảm dần nên S yếu hơn O (c Sai). Hydroxide tương ứng là $\\text{H}_2\\text{SO}_4$ có tính acid mạnh (d Đúng)."
+        }
+      ],
+      "finalAnswer": "a: S | b: Đ | c: S | d: Đ",
+      "commonMistakes": [],
+      "reviewSuggestions": []
+    },
+    {
+      "id": "sol-chem10-tb-2024-q20",
+      "questionId": "chem10-tb-2024-q20",
+      "recognition": "So sánh N ($Z=7$) và O ($Z=8$) về cấu hình, độ âm điện, bán kính ion đẳng electron và số electron độc thân.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Xét ý a) và b)",
+          "explanation": "N và O cùng chu kì $2$ vì đều có $2$ **lớp** electron, không phải $2$ electron lớp ngoài cùng (a Sai). Độ âm điện tăng từ trái sang phải nên $\\text{O}$ lớn hơn $\\text{N}$ (b Sai)."
+        },
+        {
+          "order": 2,
+          "title": "Xét ý c) và d)",
+          "explanation": "Hai ion $\\text{N}^{3-}$ và $\\text{O}^{2-}$ đều có $10\\text{e}$ nhưng $Z_{\\text{N}} = 7 < Z_{\\text{O}} = 8$ nên lực hút hạt nhân của $\\text{N}^{3-}$ yếu hơn $\\Rightarrow$ bán kính $\\text{N}^{3-} > \\text{O}^{2-}$ (c Đúng). N có $2p^3$ ($3\\text{e}$ độc thân) nhiều hơn O có $2p^4$ ($2\\text{e}$ độc thân) (d Đúng)."
+        }
+      ],
+      "finalAnswer": "a: S | b: S | c: Đ | d: Đ",
+      "commonMistakes": [],
+      "reviewSuggestions": []
+    },
+    {
+      "id": "sol-chem10-tb-2024-q21",
+      "questionId": "chem10-tb-2024-q21",
+      "recognition": "Ba nguyên tắc sắp xếp các nguyên tố vào bảng tuần hoàn hiện đại.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Kiểm tra từng nguyên tắc",
+          "explanation": "a Sai vì sắp xếp theo chiều tăng **điện tích hạt nhân** chứ không phải khối lượng nguyên tử. Các phát biểu b, c, d đều đúng theo SGK Hóa học 10."
+        }
+      ],
+      "finalAnswer": "a: S | b: Đ | c: Đ | d: Đ",
+      "commonMistakes": [],
+      "reviewSuggestions": []
+    },
+    {
+      "id": "sol-chem10-tb-2024-q22",
+      "questionId": "chem10-tb-2024-q22",
+      "recognition": "Kiến thức tổng hợp về thành phần nguyên tử, nguyên tố hóa học và quy tắc phân bố AO/electron.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Xét ý a) và b)",
+          "explanation": "Khối lượng electron không bằng không ($m_e \\approx 0{,}00055\\text{ amu}$) mà chỉ rất nhỏ không đáng kể so với hạt nhân (a Sai). Nguyên tố hóa học có cùng số **proton**, không phải neutron (b Sai)."
+        },
+        {
+          "order": 2,
+          "title": "Xét ý c) và d)",
+          "explanation": "Nguyên tử có $8$ electron lớp ngoài cùng thuộc nhóm VIIIA là khí hiếm (c Đúng). Với $n \\le 4$, lớp thứ $n$ có $n^2$ AO và chứa tối đa $2n^2$ electron (d Đúng)."
+        }
+      ],
+      "finalAnswer": "a: S | b: S | c: Đ | d: Đ",
+      "commonMistakes": [],
+      "reviewSuggestions": []
+    },
+    {
+      "id": "sol-chem10-tb-2024-q23",
+      "questionId": "chem10-tb-2024-q23",
+      "recognition": "Đếm tổng số hạt electron ở các vòng quỹ đạo để suy ra số proton.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Đếm các lớp electron",
+          "explanation": "Hình vẽ biểu diễn $2 + 8 + 1 = 11$ electron nên số proton trong hạt nhân nguyên tử $\\text{Na}$ là $11$."
+        }
+      ],
+      "finalAnswer": "11",
+      "commonMistakes": [],
+      "reviewSuggestions": []
+    },
+    {
+      "id": "sol-chem10-tb-2024-q24",
+      "questionId": "chem10-tb-2024-q24",
+      "recognition": "Giải hệ $2Z + N = 114$ và $2Z - N = 26$.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Tìm số đơn vị điện tích hạt nhân $Z$",
+          "explanation": "Cộng hai phương trình: $4Z = 140 \\Rightarrow Z = 35$. Điện tích hạt nhân là $+35$ (giá trị số $35$)."
+        }
+      ],
+      "finalAnswer": "35",
+      "commonMistakes": [],
+      "reviewSuggestions": []
+    },
+    {
+      "id": "sol-chem10-tb-2024-q25",
+      "questionId": "chem10-tb-2024-q25",
+      "recognition": "Tính nguyên tử khối trung bình của Cu rồi tính $\\%m_{{}^{63}\\text{Cu}}$ trong $1\\text{ mol } \\text{Cu}_2\\text{O}$.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Tính $\\overline{A}_{\\text{Cu}}$ và $M_{\\text{Cu}_2\\text{O}}$",
+          "explanation": "Đồng vị ${}^{63}_{29}\\text{Cu}$ chiếm $100\\% - 27\\% = 73\\%$. Do đó $\\overline{A}_{\\text{Cu}} = 63 \\cdot 0{,}73 + 65 \\cdot 0{,}27 = 63{,}54$ và $M_{\\text{Cu}_2\\text{O}} = 2 \\cdot 63{,}54 + 16 = 143{,}08$."
+        },
+        {
+          "order": 2,
+          "title": "Tính phần trăm khối lượng ${}^{63}_{29}\\text{Cu}$",
+          "explanation": "Trong $1\\text{ mol } \\text{Cu}_2\\text{O}$ có $2\\text{ mol Cu}$, suy ra $n_{{}^{63}\\text{Cu}} = 2 \\cdot 0{,}73 = 1{,}46\\text{ mol}$. Vậy $\\%m_{{}^{63}\\text{Cu}} = \\frac{1{,}46 \\cdot 63}{143{,}08} \\cdot 100\\% \\approx 64{,}3\\%$."
+        }
+      ],
+      "finalAnswer": "64,3",
+      "commonMistakes": [],
+      "reviewSuggestions": []
+    },
+    {
+      "id": "sol-chem10-tb-2024-q26",
+      "questionId": "chem10-tb-2024-q26",
+      "recognition": "Đọc phổ khối lượng $\\text{Li}$ để tính $\\overline{A}_{\\text{Li}}$, từ đó tính số nguyên tử trong $0{,}554\\text{ gam}$.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Tính nguyên tử khối trung bình của Lithium",
+          "explanation": "Từ phổ khối lượng: ${}^6\\text{Li}$ chiếm $7{,}5\\%$ và ${}^7\\text{Li}$ chiếm $92{,}5\\% \\Rightarrow \\overline{A}_{\\text{Li}} = 6 \\cdot 0{,}075 + 7 \\cdot 0{,}925 = 6{,}925$."
+        },
+        {
+          "order": 2,
+          "title": "Tính số nguyên tử $\\text{Li}$",
+          "explanation": "$n_{\\text{Li}} = \\frac{0{,}554}{6{,}925} = 0{,}08\\text{ mol}$. Số nguyên tử là $0{,}08 \\times 6{,}02 \\cdot 10^{23} = 4{,}816 \\cdot 10^{22} \\approx 4{,}82 \\cdot 10^{22}$. Vậy $X = 4{,}82$."
+        }
+      ],
+      "finalAnswer": "4,82",
+      "commonMistakes": [],
+      "reviewSuggestions": []
+    },
+    {
+      "id": "sol-chem10-tb-2024-q27",
+      "questionId": "chem10-tb-2024-q27",
+      "recognition": "Xác định nguyên tố kim loại dựa trên phân lớp ngoài cùng và nhóm nguyên tố.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Phân loại $6$ nguyên tố",
+          "explanation": "(1) $\\text{Ne}$ (khí hiếm); (2) $\\text{Mg}$ (kim loại); (3) $\\text{Fe}$ (nguyên tố d — kim loại chuyển tiếp); (4) $\\text{Zn}$ (nguyên tố d — kim loại chuyển tiếp); (5) $\\text{S}$ (phi kim); (6) $\\text{Cl}$ (phi kim). Có $3$ nguyên tố kim loại là (2), (3) và (4)."
+        }
+      ],
+      "finalAnswer": "3",
+      "commonMistakes": [],
+      "reviewSuggestions": []
+    },
+    {
+      "id": "sol-chem10-tb-2024-q28",
+      "questionId": "chem10-tb-2024-q28",
+      "recognition": "Tính $n_{\\text{H}_2}$ ở điều kiện chuẩn ($24{,}79\\text{ lít/mol}$), suy ra $\\overline{M}$ để tìm hai kim loại kiềm thổ kế tiếp và giải hệ.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Xác định hai kim loại A và B",
+          "explanation": "$n_{\\text{hh}} = n_{\\text{H}_2} = \\frac{17{,}353}{24{,}79} = 0{,}7\\text{ mol} \\Rightarrow \\overline{M} = \\frac{20}{0{,}7} \\approx 28{,}57\\text{ g/mol}$. Hai kim loại kiềm thổ thuộc $2$ chu kì liên tiếp thỏa mãn $M_A < 28{,}57 < M_B$ là $\\text{Mg}$ ($M_A = 24$) và $\\text{Ca}$ ($M_B = 40$)."
+        },
+        {
+          "order": 2,
+          "title": "Tính phần trăm khối lượng của A ($\\text{Mg}$)",
+          "explanation": "Giải hệ $n_{\\text{Mg}} + n_{\\text{Ca}} = 0{,}7$ và $24n_{\\text{Mg}} + 40n_{\\text{Ca}} = 20 \\Rightarrow n_{\\text{Mg}} = 0{,}5\\text{ mol}$, $n_{\\text{Ca}} = 0{,}2\\text{ mol}$. Vậy $\\%m_{\\text{Mg}} = \\frac{0{,}5 \\cdot 24}{20} \\cdot 100\\% = 60\\%$."
+        }
+      ],
+      "finalAnswer": "60",
+      "commonMistakes": [],
+      "reviewSuggestions": []
+    }
+  ]
+}
