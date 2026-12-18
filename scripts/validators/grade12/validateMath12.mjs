@@ -9,11 +9,11 @@ const result = await validateCourseDataV4({
   expectedLessonCount: 19,
   expectedCurriculumModuleCount: 6,
   expectedOfficialRequirementCount: 19,
-  expectedOutcomeCount: 10,
-  expectedQuestionTypeCount: 10,
-  expectedPracticeTargetCount: 160,
-  expectedTheoryLessonCount: 10,
-  expectedTheoryQuestionTypeCount: 10
+  expectedOutcomeCount: 19,
+  expectedQuestionTypeCount: 19,
+  expectedPracticeTargetCount: 304,
+  expectedTheoryLessonCount: 19,
+  expectedTheoryQuestionTypeCount: 19
 });
 
 console.log('📊 Thống kê:', result.stats);
@@ -30,4 +30,4 @@ if (result.errors.length > 0) {
   process.exit(1);
 }
 
-console.log(`✅ Trọn bộ Học kỳ I (Chương I–III) Toán 12 hợp lệ; còn ${result.warnings.length} cảnh báo cho Học kỳ II.`);
+console.log(`✅ Trọn bộ 6 chương Toán 12 (Học kỳ I & II) hợp lệ; còn ${result.warnings.length} cảnh báo.`);

@@ -28,5 +28,14 @@ export const g12MathOutcomeManifest: OutcomeManifestEntry[] = [
   entry('out-math12-m2-02', 'math12-official-ch2-coordinates', 'math12-kntt-l7', 'math12-m2'),
   entry('out-math12-m2-03', 'math12-official-ch2-coord-ops', 'math12-kntt-l8', 'math12-m2'),
   entry('out-math12-m3-01', 'math12-official-ch3-range-iqr', 'math12-kntt-l9', 'math12-m3'),
-  entry('out-math12-m3-02', 'math12-official-ch3-variance', 'math12-kntt-l10', 'math12-m3')
+  entry('out-math12-m3-02', 'math12-official-ch3-variance', 'math12-kntt-l10', 'math12-m3'),
+  entry('out-math12-m4-01', 'math12-official-ch4-antiderivative', 'math12-kntt-l11', 'math12-m4'),
+  entry('out-math12-m4-02', 'math12-official-ch4-integral', 'math12-kntt-l12', 'math12-m4'),
+  entry('out-math12-m4-03', 'math12-official-ch4-integral-apps', 'math12-kntt-l13', 'math12-m4'),
+  entry('out-math12-m5-01', 'math12-official-ch5-plane', 'math12-kntt-l14', 'math12-m5'),
+  entry('out-math12-m5-02', 'math12-official-ch5-line', 'math12-kntt-l15', 'math12-m5'),
+  entry('out-math12-m5-03', 'math12-official-ch5-angles', 'math12-kntt-l16', 'math12-m5'),
+  entry('out-math12-m5-04', 'math12-official-ch5-sphere', 'math12-kntt-l17', 'math12-m5'),
+  entry('out-math12-m6-01', 'math12-official-ch6-conditional-prob', 'math12-kntt-l18', 'math12-m6'),
+  entry('out-math12-m6-02', 'math12-official-ch6-bayes', 'math12-kntt-l19', 'math12-m6')
 ];

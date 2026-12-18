@@ -149,7 +149,9 @@ export const g12MathOfficialRequirements: OfficialRequirement[] = [
     'Nguyên hàm',
     'Nhận biết khái niệm nguyên hàm, tính chất và tìm nguyên hàm của một số hàm số sơ cấp.',
     ['nhận biết', 'tính'],
-    ['recognition', 'calculation']
+    ['recognition', 'calculation'],
+    ['out-math12-m4-01'],
+    'covered'
   ),
   requirement(
     'math12-official-ch4-integral',
@@ -158,7 +160,9 @@ export const g12MathOfficialRequirements: OfficialRequirement[] = [
     'Tích phân',
     'Tính tích phân của một số hàm số sơ cấp bằng định nghĩa, tính chất và công thức Newton–Leibniz.',
     ['tính', 'vận dụng'],
-    ['calculation', 'application']
+    ['calculation', 'application'],
+    ['out-math12-m4-02'],
+    'covered'
   ),
   requirement(
     'math12-official-ch4-integral-apps',
@@ -167,7 +171,9 @@ export const g12MathOfficialRequirements: OfficialRequirement[] = [
     'Ứng dụng hình học của tích phân',
     'Sử dụng tích phân để tính diện tích hình phẳng và thể tích vật thể tròn xoay.',
     ['tính', 'giải quyết'],
-    ['calculation', 'application']
+    ['calculation', 'application'],
+    ['out-math12-m4-03'],
+    'covered'
   ),
   requirement(
     'math12-official-ch5-plane',
@@ -176,7 +182,9 @@ export const g12MathOfficialRequirements: OfficialRequirement[] = [
     'Phương trình mặt phẳng trong không gian Oxyz',
     'Lập phương trình tổng quát của mặt phẳng, xét vị trí tương đối và tính khoảng cách từ điểm đến mặt phẳng.',
     ['lập', 'tính'],
-    ['representation', 'calculation']
+    ['representation', 'calculation'],
+    ['out-math12-m5-01'],
+    'covered'
   ),
   requirement(
     'math12-official-ch5-line',
@@ -185,7 +193,9 @@ export const g12MathOfficialRequirements: OfficialRequirement[] = [
     'Phương trình đường thẳng trong không gian Oxyz',
     'Lập phương trình tham số, chính tắc của đường thẳng và xét vị trí tương đối trong không gian.',
     ['lập', 'xét'],
-    ['representation', 'calculation']
+    ['representation', 'calculation'],
+    ['out-math12-m5-02'],
+    'covered'
   ),
   requirement(
     'math12-official-ch5-angles',
@@ -194,7 +204,9 @@ export const g12MathOfficialRequirements: OfficialRequirement[] = [
     'Công thức tính góc trong không gian',
     'Tính góc giữa hai đường thẳng, giữa đường thẳng và mặt phẳng, giữa hai mặt phẳng qua tọa độ.',
     ['tính', 'vận dụng'],
-    ['calculation', 'application']
+    ['calculation', 'application'],
+    ['out-math12-m5-03'],
+    'covered'
   ),
   requirement(
     'math12-official-ch5-sphere',
@@ -203,7 +215,9 @@ export const g12MathOfficialRequirements: OfficialRequirement[] = [
     'Phương trình mặt cầu',
     'Nhận biết phương trình mặt cầu, xác định tâm, bán kính và lập phương trình mặt cầu.',
     ['xác định', 'lập'],
-    ['representation', 'calculation']
+    ['representation', 'calculation'],
+    ['out-math12-m5-04'],
+    'covered'
   ),
   requirement(
     'math12-official-ch6-conditional-prob',
@@ -212,7 +226,9 @@ export const g12MathOfficialRequirements: OfficialRequirement[] = [
     'Xác suất có điều kiện',
     'Nhận biết khái niệm xác suất có điều kiện và tính bằng công thức hoặc sơ đồ hình cây.',
     ['nhận biết', 'tính'],
-    ['recognition', 'calculation']
+    ['recognition', 'calculation'],
+    ['out-math12-m6-01'],
+    'covered'
   ),
   requirement(
     'math12-official-ch6-bayes',
@@ -221,6 +237,8 @@ export const g12MathOfficialRequirements: OfficialRequirement[] = [
     'Công thức xác suất toàn phần và công thức Bayes',
     'Vận dụng công thức xác suất toàn phần và công thức Bayes giải quyết các bài toán xác suất thực tiễn.',
     ['vận dụng', 'giải quyết'],
-    ['calculation', 'application']
+    ['calculation', 'application'],
+    ['out-math12-m6-02'],
+    'covered'
   )
 ];
