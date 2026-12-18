@@ -94,7 +94,9 @@ export const g12MathOfficialRequirements: OfficialRequirement[] = [
     'Vectơ và các phép toán trong không gian',
     'Nhận biết vectơ, các phép toán tổng, hiệu, tích với một số và tích vô hướng của hai vectơ trong không gian.',
     ['nhận biết', 'tính'],
-    ['recognition', 'calculation']
+    ['recognition', 'calculation'],
+    ['out-math12-m2-01'],
+    'covered'
   ),
   requirement(
     'math12-official-ch2-coordinates',
@@ -103,7 +105,9 @@ export const g12MathOfficialRequirements: OfficialRequirement[] = [
     'Hệ trục tọa độ trong không gian Oxyz',
     'Nhận biết hệ tọa độ Oxyz và xác định tọa độ của điểm, vectơ trong không gian.',
     ['nhận biết', 'xác định'],
-    ['representation', 'calculation']
+    ['representation', 'calculation'],
+    ['out-math12-m2-02'],
+    'covered'
   ),
   requirement(
     'math12-official-ch2-coord-ops',
@@ -112,7 +116,9 @@ export const g12MathOfficialRequirements: OfficialRequirement[] = [
     'Biểu thức tọa độ của các phép toán vectơ',
     'Vận dụng biểu thức tọa độ để tính tích vô hướng, độ dài đoạn thẳng, góc và giải quyết bài toán thực tiễn.',
     ['tính', 'vận dụng'],
-    ['calculation', 'application']
+    ['calculation', 'application'],
+    ['out-math12-m2-03'],
+    'covered'
   ),
   requirement(
     'math12-official-ch3-range-iqr',
@@ -121,7 +127,9 @@ export const g12MathOfficialRequirements: OfficialRequirement[] = [
     'Khoảng biến thiên và khoảng tứ phân vị của mẫu số liệu ghép nhóm',
     'Tính và giải thích ý nghĩa khoảng biến thiên, khoảng tứ phân vị của mẫu số liệu ghép nhóm.',
     ['tính', 'giải thích'],
-    ['calculation', 'explanation']
+    ['calculation', 'explanation'],
+    ['out-math12-m3-01'],
+    'covered'
   ),
   requirement(
     'math12-official-ch3-variance',
@@ -130,7 +138,9 @@ export const g12MathOfficialRequirements: OfficialRequirement[] = [
     'Phương sai và độ lệch chuẩn của mẫu số liệu ghép nhóm',
     'Tính và giải thích phương sai, độ lệch chuẩn để đo mức độ phân tán của mẫu số liệu ghép nhóm.',
     ['tính', 'so sánh'],
-    ['calculation', 'explanation']
+    ['calculation', 'explanation'],
+    ['out-math12-m3-02'],
+    'covered'
   ),
   requirement(
     'math12-official-ch4-antiderivative',
