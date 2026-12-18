@@ -23,7 +23,7 @@ export type AiTaskType = typeof AI_TASK_TYPES[number];
 export class AiRequestValidationError extends Error {}
 export class AiQuotaExceededError extends Error {}
 
-const GRADES = new Set(['grade9', 'grade10', 'grade11']);
+const GRADES = new Set(['grade9', 'grade10', 'grade11', 'grade12']);
 const SUBJECTS = new Set(['math', 'english', 'physics', 'chemistry', 'biology', 'history']);
 const IMAGE_MIME_TYPES = new Set(['image/jpeg', 'image/png', 'image/webp']);
 

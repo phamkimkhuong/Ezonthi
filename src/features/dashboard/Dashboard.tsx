@@ -225,6 +225,14 @@ export const Dashboard: React.FC = () => {
       ];
       return g11Quotes[Math.floor(Math.random() * g11Quotes.length)];
     }
+    if (selectedGrade === 'grade12') {
+      const g12Quotes = [
+        `Lớp 12 là chặng nước rút quyết định môn ${subjectName}. Chắc từng chuyên đề hôm nay để tự tin chinh phục kỳ thi Tốt nghiệp THPT & Đại học!`,
+        `Làm chủ phương pháp giải và tránh bẫy từng dạng bài môn ${subjectName} 12 để tối ưu điểm số mục tiêu.`,
+        `Mỗi dạng bài bạn hoàn thành hôm nay là một bước tiến vững chắc hướng tới nguyện vọng Đại học mơ ước!`
+      ];
+      return g12Quotes[Math.floor(Math.random() * g12Quotes.length)];
+    }
     // grade 9 default
     const g9Quotes = [
       `Từng dạng bài môn ${subjectName} bạn hoàn thành hôm nay chính là bậc thang dẫn tới cánh cổng trường cấp 3 mơ ước!`,

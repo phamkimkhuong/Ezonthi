@@ -49,7 +49,7 @@ import { QuickLookupWrapper } from '../dictionary/QuickLookupWrapper';
 import { cn } from '../../utils/cn';
 import { MONETIZATION_ENABLED } from '../../utils/premium';
 import { getQuestionTypes, loadSubjectData, isSubjectDataLoaded } from '../../data';
-import { getSubjectName, getSubjectIcon, getSubjectFromQuestionTypeId } from '../../utils/subject';
+import { getGradeLabel, getSubjectName, getSubjectIcon, getSubjectFromQuestionTypeId } from '../../utils/subject';
 import { ZALO_COMMUNITY_NAME, ZALO_COMMUNITY_URL } from '../../utils/community';
 import { ROUTES } from '../../constants/routes';
 import { changeCourseContext, COURSE_ROUTES, parseCoursePath } from '../../utils/courseRoutes';
@@ -125,13 +125,7 @@ export const AppLayout: React.FC = () => {
   };
 
   const getActiveContextLabel = () => {
-    const gradeLabel = selectedGrade === 'grade9'
-      ? 'Lớp 9'
-      : selectedGrade === 'grade11'
-        ? 'Lớp 11'
-        : selectedGrade === 'grade12'
-          ? 'Lớp 12'
-          : 'Lớp 10';
+    const gradeLabel = getGradeLabel(selectedGrade);
     const subjectLabel = getSubjectName(selectedSubject);
     const icon = getSubjectIcon(selectedSubject);
     return `${icon} ${subjectLabel} - ${gradeLabel}`;
@@ -177,9 +171,13 @@ export const AppLayout: React.FC = () => {
       ]
     },
     {
-      grade: 'future',
-      gradeTitle: 'Lớp 12 (Sắp ra mắt)',
+      grade: 'grade12',
+      gradeTitle: 'Lớp 12 (Ôn thi THPT)',
       courses: [
+        { code: 'math', name: 'Toán học', icon: '📐', isLocked: false },
+        { code: 'physics', name: 'Vật lý', icon: '⚛️', isLocked: true },
+        { code: 'chemistry', name: 'Hóa học', icon: '⚗️', isLocked: true },
+        { code: 'english', name: 'Tiếng Anh', icon: '🗣️', isLocked: true },
         { code: 'biology', name: 'Sinh học', icon: '🧬', isLocked: true },
       ]
     }
@@ -295,7 +293,7 @@ export const AppLayout: React.FC = () => {
       return;
     }
     if (courseSection === 'exam' || path.startsWith(ROUTES.EXAM)) {
-      const gradeLabel = selectedGrade === 'grade9' ? 'Lớp 9' : selectedGrade === 'grade10' ? 'Lớp 10' : selectedGrade === 'grade11' ? 'Lớp 11' : '9 - 12';
+      const gradeLabel = getGradeLabel(selectedGrade);
       document.title = `Thi Thử & Kiểm Tra ${gradeLabel} | ${brandName}`;
       return;
     }
@@ -313,8 +311,8 @@ export const AppLayout: React.FC = () => {
     }
 
     // Theo môn và lớp
-    const subjectLabel = selectedSubject === 'math' ? 'Toán Học' : selectedSubject === 'english' ? 'Tiếng Anh' : selectedSubject === 'chemistry' ? 'Hóa Học' : '';
-    const gradeLabel = selectedGrade === 'grade9' ? 'Lớp 9' : selectedGrade === 'grade10' ? 'Lớp 10' : selectedGrade === 'grade11' ? 'Lớp 11' : '9-12';
+    const subjectLabel = getSubjectName(selectedSubject);
+    const gradeLabel = getGradeLabel(selectedGrade);
 
     if (selectedGrade === 'grade9' && selectedSubject === 'english') {
       document.title = `Luyện Thi Vào 10 Môn Tiếng Anh | ${brandName}`;

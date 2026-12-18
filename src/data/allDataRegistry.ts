@@ -29,6 +29,8 @@ import { g11PhysicsQuestionTypes } from './grade11/physics/questionTypes';
 import { g11PhysicsQuestions } from './grade11/physics/questions';
 import { g11EnglishQuestionTypes } from './grade11/english/questionTypes';
 import { g11EnglishQuestions } from './grade11/english/questions';
+import { g12MathQuestionTypes } from './grade12/math/questionTypes';
+import { g12MathQuestions } from './grade12/math/questions';
 
 export interface SubjectCategoryInfo {
   key: string;
@@ -105,6 +107,7 @@ export const getSubjectInfoByTypeId = (typeId: string): SubjectCategoryInfo => {
 
 // Tổng hợp toàn bộ QuestionTypes của hệ thống
 export const allQuestionTypesList: QuestionType[] = [
+  ...g12MathQuestionTypes,
   ...g11MathQuestionTypes,
   ...g11EnglishQuestionTypes,
   ...g11ChemistryQuestionTypes,
@@ -126,6 +129,7 @@ export const allQuestionTypesMap = new Map<string, QuestionType>(
 
 // Tổng hợp toàn bộ Questions của hệ thống
 export const allQuestionsList: Question[] = [
+  ...g12MathQuestions,
   ...g11MathQuestions,
   ...g11EnglishQuestions,
   ...g11ChemistryQuestions,

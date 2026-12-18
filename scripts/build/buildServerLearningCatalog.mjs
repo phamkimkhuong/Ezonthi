@@ -9,7 +9,12 @@ const server = await createServer({ root, appType: 'custom', logLevel: 'error', 
 try {
   const loader = await server.ssrLoadModule('/src/data/index.ts');
   const catalog = {};
-  const courses = { grade9: ['math', 'english'], grade10: ['math','english','physics','chemistry','biology','history'], grade11: ['math','english','physics','chemistry','biology'] };
+  const courses = {
+  grade9: ['math', 'english'],
+  grade10: ['math', 'english', 'physics', 'chemistry', 'biology', 'history'],
+  grade11: ['math', 'english', 'physics', 'chemistry', 'biology'],
+  grade12: ['math']
+};
   const keys = ['id','subjectId','topicId','questionTypeId','correctAnswer','acceptedAnswers','correctFinalAnswer','acceptedFinalAnswers','answerSchema','validatorType'];
   for (const [grade, subjects] of Object.entries(courses)) for (const subject of subjects) {
     const data = await loader.loadSubjectData(grade, subject);

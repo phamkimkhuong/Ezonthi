@@ -61,6 +61,13 @@ export const getGradeFromQuestionTypeId = (questionTypeId?: string): string => {
   return 'Lớp 9';
 };
 
+export const getGradeLabel = (grade: GradeCode): string => {
+  if (grade === 'grade9') return 'Lớp 9';
+  if (grade === 'grade10') return 'Lớp 10';
+  if (grade === 'grade11') return 'Lớp 11';
+  return 'Lớp 12';
+};
+
 export const getSubjectName = (subject: SubjectCode): string => {
   switch (subject) {
     case 'math': return 'Toán học';

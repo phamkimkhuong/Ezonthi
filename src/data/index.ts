@@ -288,6 +288,10 @@ export const loadSubjectData = async (grade: GradeCode, subject: SubjectCode): P
       }
       break;
 
+    case 'grade12':
+      data = { topics: [], questionTypes: [], questions: [], solutions: [], mockExams: [] };
+      break;
+
     default:
       throw new Error(`Unsupported grade: ${grade}`);
   }
@@ -329,6 +333,7 @@ export const getQuestions = (grade: GradeCode, subject: SubjectCode): Question[]
  * Tách các câu hỏi bài kiểm tra định kỳ để không lọt vào lộ trình luyện tập thông thường.
  */
 const PRACTICE_EXCLUDED_ID_PREFIXES: Partial<Record<`${GradeCode}:${SubjectCode}`, readonly string[]>> = {
+  'grade12:math': ['math12-assess-'],
   'grade11:math': ['math11-assess-'],
   'grade10:math': ['mock-math10-', 'math10-assess-'],
   'grade10:physics': ['phy10-assess-'],

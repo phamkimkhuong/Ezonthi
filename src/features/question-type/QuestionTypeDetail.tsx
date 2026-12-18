@@ -3,8 +3,9 @@ import '@fontsource/source-serif-4/vietnamese-400.css';
 import '@fontsource/source-serif-4/vietnamese-600.css';
 import '@fontsource/source-serif-4/vietnamese-700.css';
 import { useParams, useNavigate } from 'react-router-dom';
-import { getQuestions, getSolutions, getLearningOutcomes } from '@/data';
+import { getQuestions, getSolutions, getLearningOutcomes, isSubjectDataLoaded } from '@/data';
 import { useRoadmapBundle } from '@/services/roadmapService';
+import { getFallbackRoadmapQuestionTypes } from '../roadmap/roadmapFallback';
 import type { RoadmapQuestionType } from '@/types/roadmapContract';
 import { useAppStore } from '@/services/store';
 import { authService } from '@/services/authService';
@@ -28,7 +29,7 @@ import {
 } from 'lucide-react';
 import { cn } from '@/utils/cn';
 import { getSubjectTheme, getStarsFromScore } from '@/utils/theme';
-import { getSubjectFromQuestionTypeId, getGradeCodeFromQuestionTypeId, getSubjectName, getSubjectIcon, isQuestionTypePremiumLocked } from '@/utils/subject';
+import { getGradeLabel, getSubjectFromQuestionTypeId, getGradeCodeFromQuestionTypeId, getSubjectName, getSubjectIcon, isQuestionTypePremiumLocked } from '@/utils/subject';
 import { storageService } from '@/services/storage';
 import { progressService } from '@/services/progressService';
 import { convertLatexToSpeechText } from '@/utils/speech';
@@ -43,7 +44,7 @@ export const QuestionTypeDetail: React.FC = () => {
     questionTypeId?: string;
   }>();
   const navigate = useNavigate();
-  const { selectedSubject, selectedGrade, setSubject, user, refreshProgress, isPremium } = useAppStore();
+  const { selectedSubject, selectedGrade, setSubject, user, refreshProgress, isPremium, isLoadingData } = useAppStore();
 
   const [showFloatingBar, setShowFloatingBar] = useState(false);
 
@@ -70,6 +71,7 @@ export const QuestionTypeDetail: React.FC = () => {
   const routeSubject = ((routeSubjectParam && isCourseContext(effectiveGrade, routeSubjectParam))
     ? routeSubjectParam
     : (getSubjectFromQuestionTypeId(questionTypeId) ?? selectedSubject)) as SubjectCode;
+  const isCourseDataReady = isSubjectDataLoaded(effectiveGrade, routeSubject);
   const { bundle, loading: bundleLoading } = useRoadmapBundle(effectiveGrade, routeSubject);
   const routeQuestions = getQuestions(effectiveGrade, routeSubject);
   const routeSolutions = getSolutions(effectiveGrade, routeSubject);
@@ -95,11 +97,14 @@ export const QuestionTypeDetail: React.FC = () => {
     }
   }, [questionTypeId, routeSubjectParam, routeGradeParam, effectiveGrade, selectedSubject, setSubject, navigate]);
 
-  // Tìm dạng bài trực tiếp trong quá trình render (Derived State từ R2 Bundle)
+  // Tìm dạng bài trực tiếp từ R2 Bundle, fallback sang Course Registry cục bộ nếu R2 chưa đồng bộ
   const detail: RoadmapQuestionType | null = useMemo(() => {
-    if (!questionTypeId || !bundle) return null;
-    return bundle.questionTypes.find(t => t.id === questionTypeId) || null;
-  }, [questionTypeId, bundle]);
+    if (!questionTypeId) return null;
+    const fromBundle = bundle?.questionTypes.find(t => t.id === questionTypeId);
+    if (fromBundle) return fromBundle;
+    if (!isCourseDataReady) return null;
+    return getFallbackRoadmapQuestionTypes(effectiveGrade, routeSubject).find(t => t.id === questionTypeId) || null;
+  }, [questionTypeId, bundle, isCourseDataReady, effectiveGrade, routeSubject]);
 
   // Dựng cấu trúc bài học thích ứng theo bản chất (Lý thuyết thuần vs Công thức + Ví dụ)
   const lessonModel = useMemo(() => {
@@ -202,7 +207,7 @@ export const QuestionTypeDetail: React.FC = () => {
     return buildLessonSpeechTextArray(detail, lessonModel);
   }, [detail, lessonModel]);
 
-  if (bundleLoading && !detail) {
+  if ((bundleLoading || isLoadingData) && !detail) {
     return (
       <div className="w-full max-w-5xl mx-auto p-4 sm:p-6 space-y-6 animate-pulse">
         <div className="h-8 w-48 bg-slate-200/70 dark:bg-slate-800/70 rounded-lg" />
@@ -380,7 +385,7 @@ export const QuestionTypeDetail: React.FC = () => {
     );
   };
 
-  const gradeLabel = effectiveGrade === 'grade9' ? 'Lớp 9' : effectiveGrade === 'grade10' ? 'Lớp 10' : effectiveGrade === 'grade11' ? 'Lớp 11' : 'Phổ thông';
+  const gradeLabel = getGradeLabel(effectiveGrade);
 
   const pageTitle = detail
     ? `${detail.name} - ${subjectName} ${gradeLabel} | ezonthi`
@@ -477,7 +482,7 @@ export const QuestionTypeDetail: React.FC = () => {
           </button>
 
           <span className={cn('text-[10px] md:text-xs font-bold px-3 py-1 rounded-full shadow-xs border border-border/40', theme.badge)}>
-            {subjectIcon} {subjectName} {effectiveGrade === 'grade9' ? 'Lớp 9' : effectiveGrade === 'grade10' ? 'Lớp 10' : 'Lớp 11'}
+            {subjectIcon} {subjectName} {gradeLabel}
           </span>
           <span className="inline-flex items-center gap-1.5 text-[10px] md:text-xs bg-secondary/60 text-muted-foreground border border-border/40 font-bold px-3 py-1 rounded-full uppercase tracking-wider">
             <span className={cn("w-1.5 h-1.5 rounded-full shrink-0",

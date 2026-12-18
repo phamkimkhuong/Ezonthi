@@ -84,6 +84,12 @@ const GRADE_METADATA = {
     subjects: ['math', 'english', 'physics', 'chemistry', 'biology'],
     formatSubjectName: (subject) => `${SUBJECT_METADATA[subject]?.name || subject} 11`,
   },
+  grade12: {
+    name: 'Lớp 12 (Ôn thi TN THPT)',
+    badge: 'THPT 2025',
+    subjects: ['math'],
+    formatSubjectName: (subject) => `${SUBJECT_METADATA[subject]?.name || subject} 12`,
+  },
 };
 
 async function main() {

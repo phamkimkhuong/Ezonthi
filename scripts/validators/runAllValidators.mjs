@@ -103,6 +103,15 @@ const suites = [
     scripts: ['scripts/validators/grade11/validateBiology11.mjs']
   },
 
+  // Lớp 12 (Chuẩn V4)
+  {
+    id: 'math12',
+    grade: '12',
+    subject: 'math',
+    name: 'Lớp 12: Toán học (Chuẩn V4 - Đợt 1)',
+    scripts: ['scripts/validators/grade12/validateMath12.mjs']
+  },
+
   // Quy chuẩn kỹ thuật (Rules)
   {
     id: 'latex',

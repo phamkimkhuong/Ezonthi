@@ -9,7 +9,12 @@ try {
     server.ssrLoadModule('/src/data/index.ts'),
     server.ssrLoadModule('/src/utils/answerValidator.ts'),
   ]);
-  const courses = { grade9: ['math', 'english'], grade10: ['math', 'english', 'physics', 'chemistry', 'biology', 'history'], grade11: ['math', 'english', 'physics', 'chemistry', 'biology'] };
+  const courses = {
+    grade9: ['math', 'english'],
+    grade10: ['math', 'english', 'physics', 'chemistry', 'biology', 'history'],
+    grade11: ['math', 'english', 'physics', 'chemistry', 'biology'],
+    grade12: ['math']
+  };
   const auditQuestion = (question) => {
     const numeric = question.validatorType === 'number' || question.validatorType === 'multi-number' ||
       ['numeric', 'keyed-numeric', 'unordered-numeric'].includes(question.answerSchema?.autoCheckMode) ||

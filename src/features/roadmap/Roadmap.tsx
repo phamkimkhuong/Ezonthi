@@ -4,6 +4,10 @@ import { useAppStore } from '@/services/store';
 import { storageService } from '@/services/storage';
 import { getLearningOutcomes, getPracticeQuestions, getAssessmentBlueprints, getMockExams, isSubjectDataLoaded } from '@/data';
 import { useRoadmapBundle } from '@/services/roadmapService';
+import {
+  getFallbackRoadmapQuestionTypes,
+  getFallbackRoadmapTopics,
+} from './roadmapFallback';
 import type { RoadmapQuestionType } from '@/types/roadmapContract';
 import type { GradeCode, SubjectCode } from '@/types';
 import { BookOpen, Search, X, List, LayoutGrid, Lock, PlayCircle, RotateCcw, Sparkles, ChevronDown, ChevronUp, Check, Zap, FileText, Target } from 'lucide-react';
@@ -12,6 +16,7 @@ import { cn } from '@/utils/cn';
 import { MONETIZATION_ENABLED } from '@/utils/premium';
 import { getDifficultyTheme, getSubjectTheme, getTierTheme, getStarsFromScore } from '@/utils/theme';
 import {
+  getGradeLabel,
   getSubjectName,
   getSubjectIcon,
   isQuestionTypePremiumLocked,
@@ -109,8 +114,22 @@ export const Roadmap: React.FC = () => {
   };
 
   const { bundle, loading: bundleLoading } = useRoadmapBundle(effectiveGrade, effectiveSubject);
-  const topics = React.useMemo(() => bundle?.topics || [], [bundle]);
-  const questionTypes = React.useMemo(() => bundle?.questionTypes || [], [bundle]);
+  const topics = React.useMemo(
+    () => (bundle?.topics?.length
+      ? bundle.topics
+      : isCourseDataReady
+        ? getFallbackRoadmapTopics(effectiveGrade, effectiveSubject)
+        : []),
+    [bundle, effectiveGrade, effectiveSubject, isCourseDataReady]
+  );
+  const questionTypes = React.useMemo(
+    () => (bundle?.questionTypes?.length
+      ? bundle.questionTypes
+      : isCourseDataReady
+        ? getFallbackRoadmapQuestionTypes(effectiveGrade, effectiveSubject)
+        : []),
+    [bundle, effectiveGrade, effectiveSubject, isCourseDataReady]
+  );
   const learningOutcomes = isCourseDataReady ? getLearningOutcomes(effectiveGrade, effectiveSubject) : [];
   const blueprints = React.useMemo(
     () => (isCourseDataReady ? getAssessmentBlueprints(effectiveGrade, effectiveSubject) : []),
@@ -578,9 +597,11 @@ export const Roadmap: React.FC = () => {
         id: 1,
         title: '🎯 HỌC KỲ I (Nền tảng kiến thức mới)',
         description: selectedSubject === 'math'
-          ? (selectedGrade === 'grade11'
-            ? 'Làm quen và củng cố kiến thức Cân bằng hóa học, Hàm số lượng giác, Cấp số cộng và Cấp số nhân.'
-            : 'Làm quen và củng cố kiến thức Mệnh đề, Tập hợp, Hàm số bậc hai, Bất phương trình và Hệ thức lượng.')
+          ? (selectedGrade === 'grade12'
+            ? 'Nắm chắc Ứng dụng đạo hàm khảo sát hàm số, Vectơ & Hệ tọa độ Oxyz và Các số đặc trưng mẫu số liệu ghép nhóm.'
+            : selectedGrade === 'grade11'
+              ? 'Làm quen và củng cố kiến thức Hàm số lượng giác, Dãy số, Cấp số cộng và Cấp số nhân.'
+              : 'Làm quen và củng cố kiến thức Mệnh đề, Tập hợp, Hàm số bậc hai, Bất phương trình và Hệ thức lượng.')
           : selectedSubject === 'chemistry'
             ? (selectedGrade === 'grade11'
               ? 'Tập trung ôn tập nền tảng Cân bằng hóa học, Nitrogen – Sulfur và Đại cương hóa học hữu cơ.'
@@ -589,15 +610,17 @@ export const Roadmap: React.FC = () => {
               ? 'Nắm vững kiến thức sinh học tế bào, phân bào và sinh học vi sinh vật.'
               : selectedSubject === 'physics'
                 ? 'Nắm chắc kiến thức động học, động lực học và các định luật bảo toàn.'
-                : `Ôn tập ngữ pháp & từ vựng nửa đầu năm học ${selectedGrade === 'grade11' ? 'Lớp 11' : 'Lớp 10'}.`
+                : `Ôn tập ngữ pháp & từ vựng nửa đầu năm học ${getGradeLabel(selectedGrade)}.`
       },
       {
         id: 2,
         title: '🚀 HỌC KỲ II (Tăng tốc bứt phá)',
         description: selectedSubject === 'math'
-          ? (selectedGrade === 'grade11'
-            ? 'Học tốt các chuyên đề về Giới hạn, Đạo hàm, Vectơ và Đường thẳng trong không gian.'
-            : 'Học tốt các chuyên đề về Vectơ, Đại số tổ hợp, Thống kê, Xác suất và Oxy.')
+          ? (selectedGrade === 'grade12'
+            ? 'Làm chủ Nguyên hàm – Tích phân, Phương trình mặt phẳng–đường thẳng–mặt cầu và Xác suất có điều kiện.'
+            : selectedGrade === 'grade11'
+              ? 'Học tốt các chuyên đề về Giới hạn, Đạo hàm, Vectơ và Đường thẳng trong không gian.'
+              : 'Học tốt các chuyên đề về Vectơ, Đại số tổ hợp, Thống kê, Xác suất và Oxy.')
           : selectedSubject === 'chemistry'
             ? (selectedGrade === 'grade11'
               ? 'Làm chủ các chuyên đề Hóa học hữu cơ: Hydrocarbon, Ancol, Phenol, Carbonyl và Carboxylic acid.'
@@ -606,7 +629,7 @@ export const Roadmap: React.FC = () => {
               ? 'Học tốt di truyền học, biến dị và cơ chế truyền thông tin di truyền.'
               : selectedSubject === 'physics'
                 ? 'Học tốt các chuyên đề về Năng lượng, Công, Công suất và Động lượng.'
-                : `Học tốt ngữ pháp & từ vựng nửa sau năm học ${selectedGrade === 'grade11' ? 'Lớp 11' : 'Lớp 10'}.`
+                : `Học tốt ngữ pháp & từ vựng nửa sau năm học ${getGradeLabel(selectedGrade)}.`
       },
       {
         id: 3,
@@ -625,7 +648,7 @@ export const Roadmap: React.FC = () => {
       }
     ];
   const subjectName = getSubjectName(selectedSubject);
-  const gradeLabel = selectedGrade === 'grade9' ? 'Lớp 9' : selectedGrade === 'grade10' ? 'Lớp 10' : selectedGrade === 'grade11' ? 'Lớp 11' : 'Phổ thông';
+  const gradeLabel = getGradeLabel(selectedGrade);
   const pageTitle = `Lộ Trình Học Tốt ${subjectName} ${gradeLabel} | ezonthi`;
   const pageDescription = `Bản đồ lộ trình học 3 chặng môn ${subjectName} ${gradeLabel} chuẩn hóa giúp học sinh nắm chắc kiến thức và tự tin bứt phá điểm số.`;
 
@@ -654,10 +677,10 @@ export const Roadmap: React.FC = () => {
       {/* Header Giới thiệu Lộ trình */}
       <div className="text-center space-y-3">
         <h1 className="text-xl md:text-3xl font-extrabold text-foreground tracking-tight flex items-center justify-center gap-2 font-sans">
-          {selectedGrade === 'grade9' ? 'Lộ trình Ôn thi' : 'Lộ trình Học tốt'} môn {getSubjectIcon(selectedSubject)} {getSubjectName(selectedSubject)} {selectedGrade === 'grade9' ? 'vào 10' : selectedGrade === 'grade10' ? 'Lớp 10' : 'Lớp 11'}
+          {selectedGrade === 'grade9' ? 'Lộ trình Ôn thi' : 'Lộ trình Học tốt'} môn {getSubjectIcon(selectedSubject)} {getSubjectName(selectedSubject)} {selectedGrade === 'grade9' ? 'vào 10' : gradeLabel}
         </h1>
         <p className="text-xs md:text-sm text-muted-foreground max-w-2xl mx-auto leading-relaxed font-medium">
-          Lộ trình tinh gọn giúp bạn nắm chắc kiến thức {selectedGrade === 'grade9' ? 'ôn thi vào 10' : selectedGrade === 'grade10' ? 'chương trình lớp 10' : 'chương trình lớp 11'} toàn diện, tự do rèn luyện và mở khóa mọi dạng bài.
+          Lộ trình tinh gọn giúp bạn nắm chắc kiến thức {selectedGrade === 'grade9' ? 'ôn thi vào 10' : `chương trình ${gradeLabel.toLowerCase()}`} toàn diện, tự do rèn luyện và mở khóa mọi dạng bài.
         </p>
 
         {hasVideos && (
@@ -1007,7 +1030,7 @@ export const Roadmap: React.FC = () => {
           )}
 
           {/* Skeleton Loading State khi lần đầu tải từ R2 */}
-          {bundleLoading && !bundle ? (
+          {(bundleLoading || isLoadingData) && topics.length === 0 ? (
             <div className="space-y-12 animate-pulse pt-4">
               {[1, 2, 3].map((s) => (
                 <div key={s} className="space-y-4">

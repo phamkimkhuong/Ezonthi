@@ -14,6 +14,7 @@ import { cn } from '@/utils/cn';
 import { getSubjectTheme } from '@/utils/theme';
 import { formatAnswerForDisplay, validateAnswer, isAnswerComplete } from '@/utils/answerValidator';
 import {
+  getGradeLabel,
   getSubjectFromQuestionTypeId,
   getGradeCodeFromQuestionTypeId,
   getSubjectName,
@@ -1496,7 +1497,7 @@ export const PracticeEngine: React.FC = () => {
     : !selectedOption;
 
   const practiceSubjectName = getSubjectName(routeSubject);
-  const practiceGradeLabel = effectiveGrade === 'grade9' ? 'Lớp 9' : effectiveGrade === 'grade10' ? 'Lớp 10' : effectiveGrade === 'grade11' ? 'Lớp 11' : 'Phổ thông';
+  const practiceGradeLabel = getGradeLabel(effectiveGrade);
   const practiceTitle = requestedQuestionType
     ? `Luyện Tập: ${requestedQuestionType.name} - ${practiceSubjectName} ${practiceGradeLabel} | ezonthi`
     : activeQuickScanScope
