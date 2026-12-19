@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 250" width="280" height="250" font-family="Arial, sans-serif">
+  <rect width="280" height="250" fill="#ffffff" rx="8"/>
+  <!-- Origin O(98, 125), x scale = 42 px/u, y scale = 38 px/u -->
+  <!-- y = x^3 - 3x^2 + 2: (-1,-2)->(56,201), (0,2)->(98,49), (1,0)->(140,125), (2,-2)->(182,201), (3,2)->(224,49) -->
+  <!-- Dashed guides -->
+  <line x1="182" y1="125" x2="182" y2="201" stroke="#64748b" stroke-width="1.2" stroke-dasharray="4,3"/>
+  <line x1="98" y1="201" x2="182" y2="201" stroke="#64748b" stroke-width="1.2" stroke-dasharray="4,3"/>
+  <!-- Axes -->
+  <line x1="20" y1="125" x2="262" y2="125" stroke="#1e293b" stroke-width="1.5"/>
+  <polygon points="262,125 253,120 253,130" fill="#1e293b"/>
+  <line x1="98" y1="234" x2="98" y2="18" stroke="#1e293b" stroke-width="1.5"/>
+  <polygon points="98,18 93,27 103,27" fill="#1e293b"/>
+  <!-- Cubic curve -->
+  <path d="M 52,226 C 72,115 84,49 98,49 C 118,49 154,201 182,201 C 202,201 218,120 228,22" fill="none" stroke="#2563eb" stroke-width="2.3" stroke-linecap="round"/>
+  <!-- Key points -->
+  <circle cx="98" cy="49" r="3" fill="#dc2626"/>
+  <circle cx="182" cy="201" r="3" fill="#2563eb"/>
+  <!-- Labels -->
+  <text x="255" y="143" font-size="14" font-style="italic" fill="#0f172a">x</text>
+  <text x="82" y="28" font-size="14" font-style="italic" fill="#0f172a">y</text>
+  <text x="81" y="141" font-size="13" font-style="italic" fill="#0f172a">O</text>
+  <text x="81" y="54" font-size="13" fill="#0f172a">2</text>
+  <text x="72" y="206" font-size="13" fill="#0f172a">−2</text>
+  <text x="171" y="142" font-size="13" fill="#0f172a">2</text>
+</svg>

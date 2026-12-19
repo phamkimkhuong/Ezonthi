@@ -1,0 +1,979 @@
+{
+  "schemaVersion": "1.0.0",
+  "exam": {
+    "id": "math12-hy-2026-ck1",
+    "subjectId": "math",
+    "title": "Khảo sát Cuối học kỳ I",
+    "duration": 90,
+    "kind": "final",
+    "semester": 1,
+    "focus": "mixed",
+    "province": "Hưng Yên",
+    "sourceOrganization": "Sở GD&ĐT Hưng Yên",
+    "academicYear": "2025–2026",
+    "examOrigin": "official_reference",
+    "seriesOrder": 5,
+    "scopeTopicIds": [
+      "math12-t01",
+      "math12-t02",
+      "math12-t03",
+      "math12-t05",
+      "math12-t06"
+    ],
+    "totalPoints": 10,
+    "formCode": "0119",
+    "blueprintId": "math12-blueprint-hung-yen-2026-ck1",
+    "assessmentVersion": "1.0.0",
+    "resultReleasePolicy": "after_submit",
+    "sourceDocuments": [
+      {
+        "id": "page-1",
+        "label": "Trang 1",
+        "path": "exams/grade12/math/math12-hy-2026-ck1/page-1.webp",
+        "kind": "exam_page",
+        "pageNumber": 1
+      },
+      {
+        "id": "page-2",
+        "label": "Trang 2",
+        "path": "exams/grade12/math/math12-hy-2026-ck1/page-2.webp",
+        "kind": "exam_page",
+        "pageNumber": 2
+      },
+      {
+        "id": "page-3",
+        "label": "Trang 3",
+        "path": "exams/grade12/math/math12-hy-2026-ck1/page-3.webp",
+        "kind": "exam_page",
+        "pageNumber": 3
+      },
+      {
+        "id": "page-4",
+        "label": "Trang 4",
+        "path": "exams/grade12/math/math12-hy-2026-ck1/page-4.webp",
+        "kind": "exam_page",
+        "pageNumber": 4
+      }
+    ],
+    "instructions": [
+      "Đề khảo sát chất lượng Cuối học kỳ I năm học 2025–2026 của Sở GD&ĐT Hưng Yên – Mã đề 0119.",
+      "Cấu trúc gồm 3 phần: Phần I (12 câu nhiều lựa chọn, 3,0đ); Phần II (4 câu Đúng/Sai, 4,0đ); Phần III (6 câu trả lời ngắn, 3,0đ).",
+      "Thời gian làm bài 90 phút, không kể thời gian phát đề."
+    ],
+    "questionIds": [
+      "math12-hy-2026-ck1-q01",
+      "math12-hy-2026-ck1-q02",
+      "math12-hy-2026-ck1-q03",
+      "math12-hy-2026-ck1-q04",
+      "math12-hy-2026-ck1-q05",
+      "math12-hy-2026-ck1-q06",
+      "math12-hy-2026-ck1-q07",
+      "math12-hy-2026-ck1-q08",
+      "math12-hy-2026-ck1-q09",
+      "math12-hy-2026-ck1-q10",
+      "math12-hy-2026-ck1-q11",
+      "math12-hy-2026-ck1-q12",
+      "math12-hy-2026-ck1-q13",
+      "math12-hy-2026-ck1-q14",
+      "math12-hy-2026-ck1-q15",
+      "math12-hy-2026-ck1-q16",
+      "math12-hy-2026-ck1-q17",
+      "math12-hy-2026-ck1-q18",
+      "math12-hy-2026-ck1-q19",
+      "math12-hy-2026-ck1-q20",
+      "math12-hy-2026-ck1-q21",
+      "math12-hy-2026-ck1-q22"
+    ],
+    "createdAt": "2026-12-19T17:30:00.000Z",
+    "dataSource": "r2",
+    "externalDataPath": "exams/grade12/math/math12-hy-2026-ck1/exam.json"
+  },
+  "blueprint": {
+    "id": "math12-blueprint-hung-yen-2026-ck1",
+    "subjectId": "math",
+    "title": "Khảo sát Cuối học kỳ I – Sở GD&ĐT Hưng Yên (2025–2026)",
+    "kind": "final",
+    "focus": "mixed",
+    "duration": 90,
+    "totalPoints": 10,
+    "scopeTopicIds": [
+      "math12-t01",
+      "math12-t02",
+      "math12-t03",
+      "math12-t05",
+      "math12-t06"
+    ],
+    "topicWeights": {
+      "math12-t01": 0.375,
+      "math12-t02": 0.275,
+      "math12-t03": 0.175,
+      "math12-t05": 0.075,
+      "math12-t06": 0.1
+    },
+    "outcomeIds": [
+      "out-math12-m1-01",
+      "out-math12-m1-03",
+      "out-math12-m1-04",
+      "out-math12-m1-05",
+      "out-math12-m2-01",
+      "out-math12-m2-02",
+      "out-math12-m2-03",
+      "out-math12-m3-01",
+      "out-math12-m3-02",
+      "out-math12-m5-01",
+      "out-math12-m6-01"
+    ],
+    "competencyWeights": {
+      "mathematical_reasoning": 0.35,
+      "mathematical_problem_solving": 0.35,
+      "mathematical_modeling": 0.3
+    },
+    "difficultyWeights": {
+      "easy": 0.3,
+      "medium": 0.45,
+      "hard": 0.25
+    },
+    "sections": [
+      {
+        "id": "mcq",
+        "title": "Phần I. Trắc nghiệm nhiều lựa chọn",
+        "itemCount": 12,
+        "points": 3,
+        "responseType": "multiple_choice"
+      },
+      {
+        "id": "tf",
+        "title": "Phần II. Trắc nghiệm Đúng/Sai",
+        "itemCount": 4,
+        "points": 4,
+        "responseType": "true_false_cluster"
+      },
+      {
+        "id": "short",
+        "title": "Phần III. Trả lời ngắn",
+        "itemCount": 6,
+        "points": 3,
+        "responseType": "short_answer"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "math12-hy-2026-ck1-q01",
+      "subjectId": "math",
+      "topicId": "math12-t05",
+      "questionTypeId": "math12-qt14",
+      "content": "Cho khối lăng trụ có thể tích $V = 32$, đáy là hình vuông cạnh bằng $4$. Chiều cao $h$ của khối lăng trụ đã cho bằng",
+      "options": ["A. $h = 2$.", "B. $h = 8$.", "C. $h = 16$.", "D. $h = 4$."],
+      "responseType": "single_choice",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Hưng Yên",
+      "year": 2025,
+      "correctAnswer": "A",
+      "acceptedAnswers": ["A", "a"],
+      "validatorType": "choice",
+      "points": 0.25,
+      "outcomeIds": ["out-math12-m5-01"],
+      "competency": "mathematical_reasoning",
+      "cognitiveLevel": "recognition",
+      "estimatedSeconds": 25
+    },
+    {
+      "id": "math12-hy-2026-ck1-q02",
+      "subjectId": "math",
+      "topicId": "math12-t02",
+      "questionTypeId": "math12-qt08",
+      "content": "Trong không gian với hệ tọa độ $Oxyz$, cho vectơ $\\vec{u}(3; -1; 2)$ và điểm $A(0; -1; 1)$. Tọa độ điểm $B$ thỏa mãn $\\overrightarrow{AB} = \\vec{u}$ là",
+      "options": ["A. $(-3; 2; -3)$.", "B. $(-3; 0; -1)$.", "C. $(3; -2; 3)$.", "D. $(6; -1; 3)$."],
+      "responseType": "single_choice",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Hưng Yên",
+      "year": 2025,
+      "correctAnswer": "C",
+      "acceptedAnswers": ["C", "c"],
+      "validatorType": "choice",
+      "points": 0.25,
+      "outcomeIds": ["out-math12-m2-03"],
+      "competency": "mathematical_problem_solving",
+      "cognitiveLevel": "recognition",
+      "estimatedSeconds": 25
+    },
+    {
+      "id": "math12-hy-2026-ck1-q03",
+      "subjectId": "math",
+      "topicId": "math12-t01",
+      "questionTypeId": "math12-qt01",
+      "content": "Cho hàm số $y = f(x)$ có đồ thị như hình vẽ. Điểm cực đại của hàm số đã cho là",
+      "options": ["A. $x = -2$.", "B. $x = 0$.", "C. $x = 2$.", "D. $x = 1$."],
+      "responseType": "single_choice",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Hưng Yên",
+      "year": 2025,
+      "correctAnswer": "B",
+      "acceptedAnswers": ["B", "b"],
+      "validatorType": "choice",
+      "points": 0.25,
+      "outcomeIds": ["out-math12-m1-01"],
+      "competency": "mathematical_reasoning",
+      "cognitiveLevel": "recognition",
+      "estimatedSeconds": 25,
+      "media": [
+        {
+          "id": "math12-hy-2026-ck1-q03-img",
+          "type": "diagram",
+          "src": "exams/grade12/math/math12-hy-2026-ck1/diagrams/hy-2026-p1-q3-cubic.svg",
+          "alt": "Đồ thị hàm bậc ba đạt cực đại tại (0; 2) và cực tiểu tại (2; -2)",
+          "caption": "Đồ thị hàm số y = f(x).",
+          "width": 280,
+          "height": 250
+        }
+      ]
+    },
+    {
+      "id": "math12-hy-2026-ck1-q04",
+      "subjectId": "math",
+      "topicId": "math12-t03",
+      "questionTypeId": "math12-qt10",
+      "content": "Xét mẫu số liệu ghép nhóm có phương sai bằng $9$. Độ lệch chuẩn của mẫu số liệu đó bằng",
+      "options": ["A. $6$.", "B. $\\sqrt{3}$.", "C. $3$.", "D. $9$."],
+      "responseType": "single_choice",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Hưng Yên",
+      "year": 2025,
+      "correctAnswer": "C",
+      "acceptedAnswers": ["C", "c"],
+      "validatorType": "choice",
+      "points": 0.25,
+      "outcomeIds": ["out-math12-m3-02"],
+      "competency": "mathematical_reasoning",
+      "cognitiveLevel": "recognition",
+      "estimatedSeconds": 15
+    },
+    {
+      "id": "math12-hy-2026-ck1-q05",
+      "subjectId": "math",
+      "topicId": "math12-t01",
+      "questionTypeId": "math12-qt01",
+      "content": "Trong các hàm số cho dưới đây, hàm số nào đồng biến trên khoảng $(-\\infty; +\\infty)$?",
+      "options": [
+        "A. $y = \\sqrt{x}$.",
+        "B. $y = -x^3 + 3x + 1$.",
+        "C. $y = 2x^3 + x - 5$.",
+        "D. $y = \\frac{2x - 1}{x + 1}$."
+      ],
+      "responseType": "single_choice",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Hưng Yên",
+      "year": 2025,
+      "correctAnswer": "C",
+      "acceptedAnswers": ["C", "c"],
+      "validatorType": "choice",
+      "points": 0.25,
+      "outcomeIds": ["out-math12-m1-01"],
+      "competency": "mathematical_reasoning",
+      "cognitiveLevel": "understanding",
+      "estimatedSeconds": 30
+    },
+    {
+      "id": "math12-hy-2026-ck1-q06",
+      "subjectId": "math",
+      "topicId": "math12-t02",
+      "questionTypeId": "math12-qt06",
+      "content": "Cho hình lập phương $ABCD.A'B'C'D'$ có độ dài cạnh bằng $1$. Độ dài của vectơ $\\overrightarrow{AB} + \\overrightarrow{AD} + \\overrightarrow{AA'}$ bằng",
+      "options": ["A. $\\sqrt{2}$.", "B. $3$.", "C. $2\\sqrt{3}$.", "D. $\\sqrt{3}$."],
+      "responseType": "single_choice",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Hưng Yên",
+      "year": 2025,
+      "correctAnswer": "D",
+      "acceptedAnswers": ["D", "d"],
+      "validatorType": "choice",
+      "points": 0.25,
+      "outcomeIds": ["out-math12-m2-01"],
+      "competency": "mathematical_reasoning",
+      "cognitiveLevel": "recognition",
+      "estimatedSeconds": 25
+    },
+    {
+      "id": "math12-hy-2026-ck1-q07",
+      "subjectId": "math",
+      "topicId": "math12-t03",
+      "questionTypeId": "math12-qt09",
+      "content": "Xét mẫu số liệu ghép nhóm có tứ phân vị thứ nhất, tứ phân vị thứ hai, tứ phân vị thứ ba lần lượt là $Q_1, Q_2$ và $Q_3$. Khoảng tứ phân vị của mẫu số liệu ghép nhóm đó bằng",
+      "options": ["A. $Q_3 - 2Q_2 + Q_1$.", "B. $Q_3 - Q_1$.", "C. $Q_2 - Q_1$.", "D. $Q_3 - Q_2$."],
+      "responseType": "single_choice",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Hưng Yên",
+      "year": 2025,
+      "correctAnswer": "B",
+      "acceptedAnswers": ["B", "b"],
+      "validatorType": "choice",
+      "points": 0.25,
+      "outcomeIds": ["out-math12-m3-01"],
+      "competency": "mathematical_reasoning",
+      "cognitiveLevel": "recognition",
+      "estimatedSeconds": 15
+    },
+    {
+      "id": "math12-hy-2026-ck1-q08",
+      "subjectId": "math",
+      "topicId": "math12-t01",
+      "questionTypeId": "math12-qt01",
+      "content": "Nghiệm của phương trình $\\log_3(4x - 7) = 2$ là",
+      "options": ["A. $x = \\frac{13}{4}$.", "B. $x = 3$.", "C. $x = 4$.", "D. $x = \\frac{9}{4}$."],
+      "responseType": "single_choice",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Hưng Yên",
+      "year": 2025,
+      "correctAnswer": "C",
+      "acceptedAnswers": ["C", "c"],
+      "validatorType": "choice",
+      "points": 0.25,
+      "outcomeIds": ["out-math12-m1-01"],
+      "competency": "mathematical_problem_solving",
+      "cognitiveLevel": "recognition",
+      "estimatedSeconds": 25
+    },
+    {
+      "id": "math12-hy-2026-ck1-q09",
+      "subjectId": "math",
+      "topicId": "math12-t03",
+      "questionTypeId": "math12-qt09",
+      "content": "Kết quả đo chiều cao của $45$ học sinh lớp 12A được thống kê như sau:\n\n| Chiều cao (cm) | $[155; 160)$ | $[160; 165)$ | $[165; 170)$ | $[170; 175)$ | $[175; 180)$ |\n| --- | :---: | :---: | :---: | :---: | :---: |\n| Số học sinh | $10$ | $18$ | $9$ | $5$ | $3$ |\n\nKhoảng biến thiên của mẫu số liệu ghép nhóm trên bằng",
+      "options": ["A. $35$.", "B. $20$.", "C. $25$.", "D. $30$."],
+      "responseType": "single_choice",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Hưng Yên",
+      "year": 2025,
+      "correctAnswer": "C",
+      "acceptedAnswers": ["C", "c"],
+      "validatorType": "choice",
+      "points": 0.25,
+      "outcomeIds": ["out-math12-m3-01"],
+      "competency": "mathematical_reasoning",
+      "cognitiveLevel": "recognition",
+      "estimatedSeconds": 20
+    },
+    {
+      "id": "math12-hy-2026-ck1-q10",
+      "subjectId": "math",
+      "topicId": "math12-t02",
+      "questionTypeId": "math12-qt07",
+      "content": "Trong không gian với hệ tọa độ $Oxyz$, cho điểm $M$ thỏa mãn $\\overrightarrow{OM} = -2\\vec{i} + \\vec{j} + 3\\vec{k}$. Tọa độ của điểm $M$ là",
+      "options": ["A. $(-2; -1; 3)$.", "B. $(2; -1; -3)$.", "C. $(2; 1; 3)$.", "D. $(-2; 1; 3)$."],
+      "responseType": "single_choice",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Hưng Yên",
+      "year": 2025,
+      "correctAnswer": "D",
+      "acceptedAnswers": ["D", "d"],
+      "validatorType": "choice",
+      "points": 0.25,
+      "outcomeIds": ["out-math12-m2-02"],
+      "competency": "mathematical_reasoning",
+      "cognitiveLevel": "recognition",
+      "estimatedSeconds": 15
+    },
+    {
+      "id": "math12-hy-2026-ck1-q11",
+      "subjectId": "math",
+      "topicId": "math12-t01",
+      "questionTypeId": "math12-qt01",
+      "content": "Cho hàm số $y = \\frac{2x - 2}{x + 2}$ có tập xác định là $D$. Hàm số đã cho có đạo hàm trên $D$ là",
+      "options": [
+        "A. $y' = \\frac{2}{(x + 2)^2}$.",
+        "B. $y' = -\\frac{2}{(x + 2)^2}$.",
+        "C. $y' = -\\frac{6}{(x + 2)^2}$.",
+        "D. $y' = \\frac{6}{(x + 2)^2}$."
+      ],
+      "responseType": "single_choice",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Hưng Yên",
+      "year": 2025,
+      "correctAnswer": "D",
+      "acceptedAnswers": ["D", "d"],
+      "validatorType": "choice",
+      "points": 0.25,
+      "outcomeIds": ["out-math12-m1-01"],
+      "competency": "mathematical_problem_solving",
+      "cognitiveLevel": "recognition",
+      "estimatedSeconds": 25
+    },
+    {
+      "id": "math12-hy-2026-ck1-q12",
+      "subjectId": "math",
+      "topicId": "math12-t01",
+      "questionTypeId": "math12-qt03",
+      "content": "Cho hàm số $y = f(x)$ có đồ thị như hình vẽ. Đồ thị hàm số đã cho có đường tiệm cận ngang là",
+      "options": ["A. $y = 2$.", "B. $x = 1$.", "C. $y = 1$.", "D. $y = 3$."],
+      "responseType": "single_choice",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Hưng Yên",
+      "year": 2025,
+      "correctAnswer": "A",
+      "acceptedAnswers": ["A", "a"],
+      "validatorType": "choice",
+      "points": 0.25,
+      "outcomeIds": ["out-math12-m1-03"],
+      "competency": "mathematical_reasoning",
+      "cognitiveLevel": "recognition",
+      "estimatedSeconds": 20,
+      "media": [
+        {
+          "id": "math12-hy-2026-ck1-q12-img",
+          "type": "diagram",
+          "src": "exams/grade12/math/math12-hy-2026-ck1/diagrams/hy-2026-p1-q12-rational.svg",
+          "alt": "Đồ thị hàm phân thức có tiệm cận đứng x = 1 và tiệm cận ngang y = 2",
+          "caption": "Đồ thị hàm số y = f(x).",
+          "width": 290,
+          "height": 270
+        }
+      ]
+    },
+    {
+      "id": "math12-hy-2026-ck1-q13",
+      "subjectId": "math",
+      "topicId": "math12-t01",
+      "questionTypeId": "math12-qt04",
+      "content": "Cho hàm số $f(x) = \\frac{x - 2}{x - 1}$ có đồ thị là đường cong $(C)$. Trong mỗi ý a), b), c), d) chọn Đúng hoặc Sai:",
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "Hưng Yên",
+      "year": 2025,
+      "responseType": "true_false_cluster",
+      "points": 1,
+      "outcomeIds": ["out-math12-m1-04"],
+      "competency": "mathematical_reasoning",
+      "cognitiveLevel": "understanding",
+      "estimatedSeconds": 120,
+      "correctAnswer": "a: S; b: Đ; c: S; d: Đ",
+      "acceptedAnswers": ["a: S; b: Đ; c: S; d: Đ", "SĐSĐ", "SDSD"],
+      "validatorType": "exact",
+      "answerSchema": {
+        "type": "true-false-cluster",
+        "proofImageRequired": false,
+        "autoCheckMode": "exact",
+        "scoringMode": "per_field",
+        "fieldWeights": { "a": 1, "b": 1, "c": 1, "d": 1 },
+        "fields": [
+          { "key": "a", "label": "a) Gọi $M, m$ lần lượt là GTLN, GTNN của $y = |f(x)|$ trên $\\left[\\frac{3}{2}; 3\\right]$. Khi đó $2M + 2026m = 2027$.", "valueType": "choice", "required": true },
+          { "key": "b", "label": "b) Đồ thị $(C)$ có dạng như hình vẽ bên dưới.", "valueType": "choice", "required": true },
+          { "key": "c", "label": "c) Hàm số đồng biến trên khoảng $(-\\infty; +\\infty)$.", "valueType": "choice", "required": true },
+          { "key": "d", "label": "d) Đồ thị $(C)$ có tiệm cận ngang $y = 1$ và tiệm cận đứng $x = 1$.", "valueType": "choice", "required": true }
+        ]
+      },
+      "correctFinalAnswer": { "a": "S", "b": "Đ", "c": "S", "d": "Đ" },
+      "acceptedFinalAnswers": [
+        { "a": "S", "b": "Đ", "c": "S", "d": "Đ" },
+        { "a": "S", "b": "D", "c": "S", "d": "D" }
+      ],
+      "media": [
+        {
+          "id": "math12-hy-2026-ck1-q13-img",
+          "type": "diagram",
+          "src": "exams/grade12/math/math12-hy-2026-ck1/diagrams/hy-2026-p2-q1-rational.svg",
+          "alt": "Đồ thị đường cong (C) có tiệm cận đứng x = 1, tiệm cận ngang y = 1, qua (0; 2) và (2; 0)",
+          "caption": "Đồ thị (C) dùng cho ý b).",
+          "width": 290,
+          "height": 270
+        }
+      ]
+    },
+    {
+      "id": "math12-hy-2026-ck1-q14",
+      "subjectId": "math",
+      "topicId": "math12-t02",
+      "questionTypeId": "math12-qt08",
+      "content": "Cho hình chóp tứ giác đều $S.ABCD$, $O$ là tâm của đáy $ABCD$, được gắn vào hệ trục tọa độ $Oxyz$ như hình vẽ ($Ox$ qua $B$, $Oy$ qua $C$, $Oz$ qua $S$). Biết cạnh $SA = AB = 3\\sqrt{2}$ và $G$ là trọng tâm tam giác $SAB$. Trong mỗi ý a), b), c), d) chọn Đúng hoặc Sai:",
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "Hưng Yên",
+      "year": 2025,
+      "responseType": "true_false_cluster",
+      "points": 1,
+      "outcomeIds": ["out-math12-m2-03"],
+      "competency": "mathematical_problem_solving",
+      "cognitiveLevel": "application",
+      "estimatedSeconds": 180,
+      "correctAnswer": "a: Đ; b: S; c: Đ; d: S",
+      "acceptedAnswers": ["a: Đ; b: S; c: Đ; d: S", "ĐSĐS", "DSDS"],
+      "validatorType": "exact",
+      "answerSchema": {
+        "type": "true-false-cluster",
+        "proofImageRequired": false,
+        "autoCheckMode": "exact",
+        "scoringMode": "per_field",
+        "fieldWeights": { "a": 1, "b": 1, "c": 1, "d": 1 },
+        "fields": [
+          { "key": "a", "label": "a) Nếu $K(0; m; n) \\in (Oyz)$ sao cho $KG + KB$ nhỏ nhất thì $m^2 + n^2 = \\frac{9}{8}$.", "valueType": "choice", "required": true },
+          { "key": "b", "label": "b) Tọa độ điểm $C$ là $(0; 6; 0)$.", "valueType": "choice", "required": true },
+          { "key": "c", "label": "c) $\\overrightarrow{OA} + \\overrightarrow{OB} + \\overrightarrow{OC} + \\overrightarrow{OD} = \\vec{0}$.", "valueType": "choice", "required": true },
+          { "key": "d", "label": "d) Độ dài đoạn $BG = 6\\sqrt{2}$.", "valueType": "choice", "required": true }
+        ]
+      },
+      "correctFinalAnswer": { "a": "Đ", "b": "S", "c": "Đ", "d": "S" },
+      "acceptedFinalAnswers": [
+        { "a": "Đ", "b": "S", "c": "Đ", "d": "S" },
+        { "a": "D", "b": "S", "c": "D", "d": "S" }
+      ],
+      "media": [
+        {
+          "id": "math12-hy-2026-ck1-q14-img",
+          "type": "diagram",
+          "src": "exams/grade12/math/math12-hy-2026-ck1/diagrams/hy-2026-p2-q2-pyramid-oxyz.svg",
+          "alt": "Hình chóp tứ giác đều S.ABCD gắn hệ trục Oxyz có gốc tại tâm O đáy",
+          "caption": "Chóp đều S.ABCD gắn hệ trục Oxyz.",
+          "width": 300,
+          "height": 255
+        }
+      ]
+    },
+    {
+      "id": "math12-hy-2026-ck1-q15",
+      "subjectId": "math",
+      "topicId": "math12-t06",
+      "questionTypeId": "math12-qt18",
+      "content": "Khảo sát $50$ học sinh THPT: có $20$ học sinh giỏi Ngoại ngữ, $15$ học sinh giỏi Tin học và $10$ học sinh giỏi cả hai môn. Chọn ngẫu nhiên $1$ học sinh từ nhóm $50$ học sinh trên. Trong mỗi ý a), b), c), d) chọn Đúng hoặc Sai:",
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "Hưng Yên",
+      "year": 2025,
+      "responseType": "true_false_cluster",
+      "points": 1,
+      "outcomeIds": ["out-math12-m6-01"],
+      "competency": "mathematical_reasoning",
+      "cognitiveLevel": "understanding",
+      "estimatedSeconds": 100,
+      "correctAnswer": "a: Đ; b: S; c: S; d: Đ",
+      "acceptedAnswers": ["a: Đ; b: S; c: S; d: Đ", "ĐSSĐ", "DSSD"],
+      "validatorType": "exact",
+      "answerSchema": {
+        "type": "true-false-cluster",
+        "proofImageRequired": false,
+        "autoCheckMode": "exact",
+        "scoringMode": "per_field",
+        "fieldWeights": { "a": 1, "b": 1, "c": 1, "d": 1 },
+        "fields": [
+          { "key": "a", "label": "a) Xác suất chọn được học sinh giỏi cả Ngoại ngữ và Tin học bằng $0{,}2$.", "valueType": "choice", "required": true },
+          { "key": "b", "label": "b) Xác suất chọn được học sinh giỏi Ngoại ngữ hoặc Tin học bằng $0{,}7$.", "valueType": "choice", "required": true },
+          { "key": "c", "label": "c) Xác suất chọn được học sinh chỉ giỏi môn Ngoại ngữ bằng $0{,}3$.", "valueType": "choice", "required": true },
+          { "key": "d", "label": "d) Xác suất chọn được học sinh giỏi Ngoại ngữ bằng $0{,}4$.", "valueType": "choice", "required": true }
+        ]
+      },
+      "correctFinalAnswer": { "a": "Đ", "b": "S", "c": "S", "d": "Đ" },
+      "acceptedFinalAnswers": [
+        { "a": "Đ", "b": "S", "c": "S", "d": "Đ" },
+        { "a": "D", "b": "S", "c": "S", "d": "D" }
+      ]
+    },
+    {
+      "id": "math12-hy-2026-ck1-q16",
+      "subjectId": "math",
+      "topicId": "math12-t03",
+      "questionTypeId": "math12-qt10",
+      "content": "Kết quả điểm khảo sát HK I môn Toán của hai khối $10$ và $11$ được cho bởi bảng ghép nhóm sau:\n\n| Nhóm | $[1;2)$ | $[2;3)$ | $[3;4)$ | $[4;5)$ | $[5;6)$ | $[6;7)$ | $[7;8)$ | $[8;9)$ | $[9;10]$ |\n| --- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |\n| Khối 11 | $11$ | $52$ | $118$ | $121$ | $95$ | $62$ | $47$ | $27$ | $7$ |\n| Khối 10 | $1$ | $4$ | $35$ | $86$ | $117$ | $112$ | $102$ | $64$ | $19$ |\n\nTrong mỗi ý a), b), c), d) chọn Đúng hoặc Sai:",
+      "difficulty": "hard",
+      "sourceType": "official_exam",
+      "province": "Hưng Yên",
+      "year": 2025,
+      "responseType": "true_false_cluster",
+      "points": 1,
+      "outcomeIds": ["out-math12-m3-02"],
+      "competency": "mathematical_modeling",
+      "cognitiveLevel": "application",
+      "estimatedSeconds": 200,
+      "correctAnswer": "a: Đ; b: Đ; c: S; d: Đ",
+      "acceptedAnswers": ["a: Đ; b: Đ; c: S; d: Đ", "ĐĐSĐ", "DDSD"],
+      "validatorType": "exact",
+      "answerSchema": {
+        "type": "true-false-cluster",
+        "proofImageRequired": false,
+        "autoCheckMode": "exact",
+        "scoringMode": "per_field",
+        "fieldWeights": { "a": 1, "b": 1, "c": 1, "d": 1 },
+        "fields": [
+          { "key": "a", "label": "a) Khoảng biến thiên của mẫu số liệu ghép nhóm là $R = 9$.", "valueType": "choice", "required": true },
+          { "key": "b", "label": "b) Khoảng tứ phân vị của khối 10 là $\\Delta Q_{K10} = 2{,}41$ (làm tròn đến hàng phần trăm).", "valueType": "choice", "required": true },
+          { "key": "c", "label": "c) Điểm trung bình của toàn khối 11 là $4{,}83$ (làm tròn đến hàng phần trăm).", "valueType": "choice", "required": true },
+          { "key": "d", "label": "d) So theo độ lệch chuẩn, điểm của học sinh khối 10 đồng đều hơn khối 11.", "valueType": "choice", "required": true }
+        ]
+      },
+      "correctFinalAnswer": { "a": "Đ", "b": "Đ", "c": "S", "d": "Đ" },
+      "acceptedFinalAnswers": [
+        { "a": "Đ", "b": "Đ", "c": "S", "d": "Đ" },
+        { "a": "D", "b": "D", "c": "S", "d": "D" }
+      ]
+    },
+    {
+      "id": "math12-hy-2026-ck1-q17",
+      "subjectId": "math",
+      "topicId": "math12-t01",
+      "questionTypeId": "math12-qt05",
+      "content": "Nhà máy $A$ cung cấp tối đa $100$ tấn sản phẩm mỗi tháng cho nhà máy $B$. Với số lượng $x$ tấn, giá bán mỗi tấn là $p(x) = 90 - 0{,}01x^2$ (triệu đồng) và chi phí sản xuất $x$ tấn là $C(x) = 100 + 15x$ (triệu đồng). Hỏi $A$ cần bán bao nhiêu tấn mỗi tháng để lợi nhuận cao nhất?",
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "Hưng Yên",
+      "year": 2025,
+      "responseType": "short_answer",
+      "points": 0.5,
+      "outcomeIds": ["out-math12-m1-05"],
+      "competency": "mathematical_modeling",
+      "cognitiveLevel": "application",
+      "estimatedSeconds": 120,
+      "correctAnswer": "50",
+      "acceptedAnswers": ["50"],
+      "validatorType": "number"
+    },
+    {
+      "id": "math12-hy-2026-ck1-q18",
+      "subjectId": "math",
+      "topicId": "math12-t02",
+      "questionTypeId": "math12-qt08",
+      "content": "Trong không gian $Oxyz$, cho ba điểm $A, B, C$ biết $\\overrightarrow{AB} = (3; -3; 3)$ và $\\overrightarrow{AC} = (-3; 3; -9)$. Điểm $M$ thuộc đoạn $BC$ sao cho $2BM = MC$. Gọi $(a; b; c)$ là tọa độ của $\\overrightarrow{AM}$. Tính $26a + b - 2001c$.",
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "Hưng Yên",
+      "year": 2025,
+      "responseType": "short_answer",
+      "points": 0.5,
+      "outcomeIds": ["out-math12-m2-03"],
+      "competency": "mathematical_problem_solving",
+      "cognitiveLevel": "application",
+      "estimatedSeconds": 120,
+      "correctAnswer": "2026",
+      "acceptedAnswers": ["2026"],
+      "validatorType": "number"
+    },
+    {
+      "id": "math12-hy-2026-ck1-q19",
+      "subjectId": "math",
+      "topicId": "math12-t01",
+      "questionTypeId": "math12-qt05",
+      "content": "Người đưa thư xuất phát từ $A$, phải đi qua $B, C, D$ (mỗi địa điểm đúng một lần) rồi quay về $A$. Thời gian di chuyển (phút) giữa các điểm được cho trên sơ đồ. Thời gian đi ít nhất là bao nhiêu phút?",
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "Hưng Yên",
+      "year": 2025,
+      "responseType": "short_answer",
+      "points": 0.5,
+      "outcomeIds": ["out-math12-m1-05"],
+      "competency": "mathematical_modeling",
+      "cognitiveLevel": "application",
+      "estimatedSeconds": 150,
+      "correctAnswer": "99",
+      "acceptedAnswers": ["99"],
+      "validatorType": "number",
+      "media": [
+        {
+          "id": "math12-hy-2026-ck1-q19-img",
+          "type": "diagram",
+          "src": "exams/grade12/math/math12-hy-2026-ck1/diagrams/hy-2026-p3-q3-tsp.svg",
+          "alt": "Sơ đồ 4 điểm A, B, C, D với thời gian: AB=42, AC=15, AD=30, BC=34, BD=20, CD=35",
+          "caption": "Thời gian di chuyển giữa 4 địa điểm (phút).",
+          "width": 320,
+          "height": 220
+        }
+      ]
+    },
+    {
+      "id": "math12-hy-2026-ck1-q20",
+      "subjectId": "math",
+      "topicId": "math12-t01",
+      "questionTypeId": "math12-qt01",
+      "content": "Cho hàm số $y = \\frac{x^2 - 2x - 2}{x + 1}$ có đồ thị $(C)$ và điểm $M(1; -3)$. Gọi $A, B$ là hai điểm cực trị của $(C)$. Tính diện tích tam giác $MAB$.",
+      "difficulty": "hard",
+      "sourceType": "official_exam",
+      "province": "Hưng Yên",
+      "year": 2025,
+      "responseType": "short_answer",
+      "points": 0.5,
+      "outcomeIds": ["out-math12-m1-01"],
+      "competency": "mathematical_problem_solving",
+      "cognitiveLevel": "application",
+      "estimatedSeconds": 160,
+      "correctAnswer": "3",
+      "acceptedAnswers": ["3"],
+      "validatorType": "number"
+    },
+    {
+      "id": "math12-hy-2026-ck1-q21",
+      "subjectId": "math",
+      "topicId": "math12-t02",
+      "questionTypeId": "math12-qt06",
+      "content": "Một container nặng $80\\text{ kN}$ được buộc vào móc $S$ bằng bốn sợi dây cáp không giãn $SA, SB, SC, SD$ dài bằng nhau và cùng tạo với mặt phẳng $(ABCD)$ một góc $45^\\circ$ (như hình vẽ). Các lực căng $\\vec{F}_1, \\vec{F}_2, \\vec{F}_3, \\vec{F}_4$ có độ lớn bằng nhau. Tính độ lớn lực căng mỗi sợi dây cáp theo kN (làm tròn đến $1$ chữ số sau dấu phẩy).",
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "Hưng Yên",
+      "year": 2025,
+      "responseType": "short_answer",
+      "points": 0.5,
+      "outcomeIds": ["out-math12-m2-01"],
+      "competency": "mathematical_modeling",
+      "cognitiveLevel": "application",
+      "estimatedSeconds": 140,
+      "correctAnswer": "28,3",
+      "acceptedAnswers": ["28,3", "28.3"],
+      "validatorType": "number",
+      "media": [
+        {
+          "id": "math12-hy-2026-ck1-q21-img",
+          "type": "diagram",
+          "src": "exams/grade12/math/math12-hy-2026-ck1/diagrams/hy-2026-p3-q5-container.svg",
+          "alt": "Container treo vào móc S bằng 4 dây cáp tạo góc 45 độ với mặt trên ABCD",
+          "caption": "Container treo cân bằng bởi 4 lực căng bằng nhau.",
+          "width": 280,
+          "height": 250
+        }
+      ]
+    },
+    {
+      "id": "math12-hy-2026-ck1-q22",
+      "subjectId": "math",
+      "topicId": "math12-t05",
+      "questionTypeId": "math12-qt14",
+      "content": "Cho hình chóp $S.ABC$ có đáy là tam giác đều cạnh $1$ và $SA \\perp (ABC)$. Gọi $M, N$ lần lượt thuộc $SB, SC$ sao cho $SM = 3MB$ và $NC = 2NS$. Biết $AN \\perp CM$. Tính thể tích khối chóp $S.ABC$ (làm tròn đến hàng phần trăm).",
+      "difficulty": "hard",
+      "sourceType": "official_exam",
+      "province": "Hưng Yên",
+      "year": 2025,
+      "responseType": "short_answer",
+      "points": 0.5,
+      "outcomeIds": ["out-math12-m5-01"],
+      "competency": "mathematical_problem_solving",
+      "cognitiveLevel": "application",
+      "estimatedSeconds": 240,
+      "correctAnswer": "0,16",
+      "acceptedAnswers": ["0,16", "0.16"],
+      "validatorType": "number"
+    }
+  ],
+  "solutions": [
+    {
+      "id": "sol-math12-hy-2026-ck1-q01",
+      "questionId": "math12-hy-2026-ck1-q01",
+      "recognition": "Thể tích lăng trụ bằng diện tích đáy nhân chiều cao: $V = B\\cdot h$.",
+      "detailedSteps": [{ "order": 1, "title": "Tính chiều cao", "explanation": "$B = 4^2 = 16 \\Rightarrow h = \\frac{V}{B} = \\frac{32}{16} = 2$." }],
+      "finalAnswer": "A",
+      "commonMistakes": ["Nhầm sang công thức hình chóp có hệ số $\\frac{1}{3}$."],
+      "reviewSuggestions": ["Phân biệt rõ lăng trụ ($V = Bh$) và chóp ($V = \\frac{1}{3}Bh$)."]
+    },
+    {
+      "id": "sol-math12-hy-2026-ck1-q02",
+      "questionId": "math12-hy-2026-ck1-q02",
+      "recognition": "Dùng $B = A + \\vec{u}$.",
+      "detailedSteps": [{ "order": 1, "title": "Tính tọa độ $B$", "explanation": "$B = (0 + 3;\\; -1 - 1;\\; 1 + 2) = (3; -2; 3)$." }],
+      "finalAnswer": "C",
+      "commonMistakes": ["Lấy nhầm $A - \\vec{u}$ thay vì $A + \\vec{u}$."],
+      "reviewSuggestions": ["Luôn kiểm tra lại bằng $\\overrightarrow{AB} = B - A$."]
+    },
+    {
+      "id": "sol-math12-hy-2026-ck1-q03",
+      "questionId": "math12-hy-2026-ck1-q03",
+      "recognition": "Điểm cực đại của hàm số là hoành độ $x_0$ của đỉnh nhô lên trên đồ thị.",
+      "detailedSteps": [{ "order": 1, "title": "Đọc hoành độ cực đại", "explanation": "Đồ thị đạt cực đại tại $(0; 2)$ nên điểm cực đại là $x = 0$." }],
+      "finalAnswer": "B",
+      "commonMistakes": ["Chọn nhầm tung độ $y = 2$ (giá trị cực đại)."],
+      "reviewSuggestions": ["Phân biệt 'điểm cực đại' ($x$) và 'giá trị cực đại' ($y$)."]
+    },
+    {
+      "id": "sol-math12-hy-2026-ck1-q04",
+      "questionId": "math12-hy-2026-ck1-q04",
+      "recognition": "Độ lệch chuẩn là căn bậc hai số học của phương sai.",
+      "detailedSteps": [{ "order": 1, "title": "Tính $s$", "explanation": "$s = \\sqrt{s^2} = \\sqrt{9} = 3$." }],
+      "finalAnswer": "C",
+      "commonMistakes": ["Chọn nhầm $s^2 = 9$."],
+      "reviewSuggestions": ["Độ lệch chuẩn có cùng đơn vị với dữ liệu gốc."]
+    },
+    {
+      "id": "sol-math12-hy-2026-ck1-q05",
+      "questionId": "math12-hy-2026-ck1-q05",
+      "recognition": "Hàm đồng biến trên $\\mathbb{R}$ cần xác định trên $\\mathbb{R}$ và có $y' \\ge 0$ mọi $x \\in \\mathbb{R}$.",
+      "detailedSteps": [{ "order": 1, "title": "Xét từng đáp án", "explanation": "A, D không xác định trên $\\mathbb{R}$; B có $a = -1 < 0$. Chỉ C có $y' = 6x^2 + 1 > 0\\;\\forall x \\in \\mathbb{R}$." }],
+      "finalAnswer": "C",
+      "commonMistakes": ["Chọn nhầm hàm phân thức có $y' > 0$ nhưng bị gián đoạn tại $x = -1$."],
+      "reviewSuggestions": ["Kiểm tra tập xác định trước khi xét dấu đạo hàm."]
+    },
+    {
+      "id": "sol-math12-hy-2026-ck1-q06",
+      "questionId": "math12-hy-2026-ck1-q06",
+      "recognition": "Quy tắc hình hộp: $\\overrightarrow{AB} + \\overrightarrow{AD} + \\overrightarrow{AA'} = \\overrightarrow{AC'}$.",
+      "detailedSteps": [{ "order": 1, "title": "Tính đường chéo hình lập phương", "explanation": "$|\\overrightarrow{AC'}| = \\sqrt{1^2 + 1^2 + 1^2} = \\sqrt{3}$." }],
+      "finalAnswer": "D",
+      "commonMistakes": ["Cộng trực tiếp độ dài $1 + 1 + 1 = 3$."],
+      "reviewSuggestions": ["Ghi nhớ ba cạnh xuất phát từ $A$ cộng lại thành đường chéo khối $AC'$."]
+    },
+    {
+      "id": "sol-math12-hy-2026-ck1-q07",
+      "questionId": "math12-hy-2026-ck1-q07",
+      "recognition": "Định nghĩa khoảng tứ phân vị $\\Delta_Q = Q_3 - Q_1$.",
+      "detailedSteps": [{ "order": 1, "title": "Áp dụng định nghĩa", "explanation": "$\\Delta_Q = Q_3 - Q_1$ đo độ phân tán của $50\\%$ dữ liệu ở giữa." }],
+      "finalAnswer": "B",
+      "commonMistakes": ["Nhầm sang $Q_3 - Q_2$ hoặc $Q_2 - Q_1$."],
+      "reviewSuggestions": ["Tứ phân vị chia dữ liệu thành 4 phần bằng nhau, giữa $Q_1$ và $Q_3$ chiếm $50\\%$."]
+    },
+    {
+      "id": "sol-math12-hy-2026-ck1-q08",
+      "questionId": "math12-hy-2026-ck1-q08",
+      "recognition": "Đổi phương trình logarit về mũ: $\\log_3 u = 2 \\Leftrightarrow u = 9$.",
+      "detailedSteps": [{ "order": 1, "title": "Giải tìm $x$", "explanation": "$4x - 7 = 3^2 = 9 \\Rightarrow 4x = 16 \\Rightarrow x = 4$ (thỏa $4x - 7 > 0$)." }],
+      "finalAnswer": "C",
+      "commonMistakes": ["Tính nhầm $3^2 = 6$ dẫn tới $x = \\frac{13}{4}$."],
+      "reviewSuggestions": ["Thử nghiệm tìm được vào vế trái để xác nhận."]
+    },
+    {
+      "id": "sol-math12-hy-2026-ck1-q09",
+      "questionId": "math12-hy-2026-ck1-q09",
+      "recognition": "Khoảng biến thiên mẫu ghép nhóm bằng đầu mút phải nhóm cuối trừ đầu mút trái nhóm đầu.",
+      "detailedSteps": [{ "order": 1, "title": "Tính $R$", "explanation": "$R = 180 - 155 = 25\\text{ (cm)}$." }],
+      "finalAnswer": "C",
+      "commonMistakes": ["Dùng hiệu giữa hai giá trị đại diện ($177{,}5 - 157{,}5 = 20$)."],
+      "reviewSuggestions": ["Luôn dùng $R = a_{k+1} - a_1$ cho bảng ghép nhóm."]
+    },
+    {
+      "id": "sol-math12-hy-2026-ck1-q10",
+      "questionId": "math12-hy-2026-ck1-q10",
+      "recognition": "Đọc trực tiếp hệ số của ba vectơ đơn vị $\\vec{i}, \\vec{j}, \\vec{k}$.",
+      "detailedSteps": [{ "order": 1, "title": "Suy ra tọa độ", "explanation": "$\\overrightarrow{OM} = (-2; 1; 3) \\Rightarrow M(-2; 1; 3)$." }],
+      "finalAnswer": "D",
+      "commonMistakes": ["Đổi nhầm dấu hệ số của $\\vec{j}$."],
+      "reviewSuggestions": ["Kiểm tra thứ tự $(\\vec{i}; \\vec{j}; \\vec{k})$."]
+    },
+    {
+      "id": "sol-math12-hy-2026-ck1-q11",
+      "questionId": "math12-hy-2026-ck1-q11",
+      "recognition": "Công thức nhanh: $\\left(\\frac{ax + b}{cx + d}\\right)' = \\frac{ad - bc}{(cx + d)^2}$.",
+      "detailedSteps": [{ "order": 1, "title": "Tính tử số $ad - bc$", "explanation": "$y' = \\frac{2\\cdot 2 - (-2)\\cdot 1}{(x + 2)^2} = \\frac{6}{(x + 2)^2}$." }],
+      "finalAnswer": "D",
+      "commonMistakes": ["Quên trừ số âm nên tính $4 - 2 = 2$."],
+      "reviewSuggestions": ["Đặt dấu ngoặc cẩn thận khi có hệ số âm."]
+    },
+    {
+      "id": "sol-math12-hy-2026-ck1-q12",
+      "questionId": "math12-hy-2026-ck1-q12",
+      "recognition": "Tiệm cận ngang là đường thẳng nằm ngang mà hai nhánh đồ thị tiến sát khi $x \\to \\pm\\infty$.",
+      "detailedSteps": [{ "order": 1, "title": "Đọc đường tiệm cận ngang", "explanation": "Từ đồ thị, khi $x \\to \\pm\\infty$ thì $y \\to 2$, nên đường tiệm cận ngang là $y = 2$." }],
+      "finalAnswer": "A",
+      "commonMistakes": ["Nhầm sang tiệm cận đứng $x = 1$."],
+      "reviewSuggestions": ["Tiệm cận ngang có phương trình $y = y_0$."]
+    },
+    {
+      "id": "sol-math12-hy-2026-ck1-q13",
+      "questionId": "math12-hy-2026-ck1-q13",
+      "recognition": "Phân tích $f(x) = 1 - \\frac{1}{x - 1}$ có $f'(x) = \\frac{1}{(x - 1)^2} > 0$.",
+      "detailedSteps": [
+        { "order": 1, "title": "Xét ý a), c)", "explanation": "Trên $[\\frac{3}{2}; 3]$, $f$ tăng từ $f(\\frac{3}{2}) = -1$ qua $f(2) = 0$ đến $f(3) = \\frac{1}{2}$, nên $|f(x)|$ có $m = 0, M = 1 \\Rightarrow 2M + 2026m = 2 \\ne 2027$ (a Sai). Do gián đoạn tại $x = 1$, không được nói đồng biến trên $\\mathbb{R}$ (c Sai)." },
+        { "order": 2, "title": "Xét ý b), d)", "explanation": "Tiệm cận đứng $x = 1$, ngang $y = 1$ (d Đúng). Đồ thị qua $(0; 2), (2; 0)$ đúng với hình vẽ (b Đúng)." }
+      ],
+      "finalAnswer": "a: S; b: Đ; c: S; d: Đ",
+      "commonMistakes": ["Quên lấy giá trị nhỏ nhất $m = 0$ của $|f(x)|$ tại nghiệm $x = 2 \\in [\\frac{3}{2}; 3]$."],
+      "reviewSuggestions": ["Nếu $f$ đổi dấu trên $[a; b]$ thì $\\min |f| = 0$."]
+    },
+    {
+      "id": "sol-math12-hy-2026-ck1-q14",
+      "questionId": "math12-hy-2026-ck1-q14",
+      "recognition": "Từ $SA = AB = 3\\sqrt{2}$ suy ra $OA = OB = OC = OD = 3$ và $SO = 3$.",
+      "detailedSteps": [
+        { "order": 1, "title": "Xác định tọa độ các điểm", "explanation": "$B(3; 0; 0), C(0; 3; 0), D(-3; 0; 0), A(0; -3; 0), S(0; 0; 3)$. Do đó $C \\ne (0; 6; 0)$ (b Sai). Trọng tâm $G$ của $\\Delta SAB$ là $(1; -1; 1) \\Rightarrow BG = \\sqrt{4 + 1 + 1} = \\sqrt{6} \\ne 6\\sqrt{2}$ (d Sai). Vì $O$ là tâm hình vuông nên $\\overrightarrow{OA} + \\overrightarrow{OB} + \\overrightarrow{OC} + \\overrightarrow{OD} = \\vec{0}$ (c Đúng)." },
+        { "order": 2, "title": "Tìm $K(0; m; n) \\in (Oyz)$", "explanation": "$B(3;0;0)$ và $G(1;-1;1)$ cùng phía so với $(Oyz)$. Lấy đối xứng $G'(-1; -1; 1)$, đoạn $G'B$ cắt $(Oyz)$ tại $t = \\frac{1}{4}$: $K\\left(0; -\\frac{3}{4}; \\frac{3}{4}\\right) \\Rightarrow m^2 + n^2 = \\frac{9}{16} + \\frac{9}{16} = \\frac{9}{8}$ (a Đúng)." }
+      ],
+      "finalAnswer": "a: Đ; b: S; c: Đ; d: S",
+      "commonMistakes": ["Nhầm cạnh $AB = 3\\sqrt{2}$ thành nửa đường chéo đáy $OB$."],
+      "reviewSuggestions": ["Kiểm tra lại $OB = \\frac{AB}{\\sqrt{2}} = 3$ trước khi gán tọa độ."]
+    },
+    {
+      "id": "sol-math12-hy-2026-ck1-q15",
+      "questionId": "math12-hy-2026-ck1-q15",
+      "recognition": "Dùng sơ đồ Ven cho $50$ học sinh: giỏi cả hai $10$, chỉ Ngoại ngữ $10$, chỉ Tin học $5$.",
+      "detailedSteps": [
+        { "order": 1, "title": "Tính xác suất từng ý", "explanation": "a) $\\frac{10}{50} = 0{,}2$ (Đúng). b) $\\frac{20 + 15 - 10}{50} = 0{,}5 \\ne 0{,}7$ (Sai). c) Chỉ giỏi Ngoại ngữ: $\\frac{20 - 10}{50} = 0{,}2 \\ne 0{,}3$ (Sai). d) $\\frac{20}{50} = 0{,}4$ (Đúng)." }
+      ],
+      "finalAnswer": "a: Đ; b: S; c: S; d: Đ",
+      "commonMistakes": ["Quên trừ phần giao $10$ khi tính xác suất biến cố hợp $P(A \\cup B)$."],
+      "reviewSuggestions": ["Áp dụng $P(A \\cup B) = P(A) + P(B) - P(A \\cap B)$."]
+    },
+    {
+      "id": "sol-math12-hy-2026-ck1-q16",
+      "questionId": "math12-hy-2026-ck1-q16",
+      "recognition": "Cả hai khối đều có $n = 540$ học sinh. Tính khoảng biến thiên, $Q_1, Q_3$, số trung bình và độ lệch chuẩn.",
+      "detailedSteps": [
+        { "order": 1, "title": "Xét ý a), b)", "explanation": "a) $R = 10 - 1 = 9$ (Đúng). b) Khối 10: $n/4 = 135 \\Rightarrow Q_1 \\approx 5{,}077$; $3n/4 = 405 \\Rightarrow Q_3 \\approx 7{,}490$; suy ra $\\Delta Q_{K10} \\approx 2{,}41$ (Đúng)." },
+        { "order": 2, "title": "Xét ý c), d)", "explanation": "c) Khối 11: $\\bar{x}_{11} = \\frac{2678}{540} \\approx 4{,}96 \\ne 4{,}83$ (Sai). d) Độ lệch chuẩn khối 10 là $s_{10} \\approx 1{,}59 < s_{11} \\approx 1{,}77$, nên điểm khối 10 đồng đều hơn (Đúng)." }
+      ],
+      "finalAnswer": "a: Đ; b: Đ; c: S; d: Đ",
+      "commonMistakes": ["Kết luận khối có độ lệch chuẩn lớn hơn là đồng đều hơn."],
+      "reviewSuggestions": ["Độ lệch chuẩn càng nhỏ thì dữ liệu càng tập trung và đồng đều."]
+    },
+    {
+      "id": "sol-math12-hy-2026-ck1-q17",
+      "questionId": "math12-hy-2026-ck1-q17",
+      "recognition": "Hàm lợi nhuận $L(x) = x\\cdot p(x) - C(x)$ trên $[0; 100]$.",
+      "detailedSteps": [{ "order": 1, "title": "Tìm cực đại của $L(x)$", "explanation": "$L(x) = -0{,}01x^3 + 75x - 100$. Có $L'(x) = -0{,}03x^2 + 75 = 0 \\Leftrightarrow x = 50$ (nhận trên $(0; 100)$). Vì $L'$ đổi dấu $+$ sang $-$ tại $x = 50$ nên $L(x)$ lớn nhất khi $x = 50$ tấn." }],
+      "finalAnswer": "50",
+      "commonMistakes": ["Quên nhân $x$ vào giá bán mỗi tấn $p(x)$."],
+      "reviewSuggestions": ["Doanh thu luôn bằng $x \\cdot p(x)$."]
+    },
+    {
+      "id": "sol-math12-hy-2026-ck1-q18",
+      "questionId": "math12-hy-2026-ck1-q18",
+      "recognition": "Vì $M$ nằm giữa $B, C$ và $2BM = MC$ nên $\\overrightarrow{BM} = \\frac{1}{3}\\overrightarrow{BC}$.",
+      "detailedSteps": [{ "order": 1, "title": "Tính $\\overrightarrow{AM}$", "explanation": "$\\overrightarrow{AM} = \\frac{2}{3}\\overrightarrow{AB} + \\frac{1}{3}\\overrightarrow{AC} = (2 - 1;\\; -2 + 1;\\; 2 - 3) = (1; -1; -1)$. Vậy $26a + b - 2001c = 26(1) + (-1) - 2001(-1) = 2026$." }],
+      "finalAnswer": "2026",
+      "commonMistakes": ["Đảo nhầm tỉ lệ $\\frac{2}{3}$ và $\\frac{1}{3}$ (nếu $2BM = MC$ thì $M$ gần $B$ hơn nên trọng số của $B$ lớn hơn)."],
+      "reviewSuggestions": ["Kiểm tra lại bằng điểm gần đầu nào thì trọng số đầu đó lớn hơn."]
+    },
+    {
+      "id": "sol-math12-hy-2026-ck1-q19",
+      "questionId": "math12-hy-2026-ck1-q19",
+      "recognition": "Chỉ có $3$ chu trình Hamilton phân biệt (theo thứ tự đi và ngược lại) xuất phát từ $A$.",
+      "detailedSteps": [{ "order": 1, "title": "Liệt kê đủ 3 chu trình", "explanation": "$A - B - C - D - A = 42 + 34 + 35 + 30 = 141$; $A - B - D - C - A = 42 + 20 + 35 + 15 = 112$; $A - C - B - D - A = 15 + 34 + 20 + 30 = 99$. Thời gian ngắn nhất là $99$ phút." }],
+      "finalAnswer": "99",
+      "commonMistakes": ["Chọn đường tham lam $A \\to C \\to D \\to B \\to A = 112$ thay vì so sánh hết cả 3 chu trình."],
+      "reviewSuggestions": ["Với 4 đỉnh chỉ có đúng 3 chu trình, luôn liệt kê đủ để không bỏ sót đáp án tối ưu."]
+    },
+    {
+      "id": "sol-math12-hy-2026-ck1-q20",
+      "questionId": "math12-hy-2026-ck1-q20",
+      "recognition": "Viết $y = x - 3 + \\frac{1}{x + 1}$ để đạo hàm nhanh.",
+      "detailedSteps": [
+        { "order": 1, "title": "Tìm hai điểm cực trị", "explanation": "$y' = 1 - \\frac{1}{(x + 1)^2} = 0 \\Leftrightarrow x = 0$ hoặc $x = -2$. Hai điểm cực trị là $A(0; -2)$ và $B(-2; -6)$." },
+        { "order": 2, "title": "Tính diện tích $\\Delta MAB$", "explanation": "$\\overrightarrow{AB} = (-2; -4)$, $\\overrightarrow{AM} = (1; -1)$. Suy ra $S_{MAB} = \\frac{1}{2}|(-2)(-1) - (-4)(1)| = \\frac{1}{2}\\cdot 6 = 3$." }
+      ],
+      "finalAnswer": "3",
+      "commonMistakes": ["Quên chia $2$ trong công thức tính diện tích tam giác bằng định thức vectơ."],
+      "reviewSuggestions": ["$S_{\\Delta MAB} = \\frac{1}{2}|x_1 y_2 - x_2 y_1|$."]
+    },
+    {
+      "id": "sol-math12-hy-2026-ck1-q21",
+      "questionId": "math12-hy-2026-ck1-q21",
+      "recognition": "Chiếu phương trình cân bằng lực lên phương thẳng đứng.",
+      "detailedSteps": [{ "order": 1, "title": "Tính lực căng $F$", "explanation": "Thành phần thẳng đứng của mỗi sợi dây là $F\\sin 45^\\circ$. Cân bằng với trọng lượng $80\\text{ kN}$: $4F\\sin 45^\\circ = 80 \\Rightarrow F = \\frac{20}{\\frac{\\sqrt{2}}{2}} = 20\\sqrt{2} \\approx 28{,}3\\text{ kN}$." }],
+      "finalAnswer": "28,3",
+      "commonMistakes": ["Dùng nhầm $F = 80/4 = 20$ mà bỏ qua góc nghiêng $45^\\circ$."],
+      "reviewSuggestions": ["Mọi bài treo cáp đều chiếu tổng các lực lên phương thẳng đứng $Oz$."]
+    },
+    {
+      "id": "sol-math12-hy-2026-ck1-q22",
+      "questionId": "math12-hy-2026-ck1-q22",
+      "recognition": "Gắn hệ trục $Oxyz$ với $A(0;0;0)$, $B(1;0;0)$, $C\\left(\\frac{1}{2}; \\frac{\\sqrt{3}}{2}; 0\\right)$, $S(0;0;h)$.",
+      "detailedSteps": [
+        { "order": 1, "title": "Tìm $h$ từ $\\overrightarrow{AN}\\cdot\\overrightarrow{CM} = 0$", "explanation": "Từ $SM = 3MB$: $M\\left(\\frac{3}{4}; 0; \\frac{h}{4}\\right)$. Từ $NC = 2NS$: $N\\left(\\frac{1}{6}; \\frac{\\sqrt{3}}{6}; \\frac{2h}{3}\\right)$. Có $\\overrightarrow{AN}\\cdot\\overrightarrow{CM} = \\frac{1}{24} - \\frac{1}{4} + \\frac{h^2}{6} = 0 \\Rightarrow h^2 = \\frac{5}{4} \\Rightarrow h = \\frac{\\sqrt{5}}{2}$." },
+        { "order": 2, "title": "Tính thể tích $S.ABC$", "explanation": "$V = \\frac{1}{3}\\cdot\\frac{\\sqrt{3}}{4}\\cdot\\frac{\\sqrt{5}}{2} = \\frac{\\sqrt{15}}{24} \\approx 0{,}16$." }
+      ],
+      "finalAnswer": "0,16",
+      "commonMistakes": ["Đảo nhầm tỉ lệ vị trí điểm $M$ trên $SB$ và $N$ trên $SC$."],
+      "reviewSuggestions": ["Chuyển điều kiện vuông góc hai đường chéo nhau sang tích vô hướng bằng phương pháp tọa độ."]
+    }
+  ]
+}

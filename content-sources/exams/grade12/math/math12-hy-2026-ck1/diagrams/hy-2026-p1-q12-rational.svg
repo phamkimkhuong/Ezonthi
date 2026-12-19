@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 290 270" width="290" height="270" font-family="Arial, sans-serif">
+  <rect width="290" height="270" fill="#ffffff" rx="8"/>
+  <!-- Origin O(110, 185), scale = 34 px/unit -->
+  <!-- y = (2x - 1)/(x - 1) = 2 + 1/(x - 1): VA x = 1 (144), HA y = 2 (117), passes (0,1)->(110,151) and (2,3)->(178,83) -->
+  <!-- Asymptotes -->
+  <line x1="144" y1="20" x2="144" y2="254" stroke="#64748b" stroke-width="1.3" stroke-dasharray="5,4"/>
+  <line x1="18" y1="117" x2="272" y2="117" stroke="#64748b" stroke-width="1.3" stroke-dasharray="5,4"/>
+  <!-- Guide for (2, 3) -->
+  <line x1="178" y1="83" x2="178" y2="185" stroke="#94a3b8" stroke-width="1.1" stroke-dasharray="3,3"/>
+  <line x1="110" y1="83" x2="178" y2="83" stroke="#94a3b8" stroke-width="1.1" stroke-dasharray="3,3"/>
+  <!-- Axes -->
+  <line x1="18" y1="185" x2="274" y2="185" stroke="#1e293b" stroke-width="1.5"/>
+  <polygon points="274,185 265,180 265,190" fill="#1e293b"/>
+  <line x1="110" y1="254" x2="110" y2="20" stroke="#1e293b" stroke-width="1.5"/>
+  <polygon points="110,20 105,29 115,29" fill="#1e293b"/>
+  <!-- Left branch: x in [-2.6, 0.75] -->
+  <polyline points="21.6,126.4 42,128.3 59,130.6 76,134.0 93,139.7 110,151.0 118.5,162.3 127,185.0 132.1,213.3 135.5,253.0" fill="none" stroke="#2563eb" stroke-width="2.2" stroke-linejoin="round"/>
+  <!-- Right branch: x in [1.26, 4.7] -->
+  <polyline points="156.2,21.0 160.2,45.8 164.4,61.6 169.5,73.5 178.0,83.0 188.2,91.5 198.4,97.2 212.0,102.0 229.0,105.7 246.0,107.9 270.0,109.9" fill="none" stroke="#2563eb" stroke-width="2.2" stroke-linejoin="round"/>
+  <!-- Key points -->
+  <circle cx="110" cy="151" r="2.8" fill="#2563eb"/>
+  <circle cx="178" cy="83" r="2.8" fill="#dc2626"/>
+  <!-- Labels -->
+  <text x="266" y="203" font-size="14" font-style="italic" fill="#0f172a">x</text>
+  <text x="94" y="28" font-size="14" font-style="italic" fill="#0f172a">y</text>
+  <text x="94" y="202" font-size="13" font-style="italic" fill="#0f172a">O</text>
+  <text x="95" y="155" font-size="13" fill="#0f172a">1</text>
+  <text x="95" y="114" font-size="13" fill="#0f172a">2</text>
+  <text x="95" y="87" font-size="13" fill="#0f172a">3</text>
+  <text x="148" y="202" font-size="13" fill="#0f172a">1</text>
+  <text x="174" y="202" font-size="13" fill="#0f172a">2</text>
+</svg>
