@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 260" width="420" height="260" font-family="system-ui, -apple-system, sans-serif">
+  <rect width="420" height="260" rx="12" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+  <!-- Origin (70, 210); x: 1 hour = 24px (12 -> 358); y: 1 m = 60px (2.5 -> 60) -->
+  <!-- Axes -->
+  <line x1="70" y1="210" x2="386" y2="210" stroke="#1e293b" stroke-width="1.6"/>
+  <polygon points="386,210 377,206 377,214" fill="#1e293b"/>
+  <text x="372" y="232" font-size="13" fill="#0f172a"><tspan font-style="italic">t</tspan> (giờ)</text>
+  <line x1="70" y1="210" x2="70" y2="28" stroke="#1e293b" stroke-width="1.6"/>
+  <polygon points="70,28 66,37 74,37" fill="#1e293b"/>
+  <text x="80" y="38" font-size="13" fill="#0f172a"><tspan font-style="italic">h</tspan> (m)</text>
+  <!-- Dashed guides for (12; 2.5) -->
+  <line x1="70" y1="60" x2="358" y2="60" stroke="#64748b" stroke-width="1.2" stroke-dasharray="5,4"/>
+  <line x1="358" y1="60" x2="358" y2="210" stroke="#64748b" stroke-width="1.2" stroke-dasharray="5,4"/>
+  <!-- Curve h(t) = -t^3/432 + t^2/24 + 0.5 -->
+  <!-- (0,0.5)->(70,180), (2,0.648)->(118,171), (4,1.019)->(166,149), (6,1.5)->(214,120), (8,1.981)->(262,91), (10,2.352)->(310,69), (12,2.5)->(358,60) -->
+  <path d="M 70 180 C 122 180, 166 150, 214 120 C 262 90, 306 60, 358 60" fill="none" stroke="#0284c7" stroke-width="2.6" stroke-linecap="round"/>
+  <circle cx="70" cy="180" r="3" fill="#0284c7"/>
+  <circle cx="358" cy="60" r="3.5" fill="#0f172a"/>
+  <!-- Ticks -->
+  <g font-size="12" fill="#334155" text-anchor="middle">
+    <text x="70" y="229">0</text>
+    <text x="118" y="229">2</text>
+    <text x="166" y="229">4</text>
+    <text x="214" y="229">6</text>
+    <text x="262" y="229">8</text>
+    <text x="310" y="229">10</text>
+    <text x="358" y="229">12</text>
+  </g>
+  <g font-size="12" fill="#334155" text-anchor="end">
+    <text x="61" y="184">0,5</text>
+    <text x="61" y="154">1</text>
+    <text x="61" y="124">1,5</text>
+    <text x="61" y="94">2</text>
+    <text x="61" y="64">2,5</text>
+  </g>
+</svg>

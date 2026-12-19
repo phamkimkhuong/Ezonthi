@@ -1,0 +1,1032 @@
+{
+  "schemaVersion": "1.0.0",
+  "exam": {
+    "id": "math12-bn-2025-ck2",
+    "subjectId": "math",
+    "title": "Kiểm tra Cuối học kỳ II",
+    "duration": 90,
+    "kind": "final",
+    "focus": "mixed",
+    "semester": 2,
+    "province": "Bắc Ninh",
+    "sourceOrganization": "Sở GD&ĐT Bắc Ninh",
+    "academicYear": "2024–2025",
+    "examOrigin": "official_reference",
+    "seriesOrder": 2,
+    "scopeTopicIds": [
+      "math12-t01",
+      "math12-t02",
+      "math12-t04",
+      "math12-t05",
+      "math12-t06"
+    ],
+    "totalPoints": 10,
+    "formCode": "101",
+    "blueprintId": "math12-blueprint-bac-ninh-2025-ck2",
+    "assessmentVersion": "1.0.0",
+    "resultReleasePolicy": "after_submit",
+    "sourceDocuments": [
+      {
+        "id": "page-1",
+        "label": "Trang 1",
+        "path": "exams/grade12/math/math12-bn-2025-ck2/page-1.webp",
+        "kind": "exam_page",
+        "pageNumber": 1
+      },
+      {
+        "id": "page-2",
+        "label": "Trang 2",
+        "path": "exams/grade12/math/math12-bn-2025-ck2/page-2.webp",
+        "kind": "exam_page",
+        "pageNumber": 2
+      },
+      {
+        "id": "page-3",
+        "label": "Trang 3",
+        "path": "exams/grade12/math/math12-bn-2025-ck2/page-3.webp",
+        "kind": "exam_page",
+        "pageNumber": 3
+      },
+      {
+        "id": "page-4",
+        "label": "Trang 4",
+        "path": "exams/grade12/math/math12-bn-2025-ck2/page-4.webp",
+        "kind": "exam_page",
+        "pageNumber": 4
+      }
+    ],
+    "instructions": [
+      "Đề chính thức Sở GD&ĐT Bắc Ninh năm học 2024–2025 – Mã đề 101.",
+      "Cấu trúc chuẩn mới: Phần I gồm 12 câu nhiều lựa chọn (3,0đ); Phần II gồm 4 câu Đúng/Sai (4,0đ); Phần III gồm 6 câu trả lời ngắn (3,0đ).",
+      "Thời gian làm bài 90 phút, không kể thời gian phát đề."
+    ],
+    "questionIds": [
+      "math12-bn-2025-ck2-q01",
+      "math12-bn-2025-ck2-q02",
+      "math12-bn-2025-ck2-q03",
+      "math12-bn-2025-ck2-q04",
+      "math12-bn-2025-ck2-q05",
+      "math12-bn-2025-ck2-q06",
+      "math12-bn-2025-ck2-q07",
+      "math12-bn-2025-ck2-q08",
+      "math12-bn-2025-ck2-q09",
+      "math12-bn-2025-ck2-q10",
+      "math12-bn-2025-ck2-q11",
+      "math12-bn-2025-ck2-q12",
+      "math12-bn-2025-ck2-q13",
+      "math12-bn-2025-ck2-q14",
+      "math12-bn-2025-ck2-q15",
+      "math12-bn-2025-ck2-q16",
+      "math12-bn-2025-ck2-q17",
+      "math12-bn-2025-ck2-q18",
+      "math12-bn-2025-ck2-q19",
+      "math12-bn-2025-ck2-q20",
+      "math12-bn-2025-ck2-q21",
+      "math12-bn-2025-ck2-q22"
+    ],
+    "createdAt": "2026-12-19T08:56:00.000Z",
+    "dataSource": "r2",
+    "externalDataPath": "exams/grade12/math/math12-bn-2025-ck2/exam.json"
+  },
+  "blueprint": {
+    "id": "math12-blueprint-bac-ninh-2025-ck2",
+    "subjectId": "math",
+    "title": "Kiểm tra Cuối học kỳ II – Sở GD&ĐT Bắc Ninh (2024–2025)",
+    "kind": "final",
+    "focus": "mixed",
+    "semester": 2,
+    "duration": 90,
+    "totalPoints": 10,
+    "scopeTopicIds": [
+      "math12-t01",
+      "math12-t02",
+      "math12-t04",
+      "math12-t05",
+      "math12-t06"
+    ],
+    "topicWeights": {
+      "math12-t01": 0.05,
+      "math12-t02": 0.05,
+      "math12-t04": 0.275,
+      "math12-t05": 0.425,
+      "math12-t06": 0.2
+    },
+    "outcomeIds": [
+      "out-math12-m1-01",
+      "out-math12-m1-03",
+      "out-math12-m2-03",
+      "out-math12-m4-01",
+      "out-math12-m4-02",
+      "out-math12-m4-03",
+      "out-math12-m5-01",
+      "out-math12-m5-02",
+      "out-math12-m5-03",
+      "out-math12-m5-04",
+      "out-math12-m6-01"
+    ],
+    "competencyWeights": {
+      "mathematical_reasoning": 0.4,
+      "mathematical_problem_solving": 0.45,
+      "mathematical_modeling": 0.15
+    },
+    "difficultyWeights": {
+      "easy": 0.3,
+      "medium": 0.5,
+      "hard": 0.2
+    },
+    "sections": [
+      {
+        "id": "mcq",
+        "title": "Phần I. Trắc nghiệm nhiều lựa chọn",
+        "itemCount": 12,
+        "points": 3,
+        "responseType": "multiple_choice"
+      },
+      {
+        "id": "tf",
+        "title": "Phần II. Trắc nghiệm Đúng/Sai",
+        "itemCount": 4,
+        "points": 4,
+        "responseType": "true_false_cluster"
+      },
+      {
+        "id": "short",
+        "title": "Phần III. Trả lời ngắn",
+        "itemCount": 6,
+        "points": 3,
+        "responseType": "short_answer"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "math12-bn-2025-ck2-q01",
+      "subjectId": "math",
+      "topicId": "math12-t04",
+      "questionTypeId": "math12-qt13",
+      "content": "Diện tích hình phẳng giới hạn bởi hai đồ thị hàm số $y = 4x - x^2$ và $y = 2x$ bằng",
+      "options": [
+        "A. $4$.",
+        "B. $\\frac{2}{3}$.",
+        "C. $\\frac{4}{3}$.",
+        "D. $\\frac{16}{3}$."
+      ],
+      "responseType": "single_choice",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Bắc Ninh",
+      "year": 2025,
+      "correctAnswer": "C",
+      "acceptedAnswers": ["C", "c"],
+      "validatorType": "choice",
+      "points": 0.25,
+      "outcomeIds": ["out-math12-m4-03"],
+      "competency": "mathematical_problem_solving",
+      "cognitiveLevel": "understanding",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "math12-bn-2025-ck2-q02",
+      "subjectId": "math",
+      "topicId": "math12-t06",
+      "questionTypeId": "math12-qt18",
+      "content": "Cho $A$ và $B$ là hai biến cố cùng liên quan đến một phép thử. Biết $P(A) = 0{,}4$; $P(B) = 0{,}5$ và $P(AB) = 0{,}3$. Xác suất của biến cố $A \\cup B$ bằng bao nhiêu?",
+      "options": [
+        "A. $0{,}4$.",
+        "B. $0{,}2$.",
+        "C. $0{,}6$.",
+        "D. $0{,}65$."
+      ],
+      "responseType": "single_choice",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Bắc Ninh",
+      "year": 2025,
+      "correctAnswer": "C",
+      "acceptedAnswers": ["C", "c"],
+      "validatorType": "choice",
+      "points": 0.25,
+      "outcomeIds": ["out-math12-m6-01"],
+      "competency": "mathematical_reasoning",
+      "cognitiveLevel": "recognition",
+      "estimatedSeconds": 30
+    },
+    {
+      "id": "math12-bn-2025-ck2-q03",
+      "subjectId": "math",
+      "topicId": "math12-t02",
+      "questionTypeId": "math12-qt08",
+      "content": "Trong không gian với hệ tọa độ $Oxyz$, cho hai điểm $A(1; 1; -2)$ và $B(2; 2; 1)$. Vectơ $\\overrightarrow{AB}$ có tọa độ là",
+      "options": [
+        "A. $(1; 1; 3)$.",
+        "B. $(3; 1; 1)$.",
+        "C. $(3; 3; -1)$.",
+        "D. $(-1; -1; -3)$."
+      ],
+      "responseType": "single_choice",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Bắc Ninh",
+      "year": 2025,
+      "correctAnswer": "A",
+      "acceptedAnswers": ["A", "a"],
+      "validatorType": "choice",
+      "points": 0.25,
+      "outcomeIds": ["out-math12-m2-03"],
+      "competency": "mathematical_problem_solving",
+      "cognitiveLevel": "recognition",
+      "estimatedSeconds": 25
+    },
+    {
+      "id": "math12-bn-2025-ck2-q04",
+      "subjectId": "math",
+      "topicId": "math12-t04",
+      "questionTypeId": "math12-qt12",
+      "content": "Nếu $\\int_1^2 f(x)\\,dx = 1$ và $\\int_0^2 f(x)\\,dx = 2$ thì $\\int_0^1 f(x)\\,dx$ bằng",
+      "options": [
+        "A. $1$.",
+        "B. $3$.",
+        "C. $-1$.",
+        "D. $2$."
+      ],
+      "responseType": "single_choice",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Bắc Ninh",
+      "year": 2025,
+      "correctAnswer": "A",
+      "acceptedAnswers": ["A", "a"],
+      "validatorType": "choice",
+      "points": 0.25,
+      "outcomeIds": ["out-math12-m4-02"],
+      "competency": "mathematical_reasoning",
+      "cognitiveLevel": "recognition",
+      "estimatedSeconds": 25
+    },
+    {
+      "id": "math12-bn-2025-ck2-q05",
+      "subjectId": "math",
+      "topicId": "math12-t05",
+      "questionTypeId": "math12-qt14",
+      "content": "Trong không gian với hệ tọa độ $Oxyz$, mặt phẳng có phương trình nào sau đây nhận $\\vec{n} = (1; 2; 3)$ làm vectơ pháp tuyến?",
+      "options": [
+        "A. $y + 2z + 3 = 0$.",
+        "B. $x + 2z + 3 = 0$.",
+        "C. $x + 2y + 3 = 0$.",
+        "D. $x + 2y + 3z = 0$."
+      ],
+      "responseType": "single_choice",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Bắc Ninh",
+      "year": 2025,
+      "correctAnswer": "D",
+      "acceptedAnswers": ["D", "d"],
+      "validatorType": "choice",
+      "points": 0.25,
+      "outcomeIds": ["out-math12-m5-01"],
+      "competency": "mathematical_reasoning",
+      "cognitiveLevel": "recognition",
+      "estimatedSeconds": 20
+    },
+    {
+      "id": "math12-bn-2025-ck2-q06",
+      "subjectId": "math",
+      "topicId": "math12-t05",
+      "questionTypeId": "math12-qt17",
+      "content": "Trong không gian với hệ tọa độ $Oxyz$, cho mặt cầu $(S)$ có tâm $I(0; -2; 1)$ và bán kính $R = 5$. Phương trình của $(S)$ là",
+      "options": [
+        "A. $x^2 + (y - 2)^2 + (z + 1)^2 = 5$.",
+        "B. $x^2 + (y - 2)^2 + (z + 1)^2 = 25$.",
+        "C. $x^2 + (y + 2)^2 + (z - 1)^2 = 25$.",
+        "D. $x^2 + (y + 2)^2 + (z - 1)^2 = 5$."
+      ],
+      "responseType": "single_choice",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Bắc Ninh",
+      "year": 2025,
+      "correctAnswer": "C",
+      "acceptedAnswers": ["C", "c"],
+      "validatorType": "choice",
+      "points": 0.25,
+      "outcomeIds": ["out-math12-m5-04"],
+      "competency": "mathematical_reasoning",
+      "cognitiveLevel": "recognition",
+      "estimatedSeconds": 25
+    },
+    {
+      "id": "math12-bn-2025-ck2-q07",
+      "subjectId": "math",
+      "topicId": "math12-t02",
+      "questionTypeId": "math12-qt08",
+      "content": "Trong không gian với hệ tọa độ $Oxyz$, cho hai vectơ $\\vec{u} = (-1; 1; -2)$, $\\vec{v} = (3; 0; 2)$. Độ dài của vectơ $\\vec{u} + \\vec{v}$ bằng bao nhiêu?",
+      "options": [
+        "A. $\\sqrt{5}$.",
+        "B. $\\frac{\\sqrt{5}}{2}$.",
+        "C. $\\sqrt{33}$.",
+        "D. $\\sqrt{6} + \\sqrt{13}$."
+      ],
+      "responseType": "single_choice",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Bắc Ninh",
+      "year": 2025,
+      "correctAnswer": "A",
+      "acceptedAnswers": ["A", "a"],
+      "validatorType": "choice",
+      "points": 0.25,
+      "outcomeIds": ["out-math12-m2-03"],
+      "competency": "mathematical_problem_solving",
+      "cognitiveLevel": "recognition",
+      "estimatedSeconds": 30
+    },
+    {
+      "id": "math12-bn-2025-ck2-q08",
+      "subjectId": "math",
+      "topicId": "math12-t01",
+      "questionTypeId": "math12-qt03",
+      "content": "Tiệm cận đứng của đồ thị hàm số $y = \\frac{3x + 1}{x - 2}$ là đường thẳng có phương trình",
+      "options": [
+        "A. $x = 3$.",
+        "B. $x = 2$.",
+        "C. $y = 3$.",
+        "D. $y = 2$."
+      ],
+      "responseType": "single_choice",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Bắc Ninh",
+      "year": 2025,
+      "correctAnswer": "B",
+      "acceptedAnswers": ["B", "b"],
+      "validatorType": "choice",
+      "points": 0.25,
+      "outcomeIds": ["out-math12-m1-03"],
+      "competency": "mathematical_reasoning",
+      "cognitiveLevel": "recognition",
+      "estimatedSeconds": 20
+    },
+    {
+      "id": "math12-bn-2025-ck2-q09",
+      "subjectId": "math",
+      "topicId": "math12-t06",
+      "questionTypeId": "math12-qt18",
+      "content": "Cho hai biến cố $A$ và $B$ cùng liên quan đến một phép thử. Biết $P(A) = 0{,}6$, $P(B) = 0{,}7$ và $P(A \\cap B) = 0{,}3$. Xác suất $P(A \\mid B)$ bằng bao nhiêu?",
+      "options": [
+        "A. $\\frac{1}{7}$.",
+        "B. $\\frac{3}{7}$.",
+        "C. $\\frac{6}{7}$.",
+        "D. $\\frac{1}{2}$."
+      ],
+      "responseType": "single_choice",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Bắc Ninh",
+      "year": 2025,
+      "correctAnswer": "B",
+      "acceptedAnswers": ["B", "b"],
+      "validatorType": "choice",
+      "points": 0.25,
+      "outcomeIds": ["out-math12-m6-01"],
+      "competency": "mathematical_problem_solving",
+      "cognitiveLevel": "recognition",
+      "estimatedSeconds": 25
+    },
+    {
+      "id": "math12-bn-2025-ck2-q10",
+      "subjectId": "math",
+      "topicId": "math12-t04",
+      "questionTypeId": "math12-qt11",
+      "content": "Họ nguyên hàm của hàm số $f(x) = \\cos x - \\frac{1}{\\sin^2 x}$ là",
+      "options": [
+        "A. $-\\sin x + \\cot x + C$.",
+        "B. $\\sin x - \\cot x + C$.",
+        "C. $-\\sin x - \\cot x + C$.",
+        "D. $\\sin x + \\cot x + C$."
+      ],
+      "responseType": "single_choice",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Bắc Ninh",
+      "year": 2025,
+      "correctAnswer": "D",
+      "acceptedAnswers": ["D", "d"],
+      "validatorType": "choice",
+      "points": 0.25,
+      "outcomeIds": ["out-math12-m4-01"],
+      "competency": "mathematical_reasoning",
+      "cognitiveLevel": "understanding",
+      "estimatedSeconds": 35
+    },
+    {
+      "id": "math12-bn-2025-ck2-q11",
+      "subjectId": "math",
+      "topicId": "math12-t05",
+      "questionTypeId": "math12-qt15",
+      "content": "Trong không gian với hệ tọa độ $Oxyz$, cho đường thẳng $d: \\frac{x + 1}{2} = \\frac{y - 1}{1} = \\frac{z - 2}{3}$ và mặt phẳng $(P): x - y - z - 1 = 0$. Gọi $\\Delta$ là đường thẳng đi qua điểm $A(1; 1; -2)$, song song với $(P)$ và cắt $d$. Phương trình của $\\Delta$ là",
+      "options": [
+        "A. $\\frac{x - 1}{2} = \\frac{y - 1}{1} = \\frac{z + 2}{1}$.",
+        "B. $\\frac{x - 1}{8} = \\frac{y - 1}{3} = \\frac{z + 2}{5}$.",
+        "C. $\\frac{x - 1}{1} = \\frac{y - 1}{-1} = \\frac{z + 2}{-1}$.",
+        "D. $\\frac{x - 1}{2} = \\frac{y - 1}{1} = \\frac{z + 2}{3}$."
+      ],
+      "responseType": "single_choice",
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "Bắc Ninh",
+      "year": 2025,
+      "correctAnswer": "B",
+      "acceptedAnswers": ["B", "b"],
+      "validatorType": "choice",
+      "points": 0.25,
+      "outcomeIds": ["out-math12-m5-02"],
+      "competency": "mathematical_problem_solving",
+      "cognitiveLevel": "application",
+      "estimatedSeconds": 90
+    },
+    {
+      "id": "math12-bn-2025-ck2-q12",
+      "subjectId": "math",
+      "topicId": "math12-t01",
+      "questionTypeId": "math12-qt01",
+      "content": "Cho hàm số $y = f(x)$ có bảng biến thiên như hình bên. Hàm số $y = f(x)$ đồng biến trên khoảng nào sau đây?",
+      "options": [
+        "A. $(-\\infty; 1)$.",
+        "B. $(-2; 0)$.",
+        "C. $(2; +\\infty)$.",
+        "D. $(-1; 0)$."
+      ],
+      "responseType": "single_choice",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Bắc Ninh",
+      "year": 2025,
+      "correctAnswer": "D",
+      "acceptedAnswers": ["D", "d"],
+      "validatorType": "choice",
+      "points": 0.25,
+      "outcomeIds": ["out-math12-m1-01"],
+      "competency": "mathematical_reasoning",
+      "cognitiveLevel": "recognition",
+      "estimatedSeconds": 25,
+      "media": [
+        {
+          "id": "math12-bn-2025-ck2-q12-img",
+          "type": "diagram",
+          "src": "exams/grade12/math/math12-bn-2025-ck2/diagrams/bn-2025-p1-q12-bbt.svg",
+          "alt": "Bảng biến thiên hàm số có tiệm cận đứng x = -1, nghịch biến trên (-vô cực; -2) và (0; +vô cực), đồng biến trên (-2; -1) và (-1; 0)",
+          "caption": "Bảng biến thiên hàm số y = f(x).",
+          "width": 460,
+          "height": 190
+        }
+      ]
+    },
+    {
+      "id": "math12-bn-2025-ck2-q13",
+      "subjectId": "math",
+      "topicId": "math12-t06",
+      "questionTypeId": "math12-qt18",
+      "content": "Một hộp có chứa $5$ quả cầu màu xanh và $6$ quả cầu màu đỏ. Bạn Bắc lấy ngẫu nhiên một quả cầu bất kì trong hộp đó (không trả lại). Sau đó bạn Ninh lấy ngẫu nhiên một quả cầu bất kì trong số những quả cầu còn lại trong hộp. Trong mỗi ý a), b), c), d) chọn Đúng hoặc Sai:",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Bắc Ninh",
+      "year": 2025,
+      "responseType": "true_false_cluster",
+      "points": 1,
+      "outcomeIds": ["out-math12-m6-01"],
+      "competency": "mathematical_problem_solving",
+      "cognitiveLevel": "understanding",
+      "estimatedSeconds": 120,
+      "correctAnswer": "a: Đ; b: Đ; c: S; d: Đ",
+      "acceptedAnswers": ["a: Đ; b: Đ; c: S; d: Đ", "ĐĐSĐ", "DDSD"],
+      "validatorType": "exact",
+      "answerSchema": {
+        "type": "true-false-cluster",
+        "proofImageRequired": false,
+        "autoCheckMode": "exact",
+        "scoringMode": "per_field",
+        "fieldWeights": { "a": 1, "b": 1, "c": 1, "d": 1 },
+        "fields": [
+          { "key": "a", "label": "a) Tổng số quả cầu trong hộp ban đầu là $11$ (quả).", "valueType": "choice", "required": true },
+          { "key": "b", "label": "b) Xác suất để bạn Bắc lấy được quả cầu màu xanh là $\\frac{5}{11}$.", "valueType": "choice", "required": true },
+          { "key": "c", "label": "c) Nếu bạn Bắc lấy được quả cầu màu xanh thì xác suất để bạn Ninh lấy được quả cầu màu đỏ là $\\frac{6}{11}$.", "valueType": "choice", "required": true },
+          { "key": "d", "label": "d) Xác suất để bạn Bắc lấy được quả cầu màu xanh và bạn Ninh lấy được quả cầu màu đỏ là $\\frac{3}{11}$.", "valueType": "choice", "required": true }
+        ]
+      },
+      "correctFinalAnswer": { "a": "Đ", "b": "Đ", "c": "S", "d": "Đ" },
+      "acceptedFinalAnswers": [
+        { "a": "Đ", "b": "Đ", "c": "S", "d": "Đ" },
+        { "a": "D", "b": "D", "c": "S", "d": "D" }
+      ]
+    },
+    {
+      "id": "math12-bn-2025-ck2-q14",
+      "subjectId": "math",
+      "topicId": "math12-t04",
+      "questionTypeId": "math12-qt13",
+      "content": "Cho hình phẳng $(H)$ giới hạn bởi $\\frac{1}{4}$ đường tròn có bán kính $R = 2$, đường cong $y = \\sqrt{4 - x}$ và trục hoành. Hình phẳng $(H)$ được chia thành $2$ miền có diện tích là $S_1$ và $S_2$ như hình vẽ. Trong mỗi ý a), b), c), d) chọn Đúng hoặc Sai:",
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "Bắc Ninh",
+      "year": 2025,
+      "responseType": "true_false_cluster",
+      "points": 1,
+      "outcomeIds": ["out-math12-m4-03"],
+      "competency": "mathematical_problem_solving",
+      "cognitiveLevel": "understanding",
+      "estimatedSeconds": 150,
+      "correctAnswer": "a: Đ; b: Đ; c: S; d: S",
+      "acceptedAnswers": ["a: Đ; b: Đ; c: S; d: S", "ĐĐSS", "DDSS"],
+      "validatorType": "exact",
+      "media": [
+        {
+          "id": "math12-bn-2025-ck2-q14-img",
+          "type": "diagram",
+          "src": "exams/grade12/math/math12-bn-2025-ck2/diagrams/bn-2025-p2-q2-area.svg",
+          "alt": "Hình phẳng H gồm S1 là một phần tư hình tròn bán kính 2 bên trái trục tung và S2 dưới đường cong y = sqrt(4-x) trên [0; 4]",
+          "caption": "Hình phẳng (H) gồm hai miền S₁ và S₂.",
+          "width": 400,
+          "height": 220
+        }
+      ],
+      "answerSchema": {
+        "type": "true-false-cluster",
+        "proofImageRequired": false,
+        "autoCheckMode": "exact",
+        "scoringMode": "per_field",
+        "fieldWeights": { "a": 1, "b": 1, "c": 1, "d": 1 },
+        "fields": [
+          { "key": "a", "label": "a) Thể tích của khối tròn xoay sinh ra khi quay miền có diện tích $S_2$ quanh trục hoành là $8\\pi$.", "valueType": "choice", "required": true },
+          { "key": "b", "label": "b) Diện tích $S_2 = \\frac{16}{3}$.", "valueType": "choice", "required": true },
+          { "key": "c", "label": "c) Thể tích của khối tròn xoay sinh ra khi cho hình $(H)$ quay quanh trục hoành là $\\frac{28\\pi}{3}$.", "valueType": "choice", "required": true },
+          { "key": "d", "label": "d) Diện tích $S_1 = 2\\pi$.", "valueType": "choice", "required": true }
+        ]
+      },
+      "correctFinalAnswer": { "a": "Đ", "b": "Đ", "c": "S", "d": "S" },
+      "acceptedFinalAnswers": [
+        { "a": "Đ", "b": "Đ", "c": "S", "d": "S" },
+        { "a": "D", "b": "D", "c": "S", "d": "S" }
+      ]
+    },
+    {
+      "id": "math12-bn-2025-ck2-q15",
+      "subjectId": "math",
+      "topicId": "math12-t05",
+      "questionTypeId": "math12-qt15",
+      "content": "Trong không gian với hệ tọa độ $Oxyz$, một cabin cáp treo xuất phát từ điểm $A(10; 3; 0)$ và chuyển động đều theo đường cáp, cùng hướng với vectơ $\\vec{u} = (2; -2; 1)$, với tốc độ $4{,}5\\text{ m/s}$. Biết cáp treo có chiều dài lớn hơn $500\\text{ m}$ (đơn vị trên mỗi trục tọa độ là mét). Trong mỗi ý a), b), c), d) chọn Đúng hoặc Sai:",
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "Bắc Ninh",
+      "year": 2025,
+      "responseType": "true_false_cluster",
+      "points": 1,
+      "outcomeIds": ["out-math12-m5-02"],
+      "competency": "mathematical_modeling",
+      "cognitiveLevel": "application",
+      "estimatedSeconds": 180,
+      "correctAnswer": "a: Đ; b: S; c: Đ; d: S",
+      "acceptedAnswers": ["a: Đ; b: S; c: Đ; d: S", "ĐSĐS", "DSDS"],
+      "validatorType": "exact",
+      "answerSchema": {
+        "type": "true-false-cluster",
+        "proofImageRequired": false,
+        "autoCheckMode": "exact",
+        "scoringMode": "per_field",
+        "fieldWeights": { "a": 1, "b": 1, "c": 1, "d": 1 },
+        "fields": [
+          { "key": "a", "label": "a) Phương trình tham số của đường cáp là $x = 10 + 2t,\\; y = 3 - 2t,\\; z = t$ ($t \\in \\mathbb{R}$).", "valueType": "choice", "required": true },
+          { "key": "b", "label": "b) Cabin đi qua vị trí điểm $C$ có tọa độ $C(-10; 23; -10)$.", "valueType": "choice", "required": true },
+          { "key": "c", "label": "c) Sau thời gian $6\\text{ s}$ kể từ lúc xuất phát, cabin đến điểm $M$ có tọa độ là $M(28; -15; 9)$.", "valueType": "choice", "required": true },
+          { "key": "d", "label": "d) Cabin dừng ở điểm $B$ có tung độ $y_B = -217$, khi đó quãng đường $AB$ dài $495\\text{ m}$.", "valueType": "choice", "required": true }
+        ]
+      },
+      "correctFinalAnswer": { "a": "Đ", "b": "S", "c": "Đ", "d": "S" },
+      "acceptedFinalAnswers": [
+        { "a": "Đ", "b": "S", "c": "Đ", "d": "S" },
+        { "a": "D", "b": "S", "c": "D", "d": "S" }
+      ]
+    },
+    {
+      "id": "math12-bn-2025-ck2-q16",
+      "subjectId": "math",
+      "topicId": "math12-t05",
+      "questionTypeId": "math12-qt16",
+      "content": "Một máy bay đang ở vị trí $B$ và sẽ hạ cánh tới vị trí $A$. Người ta chọn một hệ trục tọa độ $Oxyz$ (đơn vị trên mỗi trục tính theo kilômét) sao cho $A(-7; 2; 0)$, $B(3; 7; 3)$ và mặt phẳng $(Oxy)$ chứa mặt sân bay. Trong mỗi ý a), b), c), d) chọn Đúng hoặc Sai:",
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "Bắc Ninh",
+      "year": 2025,
+      "responseType": "true_false_cluster",
+      "points": 1,
+      "outcomeIds": ["out-math12-m5-03"],
+      "competency": "mathematical_modeling",
+      "cognitiveLevel": "understanding",
+      "estimatedSeconds": 150,
+      "correctAnswer": "a: S; b: Đ; c: S; d: Đ",
+      "acceptedAnswers": ["a: S; b: Đ; c: S; d: Đ", "SĐSĐ", "SDSD"],
+      "validatorType": "exact",
+      "answerSchema": {
+        "type": "true-false-cluster",
+        "proofImageRequired": false,
+        "autoCheckMode": "exact",
+        "scoringMode": "per_field",
+        "fieldWeights": { "a": 1, "b": 1, "c": 1, "d": 1 },
+        "fields": [
+          { "key": "a", "label": "a) Mặt phẳng $(Oxy)$ có một vectơ pháp tuyến là $\\vec{n} = (1; 1; 0)$.", "valueType": "choice", "required": true },
+          { "key": "b", "label": "b) Đường thẳng $AB$ có một vectơ chỉ phương là $\\overrightarrow{AB} = (10; 5; 3)$.", "valueType": "choice", "required": true },
+          { "key": "c", "label": "c) Nếu $\\varphi$ là góc giữa đường thẳng $AB$ và mặt phẳng $(Oxy)$ thì $\\sin\\varphi = \\frac{15}{\\sqrt{268}}$.", "valueType": "choice", "required": true },
+          { "key": "d", "label": "d) Góc giữa đường thẳng $AB$ và mặt phẳng $(Oxy)$ là khoảng $15^\\circ$ (kết quả làm tròn đến hàng đơn vị).", "valueType": "choice", "required": true }
+        ]
+      },
+      "correctFinalAnswer": { "a": "S", "b": "Đ", "c": "S", "d": "Đ" },
+      "acceptedFinalAnswers": [
+        { "a": "S", "b": "Đ", "c": "S", "d": "Đ" },
+        { "a": "S", "b": "D", "c": "S", "d": "D" }
+      ]
+    },
+    {
+      "id": "math12-bn-2025-ck2-q17",
+      "subjectId": "math",
+      "topicId": "math12-t04",
+      "questionTypeId": "math12-qt12",
+      "content": "Nếu $f(x)$ là hàm số liên tục trên đoạn $[a; b]$ thì $T = \\frac{1}{b - a}\\int_a^b f(x)\\,dx$ được gọi là giá trị trung bình của $f(x)$ trên $[a; b]$. Giá trị trung bình của hàm số $f(x) = x^3 - 4x$ trên $[-1; 3]$ bằng bao nhiêu?",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Bắc Ninh",
+      "year": 2025,
+      "responseType": "short_answer",
+      "points": 0.5,
+      "outcomeIds": ["out-math12-m4-02"],
+      "competency": "mathematical_problem_solving",
+      "cognitiveLevel": "understanding",
+      "estimatedSeconds": 75,
+      "correctAnswer": "1",
+      "acceptedAnswers": ["1"],
+      "validatorType": "number"
+    },
+    {
+      "id": "math12-bn-2025-ck2-q18",
+      "subjectId": "math",
+      "topicId": "math12-t05",
+      "questionTypeId": "math12-qt14",
+      "content": "Trong không gian với hệ tọa độ $Oxyz$, cho điểm $M(2; 1; -1)$ và mặt phẳng $(P): ax - 3y - z - 8 = 0$ (với $a$ là hằng số). Biết rằng mặt phẳng $(P)$ đi qua điểm $M$. Giá trị của $a$ bằng bao nhiêu?",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Bắc Ninh",
+      "year": 2025,
+      "responseType": "short_answer",
+      "points": 0.5,
+      "outcomeIds": ["out-math12-m5-01"],
+      "competency": "mathematical_problem_solving",
+      "cognitiveLevel": "recognition",
+      "estimatedSeconds": 40,
+      "correctAnswer": "5",
+      "acceptedAnswers": ["5"],
+      "validatorType": "number"
+    },
+    {
+      "id": "math12-bn-2025-ck2-q19",
+      "subjectId": "math",
+      "topicId": "math12-t06",
+      "questionTypeId": "math12-qt18",
+      "content": "Một thư viện có hai phòng riêng biệt, phòng I và phòng II. Chọn ngẫu nhiên một cuốn sách ở thư viện đó. Biết rằng, xác suất để chọn được một cuốn sách Toán và ở phòng I là $0{,}21$; xác suất để chọn được một cuốn sách Toán và ở phòng II là $0{,}63$. Nếu cuốn sách được chọn là sách Toán thì xác suất để cuốn sách đó ở phòng I bằng bao nhiêu?",
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "Bắc Ninh",
+      "year": 2025,
+      "responseType": "short_answer",
+      "points": 0.5,
+      "outcomeIds": ["out-math12-m6-01"],
+      "competency": "mathematical_problem_solving",
+      "cognitiveLevel": "understanding",
+      "estimatedSeconds": 60,
+      "correctAnswer": "0,25",
+      "acceptedAnswers": ["0,25", "0.25", "1/4"],
+      "validatorType": "number"
+    },
+    {
+      "id": "math12-bn-2025-ck2-q20",
+      "subjectId": "math",
+      "topicId": "math12-t05",
+      "questionTypeId": "math12-qt16",
+      "content": "Trong không gian với hệ tọa độ $Oxyz$, cho đường thẳng $\\Delta: x = 2 + t,\\; y = 3 - 4t,\\; z = -1$ (với $t \\in \\mathbb{R}$ là tham số). Góc giữa $\\Delta$ và đường thẳng $Oy$ bằng bao nhiêu độ (kết quả làm tròn đến hàng đơn vị)?",
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "Bắc Ninh",
+      "year": 2025,
+      "responseType": "short_answer",
+      "points": 0.5,
+      "outcomeIds": ["out-math12-m5-03"],
+      "competency": "mathematical_problem_solving",
+      "cognitiveLevel": "understanding",
+      "estimatedSeconds": 75,
+      "correctAnswer": "14",
+      "acceptedAnswers": ["14"],
+      "validatorType": "number"
+    },
+    {
+      "id": "math12-bn-2025-ck2-q21",
+      "subjectId": "math",
+      "topicId": "math12-t04",
+      "questionTypeId": "math12-qt13",
+      "content": "Một viên gạch hình vuông có cạnh bằng $40\\text{ cm}$. Người ta dùng bốn đường parabol có chung đỉnh tại tâm của viên gạch để tạo ra bốn cánh hoa (được tô màu như hình vẽ). Hỏi diện tích phần cánh hoa được tô màu của viên gạch bằng bao nhiêu centimét vuông (kết quả làm tròn đến hàng đơn vị)?",
+      "difficulty": "hard",
+      "sourceType": "official_exam",
+      "province": "Bắc Ninh",
+      "year": 2025,
+      "responseType": "short_answer",
+      "points": 0.5,
+      "outcomeIds": ["out-math12-m4-03"],
+      "competency": "mathematical_modeling",
+      "cognitiveLevel": "application",
+      "estimatedSeconds": 180,
+      "correctAnswer": "533",
+      "acceptedAnswers": ["533"],
+      "validatorType": "number",
+      "media": [
+        {
+          "id": "math12-bn-2025-ck2-q21-img",
+          "type": "diagram",
+          "src": "exams/grade12/math/math12-bn-2025-ck2/diagrams/bn-2025-p3-q5-tile.svg",
+          "alt": "Viên gạch hình vuông cạnh 40 cm chứa bốn cánh hoa đối xứng tạo bởi bốn đường parabol chung đỉnh ở tâm",
+          "caption": "Hoa văn bốn cánh hoa parabol trên viên gạch 40 cm × 40 cm.",
+          "width": 260,
+          "height": 260
+        }
+      ]
+    },
+    {
+      "id": "math12-bn-2025-ck2-q22",
+      "subjectId": "math",
+      "topicId": "math12-t05",
+      "questionTypeId": "math12-qt15",
+      "content": "Trong không gian với hệ tọa độ $Oxyz$, cho đường thẳng $\\Delta: \\frac{x - 1}{2} = \\frac{y - 3}{-1} = \\frac{z + 5}{-5}$. Biết rằng $\\vec{u} = (a; b; 5)$ là một vectơ chỉ phương của $\\Delta$. Giá trị của $a + b$ bằng bao nhiêu?",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Bắc Ninh",
+      "year": 2025,
+      "responseType": "short_answer",
+      "points": 0.5,
+      "outcomeIds": ["out-math12-m5-02"],
+      "competency": "mathematical_reasoning",
+      "cognitiveLevel": "recognition",
+      "estimatedSeconds": 40,
+      "correctAnswer": "-1",
+      "acceptedAnswers": ["-1"],
+      "validatorType": "number"
+    }
+  ],
+  "solutions": [
+    {
+      "id": "sol-math12-bn-2025-ck2-q01",
+      "questionId": "math12-bn-2025-ck2-q01",
+      "recognition": "Giải phương trình hoành độ giao điểm tìm hai cận rồi dùng công thức $S = \\int_a^b |f(x) - g(x)|\\,dx$.",
+      "detailedSteps": [
+        { "order": 1, "title": "Tìm giao điểm", "explanation": "$4x - x^2 = 2x \\Leftrightarrow x^2 - 2x = 0 \\Leftrightarrow x = 0$ hoặc $x = 2$." },
+        { "order": 2, "title": "Tính diện tích", "explanation": "$S = \\int_0^2 |2x - x^2|\\,dx = \\int_0^2 (2x - x^2)\\,dx = \\left.\\left(x^2 - \\frac{x^3}{3}\\right)\\right|_0^2 = 4 - \\frac{8}{3} = \\frac{4}{3}$." }
+      ],
+      "finalAnswer": "C",
+      "commonMistakes": ["Nhầm hiệu thành $x^2 - 2x$ và không lấy trị tuyệt đối."],
+      "reviewSuggestions": ["Kiểm tra lại bằng công thức nhanh $\\frac{|a|}{6}(x_2 - x_1)^3 = \\frac{8}{6} = \\frac{4}{3}$."]
+    },
+    {
+      "id": "sol-math12-bn-2025-ck2-q02",
+      "questionId": "math12-bn-2025-ck2-q02",
+      "recognition": "Áp dụng công thức cộng xác suất $P(A \\cup B) = P(A) + P(B) - P(AB)$.",
+      "detailedSteps": [
+        { "order": 1, "title": "Thay số", "explanation": "$P(A \\cup B) = 0{,}4 + 0{,}5 - 0{,}3 = 0{,}6$." }
+      ],
+      "finalAnswer": "C",
+      "commonMistakes": ["Quên trừ giao $P(AB)$ nên tính ra $0{,}9$."],
+      "reviewSuggestions": ["Chỉ khi $A, B$ xung khắc mới được lấy $P(A) + P(B)$."]
+    },
+    {
+      "id": "sol-math12-bn-2025-ck2-q03",
+      "questionId": "math12-bn-2025-ck2-q03",
+      "recognition": "Lấy tọa độ điểm cuối $B$ trừ tọa độ điểm đầu $A$.",
+      "detailedSteps": [
+        { "order": 1, "title": "Tính toán", "explanation": "$\\overrightarrow{AB} = (2 - 1;\\; 2 - 1;\\; 1 - (-2)) = (1; 1; 3)$." }
+      ],
+      "finalAnswer": "A",
+      "commonMistakes": ["Trừ ngược thành $\\overrightarrow{BA} = (-1; -1; -3)$."],
+      "reviewSuggestions": ["Luôn kiểm tra dấu $1 - (-2) = 3$."]
+    },
+    {
+      "id": "sol-math12-bn-2025-ck2-q04",
+      "questionId": "math12-bn-2025-ck2-q04",
+      "recognition": "Áp dụng tính chất cộng tính đoạn $\\int_0^2 f = \\int_0^1 f + \\int_1^2 f$.",
+      "detailedSteps": [
+        { "order": 1, "title": "Rút tích phân cần tìm", "explanation": "$\\int_0^1 f(x)\\,dx = \\int_0^2 f(x)\\,dx - \\int_1^2 f(x)\\,dx = 2 - 1 = 1$." }
+      ],
+      "finalAnswer": "A",
+      "commonMistakes": ["Cộng hai tích phân ra $3$."],
+      "reviewSuggestions": ["Vẽ sơ đồ trục cận $0 \\to 1 \\to 2$ trước khi tính."]
+    },
+    {
+      "id": "sol-math12-bn-2025-ck2-q05",
+      "questionId": "math12-bn-2025-ck2-q05",
+      "recognition": "Đọc bộ hệ số $(A; B; C)$ đứng trước $x, y, z$.",
+      "detailedSteps": [
+        { "order": 1, "title": "Đối chiếu hệ số", "explanation": "Mặt phẳng $x + 2y + 3z = 0$ có các hệ số của $(x; y; z)$ là $(1; 2; 3)$." }
+      ],
+      "finalAnswer": "D",
+      "commonMistakes": ["Lấy nhầm hằng số tự do $3$ làm tọa độ VTPT."],
+      "reviewSuggestions": ["Phương trình khuyết biến nào thì tọa độ VTPT tương ứng bằng $0$."]
+    },
+    {
+      "id": "sol-math12-bn-2025-ck2-q06",
+      "questionId": "math12-bn-2025-ck2-q06",
+      "recognition": "Thế tâm $I(0; -2; 1)$ và bán kính $R = 5$ vào $(x-a)^2+(y-b)^2+(z-c)^2 = R^2$.",
+      "detailedSteps": [
+        { "order": 1, "title": "Lập phương trình", "explanation": "$x^2 + (y + 2)^2 + (z - 1)^2 = 5^2 = 25$." }
+      ],
+      "finalAnswer": "C",
+      "commonMistakes": ["Quên bình phương bán kính $5^2 = 25$."],
+      "reviewSuggestions": ["Vế phải của phương trình chính tắc mặt cầu luôn là $R^2$."]
+    },
+    {
+      "id": "sol-math12-bn-2025-ck2-q07",
+      "questionId": "math12-bn-2025-ck2-q07",
+      "recognition": "Tính tổng hai vectơ trước rồi lấy độ dài.",
+      "detailedSteps": [
+        { "order": 1, "title": "Cộng vectơ và tính độ dài", "explanation": "$\\vec{u} + \\vec{v} = (2; 1; 0) \\Rightarrow |\\vec{u} + \\vec{v}| = \\sqrt{2^2 + 1^2 + 0^2} = \\sqrt{5}$." }
+      ],
+      "finalAnswer": "A",
+      "commonMistakes": ["Nhầm $|\\vec{u} + \\vec{v}| = |\\vec{u}| + |\\vec{v}|$."],
+      "reviewSuggestions": ["Không cộng rời độ dài từng vectơ khi chưa cùng hướng."]
+    },
+    {
+      "id": "sol-math12-bn-2025-ck2-q08",
+      "questionId": "math12-bn-2025-ck2-q08",
+      "recognition": "Nghiệm của mẫu số (không là nghiệm tử) cho đường tiệm cận đứng.",
+      "detailedSteps": [
+        { "order": 1, "title": "Tìm nghiệm mẫu", "explanation": "$x - 2 = 0 \\Leftrightarrow x = 2$ (tử $3(2)+1 = 7 \\ne 0$)." }
+      ],
+      "finalAnswer": "B",
+      "commonMistakes": ["Nhầm tiệm cận ngang $y = 3$ với tiệm cận đứng."],
+      "reviewSuggestions": ["Tiệm cận đứng luôn có dạng $x = x_0$."]
+    },
+    {
+      "id": "sol-math12-bn-2025-ck2-q09",
+      "questionId": "math12-bn-2025-ck2-q09",
+      "recognition": "Sử dụng định nghĩa $P(A \\mid B) = \\frac{P(A \\cap B)}{P(B)}$.",
+      "detailedSteps": [
+        { "order": 1, "title": "Thay số", "explanation": "$P(A \\mid B) = \\frac{0{,}3}{0{,}7} = \\frac{3}{7}$." }
+      ],
+      "finalAnswer": "B",
+      "commonMistakes": ["Chia nhầm cho $P(A) = 0{,}6$ ra $\\frac{1}{2}$."],
+      "reviewSuggestions": ["Biến cố điều kiện sau dấu $|$ luôn đứng ở mẫu số."]
+    },
+    {
+      "id": "sol-math12-bn-2025-ck2-q10",
+      "questionId": "math12-bn-2025-ck2-q10",
+      "recognition": "Dùng bảng nguyên hàm: $\\int \\cos x\\,dx = \\sin x + C$ và $\\int \\frac{1}{\\sin^2 x}\\,dx = -\\cot x + C$.",
+      "detailedSteps": [
+        { "order": 1, "title": "Tính nguyên hàm", "explanation": "$\\int \\left(\\cos x - \\frac{1}{\\sin^2 x}\\right)\\,dx = \\sin x - (-\\cot x) + C = \\sin x + \\cot x + C$." }
+      ],
+      "finalAnswer": "D",
+      "commonMistakes": ["Quên đổi dấu trừ nhân trừ thành cộng trước $\\cot x$."],
+      "reviewSuggestions": ["Kiểm tra lại bằng cách đạo hàm: $(\\sin x + \\cot x)' = \\cos x - \\frac{1}{\\sin^2 x}$."]
+    },
+    {
+      "id": "sol-math12-bn-2025-ck2-q11",
+      "questionId": "math12-bn-2025-ck2-q11",
+      "recognition": "Tham số hóa giao điểm $B = \\Delta \\cap d$ rồi giải điều kiện $\\overrightarrow{AB} \\perp \\vec{n}_P$.",
+      "detailedSteps": [
+        { "order": 1, "title": "Tìm giao điểm $B$", "explanation": "Đặt $B(-1 + 2t;\\; 1 + t;\\; 2 + 3t) \\in d$, khi đó $\\overrightarrow{AB} = (2t - 2;\\; t;\\; 3t + 4)$." },
+        { "order": 2, "title": "Giải $\\overrightarrow{AB}\\cdot\\vec{n}_P = 0$", "explanation": "Với $\\vec{n}_P = (1; -1; -1)$: $(2t - 2) - t - (3t + 4) = 0 \\Leftrightarrow -2t - 6 = 0 \\Leftrightarrow t = -3$. Suy ra $\\overrightarrow{AB} = (-8; -3; -5)$, chọn VTCP $(8; 3; 5)$." }
+      ],
+      "finalAnswer": "B",
+      "commonMistakes": ["Nhầm điều kiện song song với mặt phẳng thành cùng phương VTPT."],
+      "reviewSuggestions": ["Đường thẳng song song mặt phẳng thì $\\vec{u}_\\Delta \\cdot \\vec{n}_P = 0$."]
+    },
+    {
+      "id": "sol-math12-bn-2025-ck2-q12",
+      "questionId": "math12-bn-2025-ck2-q12",
+      "recognition": "Hàm số đồng biến trên các khoảng mà $y' > 0$ (mũi tên đi lên).",
+      "detailedSteps": [
+        { "order": 1, "title": "Đọc bảng biến thiên", "explanation": "$y' > 0$ trên hai khoảng $(-2; -1)$ và $(-1; 0)$ (không gom qua điểm gián đoạn $x = -1$). Đối chiếu đáp án được $(-1; 0)$." }
+      ],
+      "finalAnswer": "D",
+      "commonMistakes": ["Chọn $(-2; 0)$ dù hàm không xác định tại $x = -1$."],
+      "reviewSuggestions": ["Không bao giờ gộp khoảng đồng biến xuyên qua tiệm cận đứng."]
+    },
+    {
+      "id": "sol-math12-bn-2025-ck2-q13",
+      "questionId": "math12-bn-2025-ck2-q13",
+      "recognition": "Phép thử lấy lần lượt không hoàn lại hai quả cầu.",
+      "detailedSteps": [
+        { "order": 1, "title": "Xét ý a), b)", "explanation": "Tổng số quả cầu: $5 + 6 = 11$ (a Đúng). Xác suất Bắc lấy được xanh là $\\frac{5}{11}$ (b Đúng)." },
+        { "order": 2, "title": "Xét ý c), d)", "explanation": "Khi Bắc đã lấy $1$ quả xanh, trong hộp còn $10$ quả gồm $4$ xanh, $6$ đỏ nên xác suất Ninh lấy đỏ là $\\frac{6}{10} = \\frac{3}{5} \\ne \\frac{6}{11}$ (c Sai). Xác suất giao là $\\frac{5}{11}\\cdot\\frac{6}{10} = \\frac{3}{11}$ (d Đúng)." }
+      ],
+      "finalAnswer": "a: Đ; b: Đ; c: S; d: Đ",
+      "commonMistakes": ["Quên giảm mẫu số từ $11$ xuống $10$ ở lượt lấy thứ hai."],
+      "reviewSuggestions": ["Chú ý cụm từ \"không trả lại\" trong bài toán quy tắc nhân."]
+    },
+    {
+      "id": "sol-math12-bn-2025-ck2-q14",
+      "questionId": "math12-bn-2025-ck2-q14",
+      "recognition": "Tính riêng từng phần $S_1$ (phần tư hình tròn $R = 2$) và $S_2$ (dưới $y = \\sqrt{4 - x}$).",
+      "detailedSteps": [
+        { "order": 1, "title": "Xét $S_2$ và $V_{S_2}$", "explanation": "$V_{S_2} = \\pi\\int_0^4 (4 - x)\\,dx = \\pi\\left.\\left(4x - \\frac{x^2}{2}\\right)\\right|_0^4 = 8\\pi$ (a Đúng). $S_2 = \\int_0^4 \\sqrt{4 - x}\\,dx = \\left.\\left(-\\frac{2}{3}(4 - x)^{3/2}\\right)\\right|_0^4 = \\frac{16}{3}$ (b Đúng)." },
+        { "order": 2, "title": "Xét $V_{(H)}$ và $S_1$", "explanation": "Khi quay $S_1$ quanh $Ox$ tạo nửa khối cầu bán kính $R = 2$: $V_{S_1} = \\frac{1}{2}\\cdot\\frac{4}{3}\\pi\\cdot 2^3 = \\frac{16\\pi}{3}$, suy ra $V_{(H)} = \\frac{16\\pi}{3} + 8\\pi = \\frac{40\\pi}{3} \\ne \\frac{28\\pi}{3}$ (c Sai). Diện tích $S_1 = \\frac{1}{4}\\pi\\cdot 2^2 = \\pi \\ne 2\\pi$ (d Sai)." }
+      ],
+      "finalAnswer": "a: Đ; b: Đ; c: S; d: S",
+      "commonMistakes": ["Nhầm công thức diện tích hình tròn thành $2\\pi R$ hoặc nhầm thể tích nửa khối cầu."],
+      "reviewSuggestions": ["Tách hình phức hợp thành các miền quen thuộc để tính tích phân và thể tích."]
+    },
+    {
+      "id": "sol-math12-bn-2025-ck2-q15",
+      "questionId": "math12-bn-2025-ck2-q15",
+      "recognition": "Kết hợp phương trình tham số chuyển động và chiều hướng $t \\ge 0$.",
+      "detailedSteps": [
+        { "order": 1, "title": "Xét ý a), b)", "explanation": "Đường cáp qua $A(10;3;0)$ với VTCP $\\vec{u} = (2;-2;1)$ có PTTS $x = 10 + 2t,\\; y = 3 - 2t,\\; z = t$ (a Đúng). Điểm $C(-10; 23; -10)$ ứng với $t = -10 < 0$ (nằm ngược hướng chuyển động của cabin) nên cabin không đi qua $C$ (b Sai)." },
+        { "order": 2, "title": "Xét ý c), d)", "explanation": "Có $|\\vec{u}| = 3$, tốc độ $4{,}5\\text{ m/s}$ nên mỗi giây tăng $\\Delta t = \\frac{4{,}5}{3} = 1{,}5$. Sau $6\\text{ s}$ có $t = 9 \\Rightarrow M(28; -15; 9)$ (c Đúng). Khi $y_B = 3 - 2t = -217 \\Rightarrow t = 110$, quãng đường $AB = 110\\cdot|\\vec{u}| = 330\\text{ m} \\ne 495\\text{ m}$ (d Sai)." }
+      ],
+      "finalAnswer": "a: Đ; b: S; c: Đ; d: S",
+      "commonMistakes": ["Thấy $C$ thỏa phương trình đường thẳng mà quên điều kiện $t \\ge 0$ của tia chuyển động."],
+      "reviewSuggestions": ["Trong bài toán chuyển động cùng hướng $\\vec{u}$, tham số $t$ luôn thỏa $t \\ge 0$."]
+    },
+    {
+      "id": "sol-math12-bn-2025-ck2-q16",
+      "questionId": "math12-bn-2025-ck2-q16",
+      "recognition": "Dùng $\\vec{k} = (0; 0; 1)$ cho $(Oxy)$ và công thức $\\sin\\varphi = |\\cos(\\overrightarrow{AB}, \\vec{k})|$.",
+      "detailedSteps": [
+        { "order": 1, "title": "Xét ý a), b)", "explanation": "VTPT của $(Oxy)$ là $\\vec{k} = (0; 0; 1)$ (a Sai). $\\overrightarrow{AB} = (3 - (-7);\\; 7 - 2;\\; 3 - 0) = (10; 5; 3)$ (b Đúng)." },
+        { "order": 2, "title": "Xét ý c), d)", "explanation": "$\\sin\\varphi = \\frac{|3|}{\\sqrt{10^2 + 5^2 + 3^2}\\cdot 1} = \\frac{3}{\\sqrt{134}} \\ne \\frac{15}{\\sqrt{268}}$ (c Sai). Bấm $\\arcsin\\left(\\frac{3}{\\sqrt{134}}\\right) \\approx 15{,}02^\\circ \\approx 15^\\circ$ (d Đúng)." }
+      ],
+      "finalAnswer": "a: S; b: Đ; c: S; d: Đ",
+      "commonMistakes": ["Tính sai độ dài $|\\overrightarrow{AB}|$ hoặc dùng nhầm hàm $\\cos$."],
+      "reviewSuggestions": ["Góc giữa đường thẳng $AB$ và mặt phẳng $(Oxy)$ luôn có $\\sin\\varphi = \\frac{|z_B - z_A|}{AB}$."]
+    },
+    {
+      "id": "sol-math12-bn-2025-ck2-q17",
+      "questionId": "math12-bn-2025-ck2-q17",
+      "recognition": "Thế trực tiếp $a = -1, b = 3$ và $f(x) = x^3 - 4x$ vào công thức giá trị trung bình.",
+      "detailedSteps": [
+        { "order": 1, "title": "Tính tích phân", "explanation": "$\\int_{-1}^3 (x^3 - 4x)\\,dx = \\left.\\left(\\frac{x^4}{4} - 2x^2\\right)\\right|_{-1}^3 = \\left(\\frac{81}{4} - 18\\right) - \\left(\\frac{1}{4} - 2\\right) = 20 - 16 = 4$." },
+        { "order": 2, "title": "Chia cho độ dài đoạn", "explanation": "$T = \\frac{4}{3 - (-1)} = \\frac{4}{4} = 1$." }
+      ],
+      "finalAnswer": "1",
+      "commonMistakes": ["Quên chia cho $b - a = 4$ nên điền $4$."],
+      "reviewSuggestions": ["Luôn kiểm tra lại hệ số $\\frac{1}{b - a}$ trước khi ghi đáp án."]
+    },
+    {
+      "id": "sol-math12-bn-2025-ck2-q18",
+      "questionId": "math12-bn-2025-ck2-q18",
+      "recognition": "Điểm $M \\in (P)$ khi tọa độ $M$ thỏa mãn phương trình của $(P)$.",
+      "detailedSteps": [
+        { "order": 1, "title": "Thay $M(2; 1; -1)$ vào $(P)$", "explanation": "$a(2) - 3(1) - (-1) - 8 = 0 \\Leftrightarrow 2a - 10 = 0 \\Leftrightarrow a = 5$." }
+      ],
+      "finalAnswer": "5",
+      "commonMistakes": ["Quên đổi dấu $-(-1) = +1$."],
+      "reviewSuggestions": ["Đặt ngoặc rõ cho tọa độ âm khi thay vào phương trình mặt phẳng."]
+    },
+    {
+      "id": "sol-math12-bn-2025-ck2-q19",
+      "questionId": "math12-bn-2025-ck2-q19",
+      "recognition": "Tính tổng xác suất chọn sách Toán $P(T) = 0{,}21 + 0{,}63$ rồi áp dụng định nghĩa xác suất có điều kiện.",
+      "detailedSteps": [
+        { "order": 1, "title": "Tính xác suất có điều kiện", "explanation": "$P(T) = 0{,}21 + 0{,}63 = 0{,}84$. Do đó $P(\\text{Phòng I} \\mid T) = \\frac{0{,}21}{0{,}84} = 0{,}25$." }
+      ],
+      "finalAnswer": "0,25",
+      "commonMistakes": ["Điền nhầm $0{,}21$ mà quên chia cho $P(T)$."],
+      "reviewSuggestions": ["Luôn chia cho xác suất biến cố điều kiện (chọn được sách Toán)."]
+    },
+    {
+      "id": "sol-math12-bn-2025-ck2-q20",
+      "questionId": "math12-bn-2025-ck2-q20",
+      "recognition": "Hai đường thẳng $\\Delta$ ($\\vec{u} = (1; -4; 0)$) và $Oy$ ($\\vec{j} = (0; 1; 0)$) dùng công thức $\\cos\\alpha = \\frac{|\\vec{u}\\cdot\\vec{j}|}{|\\vec{u}||\\vec{j}|}$.",
+      "detailedSteps": [
+        { "order": 1, "title": "Tính cosin và đổi sang độ", "explanation": "$\\cos\\alpha = \\frac{|-4|}{\\sqrt{1^2 + (-4)^2}\\cdot 1} = \\frac{4}{\\sqrt{17}} \\Rightarrow \\alpha \\approx 14{,}04^\\circ \\approx 14^\\circ$." }
+      ],
+      "finalAnswer": "14",
+      "commonMistakes": ["Quên dấu trị tuyệt đối nên ra góc tù $166^\\circ$."],
+      "reviewSuggestions": ["Góc giữa hai đường thẳng luôn nằm trong $[0^\\circ; 90^\\circ]$."]
+    },
+    {
+      "id": "sol-math12-bn-2025-ck2-q21",
+      "questionId": "math12-bn-2025-ck2-q21",
+      "recognition": "Gắn hệ trục $Oxy$ tại tâm viên gạch (đoạn $[-20; 20]\\times[-20; 20]$) để viết phương trình parabol.",
+      "detailedSteps": [
+        { "order": 1, "title": "Tính diện tích một nửa cánh hoa ở góc phần tư thứ nhất", "explanation": "Cánh hoa góc phần tư I được giới hạn bởi hai parabol $y = \\frac{x^2}{20}$ và $x = \\frac{y^2}{20}$ đi qua $(0;0)$ và $(20;20)$, đối xứng qua đường thẳng $y = x$. Diện tích nửa cánh hoa là $S_0 = \\int_0^{20} \\left(x - \\frac{x^2}{20}\\right)\\,dx = \\left.\\left(\\frac{x^2}{2} - \\frac{x^3}{60}\\right)\\right|_0^{20} = 200 - \\frac{400}{3} = \\frac{200}{3}\\text{ cm}^2$." },
+        { "order": 2, "title": "Nhân đủ $8$ nửa cánh hoa", "explanation": "Tổng diện tích $4$ cánh hoa là $S = 8S_0 = \\frac{1600}{3} \\approx 533{,}33 \\approx 533\\text{ cm}^2$." }
+      ],
+      "finalAnswer": "533",
+      "commonMistakes": ["Nhân $4$ thay vì $8$ do chỉ tính nửa cánh hoa."],
+      "reviewSuggestions": ["Luôn kiểm tra bằng tỉ lệ diện tích trên viên gạch $40 \\times 40 = 1600\\text{ cm}^2$: phần tô màu đúng bằng $\\frac{1}{3}$ diện tích viên gạch!"]
+    },
+    {
+      "id": "sol-math12-bn-2025-ck2-q22",
+      "questionId": "math12-bn-2025-ck2-q22",
+      "recognition": "Hai vectơ chỉ phương của cùng một đường thẳng phải cùng phương.",
+      "detailedSteps": [
+        { "order": 1, "title": "So sánh tỉ số tọa độ", "explanation": "VTCP đọc từ mẫu là $(2; -1; -5)$. Để $\\vec{u} = (a; b; 5)$ cùng phương thì $\\vec{u} = -(2; -1; -5) = (-2; 1; 5)$. Suy ra $a = -2, b = 1$ và $a + b = -1$." }
+      ],
+      "finalAnswer": "-1",
+      "commonMistakes": ["Quên đổi dấu $a$ và $b$ khi $z$ đổi từ $-5$ thành $+5$."],
+      "reviewSuggestions": ["Kiểm tra tỉ lệ $\\frac{a}{2} = \\frac{b}{-1} = \\frac{5}{-5} = -1$."]
+    }
+  ]
+}

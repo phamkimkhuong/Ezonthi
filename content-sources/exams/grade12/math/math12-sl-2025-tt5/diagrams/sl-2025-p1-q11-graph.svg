@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 280" width="360" height="280" font-family="system-ui, -apple-system, sans-serif">
+  <rect width="360" height="280" rx="12" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+  <!-- Origin O=(135, 225), 1 unit x = 45px, 1 unit y = 26px -->
+  <!-- Asymptotes: x = 1 (180), y = x + 3: (-3,0)->(0,225), (3,6)->(270,69) -->
+  <line x1="180" y1="20" x2="180" y2="262" stroke="#64748b" stroke-width="1.2" stroke-dasharray="5,4"/>
+  <line x1="20" y1="214" x2="318" y2="41" stroke="#64748b" stroke-width="1.2" stroke-dasharray="5,4"/>
+  <!-- Axes -->
+  <line x1="24" y1="225" x2="334" y2="225" stroke="#1e293b" stroke-width="1.6"/>
+  <polygon points="334,225 325,221 325,229" fill="#1e293b"/>
+  <text x="340" y="229" font-size="14" font-style="italic" fill="#0f172a">x</text>
+  <line x1="135" y1="262" x2="135" y2="18" stroke="#1e293b" stroke-width="1.6"/>
+  <polygon points="135,18 131,27 139,27" fill="#1e293b"/>
+  <text x="120" y="28" font-size="14" font-style="italic" fill="#0f172a">y</text>
+  <!-- Guides for local min (2; 6) -> (225, 69) -->
+  <line x1="135" y1="69" x2="225" y2="69" stroke="#64748b" stroke-width="1.1" stroke-dasharray="4,4"/>
+  <line x1="225" y1="69" x2="225" y2="225" stroke="#64748b" stroke-width="1.1" stroke-dasharray="4,4"/>
+  <!-- Curve y = x + 3 + 1/(x-1) -->
+  <path d="M 28 214 C 78 186, 114 173, 135 173 C 154 173, 166 196, 173 258" fill="none" stroke="#2563eb" stroke-width="2.5" stroke-linecap="round"/>
+  <path d="M 192 22 C 200 72, 210 69, 225 69 C 254 69, 286 58, 326 42" fill="none" stroke="#2563eb" stroke-width="2.5" stroke-linecap="round"/>
+  <circle cx="225" cy="69" r="3.5" fill="#1e293b"/>
+  <circle cx="135" cy="173" r="3.2" fill="#1e293b"/>
+  <!-- Labels -->
+  <text x="119" y="242" font-size="13" font-style="italic" fill="#0f172a">O</text>
+  <text x="176" y="242" font-size="13" fill="#0f172a">1</text>
+  <text x="221" y="242" font-size="13" fill="#0f172a">2</text>
+  <text x="122" y="177" font-size="12.5" fill="#0f172a">2</text>
+  <text x="122" y="73" font-size="12.5" fill="#0f172a">6</text>
+</svg>

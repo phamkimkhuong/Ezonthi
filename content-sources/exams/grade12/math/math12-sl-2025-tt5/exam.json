@@ -1,0 +1,1072 @@
+{
+  "schemaVersion": "1.0.0",
+  "exam": {
+    "id": "math12-sl-2025-tt5",
+    "subjectId": "math",
+    "title": "Thi thử TN THPT lần 5",
+    "duration": 90,
+    "kind": "full_course",
+    "focus": "mixed",
+    "province": "Sơn La",
+    "sourceOrganization": "Sở GD&ĐT Sơn La",
+    "academicYear": "2024–2025",
+    "examOrigin": "official_reference",
+    "seriesOrder": 3,
+    "scopeTopicIds": [
+      "math12-t01",
+      "math12-t02",
+      "math12-t03",
+      "math12-t04",
+      "math12-t05",
+      "math12-t06"
+    ],
+    "totalPoints": 10,
+    "formCode": "0101",
+    "blueprintId": "math12-blueprint-son-la-2025-tt5",
+    "assessmentVersion": "1.0.0",
+    "resultReleasePolicy": "after_submit",
+    "sourceDocuments": [
+      {
+        "id": "page-1",
+        "label": "Trang 1",
+        "path": "exams/grade12/math/math12-sl-2025-tt5/page-1.webp",
+        "kind": "exam_page",
+        "pageNumber": 1
+      },
+      {
+        "id": "page-2",
+        "label": "Trang 2",
+        "path": "exams/grade12/math/math12-sl-2025-tt5/page-2.webp",
+        "kind": "exam_page",
+        "pageNumber": 2
+      },
+      {
+        "id": "page-3",
+        "label": "Trang 3",
+        "path": "exams/grade12/math/math12-sl-2025-tt5/page-3.webp",
+        "kind": "exam_page",
+        "pageNumber": 3
+      },
+      {
+        "id": "page-4",
+        "label": "Trang 4",
+        "path": "exams/grade12/math/math12-sl-2025-tt5/page-4.webp",
+        "kind": "exam_page",
+        "pageNumber": 4
+      }
+    ],
+    "instructions": [
+      "Đề thi thử Tốt nghiệp THPT lần 5 năm học 2024–2025 của Sở GD&ĐT Sơn La – Mã đề 0101.",
+      "Cấu trúc chuẩn Bộ GD&ĐT: Phần I gồm 12 câu nhiều lựa chọn (3,0đ); Phần II gồm 4 câu Đúng/Sai (4,0đ); Phần III gồm 6 câu trả lời ngắn (3,0đ).",
+      "Thời gian làm bài 90 phút, không kể thời gian phát đề."
+    ],
+    "questionIds": [
+      "math12-sl-2025-tt5-q01",
+      "math12-sl-2025-tt5-q02",
+      "math12-sl-2025-tt5-q03",
+      "math12-sl-2025-tt5-q04",
+      "math12-sl-2025-tt5-q05",
+      "math12-sl-2025-tt5-q06",
+      "math12-sl-2025-tt5-q07",
+      "math12-sl-2025-tt5-q08",
+      "math12-sl-2025-tt5-q09",
+      "math12-sl-2025-tt5-q10",
+      "math12-sl-2025-tt5-q11",
+      "math12-sl-2025-tt5-q12",
+      "math12-sl-2025-tt5-q13",
+      "math12-sl-2025-tt5-q14",
+      "math12-sl-2025-tt5-q15",
+      "math12-sl-2025-tt5-q16",
+      "math12-sl-2025-tt5-q17",
+      "math12-sl-2025-tt5-q18",
+      "math12-sl-2025-tt5-q19",
+      "math12-sl-2025-tt5-q20",
+      "math12-sl-2025-tt5-q21",
+      "math12-sl-2025-tt5-q22"
+    ],
+    "createdAt": "2026-12-19T08:58:00.000Z",
+    "dataSource": "r2",
+    "externalDataPath": "exams/grade12/math/math12-sl-2025-tt5/exam.json"
+  },
+  "blueprint": {
+    "id": "math12-blueprint-son-la-2025-tt5",
+    "subjectId": "math",
+    "title": "Thi thử TN THPT lần 5 – Sở GD&ĐT Sơn La (2024–2025)",
+    "kind": "full_course",
+    "focus": "mixed",
+    "duration": 90,
+    "totalPoints": 10,
+    "scopeTopicIds": [
+      "math12-t01",
+      "math12-t02",
+      "math12-t03",
+      "math12-t04",
+      "math12-t05",
+      "math12-t06"
+    ],
+    "topicWeights": {
+      "math12-t01": 0.25,
+      "math12-t02": 0.15,
+      "math12-t03": 0.025,
+      "math12-t04": 0.2,
+      "math12-t05": 0.225,
+      "math12-t06": 0.15
+    },
+    "outcomeIds": [
+      "out-math12-m1-01",
+      "out-math12-m1-02",
+      "out-math12-m1-03",
+      "out-math12-m1-05",
+      "out-math12-m2-01",
+      "out-math12-m2-03",
+      "out-math12-m3-01",
+      "out-math12-m4-01",
+      "out-math12-m4-02",
+      "out-math12-m4-03",
+      "out-math12-m5-02",
+      "out-math12-m5-03",
+      "out-math12-m5-04",
+      "out-math12-m6-01",
+      "out-math12-m6-02"
+    ],
+    "competencyWeights": {
+      "mathematical_reasoning": 0.3,
+      "mathematical_problem_solving": 0.4,
+      "mathematical_modeling": 0.3
+    },
+    "difficultyWeights": {
+      "easy": 0.3,
+      "medium": 0.45,
+      "hard": 0.25
+    },
+    "sections": [
+      {
+        "id": "mcq",
+        "title": "Phần I. Trắc nghiệm nhiều lựa chọn",
+        "itemCount": 12,
+        "points": 3,
+        "responseType": "multiple_choice"
+      },
+      {
+        "id": "tf",
+        "title": "Phần II. Trắc nghiệm Đúng/Sai",
+        "itemCount": 4,
+        "points": 4,
+        "responseType": "true_false_cluster"
+      },
+      {
+        "id": "short",
+        "title": "Phần III. Trả lời ngắn",
+        "itemCount": 6,
+        "points": 3,
+        "responseType": "short_answer"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "math12-sl-2025-tt5-q01",
+      "subjectId": "math",
+      "topicId": "math12-t05",
+      "questionTypeId": "math12-qt17",
+      "content": "Trong không gian với hệ trục tọa độ $Oxyz$, cho mặt cầu $(S): x^2 + (y - 2)^2 + (z + 1)^2 = 6$. Đường kính của $(S)$ bằng",
+      "options": [
+        "A. $3$.",
+        "B. $12$.",
+        "C. $2\\sqrt{6}$.",
+        "D. $\\sqrt{6}$."
+      ],
+      "responseType": "single_choice",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Sơn La",
+      "year": 2025,
+      "correctAnswer": "C",
+      "acceptedAnswers": ["C", "c"],
+      "validatorType": "choice",
+      "points": 0.25,
+      "outcomeIds": ["out-math12-m5-04"],
+      "competency": "mathematical_reasoning",
+      "cognitiveLevel": "recognition",
+      "estimatedSeconds": 25
+    },
+    {
+      "id": "math12-sl-2025-tt5-q02",
+      "subjectId": "math",
+      "topicId": "math12-t05",
+      "questionTypeId": "math12-qt16",
+      "content": "Cho hình chóp $S.ABCD$ có đáy $ABCD$ là hình chữ nhật và $SA \\perp (ABCD)$. Đường thẳng nào sau đây vuông góc với mặt phẳng $(SAD)$?",
+      "options": [
+        "A. $BC$.",
+        "B. $BD$.",
+        "C. $AB$.",
+        "D. $AC$."
+      ],
+      "responseType": "single_choice",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Sơn La",
+      "year": 2025,
+      "correctAnswer": "C",
+      "acceptedAnswers": ["C", "c"],
+      "validatorType": "choice",
+      "points": 0.25,
+      "outcomeIds": ["out-math12-m5-03"],
+      "competency": "mathematical_reasoning",
+      "cognitiveLevel": "recognition",
+      "estimatedSeconds": 25
+    },
+    {
+      "id": "math12-sl-2025-tt5-q03",
+      "subjectId": "math",
+      "topicId": "math12-t01",
+      "questionTypeId": "math12-qt01",
+      "content": "Cho cấp số nhân $(u_n)$ với $u_2 = 7$ và công bội $q = 3$. Số hạng đầu tiên của cấp số nhân bằng",
+      "options": [
+        "A. $21$.",
+        "B. $\\frac{7}{3}$.",
+        "C. $4$.",
+        "D. $\\frac{3}{7}$."
+      ],
+      "responseType": "single_choice",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Sơn La",
+      "year": 2025,
+      "correctAnswer": "B",
+      "acceptedAnswers": ["B", "b"],
+      "validatorType": "choice",
+      "points": 0.25,
+      "outcomeIds": ["out-math12-m1-01"],
+      "competency": "mathematical_problem_solving",
+      "cognitiveLevel": "recognition",
+      "estimatedSeconds": 25
+    },
+    {
+      "id": "math12-sl-2025-tt5-q04",
+      "subjectId": "math",
+      "topicId": "math12-t03",
+      "questionTypeId": "math12-qt09",
+      "content": "Cho bảng thống kê chiều cao của học sinh lớp 12A và lớp 12B như sau:\n\n| Chiều cao (cm) | $[150; 155)$ | $[155; 160)$ | $[160; 165)$ | $[165; 170)$ | $[170; 175)$ | $[175; 180)$ | $[180; 185)$ |\n|---|---|---|---|---|---|---|---|\n| 12A | $1$ | $5$ | $23$ | $10$ | $2$ | $3$ | $0$ |\n| 12B | $0$ | $0$ | $35$ | $6$ | $1$ | $0$ | $2$ |\n\nKhoảng biến thiên chiều cao của lớp 12A và lớp 12B lần lượt là $\\Delta_A, \\Delta_B$. Khẳng định nào sau đây đúng?",
+      "options": [
+        "A. $\\Delta_A = \\Delta_B$.",
+        "B. $\\Delta_B = \\Delta_A + 5$.",
+        "C. $\\Delta_A < \\Delta_B$.",
+        "D. $\\Delta_A = \\Delta_B + 5$."
+      ],
+      "responseType": "single_choice",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Sơn La",
+      "year": 2025,
+      "correctAnswer": "D",
+      "acceptedAnswers": ["D", "d"],
+      "validatorType": "choice",
+      "points": 0.25,
+      "outcomeIds": ["out-math12-m3-01"],
+      "competency": "mathematical_reasoning",
+      "cognitiveLevel": "understanding",
+      "estimatedSeconds": 40
+    },
+    {
+      "id": "math12-sl-2025-tt5-q05",
+      "subjectId": "math",
+      "topicId": "math12-t01",
+      "questionTypeId": "math12-qt03",
+      "content": "Tiệm cận ngang của đồ thị hàm số $y = \\frac{3x + 2}{x - 1}$ là đường thẳng có phương trình",
+      "options": [
+        "A. $x = 3$.",
+        "B. $x = 1$.",
+        "C. $y = 3$.",
+        "D. $y = 1$."
+      ],
+      "responseType": "single_choice",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Sơn La",
+      "year": 2025,
+      "correctAnswer": "C",
+      "acceptedAnswers": ["C", "c"],
+      "validatorType": "choice",
+      "points": 0.25,
+      "outcomeIds": ["out-math12-m1-03"],
+      "competency": "mathematical_reasoning",
+      "cognitiveLevel": "recognition",
+      "estimatedSeconds": 20
+    },
+    {
+      "id": "math12-sl-2025-tt5-q06",
+      "subjectId": "math",
+      "topicId": "math12-t04",
+      "questionTypeId": "math12-qt13",
+      "content": "Gọi $(H)$ là hình phẳng giới hạn bởi đồ thị hàm số $y = x^2$, trục hoành, trục tung và đường thẳng $x = 1$. Tính thể tích khối tròn xoay được tạo thành khi quay hình phẳng $(H)$ quanh trục $Ox$.",
+      "options": [
+        "A. $\\frac{\\pi}{3}$.",
+        "B. $\\frac{1}{5}$.",
+        "C. $\\frac{\\pi}{5}$.",
+        "D. $\\frac{1}{3}$."
+      ],
+      "responseType": "single_choice",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Sơn La",
+      "year": 2025,
+      "correctAnswer": "C",
+      "acceptedAnswers": ["C", "c"],
+      "validatorType": "choice",
+      "points": 0.25,
+      "outcomeIds": ["out-math12-m4-03"],
+      "competency": "mathematical_problem_solving",
+      "cognitiveLevel": "recognition",
+      "estimatedSeconds": 30
+    },
+    {
+      "id": "math12-sl-2025-tt5-q07",
+      "subjectId": "math",
+      "topicId": "math12-t01",
+      "questionTypeId": "math12-qt01",
+      "content": "Tập nghiệm của bất phương trình $\\log_5 x > 2$ là",
+      "options": [
+        "A. $(10; +\\infty)$.",
+        "B. $(32; +\\infty)$.",
+        "C. $(7; +\\infty)$.",
+        "D. $(25; +\\infty)$."
+      ],
+      "responseType": "single_choice",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Sơn La",
+      "year": 2025,
+      "correctAnswer": "D",
+      "acceptedAnswers": ["D", "d"],
+      "validatorType": "choice",
+      "points": 0.25,
+      "outcomeIds": ["out-math12-m1-01"],
+      "competency": "mathematical_problem_solving",
+      "cognitiveLevel": "recognition",
+      "estimatedSeconds": 20
+    },
+    {
+      "id": "math12-sl-2025-tt5-q08",
+      "subjectId": "math",
+      "topicId": "math12-t05",
+      "questionTypeId": "math12-qt15",
+      "content": "Trong không gian với hệ tọa độ $Oxyz$, cho đường thẳng $d$ có phương trình $x = 1 + 2t,\\; y = -1 - 3t,\\; z = 5t$. Vectơ nào sau đây là một vectơ chỉ phương của đường thẳng $d$?",
+      "options": [
+        "A. $\\vec{u}_2 = (1; -1; 5)$.",
+        "B. $\\vec{u}_1 = (2; -3; 5)$.",
+        "C. $\\vec{u}_4 = (1; -1; 0)$.",
+        "D. $\\vec{u}_3 = (2; 3; 5)$."
+      ],
+      "responseType": "single_choice",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Sơn La",
+      "year": 2025,
+      "correctAnswer": "B",
+      "acceptedAnswers": ["B", "b"],
+      "validatorType": "choice",
+      "points": 0.25,
+      "outcomeIds": ["out-math12-m5-02"],
+      "competency": "mathematical_reasoning",
+      "cognitiveLevel": "recognition",
+      "estimatedSeconds": 20
+    },
+    {
+      "id": "math12-sl-2025-tt5-q09",
+      "subjectId": "math",
+      "topicId": "math12-t02",
+      "questionTypeId": "math12-qt06",
+      "content": "Cho tứ diện $ABCD$. Gọi $G$ là trọng tâm của tam giác $ABC$. Phát biểu nào sau đây là sai?",
+      "options": [
+        "A. $\\overrightarrow{DA} + \\overrightarrow{DB} + \\overrightarrow{DC} = 3\\overrightarrow{DG}$.",
+        "B. $\\overrightarrow{GA} + \\overrightarrow{GB} + \\overrightarrow{GC} = \\vec{0}$.",
+        "C. $\\overrightarrow{GA} + \\overrightarrow{GB} + \\overrightarrow{GC} + \\overrightarrow{GD} = \\vec{0}$.",
+        "D. $\\overrightarrow{GD} - \\overrightarrow{GA} = \\overrightarrow{AD}$."
+      ],
+      "responseType": "single_choice",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Sơn La",
+      "year": 2025,
+      "correctAnswer": "C",
+      "acceptedAnswers": ["C", "c"],
+      "validatorType": "choice",
+      "points": 0.25,
+      "outcomeIds": ["out-math12-m2-01"],
+      "competency": "mathematical_reasoning",
+      "cognitiveLevel": "understanding",
+      "estimatedSeconds": 30
+    },
+    {
+      "id": "math12-sl-2025-tt5-q10",
+      "subjectId": "math",
+      "topicId": "math12-t01",
+      "questionTypeId": "math12-qt01",
+      "content": "Các nghiệm của phương trình $\\cos 2x = 0$ là",
+      "options": [
+        "A. $x = \\frac{\\pi}{4} + k\\frac{\\pi}{2}$ ($k \\in \\mathbb{Z}$).",
+        "B. $x = \\frac{\\pi}{2} + k\\pi$ ($k \\in \\mathbb{Z}$).",
+        "C. $x = k\\frac{\\pi}{2}$ ($k \\in \\mathbb{Z}$).",
+        "D. $x = \\frac{\\pi}{8} + k\\frac{\\pi}{2}$ ($k \\in \\mathbb{Z}$)."
+      ],
+      "responseType": "single_choice",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Sơn La",
+      "year": 2025,
+      "correctAnswer": "A",
+      "acceptedAnswers": ["A", "a"],
+      "validatorType": "choice",
+      "points": 0.25,
+      "outcomeIds": ["out-math12-m1-01"],
+      "competency": "mathematical_problem_solving",
+      "cognitiveLevel": "recognition",
+      "estimatedSeconds": 25
+    },
+    {
+      "id": "math12-sl-2025-tt5-q11",
+      "subjectId": "math",
+      "topicId": "math12-t01",
+      "questionTypeId": "math12-qt01",
+      "content": "Cho hàm số $y = f(x)$ có đồ thị như hình vẽ dưới đây. Hàm số đã cho đồng biến trên khoảng nào trong các khoảng sau?",
+      "options": [
+        "A. $(2; +\\infty)$.",
+        "B. $(1; 2)$.",
+        "C. $(0; 1)$.",
+        "D. $(-\\infty; 1)$."
+      ],
+      "responseType": "single_choice",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Sơn La",
+      "year": 2025,
+      "correctAnswer": "A",
+      "acceptedAnswers": ["A", "a"],
+      "validatorType": "choice",
+      "points": 0.25,
+      "outcomeIds": ["out-math12-m1-01"],
+      "competency": "mathematical_reasoning",
+      "cognitiveLevel": "recognition",
+      "estimatedSeconds": 25,
+      "media": [
+        {
+          "id": "math12-sl-2025-tt5-q11-img",
+          "type": "diagram",
+          "src": "exams/grade12/math/math12-sl-2025-tt5/diagrams/sl-2025-p1-q11-graph.svg",
+          "alt": "Đồ thị hàm phân thức có tiệm cận đứng x = 1, cực đại tại (0; 2) và cực tiểu tại (2; 6)",
+          "caption": "Đồ thị hàm số y = f(x).",
+          "width": 360,
+          "height": 280
+        }
+      ]
+    },
+    {
+      "id": "math12-sl-2025-tt5-q12",
+      "subjectId": "math",
+      "topicId": "math12-t04",
+      "questionTypeId": "math12-qt11",
+      "content": "Họ nguyên hàm của hàm số $y = x^3$ là",
+      "options": [
+        "A. $\\frac{x^4}{4} + C$.",
+        "B. $\\frac{x^2}{2} + C$.",
+        "C. $x^4 + C$.",
+        "D. $3x^2 + C$."
+      ],
+      "responseType": "single_choice",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Sơn La",
+      "year": 2025,
+      "correctAnswer": "A",
+      "acceptedAnswers": ["A", "a"],
+      "validatorType": "choice",
+      "points": 0.25,
+      "outcomeIds": ["out-math12-m4-01"],
+      "competency": "mathematical_reasoning",
+      "cognitiveLevel": "recognition",
+      "estimatedSeconds": 20
+    },
+    {
+      "id": "math12-sl-2025-tt5-q13",
+      "subjectId": "math",
+      "topicId": "math12-t04",
+      "questionTypeId": "math12-qt12",
+      "content": "Trên quốc lộ, một mô tô đang di chuyển từ Mai Sơn đến Bắc Yên với vận tốc $50\\text{ km/h}$. Cùng lúc đó một ô tô đang di chuyển từ Bắc Yên đến Mai Sơn với vận tốc $30\\text{ km/h}$, sau $6$ phút di chuyển thì ô tô bắt đầu tăng tốc với vận tốc $v(t) = \\frac{25}{9}t + b\\;(\\text{m/s})$ với $t$ là thời gian kể từ lúc ô tô bắt đầu tăng tốc. Giả sử khi đạt đến tốc độ $60\\text{ km/h}$ thì ô tô giữ nguyên vận tốc. Trong mỗi ý a), b), c), d) chọn Đúng hoặc Sai:",
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "Sơn La",
+      "year": 2025,
+      "responseType": "true_false_cluster",
+      "points": 1,
+      "outcomeIds": ["out-math12-m4-02"],
+      "competency": "mathematical_modeling",
+      "cognitiveLevel": "application",
+      "estimatedSeconds": 180,
+      "correctAnswer": "a: S; b: S; c: Đ; d: Đ",
+      "acceptedAnswers": ["a: S; b: S; c: Đ; d: Đ", "SSĐĐ", "SSDD"],
+      "validatorType": "exact",
+      "answerSchema": {
+        "type": "true-false-cluster",
+        "proofImageRequired": false,
+        "autoCheckMode": "exact",
+        "scoringMode": "per_field",
+        "fieldWeights": { "a": 1, "b": 1, "c": 1, "d": 1 },
+        "fields": [
+          { "key": "a", "label": "a) Quãng đường xe mô tô đi được sau $10$ phút là $5\\text{ km}$.", "valueType": "choice", "required": true },
+          { "key": "b", "label": "b) Giá trị của $b$ là $30$.", "valueType": "choice", "required": true },
+          { "key": "c", "label": "c) Biết quãng đường Mai Sơn – Bắc Yên dài $60\\text{ km}$, sau khi ô tô gặp mô tô thì ô tô di chuyển thêm $29\\text{ km}$ thì đến Mai Sơn (làm tròn kết quả đến hàng đơn vị).", "valueType": "choice", "required": true },
+          { "key": "d", "label": "d) Thời gian ô tô bắt đầu tăng tốc cho đến khi đạt đến tốc độ $60\\text{ km/h}$ là $3$ giây.", "valueType": "choice", "required": true }
+        ]
+      },
+      "correctFinalAnswer": { "a": "S", "b": "S", "c": "Đ", "d": "Đ" },
+      "acceptedFinalAnswers": [
+        { "a": "S", "b": "S", "c": "Đ", "d": "Đ" },
+        { "a": "S", "b": "S", "c": "D", "d": "D" }
+      ]
+    },
+    {
+      "id": "math12-sl-2025-tt5-q14",
+      "subjectId": "math",
+      "topicId": "math12-t06",
+      "questionTypeId": "math12-qt19",
+      "content": "Một nhà máy có hai phân xưởng cùng sản xuất một loại sản phẩm. Phân xưởng $A$ và $B$ lần lượt sản xuất $55\\%$ và $45\\%$ tổng số sản phẩm của nhà máy. Tỉ lệ sản phẩm tốt của phân xưởng $A$ và $B$ lần lượt là $90\\%$ và $95\\%$. Lấy ngẫu nhiên một sản phẩm trong kho hàng của nhà máy. Trong mỗi ý a), b), c), d) chọn Đúng hoặc Sai:",
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "Sơn La",
+      "year": 2025,
+      "responseType": "true_false_cluster",
+      "points": 1,
+      "outcomeIds": ["out-math12-m6-02"],
+      "competency": "mathematical_problem_solving",
+      "cognitiveLevel": "understanding",
+      "estimatedSeconds": 150,
+      "correctAnswer": "a: Đ; b: S; c: S; d: Đ",
+      "acceptedAnswers": ["a: Đ; b: S; c: S; d: Đ", "ĐSSĐ", "DSSD"],
+      "validatorType": "exact",
+      "answerSchema": {
+        "type": "true-false-cluster",
+        "proofImageRequired": false,
+        "autoCheckMode": "exact",
+        "scoringMode": "per_field",
+        "fieldWeights": { "a": 1, "b": 1, "c": 1, "d": 1 },
+        "fields": [
+          { "key": "a", "label": "a) Giả sử trong một tháng nhà máy sản xuất được $16800$ sản phẩm thì số sản phẩm tốt của phân xưởng $A$ sản xuất ra sẽ nhiều hơn số sản phẩm tốt của phân xưởng $B$ là $1134$ sản phẩm.", "valueType": "choice", "required": true },
+          { "key": "b", "label": "b) Biết rằng sản phẩm lấy ra là phế phẩm, xác suất sản phẩm đó do phân xưởng $B$ sản xuất nhỏ hơn $0{,}25$.", "valueType": "choice", "required": true },
+          { "key": "c", "label": "c) Biết rằng sản phẩm lấy ra là sản phẩm tốt, xác suất sản phẩm đó do phân xưởng $A$ sản xuất lớn hơn $0{,}55$.", "valueType": "choice", "required": true },
+          { "key": "d", "label": "d) Xác suất để sản phẩm đó do phân xưởng $A$ sản xuất là $0{,}55$.", "valueType": "choice", "required": true }
+        ]
+      },
+      "correctFinalAnswer": { "a": "Đ", "b": "S", "c": "S", "d": "Đ" },
+      "acceptedFinalAnswers": [
+        { "a": "Đ", "b": "S", "c": "S", "d": "Đ" },
+        { "a": "D", "b": "S", "c": "S", "d": "D" }
+      ]
+    },
+    {
+      "id": "math12-sl-2025-tt5-q15",
+      "subjectId": "math",
+      "topicId": "math12-t05",
+      "questionTypeId": "math12-qt17",
+      "content": "Các thiên thạch có đường kính lớn hơn $140\\text{ m}$ và có thể lại gần Trái Đất ở khoảng cách nhỏ hơn $7\\,500\\,000\\text{ km}$ được coi là những vật thể có khả năng va chạm gây nguy hiểm cho Trái Đất. Để theo dõi những thiên thạch này, người ta đã thiết lập các trạm quan sát các vật thể bay gần Trái Đất. Giả sử có một hệ thống quan sát có khả năng theo dõi các vật thể ở độ cao không vượt quá $6630\\text{ km}$ so với mực nước biển. Coi Trái Đất là khối cầu có bán kính $6370\\text{ km}$. Chọn hệ trục tọa độ $Oxyz$ trong không gian có gốc $O$ tại tâm Trái Đất và đơn vị độ dài trên mỗi trục tọa độ là $1000\\text{ km}$. Một thiên thạch (coi như một hạt) chuyển động với tốc độ không đổi theo một đường thẳng từ điểm $M(6; 15; -2)$, sau một thời gian vị trí đầu tiên thiên thạch đi vào phạm vi theo dõi của hệ thống quan sát là điểm $A(5; 12; 0)$. Trong mỗi ý a), b), c), d) chọn Đúng hoặc Sai:",
+      "difficulty": "hard",
+      "sourceType": "official_exam",
+      "province": "Sơn La",
+      "year": 2025,
+      "responseType": "true_false_cluster",
+      "points": 1,
+      "outcomeIds": ["out-math12-m5-02", "out-math12-m5-04"],
+      "competency": "mathematical_modeling",
+      "cognitiveLevel": "application",
+      "estimatedSeconds": 210,
+      "correctAnswer": "a: S; b: Đ; c: Đ; d: Đ",
+      "acceptedAnswers": ["a: S; b: Đ; c: Đ; d: Đ", "SĐĐĐ", "SDDD"],
+      "validatorType": "exact",
+      "media": [
+        {
+          "id": "math12-sl-2025-tt5-q15-img",
+          "type": "diagram",
+          "src": "exams/grade12/math/math12-sl-2025-tt5/diagrams/sl-2025-p2-q3-meteor.svg",
+          "alt": "Mặt cầu Trái Đất bán kính 6370 km bên trong vùng quan sát cao 6630 km, quỹ đạo thiên thạch đi từ M qua A đến B",
+          "caption": "Minh họa vùng quan sát thiên thạch quanh Trái Đất.",
+          "width": 380,
+          "height": 230
+        }
+      ],
+      "answerSchema": {
+        "type": "true-false-cluster",
+        "proofImageRequired": false,
+        "autoCheckMode": "exact",
+        "scoringMode": "per_field",
+        "fieldWeights": { "a": 1, "b": 1, "c": 1, "d": 1 },
+        "fields": [
+          { "key": "a", "label": "a) Trên hệ tọa độ đã cho thiên thạch di chuyển qua điểm $N(7; 18; -5)$.", "valueType": "choice", "required": true },
+          { "key": "b", "label": "b) Vị trí cuối cùng mà thiên thạch di chuyển trong phạm vi theo dõi của hệ thống quan sát là $B\\left(-\\frac{6}{7}; -\\frac{39}{7}; \\frac{82}{7}\\right)$.", "valueType": "choice", "required": true },
+          { "key": "c", "label": "c) Khoảng cách giữa vị trí đầu tiên và vị trí cuối cùng mà thiên thạch di chuyển trong phạm vi theo dõi của hệ thống quan sát là $21915\\text{ km}$ (kết quả làm tròn đến hàng đơn vị theo đơn vị kilômét).", "valueType": "choice", "required": true },
+          { "key": "d", "label": "d) Đường thẳng $AM$ có phương trình chính tắc là $\\frac{x - 5}{1} = \\frac{y - 12}{3} = \\frac{z}{-2}$.", "valueType": "choice", "required": true }
+        ]
+      },
+      "correctFinalAnswer": { "a": "S", "b": "Đ", "c": "Đ", "d": "Đ" },
+      "acceptedFinalAnswers": [
+        { "a": "S", "b": "Đ", "c": "Đ", "d": "Đ" },
+        { "a": "S", "b": "D", "c": "D", "d": "D" }
+      ]
+    },
+    {
+      "id": "math12-sl-2025-tt5-q16",
+      "subjectId": "math",
+      "topicId": "math12-t01",
+      "questionTypeId": "math12-qt02",
+      "content": "Cho hàm số $f(x) = \\sin x - e^x$. Trong mỗi ý a), b), c), d) chọn Đúng hoặc Sai:",
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "Sơn La",
+      "year": 2025,
+      "responseType": "true_false_cluster",
+      "points": 1,
+      "outcomeIds": ["out-math12-m1-02"],
+      "competency": "mathematical_reasoning",
+      "cognitiveLevel": "understanding",
+      "estimatedSeconds": 120,
+      "correctAnswer": "a: Đ; b: S; c: Đ; d: S",
+      "acceptedAnswers": ["a: Đ; b: S; c: Đ; d: S", "ĐSĐS", "DSDS"],
+      "validatorType": "exact",
+      "answerSchema": {
+        "type": "true-false-cluster",
+        "proofImageRequired": false,
+        "autoCheckMode": "exact",
+        "scoringMode": "per_field",
+        "fieldWeights": { "a": 1, "b": 1, "c": 1, "d": 1 },
+        "fields": [
+          { "key": "a", "label": "a) Nghiệm của phương trình $f'(x) = 0$ trên đoạn $\\left[0; \\frac{\\pi}{2}\\right]$ là $x = 0$.", "valueType": "choice", "required": true },
+          { "key": "b", "label": "b) Giá trị nhỏ nhất của hàm số $f(x)$ trên đoạn $\\left[0; \\frac{\\pi}{2}\\right]$ là $-1$.", "valueType": "choice", "required": true },
+          { "key": "c", "label": "c) Đạo hàm của hàm số đã cho là $f'(x) = \\cos x - e^x,\\; \\forall x \\in \\mathbb{R}$.", "valueType": "choice", "required": true },
+          { "key": "d", "label": "d) $f(\\pi) = 1 - e^\\pi$; $f(0) = -2$.", "valueType": "choice", "required": true }
+        ]
+      },
+      "correctFinalAnswer": { "a": "Đ", "b": "S", "c": "Đ", "d": "S" },
+      "acceptedFinalAnswers": [
+        { "a": "Đ", "b": "S", "c": "Đ", "d": "S" },
+        { "a": "D", "b": "S", "c": "D", "d": "S" }
+      ]
+    },
+    {
+      "id": "math12-sl-2025-tt5-q17",
+      "subjectId": "math",
+      "topicId": "math12-t06",
+      "questionTypeId": "math12-qt19",
+      "content": "Một hộp chứa $9$ tấm thẻ cùng loại được đánh số lần lượt từ $1$ đến $9$. Bạn An lấy ra ngẫu nhiên $1$ thẻ từ hộp, xem số rồi bỏ ra ngoài. Nếu thẻ đó được đánh số chẵn, An cho thêm vào hộp thẻ số $10, 11$; ngược lại, An cho thêm vào hộp thẻ số $12, 13, 14$. Sau đó, bạn Việt lấy ngẫu nhiên đồng thời $3$ thẻ từ hộp. Gọi $X$ là tích các số trên thẻ Việt lấy ra. Tính xác suất của biến cố An lấy được thẻ ghi số chẵn biết rằng $X$ chia hết cho $2$ (làm tròn kết quả đến hàng phần trăm).",
+      "difficulty": "hard",
+      "sourceType": "official_exam",
+      "province": "Sơn La",
+      "year": 2025,
+      "responseType": "short_answer",
+      "points": 0.5,
+      "outcomeIds": ["out-math12-m6-02"],
+      "competency": "mathematical_problem_solving",
+      "cognitiveLevel": "application",
+      "estimatedSeconds": 210,
+      "correctAnswer": "0,42",
+      "acceptedAnswers": ["0,42", "0.42"],
+      "validatorType": "number"
+    },
+    {
+      "id": "math12-sl-2025-tt5-q18",
+      "subjectId": "math",
+      "topicId": "math12-t02",
+      "questionTypeId": "math12-qt08",
+      "content": "Trong không gian, xem mặt đất là mặt phẳng, gắn hệ trục tọa độ $Oxyz$ trong đó mặt phẳng $(Oxy)$ trùng với mặt đất, trục $Ox$ hướng về phía nam, trục $Oy$ hướng về phía đông và trục $Oz$ hướng thẳng đứng lên trời (đơn vị đo trên mỗi trục là km). Người ta quan sát thấy có hai chiếc khinh khí cầu đang bay trên bầu trời. Tại thời điểm bắt đầu quan sát, chiếc thứ nhất đang ở vị trí điểm $A(2; 1{,}5; 0{,}5)$ và bay thẳng về phía Bắc với tốc độ không đổi là $60\\text{ km/h}$, còn chiếc thứ hai đang ở vị trí điểm $B(-1; -1; 0{,}8)$ và bay thẳng về phía Đông với tốc độ không đổi là $40\\text{ km/h}$ (tham khảo hình vẽ). Biết rằng trong suốt quá trình bay thì hai chiếc khinh khí cầu luôn giữ nguyên độ cao so với mặt đất. Khoảng cách ngắn nhất giữa hai chiếc khinh khí cầu bằng bao nhiêu km (làm tròn kết quả đến hàng phần trăm)?",
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "Sơn La",
+      "year": 2025,
+      "responseType": "short_answer",
+      "points": 0.5,
+      "outcomeIds": ["out-math12-m2-03"],
+      "competency": "mathematical_modeling",
+      "cognitiveLevel": "application",
+      "estimatedSeconds": 180,
+      "correctAnswer": "0,51",
+      "acceptedAnswers": ["0,51", "0.51"],
+      "validatorType": "number",
+      "media": [
+        {
+          "id": "math12-sl-2025-tt5-q18-img",
+          "type": "diagram",
+          "src": "exams/grade12/math/math12-sl-2025-tt5/diagrams/sl-2025-p3-q2-balloons.svg",
+          "alt": "Hệ trục Oxyz theo bốn hướng Đông Tây Nam Bắc với hai khinh khí cầu A và B đang bay ở độ cao không đổi",
+          "caption": "Hai khinh khí cầu A và B trong hệ tọa độ Oxyz.",
+          "width": 420,
+          "height": 230
+        }
+      ]
+    },
+    {
+      "id": "math12-sl-2025-tt5-q19",
+      "subjectId": "math",
+      "topicId": "math12-t01",
+      "questionTypeId": "math12-qt05",
+      "content": "Cho bảy điểm $A, B, C, D, E, F, G$ có $ABCD$ là hình chữ nhật, $F$ là trung điểm $AD$, độ dài các cạnh được ghi trên hình vẽ (đơn vị độ dài). Một trò chơi được quy định như sau: xuất phát từ một điểm bất kỳ trong bảy điểm trên đi qua tất cả các cạnh trên hình vẽ mỗi cạnh ít nhất một lần rồi quay lại điểm xuất phát. Người chơi là người thắng cuộc nếu tổng độ dài đường đi là ngắn nhất. Tính tổng độ dài đường đi đó.",
+      "difficulty": "hard",
+      "sourceType": "official_exam",
+      "province": "Sơn La",
+      "year": 2025,
+      "responseType": "short_answer",
+      "points": 0.5,
+      "outcomeIds": ["out-math12-m1-05"],
+      "competency": "mathematical_problem_solving",
+      "cognitiveLevel": "application",
+      "estimatedSeconds": 180,
+      "correctAnswer": "106",
+      "acceptedAnswers": ["106"],
+      "validatorType": "number",
+      "media": [
+        {
+          "id": "math12-sl-2025-tt5-q19-img",
+          "type": "diagram",
+          "src": "exams/grade12/math/math12-sl-2025-tt5/diagrams/sl-2025-p3-q3-graph.svg",
+          "alt": "Đồ thị 7 đỉnh A, B, C, D, E, F, G với ABCD hình chữ nhật (AB=CD=8, BC=AD=12), F trung điểm AD, EA=8, ED=10, GB=GC=8, FB và FC nối chéo",
+          "caption": "Sơ đồ các cạnh và độ dài nối 7 điểm A–G.",
+          "width": 390,
+          "height": 220
+        }
+      ]
+    },
+    {
+      "id": "math12-sl-2025-tt5-q20",
+      "subjectId": "math",
+      "topicId": "math12-t04",
+      "questionTypeId": "math12-qt13",
+      "content": "Người ta lát gạch trang trí một mảnh sân hình chữ nhật có kích thước $14\\text{ m} \\times 12\\text{ m}$ như hình vẽ bên dưới, trong đó $(P_1), (P_2)$ là hai parabol đối xứng qua trục đối xứng vuông góc với chiều dài mảnh sân, $(C)$ là đường tròn có tâm trùng với tâm của mảnh sân và lần lượt có duy nhất một điểm chung với các parabol đó (tham khảo hình vẽ, biết phần gạch đậm là phần lát gạch). Chi phí cho phần lát gạch là $240$ nghìn đồng một mét vuông. Trong trường hợp hình tròn $(C)$ có diện tích lớn nhất thì chi phí lát gạch là bao nhiêu triệu đồng (kết quả làm tròn đến hàng phần chục)?",
+      "difficulty": "hard",
+      "sourceType": "official_exam",
+      "province": "Sơn La",
+      "year": 2025,
+      "responseType": "short_answer",
+      "points": 0.5,
+      "outcomeIds": ["out-math12-m4-03"],
+      "competency": "mathematical_modeling",
+      "cognitiveLevel": "application",
+      "estimatedSeconds": 240,
+      "correctAnswer": "12,4",
+      "acceptedAnswers": ["12,4", "12.4"],
+      "validatorType": "number",
+      "media": [
+        {
+          "id": "math12-sl-2025-tt5-q20-img",
+          "type": "diagram",
+          "src": "exams/grade12/math/math12-sl-2025-tt5/diagrams/sl-2025-p3-q4-courtyard.svg",
+          "alt": "Mảnh sân chữ nhật 14 m x 12 m chứa hai parabol đối xứng (P1), (P2) tiếp xúc với đường tròn (C) ở tâm",
+          "caption": "Thiết kế sân 14 m × 12 m gồm phần gạch đậm.",
+          "width": 420,
+          "height": 260
+        }
+      ]
+    },
+    {
+      "id": "math12-sl-2025-tt5-q21",
+      "subjectId": "math",
+      "topicId": "math12-t05",
+      "questionTypeId": "math12-qt14",
+      "content": "Một tòa nhà có hình dạng là một hình chóp tứ giác đều có cạnh đáy là $160\\text{ m}$ và cạnh bên là $140\\text{ m}$. Giả sử, từ một mặt bên của tòa nhà ta cần thiết kế con đường ngắn nhất để di chuyển đến tâm của đáy tòa nhà, khi đó quãng đường ngắn nhất có độ dài khoảng bao nhiêu mét (quy tròn đến hàng phần chục)?",
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "Sơn La",
+      "year": 2025,
+      "responseType": "short_answer",
+      "points": 0.5,
+      "outcomeIds": ["out-math12-m5-01"],
+      "competency": "mathematical_modeling",
+      "cognitiveLevel": "application",
+      "estimatedSeconds": 150,
+      "correctAnswer": "57,4",
+      "acceptedAnswers": ["57,4", "57.4"],
+      "validatorType": "number"
+    },
+    {
+      "id": "math12-sl-2025-tt5-q22",
+      "subjectId": "math",
+      "topicId": "math12-t01",
+      "questionTypeId": "math12-qt05",
+      "content": "Một vận động viên thể thao hai môn phối hợp luyện tập với một bể bơi hình chữ nhật rộng $400\\text{ m}$, dài $800\\text{ m}$. Vận động viên chạy phối hợp với bơi như sau: Xuất phát từ điểm $A$, chạy đến điểm $X$ trên bờ $AB$ và bơi thẳng từ điểm $X$ đến điểm $C$ (xem hình vẽ). Hỏi nên chọn điểm $X$ cách $A$ gần bằng bao nhiêu mét để vận động viên đến $C$ nhanh nhất (làm tròn kết quả đến hàng đơn vị)? Biết rằng vận tốc chạy là $30\\text{ km/h}$, vận tốc bơi là $6\\text{ km/h}$.",
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "Sơn La",
+      "year": 2025,
+      "responseType": "short_answer",
+      "points": 0.5,
+      "outcomeIds": ["out-math12-m1-05"],
+      "competency": "mathematical_modeling",
+      "cognitiveLevel": "application",
+      "estimatedSeconds": 180,
+      "correctAnswer": "718",
+      "acceptedAnswers": ["718"],
+      "validatorType": "number",
+      "media": [
+        {
+          "id": "math12-sl-2025-tt5-q22-img",
+          "type": "diagram",
+          "src": "exams/grade12/math/math12-sl-2025-tt5/diagrams/sl-2025-p3-q6-pool.svg",
+          "alt": "Bể bơi hình chữ nhật ABCD rộng 400 m, dài 800 m; vận động viên chạy từ A đến X trên cạnh AB rồi bơi thẳng đến C",
+          "caption": "Lộ trình chạy A → X và bơi X → C.",
+          "width": 380,
+          "height": 200
+        }
+      ]
+    }
+  ],
+  "solutions": [
+    {
+      "id": "sol-math12-sl-2025-tt5-q01",
+      "questionId": "math12-sl-2025-tt5-q01",
+      "recognition": "Từ phương trình mặt cầu đọc $R^2 = 6$, đường kính $d = 2R$.",
+      "detailedSteps": [
+        { "order": 1, "title": "Tính bán kính và đường kính", "explanation": "$R = \\sqrt{6} \\Rightarrow d = 2R = 2\\sqrt{6}$." }
+      ],
+      "finalAnswer": "C",
+      "commonMistakes": ["Điền bán kính $\\sqrt{6}$ thay vì đường kính $2\\sqrt{6}$."],
+      "reviewSuggestions": ["Chú ý đề hỏi bán kính hay đường kính mặt cầu."]
+    },
+    {
+      "id": "sol-math12-sl-2025-tt5-q02",
+      "questionId": "math12-sl-2025-tt5-q02",
+      "recognition": "Đường thẳng vuông góc với hai đường cắt nhau nằm trong $(SAD)$ thì vuông góc với $(SAD)$.",
+      "detailedSteps": [
+        { "order": 1, "title": "Chứng minh vuông góc", "explanation": "Vì $AB \\perp AD$ (hình chữ nhật) và $AB \\perp SA$ (do $SA \\perp (ABCD)$), suy ra $AB \\perp (SAD)$." }
+      ],
+      "finalAnswer": "C",
+      "commonMistakes": ["Nhầm sang cạnh chéo $AC$ hoặc $BD$."],
+      "reviewSuggestions": ["Kiểm tra hai đường cắt nhau cùng chứa trong mặt phẳng $(SAD)$."]
+    },
+    {
+      "id": "sol-math12-sl-2025-tt5-q03",
+      "questionId": "math12-sl-2025-tt5-q03",
+      "recognition": "Công thức số hạng thứ hai của cấp số nhân: $u_2 = u_1 q$.",
+      "detailedSteps": [
+        { "order": 1, "title": "Tìm $u_1$", "explanation": "$u_1 = \\frac{u_2}{q} = \\frac{7}{3}$." }
+      ],
+      "finalAnswer": "B",
+      "commonMistakes": ["Nhân $7\\cdot 3 = 21$ thay vì chia."],
+      "reviewSuggestions": ["Ghi nhớ $u_n = u_1 q^{n-1}$."]
+    },
+    {
+      "id": "sol-math12-sl-2025-tt5-q04",
+      "questionId": "math12-sl-2025-tt5-q04",
+      "recognition": "Loại bỏ các nhóm có tần số $0$ ở hai đầu bảng trước khi tính khoảng biến thiên.",
+      "detailedSteps": [
+        { "order": 1, "title": "Tính $\\Delta_A, \\Delta_B$", "explanation": "Lớp 12A có dữ liệu từ $[150; 155)$ đến $[175; 180)$ nên $\\Delta_A = 180 - 150 = 30$. Lớp 12B có dữ liệu từ $[160; 165)$ đến $[180; 185)$ nên $\\Delta_B = 185 - 160 = 25$. Vậy $\\Delta_A = \\Delta_B + 5$." }
+      ],
+      "finalAnswer": "D",
+      "commonMistakes": ["Không loại các nhóm tần số $0$ nên tưởng $\\Delta_A = \\Delta_B = 35$."],
+      "reviewSuggestions": ["Luôn kiểm tra tần số hai nhóm biên của mỗi lớp."]
+    },
+    {
+      "id": "sol-math12-sl-2025-tt5-q05",
+      "questionId": "math12-sl-2025-tt5-q05",
+      "recognition": "Tiệm cận ngang của hàm bậc nhất trên bậc nhất là $y = \\frac{a}{c}$.",
+      "detailedSteps": [
+        { "order": 1, "title": "Tính giới hạn", "explanation": "$\\lim_{x \\to \\pm\\infty} \\frac{3x + 2}{x - 1} = 3$, nên tiệm cận ngang là $y = 3$." }
+      ],
+      "finalAnswer": "C",
+      "commonMistakes": ["Nhầm sang $x = 3$."],
+      "reviewSuggestions": ["Tiệm cận ngang luôn có dạng $y = c$."]
+    },
+    {
+      "id": "sol-math12-sl-2025-tt5-q06",
+      "questionId": "math12-sl-2025-tt5-q06",
+      "recognition": "Khối tròn xoay quanh trục $Ox$: $V = \\pi \\int_0^1 (x^2)^2\\,dx$.",
+      "detailedSteps": [
+        { "order": 1, "title": "Tính thể tích", "explanation": "$V = \\pi \\int_0^1 x^4\\,dx = \\pi\\left.\\frac{x^5}{5}\\right|_0^1 = \\frac{\\pi}{5}$." }
+      ],
+      "finalAnswer": "C",
+      "commonMistakes": ["Quên hệ số $\\pi$ hoặc quên bình phương $y = x^2$."],
+      "reviewSuggestions": ["Kiểm tra đủ cả hai yếu tố $\\pi$ và $f^2(x)$."]
+    },
+    {
+      "id": "sol-math12-sl-2025-tt5-q07",
+      "questionId": "math12-sl-2025-tt5-q07",
+      "recognition": "Cơ số $5 > 1$ nên giữ nguyên chiều bất đẳng thức khi mũ hóa.",
+      "detailedSteps": [
+        { "order": 1, "title": "Giải bất phương trình", "explanation": "$\\log_5 x > 2 \\Leftrightarrow x > 5^2 = 25$. Tập nghiệm $(25; +\\infty)$." }
+      ],
+      "finalAnswer": "D",
+      "commonMistakes": ["Nhầm $5^2 = 10$ hoặc $2^5 = 32$."],
+      "reviewSuggestions": ["$\\log_a x > b$ với $a > 1$ cho $x > a^b$."]
+    },
+    {
+      "id": "sol-math12-sl-2025-tt5-q08",
+      "questionId": "math12-sl-2025-tt5-q08",
+      "recognition": "Bộ hệ số nhân với tham số $t$ là tọa độ một vectơ chỉ phương.",
+      "detailedSteps": [
+        { "order": 1, "title": "Đọc hệ số $t$", "explanation": "Từ $x = 1 + 2t,\\; y = -1 - 3t,\\; z = 5t$ thu được $\\vec{u}_1 = (2; -3; 5)$." }
+      ],
+      "finalAnswer": "B",
+      "commonMistakes": ["Đọc nhầm số hạng tự do $(1; -1; 0)$."],
+      "reviewSuggestions": ["Hệ số của $t$ luôn cho VTCP của đường thẳng."]
+    },
+    {
+      "id": "sol-math12-sl-2025-tt5-q09",
+      "questionId": "math12-sl-2025-tt5-q09",
+      "recognition": "Kiểm tra từng hệ thức với $G$ là trọng tâm tam giác $ABC$ (không phải trọng tâm tứ diện $ABCD$).",
+      "detailedSteps": [
+        { "order": 1, "title": "Phát hiện câu sai", "explanation": "Vì $\\overrightarrow{GA} + \\overrightarrow{GB} + \\overrightarrow{GC} = \\vec{0}$, cộng thêm $\\overrightarrow{GD}$ được $\\overrightarrow{GD} \\ne \\vec{0}$ (vì $D$ không trùng $G$). Do đó C sai." }
+      ],
+      "finalAnswer": "C",
+      "commonMistakes": ["Nhầm trọng tâm tam giác $ABC$ với trọng tâm tứ diện $ABCD$."],
+      "reviewSuggestions": ["Đọc kỹ giả thiết xem $G$ là trọng tâm của $3$ đỉnh hay $4$ đỉnh."]
+    },
+    {
+      "id": "sol-math12-sl-2025-tt5-q10",
+      "questionId": "math12-sl-2025-tt5-q10",
+      "recognition": "$\\cos u = 0 \\Leftrightarrow u = \\frac{\\pi}{2} + k\\pi$ ($k \\in \\mathbb{Z}$).",
+      "detailedSteps": [
+        { "order": 1, "title": "Chia hai vế cho $2$", "explanation": "$2x = \\frac{\\pi}{2} + k\\pi \\Leftrightarrow x = \\frac{\\pi}{4} + k\\frac{\\pi}{2}$ ($k \\in \\mathbb{Z}$)." }
+      ],
+      "finalAnswer": "A",
+      "commonMistakes": ["Quên chia $2$ ở chu kì $k\\pi$."],
+      "reviewSuggestions": ["Khi chia hệ số $2$, phải chia cho cả nghiệm gốc lẫn phần chu kì."]
+    },
+    {
+      "id": "sol-math12-sl-2025-tt5-q11",
+      "questionId": "math12-sl-2025-tt5-q11",
+      "recognition": "Đọc khoảng đồ thị đi lên từ trái sang phải.",
+      "detailedSteps": [
+        { "order": 1, "title": "Quan sát nhánh bên phải", "explanation": "Với $x > 2$, đường cong đi lên khi $x$ tăng nên hàm số đồng biến trên $(2; +\\infty)$." }
+      ],
+      "finalAnswer": "A",
+      "commonMistakes": ["Chọn nhầm $(-\\infty; 1)$ dù hàm nghịch biến trên $(0; 1)$."],
+      "reviewSuggestions": ["Kiểm tra hướng tăng/giảm trên trọn bộ khoảng đề hỏi."]
+    },
+    {
+      "id": "sol-math12-sl-2025-tt5-q12",
+      "questionId": "math12-sl-2025-tt5-q12",
+      "recognition": "Áp dụng công thức $\\int x^n\\,dx = \\frac{x^{n+1}}{n+1} + C$.",
+      "detailedSteps": [
+        { "order": 1, "title": "Tính nguyên hàm", "explanation": "$\\int x^3\\,dx = \\frac{x^4}{4} + C$." }
+      ],
+      "finalAnswer": "A",
+      "commonMistakes": ["Lấy nhầm đạo hàm $3x^2$."],
+      "reviewSuggestions": ["Đạo hàm ngược lại kết quả để kiểm chứng."]
+    },
+    {
+      "id": "sol-math12-sl-2025-tt5-q13",
+      "questionId": "math12-sl-2025-tt5-q13",
+      "recognition": "Đổi thống nhất đơn vị km/h và m/s ($1\\text{ m/s} = 3{,}6\\text{ km/h}$) cho cả hai xe.",
+      "detailedSteps": [
+        { "order": 1, "title": "Xét ý a), b), d)", "explanation": "Mô tô đi $50\\text{ km/h}$ nên sau $10$ phút đi $\\frac{50}{6} \\approx 8{,}33\\text{ km}$ (a Sai). Tại $t = 0$ lúc bắt đầu tăng tốc, ô tô đang đi $30\\text{ km/h} = \\frac{25}{3}\\text{ m/s}$ nên $b = \\frac{25}{3} \\ne 30$ (b Sai). Đạt $60\\text{ km/h} = \\frac{50}{3}\\text{ m/s}$ khi $\\frac{25}{9}t + \\frac{25}{3} = \\frac{50}{3} \\Leftrightarrow t = 3\\text{ s}$ (d Đúng)." },
+        { "order": 2, "title": "Xét ý c)", "explanation": "Sau $6$ phút ($0{,}1\\text{ h}$): mô tô đi $5\\text{ km}$, ô tô đi $3\\text{ km}$. Trong $3\\text{ s}$ tăng tốc, mô tô đi thêm $\\frac{50}{1200} \\approx 0{,}0417\\text{ km}$ và ô tô đi $\\int_0^3 (\\frac{25}{9}t + \\frac{25}{3})\\,dt = 37{,}5\\text{ m} = 0{,}0375\\text{ km}$. Quãng đường còn lại giữa hai xe là $51{,}9208\\text{ km}$; hai xe gặp nhau sau thêm $\\frac{51{,}9208}{50 + 60} \\approx 0{,}4720\\text{ h}$. Khi gặp nhau, quãng đường ô tô còn phải đi tới Mai Sơn đúng bằng quãng đường mô tô đã đi: $5 + 0{,}0417 + 50\\cdot 0{,}4720 \\approx 28{,}64\\text{ km} \\approx 29\\text{ km}$ (c Đúng)." }
+      ],
+      "finalAnswer": "a: S; b: S; c: Đ; d: Đ",
+      "commonMistakes": ["Quên đổi $30\\text{ km/h}$ và $60\\text{ km/h}$ sang $\\text{m/s}$ trước khi giải $v(t)$."],
+      "reviewSuggestions": ["Ghi nhớ quy tắc chia $3{,}6$ khi đổi km/h sang m/s."]
+    },
+    {
+      "id": "sol-math12-sl-2025-tt5-q14",
+      "questionId": "math12-sl-2025-tt5-q14",
+      "recognition": "Dùng công thức xác suất toàn phần và công thức Bayes trên hai xưởng $A, B$.",
+      "detailedSteps": [
+        { "order": 1, "title": "Xét ý a), d)", "explanation": "Với $16800$ sản phẩm: chênh lệch sản phẩm tốt $A - B = 16800(0{,}55\\cdot 0{,}9 - 0{,}45\\cdot 0{,}95) = 16800\\cdot 0{,}0675 = 1134$ (a Đúng). $P(A) = 0{,}55$ (d Đúng)." },
+        { "order": 2, "title": "Xét ý b), c)", "explanation": "Xác suất phế phẩm $P(H) = 0{,}55\\cdot 0{,}1 + 0{,}45\\cdot 0{,}05 = 0{,}0775 \\Rightarrow P(B \\mid H) = \\frac{0{,}0225}{0{,}0775} \\approx 0{,}290 > 0{,}25$ (b Sai). Xác suất tốt $P(T) = 0{,}9225 \\Rightarrow P(A \\mid T) = \\frac{0{,}495}{0{,}9225} \\approx 0{,}537 < 0{,}55$ (c Sai)." }
+      ],
+      "finalAnswer": "a: Đ; b: S; c: S; d: Đ",
+      "commonMistakes": ["Nhầm xác suất hậu nghiệm $P(A \\mid T)$ với xác suất tiên nghiệm $P(A) = 0{,}55$."],
+      "reviewSuggestions": ["Lập sơ đồ cây hai tầng để không sai tử và mẫu số công thức Bayes."]
+    },
+    {
+      "id": "sol-math12-sl-2025-tt5-q15",
+      "questionId": "math12-sl-2025-tt5-q15",
+      "recognition": "Mặt cầu phạm vi quan sát có tâm $O(0;0;0)$, bán kính $R = \\frac{6370 + 6630}{1000} = 13$.",
+      "detailedSteps": [
+        { "order": 1, "title": "Phương trình đường thẳng quỹ đạo $MA$", "explanation": "$\\overrightarrow{MA} = (-1; -3; 2) \\parallel (1; 3; -2)$, nên đường thẳng qua $A(5; 12; 0)$ có PTCT $\\frac{x - 5}{1} = \\frac{y - 12}{3} = \\frac{z}{-2}$ (d Đúng). Thay $N(7; 18; -5)$: $\\frac{2}{1} = \\frac{6}{3} \\ne \\frac{-5}{-2}$ (a Sai)." },
+        { "order": 2, "title": "Giao điểm thứ hai $B$ và độ dài $AB$", "explanation": "Thay $x = 5 - t,\\; y = 12 - 3t,\\; z = 2t$ vào $x^2 + y^2 + z^2 = 169$: $14t^2 - 82t = 0 \\Rightarrow t = 0$ (tại $A$) hoặc $t = \\frac{41}{7}$. Suy ra $B\\left(-\\frac{6}{7}; -\\frac{39}{7}; \\frac{82}{7}\\right)$ (b Đúng) và $AB = \\frac{41}{7}\\sqrt{14}\\cdot 1000 \\approx 21915\\text{ km}$ (c Đúng)." }
+      ],
+      "finalAnswer": "a: S; b: Đ; c: Đ; d: Đ",
+      "commonMistakes": ["Dùng nhầm bán kính vùng quan sát là $6{,}63$ thay vì cộng thêm bán kính Trái Đất $6{,}37$."],
+      "reviewSuggestions": ["Độ cao so với mực nước biển luôn phải cộng với bán kính Trái Đất tính từ tâm $O$."]
+    },
+    {
+      "id": "sol-math12-sl-2025-tt5-q16",
+      "questionId": "math12-sl-2025-tt5-q16",
+      "recognition": "Tính $f'(x) = \\cos x - e^x$ và đánh giá dấu trên đoạn $\\left[0; \\frac{\\pi}{2}\\right]$.",
+      "detailedSteps": [
+        { "order": 1, "title": "Xét ý a), c)", "explanation": "$f'(x) = \\cos x - e^x$ (c Đúng). Trên $\\left[0; \\frac{\\pi}{2}\\right]$ có $\\cos x \\le 1 \\le e^x$, dấu bằng xảy ra duy nhất khi $x = 0$ (a Đúng)." },
+        { "order": 2, "title": "Xét ý b), d)", "explanation": "Vì $f'(x) \\le 0$ trên $\\left[0; \\frac{\\pi}{2}\\right]$ nên hàm nghịch biến, $\\min = f\\left(\\frac{\\pi}{2}\\right) = 1 - e^{\\pi/2} \\ne -1$ (b Sai). Có $f(0) = \\sin 0 - e^0 = -1 \\ne -2$ (d Sai)." }
+      ],
+      "finalAnswer": "a: Đ; b: S; c: Đ; d: S",
+      "commonMistakes": ["Quên $e^0 = 1$ khi tính $f(0)$."],
+      "reviewSuggestions": ["Luôn thay cẩn thận cả hai đầu mút và nghiệm tới hạn."]
+    },
+    {
+      "id": "sol-math12-sl-2025-tt5-q17",
+      "questionId": "math12-sl-2025-tt5-q17",
+      "recognition": "Áp dụng công thức Bayes theo 2 trường hợp: An bốc thẻ chẵn ($C$, XS $\\frac{4}{9}$) hoặc lẻ ($L$, XS $\\frac{5}{9}$).",
+      "detailedSteps": [
+        { "order": 1, "title": "Tính xác suất tích $X$ chẵn ở từng trường hợp", "explanation": "Nếu $C$ (bỏ $1$ chẵn, thêm $10, 11$): còn $10$ thẻ ($4$ chẵn, $6$ lẻ) $\\Rightarrow P(X\\text{ chẵn} \\mid C) = 1 - \\frac{C_6^3}{C_{10}^3} = 1 - \\frac{20}{120} = \\frac{5}{6}$. Nếu $L$ (bỏ $1$ lẻ, thêm $12, 13, 14$): còn $11$ thẻ ($6$ chẵn, $5$ lẻ) $\\Rightarrow P(X\\text{ chẵn} \\mid L) = 1 - \\frac{C_5^3}{C_{11}^3} = 1 - \\frac{10}{165} = \\frac{31}{33}$." },
+        { "order": 2, "title": "Áp dụng công thức Bayes", "explanation": "$P(C \\mid X\\text{ chẵn}) = \\frac{\\frac{4}{9}\\cdot\\frac{5}{6}}{\\frac{4}{9}\\cdot\\frac{5}{6} + \\frac{5}{9}\\cdot\\frac{31}{33}} = \\frac{22}{53} \\approx 0{,}415 \\approx 0{,}42$." }
+      ],
+      "finalAnswer": "0,42",
+      "commonMistakes": ["Tính thiếu việc cập nhật lại số lượng thẻ chẵn/lẻ sau khi An lấy và thêm thẻ."],
+      "reviewSuggestions": ["Tích chia hết cho $2$ dễ tính qua biến cố đối: cả $3$ thẻ đều là số lẻ."]
+    },
+    {
+      "id": "sol-math12-sl-2025-tt5-q18",
+      "questionId": "math12-sl-2025-tt5-q18",
+      "recognition": "Viết tọa độ hai khinh khí cầu theo thời gian $t$ (giờ) rồi tìm giá trị nhỏ nhất của $AB^2(t)$.",
+      "detailedSteps": [
+        { "order": 1, "title": "Tham số hóa chuyển động", "explanation": "Bay về Bắc ($-Ox$) tốc độ $60\\text{ km/h}$: $A_t(2 - 60t;\\; 1{,}5;\\; 0{,}5)$. Bay về Đông ($+Oy$) tốc độ $40\\text{ km/h}$: $B_t(-1;\\; -1 + 40t;\\; 0{,}8)$." },
+        { "order": 2, "title": "Tìm giá trị nhỏ nhất", "explanation": "$A_t B_t^2 = (3 - 60t)^2 + (2{,}5 - 40t)^2 + 0{,}3^2 = 5200t^2 - 560t + 15{,}34$. Đạt min tại $t = \\frac{560}{10400} = \\frac{7}{130}\\text{ h}$, khi đó $\\min A_t B_t^2 = \\frac{171}{650} \\approx 0{,}26308 \\Rightarrow AB_{\\min} \\approx 0{,}51\\text{ km}$." }
+      ],
+      "finalAnswer": "0,51",
+      "commonMistakes": ["Quên bình phương độ chênh lệch cao độ $0{,}8 - 0{,}5 = 0{,}3$."],
+      "reviewSuggestions": ["Cực tiểu hóa khoảng cách tương đương cực tiểu hóa tam thức bậc hai $AB^2(t)$."]
+    },
+    {
+      "id": "sol-math12-sl-2025-tt5-q19",
+      "questionId": "math12-sl-2025-tt5-q19",
+      "recognition": "Bài toán chu trình ngắn nhất đi qua mọi cạnh ít nhất một lần (bài toán người đưa thư Trung Hoa).",
+      "detailedSteps": [
+        { "order": 1, "title": "Tổng độ dài tất cả các cạnh", "explanation": "Vì $ABCD$ là hình chữ nhật có $AB = CD = 8$, $BC = AD = 12$ và $F$ là trung điểm $AD$ nên $AF = FD = 6$, $FB = FC = \\sqrt{6^2 + 8^2} = 10$. Tổng $10$ cạnh là $8 + 10 + 8 + 12 + 8 + 6 + 6 + 8 + 8 + 10 + 10 = 94$." },
+        { "order": 2, "title": "Xác định đỉnh bậc lẻ và đường đi lặp lại", "explanation": "Chỉ có hai đỉnh bậc lẻ là $A$ (bậc $3$) và $D$ (bậc $3$); các đỉnh $E, G$ bậc $2$, $B, C, F$ bậc $4$. Đường đi ngắn nhất nối $A$ và $D$ là $A - F - D$ có độ dài $6 + 6 = 12$. Tổng đường đi ngắn nhất là $94 + 12 = 106$." }
+      ],
+      "finalAnswer": "106",
+      "commonMistakes": ["Quên cộng hai cạnh chéo $FB = FC = 10$ hoặc cộng nhầm đường $A - E - D = 18$."],
+      "reviewSuggestions": ["Kiểm tra bậc từng đỉnh để chọn cặp đỉnh bậc lẻ cần nối lặp ngắn nhất."]
+    },
+    {
+      "id": "sol-math12-sl-2025-tt5-q20",
+      "questionId": "math12-sl-2025-tt5-q20",
+      "recognition": "Gắn hệ trục $Oxy$ tại tâm sân ($[-7; 7]\\times[-6; 6]$) và tìm bán kính $R$ lớn nhất để parabol chỉ có đúng $1$ điểm chung với đường tròn $(C)$.",
+      "detailedSteps": [
+        { "order": 1, "title": "Tìm bán kính cực đại của $(C)$", "explanation": "Giả sử $(P_1)$ qua $(-7; \\pm 6)$ và tiếp xúc $(C): x^2 + y^2 = R^2$ tại đỉnh $(R; 0)$, có dạng $x = R - ay^2$ với $a = \\frac{R + 7}{36}$. Thay vào phương trình $(C)$: $a^2 y^4 + (1 - 2aR)y^2 = 0$. Có duy nhất nghiệm $y = 0 \\Leftrightarrow 1 - 2aR \\ge 0 \\Leftrightarrow R^2 + 7R - 18 \\le 0 \\Leftrightarrow R \\le 2$. Vậy $R_{\\max} = 2\\text{ m}$, $a = \\frac{1}{4}$." },
+        { "order": 2, "title": "Tính diện tích phần lát gạch và chi phí", "explanation": "Hai parabol $x = \\pm\\left(2 - \\frac{y^2}{4}\\right)$ cắt nhau trên trục $Oy$ tại $y = \\pm 2\\sqrt{2}$. Diện tích một phần phía trên là $\\int_{2\\sqrt{2}}^6 \\left(\\frac{y^2}{2} - 4\\right)\\,dy = 12 + \\frac{16\\sqrt{2}}{3}$. Tổng diện tích lát gạch là $S = 2\\left(12 + \\frac{16\\sqrt{2}}{3}\\right) + 4\\pi \\approx 51{,}65\\text{ m}^2$. Chi phí $= 51{,}65 \\times 0{,}24 \\approx 12{,}4$ triệu đồng." }
+      ],
+      "finalAnswer": "12,4",
+      "commonMistakes": ["Quên cộng diện tích hình tròn $(C)$ hoặc không tìm điều kiện duy nhất nghiệm $1 - 2aR \\ge 0$."],
+      "reviewSuggestions": ["Chú ý đọc kỹ phần gạch đậm gồm cả hình tròn ở giữa và hai vùng sát cạnh dài."]
+    },
+    {
+      "id": "sol-math12-sl-2025-tt5-q21",
+      "questionId": "math12-sl-2025-tt5-q21",
+      "recognition": "Khoảng cách ngắn nhất từ tâm đáy $O$ đến mặt bên $(SBC)$ chính là đường cao $OH$ trong tam giác vuông $SOM$.",
+      "detailedSteps": [
+        { "order": 1, "title": "Tính $SO$ và trung đoạn $SM$", "explanation": "Gọi $M$ là trung điểm $BC$: $OM = 80\\text{ m}$, $OC = 80\\sqrt{2}\\text{ m}$. Có $SO = \\sqrt{140^2 - (80\\sqrt{2})^2} = 20\\sqrt{17}\\text{ m}$ và $SM = \\sqrt{140^2 - 80^2} = 20\\sqrt{33}\\text{ m}$." },
+        { "order": 2, "title": "Tính $OH$", "explanation": "$OH = \\frac{SO\\cdot OM}{SM} = \\frac{20\\sqrt{17}\\cdot 80}{20\\sqrt{33}} = \\frac{80\\sqrt{17}}{\\sqrt{33}} \\approx 57{,}4\\text{ m}$." }
+      ],
+      "finalAnswer": "57,4",
+      "commonMistakes": ["Lấy nhầm chiều cao $SO$ hoặc $OM = 80$."],
+      "reviewSuggestions": ["Công thức hệ thức lượng trong tam giác vuông $SOM$: $\\frac{1}{OH^2} = \\frac{1}{SO^2} + \\frac{1}{OM^2}$."]
+    },
+    {
+      "id": "sol-math12-sl-2025-tt5-q22",
+      "questionId": "math12-sl-2025-tt5-q22",
+      "recognition": "Lập hàm thời gian $T(x)$ theo $x = AX$ ($0 \\le x \\le 800$) rồi tìm điểm cực tiểu.",
+      "detailedSteps": [
+        { "order": 1, "title": "Hàm thời gian $T(x)$", "explanation": "Đổi $30\\text{ km/h} = 30000\\text{ m/h}$, $6\\text{ km/h} = 6000\\text{ m/h}$. Có $T(x) = \\frac{x}{30000} + \\frac{\\sqrt{(800 - x)^2 + 400^2}}{6000}$." },
+        { "order": 2, "title": "Giải $T'(x) = 0$", "explanation": "$\\frac{1}{30000} - \\frac{800 - x}{6000\\sqrt{(800 - x)^2 + 400^2}} = 0 \\Leftrightarrow \\frac{800 - x}{\\sqrt{(800 - x)^2 + 400^2}} = \\frac{1}{5} \\Leftrightarrow 24(800 - x)^2 = 400^2 \\Leftrightarrow 800 - x = \\frac{400}{\\sqrt{24}} \\approx 81{,}65$. Suy ra $x \\approx 718{,}35 \\approx 718\\text{ m}$." }
+      ],
+      "finalAnswer": "718",
+      "commonMistakes": ["Lấy nhầm $x = 800 - x = 82\\text{ m}$ thay vì khoảng cách $AX$."],
+      "reviewSuggestions": ["Đặt $u = 800 - x$ giúp giải phương trình $T'(x) = 0$ nhanh hơn rất nhiều."]
+    }
+  ]
+}

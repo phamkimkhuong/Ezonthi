@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 270" width="260" height="270" font-family="Arial, sans-serif">
+  <rect width="260" height="270" fill="#ffffff" rx="8"/>
+  <!-- Oblique triangular prism ABC.A'B'C': A(82,34), B(136,78), C(222,36); shift(-42,158) -> A'(40,192), B'(94,236), C'(180,194) -->
+  <!-- M midpoint of BB': (115,157) -->
+  <!-- Hidden back edge A'C' -->
+  <line x1="40" y1="192" x2="180" y2="194" stroke="#475569" stroke-width="1.6" stroke-dasharray="5,4"/>
+  <!-- Visible edges -->
+  <polygon points="82,34 136,78 222,36" fill="none" stroke="#1e293b" stroke-width="1.9"/>
+  <line x1="82" y1="34" x2="40" y2="192" stroke="#1e293b" stroke-width="1.9"/>
+  <line x1="136" y1="78" x2="94" y2="236" stroke="#1e293b" stroke-width="1.9"/>
+  <line x1="222" y1="36" x2="180" y2="194" stroke="#1e293b" stroke-width="1.9"/>
+  <line x1="40" y1="192" x2="94" y2="236" stroke="#1e293b" stroke-width="1.9"/>
+  <line x1="94" y1="236" x2="180" y2="194" stroke="#1e293b" stroke-width="1.9"/>
+  <!-- Points -->
+  <circle cx="82" cy="34" r="2.7" fill="#0f172a"/>
+  <circle cx="136" cy="78" r="2.7" fill="#0f172a"/>
+  <circle cx="222" cy="36" r="2.7" fill="#0f172a"/>
+  <circle cx="40" cy="192" r="2.7" fill="#0f172a"/>
+  <circle cx="94" cy="236" r="2.7" fill="#0f172a"/>
+  <circle cx="180" cy="194" r="2.7" fill="#0f172a"/>
+  <circle cx="115" cy="157" r="3.4" fill="#dc2626"/>
+  <!-- Labels -->
+  <text x="68" y="29" font-size="14" font-style="italic" font-weight="bold" fill="#0f172a">A</text>
+  <text x="142" y="92" font-size="14" font-style="italic" font-weight="bold" fill="#0f172a">B</text>
+  <text x="228" y="39" font-size="14" font-style="italic" font-weight="bold" fill="#0f172a">C</text>
+  <text x="18" y="198" font-size="14" font-style="italic" font-weight="bold" fill="#0f172a">A'</text>
+  <text x="88" y="256" font-size="14" font-style="italic" font-weight="bold" fill="#0f172a">B'</text>
+  <text x="186" y="202" font-size="14" font-style="italic" font-weight="bold" fill="#0f172a">C'</text>
+  <text x="123" y="162" font-size="14" font-style="italic" font-weight="bold" fill="#dc2626">M</text>
+</svg>

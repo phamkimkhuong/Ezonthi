@@ -1,0 +1,1126 @@
+{
+  "schemaVersion": "1.0.0",
+  "exam": {
+    "id": "math12-bn-2026-tt1",
+    "subjectId": "math",
+    "title": "Thi thử TN THPT năm 2026 – Lần 1",
+    "duration": 90,
+    "kind": "full_course",
+    "focus": "mixed",
+    "province": "Bắc Ninh",
+    "sourceOrganization": "Sở GD&ĐT Bắc Ninh",
+    "academicYear": "2025–2026",
+    "examOrigin": "official_reference",
+    "seriesOrder": 4,
+    "scopeTopicIds": [
+      "math12-t01",
+      "math12-t02",
+      "math12-t03",
+      "math12-t04",
+      "math12-t05",
+      "math12-t06"
+    ],
+    "totalPoints": 10,
+    "formCode": "0101",
+    "blueprintId": "math12-blueprint-bac-ninh-2026-tt1",
+    "assessmentVersion": "1.0.0",
+    "resultReleasePolicy": "after_submit",
+    "sourceDocuments": [
+      {
+        "id": "page-1",
+        "label": "Trang 1",
+        "path": "exams/grade12/math/math12-bn-2026-tt1/page-1.webp",
+        "kind": "exam_page",
+        "pageNumber": 1
+      },
+      {
+        "id": "page-2",
+        "label": "Trang 2",
+        "path": "exams/grade12/math/math12-bn-2026-tt1/page-2.webp",
+        "kind": "exam_page",
+        "pageNumber": 2
+      },
+      {
+        "id": "page-3",
+        "label": "Trang 3",
+        "path": "exams/grade12/math/math12-bn-2026-tt1/page-3.webp",
+        "kind": "exam_page",
+        "pageNumber": 3
+      },
+      {
+        "id": "page-4",
+        "label": "Trang 4",
+        "path": "exams/grade12/math/math12-bn-2026-tt1/page-4.webp",
+        "kind": "exam_page",
+        "pageNumber": 4
+      }
+    ],
+    "instructions": [
+      "Đề thi thử Kỳ thi Tốt nghiệp THPT năm 2026 – Lần 1 của Sở GD&ĐT Bắc Ninh – Mã đề 0101.",
+      "Cấu trúc chuẩn Bộ GD&ĐT: Phần I gồm 12 câu nhiều lựa chọn (3,0đ); Phần II gồm 4 câu Đúng/Sai (4,0đ); Phần III gồm 6 câu trả lời ngắn (3,0đ).",
+      "Thời gian làm bài 90 phút, không kể thời gian phát đề."
+    ],
+    "questionIds": [
+      "math12-bn-2026-tt1-q01",
+      "math12-bn-2026-tt1-q02",
+      "math12-bn-2026-tt1-q03",
+      "math12-bn-2026-tt1-q04",
+      "math12-bn-2026-tt1-q05",
+      "math12-bn-2026-tt1-q06",
+      "math12-bn-2026-tt1-q07",
+      "math12-bn-2026-tt1-q08",
+      "math12-bn-2026-tt1-q09",
+      "math12-bn-2026-tt1-q10",
+      "math12-bn-2026-tt1-q11",
+      "math12-bn-2026-tt1-q12",
+      "math12-bn-2026-tt1-q13",
+      "math12-bn-2026-tt1-q14",
+      "math12-bn-2026-tt1-q15",
+      "math12-bn-2026-tt1-q16",
+      "math12-bn-2026-tt1-q17",
+      "math12-bn-2026-tt1-q18",
+      "math12-bn-2026-tt1-q19",
+      "math12-bn-2026-tt1-q20",
+      "math12-bn-2026-tt1-q21",
+      "math12-bn-2026-tt1-q22"
+    ],
+    "createdAt": "2026-12-19T16:10:00.000Z",
+    "dataSource": "r2",
+    "externalDataPath": "exams/grade12/math/math12-bn-2026-tt1/exam.json"
+  },
+  "blueprint": {
+    "id": "math12-blueprint-bac-ninh-2026-tt1",
+    "subjectId": "math",
+    "title": "Thi thử TN THPT năm 2026 Lần 1 – Sở GD&ĐT Bắc Ninh",
+    "kind": "full_course",
+    "focus": "mixed",
+    "duration": 90,
+    "totalPoints": 10,
+    "scopeTopicIds": [
+      "math12-t01",
+      "math12-t02",
+      "math12-t03",
+      "math12-t04",
+      "math12-t05",
+      "math12-t06"
+    ],
+    "topicWeights": {
+      "math12-t01": 0.3,
+      "math12-t02": 0.2,
+      "math12-t03": 0.125,
+      "math12-t04": 0.2,
+      "math12-t05": 0.125,
+      "math12-t06": 0.05
+    },
+    "outcomeIds": [
+      "out-math12-m1-01",
+      "out-math12-m1-02",
+      "out-math12-m1-03",
+      "out-math12-m1-04",
+      "out-math12-m1-05",
+      "out-math12-m2-01",
+      "out-math12-m2-03",
+      "out-math12-m3-01",
+      "out-math12-m4-01",
+      "out-math12-m4-02",
+      "out-math12-m5-01",
+      "out-math12-m5-02",
+      "out-math12-m6-01"
+    ],
+    "competencyWeights": {
+      "mathematical_reasoning": 0.35,
+      "mathematical_problem_solving": 0.35,
+      "mathematical_modeling": 0.3
+    },
+    "difficultyWeights": {
+      "easy": 0.3,
+      "medium": 0.45,
+      "hard": 0.25
+    },
+    "sections": [
+      {
+        "id": "mcq",
+        "title": "Phần I. Trắc nghiệm nhiều lựa chọn",
+        "itemCount": 12,
+        "points": 3,
+        "responseType": "multiple_choice"
+      },
+      {
+        "id": "tf",
+        "title": "Phần II. Trắc nghiệm Đúng/Sai",
+        "itemCount": 4,
+        "points": 4,
+        "responseType": "true_false_cluster"
+      },
+      {
+        "id": "short",
+        "title": "Phần III. Trả lời ngắn",
+        "itemCount": 6,
+        "points": 3,
+        "responseType": "short_answer"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "math12-bn-2026-tt1-q01",
+      "subjectId": "math",
+      "topicId": "math12-t05",
+      "questionTypeId": "math12-qt16",
+      "content": "Cho hình chóp $S.ABCD$ có đáy $ABCD$ là hình vuông, $SA$ vuông góc với đáy, $AC = 2SA$. Số đo của góc phẳng nhị diện $[S, BD, C]$ bằng",
+      "options": [
+        "A. $60^\\circ$.",
+        "B. $135^\\circ$.",
+        "C. $45^\\circ$.",
+        "D. $120^\\circ$."
+      ],
+      "responseType": "single_choice",
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "Bắc Ninh",
+      "year": 2026,
+      "correctAnswer": "B",
+      "acceptedAnswers": ["B", "b"],
+      "validatorType": "choice",
+      "points": 0.25,
+      "outcomeIds": ["out-math12-m5-02"],
+      "competency": "mathematical_problem_solving",
+      "cognitiveLevel": "understanding",
+      "estimatedSeconds": 75,
+      "media": [
+        {
+          "id": "math12-bn-2026-tt1-q01-img",
+          "type": "diagram",
+          "src": "exams/grade12/math/math12-bn-2026-tt1/diagrams/bn-2026-p1-q1-pyramid.svg",
+          "alt": "Hình chóp S.ABCD có đáy ABCD là hình vuông và SA vuông góc với đáy",
+          "caption": "Hình chóp S.ABCD (SA ⊥ (ABCD)).",
+          "width": 280,
+          "height": 250
+        }
+      ]
+    },
+    {
+      "id": "math12-bn-2026-tt1-q02",
+      "subjectId": "math",
+      "topicId": "math12-t01",
+      "questionTypeId": "math12-qt03",
+      "content": "Đường tiệm cận ngang của đồ thị hàm số $y = \\frac{2x - 1}{1 - x}$ có phương trình là",
+      "options": [
+        "A. $y = 2$.",
+        "B. $x = -2$.",
+        "C. $x = 2$.",
+        "D. $y = -2$."
+      ],
+      "responseType": "single_choice",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Bắc Ninh",
+      "year": 2026,
+      "correctAnswer": "D",
+      "acceptedAnswers": ["D", "d"],
+      "validatorType": "choice",
+      "points": 0.25,
+      "outcomeIds": ["out-math12-m1-03"],
+      "competency": "mathematical_reasoning",
+      "cognitiveLevel": "recognition",
+      "estimatedSeconds": 30
+    },
+    {
+      "id": "math12-bn-2026-tt1-q03",
+      "subjectId": "math",
+      "topicId": "math12-t04",
+      "questionTypeId": "math12-qt11",
+      "content": "Họ nguyên hàm của hàm số $f(x) = \\cos x + 2e^x$ là",
+      "options": [
+        "A. $\\sin x - 2e^x + C$.",
+        "B. $-\\sin x + 2e^x + C$.",
+        "C. $\\sin x + 2e^x + C$.",
+        "D. $-\\sin x - 2e^x + C$."
+      ],
+      "responseType": "single_choice",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Bắc Ninh",
+      "year": 2026,
+      "correctAnswer": "C",
+      "acceptedAnswers": ["C", "c"],
+      "validatorType": "choice",
+      "points": 0.25,
+      "outcomeIds": ["out-math12-m4-01"],
+      "competency": "mathematical_reasoning",
+      "cognitiveLevel": "recognition",
+      "estimatedSeconds": 25
+    },
+    {
+      "id": "math12-bn-2026-tt1-q04",
+      "subjectId": "math",
+      "topicId": "math12-t01",
+      "questionTypeId": "math12-qt01",
+      "content": "Phương trình $\\sin x = 1$ có nghiệm là",
+      "options": [
+        "A. $x = k2\\pi\\;(k \\in \\mathbb{Z})$.",
+        "B. $x = \\frac{\\pi}{2} + k\\pi\\;(k \\in \\mathbb{Z})$.",
+        "C. $x = \\frac{\\pi}{2} + k2\\pi\\;(k \\in \\mathbb{Z})$.",
+        "D. $x = k\\pi\\;(k \\in \\mathbb{Z})$."
+      ],
+      "responseType": "single_choice",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Bắc Ninh",
+      "year": 2026,
+      "correctAnswer": "C",
+      "acceptedAnswers": ["C", "c"],
+      "validatorType": "choice",
+      "points": 0.25,
+      "outcomeIds": ["out-math12-m1-01"],
+      "competency": "mathematical_reasoning",
+      "cognitiveLevel": "recognition",
+      "estimatedSeconds": 25
+    },
+    {
+      "id": "math12-bn-2026-tt1-q05",
+      "subjectId": "math",
+      "topicId": "math12-t01",
+      "questionTypeId": "math12-qt01",
+      "content": "Tập nghiệm $S$ của bất phương trình $\\log_2(x - 3) \\le 2$ là",
+      "options": [
+        "A. $S = [7; +\\infty)$.",
+        "B. $S = (3; 7]$.",
+        "C. $S = (-\\infty; 7]$.",
+        "D. $S = [3; 7]$."
+      ],
+      "responseType": "single_choice",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Bắc Ninh",
+      "year": 2026,
+      "correctAnswer": "B",
+      "acceptedAnswers": ["B", "b"],
+      "validatorType": "choice",
+      "points": 0.25,
+      "outcomeIds": ["out-math12-m1-01"],
+      "competency": "mathematical_problem_solving",
+      "cognitiveLevel": "recognition",
+      "estimatedSeconds": 35
+    },
+    {
+      "id": "math12-bn-2026-tt1-q06",
+      "subjectId": "math",
+      "topicId": "math12-t04",
+      "questionTypeId": "math12-qt12",
+      "content": "Nếu $\\int_{-1}^{2} f(x)\\,\\mathrm{d}x = 5$ thì $\\int_{-1}^{2} 4f(x)\\,\\mathrm{d}x$ bằng",
+      "options": [
+        "A. $\\frac{5}{4}$.",
+        "B. $10$.",
+        "C. $\\frac{5}{2}$.",
+        "D. $20$."
+      ],
+      "responseType": "single_choice",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Bắc Ninh",
+      "year": 2026,
+      "correctAnswer": "D",
+      "acceptedAnswers": ["D", "d"],
+      "validatorType": "choice",
+      "points": 0.25,
+      "outcomeIds": ["out-math12-m4-02"],
+      "competency": "mathematical_reasoning",
+      "cognitiveLevel": "recognition",
+      "estimatedSeconds": 20
+    },
+    {
+      "id": "math12-bn-2026-tt1-q07",
+      "subjectId": "math",
+      "topicId": "math12-t01",
+      "questionTypeId": "math12-qt01",
+      "content": "Cho hàm số $y = f(x)$ liên tục trên $\\mathbb{R}$ và có bảng xét dấu đạo hàm như hình vẽ. Số điểm cực đại của hàm số $y = f(x)$ là",
+      "options": [
+        "A. $1$.",
+        "B. $2$.",
+        "C. $0$.",
+        "D. $3$."
+      ],
+      "responseType": "single_choice",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Bắc Ninh",
+      "year": 2026,
+      "correctAnswer": "B",
+      "acceptedAnswers": ["B", "b"],
+      "validatorType": "choice",
+      "points": 0.25,
+      "outcomeIds": ["out-math12-m1-01"],
+      "competency": "mathematical_reasoning",
+      "cognitiveLevel": "understanding",
+      "estimatedSeconds": 40,
+      "media": [
+        {
+          "id": "math12-bn-2026-tt1-q07-img",
+          "type": "diagram",
+          "src": "exams/grade12/math/math12-bn-2026-tt1/diagrams/bn-2026-p1-q7-sign.svg",
+          "alt": "Bảng xét dấu đạo hàm f'(x) không xác định tại -1 và 1, bằng 0 tại 0",
+          "caption": "Bảng xét dấu đạo hàm f'(x).",
+          "width": 460,
+          "height": 112
+        }
+      ]
+    },
+    {
+      "id": "math12-bn-2026-tt1-q08",
+      "subjectId": "math",
+      "topicId": "math12-t01",
+      "questionTypeId": "math12-qt04",
+      "content": "Hình vẽ bên là đồ thị của hàm số nào?",
+      "options": [
+        "A. $y = \\frac{x - 2}{x - 1}$.",
+        "B. $y = \\frac{x + 2}{x - 1}$.",
+        "C. $y = \\frac{x + 2}{x + 1}$.",
+        "D. $y = \\frac{x - 2}{x + 1}$."
+      ],
+      "responseType": "single_choice",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Bắc Ninh",
+      "year": 2026,
+      "correctAnswer": "A",
+      "acceptedAnswers": ["A", "a"],
+      "validatorType": "choice",
+      "points": 0.25,
+      "outcomeIds": ["out-math12-m1-04"],
+      "competency": "mathematical_reasoning",
+      "cognitiveLevel": "understanding",
+      "estimatedSeconds": 45,
+      "media": [
+        {
+          "id": "math12-bn-2026-tt1-q08-img",
+          "type": "diagram",
+          "src": "exams/grade12/math/math12-bn-2026-tt1/diagrams/bn-2026-p1-q8-rational.svg",
+          "alt": "Đồ thị hàm phân thức có tiệm cận đứng x = 1, tiệm cận ngang y = 1, đi qua (0; 2) và (2; 0)",
+          "caption": "Đồ thị hàm phân thức bậc nhất / bậc nhất.",
+          "width": 300,
+          "height": 280
+        }
+      ]
+    },
+    {
+      "id": "math12-bn-2026-tt1-q09",
+      "subjectId": "math",
+      "topicId": "math12-t02",
+      "questionTypeId": "math12-qt06",
+      "content": "Cho hình lập phương $ABCD.A'B'C'D'$ có cạnh là $a$. Hai vectơ nào dưới đây có độ dài bằng nhau?",
+      "options": [
+        "A. $\\overrightarrow{AC},\\; \\overrightarrow{AD}$.",
+        "B. $\\overrightarrow{DD'},\\; \\overrightarrow{AC}$.",
+        "C. $\\overrightarrow{AD'},\\; \\overrightarrow{AD}$.",
+        "D. $\\overrightarrow{AD'},\\; \\overrightarrow{AC}$."
+      ],
+      "responseType": "single_choice",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Bắc Ninh",
+      "year": 2026,
+      "correctAnswer": "D",
+      "acceptedAnswers": ["D", "d"],
+      "validatorType": "choice",
+      "points": 0.25,
+      "outcomeIds": ["out-math12-m2-01"],
+      "competency": "mathematical_reasoning",
+      "cognitiveLevel": "recognition",
+      "estimatedSeconds": 30,
+      "media": [
+        {
+          "id": "math12-bn-2026-tt1-q09-img",
+          "type": "diagram",
+          "src": "exams/grade12/math/math12-bn-2026-tt1/diagrams/bn-2026-p1-q9-cube.svg",
+          "alt": "Hình lập phương ABCD.A'B'C'D'",
+          "caption": "Hình lập phương ABCD.A'B'C'D' cạnh a.",
+          "width": 280,
+          "height": 250
+        }
+      ]
+    },
+    {
+      "id": "math12-bn-2026-tt1-q10",
+      "subjectId": "math",
+      "topicId": "math12-t02",
+      "questionTypeId": "math12-qt06",
+      "content": "Cho hình lăng trụ $ABC.A'B'C'$, $M$ là trung điểm của $BB'$. Đặt $\\overrightarrow{CA} = \\vec{a}$, $\\overrightarrow{CB} = \\vec{b}$, $\\overrightarrow{AA'} = \\vec{c}$. Khẳng định nào sau đây là đúng?",
+      "options": [
+        "A. $\\overrightarrow{AM} = \\vec{b} + \\vec{c} - \\frac{1}{2}\\vec{a}$.",
+        "B. $\\overrightarrow{AM} = \\vec{a} - \\vec{c} + \\frac{1}{2}\\vec{b}$.",
+        "C. $\\overrightarrow{AM} = \\vec{a} + \\vec{c} - \\frac{1}{2}\\vec{b}$.",
+        "D. $\\overrightarrow{AM} = \\vec{b} - \\vec{a} + \\frac{1}{2}\\vec{c}$."
+      ],
+      "responseType": "single_choice",
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "Bắc Ninh",
+      "year": 2026,
+      "correctAnswer": "D",
+      "acceptedAnswers": ["D", "d"],
+      "validatorType": "choice",
+      "points": 0.25,
+      "outcomeIds": ["out-math12-m2-01"],
+      "competency": "mathematical_problem_solving",
+      "cognitiveLevel": "understanding",
+      "estimatedSeconds": 50,
+      "media": [
+        {
+          "id": "math12-bn-2026-tt1-q10-img",
+          "type": "diagram",
+          "src": "exams/grade12/math/math12-bn-2026-tt1/diagrams/bn-2026-p1-q10-prism.svg",
+          "alt": "Hình lăng trụ ABC.A'B'C' với M là trung điểm cạnh BB'",
+          "caption": "Lăng trụ ABC.A'B'C', M là trung điểm BB'.",
+          "width": 260,
+          "height": 270
+        }
+      ]
+    },
+    {
+      "id": "math12-bn-2026-tt1-q11",
+      "subjectId": "math",
+      "topicId": "math12-t03",
+      "questionTypeId": "math12-qt09",
+      "content": "Cho cấp số nhân $(u_n)$ với $u_1 = 5$ và $u_2 = -15$. Công bội $q$ của cấp số nhân bằng",
+      "options": [
+        "A. $20$.",
+        "B. $-20$.",
+        "C. $-\\frac{1}{3}$.",
+        "D. $-3$."
+      ],
+      "responseType": "single_choice",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Bắc Ninh",
+      "year": 2026,
+      "correctAnswer": "D",
+      "acceptedAnswers": ["D", "d"],
+      "validatorType": "choice",
+      "points": 0.25,
+      "outcomeIds": ["out-math12-m3-01"],
+      "competency": "mathematical_reasoning",
+      "cognitiveLevel": "recognition",
+      "estimatedSeconds": 20
+    },
+    {
+      "id": "math12-bn-2026-tt1-q12",
+      "subjectId": "math",
+      "topicId": "math12-t01",
+      "questionTypeId": "math12-qt02",
+      "content": "Cho hàm số $y = f(x)$ liên tục và có đồ thị trên đoạn $[-4; 3]$ như hình vẽ. Giá trị lớn nhất của hàm số $y = f(x)$ trên đoạn $[-4; 1]$ bằng",
+      "options": [
+        "A. $1$.",
+        "B. $-1$.",
+        "C. $0$.",
+        "D. $2$."
+      ],
+      "responseType": "single_choice",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Bắc Ninh",
+      "year": 2026,
+      "correctAnswer": "B",
+      "acceptedAnswers": ["B", "b"],
+      "validatorType": "choice",
+      "points": 0.25,
+      "outcomeIds": ["out-math12-m1-02"],
+      "competency": "mathematical_reasoning",
+      "cognitiveLevel": "understanding",
+      "estimatedSeconds": 35,
+      "media": [
+        {
+          "id": "math12-bn-2026-tt1-q12-img",
+          "type": "diagram",
+          "src": "exams/grade12/math/math12-bn-2026-tt1/diagrams/bn-2026-p1-q12-graph.svg",
+          "alt": "Đồ thị hàm số y = f(x) trên đoạn [-4; 3] đi qua (-4; -3), (0; -1), (1; -2) và (3; 2)",
+          "caption": "Đồ thị hàm số y = f(x) trên [-4; 3].",
+          "width": 340,
+          "height": 270
+        }
+      ]
+    },
+    {
+      "id": "math12-bn-2026-tt1-q13",
+      "subjectId": "math",
+      "topicId": "math12-t04",
+      "questionTypeId": "math12-qt12",
+      "content": "Một quần thể vi khuẩn ban đầu có $500$ con. Gọi $P(t)$ là số lượng vi khuẩn của quần thể đó tại thời điểm $t$, trong đó $t$ tính theo giờ ($t \\ge 0$). Tốc độ tăng trưởng vi khuẩn của quần thể này tại thời điểm $t$ được cho bởi hàm số $P'(t) = kt$, trong đó $k$ là một hằng số. Biết rằng sau $2$ giờ, số lượng vi khuẩn của quần thể tăng lên thành $1200$ vi khuẩn. Trong mỗi ý a), b), c), d) chọn Đúng hoặc Sai:",
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "Bắc Ninh",
+      "year": 2026,
+      "responseType": "true_false_cluster",
+      "points": 1,
+      "outcomeIds": ["out-math12-m4-02"],
+      "competency": "mathematical_modeling",
+      "cognitiveLevel": "application",
+      "estimatedSeconds": 150,
+      "correctAnswer": "a: Đ; b: Đ; c: S; d: S",
+      "acceptedAnswers": ["a: Đ; b: Đ; c: S; d: S", "ĐĐSS", "DDSS"],
+      "validatorType": "exact",
+      "answerSchema": {
+        "type": "true-false-cluster",
+        "proofImageRequired": false,
+        "autoCheckMode": "exact",
+        "scoringMode": "per_field",
+        "fieldWeights": { "a": 1, "b": 1, "c": 1, "d": 1 },
+        "fields": [
+          { "key": "a", "label": "a) Số lượng vi khuẩn tại thời điểm $t$ là $P(t) = 175t^2 + 500$.", "valueType": "choice", "required": true },
+          { "key": "b", "label": "b) Số lượng vi khuẩn $P(t)$ là một nguyên hàm của hàm số tốc độ tăng trưởng $P'(t)$.", "valueType": "choice", "required": true },
+          { "key": "c", "label": "c) Sau $5$ giờ, số lượng vi khuẩn tăng thêm $4875$ con so với thời điểm ban đầu.", "valueType": "choice", "required": true },
+          { "key": "d", "label": "d) Sau $7$ giờ số lượng vi khuẩn vượt quá $10000$ con.", "valueType": "choice", "required": true }
+        ]
+      },
+      "correctFinalAnswer": { "a": "Đ", "b": "Đ", "c": "S", "d": "S" },
+      "acceptedFinalAnswers": [
+        { "a": "Đ", "b": "Đ", "c": "S", "d": "S" },
+        { "a": "D", "b": "D", "c": "S", "d": "S" }
+      ]
+    },
+    {
+      "id": "math12-bn-2026-tt1-q14",
+      "subjectId": "math",
+      "topicId": "math12-t03",
+      "questionTypeId": "math12-qt09",
+      "content": "Thống kê điểm kiểm tra giữa kì môn Toán của $40$ học sinh được cho bởi bảng tần số ghép lớp sau:\n\n| Điểm | $[4; 5)$ | $[5; 6)$ | $[6; 7)$ | $[7; 8)$ | $[8; 9)$ | $[9; 10)$ |\n| --- | :---: | :---: | :---: | :---: | :---: | :---: |\n| Số học sinh | $5$ | $7$ | $14$ | $7$ | $4$ | $3$ |\n\nTrong mỗi ý a), b), c), d) chọn Đúng hoặc Sai:",
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "Bắc Ninh",
+      "year": 2026,
+      "responseType": "true_false_cluster",
+      "points": 1,
+      "outcomeIds": ["out-math12-m3-01"],
+      "competency": "mathematical_problem_solving",
+      "cognitiveLevel": "understanding",
+      "estimatedSeconds": 150,
+      "correctAnswer": "a: Đ; b: Đ; c: S; d: Đ",
+      "acceptedAnswers": ["a: Đ; b: Đ; c: S; d: Đ", "ĐĐSĐ", "DDSD"],
+      "validatorType": "exact",
+      "answerSchema": {
+        "type": "true-false-cluster",
+        "proofImageRequired": false,
+        "autoCheckMode": "exact",
+        "scoringMode": "per_field",
+        "fieldWeights": { "a": 1, "b": 1, "c": 1, "d": 1 },
+        "fields": [
+          { "key": "a", "label": "a) Bảng tần số ghép lớp trên có $6$ nhóm.", "valueType": "choice", "required": true },
+          { "key": "b", "label": "b) Giá trị đại diện của nhóm $[8; 9)$ là $8{,}5$.", "valueType": "choice", "required": true },
+          { "key": "c", "label": "c) Trung vị của mẫu số liệu trên (làm tròn đến hàng phần mười) là $6{,}8$.", "valueType": "choice", "required": true },
+          { "key": "d", "label": "d) Giá trị trung bình của mẫu số liệu trên (làm tròn đến hàng phần mười) là $6{,}7$.", "valueType": "choice", "required": true }
+        ]
+      },
+      "correctFinalAnswer": { "a": "Đ", "b": "Đ", "c": "S", "d": "Đ" },
+      "acceptedFinalAnswers": [
+        { "a": "Đ", "b": "Đ", "c": "S", "d": "Đ" },
+        { "a": "D", "b": "D", "c": "S", "d": "D" }
+      ]
+    },
+    {
+      "id": "math12-bn-2026-tt1-q15",
+      "subjectId": "math",
+      "topicId": "math12-t02",
+      "questionTypeId": "math12-qt08",
+      "content": "Trong không gian với hệ trục tọa độ $Oxyz$, cho các điểm $A(3; -4; 1)$, $B(1; 1; -1)$ và $C(2; 0; -3)$. Trong mỗi ý a), b), c), d) chọn Đúng hoặc Sai:",
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "Bắc Ninh",
+      "year": 2026,
+      "responseType": "true_false_cluster",
+      "points": 1,
+      "outcomeIds": ["out-math12-m2-03"],
+      "competency": "mathematical_problem_solving",
+      "cognitiveLevel": "application",
+      "estimatedSeconds": 180,
+      "correctAnswer": "a: Đ; b: Đ; c: S; d: S",
+      "acceptedAnswers": ["a: Đ; b: Đ; c: S; d: S", "ĐĐSS", "DDSS"],
+      "validatorType": "exact",
+      "answerSchema": {
+        "type": "true-false-cluster",
+        "proofImageRequired": false,
+        "autoCheckMode": "exact",
+        "scoringMode": "per_field",
+        "fieldWeights": { "a": 1, "b": 1, "c": 1, "d": 1 },
+        "fields": [
+          { "key": "a", "label": "a) Hình chiếu vuông góc của điểm $B$ lên mặt phẳng $(Oxy)$ có tọa độ là $(1; 1; 0)$.", "valueType": "choice", "required": true },
+          { "key": "b", "label": "b) Tọa độ trọng tâm của tam giác $ABC$ là $(2; -1; -1)$.", "valueType": "choice", "required": true },
+          { "key": "c", "label": "c) Biết rằng điểm $I$ thỏa mãn điều kiện $\\overrightarrow{IA} + 3\\overrightarrow{IB} - 2\\overrightarrow{IC} = \\vec{0}$. Hoành độ của điểm $I$ bằng $2$.", "valueType": "choice", "required": true },
+          { "key": "d", "label": "d) Xét $M$ là điểm thay đổi trên mặt phẳng $(Oyz)$. Giá trị nhỏ nhất của biểu thức $S = MA^2 + 3MB^2 - 2MC^2$ bằng $2$.", "valueType": "choice", "required": true }
+        ]
+      },
+      "correctFinalAnswer": { "a": "Đ", "b": "Đ", "c": "S", "d": "S" },
+      "acceptedFinalAnswers": [
+        { "a": "Đ", "b": "Đ", "c": "S", "d": "S" },
+        { "a": "D", "b": "D", "c": "S", "d": "S" }
+      ]
+    },
+    {
+      "id": "math12-bn-2026-tt1-q16",
+      "subjectId": "math",
+      "topicId": "math12-t01",
+      "questionTypeId": "math12-qt04",
+      "content": "Cho hàm số $y = f(x) = \\frac{ax^2 + bx + c}{x + d}$ có bảng biến thiên như hình vẽ. Trong mỗi ý a), b), c), d) chọn Đúng hoặc Sai:",
+      "difficulty": "hard",
+      "sourceType": "official_exam",
+      "province": "Bắc Ninh",
+      "year": 2026,
+      "responseType": "true_false_cluster",
+      "points": 1,
+      "outcomeIds": ["out-math12-m1-04"],
+      "competency": "mathematical_reasoning",
+      "cognitiveLevel": "application",
+      "estimatedSeconds": 180,
+      "correctAnswer": "a: S; b: Đ; c: Đ; d: S",
+      "acceptedAnswers": ["a: S; b: Đ; c: Đ; d: S", "SĐĐS", "SDDS"],
+      "validatorType": "exact",
+      "answerSchema": {
+        "type": "true-false-cluster",
+        "proofImageRequired": false,
+        "autoCheckMode": "exact",
+        "scoringMode": "per_field",
+        "fieldWeights": { "a": 1, "b": 1, "c": 1, "d": 1 },
+        "fields": [
+          { "key": "a", "label": "a) Hàm số $y = f(x)$ nghịch biến trên khoảng $(0; 2)$.", "valueType": "choice", "required": true },
+          { "key": "b", "label": "b) Tích giá trị cực đại và giá trị cực tiểu của hàm số $y = f(x)$ bằng $12$.", "valueType": "choice", "required": true },
+          { "key": "c", "label": "c) Cho điểm $M$ có hoành độ lớn hơn $1$, di chuyển trên đồ thị hàm số $y = f(x)$. Giá trị nhỏ nhất của tổng khoảng cách từ điểm $M$ tới hai trục tọa độ bằng $5 + 2\\sqrt{2}$.", "valueType": "choice", "required": true },
+          { "key": "d", "label": "d) $a + b + c + d = 2$.", "valueType": "choice", "required": true }
+        ]
+      },
+      "correctFinalAnswer": { "a": "S", "b": "Đ", "c": "Đ", "d": "S" },
+      "acceptedFinalAnswers": [
+        { "a": "S", "b": "Đ", "c": "Đ", "d": "S" },
+        { "a": "S", "b": "D", "c": "D", "d": "S" }
+      ],
+      "media": [
+        {
+          "id": "math12-bn-2026-tt1-q16-img",
+          "type": "diagram",
+          "src": "exams/grade12/math/math12-bn-2026-tt1/diagrams/bn-2026-p2-q4-bbt.svg",
+          "alt": "Bảng biến thiên hàm phân thức có tiệm cận đứng x = 1, cực đại (0; 2) và cực tiểu (2; 6)",
+          "caption": "Bảng biến thiên của hàm số y = f(x).",
+          "width": 460,
+          "height": 170
+        }
+      ]
+    },
+    {
+      "id": "math12-bn-2026-tt1-q17",
+      "subjectId": "math",
+      "topicId": "math12-t04",
+      "questionTypeId": "math12-qt12",
+      "content": "Một xe ô tô sau khi chờ hết đèn đỏ đã bắt đầu chuyển động. Trong $6$ phút đầu tiên với tốc độ được biểu thị bằng đồ thị là đường cong parabol; biết rằng sau $5$ phút thì xe đạt đến tốc độ cao nhất $1000\\text{ m/phút}$ và bắt đầu giảm tốc độ. Sau khi đi được $6$ phút thì xe chuyển động đều (tham khảo hình vẽ). Quãng đường xe đi được sau $8$ phút đầu tiên kể từ khi hết đèn đỏ là bao nhiêu mét?",
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "Bắc Ninh",
+      "year": 2026,
+      "responseType": "short_answer",
+      "points": 0.5,
+      "outcomeIds": ["out-math12-m4-02"],
+      "competency": "mathematical_modeling",
+      "cognitiveLevel": "application",
+      "estimatedSeconds": 180,
+      "correctAnswer": "6240",
+      "acceptedAnswers": ["6240"],
+      "validatorType": "number",
+      "media": [
+        {
+          "id": "math12-bn-2026-tt1-q17-img",
+          "type": "diagram",
+          "src": "exams/grade12/math/math12-bn-2026-tt1/diagrams/bn-2026-p3-q1-vt.svg",
+          "alt": "Đồ thị tốc độ v(t) theo thời gian t là parabol đỉnh (5; 1000) trên [0; 6] và đoạn thẳng ngang trên [6; 8]",
+          "caption": "Đồ thị tốc độ xe theo thời gian.",
+          "width": 360,
+          "height": 245
+        }
+      ]
+    },
+    {
+      "id": "math12-bn-2026-tt1-q18",
+      "subjectId": "math",
+      "topicId": "math12-t05",
+      "questionTypeId": "math12-qt15",
+      "content": "Một sân bóng đá tiêu chuẩn có dạng hình chữ nhật với kích thước đường biên ngang là $68\\text{ m}$; có khung thành rộng $7{,}32\\text{ m}$ và cao $2{,}44\\text{ m}$ nằm ở chính giữa đường biên ngang. Chọn hệ trục tọa độ $Oxyz$ sao cho gốc tọa độ $O$ là điểm đá phạt góc, trục $Ox$ nằm trên đường biên ngang, trục $Oy$ nằm trên đường biên dọc, trục $Oz$ vuông góc với sân bóng, đơn vị trên mỗi trục là mét (tham khảo hình vẽ). Một quả bóng được đá từ vị trí $P(4; 20; 0)$ với vận tốc $25\\text{ m/s}$ theo hướng của vectơ $\\vec{v} = (14; -10; 1)$ về phía khung thành. Giả sử quả bóng là một điểm, quỹ đạo bay của quả bóng là một đường thẳng và khung thành là một phần của mặt phẳng $(Oxz)$. Thời gian bóng từ vị trí điểm $P$ đến khung thành là bao nhiêu giây? (kết quả làm tròn đến hàng phần trăm).",
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "Bắc Ninh",
+      "year": 2026,
+      "responseType": "short_answer",
+      "points": 0.5,
+      "outcomeIds": ["out-math12-m5-02"],
+      "competency": "mathematical_modeling",
+      "cognitiveLevel": "application",
+      "estimatedSeconds": 180,
+      "correctAnswer": "1,38",
+      "acceptedAnswers": ["1,38", "1.38"],
+      "validatorType": "number",
+      "media": [
+        {
+          "id": "math12-bn-2026-tt1-q18-img",
+          "type": "diagram",
+          "src": "exams/grade12/math/math12-bn-2026-tt1/diagrams/bn-2026-p3-q2-football.svg",
+          "alt": "Sân bóng đá gắn hệ trục Oxyz với O tại góc phạt góc, khung thành trên mặt phẳng (Oxz), quả bóng tại P(4; 20; 0)",
+          "caption": "Hệ trục Oxyz trên sân bóng đá.",
+          "width": 380,
+          "height": 230
+        }
+      ]
+    },
+    {
+      "id": "math12-bn-2026-tt1-q19",
+      "subjectId": "math",
+      "topicId": "math12-t06",
+      "questionTypeId": "math12-qt18",
+      "content": "Cho đa giác đều $30$ cạnh. Chọn ngẫu nhiên $4$ đỉnh trong các đỉnh của đa giác đã cho. Tính xác suất để $4$ đỉnh được chọn tạo thành một tứ giác có $2$ góc ở $2$ đỉnh liền kề, chung một cạnh của tứ giác là $2$ góc tù (kết quả làm tròn đến hàng phần mười).",
+      "difficulty": "hard",
+      "sourceType": "official_exam",
+      "province": "Bắc Ninh",
+      "year": 2026,
+      "responseType": "short_answer",
+      "points": 0.5,
+      "outcomeIds": ["out-math12-m6-01"],
+      "competency": "mathematical_problem_solving",
+      "cognitiveLevel": "application",
+      "estimatedSeconds": 240,
+      "correctAnswer": "0,9",
+      "acceptedAnswers": ["0,9", "0.9"],
+      "validatorType": "number"
+    },
+    {
+      "id": "math12-bn-2026-tt1-q20",
+      "subjectId": "math",
+      "topicId": "math12-t01",
+      "questionTypeId": "math12-qt05",
+      "content": "Giả sử nhu cầu tiêu thụ một loại sản phẩm mới của doanh nghiệp $A$ được mô hình hoá bởi hàm số $p = \\frac{1300}{\\sqrt{x}}$, trong đó $p$ là đơn giá (tính bằng nghìn đồng) và $x$ là số lượng đơn vị sản phẩm. Chi phí (tính bằng nghìn đồng) để sản xuất $x$ đơn vị sản phẩm được cho bởi hàm số $C = 10x + 500$. Tìm mức giá (tính bằng nghìn đồng) để mang lại lợi nhuận tối đa.",
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "Bắc Ninh",
+      "year": 2026,
+      "responseType": "short_answer",
+      "points": 0.5,
+      "outcomeIds": ["out-math12-m1-05"],
+      "competency": "mathematical_modeling",
+      "cognitiveLevel": "application",
+      "estimatedSeconds": 150,
+      "correctAnswer": "20",
+      "acceptedAnswers": ["20"],
+      "validatorType": "number"
+    },
+    {
+      "id": "math12-bn-2026-tt1-q21",
+      "subjectId": "math",
+      "topicId": "math12-t05",
+      "questionTypeId": "math12-qt14",
+      "content": "Một cái ly nước hình trụ có chiều cao $12\\text{ cm}$ đang chứa một lượng nước bằng $\\frac{2}{3}$ thể tích của ly. Bạn A đặt một vật có dạng hình lập phương vào miệng ly thì thấy một đỉnh của vật đó chạm vào mặt nước đồng thời đường chéo qua đỉnh này của hình lập phương trùng với trục đối xứng của ly (tham khảo hình vẽ). Nếu ban đầu bạn A đổ nước đầy ly thì sau khi đặt khối lập phương như trên, lượng nước tràn ra là bao nhiêu centimet khối (kết quả làm tròn đến hàng phần chục và bỏ qua độ dày của ly)?",
+      "difficulty": "hard",
+      "sourceType": "official_exam",
+      "province": "Bắc Ninh",
+      "year": 2026,
+      "responseType": "short_answer",
+      "points": 0.5,
+      "outcomeIds": ["out-math12-m5-01"],
+      "competency": "mathematical_modeling",
+      "cognitiveLevel": "application",
+      "estimatedSeconds": 240,
+      "correctAnswer": "55,4",
+      "acceptedAnswers": ["55,4", "55.4"],
+      "validatorType": "number",
+      "media": [
+        {
+          "id": "math12-bn-2026-tt1-q21-img",
+          "type": "diagram",
+          "src": "exams/grade12/math/math12-bn-2026-tt1/diagrams/bn-2026-p3-q5-cup.svg",
+          "alt": "Ly hình trụ cao 12 cm chứa 2/3 lượng nước, đặt khối lập phương có một đỉnh chạm mặt nước và đường chéo trùng trục ly",
+          "caption": "Khối lập phương đặt trên miệng ly hình trụ.",
+          "width": 240,
+          "height": 265
+        }
+      ]
+    },
+    {
+      "id": "math12-bn-2026-tt1-q22",
+      "subjectId": "math",
+      "topicId": "math12-t01",
+      "questionTypeId": "math12-qt05",
+      "content": "Cho một bể chứa nước có hình dạng là một lăng trụ đứng $AEFB.DHGC$ với mặt đáy của lăng trụ là hình thang vuông $AEFB$ (vuông tại $A$ và $E$). Biết rằng chiều dài của bể $AD = 10\\text{ m}$, chiều rộng của mặt bể $AB = 4\\text{ m}$, chiều rộng của đáy bể $EF = 3\\text{ m}$ và chiều cao của bể $AE = 2\\text{ m}$. Bể được bơm nước vào với lưu lượng không đổi $P = 2\\text{ m}^3/\\text{giờ}$. Giả sử mặt nước $(IKJL)$ luôn song song với mặt đáy $(HGFE)$ của bể (tham khảo hình vẽ). Tính tốc độ tăng chiều cao của mực nước tại thời điểm $t = 5$ giờ (đơn vị tính theo mét trên giờ, kết quả làm tròn đến hàng phần trăm).",
+      "difficulty": "hard",
+      "sourceType": "official_exam",
+      "province": "Bắc Ninh",
+      "year": 2026,
+      "responseType": "short_answer",
+      "points": 0.5,
+      "outcomeIds": ["out-math12-m1-05"],
+      "competency": "mathematical_modeling",
+      "cognitiveLevel": "application",
+      "estimatedSeconds": 240,
+      "correctAnswer": "0,06",
+      "acceptedAnswers": ["0,06", "0.06"],
+      "validatorType": "number",
+      "media": [
+        {
+          "id": "math12-bn-2026-tt1-q22-img",
+          "type": "diagram",
+          "src": "exams/grade12/math/math12-bn-2026-tt1/diagrams/bn-2026-p3-q6-pool.svg",
+          "alt": "Bể chứa nước hình lăng trụ đứng đáy hình thang vuông AEFB với mặt nước IKJL song song mặt đáy HGFE",
+          "caption": "Bể nước lăng trụ đứng AEFB.DHGC.",
+          "width": 380,
+          "height": 230
+        }
+      ]
+    }
+  ],
+  "solutions": [
+    {
+      "id": "sol-math12-bn-2026-tt1-q01",
+      "questionId": "math12-bn-2026-tt1-q01",
+      "recognition": "Gọi $O = AC \\cap BD$. Chứng minh $BD \\perp (SAC)$ để xác định góc phẳng nhị diện $[S, BD, C] = \\widehat{SOC}$.",
+      "detailedSteps": [
+        { "order": 1, "title": "Xác định góc phẳng nhị diện", "explanation": "Vì $ABCD$ là hình vuông nên $AC \\perp BD$. Lại có $SA \\perp (ABCD) \\Rightarrow SA \\perp BD$. Do đó $BD \\perp (SAC)$, suy ra $SO \\perp BD$ và $CO \\perp BD$. Vậy góc phẳng nhị diện $[S, BD, C]$ là $\\widehat{SOC}$." },
+        { "order": 2, "title": "Tính $\\widehat{SOC}$", "explanation": "Do $O$ là trung điểm $AC$ nên $AO = \\frac{1}{2}AC = SA$. Tam giác $SAO$ vuông cân tại $A$ nên $\\widehat{SOA} = 45^\\circ$, suy ra $\\widehat{SOC} = 180^\\circ - 45^\\circ = 135^\\circ$." }
+      ],
+      "finalAnswer": "B",
+      "commonMistakes": ["Nhầm sang góc nhọn $\\widehat{SOA} = 45^\\circ$ thay vì góc tù $\\widehat{SOC} = 135^\\circ$."],
+      "reviewSuggestions": ["Kiểm tra hai tia $OS, OC$ nằm về hai phía đối nhau so với $A$."]
+    },
+    {
+      "id": "sol-math12-bn-2026-tt1-q02",
+      "questionId": "math12-bn-2026-tt1-q02",
+      "recognition": "Với $y = \\frac{ax + b}{cx + d}$, tiệm cận ngang là $y = \\frac{a}{c}$.",
+      "detailedSteps": [
+        { "order": 1, "title": "Tính giới hạn tại vô cực", "explanation": "$\\lim_{x \\to \\pm\\infty} \\frac{2x - 1}{1 - x} = \\frac{2}{-1} = -2$, nên đường tiệm cận ngang là $y = -2$." }
+      ],
+      "finalAnswer": "D",
+      "commonMistakes": ["Quên sắp xếp mẫu thức $1 - x = -x + 1$ nên lấy nhầm hệ số $a/c = 2$."],
+      "reviewSuggestions": ["Luôn đọc hệ số đứng trước $x$ ở cả tử và mẫu."]
+    },
+    {
+      "id": "sol-math12-bn-2026-tt1-q03",
+      "questionId": "math12-bn-2026-tt1-q03",
+      "recognition": "Áp dụng trực tiếp bảng nguyên hàm cơ bản.",
+      "detailedSteps": [
+        { "order": 1, "title": "Tìm họ nguyên hàm", "explanation": "$\\int (\\cos x + 2e^x)\\,\\mathrm{d}x = \\sin x + 2e^x + C$." }
+      ],
+      "finalAnswer": "C",
+      "commonMistakes": ["Nhầm nguyên hàm của $\\cos x$ với $-\\sin x$."],
+      "reviewSuggestions": ["Thử đạo hàm lại kết quả để kiểm tra dấu: $(\\sin x)' = \\cos x$."]
+    },
+    {
+      "id": "sol-math12-bn-2026-tt1-q04",
+      "questionId": "math12-bn-2026-tt1-q04",
+      "recognition": "Phương trình lượng giác đặc biệt $\\sin x = 1$.",
+      "detailedSteps": [
+        { "order": 1, "title": "Viết họ nghiệm", "explanation": "$\\sin x = 1 \\Leftrightarrow x = \\frac{\\pi}{2} + k2\\pi\\;(k \\in \\mathbb{Z})$." }
+      ],
+      "finalAnswer": "C",
+      "commonMistakes": ["Nhầm chu kì $k2\\pi$ thành $k\\pi$."],
+      "reviewSuggestions": ["Trên đường tròn lượng giác chỉ có đúng $1$ điểm có tung độ bằng $1$."]
+    },
+    {
+      "id": "sol-math12-bn-2026-tt1-q05",
+      "questionId": "math12-bn-2026-tt1-q05",
+      "recognition": "Đặt điều kiện xác định rồi đưa bất phương trình về dạng lũy thừa cơ số $2 > 1$.",
+      "detailedSteps": [
+        { "order": 1, "title": "Giải bất phương trình", "explanation": "Điều kiện $x - 3 > 0 \\Leftrightarrow x > 3$. Khi đó $\\log_2(x - 3) \\le 2 \\Leftrightarrow x - 3 \\le 2^2 = 4 \\Leftrightarrow x \\le 7$. Kết hợp điều kiện: $S = (3; 7]$." }
+      ],
+      "finalAnswer": "B",
+      "commonMistakes": ["Quên điều kiện $x > 3$ dẫn đến chọn $(-\\infty; 7]$ hoặc lấy ngoặc vuông $[3; 7]$."],
+      "reviewSuggestions": ["Biểu thức trong $\\log$ luôn phải dương nghiêm ngặt."]
+    },
+    {
+      "id": "sol-math12-bn-2026-tt1-q06",
+      "questionId": "math12-bn-2026-tt1-q06",
+      "recognition": "Tính chất đưa hằng số ra ngoài dấu tích phân.",
+      "detailedSteps": [
+        { "order": 1, "title": "Áp dụng tính chất", "explanation": "$\\int_{-1}^{2} 4f(x)\\,\\mathrm{d}x = 4\\int_{-1}^{2} f(x)\\,\\mathrm{d}x = 4 \\cdot 5 = 20$." }
+      ],
+      "finalAnswer": "D",
+      "commonMistakes": ["Chia cho $4$ thay vì nhân $4$."],
+      "reviewSuggestions": ["Ghi nhớ $\\int_a^b k f(x)\\,\\mathrm{d}x = k\\int_a^b f(x)\\,\\mathrm{d}x$."]
+    },
+    {
+      "id": "sol-math12-bn-2026-tt1-q07",
+      "questionId": "math12-bn-2026-tt1-q07",
+      "recognition": "Hàm số liên tục trên $\\mathbb{R}$ vẫn đạt cực đại tại điểm $f'(x)$ không xác định nếu $f'(x)$ đổi dấu từ $+$ sang $-$.",
+      "detailedSteps": [
+        { "order": 1, "title": "Đếm điểm đổi dấu $+$ sang $-$", "explanation": "Từ bảng xét dấu, $f'(x)$ đổi dấu từ $+$ sang $-$ tại $x = -1$ và $x = 1$. Vì $f$ liên tục trên $\\mathbb{R}$ nên hàm số có $2$ điểm cực đại." }
+      ],
+      "finalAnswer": "B",
+      "commonMistakes": ["Loại nhầm $x = -1$ và $x = 1$ do thấy dấu gạch kép $\\|$ ở dòng $f'(x)$."],
+      "reviewSuggestions": ["Với hàm liên tục trên $\\mathbb{R}$, chỉ cần $f'$ đổi dấu qua $x_0$ là có cực trị tại $x_0$."]
+    },
+    {
+      "id": "sol-math12-bn-2026-tt1-q08",
+      "questionId": "math12-bn-2026-tt1-q08",
+      "recognition": "Đọc tiệm cận đứng, tiệm cận ngang và giao điểm trục tọa độ từ đồ thị.",
+      "detailedSteps": [
+        { "order": 1, "title": "Đối chiếu đặc trưng đồ thị", "explanation": "Đồ thị có tiệm cận đứng $x = 1$ (loại C, D), tiệm cận ngang $y = 1$ và đi qua $(0; 2), (2; 0)$. Thử $x = 0$ vào A: $y = \\frac{-2}{-1} = 2$ (đúng); vào B: $y = -2$ (sai). Chọn A." }
+      ],
+      "finalAnswer": "A",
+      "commonMistakes": ["Đọc nhầm dấu của nghiệm tử thức."],
+      "reviewSuggestions": ["Luôn kiểm tra giao điểm với $Ox$ và $Oy$."]
+    },
+    {
+      "id": "sol-math12-bn-2026-tt1-q09",
+      "questionId": "math12-bn-2026-tt1-q09",
+      "recognition": "Trong hình lập phương cạnh $a$, cạnh có độ dài $a$, đường chéo mặt có độ dài $a\\sqrt{2}$.",
+      "detailedSteps": [
+        { "order": 1, "title": "So sánh độ dài các vectơ", "explanation": "$AD'$ là đường chéo mặt $(ADD'A')$ nên $|\\overrightarrow{AD'}| = a\\sqrt{2}$. $AC$ là đường chéo mặt $(ABCD)$ nên $|\\overrightarrow{AC}| = a\\sqrt{2}$. Vậy $|\\overrightarrow{AD'}| = |\\overrightarrow{AC}|$." }
+      ],
+      "finalAnswer": "D",
+      "commonMistakes": ["Nhầm cạnh $AD = a$ bằng đường chéo mặt $a\\sqrt{2}$."],
+      "reviewSuggestions": ["Phân biệt rõ ba độ dài đặc trưng: cạnh $a$, chéo mặt $a\\sqrt{2}$, chéo khối $a\\sqrt{3}$."]
+    },
+    {
+      "id": "sol-math12-bn-2026-tt1-q10",
+      "questionId": "math12-bn-2026-tt1-q10",
+      "recognition": "Chèn điểm $B$ theo quy tắc ba điểm: $\\overrightarrow{AM} = \\overrightarrow{AB} + \\overrightarrow{BM}$.",
+      "detailedSteps": [
+        { "order": 1, "title": "Biểu diễn theo $\\vec{a}, \\vec{b}, \\vec{c}$", "explanation": "$\\overrightarrow{AM} = \\overrightarrow{AB} + \\overrightarrow{BM} = (\\overrightarrow{CB} - \\overrightarrow{CA}) + \\frac{1}{2}\\overrightarrow{BB'} = \\vec{b} - \\vec{a} + \\frac{1}{2}\\vec{c}$." }
+      ],
+      "finalAnswer": "D",
+      "commonMistakes": ["Viết nhầm $\\overrightarrow{AB} = \\overrightarrow{CA} - \\overrightarrow{CB} = \\vec{a} - \\vec{b}$."],
+      "reviewSuggestions": ["Dùng quy tắc hiệu chung gốc: $\\overrightarrow{AB} = \\overrightarrow{CB} - \\overrightarrow{CA}$ (sau trừ trước)."]
+    },
+    {
+      "id": "sol-math12-bn-2026-tt1-q11",
+      "questionId": "math12-bn-2026-tt1-q11",
+      "recognition": "Công bội $q = \\frac{u_2}{u_1}$ với cấp số nhân.",
+      "detailedSteps": [
+        { "order": 1, "title": "Tính $q$", "explanation": "$q = \\frac{u_2}{u_1} = \\frac{-15}{5} = -3$." }
+      ],
+      "finalAnswer": "D",
+      "commonMistakes": ["Tính nhầm công sai $u_2 - u_1 = -20$ hoặc đảo ngược $\\frac{u_1}{u_2} = -\\frac{1}{3}$."],
+      "reviewSuggestions": ["Cấp số nhân chia ($q = u_2/u_1$), cấp số cộng trừ ($d = u_2 - u_1$)."]
+    },
+    {
+      "id": "sol-math12-bn-2026-tt1-q12",
+      "questionId": "math12-bn-2026-tt1-q12",
+      "recognition": "Chỉ quan sát phần đồ thị ứng với $x \\in [-4; 1]$, không nhìn sang đoạn $(1; 3]$.",
+      "detailedSteps": [
+        { "order": 1, "title": "Đọc giá trị lớn nhất trên $[-4; 1]$", "explanation": "Trên đoạn $[-4; 1]$, đồ thị đạt điểm cao nhất tại $(0; -1)$ (điểm đầu mút trái là $(-4; -3)$, cực tiểu tại $(1; -2)$). Do đó $\\max_{[-4; 1]} f(x) = -1$." }
+      ],
+      "finalAnswer": "B",
+      "commonMistakes": ["Nhìn nhầm toàn đoạn $[-4; 3]$ rồi chọn $2$, hoặc đọc hoành độ $x = 0$ thay vì tung độ $y = -1$."],
+      "reviewSuggestions": ["Khoanh vùng đúng khoảng $x$ đề bài hỏi trước khi đọc tung độ cao nhất."]
+    },
+    {
+      "id": "sol-math12-bn-2026-tt1-q13",
+      "questionId": "math12-bn-2026-tt1-q13",
+      "recognition": "Tìm $P(t)$ bằng cách lấy nguyên hàm của $P'(t) = kt$ và dùng $P(0) = 500, P(2) = 1200$.",
+      "detailedSteps": [
+        { "order": 1, "title": "Xét ý a), b)", "explanation": "Theo định nghĩa, $P(t)$ là một nguyên hàm của $P'(t)$ (b Đúng). Suy ra $P(t) = \\frac{k}{2}t^2 + C$. Từ $P(0) = 500 \\Rightarrow C = 500$; từ $P(2) = 2k + 500 = 1200 \\Rightarrow k = 350$. Do đó $P(t) = 175t^2 + 500$ (a Đúng)." },
+        { "order": 2, "title": "Xét ý c), d)", "explanation": "Sau $5$ giờ, lượng vi khuẩn tăng thêm là $P(5) - P(0) = 175 \\cdot 25 = 4375 \\ne 4875$ (c Sai; $4875$ là tổng số vi khuẩn). Sau $7$ giờ: $P(7) = 175 \\cdot 49 + 500 = 9075 < 10000$ (d Sai)." }
+      ],
+      "finalAnswer": "a: Đ; b: Đ; c: S; d: S",
+      "commonMistakes": ["Nhầm 'tăng thêm' $P(5) - P(0)$ với 'số lượng hiện có' $P(5) = 4875$."],
+      "reviewSuggestions": ["Đọc kỹ từ khóa 'tăng thêm' so với 'đạt đến' trong các bài toán tích phân thực tế."]
+    },
+    {
+      "id": "sol-math12-bn-2026-tt1-q14",
+      "questionId": "math12-bn-2026-tt1-q14",
+      "recognition": "Áp dụng công thức giá trị đại diện, trung vị và số trung bình cho mẫu số liệu ghép nhóm ($n = 40$).",
+      "detailedSteps": [
+        { "order": 1, "title": "Xét ý a), b)", "explanation": "Bảng gồm $6$ nhóm (a Đúng). Giá trị đại diện nhóm $[8; 9)$ là $\\frac{8 + 9}{2} = 8{,}5$ (b Đúng)." },
+        { "order": 2, "title": "Xét ý c), d)", "explanation": "Có $\\frac{n}{2} = 20$, tần số tích lũy đến $[5; 6)$ là $5 + 7 = 12$, nên nhóm chứa trung vị là $[6; 7)$. Do đó $M_e = 6 + \\frac{20 - 12}{14}\\cdot 1 = 6 + \\frac{4}{7} \\approx 6{,}6 \\ne 6{,}8$ (c Sai). Trung bình $\\bar{x} = \\frac{5\\cdot 4{,}5 + 7\\cdot 5{,}5 + 14\\cdot 6{,}5 + 7\\cdot 7{,}5 + 4\\cdot 8{,}5 + 3\\cdot 9{,}5}{40} = \\frac{267}{40} = 6{,}675 \\approx 6{,}7$ (d Đúng)." }
+      ],
+      "finalAnswer": "a: Đ; b: Đ; c: S; d: Đ",
+      "commonMistakes": ["Lấy sai tần số tích lũy trước nhóm chứa trung vị."],
+      "reviewSuggestions": ["Luôn viết thêm hàng tần số tích lũy ngay dưới bảng ghép nhóm để tránh tính nhầm."]
+    },
+    {
+      "id": "sol-math12-bn-2026-tt1-q15",
+      "questionId": "math12-bn-2026-tt1-q15",
+      "recognition": "Dùng công thức tâm tỉ cự $I$ để rút gọn $S = MA^2 + 3MB^2 - 2MC^2 = 2MI^2 + (IA^2 + 3IB^2 - 2IC^2)$.",
+      "detailedSteps": [
+        { "order": 1, "title": "Xét ý a), b), c)", "explanation": "Chiếu $B(1; 1; -1)$ lên $(Oxy)$ cho $z = 0$: $(1; 1; 0)$ (a Đúng). Trọng tâm $G\\left(\\frac{3+1+2}{3}; \\frac{-4+1+0}{3}; \\frac{1-1-3}{3}\\right) = (2; -1; -1)$ (b Đúng). Điểm $I$ thỏa $\\overrightarrow{IA} + 3\\overrightarrow{IB} - 2\\overrightarrow{IC} = \\vec{0}$ có $I = \\frac{A + 3B - 2C}{1 + 3 - 2} = \\left(1; -\\frac{1}{2}; 2\\right)$, nên $x_I = 1 \\ne 2$ (c Sai)." },
+        { "order": 2, "title": "Xét ý d)", "explanation": "$S = 2MI^2 + IA^2 + 3IB^2 - 2IC^2$. Tính được $IA^2 = \\frac{69}{4}$, $3IB^2 = \\frac{135}{4}$, $-2IC^2 = -\\frac{210}{4}$ nên hằng số bằng $-\\frac{6}{4} = -\\frac{3}{2}$. Với $M \\in (Oyz)$, $MI_{\\min} = |x_I| = 1 \\Rightarrow S_{\\min} = 2\\cdot 1^2 - \\frac{3}{2} = \\frac{1}{2} \\ne 2$ (d Sai)." }
+      ],
+      "finalAnswer": "a: Đ; b: Đ; c: S; d: S",
+      "commonMistakes": ["Quên cộng phần hằng số $IA^2 + 3IB^2 - 2IC^2 = -1{,}5$ khi tính $S_{\\min}$ nên chọn nhầm $2MI^2 = 2$."],
+      "reviewSuggestions": ["Tách tâm tỉ cự luôn gồm cả hai số hạng: $(k_1 + k_2 + k_3)MI^2$ và hằng số phụ thuộc $I$."]
+    },
+    {
+      "id": "sol-math12-bn-2026-tt1-q16",
+      "questionId": "math12-bn-2026-tt1-q16",
+      "recognition": "Từ bảng biến thiên tìm hàm phân thức hữu tỉ $f(x) = mx + n + \\frac{p}{x - 1}$ qua hai cực trị $(0; 2)$ và $(2; 6)$.",
+      "detailedSteps": [
+        { "order": 1, "title": "Xác định công thức hàm số", "explanation": "Tiệm cận đứng $x = 1 \\Rightarrow d = -1$. Viết $f(x) = mx + n + \\frac{p}{x - 1}$, $f'(x) = m - \\frac{p}{(x - 1)^2}$. Từ $f'(0) = 0 \\Rightarrow p = m$; $f(0) = n - m = 2$ và $f(2) = 3m + n = 6 \\Rightarrow m = p = 1, n = 3$. Vậy $f(x) = x + 3 + \\frac{1}{x - 1} = \\frac{x^2 + 2x - 2}{x - 1}$." },
+        { "order": 2, "title": "Xét từng ý a), b), c), d)", "explanation": "a) Sai vì hàm không xác định tại $x = 1$, chỉ nghịch biến trên từng khoảng $(0; 1)$ và $(1; 2)$. b) Đúng: $2 \\cdot 6 = 12$. c) Đúng: với $x > 1$ thì $x > 0, y > 0$, nên $|x| + |y| = 2x + 3 + \\frac{1}{x - 1} = 2(x - 1) + \\frac{1}{x - 1} + 5 \\ge 5 + 2\\sqrt{2}$ (dấu bằng tại $x = 1 + \\frac{1}{\\sqrt{2}}$). d) Sai: $a + b + c + d = 1 + 2 - 2 - 1 = 0 \\ne 2$." }
+      ],
+      "finalAnswer": "a: S; b: Đ; c: Đ; d: S",
+      "commonMistakes": ["Gộp hai khoảng nghịch biến $(0; 1)$ và $(1; 2)$ thành $(0; 2)$ dù bị gián đoạn tại $x = 1$."],
+      "reviewSuggestions": ["Bất đẳng thức Cauchy áp dụng khéo bằng cách tách $2x = 2(x - 1) + 2$."]
+    },
+    {
+      "id": "sol-math12-bn-2026-tt1-q17",
+      "questionId": "math12-bn-2026-tt1-q17",
+      "recognition": "Quãng đường bằng tích phân vận tốc theo thời gian (diện tích hình phẳng dưới đồ thị $v(t)$ trên $[0; 8]$).",
+      "detailedSteps": [
+        { "order": 1, "title": "Lập phương trình parabol $v(t)$ trên $[0; 6]$", "explanation": "Parabol có đỉnh $(5; 1000)$ và đi qua $(0; 0)$ nên $v(t) = a(t - 5)^2 + 1000$. Thay $t = 0$: $25a + 1000 = 0 \\Rightarrow a = -40$. Do đó $v(t) = -40t^2 + 400t$ và $v(6) = 960\\text{ m/phút}$." },
+        { "order": 2, "title": "Tính tổng quãng đường $8$ phút", "explanation": "$S = \\int_0^6 (-40t^2 + 400t)\\,\\mathrm{d}t + 2 \\cdot 960 = \\left[-\\frac{40}{3}t^3 + 200t^2\\right]_0^6 + 1920 = (-2880 + 7200) + 1920 = 6240\\text{ m}$." }
+      ],
+      "finalAnswer": "6240",
+      "commonMistakes": ["Nhầm vận tốc ở $t = 6$ vẫn bằng $1000\\text{ m/phút}$ khi tính quãng đường $2$ phút cuối."],
+      "reviewSuggestions": ["Tách rõ hai giai đoạn chuyển động: parabol $[0; 6]$ và đều $[6; 8]$."]
+    },
+    {
+      "id": "sol-math12-bn-2026-tt1-q18",
+      "questionId": "math12-bn-2026-tt1-q18",
+      "recognition": "Tìm giao điểm $Q$ của đường thẳng đi qua $P(4; 20; 0)$ có vectơ chỉ phương $\\vec{v} = (14; -10; 1)$ với mặt phẳng khung thành $(Oxz): y = 0$.",
+      "detailedSteps": [
+        { "order": 1, "title": "Xác định giao điểm $Q$ với $(Oxz)$", "explanation": "Phương trình tham số: $x = 4 + 14s,\\; y = 20 - 10s,\\; z = s$. Giao với $y = 0 \\Rightarrow s = 2 \\Rightarrow Q(32; 0; 2)$. Kiểm tra khung thành ($x \\in [34 - 3{,}66; 34 + 3{,}66] = [30{,}34; 37{,}66],\\; z \\in [0; 2{,}44]$): bóng bay trúng khung thành." },
+        { "order": 2, "title": "Tính thời gian bay", "explanation": "Quãng đường $PQ = \\sqrt{(32 - 4)^2 + (0 - 20)^2 + (2 - 0)^2} = \\sqrt{784 + 400 + 4} = \\sqrt{1188} \\approx 34{,}467\\text{ m}$. Thời gian $t = \\frac{PQ}{25} \\approx 1{,}3787 \\approx 1{,}38\\text{ s}$." }
+      ],
+      "finalAnswer": "1,38",
+      "commonMistakes": ["Dùng nhầm tham số $s = 2$ làm thời gian thay vì chia quãng đường $PQ$ cho vận tốc $25\\text{ m/s}$."],
+      "reviewSuggestions": ["Vectơ chỉ phương $\\vec{v} = (14; -10; 1)$ có độ dài $\\sqrt{297} \\ne 25$ nên $s$ không phải là thời gian thực."]
+    },
+    {
+      "id": "sol-math12-bn-2026-tt1-q19",
+      "questionId": "math12-bn-2026-tt1-q19",
+      "recognition": "Trong tứ giác nội tiếp đường tròn, hai góc đối luôn bù nhau. Do đó tứ giác có $2$ góc tù liền kề khi và chỉ khi không có đường chéo nào là đường kính.",
+      "detailedSteps": [
+        { "order": 1, "title": "Phân tích điều kiện góc tù", "explanation": "Đa giác đều $30$ cạnh có $15$ đường kính. Nếu một tứ giác có ít nhất một đường chéo là đường kính thì có hai góc đối bằng $90^\\circ$ nên không thể có $2$ góc tù. Ngược lại, nếu không có đường chéo nào là đường kính thì mỗi cặp góc đối có đúng $1$ góc tù và $1$ góc nhọn, suy ra $2$ góc tù luôn ở $2$ đỉnh liền kề." },
+        { "order": 2, "title": "Đếm biến cố đối và tính xác suất", "explanation": "Tổng số tứ giác là $C_{30}^4 = 27405$. Số hình chữ nhật ($2$ đường chéo là đường kính) là $C_{15}^2 = 105$. Số tứ giác có đúng $1$ đường chéo là đường kính là $15 \\cdot (14 \\cdot 14 - 14) = 2730$ (chọn $1$ đường kính, mỗi nửa đường tròn mở chọn $1$ đỉnh nhưng trừ $14$ cặp tạo thành đường kính thứ hai). Số tứ giác thỏa mãn: $27405 - 2730 - 105 = 24570$. Xác suất $P = \\frac{24570}{27405} = \\frac{26}{29} \\approx 0{,}897 \\approx 0{,}9$." }
+      ],
+      "finalAnswer": "0,9",
+      "commonMistakes": ["Chỉ trừ số hình chữ nhật $105$ mà quên trừ $2730$ tứ giác có đúng $1$ đường chéo là đường kính."],
+      "reviewSuggestions": ["Tận dụng tính chất góc nội tiếp chắn nửa đường tròn bằng $90^\\circ$ để đếm qua biến cố đối."]
+    },
+    {
+      "id": "sol-math12-bn-2026-tt1-q20",
+      "questionId": "math12-bn-2026-tt1-q20",
+      "recognition": "Lập hàm lợi nhuận $L(x) = x\\cdot p(x) - C(x)$ rồi đặt $u = \\sqrt{x} > 0$.",
+      "detailedSteps": [
+        { "order": 1, "title": "Tối đa hóa hàm lợi nhuận", "explanation": "$L(x) = x \\cdot \\frac{1300}{\\sqrt{x}} - (10x + 500) = 1300\\sqrt{x} - 10x - 500$. Đặt $u = \\sqrt{x} > 0$, ta có $L = -10u^2 + 1300u - 500$, đạt giá trị lớn nhất khi $u = \\frac{1300}{20} = 65$." },
+        { "order": 2, "title": "Tìm mức giá $p$", "explanation": "Thay $\\sqrt{x} = 65$ vào hàm giá: $p = \\frac{1300}{65} = 20$ (nghìn đồng)." }
+      ],
+      "finalAnswer": "20",
+      "commonMistakes": ["Trả lời nhầm số lượng sản phẩm $x = 65^2 = 4225$ hoặc $\\sqrt{x} = 65$ thay vì đơn giá $p$."],
+      "reviewSuggestions": ["Luôn kiểm tra lại đại lượng đề bài yêu cầu ở câu cuối (mức giá $p$)."]
+    },
+    {
+      "id": "sol-math12-bn-2026-tt1-q21",
+      "questionId": "math12-bn-2026-tt1-q21",
+      "recognition": "Lượng nước tràn ra khi đổ đầy ly đúng bằng thể tích phần khối lập phương nằm trong lòng ly (phần góc chóp tam giác vuông cắt bởi mặt phẳng miệng ly).",
+      "detailedSteps": [
+        { "order": 1, "title": "Tìm cạnh $a$ của khối lập phương", "explanation": "Phần trống ban đầu chiếm $\\frac{1}{3}$ chiều cao ly nên khoảng cách từ đỉnh chạm mặt nước đến mặt phẳng miệng ly là $h = \\frac{1}{3} \\cdot 12 = 4\\text{ cm}$. Khi ba đỉnh kề đỉnh đáy nằm trên miệng ly, khoảng cách theo đường chéo từ đỉnh đáy đến mặt phẳng chứa $3$ đỉnh kề bằng $\\frac{a}{\\sqrt{3}}$. Do đó $\\frac{a}{\\sqrt{3}} = 4 \\Rightarrow a = 4\\sqrt{3}\\text{ cm}$." },
+        { "order": 2, "title": "Tính thể tích nước tràn ra", "explanation": "Phần khối lập phương nằm trong ly là khối chóp tam giác có ba cạnh bên đôi một vuông góc cùng bằng $a$, nên $V = \\frac{1}{6}a^3 = \\frac{(4\\sqrt{3})^3}{6} = 32\\sqrt{3} \\approx 55{,}4\\text{ cm}^3$." }
+      ],
+      "finalAnswer": "55,4",
+      "commonMistakes": ["Quên hệ số $\\frac{1}{6}$ khi tính thể tích tứ diện vuông $O.ABC$ hoặc tính nhầm đường chéo hình lập phương là $a\\sqrt{2}$."],
+      "reviewSuggestions": ["Mặt phẳng qua $3$ đỉnh kề của một đỉnh hình lập phương cắt đường chéo tại $\\frac{1}{3}$ chiều dài $\\frac{a\\sqrt{3}}{3} = \\frac{a}{\\sqrt{3}}$."]
+    },
+    {
+      "id": "sol-math12-bn-2026-tt1-q22",
+      "questionId": "math12-bn-2026-tt1-q22",
+      "recognition": "Biểu diễn thể tích nước $V(h)$ theo mực nước $h$ (m), sau đó dùng đạo hàm $V'(t) = V'(h)\\cdot h'(t) = 2$.",
+      "detailedSteps": [
+        { "order": 1, "title": "Biểu diễn $V(h)$", "explanation": "Tại độ cao $h$ ($0 \\le h \\le 2$) tính từ đáy $EF$, chiều rộng mặt nước là $w(h) = EF + \\frac{AB - EF}{AE}h = 3 + 0{,}5h$. Diện tích mặt cắt hình thang nước là $\\frac{3 + (3 + 0{,}5h)}{2}\\cdot h = 3h + 0{,}25h^2$. Với chiều dài $AD = 10\\text{ m}$: $V(h) = 10(3h + 0{,}25h^2) = 30h + 2{,}5h^2$." },
+        { "order": 2, "title": "Tính $h'(5)$", "explanation": "Tại $t = 5$ giờ: $V = P\\cdot t = 10\\text{ m}^3 \\Rightarrow 2{,}5h^2 + 30h - 10 = 0 \\Rightarrow h^2 + 12h - 4 = 0 \\Rightarrow h = 2\\sqrt{10} - 6$ (do $h > 0$). Lấy đạo hàm theo $t$: $(30 + 5h)h'(t) = 2$. Với $30 + 5h = 5(6 + h) = 10\\sqrt{10}$, ta có $h'(5) = \\frac{2}{10\\sqrt{10}} = \\frac{1}{5\\sqrt{10}} \\approx 0{,}063 \\approx 0{,}06\\text{ m/giờ}$." }
+      ],
+      "finalAnswer": "0,06",
+      "commonMistakes": ["Coi bể là hình hộp chữ nhật có đáy cố định $3 \\times 10 = 30\\text{ m}^2$ nên tính $h'(5) = 2/30 \\approx 0{,}07$."],
+      "reviewSuggestions": ["Với bể thành nghiêng, tốc độ dâng mực nước bằng $\\frac{\\text{lưu lượng}}{\\text{diện tích mặt thoáng tại thời điểm } t}$."]
+    }
+  ]
+}

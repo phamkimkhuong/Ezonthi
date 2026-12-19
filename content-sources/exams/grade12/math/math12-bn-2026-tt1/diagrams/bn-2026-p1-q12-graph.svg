@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 270" width="340" height="270" font-family="Arial, sans-serif">
+  <rect width="340" height="270" fill="#ffffff" rx="8"/>
+  <!-- Origin O(185, 118), scale: x=34 px/u, y=38 px/u -->
+  <!-- Key points: (-4,-3) -> (49,232), (0,-1) -> (185,156), (1,-2) -> (219,194), (3,2) -> (287,42) -->
+  <!-- Dashed projections -->
+  <line x1="49" y1="118" x2="49" y2="232" stroke="#64748b" stroke-width="1.2" stroke-dasharray="4,3"/>
+  <line x1="49" y1="232" x2="185" y2="232" stroke="#64748b" stroke-width="1.2" stroke-dasharray="4,3"/>
+  <line x1="219" y1="118" x2="219" y2="194" stroke="#64748b" stroke-width="1.2" stroke-dasharray="4,3"/>
+  <line x1="185" y1="194" x2="219" y2="194" stroke="#64748b" stroke-width="1.2" stroke-dasharray="4,3"/>
+  <line x1="287" y1="42" x2="287" y2="118" stroke="#64748b" stroke-width="1.2" stroke-dasharray="4,3"/>
+  <line x1="185" y1="42" x2="287" y2="42" stroke="#64748b" stroke-width="1.2" stroke-dasharray="4,3"/>
+  <!-- Axes -->
+  <line x1="18" y1="118" x2="322" y2="118" stroke="#1e293b" stroke-width="1.6"/>
+  <polygon points="322,118 313,113 313,123" fill="#1e293b"/>
+  <line x1="185" y1="256" x2="185" y2="18" stroke="#1e293b" stroke-width="1.6"/>
+  <polygon points="185,18 180,27 190,27" fill="#1e293b"/>
+  <!-- Curve: line from (-4,-3) to (0,-1), smooth dip to min (1,-2), rising to (3,2) -->
+  <path d="M 49,232 L 185,156 C 194,174 205,194 219,194 C 242,194 265,130 287,42" fill="none" stroke="#2563eb" stroke-width="2.4" stroke-linecap="round"/>
+  <!-- Dots -->
+  <circle cx="49" cy="232" r="2.8" fill="#2563eb"/>
+  <circle cx="185" cy="156" r="2.8" fill="#dc2626"/>
+  <circle cx="219" cy="194" r="2.8" fill="#2563eb"/>
+  <circle cx="287" cy="42" r="2.8" fill="#2563eb"/>
+  <!-- Labels -->
+  <text x="315" y="138" font-size="14" font-style="italic" fill="#0f172a">x</text>
+  <text x="169" y="27" font-size="14" font-style="italic" fill="#0f172a">y</text>
+  <text x="167" y="112" font-size="13" font-style="italic" fill="#0f172a">O</text>
+  <text x="37" y="111" font-size="13" fill="#0f172a">−4</text>
+  <text x="215" y="111" font-size="13" fill="#0f172a">1</text>
+  <text x="283" y="136" font-size="13" fill="#0f172a">3</text>
+  <text x="166" y="47" font-size="13" fill="#0f172a">2</text>
+  <text x="159" y="160" font-size="13" fill="#0f172a">−1</text>
+  <text x="159" y="198" font-size="13" fill="#0f172a">−2</text>
+  <text x="159" y="236" font-size="13" fill="#0f172a">−3</text>
+</svg>

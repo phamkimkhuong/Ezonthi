@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 250" width="280" height="250" font-family="Arial, sans-serif">
+  <rect width="280" height="250" fill="#ffffff" rx="8"/>
+  <!-- Cube ABCD.A'B'C'D' matching exam orientation: top A,B,C,D; bottom A',B',C',D' -->
+  <!-- A(96,38), B(218,38), C(172,88), D(50,88); A'(96,162), B'(218,162), C'(172,212), D'(50,212) -->
+  <!-- Hidden edges -->
+  <line x1="96" y1="38" x2="96" y2="162" stroke="#475569" stroke-width="1.6" stroke-dasharray="5,4"/>
+  <line x1="96" y1="162" x2="218" y2="162" stroke="#475569" stroke-width="1.6" stroke-dasharray="5,4"/>
+  <line x1="96" y1="162" x2="50" y2="212" stroke="#475569" stroke-width="1.6" stroke-dasharray="5,4"/>
+  <!-- Visible edges -->
+  <polygon points="96,38 218,38 172,88 50,88" fill="none" stroke="#1e293b" stroke-width="1.9"/>
+  <line x1="50" y1="88" x2="50" y2="212" stroke="#1e293b" stroke-width="1.9"/>
+  <line x1="172" y1="88" x2="172" y2="212" stroke="#1e293b" stroke-width="1.9"/>
+  <line x1="218" y1="38" x2="218" y2="162" stroke="#1e293b" stroke-width="1.9"/>
+  <line x1="50" y1="212" x2="172" y2="212" stroke="#1e293b" stroke-width="1.9"/>
+  <line x1="172" y1="212" x2="218" y2="162" stroke="#1e293b" stroke-width="1.9"/>
+  <!-- Vertices -->
+  <circle cx="96" cy="38" r="2.6" fill="#0f172a"/>
+  <circle cx="218" cy="38" r="2.6" fill="#0f172a"/>
+  <circle cx="172" cy="88" r="2.6" fill="#0f172a"/>
+  <circle cx="50" cy="88" r="2.6" fill="#0f172a"/>
+  <circle cx="96" cy="162" r="2.6" fill="#0f172a"/>
+  <circle cx="218" cy="162" r="2.6" fill="#0f172a"/>
+  <circle cx="172" cy="212" r="2.6" fill="#0f172a"/>
+  <circle cx="50" cy="212" r="2.6" fill="#0f172a"/>
+  <!-- Labels -->
+  <text x="86" y="28" font-size="14" font-style="italic" font-weight="bold" fill="#0f172a">A</text>
+  <text x="223" y="34" font-size="14" font-style="italic" font-weight="bold" fill="#0f172a">B</text>
+  <text x="172" y="80" font-size="14" font-style="italic" font-weight="bold" fill="#0f172a">C</text>
+  <text x="30" y="92" font-size="14" font-style="italic" font-weight="bold" fill="#0f172a">D</text>
+  <text x="76" y="156" font-size="14" font-style="italic" font-weight="bold" fill="#0f172a">A'</text>
+  <text x="224" y="168" font-size="14" font-style="italic" font-weight="bold" fill="#0f172a">B'</text>
+  <text x="168" y="232" font-size="14" font-style="italic" font-weight="bold" fill="#0f172a">C'</text>
+  <text x="28" y="218" font-size="14" font-style="italic" font-weight="bold" fill="#0f172a">D'</text>
+</svg>

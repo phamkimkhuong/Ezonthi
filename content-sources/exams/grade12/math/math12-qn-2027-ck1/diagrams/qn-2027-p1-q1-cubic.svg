@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 300" width="380" height="300" font-family="system-ui, -apple-system, sans-serif">
+  <rect width="380" height="300" rx="12" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+  <!-- Axes -->
+  <line x1="55" y1="220" x2="340" y2="220" stroke="#1e293b" stroke-width="1.6"/>
+  <polygon points="340,220 331,216 331,224" fill="#1e293b"/>
+  <text x="346" y="224" font-size="14" font-style="italic" fill="#0f172a">x</text>
+  <line x1="170" y1="275" x2="170" y2="25" stroke="#1e293b" stroke-width="1.6"/>
+  <polygon points="170,25 166,34 174,34" fill="#1e293b"/>
+  <text x="155" y="34" font-size="14" font-style="italic" fill="#0f172a">y</text>
+  <!-- Dashed guide lines for local max (1; 4) -->
+  <line x1="170" y1="60" x2="220" y2="60" stroke="#64748b" stroke-width="1.2" stroke-dasharray="5,4"/>
+  <line x1="220" y1="60" x2="220" y2="220" stroke="#64748b" stroke-width="1.2" stroke-dasharray="5,4"/>
+  <!-- Cubic curve y = -x^3 + 3x + 2; scale: 1 unit x = 50px, 1 unit y = 40px, O = (170, 220) -->
+  <!-- Points: (-2, 4)->(70,60), (-1, 0)->(120,220), (0, 2)->(170,140), (1, 4)->(220,60), (2, 0)->(270,220), (2.2,-2.05)->(280,302) -->
+  <path d="M 66 42 C 88 148, 102 220, 120 220 C 138 220, 152 178, 170 140 C 188 102, 202 60, 220 60 C 238 60, 255 120, 270 220 C 273 242, 276 260, 278 272" fill="none" stroke="#2563eb" stroke-width="2.6" stroke-linecap="round"/>
+  <!-- Key points -->
+  <circle cx="120" cy="220" r="3.5" fill="#1e293b"/>
+  <circle cx="170" cy="140" r="3.5" fill="#1e293b"/>
+  <circle cx="220" cy="60" r="3.5" fill="#1e293b"/>
+  <circle cx="270" cy="220" r="3.5" fill="#1e293b"/>
+  <!-- Labels -->
+  <text x="155" y="236" font-size="13" font-style="italic" fill="#0f172a">O</text>
+  <text x="108" y="239" font-size="13" fill="#0f172a">−1</text>
+  <text x="216" y="239" font-size="13" fill="#0f172a">1</text>
+  <text x="266" y="239" font-size="13" fill="#0f172a">2</text>
+  <text x="154" y="144" font-size="13" fill="#0f172a">2</text>
+  <text x="154" y="65" font-size="13" fill="#0f172a">4</text>
+</svg>

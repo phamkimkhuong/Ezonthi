@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 265" width="240" height="265" font-family="Arial, sans-serif">
+  <rect width="240" height="265" fill="#ffffff" rx="8"/>
+  <!-- Cylinder walls -->
+  <path d="M 60,118 L 60,226 A 60,14 0 0 0 180,226 L 180,118" fill="#f1f5f9" stroke="#334155" stroke-width="1.6"/>
+  <!-- Water body (2/3 full: from y=154 to y=226) -->
+  <path d="M 60,154 L 60,226 A 60,14 0 0 0 180,226 L 180,154 Z" fill="#93c5fd" fill-opacity="0.72"/>
+  <ellipse cx="120" cy="154" rx="60" ry="13" fill="#bfdbfe" stroke="#2563eb" stroke-width="1.2"/>
+  <!-- Bottom ellipse dashed back + solid front -->
+  <path d="M 60,226 A 60,14 0 0 1 180,226" fill="none" stroke="#64748b" stroke-width="1" stroke-dasharray="4,3"/>
+  <!-- Cube resting with bottom vertex at water surface (120,154), space diagonal vertical -->
+  <!-- Lower 3 faces (submerged tip inside cylinder) -->
+  <polygon points="120,154 66,118 120,96 174,118" fill="#cbd5e1" fill-opacity="0.4" stroke="#475569" stroke-width="1.2"/>
+  <!-- Visible upper cube faces -->
+  <polygon points="120,154 66,118 66,64 120,98" fill="#64748b" fill-opacity="0.88" stroke="#1e293b" stroke-width="1.5"/>
+  <polygon points="120,154 174,118 174,64 120,98" fill="#1e293b" fill-opacity="0.92" stroke="#0f172a" stroke-width="1.5"/>
+  <polygon points="120,28 66,64 120,98 174,64" fill="#cbd5e1" stroke="#1e293b" stroke-width="1.5"/>
+  <!-- Vertical axis dashed -->
+  <line x1="120" y1="18" x2="120" y2="232" stroke="#0f172a" stroke-width="1.1" stroke-dasharray="4,3"/>
+  <!-- Rim ellipse front arc -->
+  <path d="M 60,118 A 60,14 0 0 0 180,118" fill="none" stroke="#334155" stroke-width="1.8"/>
+  <path d="M 60,118 A 60,14 0 0 1 180,118" fill="none" stroke="#64748b" stroke-width="1.1" stroke-dasharray="4,3"/>
+  <!-- Bottom vertex dot on water surface -->
+  <circle cx="120" cy="154" r="3" fill="#dc2626"/>
+  <!-- Height dimension 12 cm -->
+  <line x1="194" y1="118" x2="194" y2="226" stroke="#475569" stroke-width="1.2"/>
+  <line x1="189" y1="118" x2="199" y2="118" stroke="#475569" stroke-width="1.2"/>
+  <line x1="189" y1="226" x2="199" y2="226" stroke="#475569" stroke-width="1.2"/>
+  <text x="200" y="176" font-size="11.5" fill="#0f172a">12 cm</text>
+  <!-- 4 cm empty top label -->
+  <text x="12" y="140" font-size="11" fill="#2563eb">1/3 ly</text>
+  <text x="12" y="196" font-size="11" fill="#1d4ed8">2/3 ly</text>
+</svg>

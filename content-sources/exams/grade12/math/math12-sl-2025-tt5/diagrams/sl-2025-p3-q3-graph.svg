@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 390 220" width="390" height="220" font-family="system-ui, -apple-system, sans-serif">
+  <rect width="390" height="220" rx="12" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+  <!-- Points: A(75,92), D(315,92), B(75,182), C(315,182), F(195,92), E(162,28), G(195,126) -->
+  <!-- Edges -->
+  <line x1="75" y1="92" x2="162" y2="28" stroke="#0f172a" stroke-width="2"/>
+  <line x1="162" y1="28" x2="315" y2="92" stroke="#0f172a" stroke-width="2"/>
+  <line x1="75" y1="92" x2="315" y2="92" stroke="#0f172a" stroke-width="2"/>
+  <line x1="75" y1="92" x2="75" y2="182" stroke="#0f172a" stroke-width="2"/>
+  <line x1="315" y1="92" x2="315" y2="182" stroke="#0f172a" stroke-width="2"/>
+  <line x1="75" y1="182" x2="315" y2="182" stroke="#0f172a" stroke-width="2"/>
+  <line x1="75" y1="182" x2="195" y2="92" stroke="#0f172a" stroke-width="2"/>
+  <line x1="195" y1="92" x2="315" y2="182" stroke="#0f172a" stroke-width="2"/>
+  <line x1="75" y1="182" x2="195" y2="126" stroke="#0f172a" stroke-width="2"/>
+  <line x1="195" y1="126" x2="315" y2="182" stroke="#0f172a" stroke-width="2"/>
+  <!-- Vertices -->
+  <g fill="#dc2626">
+    <circle cx="75" cy="92" r="3.5"/>
+    <circle cx="315" cy="92" r="3.5"/>
+    <circle cx="75" cy="182" r="3.5"/>
+    <circle cx="315" cy="182" r="3.5"/>
+    <circle cx="195" cy="92" r="3.5"/>
+    <circle cx="162" cy="28" r="3.5"/>
+    <circle cx="195" cy="126" r="3.5"/>
+  </g>
+  <!-- Labels -->
+  <g font-size="13" font-style="italic" fill="#0f172a">
+    <text x="58" y="96">A</text>
+    <text x="323" y="96">D</text>
+    <text x="58" y="187">B</text>
+    <text x="323" y="187">C</text>
+    <text x="195" y="83" text-anchor="middle">F</text>
+    <text x="162" y="19" text-anchor="middle">E</text>
+    <text x="195" y="143" text-anchor="middle">G</text>
+  </g>
+  <!-- Edge lengths -->
+  <g font-size="12.5" fill="#1e293b">
+    <text x="108" y="54">8</text>
+    <text x="242" y="54">10</text>
+    <text x="58" y="142">8</text>
+    <text x="195" y="199" text-anchor="middle">12</text>
+    <text x="148" y="164">8</text>
+    <text x="240" y="164">8</text>
+  </g>
+</svg>

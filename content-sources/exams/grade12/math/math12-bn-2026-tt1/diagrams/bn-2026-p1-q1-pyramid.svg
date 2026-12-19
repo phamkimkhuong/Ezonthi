@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 250" width="280" height="250" font-family="Arial, sans-serif">
+  <rect width="280" height="250" fill="#ffffff" rx="8"/>
+  <!-- Base ABCD: A(88,150), B(36,214), C(172,214), D(224,150); Apex S(88,30) -->
+  <!-- Hidden edges -->
+  <line x1="88" y1="30" x2="88" y2="150" stroke="#475569" stroke-width="1.6" stroke-dasharray="5,4"/>
+  <line x1="88" y1="150" x2="36" y2="214" stroke="#475569" stroke-width="1.6" stroke-dasharray="5,4"/>
+  <line x1="88" y1="150" x2="224" y2="150" stroke="#475569" stroke-width="1.6" stroke-dasharray="5,4"/>
+  <!-- Right angle mark at A -->
+  <polyline points="88,136 102,136 102,150" fill="none" stroke="#64748b" stroke-width="1.2"/>
+  <!-- Visible edges -->
+  <line x1="88" y1="30" x2="36" y2="214" stroke="#1e293b" stroke-width="1.9"/>
+  <line x1="88" y1="30" x2="172" y2="214" stroke="#1e293b" stroke-width="1.9"/>
+  <line x1="88" y1="30" x2="224" y2="150" stroke="#1e293b" stroke-width="1.9"/>
+  <line x1="36" y1="214" x2="172" y2="214" stroke="#1e293b" stroke-width="1.9"/>
+  <line x1="172" y1="214" x2="224" y2="150" stroke="#1e293b" stroke-width="1.9"/>
+  <!-- Points -->
+  <circle cx="88" cy="30" r="3" fill="#0f172a"/>
+  <circle cx="88" cy="150" r="3" fill="#0f172a"/>
+  <circle cx="36" cy="214" r="3" fill="#0f172a"/>
+  <circle cx="172" cy="214" r="3" fill="#0f172a"/>
+  <circle cx="224" cy="150" r="3" fill="#0f172a"/>
+  <!-- Labels -->
+  <text x="84" y="21" font-size="15" font-style="italic" font-weight="bold" fill="#0f172a">S</text>
+  <text x="68" y="148" font-size="15" font-style="italic" font-weight="bold" fill="#0f172a">A</text>
+  <text x="18" y="224" font-size="15" font-style="italic" font-weight="bold" fill="#0f172a">B</text>
+  <text x="172" y="233" font-size="15" font-style="italic" font-weight="bold" fill="#0f172a">C</text>
+  <text x="232" y="154" font-size="15" font-style="italic" font-weight="bold" fill="#0f172a">D</text>
+</svg>

@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 230" width="380" height="230" font-family="Arial, sans-serif">
+  <rect width="380" height="230" fill="#ffffff" rx="8"/>
+  <!-- Football pitch corner O(168, 86) -->
+  <!-- Goal line along x (down-left), sideline along y (down-right) -->
+  <polygon points="168,86 68,156 218,210 318,140" fill="#22c55e" stroke="#ffffff" stroke-width="2"/>
+  <!-- Penalty box -->
+  <polygon points="150,98 104,130 144,144 190,112" fill="none" stroke="#ffffff" stroke-width="1.6"/>
+  <!-- Center circle arc hint -->
+  <path d="M 244,191 A 26,16 0 0 1 286,162" fill="none" stroke="#ffffff" stroke-width="1.6"/>
+  <!-- Goal frame centered on Ox side (around (118,121)) -->
+  <polygon points="103,131.5 133,110.5 133,89 103,110" fill="none" stroke="#1e293b" stroke-width="2.2"/>
+  <line x1="103" y1="110" x2="96" y2="107" stroke="#475569" stroke-width="1.4"/>
+  <line x1="133" y1="89" x2="126" y2="86" stroke="#475569" stroke-width="1.4"/>
+  <line x1="96" y1="107" x2="126" y2="86" stroke="#475569" stroke-width="1.4"/>
+  <line x1="96" y1="107" x2="96" y2="128" stroke="#475569" stroke-width="1.4" stroke-dasharray="3,2"/>
+  <line x1="126" y1="86" x2="126" y2="107" stroke="#475569" stroke-width="1.4" stroke-dasharray="3,2"/>
+  <!-- Axes Oxyz -->
+  <line x1="168" y1="86" x2="40" y2="176" stroke="#0f172a" stroke-width="1.9"/>
+  <polygon points="40,176 49,175 45,168" fill="#0f172a"/>
+  <line x1="168" y1="86" x2="342" y2="148" stroke="#0f172a" stroke-width="1.9"/>
+  <polygon points="342,148 332,149 335,141" fill="#0f172a"/>
+  <line x1="168" y1="86" x2="168" y2="20" stroke="#0f172a" stroke-width="1.9"/>
+  <polygon points="168,20 163,29 173,29" fill="#0f172a"/>
+  <!-- Ball P(4;20;0) -> approx (220,115), shot arrow toward goal (120,108) -->
+  <circle cx="218" cy="119" r="5" fill="#facc15" stroke="#0f172a" stroke-width="1.3"/>
+  <line x1="213" y1="118" x2="132" y2="107" stroke="#dc2626" stroke-width="2.4"/>
+  <polygon points="128,106.5 137,103 136,112" fill="#dc2626"/>
+  <!-- Labels -->
+  <text x="176" y="30" font-size="14" font-style="italic" font-weight="bold" fill="#0f172a">z</text>
+  <text x="27" y="182" font-size="14" font-style="italic" font-weight="bold" fill="#0f172a">x</text>
+  <text x="344" y="156" font-size="14" font-style="italic" font-weight="bold" fill="#0f172a">y</text>
+  <text x="150" y="82" font-size="14" font-style="italic" font-weight="bold" fill="#0f172a">O</text>
+  <text x="220" y="138" font-size="14" font-style="italic" font-weight="bold" fill="#b91c1c">P</text>
+  <text x="14" y="218" font-size="11.5" fill="#475569">Biên ngang 68 m · Khung thành 7,32 m × 2,44 m trên (Oxz)</text>
+</svg>

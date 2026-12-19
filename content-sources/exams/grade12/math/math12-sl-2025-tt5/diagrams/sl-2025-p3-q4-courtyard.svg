@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 260" width="420" height="260" font-family="system-ui, -apple-system, sans-serif">
+  <rect width="420" height="260" rx="12" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+  <!-- Rectangle 14x12 scaled by 22: 308x264? Use scale 16: 224x192 centered at (200, 122) -->
+  <!-- x in [-7,7] -> [88, 312]; y in [-6,6] -> [26, 218] -->
+  <!-- Intersection (0, +-2sqrt(2)) -> y = 122 +- 45.25 = 76.75, 167.25 -->
+  <defs>
+    <pattern id="tileHatch" width="6" height="6" patternTransform="rotate(45)" patternUnits="userSpaceOnUse">
+      <line x1="0" y1="0" x2="0" y2="6" stroke="#475569" stroke-width="1.2"/>
+    </pattern>
+  </defs>
+  <!-- Top shaded region bounded by top edge y=26, P1 x=2-y^2/4 (right of P1), P2 x=y^2/4-2 (left of P2) -->
+  <!-- P1(x=2-y^2/4): y=6->(-7,6)->(88,26), y=0->(2,0)->(232,122), y=-6->(88,218). Quadratic Bezier control: (376, 122)! Wait: for x=2-y^2/4 on [-6,6]: P0=(-7,6), P2=(-7,-6), midpoint (2,0) => P1=(11,0) -> 200+176=376 -->
+  <path d="M 88 26 L 312 26 Q 200 100 88 26 Z" fill="none"/>
+  <clipPath id="rectClip">
+    <rect x="88" y="26" width="224" height="192"/>
+  </clipPath>
+  <g clip-path="url(#rectClip)">
+    <!-- Shaded top & bottom wedges between parabolas and horizontal sides -->
+    <path d="M 88 26 L 312 26 L 200 77 Z" fill="url(#tileHatch)" opacity="0.2"/>
+    <!-- Draw exact shaded top wedge using polyline from P1 (left-to-center) and P2 (center-to-right) -->
+    <path d="M 88 26 L 312 26 L 270 43 L 236 58 L 214 69 L 200 77 L 186 69 L 164 58 L 130 43 Z" fill="url(#tileHatch)" stroke="#0f172a" stroke-width="1"/>
+    <path d="M 88 218 L 312 218 L 270 201 L 236 186 L 214 175 L 200 167 L 186 175 L 164 186 L 130 201 Z" fill="url(#tileHatch)" stroke="#0f172a" stroke-width="1"/>
+    <!-- P1 opening left: vertex (232, 122), through (88, 26) and (88, 218) -->
+    <path d="M 88 26 Q 376 122 88 218" fill="none" stroke="#0f172a" stroke-width="1.6"/>
+    <!-- P2 opening right: vertex (168, 122), through (312, 26) and (312, 218) -->
+    <path d="M 312 26 Q 24 122 312 218" fill="none" stroke="#0f172a" stroke-width="1.6"/>
+    <!-- Circle (C) center (200,122), R=2 -> 32px -->
+    <circle cx="200" cy="122" r="32" fill="url(#tileHatch)" stroke="#0f172a" stroke-width="1.8"/>
+  </g>
+  <rect x="88" y="26" width="224" height="192" fill="none" stroke="#0f172a" stroke-width="1.8"/>
+  <!-- Dimension arrows -->
+  <line x1="88" y1="234" x2="312" y2="234" stroke="#334155" stroke-width="1.2"/>
+  <text x="200" y="250" text-anchor="middle" font-size="12.5" fill="#0f172a">14 m</text>
+  <line x1="330" y1="26" x2="330" y2="218" stroke="#334155" stroke-width="1.2"/>
+  <text x="342" y="126" font-size="12.5" fill="#0f172a">12 m</text>
+  <!-- Curve labels -->
+  <text x="128" y="74" font-size="11.5" fill="#0f172a">(P₁)</text>
+  <text x="252" y="74" font-size="11.5" fill="#0f172a">(P₂)</text>
+  <text x="234" y="156" font-size="11.5" fill="#0f172a">(C)</text>
+</svg>

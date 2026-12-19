@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 260" width="260" height="260" font-family="system-ui, -apple-system, sans-serif">
+  <rect width="260" height="260" rx="12" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+  <!-- Square tile: (30,30) to (230,230), side 200 (represents 40 cm), center (130,130) -->
+  <rect x="30" y="30" width="200" height="200" fill="#ffffff" stroke="#0f172a" stroke-width="2"/>
+  <!-- Diagonals -->
+  <line x1="30" y1="30" x2="230" y2="230" stroke="#64748b" stroke-width="1.2"/>
+  <line x1="230" y1="30" x2="30" y2="230" stroke="#64748b" stroke-width="1.2"/>
+  <!-- 4 petals formed by 4 parabolas tangent at center -->
+  <!-- Top petal: (30,30) Q (130,230) (230,30) closed by diagonal? Each petal is bounded by two symmetric parabolic arcs -->
+  <!-- Left petal: from (130,130) to (30,30) via parabola x=-y^2/20 (curving left of diagonal) and to (30,230) -->
+  <path d="M 130 130 Q 80 130 30 30 Q 30 130 30 230 Q 80 130 130 130 Z" fill="none"/>
+  <!-- Exact quadratic bezier for y = x^2/20 from x=0 to x=20: P0=(0,0), P1=(10,0), P2=(20,20) -->
+  <!-- Top petal: bounded by y=x^2/20 (right/left) Wait: curves open upward, downward, left, right! -->
+  <!-- Curve opening RIGHT: x = y^2/20 -> from (0,0) to (20,20) control (0,10); in SVG: (130,130) Q (130,80) (230,30) -->
+  <!-- Curve opening UP: y = x^2/20 -> from (0,0) to (20,20) control (10,0); in SVG: (130,130) Q (180,130) (230,30) -->
+  <!-- So each corner petal is a lens between two parabolic arcs connecting center to corner! -->
+  <!-- Top-right petal: (130,130)->(230,30) via Q(130,80) and back via Q(180,130) -->
+  <path d="M 130 130 Q 130 80 230 30 Q 180 130 130 130 Z" fill="#cbd5e1" fill-opacity="0.85" stroke="#0f172a" stroke-width="1.5"/>
+  <!-- Top-left petal -->
+  <path d="M 130 130 Q 130 80 30 30 Q 80 130 130 130 Z" fill="#cbd5e1" fill-opacity="0.85" stroke="#0f172a" stroke-width="1.5"/>
+  <!-- Bottom-left petal -->
+  <path d="M 130 130 Q 130 180 30 230 Q 80 130 130 130 Z" fill="#cbd5e1" fill-opacity="0.85" stroke="#0f172a" stroke-width="1.5"/>
+  <!-- Bottom-right petal -->
+  <path d="M 130 130 Q 130 180 230 230 Q 180 130 130 130 Z" fill="#cbd5e1" fill-opacity="0.85" stroke="#0f172a" stroke-width="1.5"/>
+  <!-- Dimension label -->
+  <text x="130" y="249" text-anchor="middle" font-size="12.5" fill="#334155">40 cm</text>
+</svg>

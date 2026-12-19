@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 300" width="380" height="300" font-family="system-ui, -apple-system, sans-serif">
+  <rect width="380" height="300" rx="12" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+  <!-- Scale: O=(145, 200), 1 unit x = 42px, 1 unit y = 32px -->
+  <!-- Asymptotes: x = 1 (x=187), y = x (0,0)->(145,200), (-3,-3)->(19,296), (4,4)->(313,72) -->
+  <line x1="187" y1="22" x2="187" y2="282" stroke="#64748b" stroke-width="1.2" stroke-dasharray="5,4"/>
+  <line x1="55" y1="269" x2="328" y2="61" stroke="#64748b" stroke-width="1.2" stroke-dasharray="5,4"/>
+  <!-- Axes -->
+  <line x1="40" y1="200" x2="342" y2="200" stroke="#1e293b" stroke-width="1.6"/>
+  <polygon points="342,200 333,196 333,204" fill="#1e293b"/>
+  <text x="348" y="204" font-size="14" font-style="italic" fill="#0f172a">x</text>
+  <line x1="145" y1="282" x2="145" y2="22" stroke="#1e293b" stroke-width="1.6"/>
+  <polygon points="145,22 141,31 149,31" fill="#1e293b"/>
+  <text x="130" y="31" font-size="14" font-style="italic" fill="#0f172a">y</text>
+  <!-- Guides for (2; 3) -> x=229, y=104 -->
+  <line x1="145" y1="104" x2="229" y2="104" stroke="#64748b" stroke-width="1.2" stroke-dasharray="4,4"/>
+  <line x1="229" y1="104" x2="229" y2="200" stroke="#64748b" stroke-width="1.2" stroke-dasharray="4,4"/>
+  <!-- Curve y = x + 1/(x-1) -->
+  <!-- Right branch x > 1: (1.2,6.2)->(195,2), (1.35,4.2)->(202,66), (1.6,3.27)->(212,95), (2,3)->(229,104), (3,3.5)->(271,88), (4,4.33)->(313,61) -->
+  <path d="M 196 22 Q 204 114, 229 104 Q 260 95, 324 55" fill="none" stroke="#2563eb" stroke-width="2.5" stroke-linecap="round"/>
+  <!-- Left branch x < 1: (-2,-2.33)->(61,275), (-1,-1.5)->(103,248), (0,-1)->(145,232), (0.4,-1.27)->(162,241), (0.7,-2.63)->(174,284) -->
+  <path d="M 55 278 Q 124 218, 145 232 Q 168 238, 178 282" fill="none" stroke="#2563eb" stroke-width="2.5" stroke-linecap="round"/>
+  <!-- Points -->
+  <circle cx="229" cy="104" r="3.5" fill="#1e293b"/>
+  <!-- Labels -->
+  <text x="129" y="216" font-size="13" font-style="italic" fill="#0f172a">O</text>
+  <text x="174" y="216" font-size="13" fill="#0f172a">1</text>
+  <text x="225" y="216" font-size="13" fill="#0f172a">2</text>
+  <text x="129" y="109" font-size="13" fill="#0f172a">3</text>
+</svg>

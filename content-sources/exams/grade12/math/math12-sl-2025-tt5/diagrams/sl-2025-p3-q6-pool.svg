@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 200" width="380" height="200" font-family="system-ui, -apple-system, sans-serif">
+  <rect width="380" height="200" rx="12" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+  <!-- Pool ABCD: A(60,40), B(320,40), C(320,150), D(60,150), X(275,40) -->
+  <rect x="60" y="40" width="260" height="110" fill="#e0f2fe" fill-opacity="0.45" stroke="#0f172a" stroke-width="2"/>
+  <!-- Run path A -> X -->
+  <line x1="60" y1="40" x2="275" y2="40" stroke="#dc2626" stroke-width="3"/>
+  <!-- Swim path X -> C -->
+  <line x1="275" y1="40" x2="320" y2="150" stroke="#2563eb" stroke-width="2.4"/>
+  <circle cx="60" cy="40" r="3.5" fill="#dc2626"/>
+  <circle cx="275" cy="40" r="4" fill="#dc2626"/>
+  <circle cx="320" cy="150" r="3.5" fill="#2563eb"/>
+  <!-- Labels -->
+  <text x="43" y="43" font-size="13.5" font-style="italic" fill="#0f172a">A</text>
+  <text x="328" y="43" font-size="13.5" font-style="italic" fill="#0f172a">B</text>
+  <text x="328" y="156" font-size="13.5" font-style="italic" fill="#0f172a">C</text>
+  <text x="43" y="156" font-size="13.5" font-style="italic" fill="#0f172a">D</text>
+  <text x="275" y="29" text-anchor="middle" font-size="13.5" font-style="italic" fill="#dc2626">X</text>
+  <text x="98" y="100" text-anchor="middle" font-size="13" fill="#0f172a">400 m</text>
+  <text x="190" y="172" text-anchor="middle" font-size="13" fill="#0f172a">800 m</text>
+</svg>
