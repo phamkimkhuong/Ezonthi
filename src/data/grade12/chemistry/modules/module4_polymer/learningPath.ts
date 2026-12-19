@@ -11,7 +11,7 @@ export const g12ChemistryModule4Outcomes: LearningOutcome[] = [
     questionTypeIds: ['chem12-qt09'],
     prerequisiteOutcomeIds: [],
     misconceptionIds: ['misc-chem12-m4-01'],
-    evidenceTypes: ['recognition', 'equation', 'calculation'],
+    evidenceTypes: ['recognition', 'representation', 'calculation'],
     estimatedMinutes: 40,
     isCritical: true
   },

@@ -25,7 +25,7 @@ export const g12ChemistryModule3Outcomes: LearningOutcome[] = [
     questionTypeIds: ['chem12-qt07'],
     prerequisiteOutcomeIds: ['out-chem12-m3-01'],
     misconceptionIds: ['misc-chem12-m3-02'],
-    evidenceTypes: ['recognition', 'equation', 'calculation'],
+    evidenceTypes: ['recognition', 'representation', 'calculation'],
     estimatedMinutes: 50,
     isCritical: true
   },

@@ -199,6 +199,6 @@ export const g12ChemistryModule5Questions: CourseQuestion[] = specs.map((spec) =
   responseType: 'single_choice',
   validatorType: 'choice',
   difficulty: spec.difficulty,
-  sourceType: 'original',
+  sourceType: 'manual',
   year: 2026
 }));
