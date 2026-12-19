@@ -175,7 +175,7 @@ export const AppLayout: React.FC = () => {
       gradeTitle: 'Lớp 12 (Ôn thi THPT)',
       courses: [
         { code: 'math', name: 'Toán học', icon: '📐', isLocked: false },
-        { code: 'physics', name: 'Vật lý', icon: '⚛️', isLocked: true },
+        { code: 'physics', name: 'Vật lý', icon: '⚛️', isLocked: false },
         { code: 'chemistry', name: 'Hóa học', icon: '⚗️', isLocked: true },
         { code: 'english', name: 'Tiếng Anh', icon: '🗣️', isLocked: true },
         { code: 'biology', name: 'Sinh học', icon: '🧬', isLocked: true },

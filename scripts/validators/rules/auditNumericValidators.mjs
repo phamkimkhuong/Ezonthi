@@ -13,7 +13,7 @@ try {
     grade9: ['math', 'english'],
     grade10: ['math', 'english', 'physics', 'chemistry', 'biology', 'history'],
     grade11: ['math', 'english', 'physics', 'chemistry', 'biology'],
-    grade12: ['math']
+    grade12: ['math', 'physics']
   };
   const auditQuestion = (question) => {
     const numeric = question.validatorType === 'number' || question.validatorType === 'multi-number' ||

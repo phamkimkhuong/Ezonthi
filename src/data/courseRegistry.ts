@@ -6,6 +6,8 @@ type CourseBundleLoader = () => Promise<CourseDataBundle>;
 const courseBundleLoaders: Partial<Record<CourseId, CourseBundleLoader>> = {
   'grade12:math': () =>
     import('./grade12/math/course').then(module => module.g12MathCourse),
+  'grade12:physics': () =>
+    import('./grade12/physics/course').then(module => module.g12PhysicsCourse),
   'grade11:physics': () =>
     import('./grade11/physics/course').then(module => module.g11PhysicsCourse),
   'grade11:math': () =>

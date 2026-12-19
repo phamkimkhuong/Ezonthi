@@ -111,6 +111,13 @@ const suites = [
     name: 'Lớp 12: Toán học (Chuẩn V4 - Đợt 1)',
     scripts: ['scripts/validators/grade12/validateMath12.mjs']
   },
+  {
+    id: 'physics12',
+    grade: '12',
+    subject: 'physics',
+    name: 'Lớp 12: Vật lí (Chuẩn V4)',
+    scripts: ['scripts/validators/grade12/validatePhysics12.mjs']
+  },
 
   // Quy chuẩn kỹ thuật (Rules)
   {

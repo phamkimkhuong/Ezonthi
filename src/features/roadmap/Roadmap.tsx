@@ -609,7 +609,9 @@ export const Roadmap: React.FC = () => {
             : selectedSubject === 'biology'
               ? 'Nắm vững kiến thức sinh học tế bào, phân bào và sinh học vi sinh vật.'
               : selectedSubject === 'physics'
-                ? 'Nắm chắc kiến thức động học, động lực học và các định luật bảo toàn.'
+                ? (selectedGrade === 'grade12'
+                  ? 'Nắm chắc Vật lí nhiệt và Khí lí tưởng: sự chuyển thể, nội năng, định luật Boyle – Charles và phương trình trạng thái.'
+                  : 'Nắm chắc kiến thức động học, động lực học và các định luật bảo toàn.')
                 : `Ôn tập ngữ pháp & từ vựng nửa đầu năm học ${getGradeLabel(selectedGrade)}.`
       },
       {
@@ -628,7 +630,9 @@ export const Roadmap: React.FC = () => {
             : selectedSubject === 'biology'
               ? 'Học tốt di truyền học, biến dị và cơ chế truyền thông tin di truyền.'
               : selectedSubject === 'physics'
-                ? 'Học tốt các chuyên đề về Năng lượng, Công, Công suất và Động lượng.'
+                ? (selectedGrade === 'grade12'
+                  ? 'Làm chủ Từ trường, Cảm ứng điện từ và Vật lí hạt nhân: năng lượng liên kết, phóng xạ, phân hạch và nhiệt hạch.'
+                  : 'Học tốt các chuyên đề về Năng lượng, Công, Công suất và Động lượng.')
                 : `Học tốt ngữ pháp & từ vựng nửa sau năm học ${getGradeLabel(selectedGrade)}.`
       },
       {

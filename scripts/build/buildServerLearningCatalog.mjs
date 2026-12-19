@@ -13,7 +13,7 @@ try {
   grade9: ['math', 'english'],
   grade10: ['math', 'english', 'physics', 'chemistry', 'biology', 'history'],
   grade11: ['math', 'english', 'physics', 'chemistry', 'biology'],
-  grade12: ['math']
+  grade12: ['math', 'physics']
 };
   const keys = ['id','subjectId','topicId','questionTypeId','correctAnswer','acceptedAnswers','correctFinalAnswer','acceptedFinalAnswers','answerSchema','validatorType'];
   for (const [grade, subjects] of Object.entries(courses)) for (const subject of subjects) {

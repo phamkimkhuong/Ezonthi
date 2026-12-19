@@ -1,0 +1,133 @@
+import type { CourseSolution } from '@/data/schema';
+
+type SolutionSpec = [number, 'A' | 'B' | 'C' | 'D', string, string, string, string, string];
+
+const specs: SolutionSpec[] = [
+  // Dạng 1 (q001 - q016)
+  [1, 'D', 'Nhớ đặc điểm cấu trúc vi mô của chất rắn.', 'Các phân tử rắn nằm gần nhau có lực liên kết mạnh nên chỉ dao động quanh vị trí cân bằng cố định.', 'Chọn D.', 'Nhầm với chuyển động hỗn loạn tự do của chất khí.', 'So sánh bảng đặc điểm rắn – lỏng – khí.'],
+  [2, 'A', 'Quan sát khoảng cách và chuyển động của hạt.', 'Phân tử cách xa nhau và chuyển động tự do va chạm thành bình là đặc trưng của thể khí.', 'Chọn A.', 'Nhầm sang thể lỏng do thấy bình chứa có dạng cố định.', 'Chất khí không có hình dạng và thể tích riêng.'],
+  [3, 'D', 'Nhắc lại tính chất vĩ mô của chất lỏng.', 'Chất lỏng giữ nguyên thể tích xác định nhưng thay đổi hình dạng theo phần bình chứa.', 'Chọn D.', 'Nhầm chất lỏng dễ nén giống chất khí.', 'Khoảng cách phân tử lỏng vẫn rất nhỏ nên khó nén.'],
+  [4, 'B', 'Liên hệ độ nén được với khoảng trống vi mô.', 'Ở thể khí khoảng cách phân tử rất lớn so với kích thước phân tử nên dễ nén ép lại gần nhau.', 'Chọn B.', 'Cho rằng phân tử khí mềm hơn phân tử rắn.', 'Phân tích bằng mô hình động học phân tử.'],
+  [5, 'A', 'Nhiệt độ tỉ lệ với tốc độ chuyển động nhiệt.', 'Tăng nhiệt độ làm các nguyên tử đồng dao động nhanh hơn quanh vị trí cân bằng.', 'Chọn A.', 'Nhầm kim loại dưới điểm nóng chảy đã hóa khí.', 'Chất rắn chưa nóng chảy vẫn giữ mạng tinh thể.'],
+  [6, 'A', 'Lực liên kết tăng khi khoảng cách giảm.', 'Khoảng cách giảm dần từ Khí → Lỏng → Rắn nên lực tương tác tăng theo thứ tự Khí < Lỏng < Rắn.', 'Chọn A.', 'Đọc ngược chiều tăng dần thành giảm dần.', 'Khoanh từ khóa "tăng dần" trước khi sắp xếp.'],
+  [7, 'C', 'Tính cứng bền của kim loại do lực liên kết.', 'Ở khoảng cách nhỏ trong mạng tinh thể thép, lực hút giữa các nguyên tử rất lớn.', 'Chọn C.', 'Cho rằng chất rắn không có khoảng trống nào.', 'Giữa các hạt vật chất luôn tồn tại khoảng trống.'],
+  [8, 'C', 'Chuyển từ trật tự mạng tinh thể sang linh động hơn.', 'Quá trình từ thể rắn sang thể lỏng là sự nóng chảy.', 'Chọn C.', 'Nhầm tên quá trình ngược lại (đông đặc).', 'Vẽ sơ đồ 3 thể kèm mũi tên thu/tỏa nhiệt.'],
+  [9, 'B', 'Hơi nước trong không khí gặp thành ly lạnh hóa lỏng.', 'Chuyển từ thể khí sang thể lỏng là sự ngưng tụ.', 'Chọn B.', 'Tưởng nước từ bên trong ly thấm qua thủy tinh.', 'Hơi nước ẩm ngoài không khí gặp lạnh sẽ ngưng tụ.'],
+  [10, 'D', 'Nhớ các chất rắn vô định hình điển hình.', 'Thủy tinh và nhựa đường không có mạng tinh thể tuần hoàn nên không có nhiệt độ nóng chảy xác định.', 'Chọn D.', 'Nhầm muối ăn hay thạch anh là vô định hình.', 'Rắn kết tinh gồm kim loại, muối ăn, nước đá, thạch anh.'],
+  [11, 'B', 'So sánh nhiệt độ và vị trí xảy ra.', 'Bay hơi xảy ra ở mọi nhiệt độ trên mặt thoáng; sôi xảy ra tại nhiệt độ sôi xác định trong cả lòng chất lỏng.', 'Chọn B.', 'Cho rằng nước dưới $100^\\circ\\text{C}$ không bay hơi được.', 'Ví dụ quen thuộc: nước trên sân khô dần dưới nắng.'],
+  [12, 'D', 'Chuyển theo chiều phá vỡ liên kết phân tử.', 'Nóng chảy (rắn→lỏng) và hóa hơi (lỏng→khí) đều cần thu nhiệt.', 'Chọn D.', 'Lẫn lộn chiều thu nhiệt với chiều tỏa nhiệt.', 'Chiều rắn→lỏng→khí luôn thu nhiệt.'],
+  [13, 'C', 'Các yếu tố ảnh hưởng tốc độ bay hơi.', 'Diện tích mặt thoáng của đĩa lớn hơn nhiều giúp nhiều phân tử thoát khỏi mặt lỏng hơn.', 'Chọn C.', 'Cho rằng diện tích làm đổi nhiệt độ sôi.', 'Nhiệt độ sôi chỉ phụ thuộc bản chất chất và áp suất.'],
+  [14, 'B', 'Chuyển trực tiếp từ rắn sang khí.', 'Rắn → khí bỏ qua pha lỏng gọi là sự thăng hoa.', 'Chọn B.', 'Nhầm với ngưng kết (khí → rắn).', 'Phân biệt thăng hoa và ngưng kết.'],
+  [15, 'A', 'Xét chiều trao đổi nhiệt khi đông đặc.', 'Nước đông đặc thành băng tỏa nhiệt ra nước xung quanh.', 'Chọn A.', 'Nghĩ quá trình giữ $0^\\circ\\text{C}$ không trao đổi nhiệt.', 'Mọi sự chuyển thể đều trao đổi năng lượng.'],
+  [16, 'C', 'Nhận diện qua đường cong nóng chảy.', 'Chất mềm dần không có điểm nóng chảy xác định là chất rắn vô định hình.', 'Chọn C.', 'Nhầm sang kim loại nguyên chất.', 'Chỉ chất rắn kết tinh mới có nhiệt độ nóng chảy cố định.'],
+
+  // Dạng 2 (q017 - q032)
+  [17, 'B', 'Định nghĩa chuẩn nội năng.', 'Nội năng là tổng động năng và thế năng tương tác của các phân tử cấu tạo nên vật.', 'Chọn B.', 'Nhầm nội năng với cơ năng vĩ mô của vật.', 'Nội năng không phụ thuộc độ cao so với mặt đất.'],
+  [18, 'A', 'Khí lí tưởng bỏ qua thế năng tương tác phân tử.', 'Nội năng khí lí tưởng chỉ gồm động năng phân tử nên chỉ phụ thuộc nhiệt độ $T$.', 'Chọn A.', 'Nhầm với khí thực phụ thuộc cả $T$ và $V$.', 'Nhấn mạnh giả thiết "khí lí tưởng".'],
+  [19, 'C', 'Phân biệt thực hiện công và truyền nhiệt.', 'Giũa ma sát làm biến đổi cơ năng thành nội năng → thực hiện công.', 'Chọn C.', 'Nhầm truyền nhiệt qua ngọn lửa hoặc ánh nắng.', 'Có lực ma sát/nén đẩy làm chuyển hóa cơ năng là thực hiện công.'],
+  [20, 'B', 'Ma sát sinh nhiệt từ chuyển động cơ học.', 'Cơ năng chuyển hóa trực tiếp thành nội năng của đồng xu.', 'Chọn B.', 'Nhầm sang truyền nhiệt trực tiếp.', 'Phân tích dạng năng lượng ban đầu là công cơ học.'],
+  [21, 'D', 'Áp dụng quy ước "Vào dương, Ra âm".', 'Nhận nhiệt: $Q > 0$; thực hiện công ra ngoài: $A < 0$.', 'Chọn D.', 'Dùng nhầm quy ước cũ ($\\Delta U = Q - A$).', 'SGK GDPT 2018 thống nhất $\\Delta U = A + Q$.'],
+  [22, 'C', 'Phân tích điều kiện bình cứng và cách nhiệt.', 'Cách nhiệt: $Q = 0$; thể tích không đổi: $A = 0 \\Rightarrow \\Delta U = 0$.', 'Chọn C.', 'Quên kiểm tra cả hai điều kiện cùng lúc.', 'Vẽ bảng xét dấu $A, Q$ cho từng quá trình đặc biệt.'],
+  [23, 'C', 'Áp dụng $\\Delta U = A + Q$ khi $Q = 0$.', 'Khí dãn nở sinh công ($A < 0$) và $Q = 0 \\Rightarrow \\Delta U = A < 0$, nội năng và nhiệt độ giảm.', 'Chọn C.', 'Nghĩ không truyền nhiệt thì nhiệt độ không đổi.', 'Đoạn nhiệt khác với đẳng nhiệt.'],
+  [24, 'A', 'Phân biệt đúng nội năng và nhiệt lượng.', 'Nhiệt lượng chỉ xuất hiện trong quá trình truyền nhiệt và đo phần nội năng biến thiên.', 'Chọn A.', 'Dùng sai cụm từ "vật chứa nhiệt lượng".', 'Nội năng là hàm trạng thái; công và nhiệt là đại lượng quá trình.'],
+  [25, 'B', 'Thay đúng dấu vào $\\Delta U = A + Q$.', '$Q = +200\\text{ J},\\; A = -120\\text{ J} \\Rightarrow \\Delta U = 200 - 120 = +80\\text{ J}$.', 'Chọn B.', 'Cộng hai số dương ra $320\\text{ J}$.', 'Khí thực hiện công luôn mang dấu âm.'],
+  [26, 'A', 'Xác định dấu cho nén khí và tỏa nhiệt.', 'Nhận công $A = +95\\text{ J}$, tỏa nhiệt $Q = -35\\text{ J} \\Rightarrow \\Delta U = 95 - 35 = +60\\text{ J}$.', 'Chọn A.', 'Lấy nhầm $Q = +35\\text{ J}$ ra $130\\text{ J}$.', 'Tỏa nhiệt ra ngoài luôn mang dấu âm.'],
+  [27, 'D', 'Rút $Q = \\Delta U - A$.', '$\\Delta U = +150\\text{ J},\\; A = -250\\text{ J} \\Rightarrow Q = 150 - (-250) = +400\\text{ J}$ (nhận nhiệt).', 'Chọn D.', 'Quên dấu trừ của $A = -250$ nên tính ra $-100\\text{ J}$.', 'Thay lại vào $\\Delta U = -250 + 400 = +150$ để kiểm tra.'],
+  [28, 'C', 'Quá trình đẳng tích có $A = 0$.', '$\\Delta U = Q = +420\\text{ J}$.', 'Chọn C.', 'Nghĩ thể tích cố định thì $\\Delta U = 0$.', 'Trong bình kín đun nóng, nhiệt độ và nội năng vẫn tăng.'],
+  [29, 'B', 'Dùng công đẳng áp $|A| = p\\Delta V$.', '$\\Delta V = 2{,}5\\text{ L} = 2{,}5 \\times 10^{-3}\\text{ m}^3 \\Rightarrow |A| = 2 \\times 10^5 \\times 2{,}5 \\times 10^{-3} = 500\\text{ J}$.', 'Chọn B.', 'Quên đổi lít sang $\\text{m}^3$ ($1\\text{ L} = 10^{-3}\\text{ m}^3$).', 'Luôn đưa áp suất về Pa và thể tích về $\\text{m}^3$.'],
+  [30, 'A', 'Sau một chu trình kín $\\Delta U = 0$.', 'Bảo toàn năng lượng: $A = Q_1 - Q_2 = 1200 - 750 = 450\\text{ J}$.', 'Chọn A.', 'Quên đổi $1{,}2\\text{ kJ} = 1200\\text{ J}$ hoặc cộng hai số.', 'Chu trình kín luôn quay về nội năng ban đầu.'],
+  [31, 'D', 'Tính công đẳng áp rồi áp dụng định luật I.', '$A = -p\\Delta V = -1{,}5\\times 10^5 \\times 2\\times 10^{-3} = -300\\text{ J}$. Vậy $\\Delta U = -300 + 600 = +300\\text{ J}$.', 'Chọn D.', 'Cộng nhầm $300 + 600 = 900\\text{ J}$.', 'Phân biệt công khí sinh ra (âm) và nhiệt khí nhận (dương).'],
+  [32, 'D', 'Tìm $A = \\Delta U - Q$.', '$\\Delta U = -180\\text{ J},\\; Q = -300\\text{ J} \\Rightarrow A = -180 - (-300) = +120\\text{ J}$ (nhận công).', 'Chọn D.', 'Kết luận sai là khí thực hiện công.', '$A > 0$ nghĩa là khí NHẬN công từ bên ngoài.'],
+
+  // Dạng 3 (q033 - q048)
+  [33, 'C', 'Điều kiện cân bằng nhiệt.', 'Truyền nhiệt tự nhiên chỉ dừng khi hai vật đạt cùng nhiệt độ.', 'Chọn C.', 'Nhầm với điều kiện nội năng bằng nhau.', 'Nhiệt độ là đại lượng quyết định trạng thái cân bằng nhiệt.'],
+  [34, 'D', 'Giá trị độ không tuyệt đối.', '$0\\text{ K} = -273{,}15^\\circ\\text{C}$.', 'Chọn D.', 'Nhầm với $0^\\circ\\text{C}$.', 'Nước đóng băng là $273{,}15\\text{ K}$, không phải $0\\text{ K}$.'],
+  [35, 'D', 'Nguyên lí nhiệt kế không tiếp xúc.', 'Cảm biến hồng ngoại đo cường độ bức xạ nhiệt phát ra từ vật.', 'Chọn D.', 'Nhầm với nhiệt kế giãn nở thủy ngân.', 'Mỗi loại nhiệt kế khai thác một tính chất phụ thuộc nhiệt độ.'],
+  [36, 'B', 'Cấu tạo đặc biệt của nhiệt kế y tế.', 'Chỗ thắt ngăn thủy ngân co rút ngay khi rời khỏi cơ thể người.', 'Chọn B.', 'Quên phải vẩy nhẹ nhiệt kế trước khi đo lại.', 'Đọc vạch khi thủy ngân đã đứng yên.'],
+  [37, 'B', 'Đếm số độ chia thang Fahrenheit.', '$212 - 32 = 180$ độ.', 'Chọn B.', 'Nhầm với $100$ độ của thang Celsius/Kelvin.', 'Tỉ lệ độ chia là $180 : 100 = 1{,}8$.'],
+  [38, 'D', 'Nội suy tuyến tính nhiệt kế tự chế.', '$\\frac{t - 0}{100 - 0} = \\frac{20 - 0}{80 - 0} \\Rightarrow t = 25^\\circ\\text{C}$.', 'Chọn D.', 'Nhầm tỉ lệ nghịch $80/20$.', 'Lập tỉ số khoảng cách vạch trên hai thang tương ứng.'],
+  [39, 'C', 'Điều kiện hoạt động của nhiệt kế chất lỏng.', 'Ở $-45^\\circ\\text{C} < -39^\\circ\\text{C}$, thủy ngân đông đặc nên không dùng được.', 'Chọn C.', 'Cho rằng chỉ cần tránh nhiệt độ sôi.', 'Nhiệt kế lỏng chỉ đo trong khoảng giữa điểm đông đặc và điểm sôi.'],
+  [40, 'D', 'Nội suy tuyến tính điện trở theo nhiệt độ.', '$t = 100 \\cdot \\frac{119{,}25 - 100}{138{,}5 - 100} = 100 \\cdot \\frac{19{,}25}{38{,}5} = 50^\\circ\\text{C}$.', 'Chọn D.', 'Quên trừ $R_0 = 100\\,\\Omega$.', 'Dùng công thức $\\frac{R - R_0}{R_{100} - R_0} = \\frac{t}{100}$.'],
+  [41, 'A', 'Áp dụng $T = t + 273$.', '$T = 17 + 273 = 290\\text{ K}$.', 'Chọn A.', 'Trừ $273$ thay vì cộng.', 'Nhiệt độ Kelvin luôn dương và lớn hơn Celsius khoảng $273$.'],
+  [42, 'A', 'Áp dụng $t = T - 273$.', '$t = 310 - 273 = 37^\\circ\\text{C}$.', 'Chọn A.', 'Cộng thêm $273$ thành $583^\\circ\\text{C}$.', 'Thân nhiệt $37^\\circ\\text{C}$ ứng đúng $310\\text{ K}$.'],
+  [43, 'C', 'Độ chênh lệch nhiệt độ bằng nhau trên C và K.', '$\\Delta T = \\Delta t = 85 - 25 = 60\\text{ K}$.', 'Chọn C.', 'Cộng nhầm $273$ ra $333\\text{ K}$.', 'Hiệu hai số cộng cùng hằng số $273$ sẽ triệt tiêu.'],
+  [44, 'A', 'Đổi Fahrenheit về Celsius.', '$t = \\frac{68 - 32}{1{,}8} = \\frac{36}{1{,}8} = 20^\\circ\\text{C}$.', 'Chọn A.', 'Chia $1{,}8$ trước khi trừ $32$.', 'Luôn trừ $32$ rồi mới chia $1{,}8$.'],
+  [45, 'B', 'Áp dụng $t_F = 1{,}8t + 32$.', '$t_F = 1{,}8(-15) + 32 = -27 + 32 = 5^\\circ\\text{F}$.', 'Chọn B.', 'Nhầm dấu thành $-27 - 32 = -59$ hoặc quên cộng $32$.', 'Giữ ngoặc dấu âm cẩn thận khi nhân $1{,}8$.'],
+  [46, 'C', 'Giải $t = 1{,}8t + 32$.', '$-0{,}8t = 32 \\Rightarrow t = -40$.', 'Chọn C.', 'Đoán nhầm $-32$.', 'Thử lại: $1{,}8(-40) + 32 = -72 + 32 = -40$.'],
+  [47, 'B', 'Độ biến thiên: $\\Delta t_F = 1{,}8\\Delta T$.', '$\\Delta T = \\frac{45}{1{,}8} = 25\\text{ K}$.', 'Chọn B.', 'Trừ $32$ hoặc cộng $273$ không đúng chỗ.', 'Với $\\Delta t$, không có số hạng $+32$ hay $+273$.'],
+  [48, 'A', 'Độ biến thiên Kelvin bằng Celsius, nhân $1{,}8$ ra F.', '$\\Delta T = 50\\text{ K} = 50^\\circ\\text{C} \\Rightarrow \\Delta t_F = 1{,}8 \\times 50 = 90^\\circ\\text{F}$.', 'Chọn A.', 'Cộng thêm $32$ vào độ tăng.', 'Chú ý phân biệt "nhiệt độ" và "độ tăng nhiệt độ".'],
+
+  // Dạng 4 (q049 - q064)
+  [49, 'D', 'Dùng $Q = mc\\Delta T$.', '$Q = 3 \\times 380 \\times (70 - 20) = 57000\\text{ J} = 57\\text{ kJ}$.', 'Chọn D.', 'Nhân nhầm nhiệt độ đầu $20$ thay vì hiệu $50$.', 'Luôn viết rõ $\\Delta T = t_{\\text{sau}} - t_{\\text{đầu}}$.'],
+  [50, 'B', 'Tính nhiệt lượng tỏa ra khi nguội.', '$Q = 1{,}5 \\times 4200 \\times (90 - 30) = 378000\\text{ J} = 378\\text{ kJ}$.', 'Chọn B.', 'Bỏ sót hệ số $1{,}5\\text{ kg}$.', 'Kiểm tra lại phép nhân với số thập phân.'],
+  [51, 'C', 'Rút $\\Delta T = \\frac{Q}{mc}$.', '$m = 0{,}5\\text{ kg},\\; Q = 13200\\text{ J} \\Rightarrow \\Delta T = \\frac{13200}{0{,}5 \\times 880} = 30^\\circ\\text{C}$.', 'Chọn C.', 'Quên đổi gam sang kg hoặc kJ sang J.', 'Đổi tất cả về SI (kg, J, K) ở bước đầu tiên.'],
+  [52, 'D', 'Chiều truyền nhiệt theo nhiệt độ.', '$80^\\circ\\text{C} > 30^\\circ\\text{C}$ nên nhiệt truyền từ sắt sang nước.', 'Chọn D.', 'Nghĩ vật khối lượng lớn hơn truyền nhiệt sang vật nhỏ.', 'Khối lượng chỉ quyết định nhiệt lượng, không quyết định chiều truyền.'],
+  [53, 'D', 'Dùng $c = \\frac{P\\Delta\\tau}{m\\Delta T}$.', '$c = \\frac{210 \\times 100}{0{,}5 \\times (34 - 25)} = \\frac{21000}{4{,}5} \\approx 4667\\text{ J/(kg}\\cdot\\text{K)}$.', 'Chọn D.', 'Quên nhân khối lượng $0{,}5\\text{ kg}$ ở mẫu.', 'Hao phí nhiệt làm giá trị đo được thường lớn hơn $4200$.'],
+  [54, 'A', 'Đọc độ dốc $\\Delta T / \\Delta t$.', 'Mỗi $120\\text{ s}$ nhiệt độ tăng $20^\\circ\\text{C}$: $c = \\frac{100 \\times 120}{0{,}25 \\times 20} = 2400\\text{ J/(kg}\\cdot\\text{K)}$.', 'Chọn A.', 'Lấy nhầm $t = 240\\text{ s}$ với $\\Delta T = 20^\\circ\\text{C}$.', 'Lấy đúng cặp $(\\Delta t, \\Delta T)$ tương ứng.'],
+  [55, 'C', 'Hiệu suất $H = Q_{\\text{ích}} / (P\\cdot t)$.', '$Q_{\\text{ích}} = 2 \\times 4200 \\times 40 = 336000\\text{ J}$; $Q_{\\text{tp}} = 1500 \\times 280 = 420000\\text{ J} \\Rightarrow H = 0{,}8 = 80\\%$.', 'Chọn C.', 'Chia ngược $Q_{\\text{tp}} / Q_{\\text{ích}}$.', 'Hiệu suất luôn nhỏ hơn hoặc bằng $100\\%$.'],
+  [56, 'B', 'Từ $\\Delta T = Q / (mc)$, $c$ càng lớn $\\Delta T$ càng nhỏ.', 'Nước có $c = 4200$ lớn nhất nên tăng nhiệt độ ít nhất.', 'Chọn B.', 'Nghĩ $c$ lớn nóng nhanh nhất.', 'Nhiệt dung riêng lớn nghĩa là khó nóng lên và lâu nguội.'],
+  [57, 'B', 'Cân bằng nhiệt hai phần cùng chất.', '$2(t - 20) = 1(80 - t) \\Rightarrow 3t = 120 \\Rightarrow t = 40^\\circ\\text{C}$.', 'Chọn B.', 'Lấy trung bình cộng $50^\\circ\\text{C}$ dù khối lượng khác nhau.', 'Nhiệt độ cân bằng nghiêng về phía phần có khối lượng lớn hơn.'],
+  [58, 'C', 'Phương trình cân bằng nhiệt sắt – nước.', '$1\\cdot 460\\cdot(100 - t) = 1{,}84\\cdot 4200\\cdot(t - 20) \\Rightarrow 46000 + 154560 = 8188t \\Rightarrow t \\approx 24{,}5^\\circ\\text{C}$.', 'Chọn C.', 'Quên nhân $c$ khác nhau của sắt và nước.', 'Đặt $t_{\\text{cao}} - t$ ở vế tỏa và $t - t_{\\text{thấp}}$ ở vế thu.'],
+  [59, 'A', 'Cân bằng nhiệt nước sôi – nước lạnh.', '$m(100 - 40) = 4(40 - 20) \\Rightarrow 60m = 80 \\Rightarrow m = \\frac{4}{3} \\approx 1{,}33\\text{ kg}$.', 'Chọn A.', 'Viết nhầm hiệu nhiệt độ $100 - 20$.', 'Luôn dùng hiệu với nhiệt độ cân bằng $40^\\circ\\text{C}$.'],
+  [60, 'C', 'So sánh khả năng tỏa nhiệt $mc\\Delta T$.', 'Cùng khối lượng và nhiệt độ đầu, nhôm có $c$ lớn hơn nhiều nên tỏa nhiệt nhiều hơn làm nước nóng hơn.', 'Chọn C.', 'Cho rằng kim loại đặc hơn luôn truyền nhiệt nhiều hơn.', 'Nhiệt lượng phụ thuộc $c$, không phụ thuộc trực tiếp khối lượng riêng.'],
+  [61, 'D', 'Cộng cả ấm nhôm và nước.', '$Q_{\\text{ích}} = (0{,}4\\cdot 880 + 1{,}2\\cdot 4200)\\cdot 75 = 404400\\text{ J}$. Thời gian $t = \\frac{404400}{0{,}8\\cdot 1000} \\approx 505{,}5\\text{ s} \\approx 506\\text{ s}$.', 'Chọn D.', 'Quên tính nhiệt lượng làm nóng ấm nhôm hoặc quên chia hiệu suất $0{,}8$.', 'Đọc đủ các vật thu nhiệt trong đề bài.'],
+  [62, 'A', 'Vế thu gồm nhiệt lượng kế và nước lạnh.', '$0{,}2\\cdot 4200\\cdot(90 - t) = (0{,}1\\cdot 880 + 0{,}3\\cdot 4200)(t - 20) \\Rightarrow 75600 + 26960 = 2188t \\Rightarrow t \\approx 46{,}9^\\circ\\text{C}$.', 'Chọn A.', 'Bỏ qua nhiệt lượng kế nhôm $0{,}1\\text{ kg}$.', 'Luôn liệt kê từng vật thu nhiệt trước khi giải phương trình.'],
+  [63, 'A', 'Chuyển $50\\%$ động năng thành $Q = mc\\Delta T$.', '$0{,}5\\cdot\\frac{1}{2}mv^2 = mc\\Delta T \\Rightarrow \\Delta T = \\frac{v^2}{4c} = \\frac{260^2}{4\\cdot 130} = 130^\\circ\\text{C}$.', 'Chọn A.', 'Quên hệ số $0{,}5$ dẫn tới $260^\\circ\\text{C}$.', 'Khối lượng $m$ triệt tiêu hai vế nên không cần đổi gam sang kg ở bước này.'],
+  [64, 'B', 'Giải tìm $m_1$ từ cân bằng nhiệt.', '$m_1\\cdot 2000\\cdot(38 - 10) = 1\\cdot 4200\\cdot(50 - 38) \\Rightarrow 56000m_1 = 50400 \\Rightarrow m_1 = 0{,}9\\text{ kg}$.', 'Chọn B.', 'Nhầm hiệu nhiệt độ $(38 - 10)$ thành $(50 - 10)$.', 'Kiểm tra lại hai vế: $56000 \\times 0{,}9 = 50400$.'],
+
+  // Dạng 5 (q065 - q080)
+  [65, 'A', 'Dùng $Q = \\lambda m$ ở đúng $0^\\circ\\text{C}$.', '$Q = 3{,}34 \\times 10^5 \\times 0{,}5 = 167000\\text{ J} = 167\\text{ kJ}$.', 'Chọn A.', 'Quên nhân $0{,}5$.', 'Kiểm tra lại chữ số $10^5$ khi đổi sang kJ.'],
+  [66, 'C', 'Rút $\\lambda = Q / m$.', '$\\lambda = \\frac{1{,}2 \\times 10^5}{2} = 6{,}0 \\times 10^4\\text{ J/kg}$.', 'Chọn C.', 'Nhân $2$ thay vì chia $2$.', 'Đơn vị $\\lambda$ là J trên 1 kg.'],
+  [67, 'C', 'Quá trình chuyển thể ở $0^\\circ\\text{C}$ vẫn thu nhiệt.', 'Nhiệt lượng đi vào làm tăng thế năng phân tử nên nội năng tăng dù nhiệt độ không đổi.', 'Chọn C.', 'Cho rằng nhiệt độ không đổi thì nội năng không đổi.', 'Chỉ khí lí tưởng mới có nội năng phụ thuộc duy nhất $T$.'],
+  [68, 'B', 'Gồm 2 bước: làm nóng đá và nóng chảy đá.', '$Q = 1\\cdot 2100\\cdot 10 + 1\\cdot 3{,}34\\times 10^5 = 21000 + 334000 = 355000\\text{ J} = 355\\text{ kJ}$.', 'Chọn B.', 'Bỏ qua $21\\text{ kJ}$ làm nóng đá từ $-10^\\circ\\text{C}$ lên $0^\\circ\\text{C}$.', 'Vẽ sơ đồ giai đoạn: đá $-10^\\circ\\text{C} \\to$ đá $0^\\circ\\text{C} \\to$ nước $0^\\circ\\text{C}$.'],
+  [69, 'B', 'Đông đặc tỏa nhiệt bằng đúng nhiệt nóng chảy.', '$Q = 0{,}25 \\times 0{,}6 \\times 10^5 = 15000\\text{ J} = 15\\text{ kJ}$.', 'Chọn B.', 'Nhầm lũy thừa $10^5$ sang $10^4$.', 'Đông đặc ở cùng nhiệt độ có cùng hằng số $\\lambda$.'],
+  [70, 'A', 'Dùng $t = \\lambda m / P$.', '$Q = 5 \\times 4 \\times 10^5 = 2 \\times 10^6\\text{ J}$. Thời gian $t = \\frac{2 \\times 10^6}{2000} = 1000\\text{ s}$.', 'Chọn A.', 'Quên đổi $2\\text{ kW} = 2000\\text{ W}$.', 'Luôn đổi công suất về watt ($\\text{W}$).'],
+  [71, 'B', 'Nóng chảy đá rồi đun nước lên $40^\\circ\\text{C}$.', '$Q = 0{,}5\\cdot 3{,}34\\times 10^5 + 0{,}5\\cdot 4200\\cdot 40 = 167000 + 84000 = 251000\\text{ J} = 251\\text{ kJ}$.', 'Chọn B.', 'Chỉ tính một trong hai giai đoạn.', 'Tách riêng chuyển pha ($\\lambda m$) và tăng nhiệt ($mc\\Delta T$).'],
+  [72, 'D', 'Làm nóng chì từ $27^\\circ\\text{C}$ đến $327^\\circ\\text{C}$ rồi chảy lỏng.', '$Q = 1\\cdot 130\\cdot 300 + 1\\cdot 2{,}5\\times 10^4 = 39000 + 25000 = 64000\\text{ J} = 64\\text{ kJ}$.', 'Chọn D.', 'Quên cộng nhiệt nóng chảy $25\\text{ kJ}$.', 'Hiệu $327 - 27 = 300\\text{ K}$ tính rất gọn.'],
+  [73, 'A', 'Đọc đoạn phẳng trên đồ thị chuyển pha.', 'Nhiệt độ không đổi dù vẫn cấp nhiệt chính là lúc chất rắn kết tinh nóng chảy.', 'Chọn A.', 'Nghĩ bếp tắt nên đường nằm ngang.', 'Với công suất bếp ổn định, thời gian tỉ lệ thuận với nhiệt lượng.'],
+  [74, 'D', 'Tính $Q = P\\cdot\\Delta t$ rồi chia $\\lambda$.', '$\\Delta t = 5\\text{ phút} = 300\\text{ s} \\Rightarrow Q = 334 \\times 300 = 100200\\text{ J} \\Rightarrow m = \\frac{100200}{3{,}34\\times 10^5} = 0{,}30\\text{ kg}$.', 'Chọn D.', 'Quên đổi phút sang giây.', 'Kiểm tra kỹ trục thời gian (phút hay giây).'],
+  [75, 'B', 'Dùng $\\lambda = P\\cdot\\Delta t / m$.', '$\\lambda = \\frac{250 \\times 400}{0{,}5} = 2{,}0 \\times 10^5\\text{ J/kg}$.', 'Chọn B.', 'Nhân $0{,}5$ thay vì chia $0{,}5$.', 'Đơn vị cuối luôn kiểm chứng bằng $\\text{W}\\cdot\\text{s}/\\text{kg} = \\text{J/kg}$.'],
+  [76, 'C', 'Kiểm tra xem đá có tan hết không.', 'Nhiệt nước tỏa tối đa xuống $0^\\circ\\text{C}$: $1\\cdot 4200\\cdot 20 = 84\\text{ kJ}$. Nhiệt làm tan hết đá: $0{,}5\\cdot 334 = 167\\text{ kJ} > 84\\text{ kJ}$. Do đó đá không tan hết, nhiệt độ cân bằng đúng $0^\\circ\\text{C}$.', 'Chọn C.', 'Giải phương trình như thể đá tan hết rồi ra nhiệt độ âm vô lí.', 'Luôn so sánh $Q_{\\text{tỏa max}}$ và $Q_{\\text{tan hết}}$ trước tiên.'],
+  [77, 'C', 'Dùng $m_{\\text{tan}} = Q_{\\text{tỏa max}} / \\lambda$.', '$Q_{\\text{tỏa max}} = 84000\\text{ J} \\Rightarrow m_{\\text{tan}} = \\frac{84000}{3{,}34 \\times 10^5} \\approx 0{,}25\\text{ kg}$.', 'Chọn C.', 'Lấy toàn bộ $0{,}5\\text{ kg}$ đá.', 'Chỉ phần năng lượng dư mới làm tan chảy lượng đá tương ứng.'],
+  [78, 'D', 'Tỉ số thời gian bằng tỉ số nhiệt lượng.', '$\\frac{\\lambda m}{m c_{\\text{rắn}} \\cdot 50} = \\frac{8}{2} = 4 \\Rightarrow \\frac{\\lambda}{c_{\\text{rắn}}} = 200\\text{ K}$.', 'Chọn D.', 'Lấy $8/2 = 4$ mà quên nhân $\\Delta T = 50\\text{ K}$.', 'Công suất không đổi giúp triệt tiêu $P$ và $m$.'],
+  [79, 'A', 'Đá tan hết ($33{,}4\\text{ kJ} < 126\\text{ kJ}$).', '$0{,}1\\cdot 334000 + 0{,}1\\cdot 4200\\cdot t = 0{,}5\\cdot 4200\\cdot(60 - t) \\Rightarrow 2520t = 92600 \\Rightarrow t \\approx 36{,}7^\\circ\\text{C}$.', 'Chọn A.', 'Quên bước tăng nhiệt $0{,}1\\cdot 4200\\cdot t$ của nước đá vừa tan.', 'Nước đá sau khi tan thành nước $0^\\circ\\text{C}$ vẫn tiếp tục thu nhiệt đến $t$.'],
+  [80, 'D', 'Đồ thị làm lạnh của nước.', 'Ở $0^\\circ\\text{C}$ nước tỏa nhiệt đông đặc thành đá nên nhiệt độ tạm giữ nguyên.', 'Chọn D.', 'Nhầm với quá trình nóng chảy.', 'Chiều đồ thị đi xuống là làm lạnh và đông đặc.'],
+
+  // Dạng 6 (q081 - q096)
+  [81, 'C', 'Dùng $Q = Lm$ tại $100^\\circ\\text{C}$.', '$Q = 2{,}26 \\times 10^6 \\times 0{,}5 = 1130000\\text{ J} = 1130\\text{ kJ}$.', 'Chọn C.', 'Nhầm $10^6$ thành $10^5$ ra $113\\text{ kJ}$.', '$1\\text{ MJ} = 1000\\text{ kJ}$.'],
+  [82, 'D', 'Từ công thức $L = Q/m$.', 'Đơn vị là jun trên kilôgam ($\\text{J/kg}$).', 'Chọn D.', 'Nhầm với đơn vị nhiệt dung riêng $\\text{J/(kg}\\cdot\\text{K)}$.', 'Chuyển thể xảy ra ở nhiệt độ không đổi nên không có $\\text{K}$.'],
+  [83, 'B', 'Dùng $L = Q/m$.', '$L = \\frac{215000}{0{,}25} = 860000\\text{ J/kg} = 8{,}6 \\times 10^5\\text{ J/kg}$.', 'Chọn B.', 'Nhân $0{,}25$ thay vì chia.', 'Chú ý rượu có $L$ nhỏ hơn nước gần $3$ lần.'],
+  [84, 'A', 'Tách 2 bước: đun sôi + hóa hơi.', '$Q = 1\\cdot 4200\\cdot 80 + 2{,}26\\times 10^6 = 336000 + 2260000 = 2596000\\text{ J} = 2596\\text{ kJ}$.', 'Chọn A.', 'Chỉ tính $Lm = 2260\\text{ kJ}$ mà bỏ qua đun từ $20^\\circ\\text{C}$ lên $100^\\circ\\text{C}$.', 'Nhớ cộng cả $mc\\Delta T$ khi nước chưa sôi.'],
+  [85, 'B', 'Dùng $m = Pt / L$.', '$Q = 2000 \\times 113 = 226000\\text{ J} \\Rightarrow m = \\frac{226000}{2{,}26 \\times 10^6} = 0{,}10\\text{ kg}$.', 'Chọn B.', 'Sai số mũ $10$ ra $0{,}01$ hoặc $1$.', 'Nhẩm nhanh $226 / 2260 = 0{,}1$.'],
+  [86, 'C', 'Bay hơi mồ hôi giúp hạ nhiệt cơ thể.', '$m = 0{,}05\\text{ kg} \\Rightarrow Q = 2{,}4 \\times 10^6 \\times 0{,}05 = 120000\\text{ J} = 120\\text{ kJ}$.', 'Chọn C.', 'Quên đổi $50\\text{ g} = 0{,}05\\text{ kg}$.', 'Chú ý đơn vị gam sang kg.'],
+  [87, 'C', 'Tính $t = \\frac{Lm}{H\\cdot P}$.', '$Q = 2{,}26\\times 10^6 \\times 0{,}2 = 452000\\text{ J}$; $P_{\\text{ích}} = 0{,}75 \\times 1500 = 1125\\text{ W} \\Rightarrow t = \\frac{452000}{1125} \\approx 402\\text{ s}$.', 'Chọn C.', 'Quên nhân hiệu suất $0{,}75$ vào công suất bếp.', 'Nhiệt lượng cần không đổi nên hao phí làm tăng thời gian đun.'],
+  [88, 'D', 'Lập tỉ số $L / \\lambda$.', '$\\frac{2{,}26 \\times 10^6}{3{,}34 \\times 10^5} \\approx 6{,}77 \\approx 6{,}8$ lần.', 'Chọn D.', 'Quên khác biệt giữa $10^6$ và $10^5$.', 'Đưa cùng mũ $10^5$: $22{,}6 / 3{,}34 \\approx 6{,}8$.'],
+  [89, 'B', 'Loại trừ giai đoạn nước đang tăng nhiệt.', 'Chỉ khi nước sôi ổn định ở $100^\\circ\\text{C}$ thì toàn bộ nhiệt lượng có ích mới dùng để hóa hơi $L\\Delta m$.', 'Chọn B.', 'Bấm giờ ngay từ $25^\\circ\\text{C}$ làm lẫn nhiệt dung riêng $c$.', 'Tách riêng hai thí nghiệm đo $c$ và đo $L$.'],
+  [90, 'A', 'Độ giảm khối lượng cân là nước bay hơi.', '$\\Delta m = 500 - 440 = 60\\text{ g} = 0{,}06\\text{ kg}$. $L = \\frac{1130 \\times 120}{0{,}06} = 2{,}26 \\times 10^6\\text{ J/kg}$.', 'Chọn A.', 'Lấy nhầm khối lượng còn lại $440\\text{ g}$.', '$\\Delta m = m_{\\text{đầu}} - m_{\\text{sau}}$.'],
+  [91, 'D', 'Phân tích sai số hao phí nhiệt.', '$\\frac{800 \\times 250}{0{,}08} = 2{,}5 \\times 10^6\\text{ J/kg} > 2{,}26 \\times 10^6\\text{ J/kg}$ vì tử số $P\\Delta t$ bao gồm cả phần thất thoát.', 'Chọn D.', 'Nghĩ hao phí làm $L$ đo được nhỏ đi.', 'Nhiệt cung cấp thừa khiến kết quả đo cao hơn thực tế.'],
+  [92, 'A', 'Hơi nước ngưng tụ tỏa nhiệt rồi nguội xuống $t$.', '$0{,}05\\cdot 2{,}26\\times 10^6 + 0{,}05\\cdot 4200\\cdot(100 - t) = 1\\cdot 4200\\cdot(t - 20) \\Rightarrow 113000 + 21000 + 84000 = 4410t \\Rightarrow t \\approx 49{,}4^\\circ\\text{C}$.', 'Chọn A.', 'Bỏ sót nhiệt ngưng tụ $113\\text{ kJ}$ của hơi nước.', 'Tổng $m$ thu + tỏa đều phải đưa về đúng $t_{\\text{cb}}$.'],
+  [93, 'C', 'Nhiệt độ sôi phụ thuộc áp suất ngoài.', 'Áp suất giảm làm nhiệt độ sôi giảm còn khoảng $90^\\circ\\text{C}$, khiến thức ăn chín chậm hơn.', 'Chọn C.', 'Tưởng sôi sớm nghĩa là chín nhanh.', 'Tốc độ chín phụ thuộc nhiệt độ chứ không chỉ trạng thái sôi.'],
+  [94, 'A', 'Ứng dụng áp suất cao trong nồi áp suất.', 'Hơi bị giữ kín làm áp suất tăng, đẩy nhiệt độ sôi của nước lên khoảng $115$–$120^\\circ\\text{C}$.', 'Chọn A.', 'Nghĩ nồi áp suất hạ nhiệt độ sôi.', 'Ngược lại hoàn toàn với nấu ăn trên núi cao.'],
+  [95, 'B', 'Ngưng tụ tỏa đúng $Lm$.', '$Q = 0{,}02 \\times 2{,}26 \\times 10^6 = 45200\\text{ J} = 45{,}2\\text{ kJ}$.', 'Chọn B.', 'Quên đổi $20\\text{ g} = 0{,}02\\text{ kg}$.', 'Kiểm tra bậc độ lớn: $1\\text{ kg}$ cho $2260\\text{ kJ}$, vậy $20\\text{ g}$ bằng $2\\%$ là $45{,}2\\text{ kJ}$.'],
+  [96, 'D', 'Nhân hiệu suất $0{,}9$ trước khi chia $\\Delta m$.', '$L = \\frac{0{,}9 \\times 1000 \\times 100}{0{,}04} = 2{,}25 \\times 10^6\\text{ J/kg}$.', 'Chọn D.', 'Quên nhân $0{,}9$ dẫn tới $2{,}5 \\times 10^6\\text{ J/kg}$.', 'Hiệu suất thấp thì nhiệt thực sự vào nước là $H\\cdot P\\cdot\\Delta t$.']
+];
+
+export const g12PhysicsModule1Solutions: CourseSolution[] = specs.map(
+  ([num, answer, recognition, calculation, conclusion, mistake, review]) => {
+    const suffix = String(num).padStart(3, '0');
+    return {
+      id: `phy12-s${suffix}`,
+      courseId: 'grade12:physics',
+      moduleId: 'phy12-m1',
+      questionId: `phy12-q${suffix}`,
+      recognition,
+      detailedSteps: [
+        { order: 1, title: 'Phân tích & tính toán', explanation: calculation },
+        { order: 2, title: 'Kết luận', explanation: conclusion }
+      ],
+      finalAnswer: answer,
+      commonMistakes: [mistake],
+      reviewSuggestions: [review]
+    };
+  }
+);

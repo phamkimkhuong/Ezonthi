@@ -4,7 +4,7 @@ export const AVAILABLE_SUBJECTS_BY_GRADE: Record<GradeCode, SubjectCode[]> = {
   grade9: ['math', 'english'],
   grade10: ['math', 'english', 'physics', 'chemistry', 'biology', 'history'],
   grade11: ['chemistry', 'physics', 'math', 'english', 'biology'],
-  grade12: ['math']
+  grade12: ['math', 'physics']
 };
 
 export type CourseSection =
