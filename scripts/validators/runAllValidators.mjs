@@ -118,6 +118,13 @@ const suites = [
     name: 'Lớp 12: Vật lí (Chuẩn V4)',
     scripts: ['scripts/validators/grade12/validatePhysics12.mjs']
   },
+  {
+    id: 'chemistry12',
+    grade: '12',
+    subject: 'chemistry',
+    name: 'Lớp 12: Hóa học (Chuẩn V4)',
+    scripts: ['scripts/validators/grade12/validateChemistry12.mjs']
+  },
 
   // Quy chuẩn kỹ thuật (Rules)
   {

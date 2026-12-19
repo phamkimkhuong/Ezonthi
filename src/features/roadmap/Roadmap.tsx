@@ -603,9 +603,11 @@ export const Roadmap: React.FC = () => {
               ? 'Làm quen và củng cố kiến thức Hàm số lượng giác, Dãy số, Cấp số cộng và Cấp số nhân.'
               : 'Làm quen và củng cố kiến thức Mệnh đề, Tập hợp, Hàm số bậc hai, Bất phương trình và Hệ thức lượng.')
           : selectedSubject === 'chemistry'
-            ? (selectedGrade === 'grade11'
-              ? 'Tập trung ôn tập nền tảng Cân bằng hóa học, Nitrogen – Sulfur và Đại cương hóa học hữu cơ.'
-              : 'Tập trung ôn tập kiến thức Cấu tạo nguyên tử, Bảng tuần hoàn, Liên kết hóa học và Phản ứng oxi hóa - khử.')
+            ? (selectedGrade === 'grade12'
+              ? 'Nắm chắc Ester – Lipid, Carbohydrate, Hợp chất chứa nitrogen (amine, amino acid, peptide, protein) và Polymer.'
+              : selectedGrade === 'grade11'
+                ? 'Tập trung ôn tập nền tảng Cân bằng hóa học, Nitrogen – Sulfur và Đại cương hóa học hữu cơ.'
+                : 'Tập trung ôn tập kiến thức Cấu tạo nguyên tử, Bảng tuần hoàn, Liên kết hóa học và Phản ứng oxi hóa - khử.')
             : selectedSubject === 'biology'
               ? 'Nắm vững kiến thức sinh học tế bào, phân bào và sinh học vi sinh vật.'
               : selectedSubject === 'physics'
@@ -624,9 +626,11 @@ export const Roadmap: React.FC = () => {
               ? 'Học tốt các chuyên đề về Giới hạn, Đạo hàm, Vectơ và Đường thẳng trong không gian.'
               : 'Học tốt các chuyên đề về Vectơ, Đại số tổ hợp, Thống kê, Xác suất và Oxy.')
           : selectedSubject === 'chemistry'
-            ? (selectedGrade === 'grade11'
-              ? 'Làm chủ các chuyên đề Hóa học hữu cơ: Hydrocarbon, Ancol, Phenol, Carbonyl và Carboxylic acid.'
-              : 'Làm chủ các chuyên đề Năng lượng hóa học, Tốc độ phản ứng và nhóm Halogen.')
+            ? (selectedGrade === 'grade12'
+              ? 'Làm chủ Pin điện – Điện phân, Đại cương kim loại, Nguyên tố nhóm IA – IIA, Kim loại chuyển tiếp dãy thứ nhất và Phức chất.'
+              : selectedGrade === 'grade11'
+                ? 'Làm chủ các chuyên đề Hóa học hữu cơ: Hydrocarbon, Ancol, Phenol, Carbonyl và Carboxylic acid.'
+                : 'Làm chủ các chuyên đề Năng lượng hóa học, Tốc độ phản ứng và nhóm Halogen.')
             : selectedSubject === 'biology'
               ? 'Học tốt di truyền học, biến dị và cơ chế truyền thông tin di truyền.'
               : selectedSubject === 'physics'

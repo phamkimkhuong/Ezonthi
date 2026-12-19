@@ -21,6 +21,7 @@ try {
   assert.equal(isCourseContext('grade9', 'biology'), false);
   assert.equal(isCourseContext('grade12', 'math'), true);
   assert.equal(isCourseContext('grade12', 'physics'), true);
+  assert.equal(isCourseContext('grade12', 'chemistry'), true);
   assert.equal(isCourseContext('grade12', 'biology'), false);
 
   for (const [grade, subjects] of Object.entries(AVAILABLE_SUBJECTS_BY_GRADE)) {

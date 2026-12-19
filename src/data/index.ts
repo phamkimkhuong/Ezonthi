@@ -335,6 +335,7 @@ export const getQuestions = (grade: GradeCode, subject: SubjectCode): Question[]
 const PRACTICE_EXCLUDED_ID_PREFIXES: Partial<Record<`${GradeCode}:${SubjectCode}`, readonly string[]>> = {
   'grade12:math': ['math12-assess-'],
   'grade12:physics': ['phy12-assess-'],
+  'grade12:chemistry': ['chem12-assess-'],
   'grade11:math': ['math11-assess-'],
   'grade10:math': ['mock-math10-', 'math10-assess-'],
   'grade10:physics': ['phy10-assess-'],

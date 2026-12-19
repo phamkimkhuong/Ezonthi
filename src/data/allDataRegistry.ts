@@ -33,6 +33,8 @@ import { g12MathQuestionTypes } from './grade12/math/questionTypes';
 import { g12MathQuestions } from './grade12/math/questions';
 import { g12PhysicsQuestionTypes } from './grade12/physics/questionTypes';
 import { g12PhysicsQuestions } from './grade12/physics/questions';
+import { g12ChemistryQuestionTypes } from './grade12/chemistry/questionTypes';
+import { g12ChemistryQuestions } from './grade12/chemistry/questions';
 
 export interface SubjectCategoryInfo {
   key: string;
@@ -111,6 +113,7 @@ export const getSubjectInfoByTypeId = (typeId: string): SubjectCategoryInfo => {
 export const allQuestionTypesList: QuestionType[] = [
   ...g12MathQuestionTypes,
   ...g12PhysicsQuestionTypes,
+  ...g12ChemistryQuestionTypes,
   ...g11MathQuestionTypes,
   ...g11EnglishQuestionTypes,
   ...g11ChemistryQuestionTypes,
@@ -134,6 +137,7 @@ export const allQuestionTypesMap = new Map<string, QuestionType>(
 export const allQuestionsList: Question[] = [
   ...g12MathQuestions,
   ...g12PhysicsQuestions,
+  ...g12ChemistryQuestions,
   ...g11MathQuestions,
   ...g11EnglishQuestions,
   ...g11ChemistryQuestions,
