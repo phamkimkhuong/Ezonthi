@@ -233,7 +233,7 @@ service cloud.firestore {
               && request.resource.data.title is string
               && request.resource.data.title.size() <= 120
               && request.resource.data.subjectId in ['math', 'english', 'physics', 'chemistry', 'biology', 'history']
-              && request.resource.data.gradeId in ['grade9', 'grade10', 'grade11']
+              && request.resource.data.gradeId in ['grade9', 'grade10', 'grade11', 'grade12']
               && request.resource.data.messageCount is int
               && request.resource.data.messageCount >= 0
               && request.resource.data.messageCount <= 100000
