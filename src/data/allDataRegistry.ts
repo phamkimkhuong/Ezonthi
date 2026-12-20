@@ -35,6 +35,8 @@ import { g12PhysicsQuestionTypes } from './grade12/physics/questionTypes';
 import { g12PhysicsQuestions } from './grade12/physics/questions';
 import { g12ChemistryQuestionTypes } from './grade12/chemistry/questionTypes';
 import { g12ChemistryQuestions } from './grade12/chemistry/questions';
+import { g12EnglishQuestionTypes } from './grade12/english/questionTypes';
+import { g12EnglishQuestions } from './grade12/english/questions';
 
 export interface SubjectCategoryInfo {
   key: string;
@@ -114,6 +116,7 @@ export const allQuestionTypesList: QuestionType[] = [
   ...g12MathQuestionTypes,
   ...g12PhysicsQuestionTypes,
   ...g12ChemistryQuestionTypes,
+  ...g12EnglishQuestionTypes,
   ...g11MathQuestionTypes,
   ...g11EnglishQuestionTypes,
   ...g11ChemistryQuestionTypes,
@@ -138,6 +141,7 @@ export const allQuestionsList: Question[] = [
   ...g12MathQuestions,
   ...g12PhysicsQuestions,
   ...g12ChemistryQuestions,
+  ...g12EnglishQuestions,
   ...g11MathQuestions,
   ...g11EnglishQuestions,
   ...g11ChemistryQuestions,

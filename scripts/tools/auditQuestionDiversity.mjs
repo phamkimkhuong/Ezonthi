@@ -25,7 +25,7 @@ const COURSE_CATALOG = {
   grade9: ['math', 'english'],
   grade10: ['math', 'english', 'physics', 'chemistry', 'biology', 'history'],
   grade11: ['math', 'english', 'physics', 'chemistry', 'biology'],
-  grade12: ['math', 'physics', 'chemistry'],
+  grade12: ['math', 'physics', 'chemistry', 'english'],
 };
 
 /**
@@ -153,6 +153,7 @@ export async function auditQuestionDiversity() {
       else if (/^phy11|^physics11/i.test(typeIdFilter)) { grades = ['grade11']; }
       else if (/^eng10|^english10/i.test(typeIdFilter)) { grades = ['grade10']; }
       else if (/^eng11|^english11/i.test(typeIdFilter)) { grades = ['grade11']; }
+      else if (/^eng12|^english12/i.test(typeIdFilter)) { grades = ['grade12']; }
       else if (/^eng9|^eng-/i.test(typeIdFilter)) { grades = ['grade9']; }
       else if (/^bio10|^biology10/i.test(typeIdFilter)) { grades = ['grade10']; }
       else if (/^bio11|^biology11/i.test(typeIdFilter)) { grades = ['grade11']; }

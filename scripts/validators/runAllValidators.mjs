@@ -125,6 +125,13 @@ const suites = [
     name: 'Lớp 12: Hóa học (Chuẩn V4)',
     scripts: ['scripts/validators/grade12/validateChemistry12.mjs']
   },
+  {
+    id: 'english12',
+    grade: '12',
+    subject: 'english',
+    name: 'Lớp 12: Tiếng Anh (Chuẩn V4)',
+    scripts: ['scripts/validators/grade12/validateEnglish12.mjs']
+  },
 
   // Quy chuẩn kỹ thuật (Rules)
   {

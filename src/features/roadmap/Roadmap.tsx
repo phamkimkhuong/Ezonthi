@@ -614,7 +614,9 @@ export const Roadmap: React.FC = () => {
                 ? (selectedGrade === 'grade12'
                   ? 'Nắm chắc Vật lí nhiệt và Khí lí tưởng: sự chuyển thể, nội năng, định luật Boyle – Charles và phương trình trạng thái.'
                   : 'Nắm chắc kiến thức động học, động lực học và các định luật bảo toàn.')
-                : `Ôn tập ngữ pháp & từ vựng nửa đầu năm học ${getGradeLabel(selectedGrade)}.`
+                : selectedSubject === 'english' && selectedGrade === 'grade12'
+                  ? 'Ôn tập Units 1–5 (Global Success): Life stories, Multicultural world, Green living, Urbanisation và World of work.'
+                  : `Ôn tập ngữ pháp & từ vựng nửa đầu năm học ${getGradeLabel(selectedGrade)}.`
       },
       {
         id: 2,
@@ -637,7 +639,9 @@ export const Roadmap: React.FC = () => {
                 ? (selectedGrade === 'grade12'
                   ? 'Làm chủ Từ trường, Cảm ứng điện từ và Vật lí hạt nhân: năng lượng liên kết, phóng xạ, phân hạch và nhiệt hạch.'
                   : 'Học tốt các chuyên đề về Năng lượng, Công, Công suất và Động lượng.')
-                : `Học tốt ngữ pháp & từ vựng nửa sau năm học ${getGradeLabel(selectedGrade)}.`
+                : selectedSubject === 'english' && selectedGrade === 'grade12'
+                  ? 'Ôn tập Units 6–10 (Global Success): Artificial intelligence, Mass media, Wildlife conservation, Career paths và Lifelong learning.'
+                  : `Học tốt ngữ pháp & từ vựng nửa sau năm học ${getGradeLabel(selectedGrade)}.`
       },
       {
         id: 3,
