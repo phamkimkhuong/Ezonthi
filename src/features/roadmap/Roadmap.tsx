@@ -609,7 +609,9 @@ export const Roadmap: React.FC = () => {
                 ? 'Tập trung ôn tập nền tảng Cân bằng hóa học, Nitrogen – Sulfur và Đại cương hóa học hữu cơ.'
                 : 'Tập trung ôn tập kiến thức Cấu tạo nguyên tử, Bảng tuần hoàn, Liên kết hóa học và Phản ứng oxi hóa - khử.')
             : selectedSubject === 'biology'
-              ? 'Nắm vững kiến thức sinh học tế bào, phân bào và sinh học vi sinh vật.'
+              ? (selectedGrade === 'grade12'
+                ? 'Nắm chắc Di truyền phân tử, Di truyền nhiễm sắc thể, Mở rộng học thuyết di truyền NST và Di truyền quần thể.'
+                : 'Nắm vững kiến thức sinh học tế bào, phân bào và sinh học vi sinh vật.')
               : selectedSubject === 'physics'
                 ? (selectedGrade === 'grade12'
                   ? 'Nắm chắc Vật lí nhiệt và Khí lí tưởng: sự chuyển thể, nội năng, định luật Boyle – Charles và phương trình trạng thái.'
@@ -634,7 +636,9 @@ export const Roadmap: React.FC = () => {
                 ? 'Làm chủ các chuyên đề Hóa học hữu cơ: Hydrocarbon, Ancol, Phenol, Carbonyl và Carboxylic acid.'
                 : 'Làm chủ các chuyên đề Năng lượng hóa học, Tốc độ phản ứng và nhóm Halogen.')
             : selectedSubject === 'biology'
-              ? 'Học tốt di truyền học, biến dị và cơ chế truyền thông tin di truyền.'
+              ? (selectedGrade === 'grade12'
+                ? 'Làm chủ Tiến hóa, Môi trường & Sinh thái học quần thể, Quần xã & Hệ sinh thái, Phục hồi – Bảo tồn và Phát triển bền vững.'
+                : 'Học tốt di truyền học, biến dị và cơ chế truyền thông tin di truyền.')
               : selectedSubject === 'physics'
                 ? (selectedGrade === 'grade12'
                   ? 'Làm chủ Từ trường, Cảm ứng điện từ và Vật lí hạt nhân: năng lượng liên kết, phóng xạ, phân hạch và nhiệt hạch.'

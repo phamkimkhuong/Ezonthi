@@ -337,6 +337,7 @@ const PRACTICE_EXCLUDED_ID_PREFIXES: Partial<Record<`${GradeCode}:${SubjectCode}
   'grade12:physics': ['phy12-assess-'],
   'grade12:chemistry': ['chem12-assess-'],
   'grade12:english': ['eng12-assess-'],
+  'grade12:biology': ['bio12-assess-'],
   'grade11:math': ['math11-assess-'],
   'grade10:math': ['mock-math10-', 'math10-assess-'],
   'grade10:physics': ['phy10-assess-'],

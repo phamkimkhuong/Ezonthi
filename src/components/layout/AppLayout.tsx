@@ -178,7 +178,7 @@ export const AppLayout: React.FC = () => {
         { code: 'physics', name: 'Vật lý', icon: '⚛️', isLocked: false },
         { code: 'chemistry', name: 'Hóa học', icon: '⚗️', isLocked: false },
         { code: 'english', name: 'Tiếng Anh', icon: '🗣️', isLocked: false },
-        { code: 'biology', name: 'Sinh học', icon: '🧬', isLocked: true },
+        { code: 'biology', name: 'Sinh học', icon: '🧬', isLocked: false },
       ]
     }
   ];
