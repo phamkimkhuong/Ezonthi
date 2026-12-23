@@ -1,0 +1,1871 @@
+{
+  "schemaVersion": "1.0.0",
+  "exam": {
+    "id": "bio12-nb-2026-tt1",
+    "subjectId": "biology",
+    "title": "Khảo sát chất lượng TN THPT Lần 1",
+    "duration": 50,
+    "kind": "mock_graduation",
+    "focus": "mixed",
+    "semester": 1,
+    "province": "Ninh Bình",
+    "sourceOrganization": "Sở GD&ĐT Ninh Bình",
+    "academicYear": "2025–2026",
+    "examOrigin": "official_reference",
+    "seriesOrder": 2,
+    "scopeTopicIds": [
+      "bio12-t01",
+      "bio12-t02",
+      "bio12-t03"
+    ],
+    "totalPoints": 10,
+    "formCode": "0401",
+    "blueprintId": "bio12-blueprint-nb-2026-tt1",
+    "assessmentVersion": "1.0.0",
+    "resultReleasePolicy": "after_submit",
+    "sourceDocuments": [
+      {
+        "id": "page-1",
+        "label": "Trang 1",
+        "path": "exams/grade12/biology/bio12-nb-2026-tt1/page-1.webp",
+        "kind": "exam_page",
+        "pageNumber": 1
+      },
+      {
+        "id": "page-2",
+        "label": "Trang 2",
+        "path": "exams/grade12/biology/bio12-nb-2026-tt1/page-2.webp",
+        "kind": "exam_page",
+        "pageNumber": 2
+      },
+      {
+        "id": "page-3",
+        "label": "Trang 3",
+        "path": "exams/grade12/biology/bio12-nb-2026-tt1/page-3.webp",
+        "kind": "exam_page",
+        "pageNumber": 3
+      },
+      {
+        "id": "page-4",
+        "label": "Trang 4",
+        "path": "exams/grade12/biology/bio12-nb-2026-tt1/page-4.webp",
+        "kind": "exam_page",
+        "pageNumber": 4
+      },
+      {
+        "id": "page-5",
+        "label": "Trang 5",
+        "path": "exams/grade12/biology/bio12-nb-2026-tt1/page-5.webp",
+        "kind": "exam_page",
+        "pageNumber": 5
+      },
+      {
+        "id": "page-6",
+        "label": "Trang 6",
+        "path": "exams/grade12/biology/bio12-nb-2026-tt1/page-6.webp",
+        "kind": "exam_page",
+        "pageNumber": 6
+      }
+    ],
+    "instructions": [
+      "Đề khảo sát đánh giá chất lượng giáo dục lớp 12 lần 1 năm học 2025–2026 – Sở GD&ĐT Ninh Bình (Mã đề 0401).",
+      "Cấu trúc chuẩn GDPT 2018: Phần I gồm 18 câu nhiều lựa chọn (4,5đ); Phần II gồm 4 câu Đúng/Sai (4,0đ); Phần III gồm 6 câu trả lời ngắn (1,5đ).",
+      "Thời gian làm bài: 50 phút (không kể thời gian phát đề)."
+    ],
+    "questionIds": [
+      "bio12-nb-2026-tt1-q01",
+      "bio12-nb-2026-tt1-q02",
+      "bio12-nb-2026-tt1-q03",
+      "bio12-nb-2026-tt1-q04",
+      "bio12-nb-2026-tt1-q05",
+      "bio12-nb-2026-tt1-q06",
+      "bio12-nb-2026-tt1-q07",
+      "bio12-nb-2026-tt1-q08",
+      "bio12-nb-2026-tt1-q09",
+      "bio12-nb-2026-tt1-q10",
+      "bio12-nb-2026-tt1-q11",
+      "bio12-nb-2026-tt1-q12",
+      "bio12-nb-2026-tt1-q13",
+      "bio12-nb-2026-tt1-q14",
+      "bio12-nb-2026-tt1-q15",
+      "bio12-nb-2026-tt1-q16",
+      "bio12-nb-2026-tt1-q17",
+      "bio12-nb-2026-tt1-q18",
+      "bio12-nb-2026-tt1-q19",
+      "bio12-nb-2026-tt1-q20",
+      "bio12-nb-2026-tt1-q21",
+      "bio12-nb-2026-tt1-q22",
+      "bio12-nb-2026-tt1-q23",
+      "bio12-nb-2026-tt1-q24",
+      "bio12-nb-2026-tt1-q25",
+      "bio12-nb-2026-tt1-q26",
+      "bio12-nb-2026-tt1-q27",
+      "bio12-nb-2026-tt1-q28"
+    ],
+    "createdAt": "2026-12-23T07:30:00.000Z",
+    "dataSource": "r2",
+    "externalDataPath": "exams/grade12/biology/bio12-nb-2026-tt1/exam.json"
+  },
+  "blueprint": {
+    "id": "bio12-blueprint-nb-2026-tt1",
+    "subjectId": "biology",
+    "title": "Khảo sát chất lượng TN THPT Lần 1 – Sở GD&ĐT Ninh Bình (2025–2026)",
+    "kind": "mock_graduation",
+    "focus": "mixed",
+    "semester": 1,
+    "duration": 50,
+    "totalPoints": 10,
+    "scopeTopicIds": [
+      "bio12-t01",
+      "bio12-t02",
+      "bio12-t03"
+    ],
+    "topicWeights": {
+      "bio12-t01": 0.4,
+      "bio12-t03": 0.2,
+      "bio12-t02": 0.4
+    },
+    "outcomeIds": [
+      "out-bio12-m1-01",
+      "out-bio12-m1-02",
+      "out-bio12-m1-03",
+      "out-bio12-m1-04",
+      "out-bio12-m1-05",
+      "out-bio12-m2-02",
+      "out-bio12-m2-03",
+      "out-bio12-m2-04",
+      "out-bio12-m2-05",
+      "out-bio12-m2-06",
+      "out-bio12-m3-01",
+      "out-bio12-m3-02"
+    ],
+    "competencyWeights": {
+      "biological_cognition": 0.4,
+      "biological_inquiry": 0.425,
+      "biological_application": 0.175
+    },
+    "difficultyWeights": {
+      "easy": 0.475,
+      "medium": 0.425,
+      "hard": 0.1
+    },
+    "sections": [
+      {
+        "id": "mcq",
+        "title": "Phần I. Trắc nghiệm nhiều lựa chọn",
+        "itemCount": 18,
+        "points": 4.5,
+        "responseType": "multiple_choice"
+      },
+      {
+        "id": "tf",
+        "title": "Phần II. Trắc nghiệm Đúng/Sai",
+        "itemCount": 4,
+        "points": 4,
+        "responseType": "true_false_cluster"
+      },
+      {
+        "id": "short",
+        "title": "Phần III. Trả lời ngắn",
+        "itemCount": 6,
+        "points": 1.5,
+        "responseType": "short_answer"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "bio12-nb-2026-tt1-q01",
+      "subjectId": "biology",
+      "topicId": "bio12-t01",
+      "questionTypeId": "bio12-qt01",
+      "content": "Trong quy trình tách chiết DNA, chất tẩy rửa được sử dụng nhằm mục đích",
+      "options": [
+        "A. phá hủy màng tế bào.",
+        "B. phân giải RNA.",
+        "C. phân giải protein.",
+        "D. kết tủa DNA."
+      ],
+      "responseType": "single_choice",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Ninh Bình",
+      "year": 2026,
+      "correctAnswer": "A",
+      "acceptedAnswers": [
+        "A",
+        "a"
+      ],
+      "validatorType": "choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "out-bio12-m1-01"
+      ],
+      "competency": "biological_cognition",
+      "cognitiveLevel": "recognition",
+      "estimatedSeconds": 40
+    },
+    {
+      "id": "bio12-nb-2026-tt1-q02",
+      "subjectId": "biology",
+      "topicId": "bio12-t03",
+      "questionTypeId": "bio12-qt13",
+      "content": "Để tạo thành công con la có sức làm việc cao, các nhà tạo giống đã cho lai con ngựa cái với lừa đực. Con la đã được tạo ra bằng phương pháp",
+      "options": [
+        "A. lai xa.",
+        "B. lai thuận nghịch.",
+        "C. tạo dòng thuần.",
+        "D. đa bội hóa."
+      ],
+      "responseType": "single_choice",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Ninh Bình",
+      "year": 2026,
+      "correctAnswer": "A",
+      "acceptedAnswers": [
+        "A",
+        "a"
+      ],
+      "validatorType": "choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "out-bio12-m3-02"
+      ],
+      "competency": "biological_cognition",
+      "cognitiveLevel": "recognition",
+      "estimatedSeconds": 40
+    },
+    {
+      "id": "bio12-nb-2026-tt1-q03",
+      "subjectId": "biology",
+      "topicId": "bio12-t02",
+      "questionTypeId": "bio12-qt11",
+      "content": "Một số giống cây ăn quả như nho, dưa hấu có quả to, không hạt được tạo ra bằng phương pháp đột biến. Trong tế bào sinh dưỡng của những giống cây trên có bộ NST thuộc dạng",
+      "options": [
+        "A. $2n - 1$.",
+        "B. $3n$.",
+        "C. $4n$.",
+        "D. $2n + 1$."
+      ],
+      "responseType": "single_choice",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Ninh Bình",
+      "year": 2026,
+      "correctAnswer": "B",
+      "acceptedAnswers": [
+        "B",
+        "b"
+      ],
+      "validatorType": "choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "out-bio12-m2-06"
+      ],
+      "competency": "biological_cognition",
+      "cognitiveLevel": "recognition",
+      "estimatedSeconds": 40
+    },
+    {
+      "id": "bio12-nb-2026-tt1-q04",
+      "subjectId": "biology",
+      "topicId": "bio12-t01",
+      "questionTypeId": "bio12-qt04",
+      "content": "Dạng đột biến điểm làm tăng số liên kết hydrogen của gene là",
+      "options": [
+        "A. thêm 1 cặp G–C.",
+        "B. mất 1 cặp G–C.",
+        "C. mất 1 cặp A–T.",
+        "D. thay thế 1 cặp nucleotide."
+      ],
+      "responseType": "single_choice",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Ninh Bình",
+      "year": 2026,
+      "correctAnswer": "A",
+      "acceptedAnswers": [
+        "A",
+        "a"
+      ],
+      "validatorType": "choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "out-bio12-m1-04"
+      ],
+      "competency": "biological_cognition",
+      "cognitiveLevel": "recognition",
+      "estimatedSeconds": 40
+    },
+    {
+      "id": "bio12-nb-2026-tt1-q05",
+      "subjectId": "biology",
+      "topicId": "bio12-t03",
+      "questionTypeId": "bio12-qt12",
+      "content": "Ở người, bệnh cơ ti thể (Mitochondrial myopathy) do đột biến gene ở bào quan ti thể gây ra và di truyền theo quy luật",
+      "options": [
+        "A. liên kết giới tính.",
+        "B. liên kết gene.",
+        "C. gene ngoài nhân.",
+        "D. phân li độc lập."
+      ],
+      "responseType": "single_choice",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Ninh Bình",
+      "year": 2026,
+      "correctAnswer": "C",
+      "acceptedAnswers": [
+        "C",
+        "c"
+      ],
+      "validatorType": "choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "out-bio12-m3-01"
+      ],
+      "competency": "biological_cognition",
+      "cognitiveLevel": "recognition",
+      "estimatedSeconds": 40
+    },
+    {
+      "id": "bio12-nb-2026-tt1-q06",
+      "subjectId": "biology",
+      "topicId": "bio12-t01",
+      "questionTypeId": "bio12-qt02",
+      "content": "Phân tử không tham gia trực tiếp vào quá trình dịch mã là",
+      "options": [
+        "A. rRNA.",
+        "B. tRNA.",
+        "C. mRNA.",
+        "D. DNA."
+      ],
+      "responseType": "single_choice",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Ninh Bình",
+      "year": 2026,
+      "correctAnswer": "D",
+      "acceptedAnswers": [
+        "D",
+        "d"
+      ],
+      "validatorType": "choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "out-bio12-m1-02"
+      ],
+      "competency": "biological_cognition",
+      "cognitiveLevel": "recognition",
+      "estimatedSeconds": 40
+    },
+    {
+      "id": "bio12-nb-2026-tt1-q07",
+      "subjectId": "biology",
+      "topicId": "bio12-t02",
+      "questionTypeId": "bio12-qt07",
+      "content": "Mendel trong công trình nghiên cứu trên đậu Hà Lan đã sử dụng phép lai nào sau đây để kiểm tra giả thuyết của mình?",
+      "options": [
+        "A. Cho các cây F₁ tự thụ phấn.",
+        "B. Phép lai phân tích.",
+        "C. Phép lai khác dòng.",
+        "D. Phép lai thuận nghịch."
+      ],
+      "responseType": "single_choice",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Ninh Bình",
+      "year": 2026,
+      "correctAnswer": "B",
+      "acceptedAnswers": [
+        "B",
+        "b"
+      ],
+      "validatorType": "choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "out-bio12-m2-02"
+      ],
+      "competency": "biological_cognition",
+      "cognitiveLevel": "recognition",
+      "estimatedSeconds": 40
+    },
+    {
+      "id": "bio12-nb-2026-tt1-q08",
+      "subjectId": "biology",
+      "topicId": "bio12-t03",
+      "questionTypeId": "bio12-qt13",
+      "content": "Loài cáo tuyết Bắc Cực (Vulpes lagopus) thường có lông màu trắng vào mùa đông lạnh, lông màu sẫm hơn vào mùa hè. Sự thay đổi màu sắc lông của cáo tuyết theo mùa chủ yếu do yếu tố",
+      "options": [
+        "A. nhiệt độ.",
+        "B. thức ăn.",
+        "C. kiểu gene.",
+        "D. ánh sáng."
+      ],
+      "responseType": "single_choice",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Ninh Bình",
+      "year": 2026,
+      "correctAnswer": "A",
+      "acceptedAnswers": [
+        "A",
+        "a"
+      ],
+      "validatorType": "choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "out-bio12-m3-02"
+      ],
+      "competency": "biological_cognition",
+      "cognitiveLevel": "recognition",
+      "estimatedSeconds": 40
+    },
+    {
+      "id": "bio12-nb-2026-tt1-q09",
+      "subjectId": "biology",
+      "topicId": "bio12-t03",
+      "questionTypeId": "bio12-qt12",
+      "content": "Hình bên là sơ đồ mô tả sự di truyền gene ngoài nhân trong thí nghiệm của Correns trên cây hoa phấn (hoa bốn giờ). Nhận định nào **không đúng** về sự di truyền gene ngoài nhân trong thí nghiệm của Correns?",
+      "media": [
+        {
+          "id": "bio12-nb-2026-tt1-q09-p1-q09-correns-mirabilis",
+          "type": "diagram",
+          "src": "exams/grade12/biology/bio12-nb-2026-tt1/diagrams/p1-q09-correns-mirabilis.webp",
+          "alt": "Sơ đồ thí nghiệm Correns về di truyền màu lá trên cây hoa phấn",
+          "width": 928,
+          "height": 300
+        }
+      ],
+      "options": [
+        "A. Trong giảm phân, lục lạp được phân chia đồng đều về các tế bào trứng.",
+        "B. Trong quá trình thụ tinh, gene trong lục lạp ở tế bào chất của hợp tử chủ yếu nhận từ tế bào trứng.",
+        "C. Lá màu đốm hoặc màu trắng là do gene quy định tổng hợp diệp lục trong lục lạp bị đột biến tạo nên.",
+        "D. Trong tế bào chất của tế bào trứng có thể chỉ chứa lục lạp mang gene đột biến hoặc gene không đột biến hoặc chứa cả hai loại lục lạp này."
+      ],
+      "responseType": "single_choice",
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "Ninh Bình",
+      "year": 2026,
+      "correctAnswer": "A",
+      "acceptedAnswers": [
+        "A",
+        "a"
+      ],
+      "validatorType": "choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "out-bio12-m3-01"
+      ],
+      "competency": "biological_inquiry",
+      "cognitiveLevel": "understanding",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "bio12-nb-2026-tt1-q10",
+      "subjectId": "biology",
+      "topicId": "bio12-t03",
+      "questionTypeId": "bio12-qt13",
+      "content": "Mức phản ứng là tập hợp …(1)… của các cá thể có …(2)… trong các điều kiện môi trường khác nhau. (1) và (2) lần lượt là",
+      "options": [
+        "A. kiểu hình và kiểu gene khác nhau.",
+        "B. kiểu gene và kiểu hình giống nhau.",
+        "C. kiểu gene và kiểu hình khác nhau.",
+        "D. kiểu hình và kiểu gene giống nhau."
+      ],
+      "responseType": "single_choice",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Ninh Bình",
+      "year": 2026,
+      "correctAnswer": "D",
+      "acceptedAnswers": [
+        "D",
+        "d"
+      ],
+      "validatorType": "choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "out-bio12-m3-02"
+      ],
+      "competency": "biological_cognition",
+      "cognitiveLevel": "recognition",
+      "estimatedSeconds": 40
+    },
+    {
+      "id": "bio12-nb-2026-tt1-q11",
+      "subjectId": "biology",
+      "topicId": "bio12-t03",
+      "questionTypeId": "bio12-qt13",
+      "content": "Sinh vật nào sau đây là thành tựu của tạo giống bằng lai hữu tính?",
+      "options": [
+        "A. Giống ngô mang gene Bt và gene GT có khả năng kháng sâu đục thân và kháng thuốc diệt cỏ.",
+        "B. Bò lai Sind là giống bò lai giữa bò đực Red Sindhi thuần chủng với bò cái vàng Việt Nam.",
+        "C. Giống “lúa vàng” mang gene tổng hợp tiền chất vitamin A.",
+        "D. Chuột mang gene mã hóa albumin huyết thanh của người."
+      ],
+      "responseType": "single_choice",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Ninh Bình",
+      "year": 2026,
+      "correctAnswer": "B",
+      "acceptedAnswers": [
+        "B",
+        "b"
+      ],
+      "validatorType": "choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "out-bio12-m3-02"
+      ],
+      "competency": "biological_cognition",
+      "cognitiveLevel": "recognition",
+      "estimatedSeconds": 40
+    },
+    {
+      "id": "bio12-nb-2026-tt1-q12",
+      "subjectId": "biology",
+      "topicId": "bio12-t01",
+      "questionTypeId": "bio12-qt02",
+      "content": "Các codon UUA, UUG, CUU, CUC, CUA, CUG cùng mã hóa cho amino acid leucine, khi đó mã di truyền có",
+      "options": [
+        "A. tính thoái hóa.",
+        "B. tính đặc hiệu.",
+        "C. tính liên tục.",
+        "D. tính phổ biến."
+      ],
+      "responseType": "single_choice",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Ninh Bình",
+      "year": 2026,
+      "correctAnswer": "A",
+      "acceptedAnswers": [
+        "A",
+        "a"
+      ],
+      "validatorType": "choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "out-bio12-m1-02"
+      ],
+      "competency": "biological_cognition",
+      "cognitiveLevel": "recognition",
+      "estimatedSeconds": 40
+    },
+    {
+      "id": "bio12-nb-2026-tt1-q13",
+      "subjectId": "biology",
+      "topicId": "bio12-t02",
+      "questionTypeId": "bio12-qt09",
+      "content": "Gà mái có cặp NST giới tính là",
+      "options": [
+        "A. ZZ.",
+        "B. XY.",
+        "C. ZW.",
+        "D. XX."
+      ],
+      "responseType": "single_choice",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Ninh Bình",
+      "year": 2026,
+      "correctAnswer": "C",
+      "acceptedAnswers": [
+        "C",
+        "c"
+      ],
+      "validatorType": "choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "out-bio12-m2-04"
+      ],
+      "competency": "biological_cognition",
+      "cognitiveLevel": "recognition",
+      "estimatedSeconds": 40
+    },
+    {
+      "id": "bio12-nb-2026-tt1-q14",
+      "subjectId": "biology",
+      "topicId": "bio12-t01",
+      "questionTypeId": "bio12-qt02",
+      "content": "Quá trình tổng hợp DNA dựa trên mạch khuôn RNA được gọi là",
+      "options": [
+        "A. dịch mã.",
+        "B. phiên mã.",
+        "C. phiên mã ngược.",
+        "D. tái bản."
+      ],
+      "responseType": "single_choice",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Ninh Bình",
+      "year": 2026,
+      "correctAnswer": "C",
+      "acceptedAnswers": [
+        "C",
+        "c"
+      ],
+      "validatorType": "choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "out-bio12-m1-02"
+      ],
+      "competency": "biological_cognition",
+      "cognitiveLevel": "recognition",
+      "estimatedSeconds": 40
+    },
+    {
+      "id": "bio12-nb-2026-tt1-q15",
+      "subjectId": "biology",
+      "topicId": "bio12-t03",
+      "questionTypeId": "bio12-qt13",
+      "content": "Trên một cây hoa phù dung (Hibiscus mutabilis), màu sắc hoa thay đổi trong ngày (buổi sáng màu trắng, trưa màu hồng, tối đỏ sẫm). Hiện tượng trên là",
+      "options": [
+        "A. biến dị tổ hợp.",
+        "B. đột biến.",
+        "C. thường biến.",
+        "D. mức phản ứng."
+      ],
+      "responseType": "single_choice",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Ninh Bình",
+      "year": 2026,
+      "correctAnswer": "C",
+      "acceptedAnswers": [
+        "C",
+        "c"
+      ],
+      "validatorType": "choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "out-bio12-m3-02"
+      ],
+      "competency": "biological_cognition",
+      "cognitiveLevel": "recognition",
+      "estimatedSeconds": 40
+    },
+    {
+      "id": "bio12-nb-2026-tt1-q16",
+      "subjectId": "biology",
+      "topicId": "bio12-t03",
+      "questionTypeId": "bio12-qt13",
+      "content": "Một nhóm nghiên cứu trồng các cây có cùng kiểu gene của một giống hoa cẩm tú cầu (Mophead Hydrangea) ở đất có pH khác nhau, thu được kết quả:\n\n| pH đất | 4,5 – 5,0 | 6,5 | > 7,0 |\n| :--- | :---: | :---: | :---: |\n| Màu sắc hoa | Màu xanh | Hồng và đỏ | Tím |\n\nNhận định nào sau đây là **đúng** về giống hoa cẩm tú cầu trên?",
+      "options": [
+        "A. Màu sắc hoa của giống hoa cẩm tú cầu này hoàn toàn do độ pH đất quy định.",
+        "B. Giống hoa cẩm tú cầu này có nhiều mức phản ứng khác nhau về tính trạng màu sắc hoa.",
+        "C. Tập hợp các màu sắc hoa khác nhau (xanh, tím, hồng, đỏ) là mức phản ứng của kiểu gene quy định tính trạng màu sắc hoa.",
+        "D. Độ pH đất thay đổi đã làm cho kiểu gene của giống hoa cẩm tú cầu thay đổi."
+      ],
+      "responseType": "single_choice",
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "Ninh Bình",
+      "year": 2026,
+      "correctAnswer": "C",
+      "acceptedAnswers": [
+        "C",
+        "c"
+      ],
+      "validatorType": "choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "out-bio12-m3-02"
+      ],
+      "competency": "biological_application",
+      "cognitiveLevel": "understanding",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "bio12-nb-2026-tt1-q17",
+      "subjectId": "biology",
+      "topicId": "bio12-t02",
+      "questionTypeId": "bio12-qt11",
+      "content": "Khi nghiên cứu 1 dòng đột biến ở 1 loài côn trùng, người ta quan sát thấy trên NST số 2 có số lượng gene tăng lên, các NST khác bình thường. Hiện tượng trên là do đột biến",
+      "options": [
+        "A. mất đoạn.",
+        "B. lặp đoạn.",
+        "C. chuyển đoạn trong 1 NST.",
+        "D. đảo đoạn."
+      ],
+      "responseType": "single_choice",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Ninh Bình",
+      "year": 2026,
+      "correctAnswer": "B",
+      "acceptedAnswers": [
+        "B",
+        "b"
+      ],
+      "validatorType": "choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "out-bio12-m2-06"
+      ],
+      "competency": "biological_cognition",
+      "cognitiveLevel": "recognition",
+      "estimatedSeconds": 40
+    },
+    {
+      "id": "bio12-nb-2026-tt1-q18",
+      "subjectId": "biology",
+      "topicId": "bio12-t02",
+      "questionTypeId": "bio12-qt09",
+      "content": "Ở ruồi giấm, tính trạng màu mắt do 1 gene có 2 allele nằm trên NST giới tính X không có allele tương ứng trên Y quy định. Sự di truyền tính trạng màu mắt tuân theo quy luật",
+      "options": [
+        "A. trội lặn hoàn toàn.",
+        "B. di truyền liên kết.",
+        "C. di truyền giới tính.",
+        "D. di truyền liên kết với giới tính."
+      ],
+      "responseType": "single_choice",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Ninh Bình",
+      "year": 2026,
+      "correctAnswer": "D",
+      "acceptedAnswers": [
+        "D",
+        "d"
+      ],
+      "validatorType": "choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "out-bio12-m2-04"
+      ],
+      "competency": "biological_cognition",
+      "cognitiveLevel": "recognition",
+      "estimatedSeconds": 40
+    },
+    {
+      "id": "bio12-nb-2026-tt1-q19",
+      "subjectId": "biology",
+      "topicId": "bio12-t01",
+      "questionTypeId": "bio12-qt02",
+      "content": "Hình bên mô tả khái quát cơ chế truyền thông tin di truyền ở cấp độ phân tử của sinh vật nhân thực.",
+      "media": [
+        {
+          "id": "bio12-nb-2026-tt1-q19-p2-q01-central-dogma",
+          "type": "diagram",
+          "src": "exams/grade12/biology/bio12-nb-2026-tt1/diagrams/p2-q01-central-dogma.webp",
+          "alt": "Sơ đồ truyền thông tin di truyền phân tử gồm (1) tái bản DNA, (2) phiên mã, (3) dịch mã",
+          "width": 372,
+          "height": 202
+        }
+      ],
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "Ninh Bình",
+      "year": 2026,
+      "responseType": "true_false_cluster",
+      "points": 1,
+      "outcomeIds": [
+        "out-bio12-m1-02"
+      ],
+      "competency": "biological_inquiry",
+      "cognitiveLevel": "understanding",
+      "estimatedSeconds": 180,
+      "correctAnswer": "a: Đ; b: Đ; c: S; d: S",
+      "acceptedAnswers": [
+        "a: Đ; b: Đ; c: S; d: S",
+        "ĐĐSS",
+        "DDSS"
+      ],
+      "validatorType": "exact",
+      "answerSchema": {
+        "type": "true-false-cluster",
+        "proofImageRequired": false,
+        "autoCheckMode": "exact",
+        "scoringMode": "per_field",
+        "fieldWeights": {
+          "a": 1,
+          "b": 1,
+          "c": 1,
+          "d": 1
+        },
+        "fields": [
+          {
+            "key": "a",
+            "label": "a) Quá trình (1), (2), (3) lần lượt là tự nhân đôi DNA, phiên mã, dịch mã.",
+            "valueType": "choice",
+            "required": true
+          },
+          {
+            "key": "b",
+            "label": "b) Quá trình (1) được thực hiện theo nguyên tắc bổ sung và nguyên tắc bán bảo toàn.",
+            "valueType": "choice",
+            "required": true
+          },
+          {
+            "key": "c",
+            "label": "c) Quá trình (1), (2) và (3) diễn ra đồng thời.",
+            "valueType": "choice",
+            "required": true
+          },
+          {
+            "key": "d",
+            "label": "d) Nếu chuỗi polypeptide trong hình có 15 loại amino acid thì quá trình (3) có 15 loại tRNA tham gia hoạt động.",
+            "valueType": "choice",
+            "required": true
+          }
+        ]
+      },
+      "correctFinalAnswer": {
+        "a": "Đ",
+        "b": "Đ",
+        "c": "S",
+        "d": "S"
+      },
+      "acceptedFinalAnswers": [
+        {
+          "a": "Đ",
+          "b": "Đ",
+          "c": "S",
+          "d": "S"
+        },
+        {
+          "a": "D",
+          "b": "D",
+          "c": "S",
+          "d": "S"
+        }
+      ]
+    },
+    {
+      "id": "bio12-nb-2026-tt1-q20",
+      "subjectId": "biology",
+      "topicId": "bio12-t01",
+      "questionTypeId": "bio12-qt03",
+      "content": "Ở một loài vi khuẩn, trên phân tử DNA vòng nằm ở vùng nhân có các gene E, F, G, H, K, R trong đó các gene cấu trúc E, F, G thuộc cùng 1 operon với vùng P (Promoter) và O (Operator) chịu sự điều khiển của gene R như hình bên.",
+      "media": [
+        {
+          "id": "bio12-nb-2026-tt1-q20-p2-q02-bacterial-operon",
+          "type": "diagram",
+          "src": "exams/grade12/biology/bio12-nb-2026-tt1/diagrams/p2-q02-bacterial-operon.webp",
+          "alt": "Sơ đồ DNA vòng vi khuẩn gồm gene điều hòa R, vùng P, O, các gene E, F, G thuộc cùng operon và gene H, K",
+          "width": 165,
+          "height": 149
+        }
+      ],
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "Ninh Bình",
+      "year": 2026,
+      "responseType": "true_false_cluster",
+      "points": 1,
+      "outcomeIds": [
+        "out-bio12-m1-03"
+      ],
+      "competency": "biological_inquiry",
+      "cognitiveLevel": "understanding",
+      "estimatedSeconds": 180,
+      "correctAnswer": "a: S; b: Đ; c: S; d: Đ",
+      "acceptedAnswers": [
+        "a: S; b: Đ; c: S; d: Đ",
+        "SĐSĐ",
+        "SDSD"
+      ],
+      "validatorType": "exact",
+      "answerSchema": {
+        "type": "true-false-cluster",
+        "proofImageRequired": false,
+        "autoCheckMode": "exact",
+        "scoringMode": "per_field",
+        "fieldWeights": {
+          "a": 1,
+          "b": 1,
+          "c": 1,
+          "d": 1
+        },
+        "fields": [
+          {
+            "key": "a",
+            "label": "a) P là nơi liên kết với protein ức chế.",
+            "valueType": "choice",
+            "required": true
+          },
+          {
+            "key": "b",
+            "label": "b) Khi gene K nhân đôi 3 lần thì gene G cũng nhân đôi 3 lần.",
+            "valueType": "choice",
+            "required": true
+          },
+          {
+            "key": "c",
+            "label": "c) Các gene E, F, G được phiên mã sẽ tạo ra 3 loại mRNA khác nhau để tổng hợp ra 3 loại protein khác nhau.",
+            "valueType": "choice",
+            "required": true
+          },
+          {
+            "key": "d",
+            "label": "d) Nếu gene R bị đột biến thì sản phẩm protein của gene G tạo ra có thể nhiều hơn.",
+            "valueType": "choice",
+            "required": true
+          }
+        ]
+      },
+      "correctFinalAnswer": {
+        "a": "S",
+        "b": "Đ",
+        "c": "S",
+        "d": "Đ"
+      },
+      "acceptedFinalAnswers": [
+        {
+          "a": "S",
+          "b": "Đ",
+          "c": "S",
+          "d": "Đ"
+        },
+        {
+          "a": "S",
+          "b": "D",
+          "c": "S",
+          "d": "D"
+        }
+      ]
+    },
+    {
+      "id": "bio12-nb-2026-tt1-q21",
+      "subjectId": "biology",
+      "topicId": "bio12-t02",
+      "questionTypeId": "bio12-qt11",
+      "content": "Trong giờ thực hành, học sinh quan sát NST trên 2 tiêu bản cố định tế bào người và vẽ lại như hình bên (H1: tiêu bản 1, H2: tiêu bản 2).",
+      "media": [
+        {
+          "id": "bio12-nb-2026-tt1-q21-p2-q03-karyotypes",
+          "type": "diagram",
+          "src": "exams/grade12/biology/bio12-nb-2026-tt1/diagrams/p2-q03-karyotypes.webp",
+          "alt": "Hai bộ NST người: H1 bình thường (46,XY) và H2 có 3 NST ở cặp số 21 (47,XY,+21)",
+          "width": 531,
+          "height": 196
+        }
+      ],
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "Ninh Bình",
+      "year": 2026,
+      "responseType": "true_false_cluster",
+      "points": 1,
+      "outcomeIds": [
+        "out-bio12-m2-06"
+      ],
+      "competency": "biological_inquiry",
+      "cognitiveLevel": "understanding",
+      "estimatedSeconds": 180,
+      "correctAnswer": "a: Đ; b: S; c: S; d: S",
+      "acceptedAnswers": [
+        "a: Đ; b: S; c: S; d: S",
+        "ĐSSS",
+        "DSSS"
+      ],
+      "validatorType": "exact",
+      "answerSchema": {
+        "type": "true-false-cluster",
+        "proofImageRequired": false,
+        "autoCheckMode": "exact",
+        "scoringMode": "per_field",
+        "fieldWeights": {
+          "a": 1,
+          "b": 1,
+          "c": 1,
+          "d": 1
+        },
+        "fields": [
+          {
+            "key": "a",
+            "label": "a) Tiêu bản 1 là tế bào bình thường, tiêu bản 2 là tế bào đột biến số lượng NST.",
+            "valueType": "choice",
+            "required": true
+          },
+          {
+            "key": "b",
+            "label": "b) Tiêu bản 2 là tế bào của người mắc hội chứng Klinefelter.",
+            "valueType": "choice",
+            "required": true
+          },
+          {
+            "key": "c",
+            "label": "c) Nếu 1 tế bào có bộ NST giống tiêu bản 1 phân bào bị rối loạn phân chia ở tất cả các cặp NST thì tạo ra tế bào có bộ NST giống tiêu bản 2.",
+            "valueType": "choice",
+            "required": true
+          },
+          {
+            "key": "d",
+            "label": "d) Một người nam có bộ NST giống tiêu bản 2 kết hôn với người vợ bình thường có khả năng sinh con bình thường với xác suất cao.",
+            "valueType": "choice",
+            "required": true
+          }
+        ]
+      },
+      "correctFinalAnswer": {
+        "a": "Đ",
+        "b": "S",
+        "c": "S",
+        "d": "S"
+      },
+      "acceptedFinalAnswers": [
+        {
+          "a": "Đ",
+          "b": "S",
+          "c": "S",
+          "d": "S"
+        },
+        {
+          "a": "D",
+          "b": "S",
+          "c": "S",
+          "d": "S"
+        }
+      ]
+    },
+    {
+      "id": "bio12-nb-2026-tt1-q22",
+      "subjectId": "biology",
+      "topicId": "bio12-t02",
+      "questionTypeId": "bio12-qt10",
+      "content": "Một nhóm nghiên cứu tiến hành 4 phép lai trên ruồi giấm (mỗi tính trạng do 1 gene có 2 allele trội lặn hoàn toàn trên NST thường quy định):\n\n| Phép lai | Bố, mẹ | Kết quả kiểu hình đời con |\n| :---: | :--- | :--- |\n| 1 | ♂ thân xám, cánh cụt × ♀ thân đen, cánh dài | 100% thân xám, cánh dài |\n| 2 | ♀ $F_1$ (phép lai 1) × ♂ thân đen, cánh cụt | 239 xám cụt : 242 đen dài : 59 đen cụt : 61 xám dài |\n| 3 | ♂ $F_1$ (phép lai 1) × ♀ thân đen, cánh cụt | 442 xám cụt : 439 đen dài |\n| 4 | ♀ $F_1$ (phép lai 1) × ♂ thân xám, cánh dài | 4 loại kiểu hình, đen cụt chiếm 5% |",
+      "difficulty": "hard",
+      "sourceType": "official_exam",
+      "province": "Ninh Bình",
+      "year": 2026,
+      "responseType": "true_false_cluster",
+      "points": 1,
+      "outcomeIds": [
+        "out-bio12-m2-05"
+      ],
+      "competency": "biological_inquiry",
+      "cognitiveLevel": "application",
+      "estimatedSeconds": 180,
+      "correctAnswer": "a: Đ; b: S; c: Đ; d: S",
+      "acceptedAnswers": [
+        "a: Đ; b: S; c: Đ; d: S",
+        "ĐSĐS",
+        "DSDS"
+      ],
+      "validatorType": "exact",
+      "answerSchema": {
+        "type": "true-false-cluster",
+        "proofImageRequired": false,
+        "autoCheckMode": "exact",
+        "scoringMode": "per_field",
+        "fieldWeights": {
+          "a": 1,
+          "b": 1,
+          "c": 1,
+          "d": 1
+        },
+        "fields": [
+          {
+            "key": "a",
+            "label": "a) Các phép lai nhằm mục đích xác định quy luật di truyền chi phối các tính trạng.",
+            "valueType": "choice",
+            "required": true
+          },
+          {
+            "key": "b",
+            "label": "b) Tần số hoán vị gene giữa các gene quy định tính trạng đang xét chỉ xác định được từ kết quả phép lai 4.",
+            "valueType": "choice",
+            "required": true
+          },
+          {
+            "key": "c",
+            "label": "c) Từ kết quả phép lai 3 cho phép nhận định ở con ♂ F₁ các gene quy định các tính trạng đang xét liên kết gene.",
+            "valueType": "choice",
+            "required": true
+          },
+          {
+            "key": "d",
+            "label": "d) Nếu dựa vào kết quả của các phép lai để xây dựng bản đồ di truyền thì khoảng cách giữa gene quy định màu thân và gene quy định dạng cánh là 10 cM.",
+            "valueType": "choice",
+            "required": true
+          }
+        ]
+      },
+      "correctFinalAnswer": {
+        "a": "Đ",
+        "b": "S",
+        "c": "Đ",
+        "d": "S"
+      },
+      "acceptedFinalAnswers": [
+        {
+          "a": "Đ",
+          "b": "S",
+          "c": "Đ",
+          "d": "S"
+        },
+        {
+          "a": "D",
+          "b": "S",
+          "c": "D",
+          "d": "S"
+        }
+      ]
+    },
+    {
+      "id": "bio12-nb-2026-tt1-q23",
+      "subjectId": "biology",
+      "topicId": "bio12-t01",
+      "questionTypeId": "bio12-qt05",
+      "content": "Cho các bước chính trong quy trình tạo bò chuyển gene tổng hợp r-protein của người ở tuyến sữa:\n1. Thụ tinh in vitro (trong ống nghiệm).\n2. Cấy phôi vào ống dẫn trứng của con bò mẹ.\n3. Tiêm gene sản xuất r-protein của người vào hợp tử.\n4. Cho hợp tử phát triển thành phôi.\n\nHãy viết liền các chữ số theo trình tự đúng của quy trình.",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Ninh Bình",
+      "year": 2026,
+      "responseType": "short_answer",
+      "points": 0.25,
+      "outcomeIds": [
+        "out-bio12-m1-05"
+      ],
+      "competency": "biological_application",
+      "cognitiveLevel": "application",
+      "estimatedSeconds": 120,
+      "correctAnswer": "1342",
+      "acceptedAnswers": [
+        "1342"
+      ],
+      "validatorType": "number"
+    },
+    {
+      "id": "bio12-nb-2026-tt1-q24",
+      "subjectId": "biology",
+      "topicId": "bio12-t01",
+      "questionTypeId": "bio12-qt02",
+      "content": "Bảng dưới đây cho biết các codon mã hóa các amino acid tương ứng (1–6):\n\n| Codon | 5'-GGG-3' | 5'-CCC-3' | 5'-GCU-3' | 5'-CGA-3' | 5'-UCG-3' | 5'-AGC-3' |\n| :--- | :---: | :---: | :---: | :---: | :---: | :---: |\n| Amino acid | 1 | 2 | 3 | 4 | 5 | 6 |\n\nMột đoạn mạch khuôn DNA ở vi khuẩn có trình tự **3'-GGGCCCAGCCGA-5'**. Trình tự 4 amino acid được mã hóa là gì? (Viết liền các chữ số)",
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "Ninh Bình",
+      "year": 2026,
+      "responseType": "short_answer",
+      "points": 0.25,
+      "outcomeIds": [
+        "out-bio12-m1-02"
+      ],
+      "competency": "biological_application",
+      "cognitiveLevel": "application",
+      "estimatedSeconds": 120,
+      "correctAnswer": "2153",
+      "acceptedAnswers": [
+        "2153"
+      ],
+      "validatorType": "number"
+    },
+    {
+      "id": "bio12-nb-2026-tt1-q25",
+      "subjectId": "biology",
+      "topicId": "bio12-t01",
+      "questionTypeId": "bio12-qt04",
+      "content": "Ở một loài thực vật lưỡng bội, xét 2 cặp gene A, a và B, b phân li độc lập; trong đó allele A bị đột biến thành allele a (lặn), allele b bị đột biến thành allele B (trội). Cho các cá thể: 1. AABB; 2. AABb; 3. AaBb; 4. Aabb; 5. aabb; 6. AAbb. Những cá thể nào là thể đột biến? (Viết liền các chữ số từ bé đến lớn)",
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "Ninh Bình",
+      "year": 2026,
+      "responseType": "short_answer",
+      "points": 0.25,
+      "outcomeIds": [
+        "out-bio12-m1-04"
+      ],
+      "competency": "biological_application",
+      "cognitiveLevel": "application",
+      "estimatedSeconds": 120,
+      "correctAnswer": "1235",
+      "acceptedAnswers": [
+        "1235"
+      ],
+      "validatorType": "number"
+    },
+    {
+      "id": "bio12-nb-2026-tt1-q26",
+      "subjectId": "biology",
+      "topicId": "bio12-t02",
+      "questionTypeId": "bio12-qt07",
+      "content": "Ở đậu Hà Lan, allele A (hoa tím) trội hoàn toàn so với allele a (hoa trắng). Cho cây hoa tím thuần chủng lai với cây hoa trắng được F₁; F₁ tự thụ phấn thu được 4800 cây F₂ (75% hoa tím : 25% hoa trắng). Trong số các cây hoa tím ở F₂, số lượng cây khi tự thụ phấn cho F₃ không xuất hiện cây hoa trắng là bao nhiêu?",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Ninh Bình",
+      "year": 2026,
+      "responseType": "short_answer",
+      "points": 0.25,
+      "outcomeIds": [
+        "out-bio12-m2-02"
+      ],
+      "competency": "biological_application",
+      "cognitiveLevel": "application",
+      "estimatedSeconds": 120,
+      "correctAnswer": "1200",
+      "acceptedAnswers": [
+        "1200"
+      ],
+      "validatorType": "number"
+    },
+    {
+      "id": "bio12-nb-2026-tt1-q27",
+      "subjectId": "biology",
+      "topicId": "bio12-t02",
+      "questionTypeId": "bio12-qt08",
+      "content": "Một loài thực vật có hình dạng quả do 2 cặp gene A, a và B, b phân li độc lập quy định theo sơ đồ hình bên (A, B có chức năng; a, b mất chức năng). Khi cho cây quả dẹt dị hợp 2 cặp gene ($AaBb$) giao phấn với cây quả dài ($aabb$), đời con thu được tỉ lệ cây quả dạng dẹt là bao nhiêu? (làm tròn hai chữ số thập phân)",
+      "media": [
+        {
+          "id": "bio12-nb-2026-tt1-q27-p3-q05-fruit-shape-pathway",
+          "type": "diagram",
+          "src": "exams/grade12/biology/bio12-nb-2026-tt1/diagrams/p3-q05-fruit-shape-pathway.webp",
+          "alt": "Sơ đồ tương tác gene A, B tạo dạng quả dẹt (A-B-), hình cầu (A-bb, aaB-) và quả dài (aabb)",
+          "width": 492,
+          "height": 226
+        }
+      ],
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "Ninh Bình",
+      "year": 2026,
+      "responseType": "short_answer",
+      "points": 0.25,
+      "outcomeIds": [
+        "out-bio12-m2-03"
+      ],
+      "competency": "biological_application",
+      "cognitiveLevel": "application",
+      "estimatedSeconds": 120,
+      "correctAnswer": "0,25",
+      "acceptedAnswers": [
+        "0,25",
+        "0.25"
+      ],
+      "validatorType": "number"
+    },
+    {
+      "id": "bio12-nb-2026-tt1-q28",
+      "subjectId": "biology",
+      "topicId": "bio12-t02",
+      "questionTypeId": "bio12-qt11",
+      "content": "Cho 5 hình dưới đây (đánh số từ 1 đến 5), mỗi hình mô tả 1 cặp NST với các chữ cái X, Y, Z là các gene nằm trên NST. Hãy chỉ ra những hình mô tả **không đúng** trình tự các gene nằm trên cặp NST tương đồng của tế bào sinh dưỡng bình thường. (Viết liền các chữ số từ nhỏ đến lớn)",
+      "media": [
+        {
+          "id": "bio12-nb-2026-tt1-q28-p3-q06-chromosome-gene-order",
+          "type": "diagram",
+          "src": "exams/grade12/biology/bio12-nb-2026-tt1/diagrams/p3-q06-chromosome-gene-order.webp",
+          "alt": "Năm cặp NST đánh số 1–5 mô tả trật tự các gene X, Y, Z trên hai chiếc tương đồng",
+          "width": 485,
+          "height": 113
+        }
+      ],
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Ninh Bình",
+      "year": 2026,
+      "responseType": "short_answer",
+      "points": 0.25,
+      "outcomeIds": [
+        "out-bio12-m2-06"
+      ],
+      "competency": "biological_application",
+      "cognitiveLevel": "application",
+      "estimatedSeconds": 120,
+      "correctAnswer": "1235",
+      "acceptedAnswers": [
+        "1235"
+      ],
+      "validatorType": "number"
+    }
+  ],
+  "solutions": [
+    {
+      "id": "sol-bio12-nb-2026-tt1-q01",
+      "questionId": "bio12-nb-2026-tt1-q01",
+      "recognition": "Nhớ vai trò từng hóa chất trong bài thực hành tách chiết DNA.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Đối chiếu",
+          "explanation": "Chất tẩy rửa (nước rửa chén/SDS) phá vỡ lớp phospholipid của màng tế bào và màng nhân để giải phóng DNA."
+        }
+      ],
+      "finalAnswer": "A",
+      "commonMistakes": [
+        "Đọc kỹ yêu cầu câu hỏi, đặc biệt các từ khóa phủ định như “không”, “sai”."
+      ],
+      "reviewSuggestions": [
+        "Ôn lại lý thuyết trọng tâm tương ứng trong Lộ trình học Sinh học 12."
+      ]
+    },
+    {
+      "id": "sol-bio12-nb-2026-tt1-q02",
+      "questionId": "bio12-nb-2026-tt1-q02",
+      "recognition": "Lai giữa hai loài khác nhau (ngựa và lừa) là lai xa.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Phân loại",
+          "explanation": "Ngựa và lừa thuộc hai loài khác nhau nên con la là kết quả của phương pháp lai xa (bất thụ)."
+        }
+      ],
+      "finalAnswer": "A",
+      "commonMistakes": [
+        "Đọc kỹ yêu cầu câu hỏi, đặc biệt các từ khóa phủ định như “không”, “sai”."
+      ],
+      "reviewSuggestions": [
+        "Ôn lại lý thuyết trọng tâm tương ứng trong Lộ trình học Sinh học 12."
+      ]
+    },
+    {
+      "id": "sol-bio12-nb-2026-tt1-q03",
+      "questionId": "bio12-nb-2026-tt1-q03",
+      "recognition": "Thể đa bội lẻ ($3n$) thường bất thụ nên tạo quả không hạt.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Nhận diện",
+          "explanation": "Dưa hấu không hạt, nho không hạt là thể tam bội ($3n$)."
+        }
+      ],
+      "finalAnswer": "B",
+      "commonMistakes": [
+        "Đọc kỹ yêu cầu câu hỏi, đặc biệt các từ khóa phủ định như “không”, “sai”."
+      ],
+      "reviewSuggestions": [
+        "Ôn lại lý thuyết trọng tâm tương ứng trong Lộ trình học Sinh học 12."
+      ]
+    },
+    {
+      "id": "sol-bio12-nb-2026-tt1-q04",
+      "questionId": "bio12-nb-2026-tt1-q04",
+      "recognition": "Cặp G–C có 3 liên kết hydrogen, cặp A–T có 2 liên kết hydrogen.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Tính thay đổi",
+          "explanation": "Thêm 1 cặp G–C làm số liên kết hydrogen tăng thêm 3."
+        }
+      ],
+      "finalAnswer": "A",
+      "commonMistakes": [
+        "Đọc kỹ yêu cầu câu hỏi, đặc biệt các từ khóa phủ định như “không”, “sai”."
+      ],
+      "reviewSuggestions": [
+        "Ôn lại lý thuyết trọng tâm tương ứng trong Lộ trình học Sinh học 12."
+      ]
+    },
+    {
+      "id": "sol-bio12-nb-2026-tt1-q05",
+      "questionId": "bio12-nb-2026-tt1-q05",
+      "recognition": "Gene ở ti thể và lục lạp thuộc di truyền ngoài nhân (dòng mẹ).",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Nhận diện",
+          "explanation": "Đột biến gene trên DNA ti thể tuân theo quy luật di truyền gene ngoài nhân."
+        }
+      ],
+      "finalAnswer": "C",
+      "commonMistakes": [
+        "Đọc kỹ yêu cầu câu hỏi, đặc biệt các từ khóa phủ định như “không”, “sai”."
+      ],
+      "reviewSuggestions": [
+        "Ôn lại lý thuyết trọng tâm tương ứng trong Lộ trình học Sinh học 12."
+      ]
+    },
+    {
+      "id": "sol-bio12-nb-2026-tt1-q06",
+      "questionId": "bio12-nb-2026-tt1-q06",
+      "recognition": "Dịch mã sử dụng mRNA (khuôn), tRNA (vận chuyển) và rRNA (cấu tạo ribosome).",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Loại trừ",
+          "explanation": "DNA chỉ làm khuôn cho phiên mã, không tham gia trực tiếp vào quá trình dịch mã."
+        }
+      ],
+      "finalAnswer": "D",
+      "commonMistakes": [
+        "Đọc kỹ yêu cầu câu hỏi, đặc biệt các từ khóa phủ định như “không”, “sai”."
+      ],
+      "reviewSuggestions": [
+        "Ôn lại lý thuyết trọng tâm tương ứng trong Lộ trình học Sinh học 12."
+      ]
+    },
+    {
+      "id": "sol-bio12-nb-2026-tt1-q07",
+      "questionId": "bio12-nb-2026-tt1-q07",
+      "recognition": "Phép lai phân tích (lai với cá thể đồng hợp lặn) kiểm chứng tỉ lệ giao tử của cá thể trội.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Đối chiếu",
+          "explanation": "Mendel dùng phép lai phân tích để kiểm tra sự phân li của các cặp allele ở cơ thể dị hợp F₁."
+        }
+      ],
+      "finalAnswer": "B",
+      "commonMistakes": [
+        "Đọc kỹ yêu cầu câu hỏi, đặc biệt các từ khóa phủ định như “không”, “sai”."
+      ],
+      "reviewSuggestions": [
+        "Ôn lại lý thuyết trọng tâm tương ứng trong Lộ trình học Sinh học 12."
+      ]
+    },
+    {
+      "id": "sol-bio12-nb-2026-tt1-q08",
+      "questionId": "bio12-nb-2026-tt1-q08",
+      "recognition": "Thường biến màu lông theo mùa ở cáo tuyết Bắc Cực.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Nhận diện",
+          "explanation": "Nhiệt độ môi trường thay đổi theo mùa làm thay đổi sự biểu hiện enzyme tổng hợp sắc tố lông (thường biến)."
+        }
+      ],
+      "finalAnswer": "A",
+      "commonMistakes": [
+        "Đọc kỹ yêu cầu câu hỏi, đặc biệt các từ khóa phủ định như “không”, “sai”."
+      ],
+      "reviewSuggestions": [
+        "Ôn lại lý thuyết trọng tâm tương ứng trong Lộ trình học Sinh học 12."
+      ]
+    },
+    {
+      "id": "sol-bio12-nb-2026-tt1-q09",
+      "questionId": "bio12-nb-2026-tt1-q09",
+      "recognition": "DNA/bào quan ngoài nhân phân chia NGẪU NHIÊN (không đồng đều) trong phân bào.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Xác định câu sai",
+          "explanation": "Trong giảm phân và nguyên phân, các lục lạp phân chia **ngẫu nhiên, không đồng đều** về các tế bào con → A sai."
+        }
+      ],
+      "finalAnswer": "A",
+      "commonMistakes": [
+        "Đọc kỹ yêu cầu câu hỏi, đặc biệt các từ khóa phủ định như “không”, “sai”."
+      ],
+      "reviewSuggestions": [
+        "Ôn lại lý thuyết trọng tâm tương ứng trong Lộ trình học Sinh học 12."
+      ]
+    },
+    {
+      "id": "sol-bio12-nb-2026-tt1-q10",
+      "questionId": "bio12-nb-2026-tt1-q10",
+      "recognition": "Định nghĩa mức phản ứng của kiểu gene.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Điền từ khóa",
+          "explanation": "Mức phản ứng là tập hợp các **kiểu hình** của cùng một **kiểu gene** (kiểu gene giống nhau) tương ứng với các môi trường khác nhau."
+        }
+      ],
+      "finalAnswer": "D",
+      "commonMistakes": [
+        "Đọc kỹ yêu cầu câu hỏi, đặc biệt các từ khóa phủ định như “không”, “sai”."
+      ],
+      "reviewSuggestions": [
+        "Ôn lại lý thuyết trọng tâm tương ứng trong Lộ trình học Sinh học 12."
+      ]
+    },
+    {
+      "id": "sol-bio12-nb-2026-tt1-q11",
+      "questionId": "bio12-nb-2026-tt1-q11",
+      "recognition": "Phân biệt lai hữu tính truyền thống với công nghệ DNA tái tổ hợp (chuyển gene).",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Loại trừ",
+          "explanation": "A, C, D là sinh vật biến đổi gene (chuyển gene). B (bò lai Sind) là thành tựu lai hữu tính."
+        }
+      ],
+      "finalAnswer": "B",
+      "commonMistakes": [
+        "Đọc kỹ yêu cầu câu hỏi, đặc biệt các từ khóa phủ định như “không”, “sai”."
+      ],
+      "reviewSuggestions": [
+        "Ôn lại lý thuyết trọng tâm tương ứng trong Lộ trình học Sinh học 12."
+      ]
+    },
+    {
+      "id": "sol-bio12-nb-2026-tt1-q12",
+      "questionId": "bio12-nb-2026-tt1-q12",
+      "recognition": "Nhiều codon cùng mã hóa 1 amino acid gọi là tính thoái hóa.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Đối chiếu",
+          "explanation": "6 bộ ba cùng mã hóa leucine minh họa tính thoái hóa của mã di truyền."
+        }
+      ],
+      "finalAnswer": "A",
+      "commonMistakes": [
+        "Đọc kỹ yêu cầu câu hỏi, đặc biệt các từ khóa phủ định như “không”, “sai”."
+      ],
+      "reviewSuggestions": [
+        "Ôn lại lý thuyết trọng tâm tương ứng trong Lộ trình học Sinh học 12."
+      ]
+    },
+    {
+      "id": "sol-bio12-nb-2026-tt1-q13",
+      "questionId": "bio12-nb-2026-tt1-q13",
+      "recognition": "Ở chim/gà, giới đực đồng giao tử (ZZ), giới cái dị giao tử (ZW).",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Nhớ quy ước",
+          "explanation": "Chim và bướm có cơ chế ZZ (đực) – ZW (cái), nên gà mái là ZW."
+        }
+      ],
+      "finalAnswer": "C",
+      "commonMistakes": [
+        "Đọc kỹ yêu cầu câu hỏi, đặc biệt các từ khóa phủ định như “không”, “sai”."
+      ],
+      "reviewSuggestions": [
+        "Ôn lại lý thuyết trọng tâm tương ứng trong Lộ trình học Sinh học 12."
+      ]
+    },
+    {
+      "id": "sol-bio12-nb-2026-tt1-q14",
+      "questionId": "bio12-nb-2026-tt1-q14",
+      "recognition": "RNA → cDNA gọi là phiên mã ngược (reverse transcription).",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Nhận diện",
+          "explanation": "Enzyme phiên mã ngược sử dụng khuôn RNA để tổng hợp DNA bổ sung (cDNA)."
+        }
+      ],
+      "finalAnswer": "C",
+      "commonMistakes": [
+        "Đọc kỹ yêu cầu câu hỏi, đặc biệt các từ khóa phủ định như “không”, “sai”."
+      ],
+      "reviewSuggestions": [
+        "Ôn lại lý thuyết trọng tâm tương ứng trong Lộ trình học Sinh học 12."
+      ]
+    },
+    {
+      "id": "sol-bio12-nb-2026-tt1-q15",
+      "questionId": "bio12-nb-2026-tt1-q15",
+      "recognition": "Sự biến đổi kiểu hình của cùng một cơ thể theo môi trường là thường biến.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Phân biệt",
+          "explanation": "Màu hoa thay đổi trực tiếp trên cùng một cây theo cường độ ánh sáng/nhiệt độ trong ngày mà không đổi kiểu gene là thường biến."
+        }
+      ],
+      "finalAnswer": "C",
+      "commonMistakes": [
+        "Đọc kỹ yêu cầu câu hỏi, đặc biệt các từ khóa phủ định như “không”, “sai”."
+      ],
+      "reviewSuggestions": [
+        "Ôn lại lý thuyết trọng tâm tương ứng trong Lộ trình học Sinh học 12."
+      ]
+    },
+    {
+      "id": "sol-bio12-nb-2026-tt1-q16",
+      "questionId": "bio12-nb-2026-tt1-q16",
+      "recognition": "Tập hợp kiểu hình của một kiểu gene trước các điều kiện môi trường là mức phản ứng.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Đánh giá",
+          "explanation": "pH không làm đổi kiểu gene (D sai) và màu hoa vẫn phụ thuộc kiểu gene (A sai). Các cây có cùng kiểu gene nên tập hợp xanh, tím, hồng, đỏ chính là mức phản ứng (C đúng)."
+        }
+      ],
+      "finalAnswer": "C",
+      "commonMistakes": [
+        "Đọc kỹ yêu cầu câu hỏi, đặc biệt các từ khóa phủ định như “không”, “sai”."
+      ],
+      "reviewSuggestions": [
+        "Ôn lại lý thuyết trọng tâm tương ứng trong Lộ trình học Sinh học 12."
+      ]
+    },
+    {
+      "id": "sol-bio12-nb-2026-tt1-q17",
+      "questionId": "bio12-nb-2026-tt1-q17",
+      "recognition": "Số lượng gene trên 1 NST tăng mà không đổi NST khác là lặp đoạn.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Loại trừ",
+          "explanation": "Mất đoạn làm giảm số gene; đảo đoạn và chuyển đoạn trong 1 NST giữ nguyên số lượng gene. Lặp đoạn làm tăng số lượng gene."
+        }
+      ],
+      "finalAnswer": "B",
+      "commonMistakes": [
+        "Đọc kỹ yêu cầu câu hỏi, đặc biệt các từ khóa phủ định như “không”, “sai”."
+      ],
+      "reviewSuggestions": [
+        "Ôn lại lý thuyết trọng tâm tương ứng trong Lộ trình học Sinh học 12."
+      ]
+    },
+    {
+      "id": "sol-bio12-nb-2026-tt1-q18",
+      "questionId": "bio12-nb-2026-tt1-q18",
+      "recognition": "Gene trên NST giới tính quy định tính trạng thường tuân theo di truyền liên kết với giới tính.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Nhận diện",
+          "explanation": "Thí nghiệm của Morgan về màu mắt ruồi giấm trên NST X là ví dụ kinh điển của di truyền liên kết với giới tính."
+        }
+      ],
+      "finalAnswer": "D",
+      "commonMistakes": [
+        "Đọc kỹ yêu cầu câu hỏi, đặc biệt các từ khóa phủ định như “không”, “sai”."
+      ],
+      "reviewSuggestions": [
+        "Ôn lại lý thuyết trọng tâm tương ứng trong Lộ trình học Sinh học 12."
+      ]
+    },
+    {
+      "id": "sol-bio12-nb-2026-tt1-q19",
+      "questionId": "bio12-nb-2026-tt1-q19",
+      "recognition": "Phân biệt sinh vật nhân thực (có màng nhân) và tính thoái hóa của mã di truyền.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "a) Đúng",
+          "explanation": "(1) DNA → DNA (tự nhân đôi); (2) DNA → mRNA (phiên mã); (3) mRNA → polypeptide (dịch mã)."
+        },
+        {
+          "order": 2,
+          "title": "b) Đúng",
+          "explanation": "Tái bản DNA tuân theo nguyên tắc bổ sung và bán bảo toàn."
+        },
+        {
+          "order": 3,
+          "title": "c) Sai",
+          "explanation": "Ở sinh vật nhân thực có màng nhân ngăn cách nên phiên mã ở nhân phải xong rồi mới ra tế bào chất dịch mã (không đồng thời)."
+        },
+        {
+          "order": 4,
+          "title": "d) Sai",
+          "explanation": "Do mã di truyền có tính thoái hóa, một loại amino acid có thể được vận chuyển bởi nhiều loại tRNA mang anticodon khác nhau nên số loại tRNA có thể nhiều hơn 15."
+        }
+      ],
+      "finalAnswer": "a: Đ; b: Đ; c: S; d: S",
+      "commonMistakes": [
+        "Phân tích độc lập từng mệnh đề a, b, c, d và bám sát số liệu/hình vẽ đề bài."
+      ],
+      "reviewSuggestions": [
+        "Đối chiếu lại cơ chế sinh học phân tử, quy luật di truyền và số liệu bảng/đồ thị."
+      ]
+    },
+    {
+      "id": "sol-bio12-nb-2026-tt1-q20",
+      "questionId": "bio12-nb-2026-tt1-q20",
+      "recognition": "Nắm vững cấu trúc operon của vi khuẩn (polycistronic mRNA, vai trò P, O, R).",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "a) Sai",
+          "explanation": "P (Promoter) là nơi RNA polymerase bám vào khởi đầu phiên mã; O (Operator) mới là nơi gắn protein ức chế."
+        },
+        {
+          "order": 2,
+          "title": "b) Đúng",
+          "explanation": "Mọi gene trên cùng một phân tử DNA vòng vi khuẩn nhân đôi cùng số lần."
+        },
+        {
+          "order": 3,
+          "title": "c) Sai",
+          "explanation": "Các gene cấu trúc E, F, G trong cùng operon được phiên mã chung tạo ra **1 phân tử mRNA** mang nhiều vùng mã hóa."
+        },
+        {
+          "order": 4,
+          "title": "d) Đúng",
+          "explanation": "Nếu đột biến làm gene R không tạo protein ức chế hoặc mất khả năng bám vào O thì operon phiên mã liên tục, tăng lượng protein G."
+        }
+      ],
+      "finalAnswer": "a: S; b: Đ; c: S; d: Đ",
+      "commonMistakes": [
+        "Phân tích độc lập từng mệnh đề a, b, c, d và bám sát số liệu/hình vẽ đề bài."
+      ],
+      "reviewSuggestions": [
+        "Đối chiếu lại cơ chế sinh học phân tử, quy luật di truyền và số liệu bảng/đồ thị."
+      ]
+    },
+    {
+      "id": "sol-bio12-nb-2026-tt1-q21",
+      "questionId": "bio12-nb-2026-tt1-q21",
+      "recognition": "Quan sát cặp số 21 ở H2 có 3 chiếc (hội chứng Down), cặp 23 bình thường (XY).",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "a) Đúng",
+          "explanation": "H1 có 46 NST bình thường; H2 có 47 NST (thừa 1 NST số 21)."
+        },
+        {
+          "order": 2,
+          "title": "b) Sai",
+          "explanation": "H2 thừa 1 NST thường cặp 21 là hội chứng Down (không phải Klinefelter XXY)."
+        },
+        {
+          "order": 3,
+          "title": "c) Sai",
+          "explanation": "Rối loạn ở tất cả các cặp tạo thể đa bội ($4n$), không phải thể ba ở riêng cặp 21 ($2n+1$)."
+        },
+        {
+          "order": 4,
+          "title": "d) Sai",
+          "explanation": "Người nam mắc hội chứng Down thường vô sinh hoặc có nguy cơ rất cao truyền bất thường NST cho đời con."
+        }
+      ],
+      "finalAnswer": "a: Đ; b: S; c: S; d: S",
+      "commonMistakes": [
+        "Phân tích độc lập từng mệnh đề a, b, c, d và bám sát số liệu/hình vẽ đề bài."
+      ],
+      "reviewSuggestions": [
+        "Đối chiếu lại cơ chế sinh học phân tử, quy luật di truyền và số liệu bảng/đồ thị."
+      ]
+    },
+    {
+      "id": "sol-bio12-nb-2026-tt1-q22",
+      "questionId": "bio12-nb-2026-tt1-q22",
+      "recognition": "Phép lai 2 (lai phân tích ruồi cái F₁) cho phép tính thẳng tần số hoán vị $f$.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "a) Đúng",
+          "explanation": "Chuỗi phép lai phân tích ở 2 giới kiểm tra quy luật phân li độc lập, liên kết hay hoán vị gene."
+        },
+        {
+          "order": 2,
+          "title": "b) Sai",
+          "explanation": "Phép lai 2 đã tính trực tiếp được $f = \\frac{59+61}{239+242+59+61} = \\frac{120}{601} \\approx 20\\%$ (không phải chỉ phép lai 4)."
+        },
+        {
+          "order": 3,
+          "title": "c) Đúng",
+          "explanation": "Phép lai phân tích ♂ F₁ chỉ thu được 2 kiểu hình giống P (1:1) → liên kết hoàn toàn ở ruồi đực."
+        },
+        {
+          "order": 4,
+          "title": "d) Sai",
+          "explanation": "Tần số hoán vị $f = 20\\%$ nên khoảng cách hai gene là **20 cM** (không phải 10 cM)."
+        }
+      ],
+      "finalAnswer": "a: Đ; b: S; c: Đ; d: S",
+      "commonMistakes": [
+        "Phân tích độc lập từng mệnh đề a, b, c, d và bám sát số liệu/hình vẽ đề bài."
+      ],
+      "reviewSuggestions": [
+        "Đối chiếu lại cơ chế sinh học phân tử, quy luật di truyền và số liệu bảng/đồ thị."
+      ]
+    },
+    {
+      "id": "sol-bio12-nb-2026-tt1-q23",
+      "questionId": "bio12-nb-2026-tt1-q23",
+      "recognition": "Thụ tinh → vi tiêm gene vào hợp tử → nuôi phát triển thành phôi → cấy phôi vào bò mẹ.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Sắp xếp",
+          "explanation": "Trình tự đúng: 1 → 3 → 4 → 2 (**1342**)."
+        }
+      ],
+      "finalAnswer": "1342",
+      "commonMistakes": [
+        "Không làm tròn các bước trung gian; kiểm tra đúng định dạng làm tròn hoặc thứ tự chữ số đề yêu cầu."
+      ],
+      "reviewSuggestions": [
+        "Luyện lại các bài tập tính toán xác suất, tần số allele và sinh thái học tương ứng."
+      ]
+    },
+    {
+      "id": "sol-bio12-nb-2026-tt1-q24",
+      "questionId": "bio12-nb-2026-tt1-q24",
+      "recognition": "Phiên mã theo nguyên tắc bổ sung tạo mRNA chiều 5'→3' rồi tra bảng.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Phiên mã & dịch mã",
+          "explanation": "mRNA: 5'-CCC-GGG-UCG-GCU-3'. Tra bảng: CCC → 2, GGG → 1, UCG → 5, GCU → 3 ⇒ **2153**."
+        }
+      ],
+      "finalAnswer": "2153",
+      "commonMistakes": [
+        "Không làm tròn các bước trung gian; kiểm tra đúng định dạng làm tròn hoặc thứ tự chữ số đề yêu cầu."
+      ],
+      "reviewSuggestions": [
+        "Luyện lại các bài tập tính toán xác suất, tần số allele và sinh thái học tương ứng."
+      ]
+    },
+    {
+      "id": "sol-bio12-nb-2026-tt1-q25",
+      "questionId": "bio12-nb-2026-tt1-q25",
+      "recognition": "Thể đột biến là cá thể mang gene đột biến ĐÃ biểu hiện ra kiểu hình ($aa$ hoặc $B\\_$).",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Lọc kiểu gene biểu hiện",
+          "explanation": "Cần có $aa$ hoặc $B\\_$: (1) AABB ✓, (2) AABb ✓, (3) AaBb ✓, (4) Aabb ✗, (5) aabb ✓, (6) AAbb ✗ ⇒ **1235**."
+        }
+      ],
+      "finalAnswer": "1235",
+      "commonMistakes": [
+        "Không làm tròn các bước trung gian; kiểm tra đúng định dạng làm tròn hoặc thứ tự chữ số đề yêu cầu."
+      ],
+      "reviewSuggestions": [
+        "Luyện lại các bài tập tính toán xác suất, tần số allele và sinh thái học tương ứng."
+      ]
+    },
+    {
+      "id": "sol-bio12-nb-2026-tt1-q26",
+      "questionId": "bio12-nb-2026-tt1-q26",
+      "recognition": "Cây hoa tím thuần chủng $AA$ chiếm $\\frac{1}{4}$ tổng số F₂.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Tính số lượng",
+          "explanation": "F₂ gồm $\\frac{1}{4}AA : \\frac{2}{4}Aa : \\frac{1}{4}aa$. Số cây $AA$ là $4800 \\times \\frac{1}{4} = 1200$ cây."
+        }
+      ],
+      "finalAnswer": "1200",
+      "commonMistakes": [
+        "Không làm tròn các bước trung gian; kiểm tra đúng định dạng làm tròn hoặc thứ tự chữ số đề yêu cầu."
+      ],
+      "reviewSuggestions": [
+        "Luyện lại các bài tập tính toán xác suất, tần số allele và sinh thái học tương ứng."
+      ]
+    },
+    {
+      "id": "sol-bio12-nb-2026-tt1-q27",
+      "questionId": "bio12-nb-2026-tt1-q27",
+      "recognition": "Quả dẹt có kiểu gene $A\\_B\\_$; lai phân tích $AaBb \\times aabb$ cho 4 kiểu gene tỉ lệ bằng nhau.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Tính tỉ lệ $A\\_B\\_$ ở đời con",
+          "explanation": "$AaBb \\times aabb \\to \\frac{1}{4}AaBb : \\frac{1}{4}Aabb : \\frac{1}{4}aaBb : \\frac{1}{4}aabb$. Tỉ lệ quả dẹt ($AaBb$) là $\\frac{1}{4} = 0{,}25$."
+        }
+      ],
+      "finalAnswer": "0,25",
+      "commonMistakes": [
+        "Không làm tròn các bước trung gian; kiểm tra đúng định dạng làm tròn hoặc thứ tự chữ số đề yêu cầu."
+      ],
+      "reviewSuggestions": [
+        "Luyện lại các bài tập tính toán xác suất, tần số allele và sinh thái học tương ứng."
+      ]
+    },
+    {
+      "id": "sol-bio12-nb-2026-tt1-q28",
+      "questionId": "bio12-nb-2026-tt1-q28",
+      "recognition": "Cặp NST tương đồng bình thường phải có cùng trình tự locus gene trên hai chiếc.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Kiểm tra từng cặp",
+          "explanation": "Hình 1 (XYZ/YXZ) sai; Hình 2 (XYZ/YZX) sai; Hình 3 (ZXY/XYZ) sai; Hình 4 (XYZ/XYZ) đúng; Hình 5 (XYZ/XZY) sai ⇒ **1235**."
+        }
+      ],
+      "finalAnswer": "1235",
+      "commonMistakes": [
+        "Không làm tròn các bước trung gian; kiểm tra đúng định dạng làm tròn hoặc thứ tự chữ số đề yêu cầu."
+      ],
+      "reviewSuggestions": [
+        "Luyện lại các bài tập tính toán xác suất, tần số allele và sinh thái học tương ứng."
+      ]
+    }
+  ]
+}
