@@ -1,0 +1,1478 @@
+{
+  "schemaVersion": "1.0.0",
+  "exam": {
+    "id": "math11-bn-2026-ck2",
+    "subjectId": "math",
+    "title": "Kiểm tra Cuối học kỳ II",
+    "duration": 90,
+    "kind": "final",
+    "semester": 2,
+    "focus": "mixed",
+    "province": "Bắc Ninh",
+    "sourceOrganization": "Sở GD&ĐT Bắc Ninh",
+    "academicYear": "2025–2026",
+    "examOrigin": "official_reference",
+    "seriesOrder": 4,
+    "scopeTopicIds": [
+      "math11-t06",
+      "math11-t07",
+      "math11-t08",
+      "math11-t09"
+    ],
+    "totalPoints": 10,
+    "formCode": "0101",
+    "blueprintId": "math11-blueprint-bn-2026-ck2",
+    "assessmentVersion": "1.0.0",
+    "resultReleasePolicy": "after_submit",
+    "sourceDocuments": [
+      {
+        "id": "page-1",
+        "label": "Trang 1",
+        "path": "exams/grade11/math/math11-bn-2026-ck2/page-1.webp",
+        "kind": "exam_page",
+        "pageNumber": 1
+      },
+      {
+        "id": "page-2",
+        "label": "Trang 2",
+        "path": "exams/grade11/math/math11-bn-2026-ck2/page-2.webp",
+        "kind": "exam_page",
+        "pageNumber": 2
+      }
+    ],
+    "instructions": [
+      "Đề kiểm tra Cuối học kỳ II năm học 2025–2026 của Sở GD&ĐT Bắc Ninh – Mã đề 0101.",
+      "Cấu trúc gồm 4 phần: Phần I (12 câu nhiều lựa chọn, 3,0đ); Phần II (2 câu Đúng/Sai, 2,0đ); Phần III (4 câu trả lời ngắn, 2,0đ); B. Tự luận (4 câu, 3,0đ — đối chiếu đáp án & tự chấm theo rubric chính thức).",
+      "Thời gian làm bài 90 phút, không kể thời gian phát đề."
+    ],
+    "questionIds": [
+      "math11-bn-2026-ck2-q01",
+      "math11-bn-2026-ck2-q02",
+      "math11-bn-2026-ck2-q03",
+      "math11-bn-2026-ck2-q04",
+      "math11-bn-2026-ck2-q05",
+      "math11-bn-2026-ck2-q06",
+      "math11-bn-2026-ck2-q07",
+      "math11-bn-2026-ck2-q08",
+      "math11-bn-2026-ck2-q09",
+      "math11-bn-2026-ck2-q10",
+      "math11-bn-2026-ck2-q11",
+      "math11-bn-2026-ck2-q12",
+      "math11-bn-2026-ck2-q13",
+      "math11-bn-2026-ck2-q14",
+      "math11-bn-2026-ck2-q15",
+      "math11-bn-2026-ck2-q16",
+      "math11-bn-2026-ck2-q17",
+      "math11-bn-2026-ck2-q18",
+      "math11-bn-2026-ck2-q19",
+      "math11-bn-2026-ck2-q20",
+      "math11-bn-2026-ck2-q21",
+      "math11-bn-2026-ck2-q22"
+    ],
+    "createdAt": "2026-12-23T09:00:00.000Z",
+    "dataSource": "r2",
+    "externalDataPath": "exams/grade11/math/math11-bn-2026-ck2/exam.json"
+  },
+  "blueprint": {
+    "id": "math11-blueprint-bn-2026-ck2",
+    "subjectId": "math",
+    "title": "Kiểm tra Cuối học kỳ II – Sở GD&ĐT Bắc Ninh (2025–2026)",
+    "kind": "final",
+    "focus": "mixed",
+    "duration": 90,
+    "totalPoints": 10,
+    "scopeTopicIds": [
+      "math11-t06",
+      "math11-t07",
+      "math11-t08",
+      "math11-t09"
+    ],
+    "topicWeights": {
+      "math11-t06": 0.2,
+      "math11-t09": 0.3,
+      "math11-t08": 0.2,
+      "math11-t07": 0.3
+    },
+    "outcomeIds": [
+      "out-math11-m6-01",
+      "out-math11-m6-02",
+      "out-math11-m6-03",
+      "out-math11-m6-04",
+      "out-math11-m7-01",
+      "out-math11-m7-02",
+      "out-math11-m7-04",
+      "out-math11-m7-05",
+      "out-math11-m8-01",
+      "out-math11-m8-02",
+      "out-math11-m8-03",
+      "out-math11-m9-01",
+      "out-math11-m9-02"
+    ],
+    "competencyWeights": {
+      "mathematical_reasoning": 0.3,
+      "mathematical_problem_solving": 0.6,
+      "mathematical_modeling": 0.1
+    },
+    "difficultyWeights": {
+      "easy": 0.5,
+      "medium": 0.35,
+      "hard": 0.15
+    },
+    "sections": [
+      {
+        "id": "mcq",
+        "title": "Phần I. Trắc nghiệm nhiều lựa chọn",
+        "itemCount": 12,
+        "points": 3,
+        "responseType": "multiple_choice"
+      },
+      {
+        "id": "tf",
+        "title": "Phần II. Trắc nghiệm Đúng/Sai",
+        "itemCount": 2,
+        "points": 2,
+        "responseType": "true_false_cluster"
+      },
+      {
+        "id": "short",
+        "title": "Phần III. Trả lời ngắn",
+        "itemCount": 4,
+        "points": 2,
+        "responseType": "short_answer"
+      },
+      {
+        "id": "essay",
+        "title": "B. Phần Tự luận",
+        "itemCount": 4,
+        "points": 3,
+        "responseType": "constructed_response"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "math11-bn-2026-ck2-q01",
+      "subjectId": "math",
+      "topicId": "math11-t06",
+      "questionTypeId": "math11-qt18",
+      "content": "Khẳng định nào sau đây là đúng?",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Bắc Ninh",
+      "year": 2026,
+      "responseType": "single_choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "out-math11-m6-01"
+      ],
+      "competency": "mathematical_reasoning",
+      "cognitiveLevel": "recognition",
+      "estimatedSeconds": 60,
+      "options": [
+        {
+          "id": "A",
+          "text": "$\\sqrt[3]{2009^2} = 2009^{\\frac{2}{3}}$."
+        },
+        {
+          "id": "B",
+          "text": "$\\sqrt[3]{2009^2} = 2009^{\\frac{1}{3}}$."
+        },
+        {
+          "id": "C",
+          "text": "$\\sqrt[3]{2009^2} = 2009^{\\frac{1}{2}}$."
+        },
+        {
+          "id": "D",
+          "text": "$\\sqrt[3]{2009^2} = 2009^{\\frac{3}{2}}$."
+        }
+      ],
+      "correctAnswer": "A",
+      "acceptedAnswers": [
+        "A"
+      ],
+      "validatorType": "exact"
+    },
+    {
+      "id": "math11-bn-2026-ck2-q02",
+      "subjectId": "math",
+      "topicId": "math11-t06",
+      "questionTypeId": "math11-qt19",
+      "content": "Giá trị của biểu thức $P = 3^{\\log_3 4} + \\log_6 6^7$ bằng",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Bắc Ninh",
+      "year": 2026,
+      "responseType": "single_choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "out-math11-m6-02"
+      ],
+      "competency": "mathematical_reasoning",
+      "cognitiveLevel": "recognition",
+      "estimatedSeconds": 60,
+      "options": [
+        {
+          "id": "A",
+          "text": "$3$."
+        },
+        {
+          "id": "B",
+          "text": "$9$."
+        },
+        {
+          "id": "C",
+          "text": "$11$."
+        },
+        {
+          "id": "D",
+          "text": "$-3$."
+        }
+      ],
+      "correctAnswer": "C",
+      "acceptedAnswers": [
+        "C"
+      ],
+      "validatorType": "exact"
+    },
+    {
+      "id": "math11-bn-2026-ck2-q03",
+      "subjectId": "math",
+      "topicId": "math11-t06",
+      "questionTypeId": "math11-qt20",
+      "content": "Hàm số nào sau đây có đồ thị như hình vẽ bên?",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Bắc Ninh",
+      "year": 2026,
+      "responseType": "single_choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "out-math11-m6-03"
+      ],
+      "competency": "mathematical_reasoning",
+      "cognitiveLevel": "recognition",
+      "estimatedSeconds": 60,
+      "options": [
+        {
+          "id": "A",
+          "text": "$y = 3^x$."
+        },
+        {
+          "id": "B",
+          "text": "$y = -3^x$."
+        },
+        {
+          "id": "C",
+          "text": "$y = \\left(\\frac{1}{3}\\right)^x$."
+        },
+        {
+          "id": "D",
+          "text": "$y = -3x$."
+        }
+      ],
+      "correctAnswer": "C",
+      "acceptedAnswers": [
+        "C"
+      ],
+      "validatorType": "exact",
+      "media": [
+        {
+          "id": "math11-bn-2026-ck2-bn-2026-p1-q3-exp",
+          "type": "diagram",
+          "src": "exams/grade11/math/math11-bn-2026-ck2/diagrams/bn-2026-p1-q3-exp.webp",
+          "alt": "Đồ thị hàm số mũ nghịch biến đi qua (-1; 3) và (0; 1)",
+          "caption": "Đồ thị Câu 3",
+          "width": 186,
+          "height": 182
+        }
+      ]
+    },
+    {
+      "id": "math11-bn-2026-ck2-q04",
+      "subjectId": "math",
+      "topicId": "math11-t06",
+      "questionTypeId": "math11-qt20",
+      "content": "Hàm số nào sau đây đồng biến trên khoảng $(0; +\\infty)$?",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Bắc Ninh",
+      "year": 2026,
+      "responseType": "single_choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "out-math11-m6-03"
+      ],
+      "competency": "mathematical_reasoning",
+      "cognitiveLevel": "recognition",
+      "estimatedSeconds": 60,
+      "options": [
+        {
+          "id": "A",
+          "text": "$y = \\log_{0,5} x$."
+        },
+        {
+          "id": "B",
+          "text": "$y = \\log_{\\frac{1}{3}} x$."
+        },
+        {
+          "id": "C",
+          "text": "$y = \\log_{\\frac{\\pi}{4}} x$."
+        },
+        {
+          "id": "D",
+          "text": "$y = \\log x$."
+        }
+      ],
+      "correctAnswer": "D",
+      "acceptedAnswers": [
+        "D"
+      ],
+      "validatorType": "exact"
+    },
+    {
+      "id": "math11-bn-2026-ck2-q05",
+      "subjectId": "math",
+      "topicId": "math11-t09",
+      "questionTypeId": "math11-qt31",
+      "content": "Cho hàm số $f(x)$ xác định trên $\\mathbb{R}$ và thỏa mãn $\\lim_{x \\to 5} \\frac{f(x) - f(5)}{x - 5} = 3$. Khẳng định nào sau đây là đúng?",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Bắc Ninh",
+      "year": 2026,
+      "responseType": "single_choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "out-math11-m9-01"
+      ],
+      "competency": "mathematical_reasoning",
+      "cognitiveLevel": "recognition",
+      "estimatedSeconds": 60,
+      "options": [
+        {
+          "id": "A",
+          "text": "$f'(5) = 3$."
+        },
+        {
+          "id": "B",
+          "text": "$f'(3) = 5$."
+        },
+        {
+          "id": "C",
+          "text": "$f'(5) = 5$."
+        },
+        {
+          "id": "D",
+          "text": "$f'(3) = 3$."
+        }
+      ],
+      "correctAnswer": "A",
+      "acceptedAnswers": [
+        "A"
+      ],
+      "validatorType": "exact"
+    },
+    {
+      "id": "math11-bn-2026-ck2-q06",
+      "subjectId": "math",
+      "topicId": "math11-t09",
+      "questionTypeId": "math11-qt32",
+      "content": "Khẳng định nào sau đây là đúng?",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Bắc Ninh",
+      "year": 2026,
+      "responseType": "single_choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "out-math11-m9-02"
+      ],
+      "competency": "mathematical_reasoning",
+      "cognitiveLevel": "recognition",
+      "estimatedSeconds": 60,
+      "options": [
+        {
+          "id": "A",
+          "text": "$\\left(\\sin x\\right)' = \\sin x$."
+        },
+        {
+          "id": "B",
+          "text": "$\\left(\\sin x\\right)' = \\cos x$."
+        },
+        {
+          "id": "C",
+          "text": "$\\left(\\cos x\\right)' = \\cos x$."
+        },
+        {
+          "id": "D",
+          "text": "$\\left(\\cos x\\right)' = \\sin x$."
+        }
+      ],
+      "correctAnswer": "B",
+      "acceptedAnswers": [
+        "B"
+      ],
+      "validatorType": "exact"
+    },
+    {
+      "id": "math11-bn-2026-ck2-q07",
+      "subjectId": "math",
+      "topicId": "math11-t08",
+      "questionTypeId": "math11-qt28",
+      "content": "Chọn ngẫu nhiên một số tự nhiên nhỏ hơn $11$. Xét biến cố $A$: \"Chọn được số chia hết cho $3$\" và biến cố $B$: \"Chọn được số chia hết cho $4$\". Biến cố $AB$ là biến cố nào sau đây?",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Bắc Ninh",
+      "year": 2026,
+      "responseType": "single_choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "out-math11-m8-01"
+      ],
+      "competency": "mathematical_reasoning",
+      "cognitiveLevel": "recognition",
+      "estimatedSeconds": 60,
+      "options": [
+        {
+          "id": "A",
+          "text": "Chọn được số chia hết cho $3$ và chia hết cho $4$."
+        },
+        {
+          "id": "B",
+          "text": "Chọn được số chia hết cho $3$ hoặc chia hết cho $4$."
+        },
+        {
+          "id": "C",
+          "text": "Chọn được số chia hết cho $3$ nhưng không chia hết cho $4$."
+        },
+        {
+          "id": "D",
+          "text": "Chọn được số chia hết cho $4$ nhưng không chia hết cho $3$."
+        }
+      ],
+      "correctAnswer": "A",
+      "acceptedAnswers": [
+        "A"
+      ],
+      "validatorType": "exact"
+    },
+    {
+      "id": "math11-bn-2026-ck2-q08",
+      "subjectId": "math",
+      "topicId": "math11-t08",
+      "questionTypeId": "math11-qt29",
+      "content": "Công thức nào sau đây đúng với mọi biến cố xung khắc $A$ và $B$?",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Bắc Ninh",
+      "year": 2026,
+      "responseType": "single_choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "out-math11-m8-02"
+      ],
+      "competency": "mathematical_reasoning",
+      "cognitiveLevel": "recognition",
+      "estimatedSeconds": 60,
+      "options": [
+        {
+          "id": "A",
+          "text": "$P(AB) = P(A) + P(B)$."
+        },
+        {
+          "id": "B",
+          "text": "$P(AB) = P(A) \\cdot P(B)$."
+        },
+        {
+          "id": "C",
+          "text": "$P(A \\cup B) = P(A) + P(B)$."
+        },
+        {
+          "id": "D",
+          "text": "$P(A \\cup B) = P(A) \\cdot P(B)$."
+        }
+      ],
+      "correctAnswer": "C",
+      "acceptedAnswers": [
+        "C"
+      ],
+      "validatorType": "exact"
+    },
+    {
+      "id": "math11-bn-2026-ck2-q09",
+      "subjectId": "math",
+      "topicId": "math11-t08",
+      "questionTypeId": "math11-qt29",
+      "content": "Cho hai biến cố $A$ và $B$ có $P(A) = \\frac{1}{2}$, $P(B) = \\frac{1}{3}$, $P(AB) = \\frac{1}{12}$. Khi đó $P(A \\cup B)$ bằng",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Bắc Ninh",
+      "year": 2026,
+      "responseType": "single_choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "out-math11-m8-02"
+      ],
+      "competency": "mathematical_reasoning",
+      "cognitiveLevel": "understanding",
+      "estimatedSeconds": 60,
+      "options": [
+        {
+          "id": "A",
+          "text": "$\\frac{5}{6}$."
+        },
+        {
+          "id": "B",
+          "text": "$\\frac{2}{3}$."
+        },
+        {
+          "id": "C",
+          "text": "$\\frac{11}{12}$."
+        },
+        {
+          "id": "D",
+          "text": "$\\frac{3}{4}$."
+        }
+      ],
+      "correctAnswer": "D",
+      "acceptedAnswers": [
+        "D"
+      ],
+      "validatorType": "exact"
+    },
+    {
+      "id": "math11-bn-2026-ck2-q10",
+      "subjectId": "math",
+      "topicId": "math11-t08",
+      "questionTypeId": "math11-qt30",
+      "content": "Cho hai biến cố độc lập $A$ và $B$ thoả mãn $P(A) = \\frac{1}{4}$, $P(B) = \\frac{1}{5}$. Khi đó $P(AB)$ bằng",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Bắc Ninh",
+      "year": 2026,
+      "responseType": "single_choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "out-math11-m8-03"
+      ],
+      "competency": "mathematical_reasoning",
+      "cognitiveLevel": "recognition",
+      "estimatedSeconds": 60,
+      "options": [
+        {
+          "id": "A",
+          "text": "$\\frac{9}{20}$."
+        },
+        {
+          "id": "B",
+          "text": "$\\frac{1}{20}$."
+        },
+        {
+          "id": "C",
+          "text": "$\\frac{1}{9}$."
+        },
+        {
+          "id": "D",
+          "text": "$\\frac{2}{5}$."
+        }
+      ],
+      "correctAnswer": "B",
+      "acceptedAnswers": [
+        "B"
+      ],
+      "validatorType": "exact"
+    },
+    {
+      "id": "math11-bn-2026-ck2-q11",
+      "subjectId": "math",
+      "topicId": "math11-t07",
+      "questionTypeId": "math11-qt23",
+      "content": "Trong không gian, khẳng định nào dưới đây là đúng?",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Bắc Ninh",
+      "year": 2026,
+      "responseType": "single_choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "out-math11-m7-02"
+      ],
+      "competency": "mathematical_reasoning",
+      "cognitiveLevel": "recognition",
+      "estimatedSeconds": 60,
+      "options": [
+        {
+          "id": "A",
+          "text": "Có duy nhất một mặt phẳng đi qua một điểm cho trước và vuông góc với một mặt phẳng cho trước."
+        },
+        {
+          "id": "B",
+          "text": "Nếu hai mặt phẳng phân biệt cùng vuông góc với một mặt phẳng thứ ba thì hai mặt phẳng đó song song với nhau."
+        },
+        {
+          "id": "C",
+          "text": "Có duy nhất một đường thẳng đi qua một điểm cho trước và vuông góc với một đường thẳng cho trước."
+        },
+        {
+          "id": "D",
+          "text": "Nếu hai đường thẳng phân biệt cùng vuông góc với một mặt phẳng thì hai đường thẳng đó song song với nhau."
+        }
+      ],
+      "correctAnswer": "D",
+      "acceptedAnswers": [
+        "D"
+      ],
+      "validatorType": "exact"
+    },
+    {
+      "id": "math11-bn-2026-ck2-q12",
+      "subjectId": "math",
+      "topicId": "math11-t07",
+      "questionTypeId": "math11-qt26",
+      "content": "Cho hình hộp chữ nhật $ABCD.A'B'C'D'$ có $AB = 6a, AD = 5a, AA' = 4a$. Khoảng cách giữa mặt phẳng $(ABCD)$ và mặt phẳng $(A'B'C'D')$ bằng",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Bắc Ninh",
+      "year": 2026,
+      "responseType": "single_choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "out-math11-m7-05"
+      ],
+      "competency": "mathematical_reasoning",
+      "cognitiveLevel": "recognition",
+      "estimatedSeconds": 60,
+      "options": [
+        {
+          "id": "A",
+          "text": "$4$."
+        },
+        {
+          "id": "B",
+          "text": "$4a$."
+        },
+        {
+          "id": "C",
+          "text": "$6a$."
+        },
+        {
+          "id": "D",
+          "text": "$5a$."
+        }
+      ],
+      "correctAnswer": "B",
+      "acceptedAnswers": [
+        "B"
+      ],
+      "validatorType": "exact"
+    },
+    {
+      "id": "math11-bn-2026-ck2-q13",
+      "subjectId": "math",
+      "topicId": "math11-t09",
+      "questionTypeId": "math11-qt32",
+      "content": "Cho hàm số $y = \\log_5(2x - 1)$.",
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "Bắc Ninh",
+      "year": 2026,
+      "responseType": "true_false_cluster",
+      "points": 1,
+      "outcomeIds": [
+        "out-math11-m9-02"
+      ],
+      "competency": "mathematical_problem_solving",
+      "cognitiveLevel": "understanding",
+      "estimatedSeconds": 180,
+      "correctAnswer": "a: Đ; b: Đ; c: S; d: S",
+      "acceptedAnswers": [
+        "a: Đ; b: Đ; c: S; d: S",
+        "ĐĐSS",
+        "DDSS"
+      ],
+      "validatorType": "exact",
+      "answerSchema": {
+        "type": "true-false-cluster",
+        "proofImageRequired": false,
+        "autoCheckMode": "exact",
+        "scoringMode": "per_field",
+        "fieldWeights": {
+          "a": 1,
+          "b": 1,
+          "c": 1,
+          "d": 1
+        },
+        "fields": [
+          {
+            "key": "a",
+            "label": "a) Điều kiện để biểu thức $\\log_5(2x - 1)$ xác định là $2x - 1 > 0$.",
+            "valueType": "choice",
+            "required": true
+          },
+          {
+            "key": "b",
+            "label": "b) Hàm số $y = \\log_5(2x - 1)$ có tập xác định là khoảng $\\left(\\frac{1}{2}; +\\infty\\right)$.",
+            "valueType": "choice",
+            "required": true
+          },
+          {
+            "key": "c",
+            "label": "c) Hàm số $y = \\log_5(2x - 1)$ có đạo hàm là $y' = \\frac{1}{(2x - 1)\\ln 5}$.",
+            "valueType": "choice",
+            "required": true
+          },
+          {
+            "key": "d",
+            "label": "d) Đồ thị hàm số $y = \\log_5(2x - 1)$ có đúng hai tiếp tuyến có hệ số góc âm.",
+            "valueType": "choice",
+            "required": true
+          }
+        ]
+      },
+      "correctFinalAnswer": {
+        "a": "Đ",
+        "b": "Đ",
+        "c": "S",
+        "d": "S"
+      },
+      "acceptedFinalAnswers": [
+        {
+          "a": "Đ",
+          "b": "Đ",
+          "c": "S",
+          "d": "S"
+        },
+        {
+          "a": "D",
+          "b": "D",
+          "c": "S",
+          "d": "S"
+        }
+      ]
+    },
+    {
+      "id": "math11-bn-2026-ck2-q14",
+      "subjectId": "math",
+      "topicId": "math11-t07",
+      "questionTypeId": "math11-qt25",
+      "content": "Cho tứ diện đều $ABCD$ có $M$ là trung điểm của $CD$ (tham khảo hình vẽ).",
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "Bắc Ninh",
+      "year": 2026,
+      "responseType": "true_false_cluster",
+      "points": 1,
+      "outcomeIds": [
+        "out-math11-m7-04"
+      ],
+      "competency": "mathematical_problem_solving",
+      "cognitiveLevel": "understanding",
+      "estimatedSeconds": 180,
+      "correctAnswer": "a: Đ; b: Đ; c: Đ; d: S",
+      "acceptedAnswers": [
+        "a: Đ; b: Đ; c: Đ; d: S",
+        "ĐĐĐS",
+        "DDDS"
+      ],
+      "validatorType": "exact",
+      "answerSchema": {
+        "type": "true-false-cluster",
+        "proofImageRequired": false,
+        "autoCheckMode": "exact",
+        "scoringMode": "per_field",
+        "fieldWeights": {
+          "a": 1,
+          "b": 1,
+          "c": 1,
+          "d": 1
+        },
+        "fields": [
+          {
+            "key": "a",
+            "label": "a) Các đường thẳng $AM, BM$ cùng vuông góc với đường thẳng $CD$.",
+            "valueType": "choice",
+            "required": true
+          },
+          {
+            "key": "b",
+            "label": "b) Đường thẳng $CD$ vuông góc với mặt phẳng $(MAB)$.",
+            "valueType": "choice",
+            "required": true
+          },
+          {
+            "key": "c",
+            "label": "c) Mặt phẳng $(MAB)$ vuông góc với mặt phẳng $(BCD)$.",
+            "valueType": "choice",
+            "required": true
+          },
+          {
+            "key": "d",
+            "label": "d) Góc giữa đường thẳng $AC$ và mặt phẳng $(BCD)$ bằng $60^\\circ$.",
+            "valueType": "choice",
+            "required": true
+          }
+        ]
+      },
+      "correctFinalAnswer": {
+        "a": "Đ",
+        "b": "Đ",
+        "c": "Đ",
+        "d": "S"
+      },
+      "acceptedFinalAnswers": [
+        {
+          "a": "Đ",
+          "b": "Đ",
+          "c": "Đ",
+          "d": "S"
+        },
+        {
+          "a": "D",
+          "b": "D",
+          "c": "D",
+          "d": "S"
+        }
+      ],
+      "media": [
+        {
+          "id": "math11-bn-2026-ck2-bn-2026-tf2-tetra",
+          "type": "diagram",
+          "src": "exams/grade11/math/math11-bn-2026-ck2/diagrams/bn-2026-tf2-tetra.webp",
+          "alt": "Tứ diện đều ABCD với M là trung điểm cạnh CD",
+          "caption": "Hình minh họa Phần II Câu 2",
+          "width": 233,
+          "height": 202
+        }
+      ]
+    },
+    {
+      "id": "math11-bn-2026-ck2-q15",
+      "subjectId": "math",
+      "topicId": "math11-t06",
+      "questionTypeId": "math11-qt21",
+      "content": "Người ta nuôi $50$ con vi khuẩn $A$ trong một phòng thí nghiệm. Biết rằng sau $t$ giờ kể từ khi bắt đầu nuôi, số lượng vi khuẩn này là $50 \\cdot 2^t$ con. Hỏi sau bao nhiêu giờ kể từ khi bắt đầu nuôi, số lượng vi khuẩn $A$ trong phòng thí nghiệm đó là $3200$ con?",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Bắc Ninh",
+      "year": 2026,
+      "responseType": "short_answer",
+      "points": 0.5,
+      "outcomeIds": [
+        "out-math11-m6-04"
+      ],
+      "competency": "mathematical_modeling",
+      "cognitiveLevel": "understanding",
+      "estimatedSeconds": 180,
+      "correctAnswer": "6",
+      "acceptedAnswers": [
+        "6"
+      ],
+      "validatorType": "number"
+    },
+    {
+      "id": "math11-bn-2026-ck2-q16",
+      "subjectId": "math",
+      "topicId": "math11-t09",
+      "questionTypeId": "math11-qt32",
+      "content": "Cho hàm số $f(x) = \\frac{2x - 1}{x + 1}$. Giá trị của $f'(0)$ bằng bao nhiêu?",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Bắc Ninh",
+      "year": 2026,
+      "responseType": "short_answer",
+      "points": 0.5,
+      "outcomeIds": [
+        "out-math11-m9-02"
+      ],
+      "competency": "mathematical_problem_solving",
+      "cognitiveLevel": "understanding",
+      "estimatedSeconds": 180,
+      "correctAnswer": "3",
+      "acceptedAnswers": [
+        "3"
+      ],
+      "validatorType": "number"
+    },
+    {
+      "id": "math11-bn-2026-ck2-q17",
+      "subjectId": "math",
+      "topicId": "math11-t07",
+      "questionTypeId": "math11-qt22",
+      "content": "Cho hình lập phương $ABCD.A'B'C'D'$. Góc giữa hai đường thẳng $AB'$ và $CC'$ bằng bao nhiêu độ?",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Bắc Ninh",
+      "year": 2026,
+      "responseType": "short_answer",
+      "points": 0.5,
+      "outcomeIds": [
+        "out-math11-m7-01"
+      ],
+      "competency": "mathematical_problem_solving",
+      "cognitiveLevel": "understanding",
+      "estimatedSeconds": 180,
+      "correctAnswer": "45",
+      "acceptedAnswers": [
+        "45"
+      ],
+      "validatorType": "number"
+    },
+    {
+      "id": "math11-bn-2026-ck2-q18",
+      "subjectId": "math",
+      "topicId": "math11-t08",
+      "questionTypeId": "math11-qt30",
+      "content": "Một người bắn hai viên đạn vào một tấm bia. Biết rằng xác suất người đó bắn trúng vòng tròn $10$ là $0,15$ và xác suất bắn trúng vòng tròn $9$ là $0,2$. Giả sử kết quả của lần bắn này không ảnh hưởng tới xác suất bắn trúng các vòng ở lần bắn khác. Xác suất để người này đạt $19$ điểm bằng bao nhiêu?",
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "Bắc Ninh",
+      "year": 2026,
+      "responseType": "short_answer",
+      "points": 0.5,
+      "outcomeIds": [
+        "out-math11-m8-03"
+      ],
+      "competency": "mathematical_modeling",
+      "cognitiveLevel": "application",
+      "estimatedSeconds": 180,
+      "correctAnswer": "0,06",
+      "acceptedAnswers": [
+        "0,06",
+        "0.06"
+      ],
+      "validatorType": "number"
+    },
+    {
+      "id": "math11-bn-2026-ck2-q19",
+      "subjectId": "math",
+      "topicId": "math11-t06",
+      "questionTypeId": "math11-qt21",
+      "content": "**Câu 1 (0,5 điểm).** Giải các phương trình và bất phương trình sau:\na) $e^x = e^6$.\nb) $\\log_{0,2} x \\ge -1$.",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Bắc Ninh",
+      "year": 2026,
+      "responseType": "constructed_response",
+      "points": 0.5,
+      "outcomeIds": [
+        "out-math11-m6-04"
+      ],
+      "competency": "mathematical_problem_solving",
+      "cognitiveLevel": "understanding",
+      "estimatedSeconds": 240,
+      "correctAnswer": "a) $x = 6$; b) $0 < x \\le 5$.",
+      "acceptedAnswers": [
+        "a) $x = 6$; b) $0 < x \\le 5$."
+      ],
+      "validatorType": "manual"
+    },
+    {
+      "id": "math11-bn-2026-ck2-q20",
+      "subjectId": "math",
+      "topicId": "math11-t09",
+      "questionTypeId": "math11-qt31",
+      "content": "**Câu 2 (1,0 điểm).** Cho hàm số $y = x^2 + 3x - 1$.\na) Tính đạo hàm của hàm số đã cho.\nb) Viết phương trình tiếp tuyến của đồ thị hàm số đã cho tại điểm có hoành độ $x_0 = 1$.",
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "Bắc Ninh",
+      "year": 2026,
+      "responseType": "constructed_response",
+      "points": 1,
+      "outcomeIds": [
+        "out-math11-m9-01"
+      ],
+      "competency": "mathematical_problem_solving",
+      "cognitiveLevel": "understanding",
+      "estimatedSeconds": 240,
+      "correctAnswer": "a) $y' = 2x + 3$; b) $y = 5x - 2$.",
+      "acceptedAnswers": [
+        "a) $y' = 2x + 3$; b) $y = 5x - 2$."
+      ],
+      "validatorType": "manual"
+    },
+    {
+      "id": "math11-bn-2026-ck2-q21",
+      "subjectId": "math",
+      "topicId": "math11-t07",
+      "questionTypeId": "math11-qt26",
+      "content": "**Câu 3 (1,0 điểm).** Cho hình chóp $S.ABCD$ có đáy $ABCD$ là hình vuông cạnh $a$, $SA = a\\sqrt{6}$, đường thẳng $SA$ vuông góc với mặt phẳng $(ABCD)$.\na) Chứng minh mặt phẳng $(SAC)$ vuông góc với mặt phẳng $(ABCD)$.\nb) Tính khoảng cách giữa đường thẳng $SC$ và đường thẳng $BD$.",
+      "difficulty": "hard",
+      "sourceType": "official_exam",
+      "province": "Bắc Ninh",
+      "year": 2026,
+      "responseType": "constructed_response",
+      "points": 1,
+      "outcomeIds": [
+        "out-math11-m7-05"
+      ],
+      "competency": "mathematical_problem_solving",
+      "cognitiveLevel": "application",
+      "estimatedSeconds": 240,
+      "correctAnswer": "a) $(SAC) \\perp (ABCD)$ vì $SA \\subset (SAC)$ và $SA \\perp (ABCD)$; b) $d(SC, BD) = \\frac{a\\sqrt{6}}{4}$.",
+      "acceptedAnswers": [
+        "a) $(SAC) \\perp (ABCD)$ vì $SA \\subset (SAC)$ và $SA \\perp (ABCD)$; b) $d(SC, BD) = \\frac{a\\sqrt{6}}{4}$."
+      ],
+      "validatorType": "manual"
+    },
+    {
+      "id": "math11-bn-2026-ck2-q22",
+      "subjectId": "math",
+      "topicId": "math11-t08",
+      "questionTypeId": "math11-qt29",
+      "content": "**Câu 4 (0,5 điểm).** Cho sáu chiếc thẻ khác nhau, gồm hai thẻ màu xanh, hai thẻ màu đỏ, một thẻ màu tím và một thẻ màu vàng. Xếp ngẫu nhiên các thẻ đó vào ba hộp khác nhau sao cho mỗi hộp chứa đúng hai thẻ. Tính xác suất để không có hộp nào chứa hai thẻ cùng màu.",
+      "difficulty": "hard",
+      "sourceType": "official_exam",
+      "province": "Bắc Ninh",
+      "year": 2026,
+      "responseType": "constructed_response",
+      "points": 0.5,
+      "outcomeIds": [
+        "out-math11-m8-02"
+      ],
+      "competency": "mathematical_problem_solving",
+      "cognitiveLevel": "application",
+      "estimatedSeconds": 240,
+      "correctAnswer": "$\\frac{2}{3}$.",
+      "acceptedAnswers": [
+        "$\\frac{2}{3}$."
+      ],
+      "validatorType": "manual"
+    }
+  ],
+  "solutions": [
+    {
+      "id": "sol-math11-bn-2026-ck2-q01",
+      "questionId": "math11-bn-2026-ck2-q01",
+      "recognition": "Áp dụng quy tắc $\\sqrt[n]{a^m} = a^{\\frac{m}{n}}$ với $a > 0$.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Lời giải",
+          "explanation": "Ta có $\\sqrt[3]{2009^2} = 2009^{\\frac{2}{3}}$."
+        }
+      ],
+      "finalAnswer": "A"
+    },
+    {
+      "id": "sol-math11-bn-2026-ck2-q02",
+      "questionId": "math11-bn-2026-ck2-q02",
+      "recognition": "Dùng hai hằng đẳng thức $a^{\\log_a b} = b$ và $\\log_a a^c = c$.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Lời giải",
+          "explanation": "Ta có $P = 4 + 7 = 11$."
+        }
+      ],
+      "finalAnswer": "C"
+    },
+    {
+      "id": "sol-math11-bn-2026-ck2-q03",
+      "questionId": "math11-bn-2026-ck2-q03",
+      "recognition": "Đọc các điểm $(-1; 3)$, $(0; 1)$ và tính nghịch biến trên $\\mathbb{R}$.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Lời giải",
+          "explanation": "Đồ thị nằm phía trên trục hoành, nghịch biến trên $\\mathbb{R}$, đi qua $(0; 1)$ và $(-1; 3)$ nên là đồ thị hàm số $y = \\left(\\frac{1}{3}\\right)^x$."
+        }
+      ],
+      "finalAnswer": "C"
+    },
+    {
+      "id": "sol-math11-bn-2026-ck2-q04",
+      "questionId": "math11-bn-2026-ck2-q04",
+      "recognition": "Hàm số $y = \\log_a x$ đồng biến khi cơ số $a > 1$.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Lời giải",
+          "explanation": "Ta có $0,5 < 1$, $\\frac{1}{3} < 1$, $\\frac{\\pi}{4} \\approx 0,785 < 1$. Riêng $y = \\log x$ có cơ số $10 > 1$ nên đồng biến trên $(0; +\\infty)$."
+        }
+      ],
+      "finalAnswer": "D"
+    },
+    {
+      "id": "sol-math11-bn-2026-ck2-q05",
+      "questionId": "math11-bn-2026-ck2-q05",
+      "recognition": "Áp dụng định nghĩa đạo hàm tại điểm $x_0 = 5$.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Lời giải",
+          "explanation": "Theo định nghĩa, $f'(5) = \\lim_{x \\to 5} \\frac{f(x) - f(5)}{x - 5} = 3$."
+        }
+      ],
+      "finalAnswer": "A"
+    },
+    {
+      "id": "sol-math11-bn-2026-ck2-q06",
+      "questionId": "math11-bn-2026-ck2-q06",
+      "recognition": "Công thức đạo hàm của hàm lượng giác cơ bản.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Lời giải",
+          "explanation": "Ta có $(\\sin x)' = \\cos x$ và $(\\cos x)' = -\\sin x$."
+        }
+      ],
+      "finalAnswer": "B"
+    },
+    {
+      "id": "sol-math11-bn-2026-ck2-q07",
+      "questionId": "math11-bn-2026-ck2-q07",
+      "recognition": "Biến cố giao $AB$ xảy ra khi cả $A$ và $B$ đồng thời xảy ra.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Lời giải",
+          "explanation": "Biến cố giao $AB = A \\cap B$ là: \"Chọn được số chia hết cho $3$ và chia hết cho $4$\"."
+        }
+      ],
+      "finalAnswer": "A"
+    },
+    {
+      "id": "sol-math11-bn-2026-ck2-q08",
+      "questionId": "math11-bn-2026-ck2-q08",
+      "recognition": "Quy tắc cộng xác suất cho hai biến cố xung khắc.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Lời giải",
+          "explanation": "Với hai biến cố xung khắc $A$ và $B$, $P(A \\cup B) = P(A) + P(B)$."
+        }
+      ],
+      "finalAnswer": "C"
+    },
+    {
+      "id": "sol-math11-bn-2026-ck2-q09",
+      "questionId": "math11-bn-2026-ck2-q09",
+      "recognition": "Dùng $P(A \\cup B) = P(A) + P(B) - P(AB)$.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Lời giải",
+          "explanation": "Ta có $P(A \\cup B) = \\frac{1}{2} + \\frac{1}{3} - \\frac{1}{12} = \\frac{6 + 4 - 1}{12} = \\frac{9}{12} = \\frac{3}{4}$."
+        }
+      ],
+      "finalAnswer": "D"
+    },
+    {
+      "id": "sol-math11-bn-2026-ck2-q10",
+      "questionId": "math11-bn-2026-ck2-q10",
+      "recognition": "Áp dụng quy tắc nhân cho hai biến cố độc lập.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Lời giải",
+          "explanation": "Vì $A, B$ độc lập nên $P(AB) = P(A) \\cdot P(B) = \\frac{1}{4} \\cdot \\frac{1}{5} = \\frac{1}{20}$."
+        }
+      ],
+      "finalAnswer": "B"
+    },
+    {
+      "id": "sol-math11-bn-2026-ck2-q11",
+      "questionId": "math11-bn-2026-ck2-q11",
+      "recognition": "Áp dụng tính chất hai đường thẳng phân biệt cùng vuông góc với một mặt phẳng.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Lời giải",
+          "explanation": "Hai đường thẳng phân biệt cùng vuông góc với một mặt phẳng thì song song với nhau. Các khẳng định A, B, C đều sai trong không gian."
+        }
+      ],
+      "finalAnswer": "D"
+    },
+    {
+      "id": "sol-math11-bn-2026-ck2-q12",
+      "questionId": "math11-bn-2026-ck2-q12",
+      "recognition": "Khoảng cách giữa hai mặt đáy song song của hình hộp chữ nhật bằng chiều cao $AA'$.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Lời giải",
+          "explanation": "Vì $AA' \\perp (ABCD)$ và $AA' \\perp (A'B'C'D')$ nên $d((ABCD), (A'B'C'D')) = AA' = 4a$."
+        }
+      ],
+      "finalAnswer": "B"
+    },
+    {
+      "id": "sol-math11-bn-2026-ck2-q13",
+      "questionId": "math11-bn-2026-ck2-q13",
+      "recognition": "Tìm tập xác định và đạo hàm hàm hợp $(\\log_a u)' = \\frac{u'}{u \\ln a}$.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Ý a) — Đúng",
+          "explanation": "Biểu thức $\\log_5(2x - 1)$ xác định khi $2x - 1 > 0$."
+        },
+        {
+          "order": 2,
+          "title": "Ý b) — Đúng",
+          "explanation": "Từ $2x - 1 > 0 \\Leftrightarrow x > \\frac{1}{2}$, nên tập xác định là $\\left(\\frac{1}{2}; +\\infty\\right)$."
+        },
+        {
+          "order": 3,
+          "title": "Ý c) — Sai",
+          "explanation": "Theo quy tắc đạo hàm hàm hợp, $y' = \\frac{(2x - 1)'}{(2x - 1)\\ln 5} = \\frac{2}{(2x - 1)\\ln 5} \\ne \\frac{1}{(2x - 1)\\ln 5}$. (Lưu ý: bảng đáp án in trên PDF gốc ghi Đ cho ý c mã 0101 do lỗi đánh máy thiếu hệ số $u' = 2$; hệ thống giữ đáp án toán học chính xác là Sai.)"
+        },
+        {
+          "order": 4,
+          "title": "Ý d) — Sai",
+          "explanation": "Với mọi $x > \\frac{1}{2}$, $y' = \\frac{2}{(2x - 1)\\ln 5} > 0$, nên đồ thị không có tiếp tuyến nào có hệ số góc âm."
+        }
+      ],
+      "finalAnswer": "a: Đ; b: Đ; c: S; d: S"
+    },
+    {
+      "id": "sol-math11-bn-2026-ck2-q14",
+      "questionId": "math11-bn-2026-ck2-q14",
+      "recognition": "Sử dụng tính chất tam giác đều và hình chiếu của đỉnh xuống trọng tâm đáy.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Ý a) — Đúng",
+          "explanation": "Hai tam giác $ACD$ và $BCD$ đều, $M$ là trung điểm $CD$ nên trung tuyến cũng là đường cao: $AM \\perp CD$ và $BM \\perp CD$."
+        },
+        {
+          "order": 2,
+          "title": "Ý b) — Đúng",
+          "explanation": "Vì $CD$ vuông góc với hai đường cắt nhau $AM, BM$ trong $(MAB)$ nên $CD \\perp (MAB)$."
+        },
+        {
+          "order": 3,
+          "title": "Ý c) — Đúng",
+          "explanation": "Do $CD \\subset (BCD)$ và $CD \\perp (MAB)$ nên $(MAB) \\perp (BCD)$."
+        },
+        {
+          "order": 4,
+          "title": "Ý d) — Sai",
+          "explanation": "Gọi $H$ là trọng tâm $\\triangle BCD$ thì $AH \\perp (BCD)$, nên $(AC, (BCD)) = \\widehat{ACH}$. Ta có $\\cos\\widehat{ACH} = \\frac{CH}{AC} = \\frac{a\\sqrt{3}/3}{a} = \\frac{\\sqrt{3}}{3} \\ne \\frac{1}{2}$, nên góc xấp xỉ $54,7^\\circ \\ne 60^\\circ$."
+        }
+      ],
+      "finalAnswer": "a: Đ; b: Đ; c: Đ; d: S"
+    },
+    {
+      "id": "sol-math11-bn-2026-ck2-q15",
+      "questionId": "math11-bn-2026-ck2-q15",
+      "recognition": "Giải phương trình mũ $50 \\cdot 2^t = 3200$.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Lời giải",
+          "explanation": "Ta có $50 \\cdot 2^t = 3200 \\Leftrightarrow 2^t = 64 = 2^6 \\Leftrightarrow t = 6$ (giờ)."
+        }
+      ],
+      "finalAnswer": "6"
+    },
+    {
+      "id": "sol-math11-bn-2026-ck2-q16",
+      "questionId": "math11-bn-2026-ck2-q16",
+      "recognition": "Dùng công thức $\\left(\\frac{ax+b}{cx+d}\\right)' = \\frac{ad - bc}{(cx+d)^2}$.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Lời giải",
+          "explanation": "Ta có $f'(x) = \\frac{2 \\cdot 1 - (-1) \\cdot 1}{(x + 1)^2} = \\frac{3}{(x + 1)^2}$. Do đó $f'(0) = \\frac{3}{1^2} = 3$."
+        }
+      ],
+      "finalAnswer": "3"
+    },
+    {
+      "id": "sol-math11-bn-2026-ck2-q17",
+      "questionId": "math11-bn-2026-ck2-q17",
+      "recognition": "Đưa $CC'$ về đường thẳng song song $BB'$.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Lời giải",
+          "explanation": "Vì $CC' \\parallel BB'$ nên $(AB', CC') = (AB', BB') = \\widehat{AB'B} = 45^\\circ$ (do $ABB'A'$ là hình vuông)."
+        }
+      ],
+      "finalAnswer": "45"
+    },
+    {
+      "id": "sol-math11-bn-2026-ck2-q18",
+      "questionId": "math11-bn-2026-ck2-q18",
+      "recognition": "Đạt $19$ điểm gồm $2$ trường hợp xung khắc: $(10; 9)$ và $(9; 10)$.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Lời giải",
+          "explanation": "Xác suất cần tìm là $P = 0,15 \\cdot 0,2 + 0,2 \\cdot 0,15 = 0,03 + 0,03 = 0,06$."
+        }
+      ],
+      "finalAnswer": "0,06"
+    },
+    {
+      "id": "sol-math11-bn-2026-ck2-q19",
+      "questionId": "math11-bn-2026-ck2-q19",
+      "recognition": "Đưa phương trình mũ về cùng cơ số và giải bất phương trình lôgarit cơ số $0,2 < 1$.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Ý a) (0,25 điểm)",
+          "explanation": "Ta có $e^x = e^6 \\Leftrightarrow x = 6$."
+        },
+        {
+          "order": 2,
+          "title": "Ý b) (0,25 điểm)",
+          "explanation": "Vì cơ số $0 < 0,2 < 1$ nên $\\log_{0,2} x \\ge -1 \\Leftrightarrow 0 < x \\le 0,2^{-1} \\Leftrightarrow 0 < x \\le 5$."
+        }
+      ],
+      "finalAnswer": "a) $x = 6$; b) $0 < x \\le 5$.",
+      "rubric": [
+        {
+          "id": "bn26-tl1a",
+          "description": "Giải đúng phương trình $e^x = e^6 \\Leftrightarrow x = 6$",
+          "points": 0.25,
+          "evidence": [
+            "x = 6"
+          ]
+        },
+        {
+          "id": "bn26-tl1b",
+          "description": "Giải đúng bất phương trình $\\log_{0,2} x \\ge -1 \\Leftrightarrow 0 < x \\le 5$ (có đủ điều kiện $x > 0$)",
+          "points": 0.25,
+          "evidence": [
+            "0 < x <= 5"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sol-math11-bn-2026-ck2-q20",
+      "questionId": "math11-bn-2026-ck2-q20",
+      "recognition": "Tính đạo hàm đa thức rồi áp dụng phương trình tiếp tuyến $y = y'(x_0)(x - x_0) + y_0$.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Ý a) (0,5 điểm)",
+          "explanation": "Ta có $y' = (x^2 + 3x - 1)' = 2x + 3$."
+        },
+        {
+          "order": 2,
+          "title": "Ý b) (0,5 điểm)",
+          "explanation": "Tung độ tiếp điểm $y_0 = 1^2 + 3(1) - 1 = 3$, hệ số góc tiếp tuyến $k = y'(1) = 2(1) + 3 = 5$. Phương trình tiếp tuyến là $y = 5(x - 1) + 3 \\Leftrightarrow y = 5x - 2$."
+        }
+      ],
+      "finalAnswer": "a) $y' = 2x + 3$; b) $y = 5x - 2$.",
+      "rubric": [
+        {
+          "id": "bn26-tl2a",
+          "description": "Tính đúng đạo hàm $y' = 2x + 3$",
+          "points": 0.5,
+          "evidence": [
+            "2x + 3"
+          ]
+        },
+        {
+          "id": "bn26-tl2b1",
+          "description": "Tính đúng $y_0 = 3$ và hệ số góc $k = y'(1) = 5$",
+          "points": 0.25,
+          "evidence": [
+            "y_0 = 3",
+            "k = 5"
+          ]
+        },
+        {
+          "id": "bn26-tl2b2",
+          "description": "Viết đúng phương trình tiếp tuyến $y = 5x - 2$",
+          "points": 0.25,
+          "evidence": [
+            "y = 5x - 2"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sol-math11-bn-2026-ck2-q21",
+      "questionId": "math11-bn-2026-ck2-q21",
+      "recognition": "Dùng dấu hiệu hai mặt phẳng vuông góc và dựng đoạn vuông góc chung của hai đường chéo nhau $SC, BD$.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Ý a) (0,5 điểm)",
+          "explanation": "Vẽ đúng hình chóp $S.ABCD$ có $SA \\perp (ABCD)$ (0,25 điểm). Vì $SA \\subset (SAC)$ và $SA \\perp (ABCD)$ nên $(SAC) \\perp (ABCD)$ (0,25 điểm)."
+        },
+        {
+          "order": 2,
+          "title": "Ý b) (0,5 điểm)",
+          "explanation": "Gọi $O = AC \\cap BD$. Ta có $AC = a\\sqrt{2}$, $OC = \\frac{a\\sqrt{2}}{2}$, $SC = \\sqrt{SA^2 + AC^2} = 2a\\sqrt{2}$. Kẻ $OH \\perp SC$ ($H \\in SC$). Vì $BD \\perp AC$ và $BD \\perp SA$ nên $BD \\perp (SAC) \\Rightarrow BD \\perp OH$. Do đó $d(SC, BD) = OH = \\frac{SA \\cdot OC}{SC} = \\frac{a\\sqrt{6} \\cdot \\frac{a\\sqrt{2}}{2}}{2a\\sqrt{2}} = \\frac{a\\sqrt{6}}{4}$."
+        }
+      ],
+      "finalAnswer": "a) $(SAC) \\perp (ABCD)$ vì $SA \\subset (SAC)$ và $SA \\perp (ABCD)$; b) $d(SC, BD) = \\frac{a\\sqrt{6}}{4}$.",
+      "rubric": [
+        {
+          "id": "bn26-tl3a1",
+          "description": "Vẽ hình đúng phục vụ câu a",
+          "points": 0.25,
+          "evidence": [
+            "hình chóp"
+          ]
+        },
+        {
+          "id": "bn26-tl3a2",
+          "description": "Chứng minh đúng $(SAC) \\perp (ABCD)$ do $SA \\subset (SAC), SA \\perp (ABCD)$",
+          "points": 0.25,
+          "evidence": [
+            "SA vuông góc (ABCD)"
+          ]
+        },
+        {
+          "id": "bn26-tl3b1",
+          "description": "Chứng minh được $d(SC, BD) = OH$ với $O = AC \\cap BD, OH \\perp SC$",
+          "points": 0.25,
+          "evidence": [
+            "OH"
+          ]
+        },
+        {
+          "id": "bn26-tl3b2",
+          "description": "Tính đúng $d(SC, BD) = \\frac{a\\sqrt{6}}{4}$",
+          "points": 0.25,
+          "evidence": [
+            "a sqrt(6)/4"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sol-math11-bn-2026-ck2-q22",
+      "questionId": "math11-bn-2026-ck2-q22",
+      "recognition": "Dùng biến cố đối và công thức cộng $P(X \\cup Y) = P(X) + P(Y) - P(XY)$.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Không gian mẫu và biến cố đối (0,25 điểm)",
+          "explanation": "Số cách xếp là $n(\\Omega) = C_6^2 \\cdot C_4^2 \\cdot C_2^2 = 90$. Gọi $A$ là biến cố có ít nhất một hộp chứa hai thẻ cùng màu; $X$ là biến cố có hộp chứa hai thẻ xanh; $Y$ là biến cố có hộp chứa hai thẻ đỏ. Ta có $n(X) = n(Y) = C_3^1 \\cdot C_4^2 \\cdot C_2^2 = 18$ và $n(XY) = C_3^1 \\cdot C_2^1 \\cdot C_2^2 = 6$."
+        },
+        {
+          "order": 2,
+          "title": "Tính xác suất (0,25 điểm)",
+          "explanation": "Ta có $P(A) = P(X \\cup Y) = \\frac{18 + 18 - 6}{90} = \\frac{1}{3}$. Vậy xác suất để không có hộp nào chứa hai thẻ cùng màu là $P(\\overline{A}) = 1 - \\frac{1}{3} = \\frac{2}{3}$."
+        }
+      ],
+      "finalAnswer": "$\\frac{2}{3}$.",
+      "rubric": [
+        {
+          "id": "bn26-tl4a",
+          "description": "Tính đúng $n(\\Omega) = 90$, $n(X) = n(Y) = 18$ và $n(XY) = 6$",
+          "points": 0.25,
+          "evidence": [
+            "90",
+            "18",
+            "6"
+          ]
+        },
+        {
+          "id": "bn26-tl4b",
+          "description": "Áp dụng công thức cộng và biến cố đối ra kết quả $\\frac{2}{3}$",
+          "points": 0.25,
+          "evidence": [
+            "2/3"
+          ]
+        }
+      ]
+    }
+  ]
+}

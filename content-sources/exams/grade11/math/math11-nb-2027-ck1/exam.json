@@ -1,0 +1,1571 @@
+{
+  "schemaVersion": "1.0.0",
+  "exam": {
+    "id": "math11-nb-2027-ck1",
+    "subjectId": "math",
+    "title": "Khảo sát chất lượng Cuối học kỳ I",
+    "duration": 90,
+    "kind": "final",
+    "semester": 1,
+    "focus": "mixed",
+    "province": "Ninh Bình",
+    "sourceOrganization": "Sở GD&ĐT Ninh Bình",
+    "academicYear": "2026–2027",
+    "examOrigin": "official_reference",
+    "seriesOrder": 1,
+    "scopeTopicIds": [
+      "math11-t01",
+      "math11-t02",
+      "math11-t03",
+      "math11-t04",
+      "math11-t05"
+    ],
+    "totalPoints": 10,
+    "formCode": "0107",
+    "blueprintId": "math11-blueprint-nb-2027-ck1",
+    "assessmentVersion": "1.0.0",
+    "resultReleasePolicy": "after_submit",
+    "sourceDocuments": [
+      {
+        "id": "page-1",
+        "label": "Trang 1",
+        "path": "exams/grade11/math/math11-nb-2027-ck1/page-1.webp",
+        "kind": "exam_page",
+        "pageNumber": 1
+      },
+      {
+        "id": "page-2",
+        "label": "Trang 2",
+        "path": "exams/grade11/math/math11-nb-2027-ck1/page-2.webp",
+        "kind": "exam_page",
+        "pageNumber": 2
+      },
+      {
+        "id": "page-3",
+        "label": "Trang 3",
+        "path": "exams/grade11/math/math11-nb-2027-ck1/page-3.webp",
+        "kind": "exam_page",
+        "pageNumber": 3
+      },
+      {
+        "id": "page-4",
+        "label": "Trang 4",
+        "path": "exams/grade11/math/math11-nb-2027-ck1/page-4.webp",
+        "kind": "exam_page",
+        "pageNumber": 4
+      }
+    ],
+    "instructions": [
+      "Đề khảo sát chất lượng Học kỳ I năm học 2026–2027 của Sở GD&ĐT Ninh Bình – Mã đề 0107.",
+      "Cấu trúc gồm 3 phần: Phần I (12 câu nhiều lựa chọn, 3,0đ); Phần II (4 câu Đúng/Sai, 4,0đ); Phần III (6 câu trả lời ngắn, 3,0đ).",
+      "Thời gian làm bài 90 phút, không kể thời gian phát đề."
+    ],
+    "questionIds": [
+      "math11-nb-2027-ck1-q01",
+      "math11-nb-2027-ck1-q02",
+      "math11-nb-2027-ck1-q03",
+      "math11-nb-2027-ck1-q04",
+      "math11-nb-2027-ck1-q05",
+      "math11-nb-2027-ck1-q06",
+      "math11-nb-2027-ck1-q07",
+      "math11-nb-2027-ck1-q08",
+      "math11-nb-2027-ck1-q09",
+      "math11-nb-2027-ck1-q10",
+      "math11-nb-2027-ck1-q11",
+      "math11-nb-2027-ck1-q12",
+      "math11-nb-2027-ck1-q13",
+      "math11-nb-2027-ck1-q14",
+      "math11-nb-2027-ck1-q15",
+      "math11-nb-2027-ck1-q16",
+      "math11-nb-2027-ck1-q17",
+      "math11-nb-2027-ck1-q18",
+      "math11-nb-2027-ck1-q19",
+      "math11-nb-2027-ck1-q20",
+      "math11-nb-2027-ck1-q21",
+      "math11-nb-2027-ck1-q22"
+    ],
+    "createdAt": "2026-12-23T09:00:00.000Z",
+    "dataSource": "r2",
+    "externalDataPath": "exams/grade11/math/math11-nb-2027-ck1/exam.json"
+  },
+  "blueprint": {
+    "id": "math11-blueprint-nb-2027-ck1",
+    "subjectId": "math",
+    "title": "Khảo sát chất lượng Học kỳ I – Sở GD&ĐT Ninh Bình (2026–2027)",
+    "kind": "final",
+    "focus": "mixed",
+    "duration": 90,
+    "totalPoints": 10,
+    "scopeTopicIds": [
+      "math11-t01",
+      "math11-t02",
+      "math11-t03",
+      "math11-t04",
+      "math11-t05"
+    ],
+    "topicWeights": {
+      "math11-t01": 0.1,
+      "math11-t04": 0.3,
+      "math11-t03": 0.2,
+      "math11-t05": 0.2,
+      "math11-t02": 0.2
+    },
+    "outcomeIds": [
+      "out-math11-m1-02",
+      "out-math11-m1-03",
+      "out-math11-m1-04",
+      "out-math11-m2-01",
+      "out-math11-m2-02",
+      "out-math11-m2-03",
+      "out-math11-m3-01",
+      "out-math11-m3-02",
+      "out-math11-m4-01",
+      "out-math11-m4-02",
+      "out-math11-m4-03",
+      "out-math11-m4-04",
+      "out-math11-m5-01",
+      "out-math11-m5-02",
+      "out-math11-m5-03"
+    ],
+    "competencyWeights": {
+      "mathematical_reasoning": 0.25,
+      "mathematical_problem_solving": 0.5,
+      "mathematical_modeling": 0.25
+    },
+    "difficultyWeights": {
+      "easy": 0.25,
+      "medium": 0.6,
+      "hard": 0.15
+    },
+    "sections": [
+      {
+        "id": "mcq",
+        "title": "Phần I. Trắc nghiệm nhiều lựa chọn",
+        "itemCount": 12,
+        "points": 3,
+        "responseType": "multiple_choice"
+      },
+      {
+        "id": "tf",
+        "title": "Phần II. Trắc nghiệm Đúng/Sai",
+        "itemCount": 4,
+        "points": 4,
+        "responseType": "true_false_cluster"
+      },
+      {
+        "id": "short",
+        "title": "Phần III. Trả lời ngắn",
+        "itemCount": 6,
+        "points": 3,
+        "responseType": "short_answer"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "math11-nb-2027-ck1-q01",
+      "subjectId": "math",
+      "topicId": "math11-t01",
+      "questionTypeId": "math11-qt03",
+      "content": "Tập giá trị của hàm số $y = \\cos x$ là",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Ninh Bình",
+      "year": 2026,
+      "responseType": "single_choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "out-math11-m1-03"
+      ],
+      "competency": "mathematical_reasoning",
+      "cognitiveLevel": "recognition",
+      "estimatedSeconds": 60,
+      "options": [
+        {
+          "id": "A",
+          "text": "$\\mathbb{R}$."
+        },
+        {
+          "id": "B",
+          "text": "$(-1; 1)$."
+        },
+        {
+          "id": "C",
+          "text": "$[0; 1]$."
+        },
+        {
+          "id": "D",
+          "text": "$[-1; 1]$."
+        }
+      ],
+      "correctAnswer": "D",
+      "acceptedAnswers": [
+        "D"
+      ],
+      "validatorType": "exact"
+    },
+    {
+      "id": "math11-nb-2027-ck1-q02",
+      "subjectId": "math",
+      "topicId": "math11-t04",
+      "questionTypeId": "math11-qt13",
+      "content": "Trong không gian, cho hai mặt phẳng $(P)$ và $(Q)$ song song với nhau. Biết mặt phẳng $(R)$ cắt hai mặt phẳng $(P)$ và $(Q)$ lần lượt theo hai giao tuyến là $a$ và $b$. Khẳng định nào sau đây đúng?",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Ninh Bình",
+      "year": 2026,
+      "responseType": "single_choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "out-math11-m4-04"
+      ],
+      "competency": "mathematical_reasoning",
+      "cognitiveLevel": "recognition",
+      "estimatedSeconds": 60,
+      "options": [
+        {
+          "id": "A",
+          "text": "$a$ và $b$ trùng nhau."
+        },
+        {
+          "id": "B",
+          "text": "$a$ và $b$ chéo nhau."
+        },
+        {
+          "id": "C",
+          "text": "$a$ song song với $b$."
+        },
+        {
+          "id": "D",
+          "text": "$a$ và $b$ cắt nhau."
+        }
+      ],
+      "correctAnswer": "C",
+      "acceptedAnswers": [
+        "C"
+      ],
+      "validatorType": "exact"
+    },
+    {
+      "id": "math11-nb-2027-ck1-q03",
+      "subjectId": "math",
+      "topicId": "math11-t03",
+      "questionTypeId": "math11-qt09",
+      "content": "Thời gian chạy cự li $100\\text{ m}$ (đơn vị: giây) của $35$ học sinh nam lớp 11A được tổng hợp trong bảng tần số ghép nhóm sau:\n\n| Thời gian (giây) | $[12; 13)$ | $[13; 14)$ | $[14; 15)$ | $[15; 16)$ |\n| --- | :---: | :---: | :---: | :---: |\n| Số học sinh | $5$ | $11$ | $14$ | $5$ |\n\nNhóm chứa mốt của mẫu số liệu ghép nhóm trên là",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Ninh Bình",
+      "year": 2026,
+      "responseType": "single_choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "out-math11-m3-02"
+      ],
+      "competency": "mathematical_reasoning",
+      "cognitiveLevel": "recognition",
+      "estimatedSeconds": 60,
+      "options": [
+        {
+          "id": "A",
+          "text": "$[15; 16)$."
+        },
+        {
+          "id": "B",
+          "text": "$[12; 13)$."
+        },
+        {
+          "id": "C",
+          "text": "$[14; 15)$."
+        },
+        {
+          "id": "D",
+          "text": "$[13; 14)$."
+        }
+      ],
+      "correctAnswer": "C",
+      "acceptedAnswers": [
+        "C"
+      ],
+      "validatorType": "exact"
+    },
+    {
+      "id": "math11-nb-2027-ck1-q04",
+      "subjectId": "math",
+      "topicId": "math11-t04",
+      "questionTypeId": "math11-qt12",
+      "content": "Cho hình chóp $S.ABCD$ có đáy $ABCD$ là hình bình hành (tham khảo hình vẽ). Đường thẳng $AD$ song song với mặt phẳng nào sau đây?",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Ninh Bình",
+      "year": 2026,
+      "responseType": "single_choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "out-math11-m4-03"
+      ],
+      "competency": "mathematical_reasoning",
+      "cognitiveLevel": "recognition",
+      "estimatedSeconds": 60,
+      "options": [
+        {
+          "id": "A",
+          "text": "$(SBC)$."
+        },
+        {
+          "id": "B",
+          "text": "$(SAB)$."
+        },
+        {
+          "id": "C",
+          "text": "$(SBD)$."
+        },
+        {
+          "id": "D",
+          "text": "$(SAD)$."
+        }
+      ],
+      "correctAnswer": "A",
+      "acceptedAnswers": [
+        "A"
+      ],
+      "validatorType": "exact",
+      "media": [
+        {
+          "id": "math11-nb-2027-ck1-nb-2027-p1-q4-pyramid",
+          "type": "diagram",
+          "src": "exams/grade11/math/math11-nb-2027-ck1/diagrams/nb-2027-p1-q4-pyramid.webp",
+          "alt": "Hình chóp S.ABCD có đáy ABCD là hình bình hành",
+          "caption": "Hình minh họa Câu 4",
+          "width": 238,
+          "height": 190
+        }
+      ]
+    },
+    {
+      "id": "math11-nb-2027-ck1-q05",
+      "subjectId": "math",
+      "topicId": "math11-t05",
+      "questionTypeId": "math11-qt15",
+      "content": "Cho dãy số $(u_n)$ thoả mãn $\\lim_{n \\to +\\infty} u_n = 3$. Khi đó, giá trị của $\\lim_{n \\to +\\infty} \\frac{\\sqrt{4n^2 - 1}}{n \\cdot u_n}$ bằng",
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "Ninh Bình",
+      "year": 2026,
+      "responseType": "single_choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "out-math11-m5-01"
+      ],
+      "competency": "mathematical_problem_solving",
+      "cognitiveLevel": "understanding",
+      "estimatedSeconds": 60,
+      "options": [
+        {
+          "id": "A",
+          "text": "$-\\frac{1}{3}$."
+        },
+        {
+          "id": "B",
+          "text": "$\\frac{4}{3}$."
+        },
+        {
+          "id": "C",
+          "text": "$\\frac{2}{3}$."
+        },
+        {
+          "id": "D",
+          "text": "$\\frac{1}{3}$."
+        }
+      ],
+      "correctAnswer": "C",
+      "acceptedAnswers": [
+        "C"
+      ],
+      "validatorType": "exact"
+    },
+    {
+      "id": "math11-nb-2027-ck1-q06",
+      "subjectId": "math",
+      "topicId": "math11-t03",
+      "questionTypeId": "math11-qt08",
+      "content": "Thống kê thời gian tự học mỗi ngày (đơn vị: phút) của một nhóm học sinh thu được bảng tần số ghép nhóm sau:\n\n| Thời gian (phút) | $[30; 45)$ | $[45; 60)$ | $[60; 75)$ | $[75; 90)$ |\n| --- | :---: | :---: | :---: | :---: |\n| Số học sinh | $5$ | $12$ | $18$ | $7$ |\n\nSố học sinh có thời gian tự học mỗi ngày từ $45$ phút đến dưới $60$ phút là",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Ninh Bình",
+      "year": 2026,
+      "responseType": "single_choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "out-math11-m3-01"
+      ],
+      "competency": "mathematical_reasoning",
+      "cognitiveLevel": "recognition",
+      "estimatedSeconds": 60,
+      "options": [
+        {
+          "id": "A",
+          "text": "$12$."
+        },
+        {
+          "id": "B",
+          "text": "$30$."
+        },
+        {
+          "id": "C",
+          "text": "$17$."
+        },
+        {
+          "id": "D",
+          "text": "$18$."
+        }
+      ],
+      "correctAnswer": "A",
+      "acceptedAnswers": [
+        "A"
+      ],
+      "validatorType": "exact"
+    },
+    {
+      "id": "math11-nb-2027-ck1-q07",
+      "subjectId": "math",
+      "topicId": "math11-t04",
+      "questionTypeId": "math11-qt10",
+      "content": "Trong không gian, khẳng định nào dưới đây là đúng?",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Ninh Bình",
+      "year": 2026,
+      "responseType": "single_choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "out-math11-m4-01"
+      ],
+      "competency": "mathematical_reasoning",
+      "cognitiveLevel": "recognition",
+      "estimatedSeconds": 60,
+      "options": [
+        {
+          "id": "A",
+          "text": "Có duy nhất một mặt phẳng đi qua ba điểm phân biệt cho trước."
+        },
+        {
+          "id": "B",
+          "text": "Có duy nhất một mặt phẳng đi qua ba điểm không thẳng hàng cho trước."
+        },
+        {
+          "id": "C",
+          "text": "Có duy nhất một mặt phẳng chứa một đường thẳng và một điểm cho trước."
+        },
+        {
+          "id": "D",
+          "text": "Có duy nhất một mặt phẳng chứa hai đường thẳng phân biệt cho trước."
+        }
+      ],
+      "correctAnswer": "B",
+      "acceptedAnswers": [
+        "B"
+      ],
+      "validatorType": "exact"
+    },
+    {
+      "id": "math11-nb-2027-ck1-q08",
+      "subjectId": "math",
+      "topicId": "math11-t01",
+      "questionTypeId": "math11-qt02",
+      "content": "Nếu $\\sin x = -\\frac{1}{3}$ thì giá trị của biểu thức $P = \\sin\\left(x + \\frac{\\pi}{3}\\right) + \\sin\\left(x - \\frac{\\pi}{3}\\right)$ bằng",
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "Ninh Bình",
+      "year": 2026,
+      "responseType": "single_choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "out-math11-m1-02"
+      ],
+      "competency": "mathematical_problem_solving",
+      "cognitiveLevel": "understanding",
+      "estimatedSeconds": 60,
+      "options": [
+        {
+          "id": "A",
+          "text": "$-\\frac{2}{3}$."
+        },
+        {
+          "id": "B",
+          "text": "$\\frac{1}{3}$."
+        },
+        {
+          "id": "C",
+          "text": "$-\\frac{\\sqrt{3}}{3}$."
+        },
+        {
+          "id": "D",
+          "text": "$-\\frac{1}{3}$."
+        }
+      ],
+      "correctAnswer": "D",
+      "acceptedAnswers": [
+        "D"
+      ],
+      "validatorType": "exact"
+    },
+    {
+      "id": "math11-nb-2027-ck1-q09",
+      "subjectId": "math",
+      "topicId": "math11-t02",
+      "questionTypeId": "math11-qt05",
+      "content": "Cho dãy số $(u_n)$ biết $u_1 = 3$ và $u_{n+1} = 2u_n - 1$, với mọi $n \\in \\mathbb{N}^*$. Số hạng thứ hai của dãy số $(u_n)$ là",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Ninh Bình",
+      "year": 2026,
+      "responseType": "single_choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "out-math11-m2-01"
+      ],
+      "competency": "mathematical_reasoning",
+      "cognitiveLevel": "recognition",
+      "estimatedSeconds": 60,
+      "options": [
+        {
+          "id": "A",
+          "text": "$u_2 = 2$."
+        },
+        {
+          "id": "B",
+          "text": "$u_2 = 3$."
+        },
+        {
+          "id": "C",
+          "text": "$u_2 = 7$."
+        },
+        {
+          "id": "D",
+          "text": "$u_2 = 5$."
+        }
+      ],
+      "correctAnswer": "D",
+      "acceptedAnswers": [
+        "D"
+      ],
+      "validatorType": "exact"
+    },
+    {
+      "id": "math11-nb-2027-ck1-q10",
+      "subjectId": "math",
+      "topicId": "math11-t04",
+      "questionTypeId": "math11-qt11",
+      "content": "Cho tứ diện $ABCD$ (tham khảo hình vẽ). Khẳng định nào sau đây là đúng?",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Ninh Bình",
+      "year": 2026,
+      "responseType": "single_choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "out-math11-m4-02"
+      ],
+      "competency": "mathematical_reasoning",
+      "cognitiveLevel": "recognition",
+      "estimatedSeconds": 60,
+      "options": [
+        {
+          "id": "A",
+          "text": "$AB$ và $CD$ chéo nhau."
+        },
+        {
+          "id": "B",
+          "text": "$AB$ song song với $CD$."
+        },
+        {
+          "id": "C",
+          "text": "$AB$ và $CD$ cắt nhau."
+        },
+        {
+          "id": "D",
+          "text": "$AC$ và $BD$ cắt nhau."
+        }
+      ],
+      "correctAnswer": "A",
+      "acceptedAnswers": [
+        "A"
+      ],
+      "validatorType": "exact",
+      "media": [
+        {
+          "id": "math11-nb-2027-ck1-nb-2027-p2-q10-tetra",
+          "type": "diagram",
+          "src": "exams/grade11/math/math11-nb-2027-ck1/diagrams/nb-2027-p2-q10-tetra.webp",
+          "alt": "Tứ diện ABCD",
+          "caption": "Hình minh họa Câu 10",
+          "width": 188,
+          "height": 207
+        }
+      ]
+    },
+    {
+      "id": "math11-nb-2027-ck1-q11",
+      "subjectId": "math",
+      "topicId": "math11-t05",
+      "questionTypeId": "math11-qt17",
+      "content": "Cho hàm số $y = f(x)$ xác định trên $\\mathbb{R}$, liên tục tại điểm $x = 2$ và $\\lim_{x \\to 2} f(x) = -3$. Giá trị của $f(2)$ bằng",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Ninh Bình",
+      "year": 2026,
+      "responseType": "single_choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "out-math11-m5-03"
+      ],
+      "competency": "mathematical_reasoning",
+      "cognitiveLevel": "recognition",
+      "estimatedSeconds": 60,
+      "options": [
+        {
+          "id": "A",
+          "text": "$-3$."
+        },
+        {
+          "id": "B",
+          "text": "$3$."
+        },
+        {
+          "id": "C",
+          "text": "$2$."
+        },
+        {
+          "id": "D",
+          "text": "$-1$."
+        }
+      ],
+      "correctAnswer": "A",
+      "acceptedAnswers": [
+        "A"
+      ],
+      "validatorType": "exact"
+    },
+    {
+      "id": "math11-nb-2027-ck1-q12",
+      "subjectId": "math",
+      "topicId": "math11-t02",
+      "questionTypeId": "math11-qt06",
+      "content": "Cho cấp số cộng $(u_n)$ biết $u_1 = 2$ và $u_2 = -3$. Công sai của cấp số cộng $(u_n)$ là",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Ninh Bình",
+      "year": 2026,
+      "responseType": "single_choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "out-math11-m2-02"
+      ],
+      "competency": "mathematical_reasoning",
+      "cognitiveLevel": "recognition",
+      "estimatedSeconds": 60,
+      "options": [
+        {
+          "id": "A",
+          "text": "$-\\frac{3}{2}$."
+        },
+        {
+          "id": "B",
+          "text": "$-5$."
+        },
+        {
+          "id": "C",
+          "text": "$-1$."
+        },
+        {
+          "id": "D",
+          "text": "$5$."
+        }
+      ],
+      "correctAnswer": "B",
+      "acceptedAnswers": [
+        "B"
+      ],
+      "validatorType": "exact"
+    },
+    {
+      "id": "math11-nb-2027-ck1-q13",
+      "subjectId": "math",
+      "topicId": "math11-t04",
+      "questionTypeId": "math11-qt13",
+      "content": "Cho hình chóp $S.ABCD$ có đáy $ABCD$ là hình bình hành tâm $O$. Gọi $M, N$ lần lượt là trung điểm của $AB, AD$ và $G$ là trọng tâm tam giác $SBD$.",
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "Ninh Bình",
+      "year": 2026,
+      "responseType": "true_false_cluster",
+      "points": 1,
+      "outcomeIds": [
+        "out-math11-m4-04"
+      ],
+      "competency": "mathematical_problem_solving",
+      "cognitiveLevel": "application",
+      "estimatedSeconds": 180,
+      "correctAnswer": "a: Đ; b: S; c: Đ; d: S",
+      "acceptedAnswers": [
+        "a: Đ; b: S; c: Đ; d: S",
+        "ĐSĐS",
+        "DSDS"
+      ],
+      "validatorType": "exact",
+      "answerSchema": {
+        "type": "true-false-cluster",
+        "proofImageRequired": false,
+        "autoCheckMode": "exact",
+        "scoringMode": "per_field",
+        "fieldWeights": {
+          "a": 1,
+          "b": 1,
+          "c": 1,
+          "d": 1
+        },
+        "fields": [
+          {
+            "key": "a",
+            "label": "a) Giao tuyến của hai mặt phẳng $(SAC)$ và $(SBD)$ là $SO$.",
+            "valueType": "choice",
+            "required": true
+          },
+          {
+            "key": "b",
+            "label": "b) Mặt phẳng $(SMN)$ song song với mặt phẳng $(GBD)$.",
+            "valueType": "choice",
+            "required": true
+          },
+          {
+            "key": "c",
+            "label": "c) Giao tuyến của hai mặt phẳng $(MNG)$ và $(SBD)$ là đường thẳng song song với đường thẳng $BD$.",
+            "valueType": "choice",
+            "required": true
+          },
+          {
+            "key": "d",
+            "label": "d) Mặt phẳng $(MNG)$ cắt $SC$ tại điểm $H$. Tỉ số $\\frac{SH}{SC} = \\frac{a}{b}$ với $a, b \\in \\mathbb{N}^*$ và $\\frac{a}{b}$ tối giản. Khi đó $a + b = 5$.",
+            "valueType": "choice",
+            "required": true
+          }
+        ]
+      },
+      "correctFinalAnswer": {
+        "a": "Đ",
+        "b": "S",
+        "c": "Đ",
+        "d": "S"
+      },
+      "acceptedFinalAnswers": [
+        {
+          "a": "Đ",
+          "b": "S",
+          "c": "Đ",
+          "d": "S"
+        },
+        {
+          "a": "D",
+          "b": "S",
+          "c": "D",
+          "d": "S"
+        }
+      ]
+    },
+    {
+      "id": "math11-nb-2027-ck1-q14",
+      "subjectId": "math",
+      "topicId": "math11-t03",
+      "questionTypeId": "math11-qt09",
+      "content": "Người ta ghi lại tiền lãi (đơn vị: triệu đồng) của một số nhà đầu tư (với số tiền đầu tư như nhau) khi đầu tư vào hai lĩnh vực $A$ và $B$ cho kết quả như sau:\n\n| Tiền lãi (triệu đồng) | $[5; 10)$ | $[10; 15)$ | $[15; 20)$ | $[20; 25)$ | $[25; 30)$ |\n| --- | :---: | :---: | :---: | :---: | :---: |\n| Số nhà đầu tư vào lĩnh vực $A$ | $2$ | $5$ | $8$ | $6$ | $4$ |\n| Số nhà đầu tư vào lĩnh vực $B$ | $8$ | $4$ | $2$ | $5$ | $6$ |",
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "Ninh Bình",
+      "year": 2026,
+      "responseType": "true_false_cluster",
+      "points": 1,
+      "outcomeIds": [
+        "out-math11-m3-02"
+      ],
+      "competency": "mathematical_problem_solving",
+      "cognitiveLevel": "understanding",
+      "estimatedSeconds": 180,
+      "correctAnswer": "a: Đ; b: Đ; c: Đ; d: S",
+      "acceptedAnswers": [
+        "a: Đ; b: Đ; c: Đ; d: S",
+        "ĐĐĐS",
+        "DDDS"
+      ],
+      "validatorType": "exact",
+      "answerSchema": {
+        "type": "true-false-cluster",
+        "proofImageRequired": false,
+        "autoCheckMode": "exact",
+        "scoringMode": "per_field",
+        "fieldWeights": {
+          "a": 1,
+          "b": 1,
+          "c": 1,
+          "d": 1
+        },
+        "fields": [
+          {
+            "key": "a",
+            "label": "a) Độ dài các nhóm của mẫu số liệu ghép nhóm trên là $5$.",
+            "valueType": "choice",
+            "required": true
+          },
+          {
+            "key": "b",
+            "label": "b) Xét lĩnh vực $A$, nhóm có tần số lớn nhất là nhóm $[15; 20)$.",
+            "valueType": "choice",
+            "required": true
+          },
+          {
+            "key": "c",
+            "label": "c) Xét lĩnh vực $A$, mốt của mẫu số liệu ghép nhóm đó là $M_0 = 18$.",
+            "valueType": "choice",
+            "required": true
+          },
+          {
+            "key": "d",
+            "label": "d) Nếu chỉ tính theo số trung bình thì lĩnh vực $A$ có hiệu quả thấp hơn lĩnh vực $B$.",
+            "valueType": "choice",
+            "required": true
+          }
+        ]
+      },
+      "correctFinalAnswer": {
+        "a": "Đ",
+        "b": "Đ",
+        "c": "Đ",
+        "d": "S"
+      },
+      "acceptedFinalAnswers": [
+        {
+          "a": "Đ",
+          "b": "Đ",
+          "c": "Đ",
+          "d": "S"
+        },
+        {
+          "a": "D",
+          "b": "D",
+          "c": "D",
+          "d": "S"
+        }
+      ]
+    },
+    {
+      "id": "math11-nb-2027-ck1-q15",
+      "subjectId": "math",
+      "topicId": "math11-t05",
+      "questionTypeId": "math11-qt16",
+      "content": "Cho hai hàm số $y = f(x) = x + 1$ và $y = g(x) = \\frac{x^2 + 3x + 3}{x + 2}$.",
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "Ninh Bình",
+      "year": 2026,
+      "responseType": "true_false_cluster",
+      "points": 1,
+      "outcomeIds": [
+        "out-math11-m5-02"
+      ],
+      "competency": "mathematical_problem_solving",
+      "cognitiveLevel": "understanding",
+      "estimatedSeconds": 180,
+      "correctAnswer": "a: Đ; b: S; c: Đ; d: Đ",
+      "acceptedAnswers": [
+        "a: Đ; b: S; c: Đ; d: Đ",
+        "ĐSĐĐ",
+        "DSDD"
+      ],
+      "validatorType": "exact",
+      "answerSchema": {
+        "type": "true-false-cluster",
+        "proofImageRequired": false,
+        "autoCheckMode": "exact",
+        "scoringMode": "per_field",
+        "fieldWeights": {
+          "a": 1,
+          "b": 1,
+          "c": 1,
+          "d": 1
+        },
+        "fields": [
+          {
+            "key": "a",
+            "label": "a) $\\lim_{x \\to 2026} f(x) = 2027$.",
+            "valueType": "choice",
+            "required": true
+          },
+          {
+            "key": "b",
+            "label": "b) $\\lim_{x \\to (-2)^-} g(x) = +\\infty$.",
+            "valueType": "choice",
+            "required": true
+          },
+          {
+            "key": "c",
+            "label": "c) $\\lim_{x \\to +\\infty} g(x) = +\\infty$.",
+            "valueType": "choice",
+            "required": true
+          },
+          {
+            "key": "d",
+            "label": "d) $\\lim_{x \\to +\\infty} [g(x) - f(x)] = 0$.",
+            "valueType": "choice",
+            "required": true
+          }
+        ]
+      },
+      "correctFinalAnswer": {
+        "a": "Đ",
+        "b": "S",
+        "c": "Đ",
+        "d": "Đ"
+      },
+      "acceptedFinalAnswers": [
+        {
+          "a": "Đ",
+          "b": "S",
+          "c": "Đ",
+          "d": "Đ"
+        },
+        {
+          "a": "D",
+          "b": "S",
+          "c": "D",
+          "d": "D"
+        }
+      ]
+    },
+    {
+      "id": "math11-nb-2027-ck1-q16",
+      "subjectId": "math",
+      "topicId": "math11-t02",
+      "questionTypeId": "math11-qt07",
+      "content": "Giả sử khi ký kết hợp đồng lao động có thời hạn với người lao động, một doanh nghiệp đề xuất hai phương án trả lương như sau:\n- **Phương án 1:** Trong suốt năm thứ nhất, mức lương là $12$ triệu đồng/tháng; kể từ năm thứ hai trở đi, mức lương hằng tháng được tăng thêm $2$ triệu đồng so với mức lương hằng tháng của năm liền trước.\n- **Phương án 2:** Trong suốt quý thứ nhất, tiền lương là $10$ triệu đồng/tháng; kể từ quý thứ hai trở đi, mức lương hằng tháng được tăng thêm $10\\%$ so với mức lương hằng tháng của quý liền trước.",
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "Ninh Bình",
+      "year": 2026,
+      "responseType": "true_false_cluster",
+      "points": 1,
+      "outcomeIds": [
+        "out-math11-m2-03"
+      ],
+      "competency": "mathematical_modeling",
+      "cognitiveLevel": "application",
+      "estimatedSeconds": 180,
+      "correctAnswer": "a: Đ; b: Đ; c: S; d: Đ",
+      "acceptedAnswers": [
+        "a: Đ; b: Đ; c: S; d: Đ",
+        "ĐĐSĐ",
+        "DDSD"
+      ],
+      "validatorType": "exact",
+      "answerSchema": {
+        "type": "true-false-cluster",
+        "proofImageRequired": false,
+        "autoCheckMode": "exact",
+        "scoringMode": "per_field",
+        "fieldWeights": {
+          "a": 1,
+          "b": 1,
+          "c": 1,
+          "d": 1
+        },
+        "fields": [
+          {
+            "key": "a",
+            "label": "a) Ở phương án 1, tổng số tiền lương người lao động nhận được trong mỗi năm (đơn vị: triệu đồng) theo thứ tự lập thành một cấp số cộng có số hạng đầu $u_1 = 144$ và công sai $d = 24$.",
+            "valueType": "choice",
+            "required": true
+          },
+          {
+            "key": "b",
+            "label": "b) Ở phương án 1, tổng số tiền lương người lao động nhận được trong hai năm là $312$ triệu đồng.",
+            "valueType": "choice",
+            "required": true
+          },
+          {
+            "key": "c",
+            "label": "c) Ở phương án 2, tổng số tiền lương người lao động nhận được trong quý thứ tư là $43,923$ triệu đồng.",
+            "valueType": "choice",
+            "required": true
+          },
+          {
+            "key": "d",
+            "label": "d) Nếu ký hợp đồng lao động với thời hạn hai năm, để nhận được tổng số tiền lương cao hơn thì người lao động nên chọn phương án 2.",
+            "valueType": "choice",
+            "required": true
+          }
+        ]
+      },
+      "correctFinalAnswer": {
+        "a": "Đ",
+        "b": "Đ",
+        "c": "S",
+        "d": "Đ"
+      },
+      "acceptedFinalAnswers": [
+        {
+          "a": "Đ",
+          "b": "Đ",
+          "c": "S",
+          "d": "Đ"
+        },
+        {
+          "a": "D",
+          "b": "D",
+          "c": "S",
+          "d": "D"
+        }
+      ]
+    },
+    {
+      "id": "math11-nb-2027-ck1-q17",
+      "subjectId": "math",
+      "topicId": "math11-t04",
+      "questionTypeId": "math11-qt13",
+      "content": "Cho hình chóp $S.ABCD$ có đáy $ABCD$ là hình bình hành. Gọi $M, N$ theo thứ tự là trọng tâm của các tam giác $SAB$ và $SCD$. Gọi $I$ là giao điểm của các đường thẳng $BM$ và $CN$. Tính tỉ số $\\frac{SI}{CD}$.",
+      "difficulty": "hard",
+      "sourceType": "official_exam",
+      "province": "Ninh Bình",
+      "year": 2026,
+      "responseType": "short_answer",
+      "points": 0.5,
+      "outcomeIds": [
+        "out-math11-m4-04"
+      ],
+      "competency": "mathematical_problem_solving",
+      "cognitiveLevel": "application",
+      "estimatedSeconds": 180,
+      "correctAnswer": "1",
+      "acceptedAnswers": [
+        "1"
+      ],
+      "validatorType": "number"
+    },
+    {
+      "id": "math11-nb-2027-ck1-q18",
+      "subjectId": "math",
+      "topicId": "math11-t05",
+      "questionTypeId": "math11-qt16",
+      "content": "Cho $a, b$ là hai số thực thoả mãn $\\lim_{x \\to 1} \\frac{2x^2 + ax + b}{x - 1} = -3$. Giá trị của $2a + b$ bằng bao nhiêu?",
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "Ninh Bình",
+      "year": 2026,
+      "responseType": "short_answer",
+      "points": 0.5,
+      "outcomeIds": [
+        "out-math11-m5-02"
+      ],
+      "competency": "mathematical_problem_solving",
+      "cognitiveLevel": "application",
+      "estimatedSeconds": 180,
+      "correctAnswer": "-9",
+      "acceptedAnswers": [
+        "-9"
+      ],
+      "validatorType": "number"
+    },
+    {
+      "id": "math11-nb-2027-ck1-q19",
+      "subjectId": "math",
+      "topicId": "math11-t03",
+      "questionTypeId": "math11-qt09",
+      "content": "Thống kê thời gian chạy bộ mỗi ngày (đơn vị: phút) của $40$ thành viên trong một câu lạc bộ thể dục buổi sáng, người ta thu được bảng tần số ghép nhóm như sau:\n\n| Thời gian (phút) | $[15; 20)$ | $[20; 25)$ | $[25; 30)$ | $[30; 35)$ | $[35; 40]$ |\n| --- | :---: | :---: | :---: | :---: | :---: |\n| Số thành viên | $4$ | $11$ | $10$ | $9$ | $6$ |\n\nTìm trung vị của mẫu số liệu ghép nhóm trên.",
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "Ninh Bình",
+      "year": 2026,
+      "responseType": "short_answer",
+      "points": 0.5,
+      "outcomeIds": [
+        "out-math11-m3-02"
+      ],
+      "competency": "mathematical_modeling",
+      "cognitiveLevel": "understanding",
+      "estimatedSeconds": 180,
+      "correctAnswer": "27,5",
+      "acceptedAnswers": [
+        "27,5",
+        "27.5"
+      ],
+      "validatorType": "number"
+    },
+    {
+      "id": "math11-nb-2027-ck1-q20",
+      "subjectId": "math",
+      "topicId": "math11-t01",
+      "questionTypeId": "math11-qt04",
+      "content": "Một chất điểm dao động điều hòa trên trục toạ độ $Ox$ (mỗi đơn vị độ dài trên trục ứng với $1\\text{ cm}$). Vị trí của chất điểm tại thời điểm $t$ (giây) được cho bởi công thức $x(t) = 5\\cos 2t$. Với $t \\in [0; 10\\pi]$, $x(t)$ đạt giá trị bằng $5$ bao nhiêu lần?",
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "Ninh Bình",
+      "year": 2026,
+      "responseType": "short_answer",
+      "points": 0.5,
+      "outcomeIds": [
+        "out-math11-m1-04"
+      ],
+      "competency": "mathematical_modeling",
+      "cognitiveLevel": "application",
+      "estimatedSeconds": 180,
+      "correctAnswer": "11",
+      "acceptedAnswers": [
+        "11"
+      ],
+      "validatorType": "number"
+    },
+    {
+      "id": "math11-nb-2027-ck1-q21",
+      "subjectId": "math",
+      "topicId": "math11-t04",
+      "questionTypeId": "math11-qt13",
+      "content": "Cho hình hộp $ABCD.A'B'C'D'$. Hai điểm $M, N$ lần lượt thuộc hai đoạn $CD$ và $BD'$ sao cho $MN$ song song với mặt phẳng $(AB'C)$. Biết $CM = \\frac{1}{3}CD$ và $\\frac{ND'}{BD'} = m$ với $m \\in \\mathbb{R}$. Khi đó, giá trị của $5076m$ bằng bao nhiêu?",
+      "difficulty": "hard",
+      "sourceType": "official_exam",
+      "province": "Ninh Bình",
+      "year": 2026,
+      "responseType": "short_answer",
+      "points": 0.5,
+      "outcomeIds": [
+        "out-math11-m4-04"
+      ],
+      "competency": "mathematical_problem_solving",
+      "cognitiveLevel": "application",
+      "estimatedSeconds": 180,
+      "correctAnswer": "2820",
+      "acceptedAnswers": [
+        "2820"
+      ],
+      "validatorType": "number"
+    },
+    {
+      "id": "math11-nb-2027-ck1-q22",
+      "subjectId": "math",
+      "topicId": "math11-t02",
+      "questionTypeId": "math11-qt07",
+      "content": "Bạn An lập kế hoạch tích lũy tiền trong $18$ tháng để mua một chiếc laptop. Ở đầu tháng thứ nhất, chiếc laptop có giá niêm yết là $18500$ nghìn đồng; cứ đầu mỗi tháng sau, giá của chiếc laptop lại được điều chỉnh giảm $0,5\\%$ so với tháng ngay trước đó và mức giá này được giữ nguyên trong suốt tháng. Cũng từ đầu tháng thứ nhất, vào đầu mỗi tháng bạn An đều đặn gửi vào ngân hàng số tiền $a$ nghìn đồng ($a \\in \\mathbb{N}^*$) với lãi suất $0,5\\%/$tháng (theo hình thức lãi kép, tiền lãi được cộng vào gốc cuối mỗi tháng). Hỏi để đến cuối tháng thứ $18$ (ngay sau khi ngân hàng cộng lãi của tháng thứ $18$) tổng số tiền cả gốc và lãi của bạn An đủ mua chiếc laptop theo giá tại thời điểm đó thì giá trị nhỏ nhất của $a$ là bao nhiêu?",
+      "difficulty": "hard",
+      "sourceType": "official_exam",
+      "province": "Ninh Bình",
+      "year": 2026,
+      "responseType": "short_answer",
+      "points": 0.5,
+      "outcomeIds": [
+        "out-math11-m2-03"
+      ],
+      "competency": "mathematical_modeling",
+      "cognitiveLevel": "application",
+      "estimatedSeconds": 180,
+      "correctAnswer": "900",
+      "acceptedAnswers": [
+        "900"
+      ],
+      "validatorType": "number"
+    }
+  ],
+  "solutions": [
+    {
+      "id": "sol-math11-nb-2027-ck1-q01",
+      "questionId": "math11-nb-2027-ck1-q01",
+      "recognition": "Nhớ tập giá trị của hàm số côsin.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Lời giải",
+          "explanation": "Với mọi $x \\in \\mathbb{R}$, ta luôn có $-1 \\le \\cos x \\le 1$. Vậy tập giá trị là $[-1; 1]$."
+        }
+      ],
+      "finalAnswer": "D"
+    },
+    {
+      "id": "sol-math11-nb-2027-ck1-q02",
+      "questionId": "math11-nb-2027-ck1-q02",
+      "recognition": "Định lí về giao tuyến của một mặt phẳng cắt hai mặt phẳng song song.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Lời giải",
+          "explanation": "Nếu một mặt phẳng cắt hai mặt phẳng song song thì hai giao tuyến tương ứng song song với nhau, nên $a \\parallel b$."
+        }
+      ],
+      "finalAnswer": "C"
+    },
+    {
+      "id": "sol-math11-nb-2027-ck1-q03",
+      "questionId": "math11-nb-2027-ck1-q03",
+      "recognition": "Nhóm chứa mốt là nhóm có tần số lớn nhất.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Lời giải",
+          "explanation": "Tần số lớn nhất là $14$, tương ứng với nhóm $[14; 15)$. Vậy nhóm chứa mốt là $[14; 15)$."
+        }
+      ],
+      "finalAnswer": "C"
+    },
+    {
+      "id": "sol-math11-nb-2027-ck1-q04",
+      "questionId": "math11-nb-2027-ck1-q04",
+      "recognition": "Dấu hiệu nhận biết đường thẳng song song với mặt phẳng.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Lời giải",
+          "explanation": "Vì $ABCD$ là hình bình hành nên $AD \\parallel BC$. Lại có $BC \\subset (SBC)$ và $AD \\not\\subset (SBC)$ nên $AD \\parallel (SBC)$."
+        }
+      ],
+      "finalAnswer": "A"
+    },
+    {
+      "id": "sol-math11-nb-2027-ck1-q05",
+      "questionId": "math11-nb-2027-ck1-q05",
+      "recognition": "Chia cả tử và mẫu cho $n > 0$.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Lời giải",
+          "explanation": "Ta có $\\lim_{n \\to +\\infty} \\frac{\\sqrt{4n^2 - 1}}{n \\cdot u_n} = \\lim_{n \\to +\\infty} \\frac{\\sqrt{4 - \\frac{1}{n^2}}}{u_n} = \\frac{\\sqrt{4}}{3} = \\frac{2}{3}$."
+        }
+      ],
+      "finalAnswer": "C"
+    },
+    {
+      "id": "sol-math11-nb-2027-ck1-q06",
+      "questionId": "math11-nb-2027-ck1-q06",
+      "recognition": "Đọc trực tiếp tần số của nhóm $[45; 60)$.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Lời giải",
+          "explanation": "Nhóm $[45; 60)$ biểu diễn thời gian từ $45$ phút đến dưới $60$ phút và có tần số là $12$."
+        }
+      ],
+      "finalAnswer": "A"
+    },
+    {
+      "id": "sol-math11-nb-2027-ck1-q07",
+      "questionId": "math11-nb-2027-ck1-q07",
+      "recognition": "Áp dụng tiên đề xác định mặt phẳng trong không gian.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Lời giải",
+          "explanation": "Có duy nhất một mặt phẳng đi qua ba điểm không thẳng hàng cho trước. Các khẳng định A, C, D đều thiếu điều kiện không thẳng hàng / điểm ngoài đường thẳng / đồng phẳng."
+        }
+      ],
+      "finalAnswer": "B"
+    },
+    {
+      "id": "sol-math11-nb-2027-ck1-q08",
+      "questionId": "math11-nb-2027-ck1-q08",
+      "recognition": "Dùng công thức cộng hoặc biến đổi tổng thành tích.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Lời giải",
+          "explanation": "Ta có $P = 2\\sin x \\cos\\frac{\\pi}{3} = 2 \\cdot \\sin x \\cdot \\frac{1}{2} = \\sin x = -\\frac{1}{3}$."
+        }
+      ],
+      "finalAnswer": "D"
+    },
+    {
+      "id": "sol-math11-nb-2027-ck1-q09",
+      "questionId": "math11-nb-2027-ck1-q09",
+      "recognition": "Thay $n = 1$ vào hệ thức truy hồi.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Lời giải",
+          "explanation": "Với $n = 1$, ta có $u_2 = 2u_1 - 1 = 2 \\cdot 3 - 1 = 5$."
+        }
+      ],
+      "finalAnswer": "D"
+    },
+    {
+      "id": "sol-math11-nb-2027-ck1-q10",
+      "questionId": "math11-nb-2027-ck1-q10",
+      "recognition": "Hai cạnh đối diện của một tứ diện luôn chéo nhau.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Lời giải",
+          "explanation": "Bốn đỉnh $A, B, C, D$ không đồng phẳng nên hai đường thẳng chứa hai cạnh đối $AB$ và $CD$ không cùng nằm trong mặt phẳng nào, tức là chéo nhau."
+        }
+      ],
+      "finalAnswer": "A"
+    },
+    {
+      "id": "sol-math11-nb-2027-ck1-q11",
+      "questionId": "math11-nb-2027-ck1-q11",
+      "recognition": "Định nghĩa hàm số liên tục tại một điểm.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Lời giải",
+          "explanation": "Do hàm số liên tục tại $x = 2$ nên $f(2) = \\lim_{x \\to 2} f(x) = -3$."
+        }
+      ],
+      "finalAnswer": "A"
+    },
+    {
+      "id": "sol-math11-nb-2027-ck1-q12",
+      "questionId": "math11-nb-2027-ck1-q12",
+      "recognition": "Công sai $d = u_2 - u_1$.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Lời giải",
+          "explanation": "Ta có $d = u_2 - u_1 = -3 - 2 = -5$."
+        }
+      ],
+      "finalAnswer": "B"
+    },
+    {
+      "id": "sol-math11-nb-2027-ck1-q13",
+      "questionId": "math11-nb-2027-ck1-q13",
+      "recognition": "Xác định giao tuyến, quan hệ song song và thiết diện trong hình chóp.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Ý a) — Đúng",
+          "explanation": "Điểm $S$ chung và $O = AC \\cap BD$ chung nên $(SAC) \\cap (SBD) = SO$."
+        },
+        {
+          "order": 2,
+          "title": "Ý b) — Sai",
+          "explanation": "Mặt phẳng $(GBD)$ chính là $(SBD)$ (do $G \\in SO \\subset (SBD)$). Hai mặt phẳng $(SMN)$ và $(SBD)$ có chung điểm $S$ nên chúng cắt nhau, không song song."
+        },
+        {
+          "order": 3,
+          "title": "Ý c) — Đúng",
+          "explanation": "Ta có $MN$ là đường trung bình $\\triangle ABD$ nên $MN \\parallel BD$. Vì $MN \\subset (MNG)$, $BD \\subset (SBD)$ và $G$ là điểm chung nên giao tuyến qua $G$ song song với $BD$."
+        },
+        {
+          "order": 4,
+          "title": "Ý d) — Sai",
+          "explanation": "Gọi $I = MN \\cap AC$. Trong $(SAC)$, $H = IG \\cap SC$. Áp dụng tọa độ với $A(0;0;0), B(2;0;0), D(0;2;0), C(2;2;0), S(0;0;3)$: $M(1;0;0), N(0;1;0), G(\\frac{2}{3}; \\frac{2}{3}; 1)$, mặt phẳng $(MNG): 3x + 3y - z = 3$. Thay $H(2t; 2t; 3 - 3t)$ thu được $15t = 6 \\Rightarrow t = \\frac{2}{5}$. Vậy $\\frac{SH}{SC} = \\frac{2}{5}$, nên $a + b = 2 + 5 = 7 \\ne 5$."
+        }
+      ],
+      "finalAnswer": "a: Đ; b: S; c: Đ; d: S"
+    },
+    {
+      "id": "sol-math11-nb-2027-ck1-q14",
+      "questionId": "math11-nb-2027-ck1-q14",
+      "recognition": "Tính độ dài nhóm, nhóm chứa mốt, mốt và số trung bình của mẫu ghép nhóm.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Ý a) — Đúng",
+          "explanation": "Mỗi nhóm đều có độ dài $10 - 5 = 5$."
+        },
+        {
+          "order": 2,
+          "title": "Ý b) — Đúng",
+          "explanation": "Ở lĩnh vực $A$, tần số lớn nhất là $8$ thuộc nhóm $[15; 20)$."
+        },
+        {
+          "order": 3,
+          "title": "Ý c) — Đúng",
+          "explanation": "Công thức mốt: $M_0 = 15 + \\frac{8 - 5}{(8 - 5) + (8 - 6)} \\cdot 5 = 15 + 3 = 18$."
+        },
+        {
+          "order": 4,
+          "title": "Ý d) — Sai",
+          "explanation": "Giá trị đại diện các nhóm là $7,5; 12,5; 17,5; 22,5; 27,5$. Ta có $\\bar{x}_A = \\frac{2 \\cdot 7,5 + 5 \\cdot 12,5 + 8 \\cdot 17,5 + 6 \\cdot 22,5 + 4 \\cdot 27,5}{25} = 18,5$ và $\\bar{x}_B = \\frac{8 \\cdot 7,5 + 4 \\cdot 12,5 + 2 \\cdot 17,5 + 5 \\cdot 22,5 + 6 \\cdot 27,5}{25} = 16,9$. Do $\\bar{x}_A > \\bar{x}_B$ nên lĩnh vực $A$ hiệu quả cao hơn $B$."
+        }
+      ],
+      "finalAnswer": "a: Đ; b: Đ; c: Đ; d: S"
+    },
+    {
+      "id": "sol-math11-nb-2027-ck1-q15",
+      "questionId": "math11-nb-2027-ck1-q15",
+      "recognition": "Tính giới hạn hữu hạn, giới hạn một bên và giới hạn tại vô cực của hàm số.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Ý a) — Đúng",
+          "explanation": "$\\lim_{x \\to 2026} (x + 1) = 2026 + 1 = 2027$."
+        },
+        {
+          "order": 2,
+          "title": "Ý b) — Sai",
+          "explanation": "Khi $x \\to (-2)^-$, tử số tiến tới $(-2)^2 + 3(-2) + 3 = 1 > 0$, mẫu số $x + 2 < 0$ và tiến tới $0$, nên $\\lim_{x \\to (-2)^-} g(x) = -\\infty$."
+        },
+        {
+          "order": 3,
+          "title": "Ý c) — Đúng",
+          "explanation": "Ta có $g(x) = x + 1 + \\frac{1}{x + 2}$, nên khi $x \\to +\\infty$, $g(x) \\to +\\infty$."
+        },
+        {
+          "order": 4,
+          "title": "Ý d) — Đúng",
+          "explanation": "$g(x) - f(x) = \\frac{1}{x + 2} \\to 0$ khi $x \\to +\\infty$."
+        }
+      ],
+      "finalAnswer": "a: Đ; b: S; c: Đ; d: Đ"
+    },
+    {
+      "id": "sol-math11-nb-2027-ck1-q16",
+      "questionId": "math11-nb-2027-ck1-q16",
+      "recognition": "Mô hình hóa hai phương án lương bằng cấp số cộng và cấp số nhân.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Ý a) — Đúng",
+          "explanation": "Năm 1: $12 \\cdot 12 = 144$ triệu đồng. Mỗi năm tiếp theo tăng $12 \\cdot 2 = 24$ triệu đồng, nên tạo thành cấp số cộng với $u_1 = 144, d = 24$."
+        },
+        {
+          "order": 2,
+          "title": "Ý b) — Đúng",
+          "explanation": "Tổng 2 năm ở phương án 1 là $144 + (144 + 24) = 312$ triệu đồng."
+        },
+        {
+          "order": 3,
+          "title": "Ý c) — Sai",
+          "explanation": "Ở phương án 2, lương quý 1 là $3 \\cdot 10 = 30$ triệu đồng, công bội $q = 1,1$. Quý thứ tư là $v_4 = 30 \\cdot (1,1)^3 = 39,93$ triệu đồng (không phải $43,923$)."
+        },
+        {
+          "order": 4,
+          "title": "Ý d) — Đúng",
+          "explanation": "Tổng 2 năm ($8$ quý) ở phương án 2 là $S_8 = 30 \\cdot \\frac{1,1^8 - 1}{1,1 - 1} \\approx 343,08$ triệu đồng $> 312$ triệu đồng, nên chọn phương án 2."
+        }
+      ],
+      "finalAnswer": "a: Đ; b: Đ; c: S; d: Đ"
+    },
+    {
+      "id": "sol-math11-nb-2027-ck1-q17",
+      "questionId": "math11-nb-2027-ck1-q17",
+      "recognition": "Giao tuyến của $(SAB)$ và $(SCD)$ là đường thẳng qua $S$ song song với $AB$ và $CD$.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Bước 1",
+          "explanation": "Gọi $E, F$ lần lượt là trung điểm của $SA, SD$. Vì $M, N$ là trọng tâm $\\triangle SAB, \\triangle SCD$ nên $BM$ đi qua $E$ và $CN$ đi qua $F$, tức $I = BE \\cap CF$."
+        },
+        {
+          "order": 2,
+          "title": "Bước 2",
+          "explanation": "Do $I \\in BE \\subset (SAB)$ và $I \\in CF \\subset (SCD)$, suy ra $I$ thuộc giao tuyến $Sx$ của $(SAB)$ và $(SCD)$. Vì $AB \\parallel CD$ nên $Sx \\parallel AB \\parallel CD$."
+        },
+        {
+          "order": 3,
+          "title": "Bước 3",
+          "explanation": "Trong mặt phẳng $(SAB)$, $SI \\parallel AB$ và $E$ là trung điểm $SA$ nên $\\triangle SEI = \\triangle AEB$ (g.c.g), suy ra $SI = AB = CD$. Vậy $\\frac{SI}{CD} = 1$."
+        }
+      ],
+      "finalAnswer": "1"
+    },
+    {
+      "id": "sol-math11-nb-2027-ck1-q18",
+      "questionId": "math11-nb-2027-ck1-q18",
+      "recognition": "Để giới hạn hữu hạn khi mẫu tiến tới $0$, tử thức phải có nghiệm $x = 1$.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Bước 1",
+          "explanation": "Vì $\\lim_{x \\to 1} (x - 1) = 0$ nên cần $2(1)^2 + a(1) + b = 0 \\Leftrightarrow b = -a - 2$."
+        },
+        {
+          "order": 2,
+          "title": "Bước 2",
+          "explanation": "Khi đó $2x^2 + ax + b = (x - 1)(2x + a + 2)$, nên giới hạn bằng $2(1) + a + 2 = a + 4 = -3 \\Rightarrow a = -7, b = 5$."
+        },
+        {
+          "order": 3,
+          "title": "Bước 3",
+          "explanation": "Suy ra $2a + b = 2(-7) + 5 = -9$."
+        }
+      ],
+      "finalAnswer": "-9"
+    },
+    {
+      "id": "sol-math11-nb-2027-ck1-q19",
+      "questionId": "math11-nb-2027-ck1-q19",
+      "recognition": "Xác định nhóm chứa trung vị ở vị trí $\\frac{n}{2} = 20$.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Bước 1",
+          "explanation": "Tần số tích lũy lần lượt là $4; 15; 25; 34; 40$. Vì $\\frac{n}{2} = 20 \\in (15; 25]$ nên nhóm chứa trung vị là $[25; 30)$."
+        },
+        {
+          "order": 2,
+          "title": "Bước 2",
+          "explanation": "Áp dụng công thức: $M_e = 25 + \\frac{20 - 15}{10} \\cdot (30 - 25) = 25 + 2,5 = 27,5$."
+        }
+      ],
+      "finalAnswer": "27,5"
+    },
+    {
+      "id": "sol-math11-nb-2027-ck1-q20",
+      "questionId": "math11-nb-2027-ck1-q20",
+      "recognition": "Giải phương trình lượng giác $\\cos 2t = 1$ trên đoạn $[0; 10\\pi]$.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Bước 1",
+          "explanation": "Ta có $x(t) = 5 \\Leftrightarrow \\cos 2t = 1 \\Leftrightarrow 2t = k2\\pi \\Leftrightarrow t = k\\pi \\ (k \\in \\mathbb{Z})$."
+        },
+        {
+          "order": 2,
+          "title": "Bước 2",
+          "explanation": "Vì $0 \\le k\\pi \\le 10\\pi$ nên $0 \\le k \\le 10$, có $11$ giá trị nguyên của $k$ ($k \\in \\{0; 1; \\dots; 10\\}$)."
+        }
+      ],
+      "finalAnswer": "11"
+    },
+    {
+      "id": "sol-math11-nb-2027-ck1-q21",
+      "questionId": "math11-nb-2027-ck1-q21",
+      "recognition": "Áp dụng định lí Thalès trong không gian với hai mặt phẳng song song $(AB'C)$ và $(A'C'D)$.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Bước 1",
+          "explanation": "Ta có $(AB'C) \\parallel (A'C'D)$. Trong mặt phẳng $(BDD'B')$, gọi $G, G'$ là giao điểm của $BD'$ với $B'O$ và $DO'$, suy ra $G, G'$ lần lượt là giao điểm của $BD'$ với $(AB'C), (A'C'D)$ và $BG = GG' = G'D' = \\frac{1}{3}BD'$."
+        },
+        {
+          "order": 2,
+          "title": "Bước 2",
+          "explanation": "Mặt phẳng $(P)$ qua $M$ song song với $(AB'C)$ cắt $CD$ tại $M$ và $BD'$ tại $N$. Ba mặt phẳng song song $(AB'C), (P), (A'C'D)$ theo định lí Thalès cho $\\frac{GN}{GG'} = \\frac{CM}{CD} = \\frac{1}{3}$, nên $NG' = \\frac{2}{3}GG' = \\frac{2}{9}BD'$."
+        },
+        {
+          "order": 3,
+          "title": "Bước 3",
+          "explanation": "Do đó $ND' = NG' + G'D' = \\frac{2}{9}BD' + \\frac{1}{3}BD' = \\frac{5}{9}BD' \\Rightarrow m = \\frac{5}{9}$ và $5076m = 5076 \\cdot \\frac{5}{9} = 2820$."
+        }
+      ],
+      "finalAnswer": "2820"
+    },
+    {
+      "id": "sol-math11-nb-2027-ck1-q22",
+      "questionId": "math11-nb-2027-ck1-q22",
+      "recognition": "Tính giá laptop ở tháng 18 và tổng cấp số nhân gửi đều đặn đầu tháng.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Bước 1",
+          "explanation": "Giá laptop trong tháng thứ $18$ (giữ nguyên từ đầu tháng $18$ sau $17$ lần giảm $0,5\\%$) là $18500 \\cdot 0,995^{17} \\approx 16988,85$ nghìn đồng."
+        },
+        {
+          "order": 2,
+          "title": "Bước 2",
+          "explanation": "Tổng tiền cả gốc và lãi của $18$ khoản gửi $a$ ở đầu mỗi tháng sau tháng thứ $18$ là $T = a(1,005 + 1,005^2 + \\dots + 1,005^{18}) = a \\cdot \\frac{1,005(1,005^{18} - 1)}{0,005} \\approx 18,8797a$ (nghìn đồng)."
+        },
+        {
+          "order": 3,
+          "title": "Bước 3",
+          "explanation": "Để $T \\ge 18500 \\cdot 0,995^{17}$ thì $a \\ge \\frac{16988,85}{18,8797} \\approx 899,85$. Vì $a \\in \\mathbb{N}^*$ nên giá trị nhỏ nhất của $a$ là $900$."
+        }
+      ],
+      "finalAnswer": "900"
+    }
+  ]
+}
