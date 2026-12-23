@@ -1,0 +1,1409 @@
+{
+  "schemaVersion": "1.0.0",
+  "exam": {
+    "id": "chem10-hn-dn-2025-ck2",
+    "subjectId": "chemistry",
+    "title": "Kiểm tra Cuối học kỳ II",
+    "duration": 45,
+    "kind": "final",
+    "focus": "mixed",
+    "semester": 2,
+    "province": "Đà Nẵng",
+    "sourceOrganization": "Trường THPT Hồ Nghinh",
+    "academicYear": "2024–2025",
+    "examOrigin": "official_reference",
+    "scopeTopicIds": [
+      "chem10-t4",
+      "chem10-t5",
+      "chem10-t6",
+      "chem10-t7"
+    ],
+    "totalPoints": 10,
+    "formCode": "001",
+    "blueprintId": "chem10-blueprint-hn-dn-2025-ck2",
+    "assessmentVersion": "1.0.0",
+    "resultReleasePolicy": "after_submit",
+    "sourceDocuments": [
+      {
+        "id": "page-1",
+        "label": "Trang 1",
+        "path": "exams/grade10/chemistry/chem10-hn-dn-2025-ck2/page-1.webp",
+        "kind": "exam_page",
+        "pageNumber": 1
+      },
+      {
+        "id": "page-2",
+        "label": "Trang 2",
+        "path": "exams/grade10/chemistry/chem10-hn-dn-2025-ck2/page-2.webp",
+        "kind": "exam_page",
+        "pageNumber": 2
+      },
+      {
+        "id": "page-3",
+        "label": "Trang 3",
+        "path": "exams/grade10/chemistry/chem10-hn-dn-2025-ck2/page-3.webp",
+        "kind": "exam_page",
+        "pageNumber": 3
+      }
+    ],
+    "instructions": [
+      "Đề gốc năm học 2024–2025 ghi Sở GD&ĐT Quảng Nam – Trường THPT Hồ Nghinh (đã sáp nhập vào TP. Đà Nẵng). Mã đề 001.",
+      "Thời gian làm bài: 45 phút (không kể thời gian giao đề). Học sinh được phép sử dụng bảng hệ thống tuần hoàn.",
+      "Cho nguyên tử khối: H = 1, Ca = 40, Zn = 65, O = 16, S = 32, Cl = 35,5.",
+      "Phần I (3,0 điểm): 12 câu trắc nghiệm nhiều phương án lựa chọn (0,25 điểm/câu).",
+      "Phần II (2,0 điểm): 2 câu trắc nghiệm Đúng/Sai (tối đa 1,0 điểm/câu; đúng 1 ý: 0,1đ; 2 ý: 0,25đ; 3 ý: 0,5đ; 4 ý: 1,0đ).",
+      "Phần III (2,0 điểm): 4 câu trắc nghiệm yêu cầu trả lời ngắn (0,5 điểm/câu).",
+      "Phần IV (3,0 điểm): 3 câu Tự luận (1,0 điểm/câu) — tự đối chiếu Barem hoặc nhờ AI chấm sau khi nộp."
+    ],
+    "questionIds": [
+      "chem10-hn-dn-2025-ck2-q01",
+      "chem10-hn-dn-2025-ck2-q02",
+      "chem10-hn-dn-2025-ck2-q03",
+      "chem10-hn-dn-2025-ck2-q04",
+      "chem10-hn-dn-2025-ck2-q05",
+      "chem10-hn-dn-2025-ck2-q06",
+      "chem10-hn-dn-2025-ck2-q07",
+      "chem10-hn-dn-2025-ck2-q08",
+      "chem10-hn-dn-2025-ck2-q09",
+      "chem10-hn-dn-2025-ck2-q10",
+      "chem10-hn-dn-2025-ck2-q11",
+      "chem10-hn-dn-2025-ck2-q12",
+      "chem10-hn-dn-2025-ck2-q13",
+      "chem10-hn-dn-2025-ck2-q14",
+      "chem10-hn-dn-2025-ck2-q15",
+      "chem10-hn-dn-2025-ck2-q16",
+      "chem10-hn-dn-2025-ck2-q17",
+      "chem10-hn-dn-2025-ck2-q18",
+      "chem10-hn-dn-2025-ck2-q19",
+      "chem10-hn-dn-2025-ck2-q20",
+      "chem10-hn-dn-2025-ck2-q21"
+    ],
+    "createdAt": "2026-12-23T00:00:00.000Z",
+    "dataSource": "r2",
+    "externalDataPath": "exams/grade10/chemistry/chem10-hn-dn-2025-ck2/exam.json"
+  },
+  "blueprint": {
+    "id": "chem10-blueprint-hn-dn-2025-ck2",
+    "subjectId": "chemistry",
+    "title": "Đề kiểm tra Cuối học kỳ II – Trường THPT Hồ Nghinh, Đà Nẵng (2024–2025)",
+    "kind": "final",
+    "focus": "mixed",
+    "semester": 2,
+    "duration": 45,
+    "totalPoints": 10,
+    "scopeTopicIds": [
+      "chem10-t4",
+      "chem10-t5",
+      "chem10-t6",
+      "chem10-t7"
+    ],
+    "topicWeights": {
+      "chem10-t4": 0.25,
+      "chem10-t5": 0.2,
+      "chem10-t6": 0.45,
+      "chem10-t7": 0.1
+    },
+    "outcomeIds": [
+      "chem10-redox-oxidation-number",
+      "chem10-redox-process",
+      "chem10-redox-agents",
+      "chem10-energy-system",
+      "chem10-energy-enthalpy",
+      "chem10-energy-formation",
+      "chem10-rate-average",
+      "chem10-rate-factors",
+      "chem10-rate-catalyst",
+      "chem10-halogen-trends",
+      "chem10-halogen-oxidizing"
+    ],
+    "competencyWeights": {
+      "chemical_cognition": 0.35,
+      "chemical_inquiry": 0.3,
+      "chemical_application": 0.35
+    },
+    "difficultyWeights": {
+      "easy": 0.25,
+      "medium": 0.65,
+      "hard": 0.1
+    },
+    "sections": [
+      {
+        "id": "mcq",
+        "title": "Phần I. Trắc nghiệm nhiều phương án lựa chọn",
+        "itemCount": 12,
+        "points": 3,
+        "responseType": "multiple_choice"
+      },
+      {
+        "id": "tf",
+        "title": "Phần II. Trắc nghiệm Đúng/Sai",
+        "itemCount": 2,
+        "points": 2,
+        "responseType": "true_false_cluster"
+      },
+      {
+        "id": "short",
+        "title": "Phần III. Trắc nghiệm yêu cầu trả lời ngắn",
+        "itemCount": 4,
+        "points": 2,
+        "responseType": "short_answer"
+      },
+      {
+        "id": "essay",
+        "title": "Phần IV. Tự luận",
+        "itemCount": 3,
+        "points": 3,
+        "responseType": "constructed_response"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "chem10-hn-dn-2025-ck2-q01",
+      "subjectId": "chemistry",
+      "topicId": "chem10-t4",
+      "questionTypeId": "chem10-qt18",
+      "content": "Số oxi hóa của nitrogen trong hợp chất $\\text{NaNO}_3$ là",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Đà Nẵng",
+      "year": 2025,
+      "responseType": "single_choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "chem10-redox-oxidation-number"
+      ],
+      "competency": "chemical_cognition",
+      "cognitiveLevel": "recognition",
+      "options": [
+        "A. $+3$.",
+        "B. $+5$.",
+        "C. $+7$.",
+        "D. $+2$."
+      ],
+      "correctAnswer": "B",
+      "acceptedAnswers": [
+        "B",
+        "b"
+      ]
+    },
+    {
+      "id": "chem10-hn-dn-2025-ck2-q02",
+      "subjectId": "chemistry",
+      "topicId": "chem10-t4",
+      "questionTypeId": "chem10-qt19",
+      "content": "Quá trình $\\text{Fe}^{2+} \\rightarrow \\text{Fe}^{3+} + 1\\text{e}$ được gọi là quá trình",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Đà Nẵng",
+      "year": 2025,
+      "responseType": "single_choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "chem10-redox-process"
+      ],
+      "competency": "chemical_cognition",
+      "cognitiveLevel": "recognition",
+      "options": [
+        "A. khử.",
+        "B. nhận proton.",
+        "C. tự oxi hóa – khử.",
+        "D. oxi hóa."
+      ],
+      "correctAnswer": "D",
+      "acceptedAnswers": [
+        "D",
+        "d"
+      ]
+    },
+    {
+      "id": "chem10-hn-dn-2025-ck2-q03",
+      "subjectId": "chemistry",
+      "topicId": "chem10-t5",
+      "questionTypeId": "chem10-qt23",
+      "content": "Trong các phản ứng sau, phản ứng thu nhiệt là",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Đà Nẵng",
+      "year": 2025,
+      "responseType": "single_choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "chem10-energy-enthalpy",
+        "chem10-energy-system"
+      ],
+      "competency": "chemical_cognition",
+      "cognitiveLevel": "recognition",
+      "options": [
+        "A. $\\text{C(s)} + \\text{H}_2\\text{O(g)} \\rightarrow \\text{CO(g)} + \\text{H}_2\\text{(g)} \\quad \\Delta_r H^\\circ_{298} = +131{,}25\\text{ kJ}.$",
+        "B. $\\text{CO(g)} + \\text{O}_2\\text{(g)} \\rightarrow \\text{CO}_2\\text{(g)} \\quad \\Delta_r H^\\circ_{298} = -283\\text{ kJ}.$",
+        "C. $\\text{H}_2\\text{(g)} + \\text{Cl}_2\\text{(g)} \\rightarrow 2\\text{HCl(g)} \\quad \\Delta_r H^\\circ_{298} = -184{,}62\\text{ kJ}.$",
+        "D. $\\text{H}_2\\text{(g)} + \\text{F}_2\\text{(g)} \\rightarrow 2\\text{HF(g)} \\quad \\Delta_r H^\\circ_{298} = -546\\text{ kJ}.$"
+      ],
+      "correctAnswer": "A",
+      "acceptedAnswers": [
+        "A",
+        "a"
+      ]
+    },
+    {
+      "id": "chem10-hn-dn-2025-ck2-q04",
+      "subjectId": "chemistry",
+      "topicId": "chem10-t5",
+      "questionTypeId": "chem10-qt23",
+      "content": "Phản ứng nhiệt phân hoàn toàn $1\\text{ mol}$ $\\text{Cu(OH)}_2$ ở thể rắn tạo ra $1\\text{ mol}$ $\\text{CuO}$ ở thể rắn và $1\\text{ mol}$ $\\text{H}_2\\text{O}$ ở thể lỏng cần hấp thụ nhiệt lượng là $9{,}0\\text{ kJ}$ ở điều kiện chuẩn. Phương trình nhiệt hóa học của phản ứng trên là",
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "Đà Nẵng",
+      "year": 2025,
+      "responseType": "single_choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "chem10-energy-enthalpy"
+      ],
+      "competency": "chemical_cognition",
+      "cognitiveLevel": "understanding",
+      "options": [
+        "A. $\\text{Cu(OH)}_2\\text{(s)} \\xrightarrow{t^\\circ} \\text{CuO(s)} + \\text{H}_2\\text{O(l)} \\quad \\Delta_r H^\\circ_{298} = +9{,}0\\text{ kJ}.$",
+        "B. $\\text{CuO(s)} + \\text{H}_2\\text{O(l)} \\xrightarrow{t^\\circ} \\text{Cu(OH)}_2\\text{(s)} \\quad \\Delta_r H^\\circ_{298} = -9{,}0\\text{ kJ}.$",
+        "C. $\\text{Cu(OH)}_2\\text{(s)} \\xrightarrow{t^\\circ} \\text{CuO(s)} + \\text{H}_2\\text{O(l)} \\quad \\Delta_r H^\\circ_{298} = -9{,}0\\text{ kJ}.$",
+        "D. $\\text{CuO(s)} + \\text{H}_2\\text{O(l)} \\xrightarrow{t^\\circ} \\text{Cu(OH)}_2\\text{(s)} \\quad \\Delta_r H^\\circ_{298} = +9{,}0\\text{ kJ}.$"
+      ],
+      "correctAnswer": "A",
+      "acceptedAnswers": [
+        "A",
+        "a"
+      ]
+    },
+    {
+      "id": "chem10-hn-dn-2025-ck2-q05",
+      "subjectId": "chemistry",
+      "topicId": "chem10-t6",
+      "questionTypeId": "chem10-qt28",
+      "content": "Hiện tượng nào dưới đây thể hiện sự ảnh hưởng của nồng độ đến tốc độ phản ứng?",
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "Đà Nẵng",
+      "year": 2025,
+      "responseType": "single_choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "chem10-rate-factors"
+      ],
+      "competency": "chemical_application",
+      "cognitiveLevel": "understanding",
+      "options": [
+        "A. Thanh củi được chẻ nhỏ hơn thì sẽ cháy nhanh hơn.",
+        "B. Quạt gió vào bếp than để thanh củi cháy nhanh hơn.",
+        "C. Thức ăn lâu bị ôi thiu hơn khi để trong tủ lạnh.",
+        "D. Các enzyme làm thúc đẩy các phản ứng sinh hóa trong cơ thể."
+      ],
+      "correctAnswer": "B",
+      "acceptedAnswers": [
+        "B",
+        "b"
+      ]
+    },
+    {
+      "id": "chem10-hn-dn-2025-ck2-q06",
+      "subjectId": "chemistry",
+      "topicId": "chem10-t6",
+      "questionTypeId": "chem10-qt26",
+      "content": "Tốc độ phản ứng là độ biến thiên nồng độ",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Đà Nẵng",
+      "year": 2025,
+      "responseType": "single_choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "chem10-rate-average"
+      ],
+      "competency": "chemical_cognition",
+      "cognitiveLevel": "recognition",
+      "options": [
+        "A. của một trong các chất phản ứng hoặc sản phẩm phản ứng trong một đơn vị thời gian.",
+        "B. của một chất phản ứng trong một đơn vị thời gian.",
+        "C. của một sản phẩm phản ứng trong một đơn vị thời gian.",
+        "D. của các chất phản ứng trong một đơn vị thời gian."
+      ],
+      "correctAnswer": "A",
+      "acceptedAnswers": [
+        "A",
+        "a"
+      ]
+    },
+    {
+      "id": "chem10-hn-dn-2025-ck2-q07",
+      "subjectId": "chemistry",
+      "topicId": "chem10-t6",
+      "questionTypeId": "chem10-qt28",
+      "content": "Cho $5\\text{ gam}$ zinc (kẽm) viên vào cốc đựng $50\\text{ mL}$ dung dịch $\\text{H}_2\\text{SO}_4\\text{ }4\\text{M}$ ở nhiệt độ thường ($25^\\circ\\text{C}$). Trường hợp nào tốc độ phản ứng không thay đổi?",
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "Đà Nẵng",
+      "year": 2025,
+      "responseType": "single_choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "chem10-rate-factors"
+      ],
+      "competency": "chemical_cognition",
+      "cognitiveLevel": "understanding",
+      "options": [
+        "A. Thay $5\\text{ gam}$ $\\text{Zn}$ viên bằng $5\\text{ gam}$ $\\text{Zn}$ bột.",
+        "B. Thay dung dịch $\\text{H}_2\\text{SO}_4\\text{ }4\\text{M}$ bằng $\\text{H}_2\\text{SO}_4\\text{ }1\\text{M}$.",
+        "C. Tăng nhiệt độ phản ứng từ $25^\\circ\\text{C}$ đến $50^\\circ\\text{C}$.",
+        "D. Dùng dung dịch $\\text{H}_2\\text{SO}_4$ gấp đôi ban đầu."
+      ],
+      "correctAnswer": "D",
+      "acceptedAnswers": [
+        "D",
+        "d"
+      ]
+    },
+    {
+      "id": "chem10-hn-dn-2025-ck2-q08",
+      "subjectId": "chemistry",
+      "topicId": "chem10-t6",
+      "questionTypeId": "chem10-qt29",
+      "content": "Chất làm tăng tốc độ phản ứng mà không bị thay đổi về lượng và chất sau khi phản ứng kết thúc là chất",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Đà Nẵng",
+      "year": 2025,
+      "responseType": "single_choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "chem10-rate-catalyst"
+      ],
+      "competency": "chemical_cognition",
+      "cognitiveLevel": "recognition",
+      "options": [
+        "A. ức chế.",
+        "B. xúc tác.",
+        "C. hoạt hóa.",
+        "D. điện li."
+      ],
+      "correctAnswer": "B",
+      "acceptedAnswers": [
+        "B",
+        "b"
+      ]
+    },
+    {
+      "id": "chem10-hn-dn-2025-ck2-q09",
+      "subjectId": "chemistry",
+      "topicId": "chem10-t7",
+      "questionTypeId": "chem10-qt30",
+      "content": "Trong bảng tuần hoàn các nguyên tố hóa học, halogen thuộc nhóm",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Đà Nẵng",
+      "year": 2025,
+      "responseType": "single_choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "chem10-halogen-trends"
+      ],
+      "competency": "chemical_cognition",
+      "cognitiveLevel": "recognition",
+      "options": [
+        "A. IA.",
+        "B. IIA.",
+        "C. VIIA.",
+        "D. VIIIA."
+      ],
+      "correctAnswer": "C",
+      "acceptedAnswers": [
+        "C",
+        "c"
+      ]
+    },
+    {
+      "id": "chem10-hn-dn-2025-ck2-q10",
+      "subjectId": "chemistry",
+      "topicId": "chem10-t7",
+      "questionTypeId": "chem10-qt30",
+      "content": "Đơn chất halogen tồn tại ở thể khí, màu vàng lục là",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Đà Nẵng",
+      "year": 2025,
+      "responseType": "single_choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "chem10-halogen-trends"
+      ],
+      "competency": "chemical_cognition",
+      "cognitiveLevel": "recognition",
+      "options": [
+        "A. chlorine.",
+        "B. iodine.",
+        "C. bromine.",
+        "D. fluorine."
+      ],
+      "correctAnswer": "A",
+      "acceptedAnswers": [
+        "A",
+        "a"
+      ]
+    },
+    {
+      "id": "chem10-hn-dn-2025-ck2-q11",
+      "subjectId": "chemistry",
+      "topicId": "chem10-t7",
+      "questionTypeId": "chem10-qt31",
+      "content": "Theo chiều tăng điện tích hạt nhân thì khả năng oxi hóa của các đơn chất halogen",
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "Đà Nẵng",
+      "year": 2025,
+      "responseType": "single_choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "chem10-halogen-oxidizing"
+      ],
+      "competency": "chemical_cognition",
+      "cognitiveLevel": "understanding",
+      "options": [
+        "A. tăng dần.",
+        "B. giảm dần.",
+        "C. không thay đổi.",
+        "D. vừa tăng, vừa giảm."
+      ],
+      "correctAnswer": "B",
+      "acceptedAnswers": [
+        "B",
+        "b"
+      ]
+    },
+    {
+      "id": "chem10-hn-dn-2025-ck2-q12",
+      "subjectId": "chemistry",
+      "topicId": "chem10-t7",
+      "questionTypeId": "chem10-qt30",
+      "content": "Trong y tế, đơn chất halogen nào được hòa tan trong ethanol để dùng làm chất sát trùng vết thương?",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Đà Nẵng",
+      "year": 2025,
+      "responseType": "single_choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "chem10-halogen-trends"
+      ],
+      "competency": "chemical_application",
+      "cognitiveLevel": "recognition",
+      "options": [
+        "A. $\\text{Cl}_2$.",
+        "B. $\\text{F}_2$.",
+        "C. $\\text{I}_2$.",
+        "D. $\\text{Br}_2$."
+      ],
+      "correctAnswer": "C",
+      "acceptedAnswers": [
+        "C",
+        "c"
+      ]
+    },
+    {
+      "id": "chem10-hn-dn-2025-ck2-q13",
+      "subjectId": "chemistry",
+      "topicId": "chem10-t4",
+      "questionTypeId": "chem10-qt20",
+      "content": "“Calcium chloride dùng trong điện phân để sản xuất calcium kim loại và điều chế các hợp kim của calcium. Với tính chất hút ẩm lớn, calcium chloride được dùng làm tác nhân sấy khí và chất lỏng. Do nhiệt độ đông đặc thấp nên dung dịch calcium chloride được dùng làm chất tải lạnh trong các hệ thống lạnh,... Ngoài ra, calcium chloride còn được làm chất keo tụ trong hóa dược và dược phẩm hay trong các công việc khoan dầu khí.”\n\nTrong phản ứng tạo thành calcium chloride từ đơn chất: $\\text{Ca} + \\text{Cl}_2 \\rightarrow \\text{CaCl}_2$. Hãy xác định tính Đúng/Sai của các phát biểu sau:",
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "Đà Nẵng",
+      "year": 2025,
+      "responseType": "true_false_cluster",
+      "points": 1,
+      "outcomeIds": [
+        "chem10-redox-oxidation-number",
+        "chem10-redox-process",
+        "chem10-redox-agents"
+      ],
+      "competency": "chemical_application",
+      "cognitiveLevel": "understanding",
+      "correctAnswer": "a:S|b:Đ|c:S|d:Đ",
+      "acceptedAnswers": [
+        "a:S|b:Đ|c:S|d:Đ",
+        "SĐSĐ",
+        "SDSD"
+      ],
+      "validatorType": "exact",
+      "answerSchema": {
+        "type": "true-false-cluster",
+        "proofImageRequired": false,
+        "autoCheckMode": "exact",
+        "scoringMode": "per_field",
+        "fieldWeights": {
+          "a": 1,
+          "b": 1,
+          "c": 1,
+          "d": 1
+        },
+        "fields": [
+          {
+            "key": "a",
+            "label": "a) Trong phản ứng trên thì mỗi nguyên tử calcium nhận $2\\text{e}$.",
+            "valueType": "choice",
+            "placeholder": "Đ hoặc S",
+            "hint": "Chọn Đúng hoặc Sai"
+          },
+          {
+            "key": "b",
+            "label": "b) Số oxi hóa của $\\text{Ca}$ và $\\text{Cl}$ trong $\\text{CaCl}_2$ lần lượt là $+2$ và $-1$.",
+            "valueType": "choice",
+            "placeholder": "Đ hoặc S",
+            "hint": "Chọn Đúng hoặc Sai"
+          },
+          {
+            "key": "c",
+            "label": "c) Nếu dùng $20\\text{ gam}$ calcium thì số mol electron chlorine nhận là $0{,}1\\text{ mol}$.",
+            "valueType": "choice",
+            "placeholder": "Đ hoặc S",
+            "hint": "Chọn Đúng hoặc Sai"
+          },
+          {
+            "key": "d",
+            "label": "d) Calcium đóng vai trò chất khử.",
+            "valueType": "choice",
+            "placeholder": "Đ hoặc S",
+            "hint": "Chọn Đúng hoặc Sai"
+          }
+        ]
+      },
+      "correctFinalAnswer": {
+        "a": "S",
+        "b": "Đ",
+        "c": "S",
+        "d": "Đ"
+      },
+      "acceptedFinalAnswers": [
+        {
+          "a": "S",
+          "b": "Đ",
+          "c": "S",
+          "d": "Đ"
+        },
+        {
+          "a": "S",
+          "b": "D",
+          "c": "S",
+          "d": "D"
+        }
+      ]
+    },
+    {
+      "id": "chem10-hn-dn-2025-ck2-q14",
+      "subjectId": "chemistry",
+      "topicId": "chem10-t6",
+      "questionTypeId": "chem10-qt28",
+      "content": "Cho $a\\text{ g}$ kim loại $\\text{Zn}$ dạng hạt vào lượng dư dung dịch $\\text{H}_2\\text{SO}_4\\text{ }1\\text{M}$, phương trình hóa học xảy ra như sau:\n\n$$\\text{Zn(s)} + \\text{H}_2\\text{SO}_4\\text{(aq)} \\rightarrow \\text{ZnSO}_4\\text{(aq)} + \\text{H}_2\\text{(g)}$$\n\nHãy xác định tính Đúng/Sai của các phát biểu sau:",
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "Đà Nẵng",
+      "year": 2025,
+      "responseType": "true_false_cluster",
+      "points": 1,
+      "outcomeIds": [
+        "chem10-rate-factors"
+      ],
+      "competency": "chemical_inquiry",
+      "cognitiveLevel": "understanding",
+      "correctAnswer": "a:S|b:S|c:Đ|d:Đ",
+      "acceptedAnswers": [
+        "a:S|b:S|c:Đ|d:Đ",
+        "SSĐĐ",
+        "SSDD"
+      ],
+      "validatorType": "exact",
+      "answerSchema": {
+        "type": "true-false-cluster",
+        "proofImageRequired": false,
+        "autoCheckMode": "exact",
+        "scoringMode": "per_field",
+        "fieldWeights": {
+          "a": 1,
+          "b": 1,
+          "c": 1,
+          "d": 1
+        },
+        "fields": [
+          {
+            "key": "a",
+            "label": "a) Thay $a\\text{ g}$ $\\text{Zn}$ hạt bằng $a\\text{ g}$ $\\text{Zn}$ bột làm giảm diện tích tiếp xúc của chất phản ứng.",
+            "valueType": "choice",
+            "placeholder": "Đ hoặc S",
+            "hint": "Chọn Đúng hoặc Sai"
+          },
+          {
+            "key": "b",
+            "label": "b) Thay $a\\text{ g}$ $\\text{Zn}$ hạt bằng $a\\text{ g}$ $\\text{Zn}$ bột làm tốc độ khí $\\text{H}_2$ thoát ra chậm hơn.",
+            "valueType": "choice",
+            "placeholder": "Đ hoặc S",
+            "hint": "Chọn Đúng hoặc Sai"
+          },
+          {
+            "key": "c",
+            "label": "c) Thay dung dịch $\\text{H}_2\\text{SO}_4\\text{ }1\\text{M}$ bằng dung dịch $\\text{H}_2\\text{SO}_4\\text{ }2\\text{M}$ làm tốc độ khí $\\text{H}_2$ thoát ra nhanh hơn.",
+            "valueType": "choice",
+            "placeholder": "Đ hoặc S",
+            "hint": "Chọn Đúng hoặc Sai"
+          },
+          {
+            "key": "d",
+            "label": "d) Thực hiện phản ứng bằng cách làm lạnh dung dịch thì tốc độ khí $\\text{H}_2$ thoát ra chậm hơn.",
+            "valueType": "choice",
+            "placeholder": "Đ hoặc S",
+            "hint": "Chọn Đúng hoặc Sai"
+          }
+        ]
+      },
+      "correctFinalAnswer": {
+        "a": "S",
+        "b": "S",
+        "c": "Đ",
+        "d": "Đ"
+      },
+      "acceptedFinalAnswers": [
+        {
+          "a": "S",
+          "b": "S",
+          "c": "Đ",
+          "d": "Đ"
+        },
+        {
+          "a": "S",
+          "b": "S",
+          "c": "D",
+          "d": "D"
+        }
+      ]
+    },
+    {
+      "id": "chem10-hn-dn-2025-ck2-q15",
+      "subjectId": "chemistry",
+      "topicId": "chem10-t4",
+      "questionTypeId": "chem10-qt19",
+      "content": "Trong phản ứng hóa học: $\\text{Al} + \\text{H}_2\\text{SO}_4 \\rightarrow \\text{Al}_2(\\text{SO}_4)_3 + \\text{H}_2$, mỗi nguyên tử $\\text{Al}$ đã nhường bao nhiêu electron?",
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "Đà Nẵng",
+      "year": 2025,
+      "responseType": "short_answer",
+      "points": 0.5,
+      "outcomeIds": [
+        "chem10-redox-process"
+      ],
+      "competency": "chemical_cognition",
+      "cognitiveLevel": "understanding",
+      "correctAnswer": "3",
+      "acceptedAnswers": [
+        "3"
+      ],
+      "validatorType": "number"
+    },
+    {
+      "id": "chem10-hn-dn-2025-ck2-q16",
+      "subjectId": "chemistry",
+      "topicId": "chem10-t4",
+      "questionTypeId": "chem10-qt18",
+      "content": "Số oxi hóa của chlorine trong $\\text{KCl}$ là bao nhiêu?",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Đà Nẵng",
+      "year": 2025,
+      "responseType": "short_answer",
+      "points": 0.5,
+      "outcomeIds": [
+        "chem10-redox-oxidation-number"
+      ],
+      "competency": "chemical_cognition",
+      "cognitiveLevel": "recognition",
+      "correctAnswer": "-1",
+      "acceptedAnswers": [
+        "-1",
+        "−1"
+      ],
+      "validatorType": "number"
+    },
+    {
+      "id": "chem10-hn-dn-2025-ck2-q17",
+      "subjectId": "chemistry",
+      "topicId": "chem10-t5",
+      "questionTypeId": "chem10-qt23",
+      "content": "Phản ứng giữa sulfur dioxide và oxygen là tỏa nhiệt:\n\n$$2\\text{SO}_2\\text{(g)} + \\text{O}_2\\text{(g)} \\rightarrow 2\\text{SO}_3\\text{(g)} \\qquad \\Delta_r H^\\circ_{298} = -197\\text{ kJ}$$\n\nVậy nhiệt lượng cần cung cấp cho phản ứng $\\text{SO}_3\\text{(g)} \\rightarrow \\text{SO}_2\\text{(g)} + \\frac{1}{2}\\text{O}_2\\text{(g)}$ xảy ra là bao nhiêu kJ?",
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "Đà Nẵng",
+      "year": 2025,
+      "responseType": "short_answer",
+      "points": 0.5,
+      "outcomeIds": [
+        "chem10-energy-enthalpy"
+      ],
+      "competency": "chemical_application",
+      "cognitiveLevel": "understanding",
+      "correctAnswer": "98,5",
+      "acceptedAnswers": [
+        "98,5",
+        "98.5"
+      ],
+      "validatorType": "number"
+    },
+    {
+      "id": "chem10-hn-dn-2025-ck2-q18",
+      "subjectId": "chemistry",
+      "topicId": "chem10-t6",
+      "questionTypeId": "chem10-qt28",
+      "content": "Cho phản ứng đơn giản xảy ra trong bình kín: $2\\text{NO(g)} + \\text{O}_2\\text{(g)} \\rightarrow 2\\text{NO}_2\\text{(g)}$. Ở nhiệt độ không đổi, khi tăng nồng độ $\\text{NO}$ lên $2$ lần, giữ nguyên nồng độ $\\text{O}_2$ thì tốc độ phản ứng tăng lên mấy lần?",
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "Đà Nẵng",
+      "year": 2025,
+      "responseType": "short_answer",
+      "points": 0.5,
+      "outcomeIds": [
+        "chem10-rate-factors"
+      ],
+      "competency": "chemical_application",
+      "cognitiveLevel": "application",
+      "correctAnswer": "4",
+      "acceptedAnswers": [
+        "4"
+      ],
+      "validatorType": "number"
+    },
+    {
+      "id": "chem10-hn-dn-2025-ck2-q19",
+      "subjectId": "chemistry",
+      "topicId": "chem10-t5",
+      "questionTypeId": "chem10-qt24",
+      "content": "**Câu 1 (1,0 điểm):** Cho **nhiệt tạo thành chuẩn** của các chất tương ứng trong phương trình:\n\n| Hợp chất | $\\text{C}_2\\text{H}_2\\text{(g)}$ | $\\text{H}_2\\text{O(l)}$ | $\\text{O}_2\\text{(g)}$ | $\\text{CO}_2\\text{(g)}$ |\n| --- | --- | --- | --- | --- |\n| $\\Delta_f H^\\circ_{298}\\text{ (kJ/mol)}$ | $+227{,}00$ | $-285{,}84$ | $0{,}00$ | $-393{,}50$ |\n\na) Tính biến thiên enthalpy chuẩn của phản ứng sau: $2\\text{C}_2\\text{H}_2\\text{(g)} + 5\\text{O}_2\\text{(g)} \\rightarrow 4\\text{CO}_2\\text{(g)} + 2\\text{H}_2\\text{O(l)}$\nb) Phản ứng trên thu nhiệt hay tỏa nhiệt? Vì sao?",
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "Đà Nẵng",
+      "year": 2025,
+      "responseType": "constructed_response",
+      "points": 1,
+      "outcomeIds": [
+        "chem10-energy-formation"
+      ],
+      "competency": "chemical_application",
+      "cognitiveLevel": "application",
+      "correctAnswer": "a) -2599,68 kJ; b) Phản ứng tỏa nhiệt vì ΔrH°298 < 0",
+      "acceptedAnswers": [
+        "a) -2599,68 kJ; b) Phản ứng tỏa nhiệt vì ΔrH°298 < 0"
+      ],
+      "validatorType": "manual"
+    },
+    {
+      "id": "chem10-hn-dn-2025-ck2-q20",
+      "subjectId": "chemistry",
+      "topicId": "chem10-t6",
+      "questionTypeId": "chem10-qt26",
+      "content": "**Câu 2 (1,0 điểm):** Phản ứng phân hủy $\\text{N}_2\\text{O}_5$ ở trong pha khí xảy ra như sau: $2\\text{N}_2\\text{O}_5\\text{(g)} \\rightarrow 4\\text{NO}_2\\text{(g)} + \\text{O}_2\\text{(g)}$. Tiến hành thí nghiệm nghiên cứu phản ứng trên, kết quả thí nghiệm được mô tả ở bảng sau:\n\n| $[\\text{N}_2\\text{O}_5]\\text{, mol/L}$ | Thời gian, s |\n| --- | --- |\n| $0{,}1000$ | $0$ |\n| $0{,}0765$ | $50$ |\n| $0{,}0372$ | $100$ |\n\na) Viết biểu thức tính tốc độ trung bình của phản ứng trên theo $\\text{N}_2\\text{O}_5\\text{(g)}$?\nb) Tính tốc độ trung bình của phản ứng tại thời điểm từ $0$ giây đến $100$ giây?",
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "Đà Nẵng",
+      "year": 2025,
+      "responseType": "constructed_response",
+      "points": 1,
+      "outcomeIds": [
+        "chem10-rate-average"
+      ],
+      "competency": "chemical_inquiry",
+      "cognitiveLevel": "application",
+      "correctAnswer": "a) v̄ = -(1/2)·Δ[N2O5]/Δt; b) 3,14 × 10^-4 mol/(L·s)",
+      "acceptedAnswers": [
+        "a) v̄ = -(1/2)·Δ[N2O5]/Δt; b) 3,14 × 10^-4 mol/(L·s)"
+      ],
+      "validatorType": "manual"
+    },
+    {
+      "id": "chem10-hn-dn-2025-ck2-q21",
+      "subjectId": "chemistry",
+      "topicId": "chem10-t6",
+      "questionTypeId": "chem10-qt28",
+      "content": "**Câu 3 (1,0 điểm):** Trong một thí nghiệm, ở điều kiện chuẩn (nhiệt độ $25^\\circ\\text{C}$), cho một miếng $\\text{Zn}$ có khối lượng $m\\text{ gam}$ vào lượng dư dung dịch $\\text{H}_2\\text{SO}_4$ loãng. Thể tích khí hydrogen thoát ra theo thời gian được cho trong bảng sau:\n\n| Thời gian (phút) | $0$ | $1$ | $2$ | $3$ | $4$ | $5$ | $6$ | $7$ |\n| --- | --- | --- | --- | --- | --- | --- | --- | --- |\n| Thể tích $\\text{H}_2$ (mL) | $0$ | $18$ | $31$ | $41$ | $48$ | $50$ | $50$ | $50$ |\n\na) Hãy cho biết: Tổng thể tích khí hydrogen tạo ra trong thí nghiệm là bao nhiêu mL? Giá trị của $m$ bằng bao nhiêu? Biết thể tích của $1\\text{ mol}$ chất khí ở điều kiện chuẩn là $24{,}79\\text{ lít}$.\nb) Nếu lặp lại thí nghiệm trên ở $35^\\circ\\text{C}$ (các điều kiện khác không đổi) thì khoảng thời gian (tính bằng giây) bao lâu phản ứng kết thúc? Cho biết hệ số nhiệt độ Van't Hoff của phản ứng trên là $\\gamma = 2{,}4$.",
+      "difficulty": "hard",
+      "sourceType": "official_exam",
+      "province": "Đà Nẵng",
+      "year": 2025,
+      "responseType": "constructed_response",
+      "points": 1,
+      "outcomeIds": [
+        "chem10-rate-factors",
+        "chem10-rate-average"
+      ],
+      "competency": "chemical_inquiry",
+      "cognitiveLevel": "application",
+      "correctAnswer": "a) V(H2) = 50 mL, m ≈ 0,1311 g; b) 125 giây",
+      "acceptedAnswers": [
+        "a) V(H2) = 50 mL, m ≈ 0,1311 g; b) 125 giây"
+      ],
+      "validatorType": "manual"
+    }
+  ],
+  "solutions": [
+    {
+      "id": "sol-chem10-hn-dn-2025-ck2-q01",
+      "questionId": "chem10-hn-dn-2025-ck2-q01",
+      "recognition": "Áp dụng quy tắc tổng số oxi hóa trong phân tử trung hòa bằng $0$ để tìm số oxi hóa của nitrogen.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Lập phương trình tổng số oxi hóa",
+          "explanation": "Trong $\\text{NaNO}_3$, số oxi hóa của $\\text{Na}$ là $+1$ và của $\\text{O}$ là $-2$. Gọi số oxi hóa của $\\text{N}$ là $x$."
+        },
+        {
+          "order": 2,
+          "title": "Giải tìm x",
+          "explanation": "$(+1) + x + 3 \\times (-2) = 0 \\Rightarrow x - 5 = 0 \\Rightarrow x = +5$. Chọn đáp án B."
+        }
+      ],
+      "finalAnswer": "B",
+      "commonMistakes": [
+        "Quên nhân hệ số $3$ cho số oxi hóa của oxygen.",
+        "Nhầm số oxi hóa của nitrogen là $+3$ như trong $\\text{NaNO}_2$."
+      ],
+      "reviewSuggestions": [
+        "Ôn lại quy tắc xác định số oxi hóa của nguyên tố trong hợp chất ion và cộng hóa trị."
+      ]
+    },
+    {
+      "id": "sol-chem10-hn-dn-2025-ck2-q02",
+      "questionId": "chem10-hn-dn-2025-ck2-q02",
+      "recognition": "Nhận diện quá trình oxi hóa thông qua sự nhường electron và tăng số oxi hóa.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Phân tích sự thay đổi số oxi hóa",
+          "explanation": "Trong bán phản ứng $\\text{Fe}^{2+} \\rightarrow \\text{Fe}^{3+} + 1\\text{e}$, ion sắt nhường $1$ electron nên số oxi hóa tăng từ $+2$ lên $+3$."
+        },
+        {
+          "order": 2,
+          "title": "Gọi tên quá trình",
+          "explanation": "Quá trình chất nhường electron (tăng số oxi hóa) là quá trình oxi hóa (sự oxi hóa). Chọn đáp án D."
+        }
+      ],
+      "finalAnswer": "D",
+      "commonMistakes": [
+        "Nhầm quá trình nhường electron thành quá trình khử."
+      ],
+      "reviewSuggestions": [
+        "Ghi nhớ câu mẹo: “Khử cho – O nhận” (chất khử cho e, quá trình nhường e là quá trình oxi hóa)."
+      ]
+    },
+    {
+      "id": "sol-chem10-hn-dn-2025-ck2-q03",
+      "questionId": "chem10-hn-dn-2025-ck2-q03",
+      "recognition": "Phân biệt phản ứng thu nhiệt và tỏa nhiệt dựa vào dấu của $\\Delta_r H^\\circ_{298}$.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Áp dụng quy ước dấu enthalpy phản ứng",
+          "explanation": "Phản ứng thu nhiệt có $\\Delta_r H^\\circ_{298} > 0$; phản ứng tỏa nhiệt có $\\Delta_r H^\\circ_{298} < 0$."
+        },
+        {
+          "order": 2,
+          "title": "Đối chiếu các phương án",
+          "explanation": "Chỉ có phản ứng A có $\\Delta_r H^\\circ_{298} = +131{,}25\\text{ kJ} > 0$ nên là phản ứng thu nhiệt. Các phản ứng B, C, D đều có $\\Delta_r H^\\circ_{298} < 0$ là phản ứng tỏa nhiệt (lưu ý đề gốc ở phương án B in thiếu hệ số $\\frac{1}{2}$ trước $\\text{O}_2$, tuy nhiên dấu âm vẫn chỉ phản ứng tỏa nhiệt)."
+        }
+      ],
+      "finalAnswer": "A",
+      "commonMistakes": [
+        "Nhầm dấu dương ($> 0$) là tỏa nhiệt."
+      ],
+      "reviewSuggestions": [
+        "Nhớ nhanh: $\\Delta H > 0$ (dương) → hệ nhận thêm năng lượng → thu nhiệt."
+      ]
+    },
+    {
+      "id": "sol-chem10-hn-dn-2025-ck2-q04",
+      "questionId": "chem10-hn-dn-2025-ck2-q04",
+      "recognition": "Viết đúng chiều phản ứng, trạng thái chất và dấu $\\Delta_r H^\\circ_{298}$ cho phương trình nhiệt hóa học.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Xác định chiều phản ứng",
+          "explanation": "Phản ứng nhiệt phân $\\text{Cu(OH)}_2$ tạo ra $\\text{CuO}$ và $\\text{H}_2\\text{O}$: $\\text{Cu(OH)}_2\\text{(s)} \\xrightarrow{t^\\circ} \\text{CuO(s)} + \\text{H}_2\\text{O(l)}$. Loại B và D."
+        },
+        {
+          "order": 2,
+          "title": "Xác định dấu của $\\Delta_r H^\\circ_{298}$",
+          "explanation": "Phản ứng “cần hấp thụ nhiệt lượng $9{,}0\\text{ kJ}$” là phản ứng thu nhiệt nên $\\Delta_r H^\\circ_{298} = +9{,}0\\text{ kJ}$. Chọn đáp án A."
+        }
+      ],
+      "finalAnswer": "A",
+      "commonMistakes": [
+        "Chọn nhầm phương án C do nhầm giữa thu nhiệt ($+$) và tỏa nhiệt ($-$).",
+        "Viết ngược chiều phản ứng sang B hoặc D."
+      ],
+      "reviewSuggestions": [
+        "Kiểm tra đồng thời 3 yếu tố khi viết phương trình nhiệt hóa học: chiều phản ứng, trạng thái (s/l/g/aq) và dấu kèm giá trị $\\Delta_r H^\\circ_{298}$."
+      ]
+    },
+    {
+      "id": "sol-chem10-hn-dn-2025-ck2-q05",
+      "questionId": "chem10-hn-dn-2025-ck2-q05",
+      "recognition": "Phân loại các hiện tượng thực tiễn theo đúng yếu tố ảnh hưởng đến tốc độ phản ứng.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Xác định yếu tố của từng hiện tượng",
+          "explanation": "- A: chẻ nhỏ củi → tăng diện tích bề mặt tiếp xúc.\n- B: quạt gió vào bếp than → tăng lượng oxygen ($\\text{O}_2$) tiếp xúc với vùng cháy → tăng nồng độ chất phản ứng.\n- C: bảo quản thức ăn trong tủ lạnh → giảm nhiệt độ.\n- D: enzyme xúc tác phản ứng sinh hóa → chất xúc tác."
+        },
+        {
+          "order": 2,
+          "title": "Kết luận",
+          "explanation": "Hiện tượng thể hiện ảnh hưởng của nồng độ là B."
+        }
+      ],
+      "finalAnswer": "B",
+      "commonMistakes": [
+        "Nhầm giữa chẻ nhỏ củi (diện tích bề mặt) và quạt gió vào bếp (nồng độ oxygen)."
+      ],
+      "reviewSuggestions": [
+        "Ôn lại 5 yếu tố ảnh hưởng đến tốc độ phản ứng: nồng độ, áp suất, nhiệt độ, diện tích bề mặt và chất xúc tác."
+      ]
+    },
+    {
+      "id": "sol-chem10-hn-dn-2025-ck2-q06",
+      "questionId": "chem10-hn-dn-2025-ck2-q06",
+      "recognition": "Nhớ chính xác định nghĩa tốc độ phản ứng hóa học trong SGK.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Nhắc lại định nghĩa",
+          "explanation": "Tốc độ phản ứng là đại lượng đặc trưng cho độ nhanh chậm của phản ứng, được đo bằng độ biến thiên nồng độ của một trong các chất phản ứng hoặc sản phẩm phản ứng trong một đơn vị thời gian. Chọn đáp án A."
+        }
+      ],
+      "finalAnswer": "A",
+      "commonMistakes": [
+        "Chọn đáp án chỉ nêu riêng chất phản ứng (B, D) hoặc chỉ nêu riêng sản phẩm (C)."
+      ],
+      "reviewSuggestions": [
+        "Ghi nhớ tốc độ phản ứng có thể tính theo bất kì chất tham gia hoặc sản phẩm nào (chia cho hệ số tỉ lượng)."
+      ]
+    },
+    {
+      "id": "sol-chem10-hn-dn-2025-ck2-q07",
+      "questionId": "chem10-hn-dn-2025-ck2-q07",
+      "recognition": "Xác định thao tác không làm thay đổi nồng độ, nhiệt độ, áp suất, diện tích bề mặt hoặc chất xúc tác.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Phân tích từng trường hợp",
+          "explanation": "- A: thay Zn viên bằng Zn bột → tăng diện tích bề mặt → tốc độ tăng.\n- B: thay $\\text{H}_2\\text{SO}_4\\text{ }4\\text{M}$ bằng $1\\text{M}$ → giảm nồng độ → tốc độ giảm.\n- C: tăng nhiệt độ từ $25^\\circ\\text{C}$ lên $50^\\circ\\text{C}$ → tốc độ tăng.\n- D: dùng gấp đôi thể tích dung dịch $\\text{H}_2\\text{SO}_4$ (cùng nồng độ $4\\text{M}$) → nồng độ chất tan, diện tích bề mặt Zn và nhiệt độ đều giữ nguyên → tốc độ phản ứng ban đầu không đổi."
+        }
+      ],
+      "finalAnswer": "D",
+      "commonMistakes": [
+        "Tưởng rằng tăng thể tích dung dịch acid (dù giữ nguyên nồng độ mol/L) sẽ làm tăng tốc độ phản ứng."
+      ],
+      "reviewSuggestions": [
+        "Phân biệt rõ thể tích dung dịch (lượng chất) với nồng độ mol ($C_M$)."
+      ]
+    },
+    {
+      "id": "sol-chem10-hn-dn-2025-ck2-q08",
+      "questionId": "chem10-hn-dn-2025-ck2-q08",
+      "recognition": "Định nghĩa chất xúc tác trong phản ứng hóa học.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Nhận diện khái niệm",
+          "explanation": "Chất xúc tác là chất làm tăng tốc độ phản ứng nhưng còn lại nguyên vẹn (không bị thay đổi về lượng và chất) sau khi phản ứng kết thúc. Chọn đáp án B."
+        }
+      ],
+      "finalAnswer": "B",
+      "commonMistakes": [
+        "Nhầm với chất ức chế (làm giảm tốc độ phản ứng)."
+      ],
+      "reviewSuggestions": [
+        "Ôn lại vai trò của chất xúc tác trong việc hạ năng lượng hoạt hóa của phản ứng."
+      ]
+    },
+    {
+      "id": "sol-chem10-hn-dn-2025-ck2-q09",
+      "questionId": "chem10-hn-dn-2025-ck2-q09",
+      "recognition": "Vị trí của các nguyên tố halogen trong bảng tuần hoàn.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Xác định nhóm",
+          "explanation": "Nhóm halogen gồm $\\text{F, Cl, Br, I, At, Ts}$ có cấu hình electron lớp ngoài cùng dạng $ns^2 np^5$ ($7$ electron hóa trị), nằm ở nhóm VIIA. Chọn đáp án C."
+        }
+      ],
+      "finalAnswer": "C",
+      "commonMistakes": [
+        "Nhầm nhóm VIIA (halogen) với nhóm VIIIA (khí hiếm)."
+      ],
+      "reviewSuggestions": [
+        "Ghi nhớ tên các nhóm A quen thuộc: IA (kim loại kiềm), IIA (kim loại kiềm thổ), VIIA (halogen), VIIIA (khí hiếm)."
+      ]
+    },
+    {
+      "id": "sol-chem10-hn-dn-2025-ck2-q10",
+      "questionId": "chem10-hn-dn-2025-ck2-q10",
+      "recognition": "Nhận biết trạng thái và màu sắc đặc trưng của các đơn chất halogen ở điều kiện thường.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Đối chiếu bảng tính chất vật lí",
+          "explanation": "- $\\text{F}_2$ (fluorine): thể khí, màu lục nhạt.\n- $\\text{Cl}_2$ (chlorine): thể khí, màu vàng lục.\n- $\\text{Br}_2$ (bromine): thể lỏng, màu nâu đỏ.\n- $\\text{I}_2$ (iodine): thể rắn, màu tím đen.\nChọn đáp án A."
+        }
+      ],
+      "finalAnswer": "A",
+      "commonMistakes": [
+        "Nhầm màu lục nhạt của fluorine với màu vàng lục của chlorine."
+      ],
+      "reviewSuggestions": [
+        "Ghi nhớ xu hướng biến đổi màu sắc đậm dần và trạng thái khí → lỏng → rắn từ $\\text{F}_2$ đến $\\text{I}_2$."
+      ]
+    },
+    {
+      "id": "sol-chem10-hn-dn-2025-ck2-q11",
+      "questionId": "chem10-hn-dn-2025-ck2-q11",
+      "recognition": "Xu hướng biến đổi tính oxi hóa của các đơn chất halogen trong nhóm VIIA.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Giải thích theo cấu tạo nguyên tử",
+          "explanation": "Theo chiều tăng điện tích hạt nhân (từ $\\text{F}$ đến $\\text{I}$), bán kính nguyên tử tăng dần và độ âm điện giảm dần nên khả năng hút electron giảm → tính oxi hóa của đơn chất halogen giảm dần ($\\text{F}_2 > \\text{Cl}_2 > \\text{Br}_2 > \\text{I}_2$). Chọn đáp án B."
+        }
+      ],
+      "finalAnswer": "B",
+      "commonMistakes": [
+        "Nhầm với chiều tăng nhiệt độ sôi/nóng chảy (tăng dần từ $\\text{F}_2$ đến $\\text{I}_2$)."
+      ],
+      "reviewSuggestions": [
+        "Phân biệt rõ quy luật tính chất vật lí (tăng dần) và tính oxi hóa (giảm dần) trong nhóm halogen."
+      ]
+    },
+    {
+      "id": "sol-chem10-hn-dn-2025-ck2-q12",
+      "questionId": "chem10-hn-dn-2025-ck2-q12",
+      "recognition": "Ứng dụng thực tiễn của đơn chất iodine trong y tế.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Xác định chất sát trùng quen thuộc",
+          "explanation": "Dung dịch iodine ($\\text{I}_2$) hòa tan trong ethanol gọi là cồn iodine (thường khoảng $5\\%$), được dùng trong y tế để sát trùng vết thương ngoài da. Chọn đáp án C."
+        }
+      ],
+      "finalAnswer": "C",
+      "commonMistakes": [
+        "Nhầm với công dụng khử trùng nước sinh hoạt của chlorine ($\\text{Cl}_2$)."
+      ],
+      "reviewSuggestions": [
+        "Ôn lại ứng dụng đời sống của từng đơn chất halogen và hợp chất chứa halogen."
+      ]
+    },
+    {
+      "id": "sol-chem10-hn-dn-2025-ck2-q13",
+      "questionId": "chem10-hn-dn-2025-ck2-q13",
+      "recognition": "Phân tích bản chất oxi hóa – khử và tính số mol electron trao đổi trong phản ứng $\\text{Ca} + \\text{Cl}_2 \\rightarrow \\text{CaCl}_2$.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Xét ý a) và ý b)",
+          "explanation": "Trong phản ứng $\\overset{0}{\\text{Ca}} + \\overset{0}{\\text{Cl}}_2 \\rightarrow \\overset{+2}{\\text{Ca}}\\overset{-1}{\\text{Cl}}_2$:\n- Mỗi nguyên tử $\\text{Ca}$ nhường $2\\text{e}$ ($\\text{Ca} \\rightarrow \\text{Ca}^{2+} + 2\\text{e}$), không phải nhận $2\\text{e}$ → **a) Sai**.\n- Số oxi hóa của $\\text{Ca}$ và $\\text{Cl}$ trong $\\text{CaCl}_2$ lần lượt là $+2$ và $-1$ → **b) Đúng**."
+        },
+        {
+          "order": 2,
+          "title": "Xét ý c) và ý d)",
+          "explanation": "- Khi dùng $20\\text{ gam}$ $\\text{Ca}$: $n_{\\text{Ca}} = \\frac{20}{40} = 0{,}5\\text{ mol}$. Theo bảo toàn electron, số mol electron chlorine nhận bằng số mol electron calcium nhường: $n_e = 2 \\cdot n_{\\text{Ca}} = 2 \\times 0{,}5 = 1{,}0\\text{ mol} \\ne 0{,}1\\text{ mol}$ → **c) Sai**.\n- $\\text{Ca}$ nhường electron (số oxi hóa tăng từ $0$ lên $+2$) nên đóng vai trò chất khử → **d) Đúng**."
+        }
+      ],
+      "finalAnswer": "a) Sai, b) Đúng, c) Sai, d) Đúng",
+      "commonMistakes": [
+        "Quên nhân $2$ khi tính số mol electron trao đổi từ $n_{\\text{Ca}} = 0{,}5\\text{ mol}$."
+      ],
+      "reviewSuggestions": [
+        "Luôn áp dụng bảo toàn electron: $\\sum n_{e\\text{ nhường}} = \\sum n_{e\\text{ nhận}}$."
+      ]
+    },
+    {
+      "id": "sol-chem10-hn-dn-2025-ck2-q14",
+      "questionId": "chem10-hn-dn-2025-ck2-q14",
+      "recognition": "Đánh giá ảnh hưởng của diện tích bề mặt, nồng độ và nhiệt độ đến tốc độ phản ứng $\\text{Zn} + \\text{H}_2\\text{SO}_4$.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Xét ý a) và ý b) (diện tích bề mặt)",
+          "explanation": "Cùng khối lượng $a\\text{ g}$, dạng $\\text{Zn}$ bột có kích thước hạt nhỏ hơn nên diện tích bề mặt tiếp xúc **lớn hơn** dạng $\\text{Zn}$ hạt → **a) Sai**. Diện tích tiếp xúc tăng làm tăng số va chạm hiệu quả nên tốc độ thoát khí $\\text{H}_2$ **nhanh hơn** → **b) Sai**."
+        },
+        {
+          "order": 2,
+          "title": "Xét ý c) và ý d) (nồng độ và nhiệt độ)",
+          "explanation": "- Tăng nồng độ $\\text{H}_2\\text{SO}_4$ từ $1\\text{M}$ lên $2\\text{M}$ làm tăng mật độ hạt chất phản ứng, tăng số va chạm hiệu quả nên tốc độ thoát khí $\\text{H}_2$ nhanh hơn → **c) Đúng**.\n- Làm lạnh dung dịch (giảm nhiệt độ) làm giảm động năng của các hạt, giảm tần suất va chạm hiệu quả nên tốc độ thoát khí $\\text{H}_2$ chậm hơn → **d) Đúng**."
+        }
+      ],
+      "finalAnswer": "a) Sai, b) Sai, c) Đúng, d) Đúng",
+      "commonMistakes": [
+        "Nhầm giữa kích thước hạt (nhỏ đi) với diện tích bề mặt tiếp xúc (tăng lên)."
+      ],
+      "reviewSuggestions": [
+        "Ghi nhớ: cùng khối lượng chất rắn, nghiền càng mịn → diện tích tiếp xúc càng lớn → tốc độ càng nhanh."
+      ]
+    },
+    {
+      "id": "sol-chem10-hn-dn-2025-ck2-q15",
+      "questionId": "chem10-hn-dn-2025-ck2-q15",
+      "recognition": "Xác định số electron nhường của một nguyên tử $\\text{Al}$ trong phản ứng oxi hóa – khử.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Viết quá trình oxi hóa của Al",
+          "explanation": "Số oxi hóa của $\\text{Al}$ tăng từ $0$ (trong đơn chất $\\text{Al}$) lên $+3$ (trong $\\text{Al}_2(\\text{SO}_4)_3$): $\\overset{0}{\\text{Al}} \\rightarrow \\overset{+3}{\\text{Al}} + 3\\text{e}$."
+        },
+        {
+          "order": 2,
+          "title": "Kết luận",
+          "explanation": "Mỗi nguyên tử $\\text{Al}$ đã nhường $3$ electron."
+        }
+      ],
+      "finalAnswer": "3",
+      "commonMistakes": [
+        "Nhầm với chỉ số $2$ của $\\text{Al}$ trong $\\text{Al}_2(\\text{SO}_4)_3$ và trả lời $6$ (đó là số electron của $2$ nguyên tử Al, không phải mỗi nguyên tử)."
+      ],
+      "reviewSuggestions": [
+        "Đọc kĩ từ “mỗi nguyên tử” trong đề bài để trả lời đúng số electron trao đổi của $1$ nguyên tử."
+      ]
+    },
+    {
+      "id": "sol-chem10-hn-dn-2025-ck2-q16",
+      "questionId": "chem10-hn-dn-2025-ck2-q16",
+      "recognition": "Xác định số oxi hóa của chlorine trong muối halide $\\text{KCl}$.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Áp dụng quy tắc tổng số oxi hóa",
+          "explanation": "Trong $\\text{KCl}$, potassium ($\\text{K}$) là kim loại kiềm nhóm IA nên luôn có số oxi hóa $+1$. Suy ra số oxi hóa của $\\text{Cl}$ là $0 - (+1) = -1$."
+        }
+      ],
+      "finalAnswer": "-1",
+      "commonMistakes": [
+        "Quên dấu trừ và nhập `1` thay vì `-1`."
+      ],
+      "reviewSuggestions": [
+        "Trong hợp chất với kim loại và hydrogen, các halogen luôn có số oxi hóa $-1$."
+      ]
+    },
+    {
+      "id": "sol-chem10-hn-dn-2025-ck2-q17",
+      "questionId": "chem10-hn-dn-2025-ck2-q17",
+      "recognition": "Áp dụng tính chất biến thiên enthalpy khi đảo chiều và chia đôi hệ số phương trình nhiệt hóa học.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Đảo chiều phản ứng",
+          "explanation": "Phản ứng thuận: $2\\text{SO}_2\\text{(g)} + \\text{O}_2\\text{(g)} \\rightarrow 2\\text{SO}_3\\text{(g)}$ có $\\Delta_r H^\\circ_{298} = -197\\text{ kJ}$.\nKhi đảo chiều: $2\\text{SO}_3\\text{(g)} \\rightarrow 2\\text{SO}_2\\text{(g)} + \\text{O}_2\\text{(g)}$ có $\\Delta_r H^\\circ_{298} = +197\\text{ kJ}$."
+        },
+        {
+          "order": 2,
+          "title": "Chia đôi hệ số phản ứng",
+          "explanation": "Chia cả hai vế phương trình cho $2$: $\\text{SO}_3\\text{(g)} \\rightarrow \\text{SO}_2\\text{(g)} + \\frac{1}{2}\\text{O}_2\\text{(g)}$ có $\\Delta_r H^\\circ_{298} = \\frac{+197}{2} = +98{,}5\\text{ kJ}$.\nVậy nhiệt lượng cần cung cấp là $98{,}5\\text{ kJ}$."
+        }
+      ],
+      "finalAnswer": "98,5",
+      "commonMistakes": [
+        "Quên chia đôi giá trị $197$ khi hệ số giảm từ $2\\text{SO}_3$ xuống $1\\text{SO}_3$.",
+        "Đáp số âm ($-98{,}5$) trong khi câu hỏi hỏi “nhiệt lượng cần cung cấp”."
+      ],
+      "reviewSuggestions": [
+        "Nhớ 2 quy tắc biến đổi enthalpy: đảo chiều → đổi dấu; nhân/chia hệ số với $k$ → nhân/chia $\\Delta H$ với $k$."
+      ]
+    },
+    {
+      "id": "sol-chem10-hn-dn-2025-ck2-q18",
+      "questionId": "chem10-hn-dn-2025-ck2-q18",
+      "recognition": "Áp dụng định luật tác dụng khối lượng cho phản ứng đơn giản.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Viết biểu thức tốc độ tức thời",
+          "explanation": "Vì phản ứng là phản ứng đơn giản nên tốc độ tuân theo định luật tác dụng khối lượng: $v = k \\cdot C_{\\text{NO}}^2 \\cdot C_{\\text{O}_2}$."
+        },
+        {
+          "order": 2,
+          "title": "So sánh trước và sau khi tăng nồng độ NO",
+          "explanation": "Khi $C'_{\\text{NO}} = 2 C_{\\text{NO}}$ và giữ nguyên $C_{\\text{O}_2}, T$:\n$$v' = k \\cdot (2 C_{\\text{NO}})^2 \\cdot C_{\\text{O}_2} = 4 \\cdot k \\cdot C_{\\text{NO}}^2 \\cdot C_{\\text{O}_2} = 4v$$\nVậy tốc độ phản ứng tăng lên $4$ lần."
+        }
+      ],
+      "finalAnswer": "4",
+      "commonMistakes": [
+        "Quên bình phương hệ số $2$ của $\\text{NO}$ và trả lời tăng $2$ lần."
+      ],
+      "reviewSuggestions": [
+        "Với phản ứng đơn giản $aA + bB \\rightarrow \\text{sản phẩm}$, số mũ nồng độ bằng đúng hệ số tỉ lượng: $v = k \\cdot C_A^a \\cdot C_B^b$."
+      ]
+    },
+    {
+      "id": "sol-chem10-hn-dn-2025-ck2-q19",
+      "questionId": "chem10-hn-dn-2025-ck2-q19",
+      "recognition": "Tính $\\Delta_r H^\\circ_{298}$ từ bảng nhiệt tạo thành chuẩn $\\Delta_f H^\\circ_{298}$ và kết luận tỏa/thu nhiệt.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Ý a) Biến thiên enthalpy chuẩn của phản ứng (0,5 điểm)",
+          "explanation": "Áp dụng công thức sản phẩm trừ chất đầu (có nhân hệ số tỉ lượng):\n$$\\Delta_r H^\\circ_{298} = 4\\Delta_f H^\\circ_{298}(\\text{CO}_2\\text{(g)}) + 2\\Delta_f H^\\circ_{298}(\\text{H}_2\\text{O(l)}) - 2\\Delta_f H^\\circ_{298}(\\text{C}_2\\text{H}_2\\text{(g)}) - 5\\Delta_f H^\\circ_{298}(\\text{O}_2\\text{(g)})$$\nThay số:\n$$\\Delta_r H^\\circ_{298} = 4(-393{,}50) + 2(-285{,}84) - 2(227{,}00) - 5(0{,}00) = -1574{,}00 - 571{,}68 - 454{,}00 = -2599{,}68\\text{ kJ}$$"
+        },
+        {
+          "order": 2,
+          "title": "Ý b) Kết luận tỏa nhiệt hay thu nhiệt (0,5 điểm)",
+          "explanation": "Phản ứng trên là phản ứng **tỏa nhiệt** vì biến thiên enthalpy chuẩn $\\Delta_r H^\\circ_{298} = -2599{,}68\\text{ kJ} < 0$."
+        }
+      ],
+      "finalAnswer": "a) ΔrH°298 = -2599,68 kJ; b) Phản ứng tỏa nhiệt vì ΔrH°298 < 0.",
+      "commonMistakes": [
+        "Lấy chất đầu trừ sản phẩm dẫn đến sai dấu ($+2599{,}68\\text{ kJ}$).",
+        "Quên nhân hệ số $4, 2, 2$ hoặc quên dấu trừ trước $+227{,}00$."
+      ],
+      "reviewSuggestions": [
+        "Luôn nhớ công thức $\\Delta_r H^\\circ_{298} = \\sum \\Delta_f H^\\circ_{298}(\\text{sản phẩm}) - \\sum \\Delta_f H^\\circ_{298}(\\text{chất đầu})$ và kiểm tra lại dấu của từng số hạng."
+      ],
+      "rubric": [
+        {
+          "id": "hn-dn-ck2-q19-r1",
+          "description": "Viết đúng công thức tính $\\Delta_r H^\\circ_{298}$ theo nhiệt tạo thành chuẩn với đầy đủ hệ số tỉ lượng",
+          "points": 0.25,
+          "evidence": [
+            "$\\Delta_r H^\\circ_{298} = 4\\Delta_f H^\\circ_{298}(\\text{CO}_2\\text{(g)}) + 2\\Delta_f H^\\circ_{298}(\\text{H}_2\\text{O(l)}) - 2\\Delta_f H^\\circ_{298}(\\text{C}_2\\text{H}_2\\text{(g)}) - 5\\Delta_f H^\\circ_{298}(\\text{O}_2\\text{(g)})$"
+          ]
+        },
+        {
+          "id": "hn-dn-ck2-q19-r2",
+          "description": "Thay số chính xác và tính đúng $\\Delta_r H^\\circ_{298} = -2599{,}68\\text{ kJ}$",
+          "points": 0.25,
+          "evidence": [
+            "$4(-393{,}50) + 2(-285{,}84) - 2(227{,}00) = -2599{,}68\\text{ kJ}$"
+          ]
+        },
+        {
+          "id": "hn-dn-ck2-q19-r3",
+          "description": "Kết luận đúng phản ứng tỏa nhiệt",
+          "points": 0.25,
+          "evidence": [
+            "Nêu rõ phản ứng tỏa nhiệt"
+          ]
+        },
+        {
+          "id": "hn-dn-ck2-q19-r4",
+          "description": "Giải thích đúng vì $\\Delta_r H^\\circ_{298} < 0$",
+          "points": 0.25,
+          "evidence": [
+            "Chỉ ra $\\Delta_r H^\\circ_{298} < 0$"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sol-chem10-hn-dn-2025-ck2-q20",
+      "questionId": "chem10-hn-dn-2025-ck2-q20",
+      "recognition": "Viết biểu thức và tính tốc độ trung bình của phản ứng theo chất tham gia $\\text{N}_2\\text{O}_5$.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Ý a) Biểu thức tốc độ trung bình (0,5 điểm)",
+          "explanation": "Với phương trình $2\\text{N}_2\\text{O}_5\\text{(g)} \\rightarrow 4\\text{NO}_2\\text{(g)} + \\text{O}_2\\text{(g)}$, $\\text{N}_2\\text{O}_5$ là chất tham gia (nồng độ giảm theo thời gian) có hệ số tỉ lượng là $2$:\n$$\\bar{v} = -\\frac{1}{2} \\cdot \\frac{\\Delta [\\text{N}_2\\text{O}_5]}{\\Delta t} = -\\frac{1}{2} \\cdot \\frac{C_2 - C_1}{t_2 - t_1}$$"
+        },
+        {
+          "order": 2,
+          "title": "Ý b) Tính tốc độ trung bình từ 0 s đến 100 s (0,5 điểm)",
+          "explanation": "Tại $t_1 = 0\\text{ s}$ có $[\\text{N}_2\\text{O}_5]_1 = 0{,}1000\\text{ mol/L}$; tại $t_2 = 100\\text{ s}$ có $[\\text{N}_2\\text{O}_5]_2 = 0{,}0372\\text{ mol/L}$.\n$$\\bar{v}_{0 \\rightarrow 100} = -\\frac{1}{2} \\cdot \\frac{0{,}0372 - 0{,}1000}{100 - 0} = -\\frac{1}{2} \\cdot \\frac{-0{,}0628}{100} = 3{,}14 \\times 10^{-4}\\text{ mol/(L}\\cdot\\text{s)}$$"
+        }
+      ],
+      "finalAnswer": "a) v̄ = -(1/2)·Δ[N2O5]/Δt; b) 3,14 × 10^-4 mol/(L·s).",
+      "commonMistakes": [
+        "Quên dấu trừ ($-$) phía trước chất tham gia nên tốc độ ra số âm.",
+        "Quên chia cho hệ số tỉ lượng $2$ (ra kết quả $6{,}28 \\times 10^{-4}$)."
+      ],
+      "reviewSuggestions": [
+        "Tốc độ phản ứng luôn không âm: chất tham gia thêm dấu trừ và chia cho hệ số tỉ lượng."
+      ],
+      "rubric": [
+        {
+          "id": "hn-dn-ck2-q20-r1",
+          "description": "Viết đúng biểu thức tốc độ trung bình theo $\\text{N}_2\\text{O}_5$: $\\bar{v} = -\\frac{1}{2}\\frac{\\Delta [\\text{N}_2\\text{O}_5]}{\\Delta t}$",
+          "points": 0.5,
+          "evidence": [
+            "Có dấu âm, hệ số $\\frac{1}{2}$ và tỉ số biến thiên nồng độ trên thời gian"
+          ]
+        },
+        {
+          "id": "hn-dn-ck2-q20-r2",
+          "description": "Thay đúng số liệu tại $0\\text{ s}$ và $100\\text{ s}$, tính đúng $\\bar{v} = 3{,}14 \\times 10^{-4}\\text{ mol/(L}\\cdot\\text{s)}$",
+          "points": 0.5,
+          "evidence": [
+            "$-\\frac{1}{2} \\cdot \\frac{0{,}0372 - 0{,}1000}{100 - 0} = 3{,}14 \\times 10^{-4}$"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sol-chem10-hn-dn-2025-ck2-q21",
+      "questionId": "chem10-hn-dn-2025-ck2-q21",
+      "recognition": "Đọc số liệu thực nghiệm tìm thời điểm kết thúc, tính khối lượng Zn và áp dụng hệ số nhiệt độ Van't Hoff.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Ý a) Tổng thể tích khí H2 và khối lượng m (0,5 điểm)",
+          "explanation": "Từ phút thứ $5$ trở đi, thể tích khí $\\text{H}_2$ không tăng nữa và giữ ở $50\\text{ mL}$ → tổng thể tích khí $\\text{H}_2$ tạo ra là $50\\text{ mL} = 0{,}05\\text{ L}$ (0,25đ).\nPhương trình phản ứng: $\\text{Zn} + \\text{H}_2\\text{SO}_4 \\rightarrow \\text{ZnSO}_4 + \\text{H}_2$.\nSố mol: $n_{\\text{Zn}} = n_{\\text{H}_2} = \\frac{0{,}05}{24{,}79}\\text{ mol}$.\nKhối lượng kẽm: $m_{\\text{Zn}} = \\frac{0{,}05}{24{,}79} \\times 65 \\approx 0{,}1311\\text{ gam}$ (0,25đ)."
+        },
+        {
+          "order": 2,
+          "title": "Ý b) Thời gian kết thúc phản ứng ở 35°C (0,5 điểm)",
+          "explanation": "Ở $25^\\circ\\text{C}$, phản ứng kết thúc sau $t_{25} = 5\\text{ phút} = 5 \\times 60 = 300\\text{ giây}$. Tốc độ trung bình cho tới khi kết thúc là $\\bar{v}_{25} = \\frac{m}{300}$ (0,25đ).\nKhi tăng nhiệt độ từ $25^\\circ\\text{C}$ lên $35^\\circ\\text{C}$ ($\\Delta T = 10^\\circ\\text{C}$), theo quy tắc Van't Hoff tốc độ tăng $\\gamma^{\\frac{35 - 25}{10}} = 2{,}4^1 = 2{,}4$ lần:\n$$\\bar{v}_{35} = 2{,}4 \\times \\frac{m}{300} = \\frac{m}{125}$$\nVậy thời gian để phản ứng kết thúc ở $35^\\circ\\text{C}$ là $t_{35} = \\frac{300}{2{,}4} = 125\\text{ giây}$ (0,25đ)."
+        }
+      ],
+      "finalAnswer": "a) V(H2) = 50 mL, m ≈ 0,1311 gam; b) 125 giây.",
+      "commonMistakes": [
+        "Quên đổi $50\\text{ mL}$ sang $0{,}05\\text{ L}$ hoặc dùng nhầm $22{,}4\\text{ L/mol}$ thay vì $24{,}79\\text{ L/mol}$ (đkc).",
+        "Quên đổi $5\\text{ phút}$ sang $300\\text{ giây}$, hoặc nhân $300 \\times 2{,}4$ thay vì chia (tốc độ tăng thì thời gian phải giảm)."
+      ],
+      "reviewSuggestions": [
+        "Nhớ rằng với cùng lượng chất phản ứng, thời gian kết thúc tỉ lệ nghịch với tốc độ trung bình: $\\frac{t_1}{t_2} = \\frac{\\bar{v}_2}{\\bar{v}_1} = \\gamma^{\\frac{T_2 - T_1}{10}}$."
+      ],
+      "rubric": [
+        {
+          "id": "hn-dn-ck2-q21-r1",
+          "description": "Đọc đúng tổng thể tích khí $\\text{H}_2$ tạo ra là $50\\text{ mL}$",
+          "points": 0.25,
+          "evidence": [
+            "Xác định được $V_{\\text{H}_2} = 50\\text{ mL}$ (hoặc $0{,}05\\text{ L}$)"
+          ]
+        },
+        {
+          "id": "hn-dn-ck2-q21-r2",
+          "description": "Viết đúng PTHH, tính được $n_{\\text{Zn}} = n_{\\text{H}_2} = \\frac{0{,}05}{24{,}79}$ và $m \\approx 0{,}1311\\text{ gam}$",
+          "points": 0.25,
+          "evidence": [
+            "PTHH $\\text{Zn} + \\text{H}_2\\text{SO}_4 \\rightarrow \\text{ZnSO}_4 + \\text{H}_2$ và $m = \\frac{0{,}05}{24{,}79} \\times 65 \\approx 0{,}1311\\text{ g}$"
+          ]
+        },
+        {
+          "id": "hn-dn-ck2-q21-r3",
+          "description": "Xác định thời điểm kết thúc ở $25^\\circ\\text{C}$ là $5\\text{ phút} = 300\\text{ s}$ và thiết lập $\\bar{v}_{25} = \\frac{m}{300}$ (hoặc tỉ lệ nghịch thời gian – tốc độ)",
+          "points": 0.25,
+          "evidence": [
+            "$t_{25} = 5 \\times 60 = 300\\text{ s}$ và $\\bar{v}_{25} = \\frac{m}{300}$"
+          ]
+        },
+        {
+          "id": "hn-dn-ck2-q21-r4",
+          "description": "Áp dụng đúng hệ số Van't Hoff $\\gamma = 2{,}4$ và tính đúng thời gian kết thúc ở $35^\\circ\\text{C}$ là $125\\text{ giây}$",
+          "points": 0.25,
+          "evidence": [
+            "$\\bar{v}_{35} = 2{,}4 \\cdot \\bar{v}_{25} = \\frac{m}{125}$ hoặc $t_{35} = \\frac{300}{2{,}4} = 125\\text{ s}$"
+          ]
+        }
+      ]
+    }
+  ]
+}

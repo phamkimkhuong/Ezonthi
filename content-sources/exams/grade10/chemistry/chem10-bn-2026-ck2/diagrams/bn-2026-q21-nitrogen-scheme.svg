@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 116" width="900" height="116" role="img" aria-labelledby="q21-title q21-desc">
+  <title id="q21-title">Sơ đồ chuyển hóa các hợp chất của nitrogen</title>
+  <desc id="q21-desc">Sơ đồ gồm 5 phản ứng liên tiếp: N2 + H2 (xt, t°, P) tạo NH3; NH3 + O2, Pt, t° tạo NO; NO + O2 tạo NO2; NO2 + O2 + H2O tạo HNO3; HNO3 + CaCO3 tạo Ca(NO3)2.</desc>
+  <defs>
+    <marker id="arrow-q21" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#1e40af" />
+    </marker>
+  </defs>
+
+  <!-- Nền -->
+  <rect x="0.5" y="0.5" width="899" height="115" rx="12" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1" />
+
+  <g font-family="Inter, 'Segoe UI', Arial, sans-serif" text-anchor="middle">
+    <!-- Các chất -->
+    <g fill="#ffffff" stroke="#cbd5e1" stroke-width="1.2">
+      <rect x="18" y="42" width="52" height="38" rx="8" />
+      <rect x="190" y="42" width="60" height="38" rx="8" />
+      <rect x="366" y="42" width="54" height="38" rx="8" />
+      <rect x="494" y="42" width="60" height="38" rx="8" />
+      <rect x="646" y="42" width="68" height="38" rx="8" />
+      <rect x="786" y="42" width="96" height="38" rx="8" />
+    </g>
+
+    <g fill="#0f172a" font-size="18" font-weight="700">
+      <text x="44" y="67">N<tspan dy="4" font-size="12.5">2</tspan></text>
+      <text x="220" y="67">NH<tspan dy="4" font-size="12.5">3</tspan></text>
+      <text x="393" y="67">NO</text>
+      <text x="524" y="67">NO<tspan dy="4" font-size="12.5">2</tspan></text>
+      <text x="680" y="67">HNO<tspan dy="4" font-size="12.5">3</tspan></text>
+      <text x="834" y="67">Ca(NO<tspan dy="4" font-size="12.5">3</tspan><tspan dy="-4" font-size="18">)</tspan><tspan dy="4" font-size="12.5">2</tspan></text>
+    </g>
+
+    <!-- Mũi tên phản ứng -->
+    <g stroke="#1e40af" stroke-width="2" fill="none">
+      <line x1="74" y1="61" x2="184" y2="61" marker-end="url(#arrow-q21)" />
+      <line x1="254" y1="61" x2="360" y2="61" marker-end="url(#arrow-q21)" />
+      <line x1="424" y1="61" x2="488" y2="61" marker-end="url(#arrow-q21)" />
+      <line x1="558" y1="61" x2="640" y2="61" marker-end="url(#arrow-q21)" />
+      <line x1="718" y1="61" x2="780" y2="61" marker-end="url(#arrow-q21)" />
+    </g>
+
+    <!-- Điều kiện phản ứng -->
+    <g fill="#1e293b" font-size="12.5" font-weight="500">
+      <text x="129" y="51">+ H<tspan dy="3" font-size="9.5">2</tspan><tspan dy="-3" dx="2">(xt, t°, P)</tspan></text>
+      <text x="307" y="51">+ O<tspan dy="3" font-size="9.5">2</tspan><tspan dy="-3">, Pt, t°</tspan></text>
+      <text x="456" y="51">+ O<tspan dy="3" font-size="9.5">2</tspan></text>
+      <text x="599" y="51">+ O<tspan dy="3" font-size="9.5">2</tspan><tspan dy="-3" dx="2.5">+ H</tspan><tspan dy="3" font-size="9.5">2</tspan><tspan dy="-3">O</tspan></text>
+      <text x="749" y="51">+ CaCO<tspan dy="3" font-size="9.5">3</tspan></text>
+    </g>
+
+    <!-- Số thứ tự phản ứng -->
+    <g fill="#475569" font-size="12" font-weight="600">
+      <text x="129" y="81">(1)</text>
+      <text x="307" y="81">(2)</text>
+      <text x="456" y="81">(3)</text>
+      <text x="599" y="81">(4)</text>
+      <text x="749" y="81">(5)</text>
+    </g>
+  </g>
+</svg>

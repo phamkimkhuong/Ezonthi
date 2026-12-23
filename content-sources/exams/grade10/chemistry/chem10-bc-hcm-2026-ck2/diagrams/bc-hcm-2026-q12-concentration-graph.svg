@@ -1,0 +1,151 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 420" width="640" height="420" role="img" aria-labelledby="q12-title q12-desc">
+  <title id="q12-title">Đồ thị biến thiên nồng độ theo thời gian của phản ứng đốt cháy khí biogas</title>
+  <desc id="q12-desc">Hệ trục tọa độ gồm trục tung biểu diễn Nồng độ (mol/L) từ 0 đến 2,5 và trục hoành biểu diễn Thời gian phản ứng (s) từ 0 đến 65. Có 4 đường cong: đường cong (1) ký hiệu hình vuông giảm từ 2 xuống 0; đường cong (2) ký hiệu hình tròn giảm từ 1 xuống 0; đường cong (3) ký hiệu dấu nhân tăng từ 0 lên khoảng 2; đường cong (4) ký hiệu tam giác tăng từ 0 lên khoảng 1.</desc>
+
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#1e293b"/>
+    </marker>
+  </defs>
+
+  <!-- Background -->
+  <rect x="0" y="0" width="640" height="420" fill="#f8fafc" rx="10"/>
+
+  <!-- Subtle horizontal gridlines -->
+  <!-- Plot area: x=95 (t=0) to x=550 (t=65) => 7px per second; y=355 (C=0) to y=75 (C=2.5) => 112px per 1 mol/L -->
+  <g stroke="#e2e8f0" stroke-width="1" stroke-dasharray="4,4">
+    <line x1="95" y1="299" x2="550" y2="299"/>
+    <line x1="95" y1="243" x2="550" y2="243"/>
+    <line x1="95" y1="187" x2="550" y2="187"/>
+    <line x1="95" y1="131" x2="550" y2="131"/>
+    <line x1="95" y1="75" x2="550" y2="75"/>
+  </g>
+
+  <!-- Axes -->
+  <line x1="95" y1="355" x2="574" y2="355" stroke="#1e293b" stroke-width="1.8" marker-end="url(#arrow)"/>
+  <line x1="95" y1="355" x2="95" y2="52" stroke="#1e293b" stroke-width="1.8" marker-end="url(#arrow)"/>
+
+  <!-- Axis titles -->
+  <text x="95" y="34" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif" font-size="14" font-weight="600" fill="#0f172a">
+    Nồng độ (<tspan font-style="italic">mol/L</tspan>)
+  </text>
+  <text x="580" y="396" text-anchor="end" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif" font-size="14" font-weight="600" fill="#0f172a">
+    Thời gian phản ứng (<tspan font-style="italic">s</tspan>)
+  </text>
+
+  <!-- Y-axis ticks and labels -->
+  <g font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif" font-size="12" fill="#334155" text-anchor="end">
+    <line x1="90" y1="355" x2="95" y2="355" stroke="#1e293b" stroke-width="1.4"/>
+    <text x="84" y="359">0</text>
+    <line x1="90" y1="299" x2="95" y2="299" stroke="#1e293b" stroke-width="1.4"/>
+    <text x="84" y="303">0,5</text>
+    <line x1="90" y1="243" x2="95" y2="243" stroke="#1e293b" stroke-width="1.4"/>
+    <text x="84" y="247">1</text>
+    <line x1="90" y1="187" x2="95" y2="187" stroke="#1e293b" stroke-width="1.4"/>
+    <text x="84" y="191">1,5</text>
+    <line x1="90" y1="131" x2="95" y2="131" stroke="#1e293b" stroke-width="1.4"/>
+    <text x="84" y="135">2</text>
+    <line x1="90" y1="75" x2="95" y2="75" stroke="#1e293b" stroke-width="1.4"/>
+    <text x="84" y="79">2,5</text>
+  </g>
+
+  <!-- X-axis ticks and labels (every 5s = 35px) -->
+  <g font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif" font-size="11.5" fill="#334155" text-anchor="middle">
+    <line x1="95" y1="355" x2="95" y2="360" stroke="#1e293b" stroke-width="1.2"/>
+    <text x="95" y="374">0</text>
+    <line x1="130" y1="355" x2="130" y2="360" stroke="#1e293b" stroke-width="1.2"/>
+    <text x="130" y="374">5</text>
+    <line x1="165" y1="355" x2="165" y2="360" stroke="#1e293b" stroke-width="1.2"/>
+    <text x="165" y="374">10</text>
+    <line x1="200" y1="355" x2="200" y2="360" stroke="#1e293b" stroke-width="1.2"/>
+    <text x="200" y="374">15</text>
+    <line x1="235" y1="355" x2="235" y2="360" stroke="#1e293b" stroke-width="1.2"/>
+    <text x="235" y="374">20</text>
+    <line x1="270" y1="355" x2="270" y2="360" stroke="#1e293b" stroke-width="1.2"/>
+    <text x="270" y="374">25</text>
+    <line x1="305" y1="355" x2="305" y2="360" stroke="#1e293b" stroke-width="1.2"/>
+    <text x="305" y="374">30</text>
+    <line x1="340" y1="355" x2="340" y2="360" stroke="#1e293b" stroke-width="1.2"/>
+    <text x="340" y="374">35</text>
+    <line x1="375" y1="355" x2="375" y2="360" stroke="#1e293b" stroke-width="1.2"/>
+    <text x="375" y="374">40</text>
+    <line x1="410" y1="355" x2="410" y2="360" stroke="#1e293b" stroke-width="1.2"/>
+    <text x="410" y="374">45</text>
+    <line x1="445" y1="355" x2="445" y2="360" stroke="#1e293b" stroke-width="1.2"/>
+    <text x="445" y="374">50</text>
+    <line x1="480" y1="355" x2="480" y2="360" stroke="#1e293b" stroke-width="1.2"/>
+    <text x="480" y="374">55</text>
+    <line x1="515" y1="355" x2="515" y2="360" stroke="#1e293b" stroke-width="1.2"/>
+    <text x="515" y="374">60</text>
+    <line x1="550" y1="355" x2="550" y2="360" stroke="#1e293b" stroke-width="1.2"/>
+    <text x="550" y="374">65</text>
+  </g>
+
+  <!-- Data calculation: x = 95 + 7*t, y = 355 - 112*C -->
+  <!-- Shared stoichiometric progress xi(t) at t=0,10,20,30,40,50,55,60:
+       t=0: 0     t=10: 0.3   t=20: 0.55  t=30: 0.75  t=40: 0.9   t=50: 0.975  t=55: 0.99  t=60: 1.0
+       Curve (1): 2 - 2*xi => 2.0, 1.4, 0.9, 0.5, 0.2, 0.05, 0.02, 0.0
+       Curve (2): 1 - xi   => 1.0, 0.7, 0.45, 0.25, 0.1, 0.025, 0.01, 0.0
+       Curve (3): 2*xi     => 0.0, 0.6, 1.1, 1.5, 1.8, 1.95, 1.98, (2.0)
+       Curve (4): xi       => 0.0, 0.3, 0.55, 0.75, 0.9, 0.975, 0.99, (1.0) -->
+
+  <!-- Curve (1): blue-slate line with square markers -->
+  <polyline fill="none" stroke="#1d4ed8" stroke-width="2.2"
+    points="95,131 165,198.2 235,254.2 305,299 375,332.6 445,349.4 515,355"/>
+  <g fill="#1d4ed8" stroke="#f8fafc" stroke-width="1">
+    <rect x="91" y="127" width="8" height="8"/>
+    <rect x="161" y="194.2" width="8" height="8"/>
+    <rect x="231" y="250.2" width="8" height="8"/>
+    <rect x="301" y="295" width="8" height="8"/>
+    <rect x="371" y="328.6" width="8" height="8"/>
+    <rect x="441" y="345.4" width="8" height="8"/>
+    <rect x="511" y="351" width="8" height="8"/>
+  </g>
+
+  <!-- Curve (2): slate-dark line with diamond/circle markers -->
+  <polyline fill="none" stroke="#334155" stroke-width="2"
+    points="95,243 165,276.6 235,304.6 305,327 375,343.8 445,352.2 515,355"/>
+  <g fill="#334155" stroke="#f8fafc" stroke-width="1">
+    <polygon points="95,238 100,243 95,248 90,243"/>
+    <polygon points="165,271.6 170,276.6 165,281.6 160,276.6"/>
+    <polygon points="235,299.6 240,304.6 235,309.6 230,304.6"/>
+    <polygon points="305,322 310,327 305,332 300,327"/>
+    <polygon points="375,338.8 380,343.8 375,348.8 370,343.8"/>
+    <polygon points="445,347.2 450,352.2 445,357.2 440,352.2"/>
+    <polygon points="515,350 520,355 515,360 510,355"/>
+  </g>
+
+  <!-- Curve (3): crimson/red-orange line with X markers -->
+  <polyline fill="none" stroke="#dc2626" stroke-width="2.2"
+    points="95,355 165,287.8 235,231.8 305,187 375,153.4 445,136.6 480,131"/>
+  <g stroke="#dc2626" stroke-width="2" stroke-linecap="round">
+    <path d="M91,351 L99,359 M99,351 L91,359"/>
+    <path d="M161,283.8 L169,291.8 M169,283.8 L161,291.8"/>
+    <path d="M231,227.8 L239,235.8 M239,227.8 L231,235.8"/>
+    <path d="M301,183 L309,191 M309,183 L301,191"/>
+    <path d="M371,149.4 L379,157.4 M379,149.4 L371,157.4"/>
+    <path d="M441,132.6 L449,140.6 M449,132.6 L441,140.6"/>
+    <path d="M476,127 L484,135 M484,127 L476,135"/>
+  </g>
+
+  <!-- Curve (4): emerald/teal line with triangle markers -->
+  <polyline fill="none" stroke="#0f766e" stroke-width="2"
+    points="95,355 165,321.4 235,293.4 305,271 375,254.2 445,245.8 480,243"/>
+  <g fill="#0f766e" stroke="#f8fafc" stroke-width="0.9">
+    <polygon points="95,349.5 100,358 90,358"/>
+    <polygon points="165,315.9 170,324.4 160,324.4"/>
+    <polygon points="235,287.9 240,296.4 230,296.4"/>
+    <polygon points="305,265.5 310,274 300,274"/>
+    <polygon points="375,248.7 380,257.2 370,257.2"/>
+    <polygon points="445,240.3 450,248.8 440,248.8"/>
+    <polygon points="480,237.5 485,246 475,246"/>
+  </g>
+
+  <!-- Curve labels (1), (2), (3), (4) -->
+  <g font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif" font-size="15" font-weight="700">
+    <text x="64" y="136" text-anchor="end" fill="#1d4ed8">(1)</text>
+    <text x="64" y="248" text-anchor="end" fill="#334155">(2)</text>
+    <text x="492" y="136" text-anchor="start" fill="#dc2626">(3)</text>
+    <text x="492" y="248" text-anchor="start" fill="#0f766e">(4)</text>
+  </g>
+</svg>

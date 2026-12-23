@@ -1,0 +1,1591 @@
+{
+  "schemaVersion": "1.0.0",
+  "exam": {
+    "id": "chem10-bn-2026-ck2",
+    "subjectId": "chemistry",
+    "title": "Kiểm tra Cuối học kỳ II",
+    "duration": 45,
+    "kind": "final",
+    "focus": "mixed",
+    "semester": 2,
+    "province": "Bắc Ninh",
+    "sourceOrganization": "Sở GD&ĐT Bắc Ninh",
+    "academicYear": "2025–2026",
+    "formCode": "0301",
+    "examOrigin": "official_reference",
+    "scopeTopicIds": [
+      "chem10-t4",
+      "chem10-t5",
+      "chem10-t6",
+      "chem10-t7"
+    ],
+    "totalPoints": 10,
+    "blueprintId": "chem10-blueprint-bn-2026-ck2",
+    "assessmentVersion": "1.0.0",
+    "resultReleasePolicy": "after_submit",
+    "sourceDocuments": [
+      {
+        "id": "page-1",
+        "label": "Trang 1",
+        "path": "exams/grade10/chemistry/chem10-bn-2026-ck2/page-1.webp",
+        "kind": "exam_page",
+        "pageNumber": 1
+      },
+      {
+        "id": "page-2",
+        "label": "Trang 2",
+        "path": "exams/grade10/chemistry/chem10-bn-2026-ck2/page-2.webp",
+        "kind": "exam_page",
+        "pageNumber": 2
+      },
+      {
+        "id": "page-3",
+        "label": "Trang 3",
+        "path": "exams/grade10/chemistry/chem10-bn-2026-ck2/page-3.webp",
+        "kind": "exam_page",
+        "pageNumber": 3
+      }
+    ],
+    "instructions": [
+      "Cho số hiệu nguyên tử: H = 1, N = 7, O = 8, Na = 11, Mg = 12, Cl = 17.",
+      "Thí sinh KHÔNG được sử dụng bảng tuần hoàn các nguyên tố hóa học.",
+      "I. Trắc nghiệm (7,0 điểm): Phần 1 gồm 18 câu nhiều lựa chọn (4,5 điểm, mỗi câu đúng 0,25 điểm); Phần 2 gồm 2 câu Đúng/Sai (2,0 điểm — theo HDC Sở GD&ĐT Bắc Ninh, mỗi ý trả lời đúng được 0,25 điểm); Phần 3 gồm 2 câu trả lời ngắn (0,5 điểm, mỗi câu đúng 0,25 điểm).",
+      "II. Tự luận (3,0 điểm): Câu 23 (1,25 điểm) và Câu 24 (1,75 điểm), chấm đối chiếu theo từng ý Hướng dẫn chấm chính thức."
+    ],
+    "questionIds": [
+      "chem10-bn-2026-ck2-q01",
+      "chem10-bn-2026-ck2-q02",
+      "chem10-bn-2026-ck2-q03",
+      "chem10-bn-2026-ck2-q04",
+      "chem10-bn-2026-ck2-q05",
+      "chem10-bn-2026-ck2-q06",
+      "chem10-bn-2026-ck2-q07",
+      "chem10-bn-2026-ck2-q08",
+      "chem10-bn-2026-ck2-q09",
+      "chem10-bn-2026-ck2-q10",
+      "chem10-bn-2026-ck2-q11",
+      "chem10-bn-2026-ck2-q12",
+      "chem10-bn-2026-ck2-q13",
+      "chem10-bn-2026-ck2-q14",
+      "chem10-bn-2026-ck2-q15",
+      "chem10-bn-2026-ck2-q16",
+      "chem10-bn-2026-ck2-q17",
+      "chem10-bn-2026-ck2-q18",
+      "chem10-bn-2026-ck2-q19",
+      "chem10-bn-2026-ck2-q20",
+      "chem10-bn-2026-ck2-q21",
+      "chem10-bn-2026-ck2-q22",
+      "chem10-bn-2026-ck2-q23",
+      "chem10-bn-2026-ck2-q24"
+    ],
+    "createdAt": "2026-12-23T00:00:00.000Z",
+    "dataSource": "r2",
+    "externalDataPath": "exams/grade10/chemistry/chem10-bn-2026-ck2/exam.json"
+  },
+  "blueprint": {
+    "id": "chem10-blueprint-bn-2026-ck2",
+    "subjectId": "chemistry",
+    "title": "Đề kiểm tra Cuối học kỳ II – Sở GD&ĐT Bắc Ninh (2025–2026)",
+    "kind": "final",
+    "focus": "mixed",
+    "semester": 2,
+    "duration": 45,
+    "totalPoints": 10,
+    "scopeTopicIds": [
+      "chem10-t4",
+      "chem10-t5",
+      "chem10-t6",
+      "chem10-t7"
+    ],
+    "topicWeights": {
+      "chem10-t5": 0.15,
+      "chem10-t4": 0.15,
+      "chem10-t7": 0.375,
+      "chem10-t6": 0.325
+    },
+    "outcomeIds": [
+      "chem10-energy-system",
+      "chem10-energy-enthalpy",
+      "chem10-redox-process",
+      "chem10-halogen-oxidizing",
+      "chem10-halogen-reactions",
+      "chem10-rate-factors",
+      "chem10-halogen-trends",
+      "chem10-energy-formation",
+      "chem10-rate-catalyst",
+      "chem10-rate-average",
+      "chem10-redox-oxidation-number",
+      "chem10-redox-agents",
+      "chem10-energy-bond"
+    ],
+    "competencyWeights": {
+      "chemical_cognition": 0.55,
+      "chemical_application": 0.225,
+      "chemical_inquiry": 0.225
+    },
+    "difficultyWeights": {
+      "easy": 0.4,
+      "medium": 0.575,
+      "hard": 0.025
+    },
+    "sections": [
+      {
+        "id": "mcq",
+        "title": "Phần I.1. Trắc nghiệm nhiều lựa chọn",
+        "itemCount": 18,
+        "points": 4.5,
+        "responseType": "multiple_choice"
+      },
+      {
+        "id": "tf",
+        "title": "Phần I.2. Trắc nghiệm Đúng/Sai",
+        "itemCount": 2,
+        "points": 2,
+        "responseType": "true_false_cluster"
+      },
+      {
+        "id": "short",
+        "title": "Phần I.3. Trắc nghiệm trả lời ngắn",
+        "itemCount": 2,
+        "points": 0.5,
+        "responseType": "short_answer"
+      },
+      {
+        "id": "essay",
+        "title": "Phần II. Tự luận",
+        "itemCount": 2,
+        "points": 3,
+        "responseType": "constructed_response"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "chem10-bn-2026-ck2-q01",
+      "subjectId": "chemistry",
+      "topicId": "chem10-t5",
+      "questionTypeId": "chem10-qt22",
+      "content": "Một phản ứng hóa học có $\\Delta_r H^\\circ_{298} > 0$. Đây là phản ứng",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Bắc Ninh",
+      "year": 2026,
+      "responseType": "single_choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "chem10-energy-system",
+        "chem10-energy-enthalpy"
+      ],
+      "competency": "chemical_cognition",
+      "cognitiveLevel": "recognition",
+      "options": [
+        "A. không trao đổi nhiệt.",
+        "B. thu nhiệt.",
+        "C. tỏa nhiệt.",
+        "D. không thay đổi năng lượng."
+      ],
+      "correctAnswer": "B",
+      "acceptedAnswers": [
+        "B",
+        "b"
+      ]
+    },
+    {
+      "id": "chem10-bn-2026-ck2-q02",
+      "subjectId": "chemistry",
+      "topicId": "chem10-t4",
+      "questionTypeId": "chem10-qt19",
+      "content": "Cho quá trình $\\overset{+6}{\\text{S}} + 2\\text{e} \\rightarrow \\overset{+4}{\\text{S}}$. Đây là quá trình",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Bắc Ninh",
+      "year": 2026,
+      "responseType": "single_choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "chem10-redox-process"
+      ],
+      "competency": "chemical_cognition",
+      "cognitiveLevel": "recognition",
+      "options": [
+        "A. nhận proton.",
+        "B. tự oxi hóa – khử.",
+        "C. khử.",
+        "D. oxi hóa."
+      ],
+      "correctAnswer": "C",
+      "acceptedAnswers": [
+        "C",
+        "c"
+      ]
+    },
+    {
+      "id": "chem10-bn-2026-ck2-q03",
+      "subjectId": "chemistry",
+      "topicId": "chem10-t7",
+      "questionTypeId": "chem10-qt31",
+      "content": "Đơn chất halogen nào sau đây có tính oxi hoá mạnh nhất?",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Bắc Ninh",
+      "year": 2026,
+      "responseType": "single_choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "chem10-halogen-oxidizing"
+      ],
+      "competency": "chemical_cognition",
+      "cognitiveLevel": "recognition",
+      "options": [
+        "A. $\\text{Br}_2$.",
+        "B. $\\text{Cl}_2$.",
+        "C. $\\text{F}_2$.",
+        "D. $\\text{I}_2$."
+      ],
+      "correctAnswer": "C",
+      "acceptedAnswers": [
+        "C",
+        "c"
+      ]
+    },
+    {
+      "id": "chem10-bn-2026-ck2-q04",
+      "subjectId": "chemistry",
+      "topicId": "chem10-t5",
+      "questionTypeId": "chem10-qt23",
+      "content": "Cho các phương trình nhiệt hóa học sau đây (ở điều kiện chuẩn):\n(1) $\\text{C}(s) + \\text{O}_2(g) \\rightarrow \\text{CO}_2(g)\\quad \\Delta_r H^\\circ_{298} = -393{,}5\\text{ kJ}$\n(2) $\\text{C}_3\\text{H}_8(g) + 5\\text{O}_2(g) \\rightarrow 3\\text{CO}_2(g) + 4\\text{H}_2\\text{O}(l)\\quad \\Delta_r H^\\circ_{298} = -2220\\text{ kJ}$\n(3) $4\\text{Na}(s) + \\text{O}_2(g) \\rightarrow 2\\text{Na}_2\\text{O}(s)\\quad \\Delta_r H^\\circ_{298} = -418\\text{ kJ}$\n(4) $\\text{CaCO}_3(s) \\rightarrow \\text{CaO}(s) + \\text{CO}_2(g)\\quad \\Delta_r H^\\circ_{298} = +179{,}2\\text{ kJ}$\nSố phản ứng tỏa nhiệt là",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Bắc Ninh",
+      "year": 2026,
+      "responseType": "single_choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "chem10-energy-enthalpy"
+      ],
+      "competency": "chemical_cognition",
+      "cognitiveLevel": "understanding",
+      "options": [
+        "A. 4.",
+        "B. 2.",
+        "C. 1.",
+        "D. 3."
+      ],
+      "correctAnswer": "D",
+      "acceptedAnswers": [
+        "D",
+        "d"
+      ]
+    },
+    {
+      "id": "chem10-bn-2026-ck2-q05",
+      "subjectId": "chemistry",
+      "topicId": "chem10-t7",
+      "questionTypeId": "chem10-qt32",
+      "content": "Phương trình hóa học nào dưới đây *không* đúng?",
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "Bắc Ninh",
+      "year": 2026,
+      "responseType": "single_choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "chem10-halogen-reactions"
+      ],
+      "competency": "chemical_cognition",
+      "cognitiveLevel": "understanding",
+      "options": [
+        "A. $2\\text{F}_2 + 2\\text{H}_2\\text{O} \\rightarrow \\text{O}_2 + 4\\text{HF}$.",
+        "B. $\\text{Cl}_2 + 2\\text{NaI} \\rightarrow 2\\text{NaCl} + \\text{I}_2$.",
+        "C. $\\text{H}_2 + \\text{I}_2 \\overset{t^\\circ,\\,\\text{xt}}{\\rightleftharpoons} 2\\text{HI}$.",
+        "D. $\\text{Fe} + \\text{Cl}_2 \\xrightarrow{t^\\circ} \\text{FeCl}_2$."
+      ],
+      "correctAnswer": "D",
+      "acceptedAnswers": [
+        "D",
+        "d"
+      ]
+    },
+    {
+      "id": "chem10-bn-2026-ck2-q06",
+      "subjectId": "chemistry",
+      "topicId": "chem10-t6",
+      "questionTypeId": "chem10-qt28",
+      "content": "Khi nấu canh xương, việc cắt nhỏ khoai tây và cà rốt thành những miếng vừa ăn sẽ giúp chúng nhanh chín và mềm hơn nhiều so với khi để nguyên củ lớn. Thao tác này dựa trên việc thay đổi yếu tố nào sau đây để tăng tốc độ quá trình làm chín thực phẩm?",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Bắc Ninh",
+      "year": 2026,
+      "responseType": "single_choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "chem10-rate-factors"
+      ],
+      "competency": "chemical_application",
+      "cognitiveLevel": "understanding",
+      "options": [
+        "A. Sử dụng thêm chất xúc tác.",
+        "B. Diện tích bề mặt tiếp xúc.",
+        "C. Nồng độ chất phản ứng.",
+        "D. Áp suất trong nồi."
+      ],
+      "correctAnswer": "B",
+      "acceptedAnswers": [
+        "B",
+        "b"
+      ]
+    },
+    {
+      "id": "chem10-bn-2026-ck2-q07",
+      "subjectId": "chemistry",
+      "topicId": "chem10-t7",
+      "questionTypeId": "chem10-qt30",
+      "content": "Các nguyên tử nguyên tố nhóm halogen đều có bao nhiêu electron lớp ngoài cùng?",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Bắc Ninh",
+      "year": 2026,
+      "responseType": "single_choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "chem10-halogen-trends"
+      ],
+      "competency": "chemical_cognition",
+      "cognitiveLevel": "recognition",
+      "options": [
+        "A. 7.",
+        "B. 1.",
+        "C. 5.",
+        "D. 8."
+      ],
+      "correctAnswer": "A",
+      "acceptedAnswers": [
+        "A",
+        "a"
+      ]
+    },
+    {
+      "id": "chem10-bn-2026-ck2-q08",
+      "subjectId": "chemistry",
+      "topicId": "chem10-t5",
+      "questionTypeId": "chem10-qt24",
+      "content": "Enthalpy tạo thành chuẩn (hay nhiệt tạo thành chuẩn) của một chất, kí hiệu $\\Delta_f H^\\circ_{298}$, là biến thiên enthalpy của phản ứng tạo thành 1 mol chất đó từ các đơn chất ở",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Bắc Ninh",
+      "year": 2026,
+      "responseType": "single_choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "chem10-energy-formation"
+      ],
+      "competency": "chemical_cognition",
+      "cognitiveLevel": "recognition",
+      "options": [
+        "A. điều kiện nhiệt độ cao áp suất cao.",
+        "B. trạng thái bền vững nhất ở điều kiện chuẩn.",
+        "C. trạng thái cơ bản.",
+        "D. trạng thái nguyên tử tự do."
+      ],
+      "correctAnswer": "B",
+      "acceptedAnswers": [
+        "B",
+        "b"
+      ]
+    },
+    {
+      "id": "chem10-bn-2026-ck2-q09",
+      "subjectId": "chemistry",
+      "topicId": "chem10-t6",
+      "questionTypeId": "chem10-qt29",
+      "content": "Chất làm tăng tốc độ phản ứng hóa học nhưng không bị biến đổi về lượng và chất sau khi phản ứng kết thúc được gọi là",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Bắc Ninh",
+      "year": 2026,
+      "responseType": "single_choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "chem10-rate-catalyst"
+      ],
+      "competency": "chemical_cognition",
+      "cognitiveLevel": "recognition",
+      "options": [
+        "A. chất oxi hóa.",
+        "B. chất môi trường.",
+        "C. chất xúc tác.",
+        "D. chất khử."
+      ],
+      "correctAnswer": "C",
+      "acceptedAnswers": [
+        "C",
+        "c"
+      ]
+    },
+    {
+      "id": "chem10-bn-2026-ck2-q10",
+      "subjectId": "chemistry",
+      "topicId": "chem10-t6",
+      "questionTypeId": "chem10-qt29",
+      "content": "Để xác định chính xác thời gian xảy ra phản ứng hoặc thời gian từ khi bắt đầu trộn các chất đến khi xuất hiện hiện tượng quan sát được, dụng cụ đo lường nào sau đây là cần thiết nhất?",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Bắc Ninh",
+      "year": 2026,
+      "responseType": "single_choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "chem10-rate-catalyst",
+        "chem10-rate-average"
+      ],
+      "competency": "chemical_inquiry",
+      "cognitiveLevel": "recognition",
+      "options": [
+        "A. Đồng hồ bấm giờ.",
+        "B. Nhiệt kế.",
+        "C. Cân điện tử.",
+        "D. Thước dây."
+      ],
+      "correctAnswer": "A",
+      "acceptedAnswers": [
+        "A",
+        "a"
+      ]
+    },
+    {
+      "id": "chem10-bn-2026-ck2-q11",
+      "subjectId": "chemistry",
+      "topicId": "chem10-t6",
+      "questionTypeId": "chem10-qt28",
+      "content": "Cho phản ứng (xảy ra trong bình kín): $2\\text{NO}(g) + \\text{O}_2(g) \\rightarrow 2\\text{NO}_2(g)$\nBiểu thức tốc độ phản ứng có dạng: $v = k \\times C_{\\text{NO}}^2 \\times C_{\\text{O}_2}$. Ở nhiệt độ không đổi, nồng độ $\\text{NO}$ tăng hai lần, nồng độ $\\text{O}_2$ không đổi thì tốc độ phản ứng",
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "Bắc Ninh",
+      "year": 2026,
+      "responseType": "single_choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "chem10-rate-factors"
+      ],
+      "competency": "chemical_application",
+      "cognitiveLevel": "understanding",
+      "options": [
+        "A. tăng 4 lần.",
+        "B. giảm 2 lần.",
+        "C. tăng 2 lần.",
+        "D. giảm 4 lần."
+      ],
+      "correctAnswer": "A",
+      "acceptedAnswers": [
+        "A",
+        "a"
+      ]
+    },
+    {
+      "id": "chem10-bn-2026-ck2-q12",
+      "subjectId": "chemistry",
+      "topicId": "chem10-t4",
+      "questionTypeId": "chem10-qt19",
+      "content": "Cho phản ứng hình thành sodium chloride từ các đơn chất: $2\\text{Na} + \\text{Cl}_2 \\rightarrow 2\\text{NaCl}$. Nguyên nhân dẫn đến sự tăng số oxi hóa của nguyên tử sodium ($\\text{Na}$) từ $0$ lên $+1$ là do",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Bắc Ninh",
+      "year": 2026,
+      "responseType": "single_choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "chem10-redox-process"
+      ],
+      "competency": "chemical_cognition",
+      "cognitiveLevel": "understanding",
+      "options": [
+        "A. nguyên tử $\\text{Na}$ đã nhận 1 electron từ nguyên tử $\\text{Cl}$.",
+        "B. nguyên tử $\\text{Na}$ đã nhường đi 1 electron hóa trị cho nguyên tử $\\text{Cl}$.",
+        "C. nguyên tử $\\text{Na}$ đã nhận thêm 1 proton từ $\\text{Cl}$.",
+        "D. phân tử $\\text{Cl}_2$ có tính khử mạnh hơn $\\text{Na}$."
+      ],
+      "correctAnswer": "B",
+      "acceptedAnswers": [
+        "B",
+        "b"
+      ]
+    },
+    {
+      "id": "chem10-bn-2026-ck2-q13",
+      "subjectId": "chemistry",
+      "topicId": "chem10-t7",
+      "questionTypeId": "chem10-qt30",
+      "content": "Nguyên tố halogen có nhiều trong các loại rong biển và đóng vai trò thiết yếu trong việc tổng hợp hormone của tuyến giáp ở cơ thể người là",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Bắc Ninh",
+      "year": 2026,
+      "responseType": "single_choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "chem10-halogen-trends"
+      ],
+      "competency": "chemical_application",
+      "cognitiveLevel": "recognition",
+      "options": [
+        "A. iodine.",
+        "B. chlorine.",
+        "C. fluorine.",
+        "D. bromine."
+      ],
+      "correctAnswer": "A",
+      "acceptedAnswers": [
+        "A",
+        "a"
+      ]
+    },
+    {
+      "id": "chem10-bn-2026-ck2-q14",
+      "subjectId": "chemistry",
+      "topicId": "chem10-t4",
+      "questionTypeId": "chem10-qt18",
+      "content": "Dấu hiệu để nhận biết phản ứng oxi hóa – khử là",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Bắc Ninh",
+      "year": 2026,
+      "responseType": "single_choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "chem10-redox-oxidation-number"
+      ],
+      "competency": "chemical_cognition",
+      "cognitiveLevel": "recognition",
+      "options": [
+        "A. có sự tỏa nhiệt hoặc thu nhiệt mạnh.",
+        "B. có sự sinh ra chất khí hoặc kết tủa.",
+        "C. có sự thay đổi màu sắc của dung dịch.",
+        "D. có sự thay đổi số oxi hóa của các nguyên tử."
+      ],
+      "correctAnswer": "D",
+      "acceptedAnswers": [
+        "D",
+        "d"
+      ]
+    },
+    {
+      "id": "chem10-bn-2026-ck2-q15",
+      "subjectId": "chemistry",
+      "topicId": "chem10-t4",
+      "questionTypeId": "chem10-qt18",
+      "content": "Theo quy tắc xác định số oxi hoá, số oxi hoá của nguyên tử trong các đơn chất bằng",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Bắc Ninh",
+      "year": 2026,
+      "responseType": "single_choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "chem10-redox-oxidation-number"
+      ],
+      "competency": "chemical_cognition",
+      "cognitiveLevel": "recognition",
+      "options": [
+        "A. $+1$.",
+        "B. $+2$.",
+        "C. $0$.",
+        "D. $-1$."
+      ],
+      "correctAnswer": "C",
+      "acceptedAnswers": [
+        "C",
+        "c"
+      ]
+    },
+    {
+      "id": "chem10-bn-2026-ck2-q16",
+      "subjectId": "chemistry",
+      "topicId": "chem10-t4",
+      "questionTypeId": "chem10-qt20",
+      "content": "Phản ứng đốt cháy các loại nhiên liệu (như than, củi, xăng, dầu,...) thuộc loại phản ứng",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Bắc Ninh",
+      "year": 2026,
+      "responseType": "single_choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "chem10-redox-agents"
+      ],
+      "competency": "chemical_cognition",
+      "cognitiveLevel": "recognition",
+      "options": [
+        "A. oxi hóa – khử.",
+        "B. phân hủy.",
+        "C. thế.",
+        "D. trao đổi."
+      ],
+      "correctAnswer": "A",
+      "acceptedAnswers": [
+        "A",
+        "a"
+      ]
+    },
+    {
+      "id": "chem10-bn-2026-ck2-q17",
+      "subjectId": "chemistry",
+      "topicId": "chem10-t5",
+      "questionTypeId": "chem10-qt24",
+      "content": "Đối với chất khí, điều kiện chuẩn ứng với áp suất và nhiệt độ lần lượt là",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Bắc Ninh",
+      "year": 2026,
+      "responseType": "single_choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "chem10-energy-formation"
+      ],
+      "competency": "chemical_cognition",
+      "cognitiveLevel": "recognition",
+      "options": [
+        "A. $1\\text{ bar}$ và $25^\\circ\\text{C}$ ($298\\text{ K}$).",
+        "B. $1\\text{ atm}$ và $0^\\circ\\text{C}$ ($273\\text{ K}$).",
+        "C. $1\\text{ atm}$ và $25^\\circ\\text{C}$ ($298\\text{ K}$).",
+        "D. $1\\text{ bar}$ và $0^\\circ\\text{C}$ ($273\\text{ K}$)."
+      ],
+      "correctAnswer": "A",
+      "acceptedAnswers": [
+        "A",
+        "a"
+      ]
+    },
+    {
+      "id": "chem10-bn-2026-ck2-q18",
+      "subjectId": "chemistry",
+      "topicId": "chem10-t5",
+      "questionTypeId": "chem10-qt23",
+      "content": "Kí hiệu của biến thiên enthalpy chuẩn là",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Bắc Ninh",
+      "year": 2026,
+      "responseType": "single_choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "chem10-energy-enthalpy"
+      ],
+      "competency": "chemical_cognition",
+      "cognitiveLevel": "recognition",
+      "options": [
+        "A. $\\Delta_r H^\\circ_{298}$.",
+        "B. $\\Delta S^\\circ_{298}$.",
+        "C. $\\Delta G^\\circ_{298}$.",
+        "D. $\\Delta_f H^\\circ_{298}$."
+      ],
+      "correctAnswer": "A",
+      "acceptedAnswers": [
+        "A",
+        "a"
+      ]
+    },
+    {
+      "id": "chem10-bn-2026-ck2-q19",
+      "subjectId": "chemistry",
+      "topicId": "chem10-t6",
+      "questionTypeId": "chem10-qt29",
+      "content": "Quá trình thép (hợp kim của sắt) bị gỉ trong không khí ẩm tạo lớp gỉ màu nâu đỏ (thành phần chính là $\\text{Fe}_2\\text{O}_3\\cdot x\\text{H}_2\\text{O}$) là một chuỗi phản ứng phức tạp, có phương trình hóa học tổng quát:\n\n$4\\text{Fe} + 3\\text{O}_2 + 2x\\text{H}_2\\text{O} \\rightarrow 2\\text{Fe}_2\\text{O}_3\\cdot x\\text{H}_2\\text{O}\\ (*)$\n\nQuan sát thấy đồ vật bằng thép ở ven biển nhanh hỏng hơn, bạn học sinh Ánh Ngọc đưa ra giả thuyết: *\"Sự có mặt của muối ăn ($\\text{NaCl}$) làm tăng tốc độ gỉ của thép\"*. Để kiểm chứng, Ánh Ngọc thực hiện thí nghiệm ngâm $3$ đinh sắt sạch (bằng thép) giống nhau vào $3$ cốc để hở trong không khí: cốc (1) chứa $50\\text{ mL}$ dung dịch $\\text{NaCl}\\ 1\\%$; cốc (2) chứa $50\\text{ mL}$ dung dịch $\\text{NaCl}\\ 3\\%$; cốc (3) chứa $50\\text{ mL}$ nước cất. Sau $10$ ngày, lượng gỉ sắt tạo thành quan sát được giảm dần theo thứ tự: cốc (2) > cốc (1) > cốc (3).",
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "Bắc Ninh",
+      "year": 2026,
+      "responseType": "true_false_cluster",
+      "points": 1,
+      "outcomeIds": [
+        "chem10-rate-catalyst",
+        "chem10-redox-agents"
+      ],
+      "competency": "chemical_inquiry",
+      "cognitiveLevel": "understanding",
+      "correctAnswer": "ĐSSĐ",
+      "acceptedAnswers": [
+        "ĐSSĐ",
+        "DSSD"
+      ],
+      "validatorType": "exact",
+      "answerSchema": {
+        "type": "true-false-cluster",
+        "proofImageRequired": false,
+        "autoCheckMode": "exact",
+        "scoringMode": "per_field",
+        "fieldWeights": {
+          "a": 1,
+          "b": 1,
+          "c": 1,
+          "d": 1
+        },
+        "fields": [
+          {
+            "key": "a",
+            "label": "a) Kết quả thu được từ thí nghiệm phù hợp với giả thuyết ban đầu của bạn Ánh Ngọc.",
+            "valueType": "choice",
+            "placeholder": "Đ hoặc S",
+            "hint": "Chọn Đúng hoặc Sai"
+          },
+          {
+            "key": "b",
+            "label": "b) Thành phần chính của lớp gỉ màu nâu đỏ bám trên đinh sắt là hợp chất iron(II) oxide ngậm nước.",
+            "valueType": "choice",
+            "placeholder": "Đ hoặc S",
+            "hint": "Chọn Đúng hoặc Sai"
+          },
+          {
+            "key": "c",
+            "label": "c) Trong phản ứng (*), chất oxi hóa là $\\text{H}_2\\text{O}$.",
+            "valueType": "choice",
+            "placeholder": "Đ hoặc S",
+            "hint": "Chọn Đúng hoặc Sai"
+          },
+          {
+            "key": "d",
+            "label": "d) Trong thí nghiệm trên, $\\text{Fe}$ trong đinh sắt ở cả $3$ cốc đều bị oxi hóa.",
+            "valueType": "choice",
+            "placeholder": "Đ hoặc S",
+            "hint": "Chọn Đúng hoặc Sai"
+          }
+        ]
+      },
+      "correctFinalAnswer": {
+        "a": "Đ",
+        "b": "S",
+        "c": "S",
+        "d": "Đ"
+      },
+      "acceptedFinalAnswers": [
+        {
+          "a": "Đ",
+          "b": "S",
+          "c": "S",
+          "d": "Đ"
+        },
+        {
+          "a": "D",
+          "b": "S",
+          "c": "S",
+          "d": "D"
+        }
+      ]
+    },
+    {
+      "id": "chem10-bn-2026-ck2-q20",
+      "subjectId": "chemistry",
+      "topicId": "chem10-t7",
+      "questionTypeId": "chem10-qt32",
+      "content": "Nhóm halogen là những nguyên tố thuộc nhóm VIIA trong bảng tuần hoàn các nguyên tố hóa học. Các nguyên tố halogen phổ biến gồm: $\\text{F}\\ (Z=9)$, $\\text{Cl}\\ (Z=17)$, $\\text{Br}\\ (Z=35)$ và $\\text{I}\\ (Z=53)$.",
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "Bắc Ninh",
+      "year": 2026,
+      "responseType": "true_false_cluster",
+      "points": 1,
+      "outcomeIds": [
+        "chem10-halogen-reactions",
+        "chem10-halogen-oxidizing",
+        "chem10-halogen-trends"
+      ],
+      "competency": "chemical_inquiry",
+      "cognitiveLevel": "understanding",
+      "correctAnswer": "ĐĐSĐ",
+      "acceptedAnswers": [
+        "ĐĐSĐ",
+        "DDSD"
+      ],
+      "validatorType": "exact",
+      "answerSchema": {
+        "type": "true-false-cluster",
+        "proofImageRequired": false,
+        "autoCheckMode": "exact",
+        "scoringMode": "per_field",
+        "fieldWeights": {
+          "a": 1,
+          "b": 1,
+          "c": 1,
+          "d": 1
+        },
+        "fields": [
+          {
+            "key": "a",
+            "label": "a) Fluorine phản ứng mãnh liệt với khí hydrogen, nổ mạnh ngay cả trong bóng tối.",
+            "valueType": "choice",
+            "placeholder": "Đ hoặc S",
+            "hint": "Chọn Đúng hoặc Sai"
+          },
+          {
+            "key": "b",
+            "label": "b) Khi dùng nước Javel để tẩy trắng quần áo, chúng ta cần phải xả lại bằng nước sạch nhiều lần. Nếu không xả sạch, lượng chất tẩy còn dư có tính oxi hóa mạnh sẽ làm cho sợi vải nhanh bị mục và rách.",
+            "valueType": "choice",
+            "placeholder": "Đ hoặc S",
+            "hint": "Chọn Đúng hoặc Sai"
+          },
+          {
+            "key": "c",
+            "label": "c) Trong tự nhiên, halogen tồn tại ở cả dạng đơn chất và dạng hợp chất.",
+            "valueType": "choice",
+            "placeholder": "Đ hoặc S",
+            "hint": "Chọn Đúng hoặc Sai"
+          },
+          {
+            "key": "d",
+            "label": "d) Để kiểm chứng nhận định \"Bromine có tính oxi hóa mạnh hơn iodine\" bằng thực nghiệm, bạn học sinh có thể cho nước bromine tác dụng với dung dịch muối iodide, sau đó quan sát sự thay đổi màu sắc của dung dịch hoặc dùng thêm chất chỉ thị để xác nhận sự tạo thành của đơn chất iodine.",
+            "valueType": "choice",
+            "placeholder": "Đ hoặc S",
+            "hint": "Chọn Đúng hoặc Sai"
+          }
+        ]
+      },
+      "correctFinalAnswer": {
+        "a": "Đ",
+        "b": "Đ",
+        "c": "S",
+        "d": "Đ"
+      },
+      "acceptedFinalAnswers": [
+        {
+          "a": "Đ",
+          "b": "Đ",
+          "c": "S",
+          "d": "Đ"
+        },
+        {
+          "a": "D",
+          "b": "D",
+          "c": "S",
+          "d": "D"
+        }
+      ]
+    },
+    {
+      "id": "chem10-bn-2026-ck2-q21",
+      "subjectId": "chemistry",
+      "topicId": "chem10-t4",
+      "questionTypeId": "chem10-qt18",
+      "content": "Cho sơ đồ phản ứng sau (mỗi mũi tên tương ứng một phản ứng hóa học):\n\nTrong sơ đồ trên, có bao nhiêu phản ứng mà nguyên tố nitrogen ($\\text{N}$) có sự thay đổi số oxi hoá?",
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "Bắc Ninh",
+      "year": 2026,
+      "responseType": "short_answer",
+      "points": 0.25,
+      "outcomeIds": [
+        "chem10-redox-oxidation-number"
+      ],
+      "competency": "chemical_cognition",
+      "cognitiveLevel": "understanding",
+      "media": [
+        {
+          "id": "chem10-bn-2026-ck2-q21-scheme",
+          "type": "diagram",
+          "src": "exams/grade10/chemistry/chem10-bn-2026-ck2/diagrams/bn-2026-q21-nitrogen-scheme.svg",
+          "alt": "Sơ đồ 5 phản ứng chuyển hóa liên tiếp: N2 + H2 (xt, t°, P) tạo NH3; NH3 + O2, Pt, t° tạo NO; NO + O2 tạo NO2; NO2 + O2 + H2O tạo HNO3; HNO3 + CaCO3 tạo Ca(NO3)2",
+          "caption": "Sơ đồ chuyển hóa các hợp chất của nitrogen (Câu 21).",
+          "width": 900,
+          "height": 116
+        }
+      ],
+      "correctAnswer": "4",
+      "acceptedAnswers": [
+        "4"
+      ],
+      "validatorType": "number"
+    },
+    {
+      "id": "chem10-bn-2026-ck2-q22",
+      "subjectId": "chemistry",
+      "topicId": "chem10-t5",
+      "questionTypeId": "chem10-qt25",
+      "content": "Cho phản ứng sau: $2\\text{NH}_3(g) + 3\\text{Cl}_2(g) \\rightarrow \\text{N}_2(g) + 6\\text{HCl}(g)$. Giá trị năng lượng liên kết $E_b$ ($\\text{kJ/mol}$) ở điều kiện chuẩn lần lượt như sau: $\\text{N–H}$: $389\\text{ kJ/mol}$; $\\text{Cl–Cl}$: $243\\text{ kJ/mol}$; $\\text{N}\\equiv\\text{N}$: $946\\text{ kJ/mol}$; $\\text{H–Cl}$: $431\\text{ kJ/mol}$. Biến thiên enthalpy chuẩn của phản ứng là $x\\text{ kJ}$. Giá trị của $x$ là bao nhiêu? *(Không làm tròn kết quả các phép tính trung gian, chỉ làm tròn kết quả cuối cùng đến hàng đơn vị).*",
+      "difficulty": "hard",
+      "sourceType": "official_exam",
+      "province": "Bắc Ninh",
+      "year": 2026,
+      "responseType": "short_answer",
+      "points": 0.25,
+      "outcomeIds": [
+        "chem10-energy-bond"
+      ],
+      "competency": "chemical_application",
+      "cognitiveLevel": "application",
+      "correctAnswer": "-469",
+      "acceptedAnswers": [
+        "-469"
+      ],
+      "validatorType": "number"
+    },
+    {
+      "id": "chem10-bn-2026-ck2-q23",
+      "subjectId": "chemistry",
+      "topicId": "chem10-t6",
+      "questionTypeId": "chem10-qt26",
+      "content": "**Câu 23 (1,25 điểm):** Dữ liệu thí nghiệm của phản ứng: $2\\text{SO}_2(g) + \\text{O}_2(g) \\rightarrow 2\\text{SO}_3(g)$ được cho ở bảng giá trị như sau:\n\n| Thời gian ($\\text{s}$) | $\\text{SO}_2$ ($\\text{mol/L}$) | $\\text{O}_2$ ($\\text{mol/L}$) | $\\text{SO}_3$ ($\\text{mol/L}$) |\n| --- | --- | --- | --- |\n| $300$ | $0{,}27$ | $0{,}5$ | $0{,}072$ |\n| $720$ | $0{,}194$ | $a$ | $b$ |\n\na) Viết biểu thức tính tốc độ trung bình của phản ứng trên theo các chất tham gia, chất tạo thành trong phản ứng.\nb) Tính giá trị của $a$ và $b$.",
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "Bắc Ninh",
+      "year": 2026,
+      "responseType": "constructed_response",
+      "points": 1.25,
+      "outcomeIds": [
+        "chem10-rate-average"
+      ],
+      "competency": "chemical_application",
+      "cognitiveLevel": "application",
+      "correctAnswer": "a) v̄ = -(1/2)·ΔC(SO2)/Δt = -ΔC(O2)/Δt = (1/2)·ΔC(SO3)/Δt; b) a = 0,462; b = 0,148",
+      "acceptedAnswers": [
+        "a = 0,462; b = 0,148"
+      ],
+      "validatorType": "manual"
+    },
+    {
+      "id": "chem10-bn-2026-ck2-q24",
+      "subjectId": "chemistry",
+      "topicId": "chem10-t7",
+      "questionTypeId": "chem10-qt32",
+      "content": "**Câu 24 (1,75 điểm):**\na) Cho biết trạng thái, màu sắc của các đơn chất: fluorine, chlorine, bromine, iodine.\nb) Viết phương trình hóa học của phản ứng xảy ra khi cho chlorine tác dụng với dung dịch $\\text{NaOH}$ ở điều kiện thường, dung dịch $\\text{KOH}$ khi đun nóng.\nc) Viết quá trình oxi hóa, quá trình khử, nêu vai trò của chlorine trong mỗi phản ứng ở trên.",
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "Bắc Ninh",
+      "year": 2026,
+      "responseType": "constructed_response",
+      "points": 1.75,
+      "outcomeIds": [
+        "chem10-halogen-trends",
+        "chem10-halogen-reactions",
+        "chem10-redox-process",
+        "chem10-redox-agents"
+      ],
+      "competency": "chemical_cognition",
+      "cognitiveLevel": "understanding",
+      "correctAnswer": "a) F2 khí lục nhạt, Cl2 khí vàng lục, Br2 lỏng đỏ nâu, I2 rắn tím đen; b,c) Cl2 + 2NaOH -> NaCl + NaClO + H2O và 3Cl2 + 6KOH (t°) -> 5KCl + KClO3 + 3H2O; Cl2 vừa là chất oxi hóa, vừa là chất khử.",
+      "acceptedAnswers": [
+        "Xem hướng dẫn chấm chi tiết Câu 24"
+      ],
+      "validatorType": "manual"
+    }
+  ],
+  "solutions": [
+    {
+      "id": "sol-chem10-bn-2026-ck2-q01",
+      "questionId": "chem10-bn-2026-ck2-q01",
+      "recognition": "Nhận biết dấu biến thiên enthalpy chuẩn của phản ứng thu nhiệt và tỏa nhiệt.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Áp dụng quy ước dấu biến thiên enthalpy",
+          "explanation": "Nếu $\\Delta_r H^\\circ_{298} < 0$ là phản ứng tỏa nhiệt; nếu $\\Delta_r H^\\circ_{298} > 0$ là phản ứng thu nhiệt. Do đề bài cho $\\Delta_r H^\\circ_{298} > 0$ nên đây là phản ứng thu nhiệt."
+        }
+      ],
+      "finalAnswer": "B",
+      "commonMistakes": [
+        "Nhầm dấu dương ($>0$) là tỏa nhiệt do liên tưởng nhiệt độ môi trường tăng."
+      ],
+      "reviewSuggestions": [
+        "Ôn lại quy ước dấu biến thiên enthalpy chuẩn của phản ứng."
+      ]
+    },
+    {
+      "id": "sol-chem10-bn-2026-ck2-q02",
+      "questionId": "chem10-bn-2026-ck2-q02",
+      "recognition": "Phân biệt quá trình oxi hóa (nhường e) và quá trình khử (nhận e).",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Xác định chiều trao đổi electron",
+          "explanation": "Nguyên tử $\\overset{+6}{\\text{S}}$ nhận thêm $2\\text{e}$ để giảm số oxi hóa xuống $\\overset{+4}{\\text{S}}$. Quá trình nhận electron là quá trình khử (sự khử)."
+        }
+      ],
+      "finalAnswer": "C",
+      "commonMistakes": [
+        "Nhầm quá trình khử với quá trình oxi hóa (\"khử cho – o nhận\" là cho chất, còn quá trình nhận e là quá trình khử)."
+      ],
+      "reviewSuggestions": [
+        "Ghi nhớ: Nhường e (tăng số oxi hóa) = quá trình oxi hóa; Nhận e (giảm số oxi hóa) = quá trình khử."
+      ]
+    },
+    {
+      "id": "sol-chem10-bn-2026-ck2-q03",
+      "questionId": "chem10-bn-2026-ck2-q03",
+      "recognition": "Xu hướng biến đổi tính oxi hóa của các đơn chất halogen trong nhóm VIIA.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "So sánh tính oxi hóa từ F đến I",
+          "explanation": "Trong nhóm VIIA, từ $\\text{F}$ đến $\\text{I}$ bán kính nguyên tử tăng dần, khả năng hút electron giảm dần nên tính oxi hóa giảm dần: $\\text{F}_2 > \\text{Cl}_2 > \\text{Br}_2 > \\text{I}_2$. Do đó $\\text{F}_2$ có tính oxi hóa mạnh nhất."
+        }
+      ],
+      "finalAnswer": "C",
+      "commonMistakes": [
+        "Nhầm $\\text{I}_2$ có tính oxi hóa mạnh nhất vì có khối lượng phân tử lớn nhất."
+      ],
+      "reviewSuggestions": [
+        "Ôn lại xu hướng tính oxi hóa của dãy đơn chất halogen."
+      ]
+    },
+    {
+      "id": "sol-chem10-bn-2026-ck2-q04",
+      "questionId": "chem10-bn-2026-ck2-q04",
+      "recognition": "Đếm số phản ứng tỏa nhiệt dựa vào dấu âm của $\\Delta_r H^\\circ_{298}$.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Xét dấu enthalpy của từng phản ứng",
+          "explanation": "Phản ứng tỏa nhiệt có $\\Delta_r H^\\circ_{298} < 0$: (1) $-393{,}5\\text{ kJ}$, (2) $-2220\\text{ kJ}$, (3) $-418\\text{ kJ}$ đều tỏa nhiệt. Phản ứng (4) có $\\Delta_r H^\\circ_{298} = +179{,}2\\text{ kJ} > 0$ là phản ứng thu nhiệt."
+        },
+        {
+          "order": 2,
+          "title": "Kết luận",
+          "explanation": "Có $3$ phản ứng tỏa nhiệt."
+        }
+      ],
+      "finalAnswer": "D",
+      "commonMistakes": [
+        "Bỏ sót phản ứng (3) hoặc đếm nhầm phản ứng thu nhiệt (4)."
+      ],
+      "reviewSuggestions": [
+        "Luôn kiểm tra dấu âm/dương của $\\Delta_r H^\\circ_{298}$ trước khi kết luận tỏa hay thu nhiệt."
+      ]
+    },
+    {
+      "id": "sol-chem10-bn-2026-ck2-q05",
+      "questionId": "chem10-bn-2026-ck2-q05",
+      "recognition": "Nhận diện lỗi sai sản phẩm hóa trị sắt khi tác dụng với chlorine.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Kiểm tra từng phương trình hóa học",
+          "explanation": "Các phương trình A, B, C đều đúng (flo oxi hóa nước giải phóng $\\text{O}_2$; $\\text{Cl}_2$ đẩy được $\\text{I}_2$ ra khỏi muối iodide; $\\text{H}_2 + \\text{I}_2$ thuận nghịch khi đun nóng có xúc tác)."
+        },
+        {
+          "order": 2,
+          "title": "Chỉ ra phương trình sai",
+          "explanation": "Chlorine là chất oxi hóa mạnh nên khi đun nóng oxi hóa sắt lên số oxi hóa $+3$ tạo $\\text{FeCl}_3$, không phải $\\text{FeCl}_2$: $2\\text{Fe} + 3\\text{Cl}_2 \\xrightarrow{t^\\circ} 2\\text{FeCl}_3$."
+        }
+      ],
+      "finalAnswer": "D",
+      "commonMistakes": [
+        "Nhầm sản phẩm phản ứng $\\text{Fe} + \\text{Cl}_2$ với $\\text{Fe} + \\text{HCl}$ (tạo $\\text{FeCl}_2$)."
+      ],
+      "reviewSuggestions": [
+        "Ôn lại các phản ứng đặc trưng của đơn chất halogen với kim loại, hydrogen, nước và dung dịch halide."
+      ]
+    },
+    {
+      "id": "sol-chem10-bn-2026-ck2-q06",
+      "questionId": "chem10-bn-2026-ck2-q06",
+      "recognition": "Liên hệ việc cắt nhỏ chất rắn với yếu tố diện tích bề mặt tiếp xúc.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Phân tích thao tác thực tế",
+          "explanation": "Việc cắt nhỏ khoai tây và cà rốt làm tăng diện tích bề mặt tiếp xúc của thực phẩm với nước nóng, giúp truyền nhiệt và làm chín nhanh hơn."
+        }
+      ],
+      "finalAnswer": "B",
+      "commonMistakes": [
+        "Nhầm sang thay đổi nhiệt độ hoặc áp suất trong nồi."
+      ],
+      "reviewSuggestions": [
+        "Ôn lại 5 yếu tố ảnh hưởng đến tốc độ phản ứng: nồng độ, áp suất, nhiệt độ, diện tích bề mặt, chất xúc tác."
+      ]
+    },
+    {
+      "id": "sol-chem10-bn-2026-ck2-q07",
+      "questionId": "chem10-bn-2026-ck2-q07",
+      "recognition": "Cấu hình electron lớp ngoài cùng đặc trưng của nhóm VIIA (halogen).",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Đọc số electron lớp ngoài cùng",
+          "explanation": "Các nguyên tố nhóm halogen (nhóm VIIA) có cấu hình electron lớp ngoài cùng dạng $ns^2np^5$, gồm $2 + 5 = 7$ electron."
+        }
+      ],
+      "finalAnswer": "A",
+      "commonMistakes": [
+        "Chỉ lấy chỉ số $5$ ở phân lớp $np^5$ mà quên cộng $2$ electron ở phân lớp $ns^2$."
+      ],
+      "reviewSuggestions": [
+        "Ghi nhớ đặc trưng nhóm VIIA: 7 electron hóa trị lớp ngoài cùng."
+      ]
+    },
+    {
+      "id": "sol-chem10-bn-2026-ck2-q08",
+      "questionId": "chem10-bn-2026-ck2-q08",
+      "recognition": "Định nghĩa enthalpy tạo thành chuẩn trong SGK Hóa học 10.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Nhắc lại định nghĩa",
+          "explanation": "Enthalpy tạo thành chuẩn ($\\Delta_f H^\\circ_{298}$) của một chất là biến thiên enthalpy của phản ứng tạo thành $1\\text{ mol}$ chất đó từ các đơn chất ở dạng bền vững nhất trong điều kiện chuẩn ($1\\text{ bar}$, $25^\\circ\\text{C}$ / $298\\text{ K}$)."
+        }
+      ],
+      "finalAnswer": "B",
+      "commonMistakes": [
+        "Nhầm \"đơn chất ở trạng thái bền vững nhất ở điều kiện chuẩn\" với \"trạng thái nguyên tử tự do\"."
+      ],
+      "reviewSuggestions": [
+        "Ôn lại định nghĩa enthalpy tạo thành chuẩn và điều kiện chuẩn."
+      ]
+    },
+    {
+      "id": "sol-chem10-bn-2026-ck2-q09",
+      "questionId": "chem10-bn-2026-ck2-q09",
+      "recognition": "Khái niệm chất xúc tác trong động hóa học.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Nhận diện định nghĩa",
+          "explanation": "Chất làm tăng tốc độ phản ứng hóa học nhưng vẫn giữ nguyên cả về lượng và chất sau khi phản ứng kết thúc được gọi là chất xúc tác."
+        }
+      ],
+      "finalAnswer": "C",
+      "commonMistakes": [
+        "Nhầm chất xúc tác với chất tham gia hoặc chất oxi hóa."
+      ],
+      "reviewSuggestions": [
+        "Ôn lại vai trò của chất xúc tác (làm giảm năng lượng hoạt hóa)."
+      ]
+    },
+    {
+      "id": "sol-chem10-bn-2026-ck2-q10",
+      "questionId": "chem10-bn-2026-ck2-q10",
+      "recognition": "Lựa chọn dụng cụ đo lường thời gian trong thí nghiệm tốc độ phản ứng.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Ghép đại lượng với dụng cụ đo",
+          "explanation": "Để đo chính xác khoảng thời gian phản ứng, dụng cụ cần thiết nhất là đồng hồ bấm giờ (nhiệt kế đo nhiệt độ, cân điện tử đo khối lượng, thước dây đo độ dài)."
+        }
+      ],
+      "finalAnswer": "A",
+      "commonMistakes": [
+        "Đọc vội đề bài nên chọn nhầm dụng cụ đo đại lượng khác."
+      ],
+      "reviewSuggestions": [
+        "Phân biệt rõ dụng cụ đo biến phụ thuộc trong từng thí nghiệm hóa học."
+      ]
+    },
+    {
+      "id": "sol-chem10-bn-2026-ck2-q11",
+      "questionId": "chem10-bn-2026-ck2-q11",
+      "recognition": "Tính mức thay đổi tốc độ phản ứng từ định luật tác dụng khối lượng.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Thay nồng độ mới vào biểu thức tốc độ",
+          "explanation": "Ban đầu: $v = k \\times C_{\\text{NO}}^2 \\times C_{\\text{O}_2}$. Khi nồng độ $\\text{NO}$ tăng $2$ lần ($C'_{\\text{NO}} = 2C_{\\text{NO}}$) và $C_{\\text{O}_2}$ không đổi: $v' = k \\times (2C_{\\text{NO}})^2 \\times C_{\\text{O}_2} = 4k \\times C_{\\text{NO}}^2 \\times C_{\\text{O}_2} = 4v$."
+        },
+        {
+          "order": 2,
+          "title": "Kết luận",
+          "explanation": "Tốc độ phản ứng tăng $4$ lần."
+        }
+      ],
+      "finalAnswer": "A",
+      "commonMistakes": [
+        "Quên bình phương hệ số $2$ của $C_{\\text{NO}}^2$ nên chọn nhầm tăng $2$ lần."
+      ],
+      "reviewSuggestions": [
+        "Chú ý số mũ của từng chất trong biểu thức tốc độ phản ứng."
+      ]
+    },
+    {
+      "id": "sol-chem10-bn-2026-ck2-q12",
+      "questionId": "chem10-bn-2026-ck2-q12",
+      "recognition": "Bản chất sự thay đổi số oxi hóa của kim loại Na khi phản ứng với Cl₂.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Xét quá trình nhường electron",
+          "explanation": "Trong phản ứng $2\\text{Na} + \\text{Cl}_2 \\rightarrow 2\\text{NaCl}$, mỗi nguyên tử $\\text{Na}$ nhường đi $1$ electron hóa trị cho nguyên tử $\\text{Cl}$ để tạo ion $\\text{Na}^+$, nên số oxi hóa của $\\text{Na}$ tăng từ $0$ lên $+1$."
+        }
+      ],
+      "finalAnswer": "B",
+      "commonMistakes": [
+        "Nhầm \"nhận electron\" làm tăng số oxi hóa hoặc nhầm trao đổi proton trong phản ứng hóa học."
+      ],
+      "reviewSuggestions": [
+        "Phản ứng hóa học chỉ có sự chuyển dịch electron, số proton trong hạt nhân không đổi."
+      ]
+    },
+    {
+      "id": "sol-chem10-bn-2026-ck2-q13",
+      "questionId": "chem10-bn-2026-ck2-q13",
+      "recognition": "Vai trò sinh học của nguyên tố halogen iodine đối với tuyến giáp.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Liên hệ ứng dụng thực tiễn",
+          "explanation": "Iodine có nhiều trong rong biển, hải sản và là nguyên tố thiết yếu để tổng hợp hormone tuyến giáp (thyroxine), giúp phòng ngừa bệnh bướu cổ."
+        }
+      ],
+      "finalAnswer": "A",
+      "commonMistakes": [
+        "Nhầm với fluorine (bảo vệ men răng) hoặc chlorine (khử trùng, có trong muối ăn NaCl)."
+      ],
+      "reviewSuggestions": [
+        "Ôn lại vai trò sinh học và ứng dụng đặc trưng của từng halogen F, Cl, Br, I."
+      ]
+    },
+    {
+      "id": "sol-chem10-bn-2026-ck2-q14",
+      "questionId": "chem10-bn-2026-ck2-q14",
+      "recognition": "Dấu hiệu bản chất để nhận diện phản ứng oxi hóa – khử.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Đối chiếu định nghĩa",
+          "explanation": "Phản ứng oxi hóa – khử là phản ứng hóa học trong đó có sự chuyển dịch electron giữa các chất, biểu hiện qua sự thay đổi số oxi hóa của ít nhất một nguyên tố."
+        }
+      ],
+      "finalAnswer": "D",
+      "commonMistakes": [
+        "Dựa vào hiện tượng bên ngoài (sinh khí, kết tủa, đổi màu, tỏa nhiệt) vốn cũng gặp ở phản ứng trao đổi không oxi hóa – khử."
+      ],
+      "reviewSuggestions": [
+        "Luôn kiểm tra số oxi hóa của các nguyên tố để xác định phản ứng oxi hóa – khử."
+      ]
+    },
+    {
+      "id": "sol-chem10-bn-2026-ck2-q15",
+      "questionId": "chem10-bn-2026-ck2-q15",
+      "recognition": "Quy tắc 1 về xác định số oxi hóa.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Áp dụng quy tắc",
+          "explanation": "Trong các đơn chất (như $\\text{Na}, \\text{O}_2, \\text{N}_2, \\text{Cl}_2$), số oxi hóa của nguyên tử luôn bằng $0$."
+        }
+      ],
+      "finalAnswer": "C",
+      "commonMistakes": [
+        "Nhầm số oxi hóa của đơn chất với hóa trị hoặc điện tích ion thường gặp."
+      ],
+      "reviewSuggestions": [
+        "Ôn lại 4 quy tắc xác định số oxi hóa."
+      ]
+    },
+    {
+      "id": "sol-chem10-bn-2026-ck2-q16",
+      "questionId": "chem10-bn-2026-ck2-q16",
+      "recognition": "Phân loại phản ứng đốt cháy nhiên liệu.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Phân tích sự thay đổi số oxi hóa",
+          "explanation": "Khi đốt cháy than, củi, xăng, dầu trong không khí, oxygen ($\\overset{0}{\\text{O}}_2$) bị khử xuống $\\overset{-2}{\\text{O}}$ còn carbon, hydrogen trong nhiên liệu bị oxi hóa tăng số oxi hóa → đây là phản ứng oxi hóa – khử."
+        }
+      ],
+      "finalAnswer": "A",
+      "commonMistakes": [
+        "Nhầm phản ứng cháy là phản ứng phân hủy hoặc trao đổi."
+      ],
+      "reviewSuggestions": [
+        "Mọi phản ứng có đơn chất tham gia hoặc tạo thành đều là phản ứng oxi hóa – khử."
+      ]
+    },
+    {
+      "id": "sol-chem10-bn-2026-ck2-q17",
+      "questionId": "chem10-bn-2026-ck2-q17",
+      "recognition": "Thông số áp suất và nhiệt độ của điều kiện chuẩn (GDPT 2018).",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Đối chiếu quy ước chuẩn mới",
+          "explanation": "Đối với chất khí, điều kiện chuẩn ứng với áp suất $1\\text{ bar}$ và nhiệt độ $25^\\circ\\text{C}$ ($298\\text{ K}$). (Điều kiện $1\\text{ atm}$, $0^\\circ\\text{C}$ là điều kiện tiêu chuẩn cũ)."
+        }
+      ],
+      "finalAnswer": "A",
+      "commonMistakes": [
+        "Nhầm với điều kiện tiêu chuẩn cũ ($1\\text{ atm}$ và $0^\\circ\\text{C}$ / $273\\text{ K}$)."
+      ],
+      "reviewSuggestions": [
+        "Ghi nhớ điều kiện chuẩn: $1\\text{ bar}$, $25^\\circ\\text{C}$ ($298\\text{ K}$), nồng độ $1\\text{ mol/L}$ với chất tan."
+      ]
+    },
+    {
+      "id": "sol-chem10-bn-2026-ck2-q18",
+      "questionId": "chem10-bn-2026-ck2-q18",
+      "recognition": "Kí hiệu chuẩn của biến thiên enthalpy phản ứng.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Phân biệt các kí hiệu nhiệt động học",
+          "explanation": "Biến thiên enthalpy chuẩn của phản ứng được kí hiệu là $\\Delta_r H^\\circ_{298}$ (chữ $r$ là *reaction*). Còn $\\Delta_f H^\\circ_{298}$ là enthalpy tạo thành chuẩn (chữ $f$ là *formation*)."
+        }
+      ],
+      "finalAnswer": "A",
+      "commonMistakes": [
+        "Nhầm $\\Delta_r H^\\circ_{298}$ (biến thiên enthalpy phản ứng) với $\\Delta_f H^\\circ_{298}$ (enthalpy tạo thành chuẩn)."
+      ],
+      "reviewSuggestions": [
+        "Phân biệt kĩ chỉ số dưới r (reaction) và f (formation)."
+      ]
+    },
+    {
+      "id": "sol-chem10-bn-2026-ck2-q19",
+      "questionId": "chem10-bn-2026-ck2-q19",
+      "recognition": "Đánh giá thí nghiệm kiểm chứng giả thuyết về tốc độ gỉ thép và phân tích vai trò chất trong phản ứng oxi hóa – khử.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Xét ý a) và b)",
+          "explanation": "Thứ tự lượng gỉ giảm dần: cốc (2) $\\text{NaCl}\\ 3\\%$ > cốc (1) $\\text{NaCl}\\ 1\\%$ > cốc (3) nước cất, cho thấy sự có mặt và tăng nồng độ $\\text{NaCl}$ làm thép gỉ nhanh hơn → phù hợp giả thuyết → a) Đúng. Trong $\\text{Fe}_2\\text{O}_3\\cdot x\\text{H}_2\\text{O}$, sắt có số oxi hóa $+3$ nên tên gọi là iron(III) oxide ngậm nước, không phải iron(II) oxide → b) Sai."
+        },
+        {
+          "order": 2,
+          "title": "Xét ý c) và d)",
+          "explanation": "Trong phản ứng (*), $\\overset{0}{\\text{O}}_2 \\rightarrow \\overset{-2}{\\text{O}}$ nên chất oxi hóa là $\\text{O}_2$; các nguyên tố trong $\\text{H}_2\\text{O}$ ($\\text{H}: +1$, $\\text{O}: -2$) không đổi số oxi hóa → c) Sai. Ở cả $3$ cốc đều xảy ra sự tạo gỉ trong đó $\\overset{0}{\\text{Fe}} \\rightarrow \\overset{+3}{\\text{Fe}}$ (nhường electron) nên $\\text{Fe}$ đều bị oxi hóa → d) Đúng."
+        }
+      ],
+      "finalAnswer": "a) Đúng, b) Sai, c) Sai, d) Đúng",
+      "commonMistakes": [
+        "Nhầm hóa trị II và III của sắt trong $\\text{Fe}_2\\text{O}_3$.",
+        "Nhầm $\\text{H}_2\\text{O}$ là chất oxi hóa thay vì $\\text{O}_2$."
+      ],
+      "reviewSuggestions": [
+        "Ôn lại cách đọc kết quả thí nghiệm kiểm soát biến và xác định chất oxi hóa/bị oxi hóa."
+      ]
+    },
+    {
+      "id": "sol-chem10-bn-2026-ck2-q20",
+      "questionId": "chem10-bn-2026-ck2-q20",
+      "recognition": "Tính chất hóa học, trạng thái tự nhiên, ứng dụng và thí nghiệm kiểm chứng tính oxi hóa của nhóm halogen.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Xét ý a) và b)",
+          "explanation": "Fluorine có tính oxi hóa rất mạnh, phản ứng với $\\text{H}_2$ nổ mạnh ngay cả trong bóng tối và nhiệt độ rất thấp → a) Đúng. Nước Javel chứa $\\text{NaClO}$ (gốc $\\text{ClO}^-$) có tính oxi hóa mạnh để tẩy trắng; nếu dư sẽ tiếp tục oxi hóa làm sợi vải nhanh mục rách → b) Đúng."
+        },
+        {
+          "order": 2,
+          "title": "Xét ý c) và d)",
+          "explanation": "Các halogen hoạt động hóa học mạnh nên trong tự nhiên chỉ tồn tại ở dạng hợp chất (chủ yếu là muối halide), không tồn tại ở dạng đơn chất → c) Sai. Để chứng minh $\\text{Br}_2$ có tính oxi hóa mạnh hơn $\\text{I}_2$, ta cho nước bromine tác dụng với dung dịch muối iodide ($\\text{Br}_2 + 2\\text{I}^- \\rightarrow 2\\text{Br}^- + \\text{I}_2$), quan sát dung dịch sẫm màu hơn hoặc dùng hồ tinh bột chuyển xanh tím → d) Đúng."
+        }
+      ],
+      "finalAnswer": "a) Đúng, b) Đúng, c) Sai, d) Đúng",
+      "commonMistakes": [
+        "Cho rằng halogen tồn tại ở dạng đơn chất tự do trong tự nhiên."
+      ],
+      "reviewSuggestions": [
+        "Ôn lại trạng thái tồn tại trong tự nhiên, ứng dụng của nước Javel và phản ứng thế halogen."
+      ]
+    },
+    {
+      "id": "sol-chem10-bn-2026-ck2-q21",
+      "questionId": "chem10-bn-2026-ck2-q21",
+      "recognition": "Xác định số oxi hóa của nguyên tố N qua từng hợp chất trong chuỗi chuyển hóa.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Tính số oxi hóa của N ở từng chất",
+          "explanation": "$\\text{N}_2$: $0$; $\\text{NH}_3$: $-3$; $\\text{NO}$: $+2$; $\\text{NO}_2$: $+4$; $\\text{HNO}_3$: $+5$; $\\text{Ca(NO}_3)_2$: $+5$."
+        },
+        {
+          "order": 2,
+          "title": "Đếm số phản ứng có sự thay đổi số oxi hóa của N",
+          "explanation": "(1) $0 \\rightarrow -3$ (có đổi); (2) $-3 \\rightarrow +2$ (có đổi); (3) $+2 \\rightarrow +4$ (có đổi); (4) $+4 \\rightarrow +5$ (có đổi); (5) $+5 \\rightarrow +5$ (không đổi, chỉ là phản ứng acid – muối). Tổng cộng có $4$ phản ứng."
+        }
+      ],
+      "finalAnswer": "4",
+      "commonMistakes": [
+        "Đếm nhầm cả phản ứng (5) giữa $\\text{HNO}_3$ và $\\text{CaCO}_3$ vì thấy có khí $\\text{CO}_2$ thoát ra."
+      ],
+      "reviewSuggestions": [
+        "Luôn tính số oxi hóa cụ thể trước và sau mỗi mũi tên thay vì đoán theo hiện tượng."
+      ]
+    },
+    {
+      "id": "sol-chem10-bn-2026-ck2-q22",
+      "questionId": "chem10-bn-2026-ck2-q22",
+      "recognition": "Tính biến thiên enthalpy chuẩn của phản ứng ở thể khí theo năng lượng liên kết.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Đếm tổng số liên kết bị phá vỡ và được tạo thành",
+          "explanation": "Phản ứng: $2\\text{NH}_3(g) + 3\\text{Cl}_2(g) \\rightarrow \\text{N}_2(g) + 6\\text{HCl}(g)$.\n- Chất đầu ($2\\text{NH}_3 + 3\\text{Cl}_2$): có $2 \\times 3 = 6$ liên kết $\\text{N–H}$ và $3$ liên kết $\\text{Cl–Cl}$.\n- Sản phẩm ($\\text{N}_2 + 6\\text{HCl}$): có $1$ liên kết $\\text{N}\\equiv\\text{N}$ và $6$ liên kết $\\text{H–Cl}$."
+        },
+        {
+          "order": 2,
+          "title": "Áp dụng công thức $\\Delta_r H^\\circ_{298} = \\sum E_b(\\text{cđ}) - \\sum E_b(\\text{sp})$",
+          "explanation": "$\\Delta_r H^\\circ_{298} = (6 \\times 389 + 3 \\times 243) - (1 \\times 946 + 6 \\times 431) = (2334 + 729) - (946 + 2586) = 3063 - 3532 = -469\\text{ kJ}$.\nVậy $x = -469$."
+        }
+      ],
+      "finalAnswer": "-469",
+      "commonMistakes": [
+        "Lấy năng lượng liên kết sản phẩm trừ chất đầu dẫn đến sai dấu thành $+469$.",
+        "Đếm thiếu số liên kết $\\text{N–H}$ trong $2$ phân tử $\\text{NH}_3$ (phải là $6$, không phải $2$ hay $3$)."
+      ],
+      "reviewSuggestions": [
+        "Ghi nhớ công thức phá trừ tạo: $\\Delta_r H^\\circ_{298} = \\sum E_b(\\text{chất đầu}) - \\sum E_b(\\text{sản phẩm})$."
+      ]
+    },
+    {
+      "id": "sol-chem10-bn-2026-ck2-q23",
+      "questionId": "chem10-bn-2026-ck2-q23",
+      "recognition": "Thiết lập biểu thức tốc độ trung bình theo hệ số tỉ lượng và tính nồng độ chưa biết tại thời điểm sau.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Ý a) Biểu thức tốc độ trung bình của phản ứng (0,75 điểm)",
+          "explanation": "Với phản ứng $2\\text{SO}_2(g) + \\text{O}_2(g) \\rightarrow 2\\text{SO}_3(g)$, chia độ biến thiên nồng độ theo thời gian cho hệ số tỉ lượng (thêm dấu âm cho chất tham gia, dấu dương cho sản phẩm):\n$\\bar{v} = -\\frac{1}{2} \\times \\frac{\\Delta C_{\\text{SO}_2}}{\\Delta t} = -\\frac{\\Delta C_{\\text{O}_2}}{\\Delta t} = \\frac{1}{2} \\times \\frac{\\Delta C_{\\text{SO}_3}}{\\Delta t}$."
+        },
+        {
+          "order": 2,
+          "title": "Ý b) Lập phương trình và giải tìm a, b (0,50 điểm)",
+          "explanation": "Thay số liệu từ $t_1 = 300\\text{ s}$ đến $t_2 = 720\\text{ s}$ ($\\Delta t = 720 - 300 = 420\\text{ s}$):\n$\\bar{v} = -\\frac{1}{2} \\times \\frac{0{,}194 - 0{,}27}{720 - 300} = -\\frac{a - 0{,}5}{720 - 300} = \\frac{1}{2} \\times \\frac{b - 0{,}072}{720 - 300}$.\nRút gọn mẫu số $\\Delta t = 420$ và tính vế đầu: $-\\frac{1}{2}(0{,}194 - 0{,}27) = 0{,}038$.\n- $-(a - 0{,}5) = 0{,}038 \\Rightarrow a = 0{,}5 - 0{,}038 = 0{,}462\\text{ (mol/L)}$.\n- $\\frac{1}{2}(b - 0{,}072) = 0{,}038 \\Rightarrow b = 0{,}072 + 0{,}076 = 0{,}148\\text{ (mol/L)}$."
+        }
+      ],
+      "finalAnswer": "a) v̄ = -(1/2) × ΔC(SO2)/Δt = -ΔC(O2)/Δt = (1/2) × ΔC(SO3)/Δt; b) a = 0,462 mol/L; b = 0,148 mol/L",
+      "commonMistakes": [
+        "Quên dấu trừ trước độ biến thiên nồng độ của chất tham gia hoặc quên chia cho hệ số tỉ lượng 2.",
+        "Tính sai dấu khi chuyển vế tìm $a$ (nồng độ chất tham gia $\\text{O}_2$ phải giảm, $a < 0{,}5$)."
+      ],
+      "reviewSuggestions": [
+        "Kiểm tra lại logic: nồng độ chất tham gia giảm dần, nồng độ sản phẩm tăng dần theo thời gian."
+      ],
+      "rubric": [
+        {
+          "id": "bn26-q23-r1",
+          "description": "a) Viết đúng biểu thức tính tốc độ trung bình của phản ứng: $\\bar{v} = -\\frac{1}{2}\\times\\frac{\\Delta C_{\\text{SO}_2}}{\\Delta t} = -\\frac{\\Delta C_{\\text{O}_2}}{\\Delta t} = \\frac{1}{2}\\times\\frac{\\Delta C_{\\text{SO}_3}}{\\Delta t}$",
+          "points": 0.75,
+          "evidence": [
+            "Đủ 3 biểu thức theo $\\text{SO}_2$, $\\text{O}_2$, $\\text{SO}_3$ với đúng dấu và hệ số tỉ lượng"
+          ]
+        },
+        {
+          "id": "bn26-q23-r2",
+          "description": "b) Thay đúng số liệu vào biểu thức tốc độ trung bình: $\\bar{v} = -\\frac{1}{2}\\times\\frac{0{,}194 - 0{,}27}{720 - 300} = -\\frac{a - 0{,}5}{720 - 300} = \\frac{1}{2}\\times\\frac{b - 0{,}072}{720 - 300}$",
+          "points": 0.25,
+          "evidence": [
+            "Thiết lập đúng phương trình liên hệ giữa $a$, $b$ và biến thiên nồng độ $\\text{SO}_2$"
+          ]
+        },
+        {
+          "id": "bn26-q23-r3",
+          "description": "b) Tính đúng giá trị $a = 0{,}462$ và $b = 0{,}148$",
+          "points": 0.25,
+          "evidence": [
+            "$a = 0{,}462$",
+            "$b = 0{,}148$"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sol-chem10-bn-2026-ck2-q24",
+      "questionId": "chem10-bn-2026-ck2-q24",
+      "recognition": "Trạng thái, màu sắc của các đơn chất halogen và phản ứng tự oxi hóa – khử của chlorine với dung dịch kiềm ở hai điều kiện nhiệt độ.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Ý a) Trạng thái và màu sắc ở điều kiện thường (0,50 điểm)",
+          "explanation": "- Trạng thái: $\\text{F}_2$ (khí); $\\text{Cl}_2$ (khí); $\\text{Br}_2$ (lỏng); $\\text{I}_2$ (rắn) (0,25 điểm).\n- Màu sắc: $\\text{F}_2$ (lục nhạt); $\\text{Cl}_2$ (vàng lục); $\\text{Br}_2$ (đỏ nâu); $\\text{I}_2$ (tím đen) (0,25 điểm)."
+        },
+        {
+          "order": 2,
+          "title": "Ý b, c) Phản ứng của Cl₂ với dung dịch NaOH ở điều kiện thường (0,625 điểm)",
+          "explanation": "- PTHH: $\\text{Cl}_2 + 2\\text{NaOH} \\rightarrow \\text{NaCl} + \\text{NaClO} + \\text{H}_2\\text{O}$ (0,25 điểm).\n- Quá trình oxi hóa: $\\overset{0}{\\text{Cl}} \\rightarrow \\overset{+1}{\\text{Cl}} + 1\\text{e}$ (0,125 điểm).\n- Quá trình khử: $\\overset{0}{\\text{Cl}} + 1\\text{e} \\rightarrow \\overset{-1}{\\text{Cl}}$ (0,125 điểm).\n- Vai trò: $\\text{Cl}_2$ vừa là chất oxi hóa, vừa là chất khử (0,125 điểm)."
+        },
+        {
+          "order": 3,
+          "title": "Ý b, c) Phản ứng của Cl₂ với dung dịch KOH khi đun nóng (0,625 điểm)",
+          "explanation": "- PTHH: $3\\text{Cl}_2 + 6\\text{KOH} \\xrightarrow{t^\\circ} 5\\text{KCl} + \\text{KClO}_3 + 3\\text{H}_2\\text{O}$ (0,25 điểm).\n- Quá trình oxi hóa: $\\overset{0}{\\text{Cl}} \\rightarrow \\overset{+5}{\\text{Cl}} + 5\\text{e}$ (0,125 điểm).\n- Quá trình khử: $\\overset{0}{\\text{Cl}} + 1\\text{e} \\rightarrow \\overset{-1}{\\text{Cl}}$ (0,125 điểm).\n- Vai trò: $\\text{Cl}_2$ vừa là chất oxi hóa, vừa là chất khử (0,125 điểm)."
+        }
+      ],
+      "finalAnswer": "a) F2 (khí, lục nhạt), Cl2 (khí, vàng lục), Br2 (lỏng, đỏ nâu), I2 (rắn, tím đen). b,c) Cl2 + 2NaOH -> NaCl + NaClO + H2O và 3Cl2 + 6KOH (t°) -> 5KCl + KClO3 + 3H2O; ở cả hai phản ứng Cl2 đều vừa là chất oxi hóa, vừa là chất khử.",
+      "commonMistakes": [
+        "Nhầm màu của $\\text{F}_2$ (lục nhạt) với $\\text{Cl}_2$ (vàng lục).",
+        "Quên điều kiện đun nóng $t^\\circ$ hoặc viết sai hệ số $3\\text{Cl}_2 + 6\\text{KOH} \\xrightarrow{t^\\circ} 5\\text{KCl} + \\text{KClO}_3 + 3\\text{H}_2\\text{O}$.",
+        "Viết ngược tên quá trình oxi hóa và quá trình khử."
+      ],
+      "reviewSuggestions": [
+        "Ôn lại bảng tính chất vật lí nhóm halogen và hai phương trình tự oxi hóa – khử kinh điển của chlorine với kiềm."
+      ],
+      "rubric": [
+        {
+          "id": "bn26-q24-r1",
+          "description": "a) Nêu đúng trạng thái: $\\text{F}_2$ (khí), $\\text{Cl}_2$ (khí), $\\text{Br}_2$ (lỏng), $\\text{I}_2$ (rắn)",
+          "points": 0.25,
+          "evidence": [
+            "Ghi đủ 4 đơn chất với trạng thái khí, khí, lỏng, rắn"
+          ]
+        },
+        {
+          "id": "bn26-q24-r2",
+          "description": "a) Nêu đúng màu sắc: $\\text{F}_2$ (lục nhạt), $\\text{Cl}_2$ (vàng lục), $\\text{Br}_2$ (đỏ nâu), $\\text{I}_2$ (tím đen)",
+          "points": 0.25,
+          "evidence": [
+            "Ghi đủ 4 màu sắc lục nhạt, vàng lục, đỏ nâu, tím đen"
+          ]
+        },
+        {
+          "id": "bn26-q24-r3",
+          "description": "b) PTHH với $\\text{NaOH}$ thường: $\\text{Cl}_2 + 2\\text{NaOH} \\rightarrow \\text{NaCl} + \\text{NaClO} + \\text{H}_2\\text{O}$",
+          "points": 0.25,
+          "evidence": [
+            "Đúng chất tham gia, sản phẩm và hệ số cân bằng"
+          ]
+        },
+        {
+          "id": "bn26-q24-r4",
+          "description": "c) Quá trình oxi hóa ($\\text{Cl}_2 + \\text{NaOH}$): $\\overset{0}{\\text{Cl}} \\rightarrow \\overset{+1}{\\text{Cl}} + 1\\text{e}$",
+          "points": 0.125,
+          "evidence": [
+            "Ghi đúng bán phản ứng từ $0$ lên $+1$ nhường $1\\text{e}$"
+          ]
+        },
+        {
+          "id": "bn26-q24-r5",
+          "description": "c) Quá trình khử ($\\text{Cl}_2 + \\text{NaOH}$): $\\overset{0}{\\text{Cl}} + 1\\text{e} \\rightarrow \\overset{-1}{\\text{Cl}}$",
+          "points": 0.125,
+          "evidence": [
+            "Ghi đúng bán phản ứng từ $0$ xuống $-1$ nhận $1\\text{e}$"
+          ]
+        },
+        {
+          "id": "bn26-q24-r6",
+          "description": "c) Nêu vai trò ($\\text{Cl}_2 + \\text{NaOH}$): $\\text{Cl}_2$ vừa là chất oxi hóa, vừa là chất khử",
+          "points": 0.125,
+          "evidence": [
+            "Kết luận đúng vai trò kép của $\\text{Cl}_2$"
+          ]
+        },
+        {
+          "id": "bn26-q24-r7",
+          "description": "b) PTHH với $\\text{KOH}$ đun nóng: $3\\text{Cl}_2 + 6\\text{KOH} \\xrightarrow{t^\\circ} 5\\text{KCl} + \\text{KClO}_3 + 3\\text{H}_2\\text{O}$",
+          "points": 0.25,
+          "evidence": [
+            "Đúng sản phẩm $\\text{KCl}$, $\\text{KClO}_3$, điều kiện $t^\\circ$ và hệ số $3:6:5:1:3$"
+          ]
+        },
+        {
+          "id": "bn26-q24-r8",
+          "description": "c) Quá trình oxi hóa ($\\text{Cl}_2 + \\text{KOH}$ đun nóng): $\\overset{0}{\\text{Cl}} \\rightarrow \\overset{+5}{\\text{Cl}} + 5\\text{e}$",
+          "points": 0.125,
+          "evidence": [
+            "Ghi đúng bán phản ứng từ $0$ lên $+5$ nhường $5\\text{e}$"
+          ]
+        },
+        {
+          "id": "bn26-q24-r9",
+          "description": "c) Quá trình khử ($\\text{Cl}_2 + \\text{KOH}$ đun nóng): $\\overset{0}{\\text{Cl}} + 1\\text{e} \\rightarrow \\overset{-1}{\\text{Cl}}$",
+          "points": 0.125,
+          "evidence": [
+            "Ghi đúng bán phản ứng từ $0$ xuống $-1$ nhận $1\\text{e}$"
+          ]
+        },
+        {
+          "id": "bn26-q24-r10",
+          "description": "c) Nêu vai trò ($\\text{Cl}_2 + \\text{KOH}$ đun nóng): $\\text{Cl}_2$ vừa là chất oxi hóa, vừa là chất khử",
+          "points": 0.125,
+          "evidence": [
+            "Kết luận đúng vai trò kép của $\\text{Cl}_2$"
+          ]
+        }
+      ]
+    }
+  ]
+}

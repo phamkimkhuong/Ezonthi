@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 320" width="460" height="320" role="img" aria-labelledby="q17-title q17-desc">
+  <title id="q17-title">Biểu đồ nhiệt độ sôi của các hydrogen halide</title>
+  <desc id="q17-desc">Biểu đồ đường thể hiện nhiệt độ sôi (°C) của các hydrogen halide: HF khoảng 20 °C, HCl khoảng −85 °C, HBr khoảng −67 °C và HI khoảng −35 °C.</desc>
+
+  <!-- Nền -->
+  <rect x="0" y="0" width="460" height="320" rx="12" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1" />
+
+  <!-- Plot area: x=92..424, y=36..260 (height=224 -> 200 deg span => 1.12 px/deg) -->
+  <!-- y(T) = 148 - 1.12 * T -->
+  <!-- 100->36, 75->64, 50->92, 25->120, 0->148, -25->176, -50->204, -75->232, -100->260 -->
+
+  <!-- Lưới ngang -->
+  <g stroke="#e2e8f0" stroke-width="1">
+    <line x1="92" y1="36" x2="424" y2="36" />
+    <line x1="92" y1="64" x2="424" y2="64" />
+    <line x1="92" y1="92" x2="424" y2="92" />
+    <line x1="92" y1="120" x2="424" y2="120" />
+    <line x1="92" y1="176" x2="424" y2="176" />
+    <line x1="92" y1="204" x2="424" y2="204" />
+    <line x1="92" y1="232" x2="424" y2="232" />
+  </g>
+  <!-- Đường 0 °C đậm hơn nét đứt -->
+  <line x1="92" y1="148" x2="424" y2="148" stroke="#94a3b8" stroke-width="1.2" stroke-dasharray="5 4" />
+
+  <!-- Trục tung và trục hoành -->
+  <line x1="92" y1="26" x2="92" y2="260" stroke="#1e293b" stroke-width="1.8" />
+  <line x1="92" y1="260" x2="424" y2="260" stroke="#1e293b" stroke-width="1.8" />
+
+  <!-- Vạch chia trục tung -->
+  <g stroke="#1e293b" stroke-width="1.5">
+    <line x1="87" y1="36" x2="92" y2="36" />
+    <line x1="87" y1="64" x2="92" y2="64" />
+    <line x1="87" y1="92" x2="92" y2="92" />
+    <line x1="87" y1="120" x2="92" y2="120" />
+    <line x1="87" y1="148" x2="92" y2="148" />
+    <line x1="87" y1="176" x2="92" y2="176" />
+    <line x1="87" y1="204" x2="92" y2="204" />
+    <line x1="87" y1="232" x2="92" y2="232" />
+    <line x1="87" y1="260" x2="92" y2="260" />
+  </g>
+
+  <!-- Vạch chia trục hoành: HF=104 (Wait: give left padding!), HF=116, HCl=212, HBr=308, HI=404 -->
+  <g stroke="#1e293b" stroke-width="1.5">
+    <line x1="116" y1="260" x2="116" y2="265" />
+    <line x1="212" y1="260" x2="212" y2="265" />
+    <line x1="308" y1="260" x2="308" y2="265" />
+    <line x1="404" y1="260" x2="404" y2="265" />
+  </g>
+
+  <!-- Nhãn trục tung -->
+  <g font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif" font-size="12" fill="#334155" text-anchor="end">
+    <text x="82" y="40">100</text>
+    <text x="82" y="68">75</text>
+    <text x="82" y="96">50</text>
+    <text x="82" y="124">25</text>
+    <text x="82" y="152">0</text>
+    <text x="82" y="180">−25</text>
+    <text x="82" y="208">−50</text>
+    <text x="82" y="236">−75</text>
+    <text x="82" y="264">−100</text>
+  </g>
+
+  <!-- Tiêu đề trục -->
+  <g font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif" fill="#0f172a">
+    <text x="26" y="148" font-size="13.5" font-weight="600" text-anchor="middle" transform="rotate(-90 26 148)">nhiệt độ sôi (°C)</text>
+    <text x="260" y="294" font-size="13.5" font-weight="600" text-anchor="middle">hydrogen halide</text>
+  </g>
+
+  <!-- Đường nối các điểm:
+       HF:  19.5 °C => y = 148 - 1.12 * 19.5 = 126.2
+       HCl: -85  °C => y = 148 - 1.12 * (-85) = 243.2
+       HBr: -67  °C => y = 148 - 1.12 * (-67) = 223.0
+       HI:  -35  °C => y = 148 - 1.12 * (-35) = 187.2
+  -->
+  <polyline points="116,126.2 212,243.2 308,223.0 404,187.2" fill="none" stroke="#0284c7" stroke-width="2.4" stroke-linejoin="round" />
+
+  <!-- Điểm dữ liệu -->
+  <g fill="#0284c7" stroke="#f8fafc" stroke-width="2">
+    <circle cx="116" cy="126.2" r="5" />
+    <circle cx="212" cy="243.2" r="5" />
+    <circle cx="308" cy="223.0" r="5" />
+    <circle cx="404" cy="187.2" r="5" />
+  </g>
+
+  <!-- Nhãn điểm dữ liệu -->
+  <g font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif" font-size="14" font-weight="700" fill="#0f172a">
+    <text x="128" y="124">HF</text>
+    <text x="220" y="233">HCl</text>
+    <text x="315" y="238">HBr</text>
+    <text x="404" y="175" text-anchor="middle">HI</text>
+  </g>
+</svg>
