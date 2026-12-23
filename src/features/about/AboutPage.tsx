@@ -32,8 +32,8 @@ export const AboutPage: React.FC = () => {
   const [activeDemoTab, setActiveDemoTab] = useState<'roadmap' | 'textbook' | 'mistakes' | 'aitutor'>('roadmap');
 
   const webPageSchema = createWebPageSchema({
-    name: 'Giới thiệu Nền tảng ezonthi | Ôn Thi Vào 10 & Học Tốt THPT',
-    description: 'Nền tảng ôn thi vào 10 và học tốt lớp 10, 11 theo dạng bài, kết hợp lý thuyết, luyện tập, Sổ lỗi sai và AI Gia sư.',
+    name: 'Giới thiệu Nền tảng ezonthi | Luyện thi THPT 2026/2027, Lớp 10–12 & Vào 10',
+    description: 'Nền tảng ôn thi vào 10, học tốt lớp 10–12 và luyện thi tốt nghiệp THPT 2026/2027 kèm đề thi thật theo dạng bài, Sổ lỗi sai và AI Gia sư.',
     url: '/about'
   });
 
@@ -45,8 +45,8 @@ export const AboutPage: React.FC = () => {
   return (
     <div className="min-h-screen bg-background text-foreground pb-20 select-none">
       <SeoHead
-        title="Giới thiệu ezonthi | Ôn thi vào 10 & Học tốt lớp 10 - 11"
-        description="Nền tảng ôn thi vào 10 và học tốt lớp 10, 11 theo dạng bài, có lý thuyết, luyện tập, kiểm tra, Sổ lỗi sai và AI Gia sư."
+        title="Giới thiệu ezonthi | Luyện thi THPT 2026/2027, Lớp 10–12 & Vào 10"
+        description="Nền tảng ôn thi vào 10, học tốt lớp 10–12 và luyện thi tốt nghiệp THPT 2026/2027 kèm đề thi thật theo dạng bài, Sổ lỗi sai và AI Gia sư."
         canonicalUrl="/about"
         jsonLd={[webPageSchema, breadcrumbSchema]}
       />
@@ -65,7 +65,7 @@ export const AboutPage: React.FC = () => {
           </h1>
 
           <p className="text-sm sm:text-base md:text-lg text-muted-foreground font-medium max-w-3xl leading-8">
-            Hệ thống tự học cho học sinh lớp 9–11: chẻ nhỏ kiến thức thành các dạng bài 15 phút, nối liền lý thuyết, luyện tập và sổ sửa lỗi sai trong cùng một lộ trình.
+            Hệ thống tự học cho học sinh lớp 9–12: chẻ nhỏ kiến thức thành các dạng bài 15 phút, nối liền lý thuyết, luyện tập, đề thi thật và sổ sửa lỗi sai trong cùng một lộ trình.
           </p>
 
           <div className="flex flex-wrap items-center gap-3 pt-2">

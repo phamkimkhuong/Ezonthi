@@ -137,11 +137,13 @@ const publicPages = [
   {
     route: '/about/',
     title: 'Giới thiệu nền tảng học tập ezonthi',
-    description: 'Tìm hiểu cách ezonthi tổ chức lý thuyết, dạng bài, luyện tập, sổ lỗi sai và lộ trình học cho học sinh lớp 9 đến lớp 11.',
+    description: 'Tìm hiểu cách ezonthi tổ chức lý thuyết, dạng bài, luyện tập, sổ lỗi sai, lộ trình học và đề thi thật cho học sinh lớp 9 đến lớp 12.',
     h1: 'Giới thiệu nền tảng ezonthi',
-    intro: 'ezonthi giúp học sinh học kiến thức và luyện tập theo từng dạng bài trong cùng một trải nghiệm.',
+    intro: 'ezonthi giúp học sinh lớp 9–12 học kiến thức, luyện theo từng dạng bài và làm đề thi thật trong cùng một trải nghiệm.',
     sections: [{ heading: 'Học theo tiến độ của chính em', paragraphs: ['Dữ liệu học tập được tổ chức theo lớp, môn, chương và dạng bài để học sinh biết mình cần học gì tiếp theo.'] }],
     links: [
+      { label: 'Luyện thi TN THPT 2026/2027', href: '/luyen-thi-thpt-2026-2027/', description: 'Lộ trình 5 môn Lớp 12 chuẩn GDPT 2018.' },
+      { label: 'Đề thi thật Lớp 12', href: '/de-thi-that-lop-12/', description: '23 đề thi thật từ Bộ GD&ĐT và các Sở/trường.' },
       { label: 'Ôn thi vào 10', href: '/on-thi-vao-10/', description: 'Xem lộ trình dành cho học sinh lớp 9.' },
       { label: 'Ôn tập lớp 10', href: '/lop-10/', description: 'Xem các môn học lớp 10.' },
       { label: 'Ôn tập lớp 11', href: '/lop-11/', description: 'Xem các môn học lớp 11.' }
@@ -198,7 +200,12 @@ const subjectLanding = key => {
     'g11-english': '/lop-11/tieng-anh/',
     'g11-physics': '/lop-11/vat-ly/',
     'g11-chemistry': '/lop-11/hoa-hoc/',
-    'g11-biology': '/lop-11/sinh-hoc/'
+    'g11-biology': '/lop-11/sinh-hoc/',
+    'g12-math': '/lop-12/toan/',
+    'g12-physics': '/lop-12/vat-ly/',
+    'g12-chemistry': '/lop-12/hoa-hoc/',
+    'g12-english': '/lop-12/tieng-anh/',
+    'g12-biology': '/lop-12/sinh-hoc/'
   };
   return map[key] || '/roadmap/';
 };

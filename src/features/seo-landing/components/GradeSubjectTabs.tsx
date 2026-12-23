@@ -24,6 +24,85 @@ interface GradeTabConfig {
 
 const GRADE_DATA: GradeTabConfig[] = [
   {
+    id: 'grade-12',
+    label: 'Luyện thi Lớp 12',
+    badge: 'TN THPT 2026/2027',
+    subjects: [
+      {
+        id: 'math-12',
+        name: 'Toán học 12',
+        slug: 'toan',
+        href: '/lop-12/toan/',
+        badge: '7 đề thi thật',
+        sgkBadge: 'Kết Nối Tri Thức GDPT 2018',
+        curriculumDepth: '6 Chương • 19 Dạng bài • 458 Câu',
+        icon: <Calculator size={22} />,
+        description: 'Ứng dụng đạo hàm, vectơ & Oxyz, nguyên hàm – tích phân và xác suất có điều kiện.',
+        colorClass: 'bg-blue-500/10 text-blue-600 dark:text-blue-400 border-blue-500/20'
+      },
+      {
+        id: 'physics-12',
+        name: 'Vật lí 12',
+        slug: 'vat-ly',
+        href: '/lop-12/vat-ly/',
+        badge: '4 đề thi thật',
+        sgkBadge: 'Kết Nối Tri Thức GDPT 2018',
+        curriculumDepth: '4 Chương • 21 Dạng bài • 448 Câu',
+        icon: <Atom size={22} />,
+        description: 'Vật lí nhiệt, khí lí tưởng, từ trường, cảm ứng điện từ và vật lí hạt nhân.',
+        colorClass: 'bg-cyan-500/10 text-cyan-600 dark:text-cyan-400 border-cyan-500/20'
+      },
+      {
+        id: 'chemistry-12',
+        name: 'Hóa học 12',
+        slug: 'hoa-hoc',
+        href: '/lop-12/hoa-hoc/',
+        badge: '4 đề thi thật',
+        sgkBadge: 'Kết Nối Tri Thức GDPT 2018',
+        curriculumDepth: '8 Chương • 22 Dạng bài • 464 Câu',
+        icon: <FlaskConical size={22} />,
+        description: 'Ester – lipid, carbohydrate, amine, polymer, điện hóa và kim loại chuyển tiếp.',
+        colorClass: 'bg-emerald-500/10 text-emerald-600 dark:text-emerald-400 border-emerald-500/20'
+      },
+      {
+        id: 'english-12',
+        name: 'Tiếng Anh 12',
+        slug: 'tieng-anh',
+        href: '/lop-12/tieng-anh/',
+        badge: '4 đề thi thật',
+        sgkBadge: 'Global Success GDPT 2018',
+        curriculumDepth: '10 Units • 30 Dạng bài • 650 Câu',
+        icon: <Globe size={22} />,
+        description: 'Từ vựng, ngữ pháp Units 1–10, đọc điền và đọc hiểu chuẩn cấu trúc TN THPT 2026.',
+        colorClass: 'bg-amber-500/10 text-amber-600 dark:text-amber-400 border-amber-500/20'
+      },
+      {
+        id: 'biology-12',
+        name: 'Sinh học 12',
+        slug: 'sinh-hoc',
+        href: '/lop-12/sinh-hoc/',
+        badge: '4 đề thi thật',
+        sgkBadge: 'Kết Nối Tri Thức GDPT 2018',
+        curriculumDepth: '8 Chương • 24 Dạng bài • 496 Câu',
+        icon: <Dna size={22} />,
+        description: 'Di truyền học phân tử, NST, tiến hóa, sinh thái học và phát triển bền vững.',
+        colorClass: 'bg-teal-500/10 text-teal-600 dark:text-teal-400 border-teal-500/20'
+      },
+      {
+        id: 'mock-exam-12',
+        name: 'Kho 23 đề thi thật Lớp 12',
+        slug: 'de-thi-that-lop-12',
+        href: '/de-thi-that-lop-12/',
+        badge: 'Có ảnh đề gốc',
+        sgkBadge: 'Bộ GD&ĐT & Sở/trường toàn quốc',
+        curriculumDepth: '23 Bộ đề • 660 Câu • Chấm tự động',
+        icon: <GraduationCap size={22} />,
+        description: 'Tổng hợp đề chính thức TN THPT 2026, đề khảo sát Sở GD&ĐT và trường THPT đủ 5 môn.',
+        colorClass: 'bg-indigo-500/10 text-indigo-600 dark:text-indigo-400 border-indigo-500/20'
+      }
+    ]
+  },
+  {
     id: 'grade-10',
     label: 'Học tốt Lớp 10',
     badge: 'Trọng tâm GDPT 2018',
@@ -214,8 +293,16 @@ const GRADE_DATA: GradeTabConfig[] = [
   }
 ];
 
-export const GradeSubjectTabs: React.FC = () => {
-  const [activeGradeId, setActiveGradeId] = useState('grade-10');
+interface GradeSubjectTabsProps {
+  defaultGradeId?: string;
+}
+
+export const GradeSubjectTabs: React.FC<GradeSubjectTabsProps> = ({ defaultGradeId = 'grade-12' }) => {
+  const [activeGradeId, setActiveGradeId] = useState(defaultGradeId);
+
+  React.useEffect(() => {
+    setActiveGradeId(defaultGradeId);
+  }, [defaultGradeId]);
 
   const currentGrade = GRADE_DATA.find(g => g.id === activeGradeId) || GRADE_DATA[0];
 
@@ -237,13 +324,15 @@ export const GradeSubjectTabs: React.FC = () => {
         </div>
 
         {/* Grade Tabs Nav */}
-        <div className="flex items-center gap-1.5 p-1.5 rounded-full island-nav shrink-0 self-start md:self-auto overflow-x-auto max-w-full shadow-sm">
+        <div role="tablist" aria-label="Chọn khối lớp" className="flex items-center gap-1.5 p-1.5 rounded-full island-nav shrink-0 self-start md:self-auto overflow-x-auto max-w-full shadow-sm">
           {GRADE_DATA.map(grade => {
             const isActive = grade.id === activeGradeId;
             return (
               <button
                 key={grade.id}
                 type="button"
+                role="tab"
+                aria-selected={isActive}
                 onClick={() => setActiveGradeId(grade.id)}
                 className={`flex items-center gap-2 px-4 sm:px-5 py-2 rounded-full text-xs sm:text-sm font-extrabold transition-all whitespace-nowrap cursor-pointer ${
                   isActive

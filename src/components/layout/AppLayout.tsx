@@ -266,6 +266,10 @@ export const AppLayout: React.FC = () => {
       path === '/' ||
       path.startsWith('/on-thi-vao-10') ||
       path.startsWith('/lop-10') ||
+      path.startsWith('/lop-11') ||
+      path.startsWith('/lop-12') ||
+      path.startsWith('/luyen-thi-thpt-2026-2027') ||
+      path.startsWith('/de-thi-that-lop-12') ||
       path.startsWith(ROUTES.ABOUT) ||
       (courseSection && ['roadmap', 'question-types', 'practice', 'advanced'].includes(courseSection))
     ) {

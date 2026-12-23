@@ -35,9 +35,11 @@ const PublicLayout: React.FC = () => {
   }, [location.pathname]);
 
   const navLinks = [
-    { label: 'Học lớp 10', href: '/lop-10/' },
-    { label: 'Ôn thi vào 10', href: '/on-thi-vao-10/' },
-    { label: 'Học lớp 11', href: '/lop-11/' },
+    { label: 'Lớp 12', href: '/lop-12/' },
+    { label: 'Đề thi 12', href: '/de-thi-that-lop-12/' },
+    { label: 'Lớp 11', href: '/lop-11/' },
+    { label: 'Lớp 10', href: '/lop-10/' },
+    { label: 'Vào 10', href: '/on-thi-vao-10/' },
     { label: 'Giới thiệu', href: '/about/' },
   ];
 
@@ -217,19 +219,19 @@ const PublicLayout: React.FC = () => {
               </p>
               <ul className="space-y-2 text-xs sm:text-sm font-semibold text-muted-foreground">
                 <li>
-                  <Link to="/lop-10/toan/" className="hover:text-primary transition-colors">Toán học 10</Link>
+                  <Link to="/luyen-thi-thpt-2026-2027/" className="hover:text-primary transition-colors">Luyện thi THPT 2026/2027</Link>
                 </li>
                 <li>
-                  <Link to="/lop-10/tieng-anh/" className="hover:text-primary transition-colors">Tiếng Anh 10</Link>
+                  <Link to="/de-thi-that-lop-12/" className="hover:text-primary transition-colors">Đề thi thật Lớp 12 (23 đề)</Link>
                 </li>
                 <li>
-                  <Link to="/lop-10/vat-ly/" className="hover:text-primary transition-colors">Vật lý 10</Link>
-                </li>
-                <li>
-                  <Link to="/lop-10/hoa-hoc/" className="hover:text-primary transition-colors">Hóa học 10</Link>
+                  <Link to="/lop-12/" className="hover:text-primary transition-colors">Chương trình Lớp 12 (5 môn)</Link>
                 </li>
                 <li>
                   <Link to="/lop-11/" className="hover:text-primary transition-colors">Chương trình Lớp 11</Link>
+                </li>
+                <li>
+                  <Link to="/lop-10/" className="hover:text-primary transition-colors">Chương trình Lớp 10 (6 môn)</Link>
                 </li>
               </ul>
             </div>
