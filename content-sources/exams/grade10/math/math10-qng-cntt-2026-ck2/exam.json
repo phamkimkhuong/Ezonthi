@@ -1,0 +1,1431 @@
+{
+  "schemaVersion": "1.0.0",
+  "exam": {
+    "id": "math10-qng-cntt-2026-ck2",
+    "subjectId": "math",
+    "title": "Kiểm tra Cuối học kỳ II",
+    "duration": 90,
+    "kind": "final",
+    "focus": "mixed",
+    "semester": 2,
+    "province": "Quảng Ngãi",
+    "sourceOrganization": "Trường THPT Chuyên Nguyễn Tất Thành",
+    "academicYear": "2025–2026",
+    "examOrigin": "official_reference",
+    "scopeTopicIds": [
+      "math10-t3",
+      "math10-t6",
+      "math10-t8"
+    ],
+    "totalPoints": 10,
+    "formCode": "1001",
+    "blueprintId": "math10-blueprint-qng-cntt-2026-ck2",
+    "assessmentVersion": "1.0.0",
+    "resultReleasePolicy": "after_submit",
+    "sourceDocuments": [
+      {
+        "id": "page-1",
+        "label": "Trang 1",
+        "path": "exams/grade10/math/math10-qng-cntt-2026-ck2/page-1.webp",
+        "kind": "exam_page",
+        "pageNumber": 1
+      },
+      {
+        "id": "page-2",
+        "label": "Trang 2",
+        "path": "exams/grade10/math/math10-qng-cntt-2026-ck2/page-2.webp",
+        "kind": "exam_page",
+        "pageNumber": 2
+      },
+      {
+        "id": "page-3",
+        "label": "Trang 3",
+        "path": "exams/grade10/math/math10-qng-cntt-2026-ck2/page-3.webp",
+        "kind": "exam_page",
+        "pageNumber": 3
+      }
+    ],
+    "instructions": [
+      "Đề chính thức Trường THPT Chuyên Nguyễn Tất Thành (Sở GD&ĐT Quảng Ngãi) năm học 2025–2026 – Mã đề 1001 (ngày kiểm tra 06/05/2026).",
+      "Phần A. Trắc nghiệm (7,0 điểm): 12 câu nhiều phương án lựa chọn (3,0đ), 2 câu Đúng/Sai (2,0đ) và 4 câu trả lời ngắn (2,0đ).",
+      "Phần B. Tự luận (3,0 điểm): 3 câu tự luận. Học sinh trình bày ra giấy, nhập tóm tắt hoặc tải ảnh bài làm và tự đối chiếu barem sau khi nộp."
+    ],
+    "questionIds": [
+      "math10-qng-cntt-2026-ck2-q01",
+      "math10-qng-cntt-2026-ck2-q02",
+      "math10-qng-cntt-2026-ck2-q03",
+      "math10-qng-cntt-2026-ck2-q04",
+      "math10-qng-cntt-2026-ck2-q05",
+      "math10-qng-cntt-2026-ck2-q06",
+      "math10-qng-cntt-2026-ck2-q07",
+      "math10-qng-cntt-2026-ck2-q08",
+      "math10-qng-cntt-2026-ck2-q09",
+      "math10-qng-cntt-2026-ck2-q10",
+      "math10-qng-cntt-2026-ck2-q11",
+      "math10-qng-cntt-2026-ck2-q12",
+      "math10-qng-cntt-2026-ck2-q13",
+      "math10-qng-cntt-2026-ck2-q14",
+      "math10-qng-cntt-2026-ck2-q15",
+      "math10-qng-cntt-2026-ck2-q16",
+      "math10-qng-cntt-2026-ck2-q17",
+      "math10-qng-cntt-2026-ck2-q18",
+      "math10-qng-cntt-2026-ck2-q19",
+      "math10-qng-cntt-2026-ck2-q20",
+      "math10-qng-cntt-2026-ck2-q21"
+    ],
+    "createdAt": "2026-12-23T14:16:00.000Z",
+    "dataSource": "r2",
+    "externalDataPath": "exams/grade10/math/math10-qng-cntt-2026-ck2/exam.json"
+  },
+  "blueprint": {
+    "id": "math10-blueprint-qng-cntt-2026-ck2",
+    "subjectId": "math",
+    "title": "Đề kiểm tra Cuối học kỳ II – Trường THPT Chuyên Nguyễn Tất Thành, Quảng Ngãi (2025–2026)",
+    "kind": "final",
+    "focus": "mixed",
+    "semester": 2,
+    "duration": 90,
+    "totalPoints": 10,
+    "scopeTopicIds": [
+      "math10-t3",
+      "math10-t6",
+      "math10-t8"
+    ],
+    "topicWeights": {
+      "math10-t3": 0.25,
+      "math10-t6": 0.2,
+      "math10-t8": 0.55
+    },
+    "outcomeIds": [
+      "MATH10-M3-O01",
+      "MATH10-M3-O02",
+      "MATH10-M3-O03",
+      "MATH10-M3-O05",
+      "MATH10-M3-O06",
+      "MATH10-M6-O01",
+      "MATH10-M6-O02",
+      "MATH10-M8-O01",
+      "MATH10-M8-O02",
+      "MATH10-M8-O03",
+      "MATH10-M8-O04"
+    ],
+    "competencyWeights": {
+      "mathematical_reasoning": 0.3,
+      "mathematical_problem_solving": 0.6,
+      "mathematical_modeling": 0.1
+    },
+    "difficultyWeights": {
+      "easy": 0.275,
+      "medium": 0.575,
+      "hard": 0.15
+    },
+    "sections": [
+      {
+        "id": "mcq",
+        "title": "Phần I. Trắc nghiệm nhiều phương án lựa chọn",
+        "itemCount": 12,
+        "points": 3,
+        "responseType": "multiple_choice"
+      },
+      {
+        "id": "tf",
+        "title": "Phần II. Trắc nghiệm Đúng/Sai",
+        "itemCount": 2,
+        "points": 2,
+        "responseType": "true_false_cluster"
+      },
+      {
+        "id": "short",
+        "title": "Phần III. Trả lời ngắn",
+        "itemCount": 4,
+        "points": 2,
+        "responseType": "short_answer"
+      },
+      {
+        "id": "essay",
+        "title": "Phần B. Tự luận",
+        "itemCount": 3,
+        "points": 3,
+        "responseType": "constructed_response"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "math10-qng-cntt-2026-ck2-q01",
+      "subjectId": "math",
+      "topicId": "math10-t3",
+      "questionTypeId": "math10-qt21",
+      "content": "Bất phương trình $-x^2 + 2x + 3 > 0$ có tập nghiệm là",
+      "options": [
+        "A. $[-1; 3]$.",
+        "B. $(-1; 3)$.",
+        "C. $(-\\infty; -1) \\cup (3; +\\infty)$.",
+        "D. $(-3; 1)$."
+      ],
+      "responseType": "single_choice",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Quảng Ngãi",
+      "year": 2026,
+      "correctAnswer": "B",
+      "acceptedAnswers": [
+        "B",
+        "b"
+      ],
+      "validatorType": "choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "MATH10-M3-O05"
+      ],
+      "competency": "mathematical_problem_solving",
+      "cognitiveLevel": "understanding",
+      "estimatedSeconds": 40
+    },
+    {
+      "id": "math10-qng-cntt-2026-ck2-q02",
+      "subjectId": "math",
+      "topicId": "math10-t3",
+      "questionTypeId": "math10-qt23",
+      "content": "Phương trình $\\sqrt{2x^2 - 3x + 8} = \\sqrt{3x^2 + x - 4}$ có bao nhiêu nghiệm?",
+      "options": [
+        "A. $3$.",
+        "B. $1$.",
+        "C. $2$.",
+        "D. $0$."
+      ],
+      "responseType": "single_choice",
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "Quảng Ngãi",
+      "year": 2026,
+      "correctAnswer": "C",
+      "acceptedAnswers": [
+        "C",
+        "c"
+      ],
+      "validatorType": "choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "MATH10-M3-O06"
+      ],
+      "competency": "mathematical_problem_solving",
+      "cognitiveLevel": "understanding",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "math10-qng-cntt-2026-ck2-q03",
+      "subjectId": "math",
+      "topicId": "math10-t3",
+      "questionTypeId": "math10-qt18",
+      "content": "Tìm tập xác định của hàm số $y = x^2 - 2x + 1$ là:",
+      "options": [
+        "A. $D = \\mathbb{R} \\setminus \\{1\\}$.",
+        "B. $D = \\mathbb{R}$.",
+        "C. $D = (-\\infty; 1)$.",
+        "D. $D = (1; +\\infty)$."
+      ],
+      "responseType": "single_choice",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Quảng Ngãi",
+      "year": 2026,
+      "correctAnswer": "B",
+      "acceptedAnswers": [
+        "B",
+        "b"
+      ],
+      "validatorType": "choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "MATH10-M3-O01"
+      ],
+      "competency": "mathematical_reasoning",
+      "cognitiveLevel": "recognition",
+      "estimatedSeconds": 25
+    },
+    {
+      "id": "math10-qng-cntt-2026-ck2-q04",
+      "subjectId": "math",
+      "topicId": "math10-t8",
+      "questionTypeId": "math10-qt16",
+      "content": "Tọa độ các tiêu điểm của hypebol $(H): \\dfrac{x^2}{9} - \\dfrac{y^2}{4} = 1$ là",
+      "options": [
+        "A. $F_1 = (-\\sqrt{13}; 0); F_2 = (\\sqrt{13}; 0)$.",
+        "B. $F_1 = (0; -\\sqrt{13}); F_2 = (0; \\sqrt{13})$.",
+        "C. $F_1 = (0; -\\sqrt{5}); F_2 = (0; \\sqrt{5})$.",
+        "D. $F_1 = (-\\sqrt{5}; 0); F_2 = (\\sqrt{5}; 0)$."
+      ],
+      "responseType": "single_choice",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Quảng Ngãi",
+      "year": 2026,
+      "correctAnswer": "A",
+      "acceptedAnswers": [
+        "A",
+        "a"
+      ],
+      "validatorType": "choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "MATH10-M8-O04"
+      ],
+      "competency": "mathematical_reasoning",
+      "cognitiveLevel": "understanding",
+      "estimatedSeconds": 40
+    },
+    {
+      "id": "math10-qng-cntt-2026-ck2-q05",
+      "subjectId": "math",
+      "topicId": "math10-t3",
+      "questionTypeId": "math10-qt18",
+      "content": "Trong các hệ thức sau đây, hệ thức nào cho biết $y$ không phải là hàm số của $x$?",
+      "options": [
+        "A. $y = x^2 + 2x - 3$.",
+        "B. $y = 2x + 3$.",
+        "C. $y = \\dfrac{1}{x}$.",
+        "D. $y^2 = x + 1$."
+      ],
+      "responseType": "single_choice",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Quảng Ngãi",
+      "year": 2026,
+      "correctAnswer": "D",
+      "acceptedAnswers": [
+        "D",
+        "d"
+      ],
+      "validatorType": "choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "MATH10-M3-O01"
+      ],
+      "competency": "mathematical_reasoning",
+      "cognitiveLevel": "recognition",
+      "estimatedSeconds": 30
+    },
+    {
+      "id": "math10-qng-cntt-2026-ck2-q06",
+      "subjectId": "math",
+      "topicId": "math10-t8",
+      "questionTypeId": "math10-qt16",
+      "content": "Trong mặt phẳng tọa độ $Oxy$, phương trình nào sau đây là phương trình chính tắc của một Elip?",
+      "options": [
+        "A. $\\dfrac{x^2}{9} + \\dfrac{y^2}{4} = 0$.",
+        "B. $\\dfrac{x^2}{4} + \\dfrac{y^2}{9} = 1$.",
+        "C. $\\dfrac{x^2}{9} - \\dfrac{y^2}{4} = 1$.",
+        "D. $\\dfrac{x^2}{9} + \\dfrac{y^2}{4} = 1$."
+      ],
+      "responseType": "single_choice",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Quảng Ngãi",
+      "year": 2026,
+      "correctAnswer": "D",
+      "acceptedAnswers": [
+        "D",
+        "d"
+      ],
+      "validatorType": "choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "MATH10-M8-O04"
+      ],
+      "competency": "mathematical_reasoning",
+      "cognitiveLevel": "recognition",
+      "estimatedSeconds": 30
+    },
+    {
+      "id": "math10-qng-cntt-2026-ck2-q07",
+      "subjectId": "math",
+      "topicId": "math10-t8",
+      "questionTypeId": "math10-qt14",
+      "content": "Trong mặt phẳng tọa độ $Oxy$, khoảng cách từ điểm $M(x_0; y_0)$ đến đường thẳng $\\Delta: ax + by + c = 0$ được tính bởi công thức",
+      "options": [
+        "A. $d(M, \\Delta) = \\dfrac{|ax_0 + by_0 + c|}{\\sqrt{a^2 + b^2}}$.",
+        "B. $d(M, \\Delta) = \\dfrac{|ax_0 + by_0 + c|}{\\sqrt{a + b}}$.",
+        "C. $d(M, \\Delta) = \\dfrac{|ax_0 + by_0 + c|}{\\sqrt{a^2 - b^2}}$.",
+        "D. $d(M, \\Delta) = \\dfrac{ax_0 + by_0 + c}{\\sqrt{a^2 + b^2}}$."
+      ],
+      "responseType": "single_choice",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Quảng Ngãi",
+      "year": 2026,
+      "correctAnswer": "A",
+      "acceptedAnswers": [
+        "A",
+        "a"
+      ],
+      "validatorType": "choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "MATH10-M8-O02"
+      ],
+      "competency": "mathematical_reasoning",
+      "cognitiveLevel": "recognition",
+      "estimatedSeconds": 25
+    },
+    {
+      "id": "math10-qng-cntt-2026-ck2-q08",
+      "subjectId": "math",
+      "topicId": "math10-t8",
+      "questionTypeId": "math10-qt14",
+      "content": "Trong mặt phẳng tọa độ $Oxy$, cho hai đường thẳng $\\Delta_1: a_1x + b_1y + c_1 = 0$ và $\\Delta_2: a_2x + b_2y + c_2 = 0$. Gọi $\\varphi$ là góc tạo bởi hai đường thẳng $\\Delta_1$ và $\\Delta_2$. Mệnh đề nào sau đây là đúng?",
+      "options": [
+        "A. $\\cos\\varphi = \\dfrac{a_1a_2 + b_1b_2}{\\sqrt{a_1^2 + b_1^2}\\sqrt{a_2^2 + b_2^2}}$.",
+        "B. $\\cos\\varphi = \\dfrac{|a_1a_2 + b_1b_2|}{\\sqrt{a_1^2 + a_2^2}\\sqrt{b_1^2 + b_2^2}}$.",
+        "C. $\\cos\\varphi = \\dfrac{|a_1a_2 + b_1b_2|}{\\sqrt{a_1^2 + b_1^2}\\sqrt{a_2^2 + b_2^2}}$.",
+        "D. $\\cos\\varphi = \\dfrac{|a_1b_1 + a_2b_2|}{\\sqrt{a_1^2 + b_1^2}\\sqrt{a_2^2 + b_2^2}}$."
+      ],
+      "responseType": "single_choice",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Quảng Ngãi",
+      "year": 2026,
+      "correctAnswer": "C",
+      "acceptedAnswers": [
+        "C",
+        "c"
+      ],
+      "validatorType": "choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "MATH10-M8-O02"
+      ],
+      "competency": "mathematical_reasoning",
+      "cognitiveLevel": "recognition",
+      "estimatedSeconds": 30
+    },
+    {
+      "id": "math10-qng-cntt-2026-ck2-q09",
+      "subjectId": "math",
+      "topicId": "math10-t6",
+      "questionTypeId": "math10-qt9",
+      "content": "Có bao nhiêu cách chọn $2$ học sinh từ một tổ gồm có $10$ học sinh để tham gia trồng cây?",
+      "options": [
+        "A. $2^{10}$.",
+        "B. $C_{10}^2$.",
+        "C. $A_{10}^2$.",
+        "D. $10^2$."
+      ],
+      "responseType": "single_choice",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Quảng Ngãi",
+      "year": 2026,
+      "correctAnswer": "B",
+      "acceptedAnswers": [
+        "B",
+        "b"
+      ],
+      "validatorType": "choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "MATH10-M6-O02"
+      ],
+      "competency": "mathematical_problem_solving",
+      "cognitiveLevel": "recognition",
+      "estimatedSeconds": 25
+    },
+    {
+      "id": "math10-qng-cntt-2026-ck2-q10",
+      "subjectId": "math",
+      "topicId": "math10-t6",
+      "questionTypeId": "math10-qt8",
+      "content": "Trong cuộc thi tìm hiểu về đất nước Việt Nam, ban tổ chức công bố danh sách gồm $8$ đề tài lịch sử, $7$ đề tài thiên nhiên và $9$ đề tài văn hóa. Mỗi thí sinh được quyền chọn một đề tài. Hỏi mỗi thí sinh có bao nhiêu cách chọn?",
+      "options": [
+        "A. $24$.",
+        "B. $504$.",
+        "C. $48$.",
+        "D. $2024$."
+      ],
+      "responseType": "single_choice",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Quảng Ngãi",
+      "year": 2026,
+      "correctAnswer": "A",
+      "acceptedAnswers": [
+        "A",
+        "a"
+      ],
+      "validatorType": "choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "MATH10-M6-O01"
+      ],
+      "competency": "mathematical_problem_solving",
+      "cognitiveLevel": "recognition",
+      "estimatedSeconds": 30
+    },
+    {
+      "id": "math10-qng-cntt-2026-ck2-q11",
+      "subjectId": "math",
+      "topicId": "math10-t8",
+      "questionTypeId": "math10-qt14",
+      "content": "Cho đường thẳng $(d)$ có phương trình tham số $\\begin{cases} x = 1 - t \\\\ y = 3 + 2t \\end{cases} \\; (t \\in \\mathbb{R})$. Khi đó đường thẳng $(d)$ có một véc tơ chỉ phương là:",
+      "options": [
+        "A. $\\vec{u} = (1; 2)$.",
+        "B. $\\vec{u} = (2; -1)$.",
+        "C. $\\vec{u} = (2; 1)$.",
+        "D. $\\vec{u} = (-1; 2)$."
+      ],
+      "responseType": "single_choice",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Quảng Ngãi",
+      "year": 2026,
+      "correctAnswer": "D",
+      "acceptedAnswers": [
+        "D",
+        "d"
+      ],
+      "validatorType": "choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "MATH10-M8-O01"
+      ],
+      "competency": "mathematical_reasoning",
+      "cognitiveLevel": "recognition",
+      "estimatedSeconds": 30
+    },
+    {
+      "id": "math10-qng-cntt-2026-ck2-q12",
+      "subjectId": "math",
+      "topicId": "math10-t8",
+      "questionTypeId": "math10-qt15",
+      "content": "Trong mặt phẳng tọa độ $Oxy$, cho đường tròn $(C): (x + 1)^2 + (y - 3)^2 = 4$. Tọa độ tâm $I$ của đường tròn $(C)$ là",
+      "options": [
+        "A. $I(1; -3)$.",
+        "B. $I(-1; 3)$.",
+        "C. $I(1; 3)$.",
+        "D. $I(-1; -3)$."
+      ],
+      "responseType": "single_choice",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Quảng Ngãi",
+      "year": 2026,
+      "correctAnswer": "B",
+      "acceptedAnswers": [
+        "B",
+        "b"
+      ],
+      "validatorType": "choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "MATH10-M8-O03"
+      ],
+      "competency": "mathematical_reasoning",
+      "cognitiveLevel": "recognition",
+      "estimatedSeconds": 25
+    },
+    {
+      "id": "math10-qng-cntt-2026-ck2-q13",
+      "subjectId": "math",
+      "topicId": "math10-t3",
+      "questionTypeId": "math10-qt4",
+      "content": "Cho hàm số bậc hai $y = f(x) = ax^2 + bx + c \\; (a \\neq 0)$ có đồ thị là parabol $(P)$ như hình vẽ dưới đây. Trong mỗi ý a), b), c), d) chọn Đúng hoặc Sai:",
+      "media": [
+        {
+          "id": "qng-cntt-2026-p2-q1-parabola",
+          "src": "exams/grade10/math/math10-qng-cntt-2026-ck2/diagrams/qng-cntt-2026-p2-q1-parabola.svg",
+          "alt": "Đồ thị parabol (P) bề lõm quay xuống, đỉnh I(-1; 4), trục đối xứng x = -1 và đi qua điểm (0; 2).",
+          "type": "diagram",
+          "width": 560,
+          "height": 460
+        }
+      ],
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "Quảng Ngãi",
+      "year": 2026,
+      "responseType": "true_false_cluster",
+      "points": 1,
+      "outcomeIds": [
+        "MATH10-M3-O02",
+        "MATH10-M3-O03"
+      ],
+      "competency": "mathematical_reasoning",
+      "cognitiveLevel": "understanding",
+      "estimatedSeconds": 90,
+      "correctAnswer": "a: Đ; b: S; c: Đ; d: S",
+      "acceptedAnswers": [
+        "a: Đ; b: S; c: Đ; d: S",
+        "ĐSĐS",
+        "DSDS"
+      ],
+      "validatorType": "exact",
+      "answerSchema": {
+        "type": "true-false-cluster",
+        "proofImageRequired": false,
+        "autoCheckMode": "exact",
+        "scoringMode": "per_field",
+        "fieldWeights": {
+          "a": 1,
+          "b": 1,
+          "c": 1,
+          "d": 1
+        },
+        "fields": [
+          {
+            "key": "a",
+            "label": "a) Parabol $(P)$ có đỉnh là $I(-1; 4)$.",
+            "valueType": "choice",
+            "required": true
+          },
+          {
+            "key": "b",
+            "label": "b) Hàm số đã cho đồng biến trên khoảng $(-\\infty; 0)$.",
+            "valueType": "choice",
+            "required": true
+          },
+          {
+            "key": "c",
+            "label": "c) Parabol $(P)$ nhận đường thẳng $x = -1$ làm trục đối xứng.",
+            "valueType": "choice",
+            "required": true
+          },
+          {
+            "key": "d",
+            "label": "d) $a > 0$.",
+            "valueType": "choice",
+            "required": true
+          }
+        ]
+      },
+      "correctFinalAnswer": {
+        "a": "Đ",
+        "b": "S",
+        "c": "Đ",
+        "d": "S"
+      },
+      "acceptedFinalAnswers": [
+        {
+          "a": "Đ",
+          "b": "S",
+          "c": "Đ",
+          "d": "S"
+        },
+        {
+          "a": "D",
+          "b": "S",
+          "c": "D",
+          "d": "S"
+        }
+      ]
+    },
+    {
+      "id": "math10-qng-cntt-2026-ck2-q14",
+      "subjectId": "math",
+      "topicId": "math10-t8",
+      "questionTypeId": "math10-qt14",
+      "content": "Trong mặt phẳng tọa độ $Oxy$, cho điểm $A(3; -2)$ và hai đường thẳng $\\Delta: 3x - 4y + 8 = 0$, $d: 3x + 2y - 4 = 0$. Trong mỗi ý a), b), c), d) chọn Đúng hoặc Sai:",
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "Quảng Ngãi",
+      "year": 2026,
+      "responseType": "true_false_cluster",
+      "points": 1,
+      "outcomeIds": [
+        "MATH10-M8-O01",
+        "MATH10-M8-O02"
+      ],
+      "competency": "mathematical_problem_solving",
+      "cognitiveLevel": "understanding",
+      "estimatedSeconds": 150,
+      "correctAnswer": "a: Đ; b: S; c: Đ; d: S",
+      "acceptedAnswers": [
+        "a: Đ; b: S; c: Đ; d: S",
+        "ĐSĐS",
+        "DSDS"
+      ],
+      "validatorType": "exact",
+      "answerSchema": {
+        "type": "true-false-cluster",
+        "proofImageRequired": false,
+        "autoCheckMode": "exact",
+        "scoringMode": "per_field",
+        "fieldWeights": {
+          "a": 1,
+          "b": 1,
+          "c": 1,
+          "d": 1
+        },
+        "fields": [
+          {
+            "key": "a",
+            "label": "a) Khoảng cách từ điểm $A(3; -2)$ đến đường thẳng $\\Delta: 3x - 4y + 8 = 0$ bằng $5$.",
+            "valueType": "choice",
+            "required": true
+          },
+          {
+            "key": "b",
+            "label": "b) Đường thẳng $d$ vuông góc với $\\Delta$.",
+            "valueType": "choice",
+            "required": true
+          },
+          {
+            "key": "c",
+            "label": "c) Tọa độ giao điểm của hai đường thẳng $d$ và $\\Delta$ là $(0; 2)$.",
+            "valueType": "choice",
+            "required": true
+          },
+          {
+            "key": "d",
+            "label": "d) Đường tròn tâm $A$ tiếp xúc với $\\Delta$ có phương trình là $(x + 3)^2 + (y - 2)^2 = 25$.",
+            "valueType": "choice",
+            "required": true
+          }
+        ]
+      },
+      "correctFinalAnswer": {
+        "a": "Đ",
+        "b": "S",
+        "c": "Đ",
+        "d": "S"
+      },
+      "acceptedFinalAnswers": [
+        {
+          "a": "Đ",
+          "b": "S",
+          "c": "Đ",
+          "d": "S"
+        },
+        {
+          "a": "D",
+          "b": "S",
+          "c": "D",
+          "d": "S"
+        }
+      ]
+    },
+    {
+      "id": "math10-qng-cntt-2026-ck2-q15",
+      "subjectId": "math",
+      "topicId": "math10-t8",
+      "questionTypeId": "math10-qt16",
+      "content": "Cho elip $(E)$ có phương trình chính tắc $\\dfrac{x^2}{25} + \\dfrac{y^2}{9} = 1$. Gọi $F_1(-c; 0), F_2(c; 0)$ là các tiêu điểm của elip, khi đó $c$ có giá trị bằng bao nhiêu?",
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "Quảng Ngãi",
+      "year": 2026,
+      "responseType": "short_answer",
+      "points": 0.5,
+      "outcomeIds": [
+        "MATH10-M8-O04"
+      ],
+      "competency": "mathematical_problem_solving",
+      "cognitiveLevel": "understanding",
+      "estimatedSeconds": 60,
+      "correctAnswer": "4",
+      "acceptedAnswers": [
+        "4"
+      ],
+      "validatorType": "number"
+    },
+    {
+      "id": "math10-qng-cntt-2026-ck2-q16",
+      "subjectId": "math",
+      "topicId": "math10-t6",
+      "questionTypeId": "math10-qt8",
+      "content": "Một mê cung có $7$ cửa ra vào. Hỏi có bao nhiêu cách vào cửa này và ra bằng cửa khác?",
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "Quảng Ngãi",
+      "year": 2026,
+      "responseType": "short_answer",
+      "points": 0.5,
+      "outcomeIds": [
+        "MATH10-M6-O01"
+      ],
+      "competency": "mathematical_problem_solving",
+      "cognitiveLevel": "understanding",
+      "estimatedSeconds": 60,
+      "correctAnswer": "42",
+      "acceptedAnswers": [
+        "42"
+      ],
+      "validatorType": "number"
+    },
+    {
+      "id": "math10-qng-cntt-2026-ck2-q17",
+      "subjectId": "math",
+      "topicId": "math10-t3",
+      "questionTypeId": "math10-qt21",
+      "content": "Bộ phận nghiên cứu thị trường của một xí nghiệp xác định tổng chi phí để sản xuất $x$ sản phẩm là $x^2 + 300x + 200000$ (nghìn đồng). Giả sử giá mỗi sản phẩm bán ra thị trường là $1200$ nghìn đồng nên doanh thu khi bán hết $x$ sản phẩm là $1200x$ (nghìn đồng). Gọi $a, b$ lần lượt là số sản phẩm tối thiểu và tối đa mà xí nghiệp cần sản xuất để không bị lỗ (lúc này xí nghiệp đó bán hết $x$ sản phẩm và lợi nhuận không âm). Tính $S = a + b$.",
+      "difficulty": "hard",
+      "sourceType": "official_exam",
+      "province": "Quảng Ngãi",
+      "year": 2026,
+      "responseType": "short_answer",
+      "points": 0.5,
+      "outcomeIds": [
+        "MATH10-M3-O05"
+      ],
+      "competency": "mathematical_modeling",
+      "cognitiveLevel": "application",
+      "estimatedSeconds": 180,
+      "correctAnswer": "900",
+      "acceptedAnswers": [
+        "900"
+      ],
+      "validatorType": "number"
+    },
+    {
+      "id": "math10-qng-cntt-2026-ck2-q18",
+      "subjectId": "math",
+      "topicId": "math10-t8",
+      "questionTypeId": "math10-qt14",
+      "content": "Một tàu cứu hộ $C$ đang neo đậu tại vị trí có tọa độ $(3; 4)$ trên bản đồ định vị. Một chiếc thuyền đánh cá $T$ bị hỏng động cơ và đang trôi tự do trên biển. Quỹ đạo chuyển động của thuyền $T$ là đường thẳng $5x - 12y + 7 = 0$. Tính khoảng cách ngắn nhất từ tàu cứu hộ $C$ đến thuyền $T$ trong quá trình chuyển động của nó theo đơn vị hải lý, biết rằng mỗi đơn vị trên bản đồ tương ứng với $1$ hải lý.",
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "Quảng Ngãi",
+      "year": 2026,
+      "responseType": "short_answer",
+      "points": 0.5,
+      "outcomeIds": [
+        "MATH10-M8-O02"
+      ],
+      "competency": "mathematical_modeling",
+      "cognitiveLevel": "application",
+      "estimatedSeconds": 120,
+      "correctAnswer": "2",
+      "acceptedAnswers": [
+        "2"
+      ],
+      "validatorType": "number"
+    },
+    {
+      "id": "math10-qng-cntt-2026-ck2-q19",
+      "subjectId": "math",
+      "topicId": "math10-t8",
+      "questionTypeId": "math10-qt14",
+      "content": "**Câu 1 (1,0 điểm):** Trong mặt phẳng với hệ tọa độ $Oxy$, cho điểm $A(3; -5)$ và đường thẳng $d: 4x + 3y - 2 = 0$.\na) Tìm một vectơ chỉ phương của đường thẳng $d$.\nb) Viết phương trình tham số của đường thẳng $\\Delta$ qua $A$ và song song với đường thẳng $d$.",
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "Quảng Ngãi",
+      "year": 2026,
+      "responseType": "constructed_response",
+      "points": 1,
+      "outcomeIds": [
+        "MATH10-M8-O01"
+      ],
+      "competency": "mathematical_problem_solving",
+      "cognitiveLevel": "understanding",
+      "estimatedSeconds": 180,
+      "correctAnswer": "a) u = (3; -4); b) Δ: x = 3 + 3t, y = -5 - 4t (t ∈ ℝ).",
+      "acceptedAnswers": [
+        "a) u = (3; -4); b) Δ: x = 3 + 3t, y = -5 - 4t (t ∈ ℝ)."
+      ],
+      "validatorType": "manual"
+    },
+    {
+      "id": "math10-qng-cntt-2026-ck2-q20",
+      "subjectId": "math",
+      "topicId": "math10-t8",
+      "questionTypeId": "math10-qt15",
+      "content": "**Câu 2 (1,0 điểm):** Trong mặt phẳng với hệ tọa độ $Oxy$, cho điểm $M(-3; 1)$, $N(5; -7)$. Viết phương trình đường tròn có đường kính $MN$.",
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "Quảng Ngãi",
+      "year": 2026,
+      "responseType": "constructed_response",
+      "points": 1,
+      "outcomeIds": [
+        "MATH10-M8-O03"
+      ],
+      "competency": "mathematical_problem_solving",
+      "cognitiveLevel": "understanding",
+      "estimatedSeconds": 180,
+      "correctAnswer": "(x - 1)^2 + (y + 3)^2 = 32",
+      "acceptedAnswers": [
+        "(x - 1)^2 + (y + 3)^2 = 32"
+      ],
+      "validatorType": "manual"
+    },
+    {
+      "id": "math10-qng-cntt-2026-ck2-q21",
+      "subjectId": "math",
+      "topicId": "math10-t6",
+      "questionTypeId": "math10-qt9",
+      "content": "**Câu 3 (1,0 điểm):** Một học sinh đăng ký học thêm buổi tối tại một trung tâm. Trung tâm có $10$ lớp, được phân đều vào $5$ ngày từ thứ Hai đến thứ Sáu, mỗi ngày có $2$ lớp (các lớp có khung giờ khác nhau nên không trùng lịch). Học sinh đó chọn đăng ký $6$ lớp khác nhau.\na) Hỏi học sinh đó có bao nhiêu cách chọn $6$ lớp để đăng ký học thêm?\nb) Hỏi có bao nhiêu cách chọn $6$ lớp sao cho mỗi ngày trong tuần đều có ít nhất một lớp để học?",
+      "difficulty": "hard",
+      "sourceType": "official_exam",
+      "province": "Quảng Ngãi",
+      "year": 2026,
+      "responseType": "constructed_response",
+      "points": 1,
+      "outcomeIds": [
+        "MATH10-M6-O02"
+      ],
+      "competency": "mathematical_problem_solving",
+      "cognitiveLevel": "application",
+      "estimatedSeconds": 240,
+      "correctAnswer": "a) 210 cách; b) 80 cách.",
+      "acceptedAnswers": [
+        "a) 210 cách; b) 80 cách."
+      ],
+      "validatorType": "manual"
+    }
+  ],
+  "solutions": [
+    {
+      "id": "sol-math10-qng-cntt-2026-ck2-q01",
+      "questionId": "math10-qng-cntt-2026-ck2-q01",
+      "recognition": "Giải bất phương trình bậc hai một ẩn.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Tìm nghiệm và xét dấu tam thức",
+          "explanation": "Tam thức $f(x) = -x^2 + 2x + 3$ có hai nghiệm $x = -1$ và $x = 3$, với hệ số $a = -1 < 0$. Theo quy tắc xét dấu (trong trái, ngoài cùng), $f(x) > 0 \\Leftrightarrow -1 < x < 3$. Vậy tập nghiệm là $S = (-1; 3)$."
+        }
+      ],
+      "finalAnswer": "B",
+      "commonMistakes": [
+        "Chọn nhầm ngoặc vuông $[-1; 3]$ dù bất phương trình mang dấu $>$ nghiêm ngặt.",
+        "Nhầm quy tắc dấu khi $a < 0$ nên lấy khoảng bên ngoài hai nghiệm."
+      ],
+      "reviewSuggestions": [
+        "Với $a < 0$, tam thức dương trong khoảng giữa hai nghiệm phân biệt."
+      ]
+    },
+    {
+      "id": "sol-math10-qng-cntt-2026-ck2-q02",
+      "questionId": "math10-qng-cntt-2026-ck2-q02",
+      "recognition": "Giải phương trình dạng $\\sqrt{f(x)} = \\sqrt{g(x)}$ bằng cách bình phương và thử lại.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Bình phương hai vế và giải phương trình hệ quả",
+          "explanation": "Bình phương hai vế suy ra $2x^2 - 3x + 8 = 3x^2 + x - 4 \\Leftrightarrow x^2 + 4x - 12 = 0 \\Leftrightarrow x = -6$ hoặc $x = 2$."
+        },
+        {
+          "order": 2,
+          "title": "Thử lại nghiệm",
+          "explanation": "Thay vào phương trình ban đầu:\n- Với $x = -6$: hai vế đều bằng $\\sqrt{98}$ (thỏa mãn).\n- Với $x = 2$: hai vế đều bằng $\\sqrt{10}$ (thỏa mãn).\nVậy phương trình có $2$ nghiệm."
+        }
+      ],
+      "finalAnswer": "C",
+      "commonMistakes": [
+        "Quên thử lại nghiệm vào biểu thức dưới căn hoặc giải sai phương trình bậc hai."
+      ],
+      "reviewSuggestions": [
+        "Luôn thử lại mọi nghiệm ứng viên sau khi bình phương hai vế."
+      ]
+    },
+    {
+      "id": "sol-math10-qng-cntt-2026-ck2-q03",
+      "questionId": "math10-qng-cntt-2026-ck2-q03",
+      "recognition": "Tìm tập xác định của hàm đa thức bậc hai.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Xác định miền nghĩa của công thức",
+          "explanation": "Hàm số $y = x^2 - 2x + 1$ là hàm đa thức, xác định với mọi số thực $x$, nên tập xác định là $D = \\mathbb{R}$."
+        }
+      ],
+      "finalAnswer": "B",
+      "commonMistakes": [
+        "Nhầm nghiệm $x = 1$ của đa thức là giá trị cần loại bỏ như mẫu thức."
+      ],
+      "reviewSuggestions": [
+        "Mọi hàm đa thức đều có tập xác định $D = \\mathbb{R}$."
+      ]
+    },
+    {
+      "id": "sol-math10-qng-cntt-2026-ck2-q04",
+      "questionId": "math10-qng-cntt-2026-ck2-q04",
+      "recognition": "Tìm tiêu điểm của hypebol từ phương trình chính tắc.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Tính tiêu cự và suy ra tiêu điểm",
+          "explanation": "Từ $(H): \\dfrac{x^2}{9} - \\dfrac{y^2}{4} = 1$, ta có $a^2 = 9, b^2 = 4 \\Rightarrow c^2 = a^2 + b^2 = 13 \\Rightarrow c = \\sqrt{13}$. Hai tiêu điểm nằm trên trục $Ox$: $F_1 = (-\\sqrt{13}; 0)$ và $F_2 = (\\sqrt{13}; 0)$."
+        }
+      ],
+      "finalAnswer": "A",
+      "commonMistakes": [
+        "Dùng nhầm công thức của elip $c^2 = a^2 - b^2$ ra $\\sqrt{5}$.",
+        "Đặt tiêu điểm lên trục $Oy$ thay vì trục $Ox$."
+      ],
+      "reviewSuggestions": [
+        "Ghi nhớ: Elip có $c^2 = a^2 - b^2$, còn Hypebol có $c^2 = a^2 + b^2$."
+      ]
+    },
+    {
+      "id": "sol-math10-qng-cntt-2026-ck2-q05",
+      "questionId": "math10-qng-cntt-2026-ck2-q05",
+      "recognition": "Kiểm tra tính duy nhất giá trị $y$ tương ứng với mỗi $x$ trong định nghĩa hàm số.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Chọn phản ví dụ cho hệ thức D",
+          "explanation": "Với hệ thức $y^2 = x + 1$, chọn $x = 0$ ta thu được $y^2 = 1$, tương ứng hai giá trị $y = 1$ và $y = -1$. Do đó $y$ không phải là hàm số của $x$. Các hệ thức A, B, C đều cho duy nhất một giá trị $y$ ứng với mỗi $x$ thuộc tập xác định."
+        }
+      ],
+      "finalAnswer": "D",
+      "commonMistakes": [
+        "Chọn nhầm $y = \\dfrac{1}{x}$ vì không xác định tại $x = 0$ (tuy nhiên vẫn là hàm số trên $\\mathbb{R} \\setminus \\{0\\}$)."
+      ],
+      "reviewSuggestions": [
+        "Điều kiện để $y$ là hàm số của $x$: mỗi $x$ thuộc tập xác định ứng với duy nhất một $y$."
+      ]
+    },
+    {
+      "id": "sol-math10-qng-cntt-2026-ck2-q06",
+      "questionId": "math10-qng-cntt-2026-ck2-q06",
+      "recognition": "Nhận diện phương trình chính tắc của elip.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Đối chiếu dạng chính tắc",
+          "explanation": "Phương trình chính tắc của elip có dạng $\\dfrac{x^2}{a^2} + \\dfrac{y^2}{b^2} = 1$ với $a > b > 0$. Chỉ phương án D ($\\dfrac{x^2}{9} + \\dfrac{y^2}{4} = 1$, tức $a = 3 > b = 2 > 0$) thỏa mãn."
+        }
+      ],
+      "finalAnswer": "D",
+      "commonMistakes": [
+        "Nhầm dấu trừ (hypebol) hoặc chọn phương án $a < b$ ($a^2 = 4, b^2 = 9$)."
+      ],
+      "reviewSuggestions": [
+        "Kiểm tra đủ ba điều kiện của phương trình chính tắc elip: dấu cộng, vế phải bằng $1$ và $a > b > 0$."
+      ]
+    },
+    {
+      "id": "sol-math10-qng-cntt-2026-ck2-q07",
+      "questionId": "math10-qng-cntt-2026-ck2-q07",
+      "recognition": "Nhớ công thức khoảng cách từ một điểm đến một đường thẳng trong mặt phẳng tọa độ.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Áp dụng công thức chuẩn",
+          "explanation": "Khoảng cách từ điểm $M(x_0; y_0)$ đến đường thẳng $\\Delta: ax + by + c = 0$ (với $a^2 + b^2 > 0$) là $d(M, \\Delta) = \\dfrac{|ax_0 + by_0 + c|}{\\sqrt{a^2 + b^2}}$."
+        }
+      ],
+      "finalAnswer": "A",
+      "commonMistakes": [
+        "Bỏ dấu giá trị tuyệt đối ở tử thức hoặc viết dấu trừ dưới căn."
+      ],
+      "reviewSuggestions": [
+        "Khoảng cách luôn không âm nên tử số luôn có trị tuyệt đối, mẫu số là độ dài vectơ pháp tuyến $\\sqrt{a^2 + b^2}$."
+      ]
+    },
+    {
+      "id": "sol-math10-qng-cntt-2026-ck2-q08",
+      "questionId": "math10-qng-cntt-2026-ck2-q08",
+      "recognition": "Nhớ công thức côsin góc giữa hai đường thẳng theo hai vectơ pháp tuyến.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Viết công thức góc giữa hai đường thẳng",
+          "explanation": "Hai đường thẳng có vectơ pháp tuyến $\\vec{n}_1 = (a_1; b_1)$ và $\\vec{n}_2 = (a_2; b_2)$. Vì góc giữa hai đường thẳng thỏa $0^\\circ \\le \\varphi \\le 90^\\circ$ nên $\\cos\\varphi = |\\cos(\\vec{n}_1, \\vec{n}_2)| = \\dfrac{|a_1a_2 + b_1b_2|}{\\sqrt{a_1^2 + b_1^2}\\sqrt{a_2^2 + b_2^2}}$."
+        }
+      ],
+      "finalAnswer": "C",
+      "commonMistakes": [
+        "Quên dấu giá trị tuyệt đối (nhầm sang góc giữa hai vectơ) hoặc ghép nhầm chỉ số ở mẫu số."
+      ],
+      "reviewSuggestions": [
+        "Phân biệt rõ: góc giữa hai đường thẳng luôn có dấu trị tuyệt đối để đảm bảo $\\cos\\varphi \\ge 0$."
+      ]
+    },
+    {
+      "id": "sol-math10-qng-cntt-2026-ck2-q09",
+      "questionId": "math10-qng-cntt-2026-ck2-q09",
+      "recognition": "Chọn nhóm phần tử không phân biệt thứ tự (tổ hợp).",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Nhận diện phép đếm tổ hợp",
+          "explanation": "Mỗi cách chọn $2$ học sinh từ $10$ học sinh để cùng trồng cây không phân biệt thứ tự nên là một tổ hợp chập $2$ của $10$. Vậy có $C_{10}^2$ cách."
+        }
+      ],
+      "finalAnswer": "B",
+      "commonMistakes": [
+        "Nhầm sang chỉnh hợp $A_{10}^2$ do tưởng có phân công nhiệm vụ khác nhau."
+      ],
+      "reviewSuggestions": [
+        "Khi vai trò các phần tử được chọn như nhau, dùng tổ hợp $C_n^k$."
+      ]
+    },
+    {
+      "id": "sol-math10-qng-cntt-2026-ck2-q10",
+      "questionId": "math10-qng-cntt-2026-ck2-q10",
+      "recognition": "Áp dụng quy tắc cộng cho các phương án rời nhau.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Cộng số cách chọn từng nhóm đề tài",
+          "explanation": "Mỗi thí sinh chỉ chọn đúng một đề tài trong ba nhóm rời nhau (lịch sử, thiên nhiên, văn hóa). Theo quy tắc cộng, số cách chọn là $8 + 7 + 9 = 24$."
+        }
+      ],
+      "finalAnswer": "A",
+      "commonMistakes": [
+        "Dùng quy tắc nhân ($8 \\cdot 7 \\cdot 9 = 504$) cho bài toán chỉ chọn một phần tử."
+      ],
+      "reviewSuggestions": [
+        "Quy tắc cộng áp dụng khi chọn một trong các phương án loại trừ nhau."
+      ]
+    },
+    {
+      "id": "sol-math10-qng-cntt-2026-ck2-q11",
+      "questionId": "math10-qng-cntt-2026-ck2-q11",
+      "recognition": "Đọc tọa độ vectơ chỉ phương từ phương trình tham số đường thẳng.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Đọc hệ số của tham số $t$",
+          "explanation": "Phương trình tham số có dạng $\\begin{cases} x = x_0 + u_1 t \\\\ y = y_0 + u_2 t \\end{cases}$, nên từ $\\begin{cases} x = 1 - t \\\\ y = 3 + 2t \\end{cases}$ suy ra một vectơ chỉ phương là $\\vec{u} = (-1; 2)$."
+        }
+      ],
+      "finalAnswer": "D",
+      "commonMistakes": [
+        "Đọc nhầm tọa độ điểm đi qua $(1; 3)$ hoặc vectơ pháp tuyến $(2; 1)$."
+      ],
+      "reviewSuggestions": [
+        "Hệ số nhân với $t$ luôn tạo thành tọa độ vectơ chỉ phương."
+      ]
+    },
+    {
+      "id": "sol-math10-qng-cntt-2026-ck2-q12",
+      "questionId": "math10-qng-cntt-2026-ck2-q12",
+      "recognition": "Đọc tọa độ tâm đường tròn từ phương trình dạng chuẩn.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "So sánh với $(x - a)^2 + (y - b)^2 = R^2$",
+          "explanation": "Viết lại $(x + 1)^2 + (y - 3)^2 = 4$ thành $(x - (-1))^2 + (y - 3)^2 = 2^2$. Suy ra tâm $I(-1; 3)$."
+        }
+      ],
+      "finalAnswer": "B",
+      "commonMistakes": [
+        "Đọc sai dấu thành $(1; -3)$."
+      ],
+      "reviewSuggestions": [
+        "Tọa độ tâm luôn ngược dấu với hằng số đứng cạnh $x$ và $y$ trong bình phương."
+      ]
+    },
+    {
+      "id": "sol-math10-qng-cntt-2026-ck2-q13",
+      "questionId": "math10-qng-cntt-2026-ck2-q13",
+      "recognition": "Đọc các yếu tố đặc trưng của hàm số bậc hai từ đồ thị parabol $(P)$.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Xác định đỉnh, trục đối xứng và hướng bề lõm",
+          "explanation": "Quan sát đồ thị parabol $(P)$:\n- Đỉnh cao nhất là $I(-1; 4)$ (ý a Đúng).\n- Trục đối xứng là đường thẳng đứng đi qua đỉnh $x = -1$ (ý c Đúng).\n- Bề lõm quay xuống dưới nên hệ số $a < 0$ (ý d Sai)."
+        },
+        {
+          "order": 2,
+          "title": "Xét chiều biến thiên",
+          "explanation": "Đồ thị đi lên trên $(-\\infty; -1)$ và đi xuống trên $(-1; +\\infty)$, nên hàm số đồng biến trên $(-\\infty; -1)$ và nghịch biến trên $(-1; 0)$, do đó không đồng biến trên $(-\\infty; 0)$ (ý b Sai)."
+        }
+      ],
+      "finalAnswer": "a) Đúng, b) Sai, c) Đúng, d) Sai",
+      "commonMistakes": [
+        "Đọc nhầm trục đối xứng là trục $Oy$ ($x = 0$) thay vì $x = -1$."
+      ],
+      "reviewSuggestions": [
+        "Mọi kết luận về khoảng đồng biến/nghịch biến của parabol luôn đổi chiều tại hoành độ đỉnh $x_I$."
+      ]
+    },
+    {
+      "id": "sol-math10-qng-cntt-2026-ck2-q14",
+      "questionId": "math10-qng-cntt-2026-ck2-q14",
+      "recognition": "Tổng hợp các phép toán tọa độ: khoảng cách, vị trí tương đối, giao điểm và đường tròn tiếp xúc đường thẳng.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Kiểm tra ý a) và ý b)",
+          "explanation": "- Ý a): $d(A, \\Delta) = \\dfrac{|3 \\cdot 3 - 4 \\cdot (-2) + 8|}{\\sqrt{3^2 + (-4)^2}} = \\dfrac{|9 + 8 + 8|}{5} = \\dfrac{25}{5} = 5$ (Đúng).\n- Ý b): $\\vec{n}_\\Delta = (3; -4)$, $\\vec{n}_d = (3; 2)$. Ta có $\\vec{n}_\\Delta \\cdot \\vec{n}_d = 3 \\cdot 3 + (-4) \\cdot 2 = 1 \\neq 0$ nên $d$ không vuông góc với $\\Delta$ (Sai)."
+        },
+        {
+          "order": 2,
+          "title": "Kiểm tra ý c) và ý d)",
+          "explanation": "- Ý c): Thay $(0; 2)$ vào cả hai phương trình: $\\Delta: 3(0) - 4(2) + 8 = 0$ và $d: 3(0) + 2(2) - 4 = 0$, đồng thời hai đường không song song/trùng nhau nên giao điểm là $(0; 2)$ (Đúng).\n- Ý d): Đường tròn tâm $A(3; -2)$ tiếp xúc với $\\Delta$ có bán kính $R = d(A, \\Delta) = 5$, nên phương trình phải là $(x - 3)^2 + (y + 2)^2 = 25$, không phải $(x + 3)^2 + (y - 2)^2 = 25$ (Sai)."
+        }
+      ],
+      "finalAnswer": "a) Đúng, b) Sai, c) Đúng, d) Sai",
+      "commonMistakes": [
+        "Đọc nhầm dấu tọa độ tâm $A(3; -2)$ khi lập phương trình đường tròn ở ý d)."
+      ],
+      "reviewSuggestions": [
+        "Kiểm tra lại cả dấu âm khi thay vào công thức khoảng cách và phương trình đường tròn $(x - x_I)^2 + (y - y_I)^2 = R^2$."
+      ]
+    },
+    {
+      "id": "sol-math10-qng-cntt-2026-ck2-q15",
+      "questionId": "math10-qng-cntt-2026-ck2-q15",
+      "recognition": "Tính nửa tiêu cự $c$ của elip từ phương trình chính tắc.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Áp dụng hệ thức liên hệ của elip",
+          "explanation": "Từ phương trình chính tắc $\\dfrac{x^2}{25} + \\dfrac{y^2}{9} = 1$, ta có $a^2 = 25, b^2 = 9$. Áp dụng $c^2 = a^2 - b^2 = 25 - 9 = 16 \\Rightarrow c = 4$."
+        }
+      ],
+      "finalAnswer": "4",
+      "commonMistakes": [
+        "Quên khai căn và điền $16$, hoặc cộng $25 + 9 = 34$."
+      ],
+      "reviewSuggestions": [
+        "Nhớ hệ thức của elip: $a^2 = b^2 + c^2$ nên $c = \\sqrt{a^2 - b^2}$."
+      ]
+    },
+    {
+      "id": "sol-math10-qng-cntt-2026-ck2-q16",
+      "questionId": "math10-qng-cntt-2026-ck2-q16",
+      "recognition": "Áp dụng quy tắc nhân cho hai công đoạn liên tiếp có ràng buộc.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Chia hai công đoạn vào và ra",
+          "explanation": "- Công đoạn 1 (chọn cửa vào): có $7$ cách.\n- Công đoạn 2 (chọn cửa ra khác cửa đã vào): có $6$ cách.\nTheo quy tắc nhân, tổng số cách là $7 \\cdot 6 = 42$."
+        }
+      ],
+      "finalAnswer": "42",
+      "commonMistakes": [
+        "Dùng $7 \\cdot 7 = 49$ (quên điều kiện ra bằng cửa khác) hoặc chia đôi thành $C_7^2 = 21$."
+      ],
+      "reviewSuggestions": [
+        "Phân biệt rõ thứ tự vào – ra là có thứ tự nên dùng chỉnh hợp $A_7^2 = 42$ hoặc quy tắc nhân."
+      ]
+    },
+    {
+      "id": "sol-math10-qng-cntt-2026-ck2-q17",
+      "questionId": "math10-qng-cntt-2026-ck2-q17",
+      "recognition": "Lập bất phương trình bậc hai từ bài toán lợi nhuận và tìm nghiệm biên.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Thiết lập biểu thức lợi nhuận",
+          "explanation": "Lợi nhuận khi bán hết $x$ sản phẩm là $L(x) = 1200x - (x^2 + 300x + 200000) = -x^2 + 900x - 200000$ (nghìn đồng)."
+        },
+        {
+          "order": 2,
+          "title": "Giải bất phương trình không bị lỗ",
+          "explanation": "Để không bị lỗ thì $-x^2 + 900x - 200000 \\ge 0 \\Leftrightarrow x^2 - 900x + 200000 \\le 0 \\Leftrightarrow 400 \\le x \\le 500$. Do đó $a = 400, b = 500 \\Rightarrow S = a + b = 900$."
+        }
+      ],
+      "finalAnswer": "900",
+      "commonMistakes": [
+        "Phá ngoặc sai dấu thành $-x^2 + 1500x + 200000$.",
+        "Đọc nhầm câu hỏi và trả lời $400$ hoặc $500$ thay vì tổng $a + b$."
+      ],
+      "reviewSuggestions": [
+        "Nhanh gọn hơn: khi hai nghiệm nguyên dương thỏa $a \\le x \\le b$, theo định lí Vi-ét tổng $a + b = -\\dfrac{-900}{1} = 900$."
+      ]
+    },
+    {
+      "id": "sol-math10-qng-cntt-2026-ck2-q18",
+      "questionId": "math10-qng-cntt-2026-ck2-q18",
+      "recognition": "Mô hình hóa khoảng cách ngắn nhất từ một điểm đến quỹ đạo thẳng.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Áp dụng công thức khoảng cách",
+          "explanation": "Khoảng cách ngắn nhất từ tàu cứu hộ $C(3; 4)$ đến thuyền $T$ chuyển động trên đường thẳng $5x - 12y + 7 = 0$ là $d = \\dfrac{|5 \\cdot 3 - 12 \\cdot 4 + 7|}{\\sqrt{5^2 + (-12)^2}} = \\dfrac{|15 - 48 + 7|}{13} = \\dfrac{26}{13} = 2$ (hải lý)."
+        }
+      ],
+      "finalAnswer": "2",
+      "commonMistakes": [
+        "Quên lấy trị tuyệt đối nên ra $-2$."
+      ],
+      "reviewSuggestions": [
+        "Khoảng cách ngắn nhất từ điểm cố định đến đường thẳng luôn bằng độ dài đoạn vuông góc hạ từ điểm đó xuống đường thẳng."
+      ]
+    },
+    {
+      "id": "sol-math10-qng-cntt-2026-ck2-q19",
+      "questionId": "math10-qng-cntt-2026-ck2-q19",
+      "recognition": "Chuyển từ vectơ pháp tuyến sang vectơ chỉ phương và viết phương trình tham số đường thẳng song song.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "a) Tìm vectơ pháp tuyến của $d$ (0,25 điểm)",
+          "explanation": "Đường thẳng $d: 4x + 3y - 2 = 0$ có một vectơ pháp tuyến là $\\vec{n} = (4; 3)$."
+        },
+        {
+          "order": 2,
+          "title": "a) Suy ra vectơ chỉ phương của $d$ (0,25 điểm)",
+          "explanation": "Do $\\vec{u} \\perp \\vec{n}$ nên một vectơ chỉ phương của $d$ là $\\vec{u} = (3; -4)$."
+        },
+        {
+          "order": 3,
+          "title": "b) Viết phương trình tham số của $\\Delta$ (0,5 điểm)",
+          "explanation": "Vì $\\Delta \\parallel d$ nên $\\Delta$ cũng nhận $\\vec{u} = (3; -4)$ làm vectơ chỉ phương và đi qua $A(3; -5)$. Phương trình tham số của $\\Delta$ là $\\begin{cases} x = 3 + 3t \\\\ y = -5 - 4t \\end{cases}, \\; t \\in \\mathbb{R}$."
+        }
+      ],
+      "finalAnswer": "a) u = (3; -4); b) Δ: x = 3 + 3t, y = -5 - 4t (t ∈ ℝ).",
+      "commonMistakes": [
+        "Dùng luôn vectơ pháp tuyến $(4; 3)$ làm vectơ chỉ phương.",
+        "Quên viết điều kiện $t \\in \\mathbb{R}$ hoặc nhầm dấu tọa độ điểm $A(3; -5)$."
+      ],
+      "reviewSuggestions": [
+        "Kiểm tra nhanh bằng tích vô hướng $\\vec{n} \\cdot \\vec{u} = 4 \\cdot 3 + 3 \\cdot (-4) = 0$."
+      ],
+      "rubric": [
+        {
+          "id": "qng-tl1-r1",
+          "description": "Chỉ ra đúng một vectơ pháp tuyến của $d$: $\\vec{n} = (4; 3)$",
+          "points": 0.25,
+          "evidence": [
+            "Xác định đúng $\\vec{n} = (4; 3)$"
+          ]
+        },
+        {
+          "id": "qng-tl1-r2",
+          "description": "Suy ra đúng một vectơ chỉ phương của $d$: $\\vec{u} = (3; -4)$ (hoặc vectơ cùng phương khác $\\vec{0}$)",
+          "points": 0.25,
+          "evidence": [
+            "Xác định đúng $\\vec{u} = (3; -4)$"
+          ]
+        },
+        {
+          "id": "qng-tl1-r3",
+          "description": "Viết đúng phương trình tham số của đường thẳng $\\Delta$ qua $A(3; -5)$ và nhận $\\vec{u} = (3; -4)$ làm VTCP: $\\begin{cases} x = 3 + 3t \\\\ y = -5 - 4t \\end{cases}, \\; t \\in \\mathbb{R}$",
+          "points": 0.5,
+          "evidence": [
+            "Phương trình tham số đúng điểm đi qua và vectơ chỉ phương"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sol-math10-qng-cntt-2026-ck2-q20",
+      "questionId": "math10-qng-cntt-2026-ck2-q20",
+      "recognition": "Viết phương trình đường tròn khi biết hai đầu mút của đường kính.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Tính độ dài đường kính $MN$ (0,25 điểm)",
+          "explanation": "Ta có $\\overrightarrow{MN} = (5 - (-3); -7 - 1) = (8; -8)$, suy ra $MN = \\sqrt{8^2 + (-8)^2} = 8\\sqrt{2}$."
+        },
+        {
+          "order": 2,
+          "title": "Tìm tâm $I$ (0,25 điểm)",
+          "explanation": "Tâm $I$ là trung điểm của $MN$ nên $I\\left(\\dfrac{-3 + 5}{2}; \\dfrac{1 + (-7)}{2}\\right) = I(1; -3)$."
+        },
+        {
+          "order": 3,
+          "title": "Tính bán kính $R$ (0,25 điểm)",
+          "explanation": "Bán kính đường tròn là $R = \\dfrac{MN}{2} = 4\\sqrt{2}$."
+        },
+        {
+          "order": 4,
+          "title": "Viết phương trình đường tròn (0,25 điểm)",
+          "explanation": "Vậy phương trình đường tròn đường kính $MN$ là $(x - 1)^2 + (y + 3)^2 = 32$."
+        }
+      ],
+      "finalAnswer": "(x - 1)^2 + (y + 3)^2 = 32",
+      "commonMistakes": [
+        "Quên chia đôi đường kính để lấy bán kính $R$.",
+        "Quên bình phương bán kính ở vế phải (viết $4\\sqrt{2}$ thay vì $32$)."
+      ],
+      "reviewSuggestions": [
+        "Sau khi lập phương trình, thay lại tọa độ $M$ và $N$ để kiểm chứng cả hai đều thuộc đường tròn."
+      ],
+      "rubric": [
+        {
+          "id": "qng-tl2-r1",
+          "description": "Tính đúng $\\overrightarrow{MN} = (8; -8)$ và $MN = 8\\sqrt{2}$",
+          "points": 0.25,
+          "evidence": [
+            "Độ dài đường kính $MN = 8\\sqrt{2}$"
+          ]
+        },
+        {
+          "id": "qng-tl2-r2",
+          "description": "Xác định đúng tâm $I(1; -3)$ là trung điểm của $MN$",
+          "points": 0.25,
+          "evidence": [
+            "Tọa độ tâm $I(1; -3)$"
+          ]
+        },
+        {
+          "id": "qng-tl2-r3",
+          "description": "Xác định đúng bán kính $R = \\dfrac{MN}{2} = 4\\sqrt{2}$",
+          "points": 0.25,
+          "evidence": [
+            "Bán kính $R = 4\\sqrt{2}$"
+          ]
+        },
+        {
+          "id": "qng-tl2-r4",
+          "description": "Viết đúng phương trình đường tròn $(x - 1)^2 + (y + 3)^2 = 32$",
+          "points": 0.25,
+          "evidence": [
+            "Phương trình đường tròn chuẩn xác"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sol-math10-qng-cntt-2026-ck2-q21",
+      "questionId": "math10-qng-cntt-2026-ck2-q21",
+      "recognition": "Bài toán tổ hợp chọn phần tử tự do và chọn kèm điều kiện phủ đều các nhóm ngày.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "a) Đếm số cách chọn tự do $6$ lớp (0,25 điểm)",
+          "explanation": "Số cách chọn $6$ lớp khác nhau từ $10$ lớp của trung tâm là $C_{10}^6 = 210$ cách."
+        },
+        {
+          "order": 2,
+          "title": "b) Phân tích cấu hình số lớp theo ngày (0,25 điểm)",
+          "explanation": "Học sinh đăng ký $6$ lớp trong $5$ ngày, mỗi ngày có tối đa $2$ lớp và yêu cầu mỗi ngày đều có ít nhất $1$ lớp, nên bắt buộc có đúng $1$ ngày học $2$ lớp và $4$ ngày còn lại mỗi ngày học $1$ lớp."
+        },
+        {
+          "order": 3,
+          "title": "b) Đếm từng công đoạn và nhân kết quả (0,5 điểm)",
+          "explanation": "- Chọn $1$ ngày để học $2$ lớp và chọn cả $2$ lớp của ngày đó: có $5$ cách.\n- Chọn $1$ lớp trong $2$ lớp cho mỗi ngày trong $4$ ngày còn lại: có $2 \\cdot 2 \\cdot 2 \\cdot 2 = 16$ cách.\nVậy số cách chọn thỏa mãn là $5 \\cdot 16 = 80$ cách."
+        }
+      ],
+      "finalAnswer": "a) 210 cách; b) 80 cách.",
+      "commonMistakes": [
+        "Ở ý a) dùng nhầm chỉnh hợp $A_{10}^6$.",
+        "Ở ý b) quên nhân $5$ (số cách chọn ngày học cả $2$ lớp) hoặc nhân thêm $2!$ cho ngày học $2$ lớp."
+      ],
+      "reviewSuggestions": [
+        "Có thể kiểm chứng lại ý b) bằng phần bù: $C_{10}^6 - C_5^1 C_8^6 + C_5^2 C_6^6 = 210 - 140 + 10 = 80$."
+      ],
+      "rubric": [
+        {
+          "id": "qng-tl3-r1",
+          "description": "Tính đúng số cách chọn $6$ lớp từ $10$ lớp ở ý a): $C_{10}^6 = 210$ cách",
+          "points": 0.25,
+          "evidence": [
+            "Viết đúng $C_{10}^6 = 210$"
+          ]
+        },
+        {
+          "id": "qng-tl3-r2",
+          "description": "Lập luận đúng: có một ngày học $2$ lớp và $4$ ngày còn lại mỗi ngày học $1$ lớp",
+          "points": 0.25,
+          "evidence": [
+            "Xác định đúng phân bố (2, 1, 1, 1, 1)"
+          ]
+        },
+        {
+          "id": "qng-tl3-r3",
+          "description": "Tính đúng: chọn ngày học $2$ lớp có $5$ cách; chọn lớp cho $4$ ngày còn lại có $2^4 = 16$ cách",
+          "points": 0.25,
+          "evidence": [
+            "Số cách từng công đoạn là $5$ và $16$"
+          ]
+        },
+        {
+          "id": "qng-tl3-r4",
+          "description": "Áp dụng quy tắc nhân kết luận đúng $5 \\cdot 16 = 80$ cách",
+          "points": 0.25,
+          "evidence": [
+            "Kết quả cuối $80$ cách"
+          ]
+        }
+      ]
+    }
+  ]
+}

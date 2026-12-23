@@ -1,0 +1,1290 @@
+{
+  "schemaVersion": "1.0.0",
+  "exam": {
+    "id": "math10-bn-2025-ck2",
+    "subjectId": "math",
+    "title": "Kiểm tra Cuối học kỳ II",
+    "duration": 90,
+    "kind": "final",
+    "focus": "mixed",
+    "semester": 2,
+    "province": "Bắc Ninh",
+    "sourceOrganization": "Sở GD&ĐT Bắc Ninh",
+    "academicYear": "2024–2025",
+    "examOrigin": "official_reference",
+    "scopeTopicIds": [
+      "math10-t6",
+      "math10-t7",
+      "math10-t8",
+      "math10-t9"
+    ],
+    "totalPoints": 10,
+    "blueprintId": "math10-blueprint-bn-2025-ck2",
+    "assessmentVersion": "1.0.0",
+    "resultReleasePolicy": "after_submit",
+    "sourceDocuments": [
+      {
+        "id": "page-1",
+        "label": "Trang 1",
+        "path": "exams/grade10/math/math10-bn-2025-ck2/page-1.webp",
+        "kind": "exam_page",
+        "pageNumber": 1
+      },
+      {
+        "id": "page-2",
+        "label": "Trang 2",
+        "path": "exams/grade10/math/math10-bn-2025-ck2/page-2.webp",
+        "kind": "exam_page",
+        "pageNumber": 2
+      }
+    ],
+    "instructions": [
+      "Đề chính thức Sở GD&ĐT Bắc Ninh năm học 2024–2025 (đề gốc không in mã đề).",
+      "Phần I (3,0 điểm): 12 câu trắc nghiệm nhiều lựa chọn. Phần II (2,0 điểm): 2 câu trắc nghiệm Đúng/Sai.",
+      "Phần III (5,0 điểm): 4 câu tự luận. Học sinh trình bày lời giải chi tiết ra giấy và tự đối chiếu Hướng dẫn chấm Sở GD&ĐT Bắc Ninh sau khi nộp."
+    ],
+    "questionIds": [
+      "math10-bn-2025-ck2-q01",
+      "math10-bn-2025-ck2-q02",
+      "math10-bn-2025-ck2-q03",
+      "math10-bn-2025-ck2-q04",
+      "math10-bn-2025-ck2-q05",
+      "math10-bn-2025-ck2-q06",
+      "math10-bn-2025-ck2-q07",
+      "math10-bn-2025-ck2-q08",
+      "math10-bn-2025-ck2-q09",
+      "math10-bn-2025-ck2-q10",
+      "math10-bn-2025-ck2-q11",
+      "math10-bn-2025-ck2-q12",
+      "math10-bn-2025-ck2-q13",
+      "math10-bn-2025-ck2-q14",
+      "math10-bn-2025-ck2-q15",
+      "math10-bn-2025-ck2-q16",
+      "math10-bn-2025-ck2-q17",
+      "math10-bn-2025-ck2-q18"
+    ],
+    "createdAt": "2026-12-23T14:20:00.000Z",
+    "dataSource": "r2",
+    "externalDataPath": "exams/grade10/math/math10-bn-2025-ck2/exam.json"
+  },
+  "blueprint": {
+    "id": "math10-blueprint-bn-2025-ck2",
+    "subjectId": "math",
+    "title": "Đề kiểm tra Cuối học kì II – Sở GD&ĐT Bắc Ninh (2024–2025)",
+    "kind": "final",
+    "focus": "mixed",
+    "semester": 2,
+    "duration": 90,
+    "totalPoints": 10,
+    "scopeTopicIds": [
+      "math10-t6",
+      "math10-t7",
+      "math10-t8",
+      "math10-t9"
+    ],
+    "topicWeights": {
+      "math10-t6": 0.1,
+      "math10-t7": 0.225,
+      "math10-t8": 0.375,
+      "math10-t9": 0.3
+    },
+    "outcomeIds": [
+      "MATH10-M6-O01",
+      "MATH10-M6-O02",
+      "MATH10-M6-O03",
+      "MATH10-M7-O01",
+      "MATH10-M7-O02",
+      "MATH10-M7-O03",
+      "MATH10-M8-O01",
+      "MATH10-M8-O03",
+      "MATH10-M8-O04"
+    ],
+    "competencyWeights": {
+      "mathematical_reasoning": 0.125,
+      "mathematical_problem_solving": 0.775,
+      "mathematical_modeling": 0.1
+    },
+    "difficultyWeights": {
+      "easy": 0.3,
+      "medium": 0.65,
+      "hard": 0.05
+    },
+    "sections": [
+      {
+        "id": "mcq",
+        "title": "Phần I. Trắc nghiệm nhiều lựa chọn",
+        "itemCount": 12,
+        "points": 3,
+        "responseType": "multiple_choice"
+      },
+      {
+        "id": "tf",
+        "title": "Phần II. Trắc nghiệm Đúng/Sai",
+        "itemCount": 2,
+        "points": 2,
+        "responseType": "true_false_cluster"
+      },
+      {
+        "id": "essay",
+        "title": "Phần III. Tự luận",
+        "itemCount": 4,
+        "points": 5,
+        "responseType": "constructed_response"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "math10-bn-2025-ck2-q01",
+      "subjectId": "math",
+      "topicId": "math10-t6",
+      "questionTypeId": "math10-qt8",
+      "content": "Một khách sạn chuẩn bị bữa ăn sáng cho thực khách gồm $5$ món ăn sáng là: bún, phở, cháo, xôi và bánh mì; $2$ món tráng miệng là: sữa chua và dưa hấu; $3$ đồ uống là: trà, cà phê và nước cam. Có bao nhiêu cách để lấy được một khẩu phần ăn gồm: $1$ món ăn sáng, $1$ tráng miệng và $1$ đồ uống?",
+      "options": [
+        "A. $10$.",
+        "B. $30$.",
+        "C. $11$.",
+        "D. $40$."
+      ],
+      "responseType": "single_choice",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Bắc Ninh",
+      "year": 2025,
+      "correctAnswer": "B",
+      "acceptedAnswers": [
+        "B",
+        "b"
+      ],
+      "validatorType": "choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "MATH10-M6-O01"
+      ],
+      "competency": "mathematical_problem_solving",
+      "cognitiveLevel": "recognition",
+      "estimatedSeconds": 30
+    },
+    {
+      "id": "math10-bn-2025-ck2-q02",
+      "subjectId": "math",
+      "topicId": "math10-t9",
+      "questionTypeId": "math10-qt13",
+      "content": "Một hộp chỉ có hai loại bóng đỏ và bóng xanh được đánh số khác nhau. Xác suất để lấy ra được một quả bóng đỏ là $0{,}28$. Xác suất để lấy ra được một quả bóng xanh bằng",
+      "options": [
+        "A. $0{,}72$.",
+        "B. $0$.",
+        "C. $1$.",
+        "D. $0{,}28$."
+      ],
+      "responseType": "single_choice",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Bắc Ninh",
+      "year": 2025,
+      "correctAnswer": "A",
+      "acceptedAnswers": [
+        "A",
+        "a"
+      ],
+      "validatorType": "choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "MATH10-M7-O03"
+      ],
+      "competency": "mathematical_reasoning",
+      "cognitiveLevel": "recognition",
+      "estimatedSeconds": 30
+    },
+    {
+      "id": "math10-bn-2025-ck2-q03",
+      "subjectId": "math",
+      "topicId": "math10-t6",
+      "questionTypeId": "math10-qt9",
+      "content": "Có bao nhiêu cách chia $10$ phần quà khác nhau cho $10$ bạn học sinh sao cho mỗi bạn được nhận một phần quà?",
+      "options": [
+        "A. $20$.",
+        "B. $100$.",
+        "C. $10^{10}$.",
+        "D. $10!$."
+      ],
+      "responseType": "single_choice",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Bắc Ninh",
+      "year": 2025,
+      "correctAnswer": "D",
+      "acceptedAnswers": [
+        "D",
+        "d"
+      ],
+      "validatorType": "choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "MATH10-M6-O02"
+      ],
+      "competency": "mathematical_problem_solving",
+      "cognitiveLevel": "recognition",
+      "estimatedSeconds": 30
+    },
+    {
+      "id": "math10-bn-2025-ck2-q04",
+      "subjectId": "math",
+      "topicId": "math10-t6",
+      "questionTypeId": "math10-qt9",
+      "content": "Một tổ có $12$ bạn học sinh trong đó có $6$ nam và $6$ nữ. Chọn ngẫu nhiên $2$ bạn trong tổ trên, số cách để chọn được $2$ bạn trong đó có cả nam và nữ là",
+      "options": [
+        "A. $(C_6^1)^2$.",
+        "B. $C_{12}^2$.",
+        "C. $2C_6^1$.",
+        "D. $(C_{12}^1)^2$."
+      ],
+      "responseType": "single_choice",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Bắc Ninh",
+      "year": 2025,
+      "correctAnswer": "A",
+      "acceptedAnswers": [
+        "A",
+        "a"
+      ],
+      "validatorType": "choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "MATH10-M6-O02"
+      ],
+      "competency": "mathematical_problem_solving",
+      "cognitiveLevel": "understanding",
+      "estimatedSeconds": 40
+    },
+    {
+      "id": "math10-bn-2025-ck2-q05",
+      "subjectId": "math",
+      "topicId": "math10-t9",
+      "questionTypeId": "math10-qt13",
+      "content": "Xét một phép thử có không gian mẫu $\\Omega$ và biến cố $A$ liên quan đến phép thử đó. Khẳng định nào dưới đây là đúng?",
+      "options": [
+        "A. $P(A) > 1$.",
+        "B. $P(A) = \\dfrac{n(\\Omega)}{n(A)}$.",
+        "C. $P(A) + P(\\overline{A}) = 1$.",
+        "D. $P(\\overline{A}) < 0$."
+      ],
+      "responseType": "single_choice",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Bắc Ninh",
+      "year": 2025,
+      "correctAnswer": "C",
+      "acceptedAnswers": [
+        "C",
+        "c"
+      ],
+      "validatorType": "choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "MATH10-M7-O03"
+      ],
+      "competency": "mathematical_reasoning",
+      "cognitiveLevel": "recognition",
+      "estimatedSeconds": 25
+    },
+    {
+      "id": "math10-bn-2025-ck2-q06",
+      "subjectId": "math",
+      "topicId": "math10-t6",
+      "questionTypeId": "math10-qt10",
+      "content": "Số các số hạng của khai triển biểu thức $(2x - 1)^5$ là",
+      "options": [
+        "A. $7$.",
+        "B. $5$.",
+        "C. $6$.",
+        "D. $4$."
+      ],
+      "responseType": "single_choice",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Bắc Ninh",
+      "year": 2025,
+      "correctAnswer": "C",
+      "acceptedAnswers": [
+        "C",
+        "c"
+      ],
+      "validatorType": "choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "MATH10-M6-O03"
+      ],
+      "competency": "mathematical_reasoning",
+      "cognitiveLevel": "recognition",
+      "estimatedSeconds": 25
+    },
+    {
+      "id": "math10-bn-2025-ck2-q07",
+      "subjectId": "math",
+      "topicId": "math10-t7",
+      "questionTypeId": "math10-qt11",
+      "content": "Số quy tròn của số $27{,}2471$ với độ chính xác $d = 0{,}01$ là",
+      "options": [
+        "A. $27{,}3$.",
+        "B. $27{,}2$.",
+        "C. $27{,}25$.",
+        "D. $27{,}24$."
+      ],
+      "responseType": "single_choice",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Bắc Ninh",
+      "year": 2025,
+      "correctAnswer": "B",
+      "acceptedAnswers": [
+        "B",
+        "b"
+      ],
+      "validatorType": "choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "MATH10-M7-O01"
+      ],
+      "competency": "mathematical_problem_solving",
+      "cognitiveLevel": "understanding",
+      "estimatedSeconds": 40
+    },
+    {
+      "id": "math10-bn-2025-ck2-q08",
+      "subjectId": "math",
+      "topicId": "math10-t7",
+      "questionTypeId": "math10-qt11",
+      "content": "Thống kê điểm kiểm tra thường xuyên môn Toán của $40$ em học sinh lớp 10A cho bảng kết quả như sau:\n\n| Điểm số | 6 | 7 | 8 | 9 | 10 |\n| --- | --- | --- | --- | --- | --- |\n| Số lượng | 2 | 5 | 12 | 18 | 3 |\n\nMốt của mẫu số liệu trên bằng",
+      "options": [
+        "A. $10$.",
+        "B. $8$.",
+        "C. $18$.",
+        "D. $9$."
+      ],
+      "responseType": "single_choice",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Bắc Ninh",
+      "year": 2025,
+      "correctAnswer": "D",
+      "acceptedAnswers": [
+        "D",
+        "d"
+      ],
+      "validatorType": "choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "MATH10-M7-O01"
+      ],
+      "competency": "mathematical_problem_solving",
+      "cognitiveLevel": "recognition",
+      "estimatedSeconds": 30
+    },
+    {
+      "id": "math10-bn-2025-ck2-q09",
+      "subjectId": "math",
+      "topicId": "math10-t7",
+      "questionTypeId": "math10-qt12",
+      "content": "Thống kê chiều cao (đơn vị: mét) của $10$ bạn học sinh trong một trường THPT cho ta kết quả như sau:\n\n$1{,}82 \\quad 1{,}73 \\quad 1{,}65 \\quad 1{,}56 \\quad 1{,}62 \\quad 1{,}53 \\quad 1{,}7 \\quad 1{,}55 \\quad 1{,}68 \\quad 1{,}67$\n\nKhoảng biến thiên của mẫu số liệu trên bằng",
+      "options": [
+        "A. $0{,}14$.",
+        "B. $0{,}15$.",
+        "C. $0{,}21$.",
+        "D. $0{,}29$."
+      ],
+      "responseType": "single_choice",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Bắc Ninh",
+      "year": 2025,
+      "correctAnswer": "D",
+      "acceptedAnswers": [
+        "D",
+        "d"
+      ],
+      "validatorType": "choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "MATH10-M7-O02"
+      ],
+      "competency": "mathematical_problem_solving",
+      "cognitiveLevel": "understanding",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "math10-bn-2025-ck2-q10",
+      "subjectId": "math",
+      "topicId": "math10-t8",
+      "questionTypeId": "math10-qt14",
+      "content": "Trong mặt phẳng tọa độ $Oxy$, cho vectơ $\\overrightarrow{AB} = (3; 1)$ và điểm $A(-2; 5)$. Tọa độ điểm $B$ là",
+      "options": [
+        "A. $(1; 6)$.",
+        "B. $(-5; 4)$.",
+        "C. $(5; -4)$.",
+        "D. $(-6; 5)$."
+      ],
+      "responseType": "single_choice",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Bắc Ninh",
+      "year": 2025,
+      "correctAnswer": "A",
+      "acceptedAnswers": [
+        "A",
+        "a"
+      ],
+      "validatorType": "choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "MATH10-M8-O01"
+      ],
+      "competency": "mathematical_problem_solving",
+      "cognitiveLevel": "understanding",
+      "estimatedSeconds": 35
+    },
+    {
+      "id": "math10-bn-2025-ck2-q11",
+      "subjectId": "math",
+      "topicId": "math10-t8",
+      "questionTypeId": "math10-qt16",
+      "content": "Trong mặt phẳng tọa độ $Oxy$, phương trình nào dưới đây là phương trình chính tắc của elip?",
+      "options": [
+        "A. $\\dfrac{x^2}{2^2} + \\dfrac{y^2}{5^2} = 1$.",
+        "B. $\\dfrac{x^2}{5^2} + \\dfrac{y^2}{3^2} = 1$.",
+        "C. $\\dfrac{x}{5^2} + \\dfrac{y}{4^2} = 1$.",
+        "D. $\\dfrac{x^2}{7^2} - \\dfrac{y^2}{4^2} = 1$."
+      ],
+      "responseType": "single_choice",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Bắc Ninh",
+      "year": 2025,
+      "correctAnswer": "B",
+      "acceptedAnswers": [
+        "B",
+        "b"
+      ],
+      "validatorType": "choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "MATH10-M8-O04"
+      ],
+      "competency": "mathematical_reasoning",
+      "cognitiveLevel": "recognition",
+      "estimatedSeconds": 25
+    },
+    {
+      "id": "math10-bn-2025-ck2-q12",
+      "subjectId": "math",
+      "topicId": "math10-t8",
+      "questionTypeId": "math10-qt14",
+      "content": "Trong mặt phẳng tọa độ $Oxy$, đường thẳng nào sau đây song song với trục $Ox$?",
+      "options": [
+        "A. $d_1: 2y - 1 = 0$.",
+        "B. $d_2: 2x - 3 = 0$.",
+        "C. $d_3: x - y = 0$.",
+        "D. $d_4: x + 2y = 0$."
+      ],
+      "responseType": "single_choice",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Bắc Ninh",
+      "year": 2025,
+      "correctAnswer": "A",
+      "acceptedAnswers": [
+        "A",
+        "a"
+      ],
+      "validatorType": "choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "MATH10-M8-O01"
+      ],
+      "competency": "mathematical_reasoning",
+      "cognitiveLevel": "understanding",
+      "estimatedSeconds": 35
+    },
+    {
+      "id": "math10-bn-2025-ck2-q13",
+      "subjectId": "math",
+      "topicId": "math10-t9",
+      "questionTypeId": "math10-qt13",
+      "content": "Gieo một con xúc xắc cân đối và đồng chất $2$ lần liên tiếp. Trong mỗi ý a), b), c), d) chọn Đúng hoặc Sai:",
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "Bắc Ninh",
+      "year": 2025,
+      "responseType": "true_false_cluster",
+      "points": 1,
+      "outcomeIds": [
+        "MATH10-M7-O03"
+      ],
+      "competency": "mathematical_problem_solving",
+      "cognitiveLevel": "understanding",
+      "estimatedSeconds": 120,
+      "correctAnswer": "a: Đ; b: Đ; c: S; d: Đ",
+      "acceptedAnswers": [
+        "a: Đ; b: Đ; c: S; d: Đ",
+        "ĐĐSĐ",
+        "DDSD"
+      ],
+      "validatorType": "exact",
+      "answerSchema": {
+        "type": "true-false-cluster",
+        "proofImageRequired": false,
+        "autoCheckMode": "exact",
+        "scoringMode": "per_field",
+        "fieldWeights": {
+          "a": 1,
+          "b": 1,
+          "c": 1,
+          "d": 1
+        },
+        "fields": [
+          {
+            "key": "a",
+            "label": "a) Số phần tử của không gian mẫu bằng $36$.",
+            "valueType": "choice",
+            "required": true
+          },
+          {
+            "key": "b",
+            "label": "b) Xác suất để tích số chấm xuất hiện của hai lần gieo bằng $12$ là $\\dfrac{1}{9}$.",
+            "valueType": "choice",
+            "required": true
+          },
+          {
+            "key": "c",
+            "label": "c) Xác suất để tổng số chấm xuất hiện của hai lần gieo lớn hơn $9$ là $\\dfrac{1}{4}$.",
+            "valueType": "choice",
+            "required": true
+          },
+          {
+            "key": "d",
+            "label": "d) Xác suất để số chấm xuất hiện trong hai lần gieo là khác nhau bằng $\\dfrac{5}{6}$.",
+            "valueType": "choice",
+            "required": true
+          }
+        ]
+      },
+      "correctFinalAnswer": {
+        "a": "Đ",
+        "b": "Đ",
+        "c": "S",
+        "d": "Đ"
+      },
+      "acceptedFinalAnswers": [
+        {
+          "a": "Đ",
+          "b": "Đ",
+          "c": "S",
+          "d": "Đ"
+        },
+        {
+          "a": "D",
+          "b": "D",
+          "c": "S",
+          "d": "D"
+        }
+      ]
+    },
+    {
+      "id": "math10-bn-2025-ck2-q14",
+      "subjectId": "math",
+      "topicId": "math10-t8",
+      "questionTypeId": "math10-qt16",
+      "content": "Để chụp toàn cảnh, người ta có thể sử dụng một gương hypebol. Máy ảnh được hướng về phía đỉnh của gương và tâm quang học của máy ảnh được đặt tại một tiêu điểm của gương (tham khảo hình vẽ). Trong mặt phẳng tọa độ $Oxy$, mặt cắt của gương là một đường cong hypebol $(H): \\dfrac{x^2}{16} - \\dfrac{y^2}{9} = 1$. Trong mỗi ý a), b), c), d) chọn Đúng hoặc Sai:",
+      "media": [
+        {
+          "id": "math10-bn-2025-ck2-q14-img",
+          "type": "diagram",
+          "src": "exams/grade10/math/math10-bn-2025-ck2/diagrams/bn-2025-p2-q2-hyperbola-mirror.svg",
+          "alt": "Hình minh họa gương hypebol trên hệ trục tọa độ Oxy có đỉnh A1(-4; 0), tiêu điểm F1(-5; 0) và máy ảnh đặt tâm quang học tại tiêu điểm F2(5; 0)",
+          "caption": "Mặt cắt gương hypebol (H) và vị trí tâm quang học máy ảnh tại tiêu điểm F2.",
+          "width": 640,
+          "height": 380
+        }
+      ],
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "Bắc Ninh",
+      "year": 2025,
+      "responseType": "true_false_cluster",
+      "points": 1,
+      "outcomeIds": [
+        "MATH10-M8-O04"
+      ],
+      "competency": "mathematical_modeling",
+      "cognitiveLevel": "understanding",
+      "estimatedSeconds": 120,
+      "correctAnswer": "a: Đ; b: Đ; c: Đ; d: S",
+      "acceptedAnswers": [
+        "a: Đ; b: Đ; c: Đ; d: S",
+        "ĐĐĐS",
+        "DDDS"
+      ],
+      "validatorType": "exact",
+      "answerSchema": {
+        "type": "true-false-cluster",
+        "proofImageRequired": false,
+        "autoCheckMode": "exact",
+        "scoringMode": "per_field",
+        "fieldWeights": {
+          "a": 1,
+          "b": 1,
+          "c": 1,
+          "d": 1
+        },
+        "fields": [
+          {
+            "key": "a",
+            "label": "a) $(H)$ có một tiêu điểm là $F_1(-5; 0)$.",
+            "valueType": "choice",
+            "required": true
+          },
+          {
+            "key": "b",
+            "label": "b) $(H)$ đi qua điểm $A_1(-4; 0)$.",
+            "valueType": "choice",
+            "required": true
+          },
+          {
+            "key": "c",
+            "label": "c) $(H)$ đi qua điểm $M\\left(\\dfrac{20}{3}; 4\\right)$.",
+            "valueType": "choice",
+            "required": true
+          },
+          {
+            "key": "d",
+            "label": "d) Tiêu cự của hypebol $(H)$ bằng $16$.",
+            "valueType": "choice",
+            "required": true
+          }
+        ]
+      },
+      "correctFinalAnswer": {
+        "a": "Đ",
+        "b": "Đ",
+        "c": "Đ",
+        "d": "S"
+      },
+      "acceptedFinalAnswers": [
+        {
+          "a": "Đ",
+          "b": "Đ",
+          "c": "Đ",
+          "d": "S"
+        },
+        {
+          "a": "D",
+          "b": "D",
+          "c": "D",
+          "d": "S"
+        }
+      ]
+    },
+    {
+      "id": "math10-bn-2025-ck2-q15",
+      "subjectId": "math",
+      "topicId": "math10-t7",
+      "questionTypeId": "math10-qt12",
+      "content": "**Câu 1 (1,5 điểm):** Thống kê thời gian tự học ở nhà trong một ngày của $40$ học sinh ở một trường THPT được cho bởi bảng số liệu như sau:\n\n| Thời gian (giờ) | 1 | 1,5 | 2 | 2,5 | 3 | 3,5 | 4 | 4,5 | 5 |\n| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |\n| Số lượng học sinh | 4 | 6 | 8 | 2 | 3 | 2 | 5 | 8 | 2 |\n\na) Tính thời gian trung bình học sinh tự học ở nhà trong mẫu số liệu trên.\n\nb) Tìm khoảng tứ phân vị của mẫu số liệu trên.",
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "Bắc Ninh",
+      "year": 2025,
+      "responseType": "constructed_response",
+      "points": 1.5,
+      "outcomeIds": [
+        "MATH10-M7-O02"
+      ],
+      "competency": "mathematical_problem_solving",
+      "cognitiveLevel": "application",
+      "estimatedSeconds": 240,
+      "correctAnswer": "a) 2,9 giờ; b) 2,5 giờ",
+      "acceptedAnswers": [
+        "a) 2,9 giờ; b) 2,5 giờ"
+      ],
+      "validatorType": "manual"
+    },
+    {
+      "id": "math10-bn-2025-ck2-q16",
+      "subjectId": "math",
+      "topicId": "math10-t9",
+      "questionTypeId": "math10-qt13",
+      "content": "**Câu 2 (1,0 điểm):** Một học sinh lên bảng ghi ngẫu nhiên một số tự nhiên trong nửa khoảng $[15; 85)$. Tính xác suất của các biến cố sau:\n\na) $A$: “Số tự nhiên mà bạn đó ghi là số chẵn”.\n\nb) $B$: “Số tự nhiên mà bạn đó ghi có chữ số hàng chục lớn hơn chữ số hàng đơn vị”.",
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "Bắc Ninh",
+      "year": 2025,
+      "responseType": "constructed_response",
+      "points": 1,
+      "outcomeIds": [
+        "MATH10-M7-O03"
+      ],
+      "competency": "mathematical_problem_solving",
+      "cognitiveLevel": "application",
+      "estimatedSeconds": 180,
+      "correctAnswer": "a) P(A) = 1/2; b) P(B) = 16/35",
+      "acceptedAnswers": [
+        "a) P(A) = 1/2; b) P(B) = 16/35"
+      ],
+      "validatorType": "manual"
+    },
+    {
+      "id": "math10-bn-2025-ck2-q17",
+      "subjectId": "math",
+      "topicId": "math10-t8",
+      "questionTypeId": "math10-qt15",
+      "content": "**Câu 3 (2,0 điểm):** Trong mặt phẳng tọa độ $Oxy$, cho đường thẳng $d: x + y - 3 = 0$ và điểm $M(-1; 3)$.\n\na) Tính khoảng cách từ điểm $M$ đến đường thẳng $d$.\n\nb) Lập phương trình tổng quát của đường thẳng $\\Delta$ biết $\\Delta$ đi qua điểm $M$ và $N(-3; -1)$.\n\nc) Lập phương trình đường tròn $(C)$ biết tâm $I$ của đường tròn $(C)$ nằm trên đường thẳng $d$ và $(C)$ tiếp xúc với đường thẳng $\\Delta$ tại điểm $M$.",
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "Bắc Ninh",
+      "year": 2025,
+      "responseType": "constructed_response",
+      "points": 2,
+      "outcomeIds": [
+        "MATH10-M8-O03"
+      ],
+      "competency": "mathematical_problem_solving",
+      "cognitiveLevel": "application",
+      "estimatedSeconds": 300,
+      "correctAnswer": "a) d(M, d) = sqrt(2)/2; b) Δ: 2x - y + 5 = 0; c) (C): (x - 1)^2 + (y - 2)^2 = 5",
+      "acceptedAnswers": [
+        "a) d(M, d) = sqrt(2)/2; b) Δ: 2x - y + 5 = 0; c) (C): (x - 1)^2 + (y - 2)^2 = 5"
+      ],
+      "validatorType": "manual"
+    },
+    {
+      "id": "math10-bn-2025-ck2-q18",
+      "subjectId": "math",
+      "topicId": "math10-t9",
+      "questionTypeId": "math10-qt13",
+      "content": "**Câu 4 (0,5 điểm):** Một chiếc hộp đựng $8$ viên bi màu trắng và được đánh số từ $1$ đến $8$; $9$ viên bi màu xanh được đánh số từ $1$ đến $9$ và $10$ viên bi màu đỏ được đánh số từ $1$ đến $10$. Lấy ngẫu nhiên $3$ viên bi trong hộp trên. Tính xác suất để $3$ viên bi được chọn có số ghi trên đó đôi một khác nhau.",
+      "difficulty": "hard",
+      "sourceType": "official_exam",
+      "province": "Bắc Ninh",
+      "year": 2025,
+      "responseType": "constructed_response",
+      "points": 0.5,
+      "outcomeIds": [
+        "MATH10-M7-O03"
+      ],
+      "competency": "mathematical_problem_solving",
+      "cognitiveLevel": "application",
+      "estimatedSeconds": 300,
+      "correctAnswer": "P(A) = 772/975",
+      "acceptedAnswers": [
+        "P(A) = 772/975"
+      ],
+      "validatorType": "manual"
+    }
+  ],
+  "solutions": [
+    {
+      "id": "sol-math10-bn-2025-ck2-q01",
+      "questionId": "math10-bn-2025-ck2-q01",
+      "recognition": "Áp dụng quy tắc nhân cho chuỗi công đoạn chọn liên tiếp.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Áp dụng quy tắc nhân",
+          "explanation": "Chọn $1$ món ăn sáng có $5$ cách, chọn $1$ món tráng miệng có $2$ cách, chọn $1$ đồ uống có $3$ cách. Theo quy tắc nhân, số cách chọn một khẩu phần ăn là $5 \\cdot 2 \\cdot 3 = 30$ cách."
+        }
+      ],
+      "finalAnswer": "B",
+      "commonMistakes": [
+        "Dùng quy tắc cộng ($5 + 2 + 3 = 10$) thay vì quy tắc nhân."
+      ],
+      "reviewSuggestions": [
+        "Phân biệt công đoạn liên tiếp (dùng quy tắc nhân) với các phương án loại trừ nhau (dùng quy tắc cộng)."
+      ]
+    },
+    {
+      "id": "sol-math10-bn-2025-ck2-q02",
+      "questionId": "math10-bn-2025-ck2-q02",
+      "recognition": "Sử dụng công thức xác suất của biến cố đối.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Tính xác suất lấy bóng xanh",
+          "explanation": "Vì hộp chỉ có hai loại bóng đỏ và xanh nên biến cố “lấy được bóng xanh” là biến cố đối của biến cố “lấy được bóng đỏ”. Do đó $P(\\text{xanh}) = 1 - P(\\text{đỏ}) = 1 - 0{,}28 = 0{,}72$."
+        }
+      ],
+      "finalAnswer": "A",
+      "commonMistakes": [
+        "Nhầm hai biến cố có xác suất bằng nhau ($0{,}28$)."
+      ],
+      "reviewSuggestions": [
+        "Ghi nhớ công thức biến cố đối $P(\\overline{A}) = 1 - P(A)$."
+      ]
+    },
+    {
+      "id": "sol-math10-bn-2025-ck2-q03",
+      "questionId": "math10-bn-2025-ck2-q03",
+      "recognition": "Đếm số hoán vị của $10$ phần tử phân biệt.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Áp dụng công thức hoán vị",
+          "explanation": "Mỗi cách chia $10$ phần quà khác nhau cho $10$ học sinh (mỗi bạn nhận $1$ phần quà) tương ứng với một hoán vị của $10$ phần tử. Do đó có $P_{10} = 10!$ cách."
+        }
+      ],
+      "finalAnswer": "D",
+      "commonMistakes": [
+        "Nhầm với phép chọn có lặp $10^{10}$ hoặc nhân đơn giản $10 \\cdot 10 = 100$."
+      ],
+      "reviewSuggestions": [
+        "Xếp hết $n$ phần tử phân biệt vào $n$ vị trí phân biệt luôn cho $n!$ cách."
+      ]
+    },
+    {
+      "id": "sol-math10-bn-2025-ck2-q04",
+      "questionId": "math10-bn-2025-ck2-q04",
+      "recognition": "Chọn $1$ nam và $1$ nữ rồi áp dụng quy tắc nhân.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Đếm theo hai công đoạn",
+          "explanation": "Để có $2$ bạn gồm cả nam và nữ, ta chọn $1$ bạn nam trong $6$ nam ($C_6^1$ cách) và chọn $1$ bạn nữ trong $6$ nữ ($C_6^1$ cách). Theo quy tắc nhân có $C_6^1 \\cdot C_6^1 = (C_6^1)^2$ cách."
+        }
+      ],
+      "finalAnswer": "A",
+      "commonMistakes": [
+        "Dùng quy tắc cộng thành $2C_6^1$ thay vì nhân hai công đoạn."
+      ],
+      "reviewSuggestions": [
+        "Chữ “và” giữa hai công đoạn chọn độc lập thường dẫn tới phép nhân."
+      ]
+    },
+    {
+      "id": "sol-math10-bn-2025-ck2-q05",
+      "questionId": "math10-bn-2025-ck2-q05",
+      "recognition": "Nhận diện tính chất cơ bản của xác suất cổ điển và biến cố đối.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Kiểm tra từng khẳng định",
+          "explanation": "Với mọi biến cố $A$, ta có $0 \\le P(A) \\le 1$, $P(A) = \\dfrac{n(A)}{n(\\Omega)}$ và $P(A) + P(\\overline{A}) = 1$. Do đó chỉ có khẳng định C đúng."
+        }
+      ],
+      "finalAnswer": "C",
+      "commonMistakes": [
+        "Nhầm công thức xác suất bị đảo ngược thành $\\dfrac{n(\\Omega)}{n(A)}$."
+      ],
+      "reviewSuggestions": [
+        "Luôn nhớ $0 \\le P(A) \\le 1$ và tổng xác suất của biến cố với biến cố đối bằng $1$."
+      ]
+    },
+    {
+      "id": "sol-math10-bn-2025-ck2-q06",
+      "questionId": "math10-bn-2025-ck2-q06",
+      "recognition": "Đếm số số hạng trong khai triển nhị thức Newton $(a + b)^n$.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Áp dụng tính chất số số hạng",
+          "explanation": "Khai triển nhị thức $(a + b)^n$ có đúng $n + 1$ số hạng. Với $n = 5$, khai triển $(2x - 1)^5$ có $5 + 1 = 6$ số hạng."
+        }
+      ],
+      "finalAnswer": "C",
+      "commonMistakes": [
+        "Nhầm số số hạng bằng đúng số mũ $5$."
+      ],
+      "reviewSuggestions": [
+        "Khai triển $(a+b)^n$ chạy chỉ số $k$ từ $0$ đến $n$ nên luôn có $n + 1$ số hạng."
+      ]
+    },
+    {
+      "id": "sol-math10-bn-2025-ck2-q07",
+      "questionId": "math10-bn-2025-ck2-q07",
+      "recognition": "Áp dụng quy tắc quy tròn số gần đúng với độ chính xác $d$.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Xác định hàng quy tròn",
+          "explanation": "Vì độ chính xác $d = 0{,}01$ (chữ số khác $0$ đầu tiên ở hàng phần trăm) nên ta quy tròn số $27{,}2471$ đến hàng cao hơn liền kề là hàng phần chục. Chữ số ngay sau hàng phần chục là $4 < 5$ nên giữ nguyên chữ số hàng phần chục, được $27{,}2$."
+        }
+      ],
+      "finalAnswer": "B",
+      "commonMistakes": [
+        "Làm tròn thẳng đến hàng phần trăm ($27{,}25$) do nhầm độ chính xác $d$ với hàng quy tròn."
+      ],
+      "reviewSuggestions": [
+        "Với $d = 0{,}01$ luôn phải quy tròn đến hàng phần chục; với $d = 0{,}001$ quy tròn đến hàng phần trăm."
+      ]
+    },
+    {
+      "id": "sol-math10-bn-2025-ck2-q08",
+      "questionId": "math10-bn-2025-ck2-q08",
+      "recognition": "Đọc mốt từ bảng tần số.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Tìm giá trị có tần số lớn nhất",
+          "explanation": "Trong bảng tần số, tần số lớn nhất là $18$, ứng với điểm số $9$. Vậy mốt của mẫu số liệu là $M_O = 9$."
+        }
+      ],
+      "finalAnswer": "D",
+      "commonMistakes": [
+        "Chọn nhầm tần số lớn nhất ($18$) thay vì giá trị của dấu hiệu ($9$)."
+      ],
+      "reviewSuggestions": [
+        "Mốt là GIÁ TRỊ xuất hiện nhiều nhất, không phải SỐ LẦN xuất hiện."
+      ]
+    },
+    {
+      "id": "sol-math10-bn-2025-ck2-q09",
+      "questionId": "math10-bn-2025-ck2-q09",
+      "recognition": "Tính khoảng biến thiên $R = x_{\\max} - x_{\\min}$.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Tìm giá trị lớn nhất và nhỏ nhất",
+          "explanation": "Trong mẫu số liệu, giá trị lớn nhất là $x_{\\max} = 1{,}82$ và giá trị nhỏ nhất là $x_{\\min} = 1{,}53$. Khoảng biến thiên là $R = 1{,}82 - 1{,}53 = 0{,}29$."
+        }
+      ],
+      "finalAnswer": "D",
+      "commonMistakes": [
+        "Lấy hiệu giữa số cuối và số đầu chưa sắp xếp ($1{,}82 - 1{,}67 = 0{,}15$)."
+      ],
+      "reviewSuggestions": [
+        "Luôn rà soát toàn bộ mẫu số liệu để tìm đúng $x_{\\max}$ và $x_{\\min}$ trước khi trừ."
+      ]
+    },
+    {
+      "id": "sol-math10-bn-2025-ck2-q10",
+      "questionId": "math10-bn-2025-ck2-q10",
+      "recognition": "Dùng công thức tọa độ vectơ $\\overrightarrow{AB} = (x_B - x_A; y_B - y_A)$.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Tìm tọa độ điểm $B$",
+          "explanation": "Ta có $\\begin{cases} x_B = x_A + 3 = -2 + 3 = 1 \\\\ y_B = y_A + 1 = 5 + 1 = 6 \\end{cases}$. Vậy $B(1; 6)$."
+        }
+      ],
+      "finalAnswer": "A",
+      "commonMistakes": [
+        "Tính nhầm $A - \\overrightarrow{AB}$ thành $(-5; 4)$."
+      ],
+      "reviewSuggestions": [
+        "Công thức chuẩn: tọa độ ngọn = tọa độ gốc + tọa độ vectơ."
+      ]
+    },
+    {
+      "id": "sol-math10-bn-2025-ck2-q11",
+      "questionId": "math10-bn-2025-ck2-q11",
+      "recognition": "Nhận dạng phương trình chính tắc của elip $\\dfrac{x^2}{a^2} + \\dfrac{y^2}{b^2} = 1$ với $a > b > 0$.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Kiểm tra dạng phương trình và điều kiện $a > b > 0$",
+          "explanation": "Phương trình B: $\\dfrac{x^2}{5^2} + \\dfrac{y^2}{3^2} = 1$ đúng dạng chính tắc với $a = 5 > b = 3 > 0$. Phương án A có $2 < 5$, phương án C là đường thẳng, phương án D là hypebol."
+        }
+      ],
+      "finalAnswer": "B",
+      "commonMistakes": [
+        "Chọn phương án A do quên điều kiện $a > b > 0$ (mẫu dưới $x^2$ phải lớn hơn mẫu dưới $y^2$)."
+      ],
+      "reviewSuggestions": [
+        "Elip chính tắc có dấu $+$ và $a^2 > b^2$; hypebol có dấu $-$."
+      ]
+    },
+    {
+      "id": "sol-math10-bn-2025-ck2-q12",
+      "questionId": "math10-bn-2025-ck2-q12",
+      "recognition": "Nhận dạng đường thẳng song song với trục hoành $Ox$.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Kiểm tra phương trình dạng $y = y_0$ ($y_0 \\neq 0$)",
+          "explanation": "Đường thẳng song song với trục $Ox$ có dạng $y = y_0$ với $y_0 \\neq 0$. Phương trình $d_1: 2y - 1 = 0 \\Leftrightarrow y = \\dfrac{1}{2}$ thỏa mãn điều kiện này."
+        }
+      ],
+      "finalAnswer": "A",
+      "commonMistakes": [
+        "Nhầm giữa đường thẳng song song $Ox$ ($y = y_0$) với song song $Oy$ ($x = x_0$)."
+      ],
+      "reviewSuggestions": [
+        "Đường song song $Ox$ có tung độ không đổi ($y = y_0$); đường song song $Oy$ có hoành độ không đổi ($x = x_0$)."
+      ]
+    },
+    {
+      "id": "sol-math10-bn-2025-ck2-q13",
+      "questionId": "math10-bn-2025-ck2-q13",
+      "recognition": "Tính xác suất cổ điển khi gieo một con xúc xắc cân đối $2$ lần liên tiếp.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Không gian mẫu và biến cố tích bằng $12$",
+          "explanation": "- Mỗi lần gieo có $6$ kết quả đồng khả năng nên $n(\\Omega) = 6 \\cdot 6 = 36$ (a Đúng).\n- Các cặp có tích bằng $12$: $(2; 6), (3; 4), (4; 3), (6; 2)$ gồm $4$ kết quả. Xác suất là $\\dfrac{4}{36} = \\dfrac{1}{9}$ (b Đúng)."
+        },
+        {
+          "order": 2,
+          "title": "Biến cố tổng lớn hơn $9$ và hai lần khác nhau",
+          "explanation": "- Tổng lớn hơn $9$ (bằng $10, 11$ hoặc $12$): $(4; 6), (5; 5), (6; 4), (5; 6), (6; 5), (6; 6)$ gồm $6$ kết quả. Xác suất là $\\dfrac{6}{36} = \\dfrac{1}{6} \\neq \\dfrac{1}{4}$ (c Sai).\n- Hai lần gieo ra số chấm giống nhau có $6$ kết quả $(1;1), \\dots, (6;6)$, nên biến cố đối (khác nhau) có xác suất $1 - \\dfrac{6}{36} = \\dfrac{5}{6}$ (d Đúng)."
+        }
+      ],
+      "finalAnswer": "a) Đúng, b) Đúng, c) Sai, d) Đúng",
+      "commonMistakes": [
+        "Quên tính cả cặp đảo thứ tự như $(2; 6)$ và $(6; 2)$ khi liệt kê kết quả.",
+        "Lấy nhầm “lớn hơn $9$” thành “lớn hơn hoặc bằng $9$”."
+      ],
+      "reviewSuggestions": [
+        "Với xúc xắc gieo $2$ lần, luôn phân biệt thứ tự lần 1 và lần 2; kiểm tra kỹ dấu $>$ và $\\ge$."
+      ]
+    },
+    {
+      "id": "sol-math10-bn-2025-ck2-q14",
+      "questionId": "math10-bn-2025-ck2-q14",
+      "recognition": "Đọc các yếu tố đặc trưng của hypebol chính tắc $(H): \\dfrac{x^2}{16} - \\dfrac{y^2}{9} = 1$.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Tính $a, b, c$ và kiểm tra tiêu điểm, đỉnh",
+          "explanation": "Từ $(H): \\dfrac{x^2}{16} - \\dfrac{y^2}{9} = 1$, ta có $a^2 = 16 \\Rightarrow a = 4$, $b^2 = 9 \\Rightarrow b = 3$, và $c = \\sqrt{a^2 + b^2} = \\sqrt{16 + 9} = 5$.\n- Hai tiêu điểm là $F_1(-5; 0)$ và $F_2(5; 0)$ (a Đúng).\n- Thay $A_1(-4; 0)$ vào $(H)$: $\\dfrac{(-4)^2}{16} - \\dfrac{0^2}{9} = 1$ thỏa mãn (b Đúng)."
+        },
+        {
+          "order": 2,
+          "title": "Kiểm tra điểm $M$ và tiêu cự",
+          "explanation": "- Thay $M\\left(\\dfrac{20}{3}; 4\\right)$ vào $(H)$: $\\dfrac{400/9}{16} - \\dfrac{16}{9} = \\dfrac{25}{9} - \\dfrac{16}{9} = \\dfrac{9}{9} = 1$ thỏa mãn (c Đúng).\n- Tiêu cự của hypebol là $2c = 2 \\cdot 5 = 10 \\neq 16$ (d Sai)."
+        }
+      ],
+      "finalAnswer": "a) Đúng, b) Đúng, c) Đúng, d) Sai",
+      "commonMistakes": [
+        "Nhầm công thức tiêu cự hypebol thành $c^2 = a^2 - b^2$ (của elip) hoặc nhầm $a^2 = 16$ thành tiêu cự."
+      ],
+      "reviewSuggestions": [
+        "Nhớ rõ: với hypebol $c^2 = a^2 + b^2$ và tiêu cự luôn bằng $2c$."
+      ]
+    },
+    {
+      "id": "sol-math10-bn-2025-ck2-q15",
+      "questionId": "math10-bn-2025-ck2-q15",
+      "recognition": "Tính số trung bình và khoảng tứ phân vị từ bảng tần số.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "a) Tính thời gian trung bình tự học ở nhà (0,75 điểm)",
+          "explanation": "Tổng số học sinh là $n = 4 + 6 + 8 + 2 + 3 + 2 + 5 + 8 + 2 = 40$.\nThời gian trung bình học sinh tự học ở nhà là:\n$$\\bar{x} = \\dfrac{1\\cdot 4 + 1{,}5\\cdot 6 + 2\\cdot 8 + 2{,}5\\cdot 2 + 3\\cdot 3 + 3{,}5\\cdot 2 + 4\\cdot 5 + 4{,}5\\cdot 8 + 5\\cdot 2}{40} = \\dfrac{116}{40} = 2{,}9 \\text{ (giờ)}.$$"
+        },
+        {
+          "order": 2,
+          "title": "b) Tìm các tứ phân vị và khoảng tứ phân vị (0,75 điểm)",
+          "explanation": "Mẫu số liệu đã sắp xếp không giảm gồm $40$ giá trị:\n- Nửa số liệu bên trái gồm $20$ giá trị (từ vị trí $1$ đến $20$): giá trị thứ $10$ là $1{,}5$ và giá trị thứ $11$ là $2$, nên $Q_1 = \\dfrac{1{,}5 + 2}{2} = 1{,}75$.\n- Nửa số liệu bên phải gồm $20$ giá trị (từ vị trí $21$ đến $40$): giá trị thứ $30$ là $4$ và giá trị thứ $31$ là $4{,}5$, nên $Q_3 = \\dfrac{4 + 4{,}5}{2} = 4{,}25$.\nKhoảng tứ phân vị của mẫu số liệu là: $\\Delta_Q = Q_3 - Q_1 = 4{,}25 - 1{,}75 = 2{,}5$ (giờ)."
+        }
+      ],
+      "finalAnswer": "a) 2,9 giờ; b) 2,5 giờ",
+      "commonMistakes": [
+        "Chia cho $9$ (số cột giá trị) thay vì $40$ (cỡ mẫu).",
+        "Xác định sai vị trí $Q_1, Q_3$ khi tần số tích lũy đi qua mốc $10, 11$ và $30, 31$."
+      ],
+      "reviewSuggestions": [
+        "Lập thêm dòng tần số tích lũy để xác định chính xác giá trị tại các vị trí trung vị của hai nửa mẫu."
+      ],
+      "rubric": [
+        {
+          "id": "bn-tl1-r1",
+          "description": "Thiết lập đúng biểu thức tính thời gian trung bình $\\bar{x} = \\dfrac{1\\cdot 4 + 1{,}5\\cdot 6 + 2\\cdot 8 + 2{,}5\\cdot 2 + 3\\cdot 3 + 3{,}5\\cdot 2 + 4\\cdot 5 + 4{,}5\\cdot 8 + 5\\cdot 2}{40}$",
+          "points": 0.25,
+          "evidence": [
+            "Biểu thức tổng tích chia cỡ mẫu 40 chính xác"
+          ]
+        },
+        {
+          "id": "bn-tl1-r2",
+          "description": "Tính đúng giá trị $\\bar{x} = 2{,}9$",
+          "points": 0.5,
+          "evidence": [
+            "Kết quả trung bình bằng 2,9"
+          ]
+        },
+        {
+          "id": "bn-tl1-r3",
+          "description": "Tìm đúng tứ phân vị thứ nhất $Q_1 = \\dfrac{1{,}5 + 2}{2} = 1{,}75$ và thứ ba $Q_3 = \\dfrac{4 + 4{,}5}{2} = 4{,}25$",
+          "points": 0.5,
+          "evidence": [
+            "Đúng cả Q1 = 1,75 và Q3 = 4,25"
+          ]
+        },
+        {
+          "id": "bn-tl1-r4",
+          "description": "Tính đúng khoảng tứ phân vị $\\Delta_Q = Q_3 - Q_1 = 4{,}25 - 1{,}75 = 2{,}5$",
+          "points": 0.25,
+          "evidence": [
+            "Kết quả khoảng tứ phân vị bằng 2,5"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sol-math10-bn-2025-ck2-q16",
+      "questionId": "math10-bn-2025-ck2-q16",
+      "recognition": "Đếm các số tự nhiên thỏa mãn điều kiện trong nửa khoảng $[15; 85)$ và tính xác suất cổ điển.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "a) Không gian mẫu và xác suất biến cố $A$ (0,5 điểm)",
+          "explanation": "Các số tự nhiên trong nửa khoảng $[15; 85)$ là $15; 16; \\dots; 84$. Số phần tử của không gian mẫu là $n(\\Omega) = 84 - 15 + 1 = 70$.\nBiến cố $A = \\{16; 18; 20; \\dots; 84\\}$ có số phần tử là $n(A) = \\dfrac{84 - 16}{2} + 1 = 35$.\nXác suất của biến cố $A$ là $P(A) = \\dfrac{n(A)}{n(\\Omega)} = \\dfrac{35}{70} = \\dfrac{1}{2}$."
+        },
+        {
+          "order": 2,
+          "title": "b) Đếm theo chữ số hàng chục và tính xác suất biến cố $B$ (0,5 điểm)",
+          "explanation": "Xét các số tự nhiên trong $[15; 85)$ có chữ số hàng chục lớn hơn chữ số hàng đơn vị:\n- Hàng chục là $1$: không có số nào ($15$ đến $19$).\n- Hàng chục là $2$: $20; 21$ ($2$ số).\n- Hàng chục là $3$: $30; 31; 32$ ($3$ số).\n- Hàng chục là $4, 5, 6, 7$: lần lượt có $4, 5, 6, 7$ số.\n- Hàng chục là $8$: $80; 81; 82; 83; 84$ ($5$ số, vì không lấy $85$).\nVậy $n(B) = 2 + 3 + 4 + 5 + 6 + 7 + 5 = 32$.\nXác suất của biến cố $B$ là $P(B) = \\dfrac{n(B)}{n(\\Omega)} = \\dfrac{32}{70} = \\dfrac{16}{35}$."
+        }
+      ],
+      "finalAnswer": "a) P(A) = 1/2; b) P(B) = 16/35",
+      "commonMistakes": [
+        "Lấy cả số $85$ vào không gian mẫu (ra $n(\\Omega) = 71$).",
+        "Đếm sai số lượng ở hàng chục $8$ (quên loại $85; 86; 87$)."
+      ],
+      "reviewSuggestions": [
+        "Nửa khoảng $[15; 85)$ lấy $15$ nhưng không lấy $85$, do đó số tự nhiên lớn nhất là $84$."
+      ],
+      "rubric": [
+        {
+          "id": "bn-tl2-r1",
+          "description": "Tính đúng $n(\\Omega) = 70$, $n(A) = 35$ và xác suất $P(A) = \\dfrac{1}{2}$",
+          "points": 0.5,
+          "evidence": [
+            "Đủ không gian mẫu, n(A) = 35 và P(A) = 1/2"
+          ]
+        },
+        {
+          "id": "bn-tl2-r2",
+          "description": "Liệt kê/đếm đúng theo chữ số hàng chục để được $n(B) = 2 + 3 + 4 + 5 + 6 + 7 + 5 = 32$ và tính $P(B) = \\dfrac{16}{35}$",
+          "points": 0.5,
+          "evidence": [
+            "Đếm đúng n(B) = 32 và rút gọn P(B) = 16/35"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sol-math10-bn-2025-ck2-q17",
+      "questionId": "math10-bn-2025-ck2-q17",
+      "recognition": "Vận dụng công thức khoảng cách, lập phương trình đường thẳng và đường tròn tiếp xúc với đường thẳng tại một điểm.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "a) Tính khoảng cách từ $M$ đến $d$ (0,75 điểm)",
+          "explanation": "Với $M(-1; 3)$ và $d: x + y - 3 = 0$:\n$$d(M, d) = \\dfrac{|-1 + 3 - 3|}{\\sqrt{1^2 + 1^2}} = \\dfrac{1}{\\sqrt{2}} = \\dfrac{\\sqrt{2}}{2}.$$"
+        },
+        {
+          "order": 2,
+          "title": "b) Lập phương trình tổng quát đường thẳng $\\Delta$ (0,75 điểm)",
+          "explanation": "Một vectơ chỉ phương của $\\Delta$ là $\\overrightarrow{MN} = (-2; -4)$. Suy ra một vectơ pháp tuyến của $\\Delta$ là $\\vec{n} = (2; -1)$.\nPhương trình tổng quát của $\\Delta$ đi qua $M(-1; 3)$:\n$$2(x + 1) - 1(y - 3) = 0 \\Leftrightarrow 2x - y + 5 = 0.$$"
+        },
+        {
+          "order": 3,
+          "title": "c) Lập phương trình đường tròn $(C)$ (0,5 điểm)",
+          "explanation": "Gọi $d'$ là đường thẳng đi qua $M(-1; 3)$ và vuông góc với $\\Delta$. Dạng phương trình $d': x + 2y + c = 0$.\nDo $M \\in d'$ nên $-1 + 6 + c = 0 \\Leftrightarrow c = -5$, suy ra $d': x + 2y - 5 = 0$.\nVì tâm $I$ nằm trên $d$ và $(C)$ tiếp xúc với $\\Delta$ tại $M$ nên $I = d \\cap d'$. Giải hệ $\\begin{cases} x + y - 3 = 0 \\\\ x + 2y - 5 = 0 \\end{cases} \\Leftrightarrow \\begin{cases} x = 1 \\\\ y = 2 \\end{cases} \\Rightarrow I(1; 2)$.\nBán kính đường tròn là $R = IM = \\sqrt{(-1 - 1)^2 + (3 - 2)^2} = \\sqrt{5}$.\nVậy phương trình đường tròn $(C)$ là $(x - 1)^2 + (y - 2)^2 = 5$."
+        }
+      ],
+      "finalAnswer": "a) d(M, d) = sqrt(2)/2; b) Δ: 2x - y + 5 = 0; c) (C): (x - 1)^2 + (y - 2)^2 = 5",
+      "commonMistakes": [
+        "Quên dấu giá trị tuyệt đối hoặc căn bậc hai ở mẫu công thức khoảng cách.",
+        "Dùng $\\overrightarrow{MN}$ làm vectơ pháp tuyến thay vì chỉ phương.",
+        "Viết vế phải phương trình đường tròn là $\\sqrt{5}$ thay vì $R^2 = 5$."
+      ],
+      "reviewSuggestions": [
+        "Khi đường tròn $(C)$ tiếp xúc với $\\Delta$ tại $M$, tâm $I$ luôn nằm trên đường thẳng $d'$ qua $M$ và vuông góc với $\\Delta$."
+      ],
+      "rubric": [
+        {
+          "id": "bn-tl3-r1",
+          "description": "Tính đúng khoảng cách $d(M, d) = \\dfrac{|-1 + 3 - 3|}{\\sqrt{1^2 + 1^2}} = \\dfrac{\\sqrt{2}}{2}$",
+          "points": 0.75,
+          "evidence": [
+            "Áp dụng đúng công thức khoảng cách và ra kết quả sqrt(2)/2"
+          ]
+        },
+        {
+          "id": "bn-tl3-r2",
+          "description": "Tìm đúng vectơ chỉ phương $\\overrightarrow{MN} = (-2; -4)$ và suy ra vectơ pháp tuyến $\\vec{n} = (2; -1)$ của $\\Delta$",
+          "points": 0.25,
+          "evidence": [
+            "Đúng VTCP và VTPT của đường thẳng Δ"
+          ]
+        },
+        {
+          "id": "bn-tl3-r3",
+          "description": "Viết đúng phương trình tổng quát $\\Delta: 2(x + 1) - 1(y - 3) = 0$",
+          "points": 0.25,
+          "evidence": [
+            "Thế đúng điểm M và VTPT vào phương trình đường thẳng"
+          ]
+        },
+        {
+          "id": "bn-tl3-r4",
+          "description": "Rút gọn đúng phương trình $\\Delta: 2x - y + 5 = 0$",
+          "points": 0.25,
+          "evidence": [
+            "Phương trình rút gọn 2x - y + 5 = 0"
+          ]
+        },
+        {
+          "id": "bn-tl3-r5",
+          "description": "Lập đúng $d': x + 2y - 5 = 0$ qua $M$ vuông góc $\\Delta$ và giải hệ tìm tâm $I = d \\cap d' = (1; 2)$",
+          "points": 0.25,
+          "evidence": [
+            "Tìm đúng tâm I(1; 2)"
+          ]
+        },
+        {
+          "id": "bn-tl3-r6",
+          "description": "Tính bán kính $R = IM = \\sqrt{5}$ và kết luận phương trình đường tròn $(C): (x - 1)^2 + (y - 2)^2 = 5$",
+          "points": 0.25,
+          "evidence": [
+            "Đúng R = sqrt(5) và phương trình (C)"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sol-math10-bn-2025-ck2-q18",
+      "questionId": "math10-bn-2025-ck2-q18",
+      "recognition": "Bài toán xác suất kết hợp tổ hợp và phân chia trường hợp theo màu bi để đảm bảo các số đôi một khác nhau.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Tính không gian mẫu và chia $3$ trường hợp màu (0,25 điểm)",
+          "explanation": "Tổng số bi trong hộp là $8 + 9 + 10 = 27$ viên. Số phần tử của không gian mẫu là $n(\\Omega) = C_{27}^3 = 2925$.\nGọi biến cố $A$: “$3$ viên bi được chọn có số đôi một khác nhau”.\n- TH1: Cả $3$ viên cùng màu (trắng, xanh hoặc đỏ): các viên cùng màu vốn đã đánh số khác nhau nên có $C_8^3 + C_9^3 + C_{10}^3 = 56 + 84 + 120 = 260$ cách.\n- TH2: $3$ viên có đúng $2$ màu khác nhau (trắng–xanh; xanh–đỏ; đỏ–trắng):\n  - Trắng và xanh: $C_8^1 \\cdot C_8^2 + C_8^2 \\cdot C_7^1 = 224 + 196 = 420$ cách.\n  - Xanh và đỏ: $C_9^1 \\cdot C_9^2 + C_9^2 \\cdot C_8^1 = 324 + 288 = 612$ cách.\n  - Trắng và đỏ: $C_8^1 \\cdot C_9^2 + C_8^2 \\cdot C_8^1 = 288 + 224 = 512$ cách.\n  Tổng số cách của TH2 là $420 + 612 + 512 = 1544$ cách.\n- TH3: $3$ viên mỗi viên một màu: chọn bi trắng ($8$ cách), chọn bi xanh khác số bi trắng ($8$ cách), chọn bi đỏ khác hai số đã chọn ($8$ cách), có $C_8^1 \\cdot C_8^1 \\cdot C_8^1 = 512$ cách."
+        },
+        {
+          "order": 2,
+          "title": "Tính xác suất biến cố $A$ (0,25 điểm)",
+          "explanation": "Số phần tử của biến cố $A$ là $n(A) = 260 + 1544 + 512 = 2316$.\nXác suất cần tìm là $P(A) = \\dfrac{n(A)}{n(\\Omega)} = \\dfrac{2316}{2925} = \\dfrac{772}{975}$."
+        }
+      ],
+      "finalAnswer": "P(A) = 772/975",
+      "commonMistakes": [
+        "Quên trừ đi các số trùng nhau khi chọn bi xanh hoặc bi đỏ ở trường hợp khác màu.",
+        "Nhầm thứ tự tính số cách của các cặp màu (trắng 1..8, xanh 1..9, đỏ 1..10)."
+      ],
+      "reviewSuggestions": [
+        "Có thể kiểm chứng bằng cách đếm trực tiếp theo bộ $3$ số phân biệt từ $\\{1; \\dots; 10\\}$: bộ nằm trong $\\{1; \\dots; 8\\}$ có $C_8^3 \\cdot 3^3 = 1512$ cách; chứa $9$ nhưng không chứa $10$ có $C_8^2 \\cdot 3^2 \\cdot 2 = 504$ cách; chứa $10$ nhưng không chứa $9$ có $C_8^2 \\cdot 3^2 \\cdot 1 = 252$ cách; chứa cả $9$ và $10$ có $8 \\cdot 3 \\cdot 2 \\cdot 1 = 48$ cách. Tổng là $1512 + 504 + 252 + 48 = 2316$ cách."
+      ],
+      "rubric": [
+        {
+          "id": "bn-tl4-r1",
+          "description": "Tính đúng $n(\\Omega) = C_{27}^3 = 2925$ và đếm đúng số cách trong cả $3$ trường hợp (TH1: $260$; TH2: $1544$; TH3: $512$)",
+          "points": 0.25,
+          "evidence": [
+            "Đúng n(Ω) = 2925 và cả ba trường hợp 260, 1544, 512"
+          ]
+        },
+        {
+          "id": "bn-tl4-r2",
+          "description": "Tính đúng $n(A) = 2316$ và xác suất $P(A) = \\dfrac{2316}{2925} = \\dfrac{772}{975}$",
+          "points": 0.25,
+          "evidence": [
+            "Kết quả n(A) = 2316 và P(A) = 772/975"
+          ]
+        }
+      ]
+    }
+  ]
+}

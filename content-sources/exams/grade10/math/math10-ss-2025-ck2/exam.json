@@ -1,0 +1,1466 @@
+{
+  "schemaVersion": "1.0.0",
+  "exam": {
+    "id": "math10-ss-2025-ck2",
+    "subjectId": "math",
+    "title": "Kiểm tra Cuối học kỳ II",
+    "duration": 90,
+    "kind": "final",
+    "focus": "mixed",
+    "semester": 2,
+    "province": "Hà Nội",
+    "sourceOrganization": "Trường THPT Sóc Sơn",
+    "academicYear": "2024–2025",
+    "examOrigin": "official_reference",
+    "scopeTopicIds": [
+      "math10-t3",
+      "math10-t6",
+      "math10-t8",
+      "math10-t9"
+    ],
+    "totalPoints": 10,
+    "formCode": "1001",
+    "blueprintId": "math10-blueprint-ss-2025-ck2",
+    "assessmentVersion": "1.0.0",
+    "resultReleasePolicy": "after_submit",
+    "sourceDocuments": [
+      {
+        "id": "page-1",
+        "label": "Trang 1",
+        "path": "exams/grade10/math/math10-ss-2025-ck2/page-1.webp",
+        "kind": "exam_page",
+        "pageNumber": 1
+      },
+      {
+        "id": "page-2",
+        "label": "Trang 2",
+        "path": "exams/grade10/math/math10-ss-2025-ck2/page-2.webp",
+        "kind": "exam_page",
+        "pageNumber": 2
+      },
+      {
+        "id": "page-3",
+        "label": "Trang 3",
+        "path": "exams/grade10/math/math10-ss-2025-ck2/page-3.webp",
+        "kind": "exam_page",
+        "pageNumber": 3
+      }
+    ],
+    "instructions": [
+      "Đề thi Học kì 2 Trường THPT Sóc Sơn (Sở GD&ĐT Hà Nội) năm học 2024–2025 – Mã đề 1001.",
+      "Phần I–III. Trắc nghiệm (7,0 điểm): 12 câu nhiều phương án lựa chọn (3,0đ), 2 câu Đúng/Sai (2,0đ) và 4 câu trả lời ngắn (2,0đ).",
+      "Phần IV. Tự luận (3,0 điểm): 3 câu tự luận. Học sinh trình bày ra giấy, nhập tóm tắt hoặc tải ảnh bài làm và tự đối chiếu hướng dẫn chấm sau khi nộp."
+    ],
+    "questionIds": [
+      "math10-ss-2025-ck2-q01",
+      "math10-ss-2025-ck2-q02",
+      "math10-ss-2025-ck2-q03",
+      "math10-ss-2025-ck2-q04",
+      "math10-ss-2025-ck2-q05",
+      "math10-ss-2025-ck2-q06",
+      "math10-ss-2025-ck2-q07",
+      "math10-ss-2025-ck2-q08",
+      "math10-ss-2025-ck2-q09",
+      "math10-ss-2025-ck2-q10",
+      "math10-ss-2025-ck2-q11",
+      "math10-ss-2025-ck2-q12",
+      "math10-ss-2025-ck2-q13",
+      "math10-ss-2025-ck2-q14",
+      "math10-ss-2025-ck2-q15",
+      "math10-ss-2025-ck2-q16",
+      "math10-ss-2025-ck2-q17",
+      "math10-ss-2025-ck2-q18",
+      "math10-ss-2025-ck2-q19",
+      "math10-ss-2025-ck2-q20",
+      "math10-ss-2025-ck2-q21"
+    ],
+    "createdAt": "2026-12-23T14:20:00.000Z",
+    "dataSource": "r2",
+    "externalDataPath": "exams/grade10/math/math10-ss-2025-ck2/exam.json"
+  },
+  "blueprint": {
+    "id": "math10-blueprint-ss-2025-ck2",
+    "subjectId": "math",
+    "title": "Đề kiểm tra Cuối học kì II – Trường THPT Sóc Sơn (2024–2025)",
+    "kind": "final",
+    "focus": "mixed",
+    "semester": 2,
+    "duration": 90,
+    "totalPoints": 10,
+    "scopeTopicIds": [
+      "math10-t3",
+      "math10-t6",
+      "math10-t8",
+      "math10-t9"
+    ],
+    "topicWeights": {
+      "math10-t3": 0.125,
+      "math10-t6": 0.325,
+      "math10-t8": 0.4,
+      "math10-t9": 0.15
+    },
+    "outcomeIds": [
+      "MATH10-M6-O02",
+      "MATH10-M8-O01",
+      "MATH10-M8-O04",
+      "MATH10-M6-O03",
+      "MATH10-M3-O02",
+      "MATH10-M6-O01",
+      "MATH10-M8-O03",
+      "MATH10-M7-O03",
+      "MATH10-M3-O04",
+      "MATH10-M3-O06",
+      "MATH10-M8-O02"
+    ],
+    "competencyWeights": {
+      "mathematical_reasoning": 0.25,
+      "mathematical_problem_solving": 0.575,
+      "mathematical_modeling": 0.175
+    },
+    "difficultyWeights": {
+      "easy": 0.25,
+      "medium": 0.7,
+      "hard": 0.05
+    },
+    "sections": [
+      {
+        "id": "mcq",
+        "title": "Phần I. Trắc nghiệm nhiều phương án lựa chọn",
+        "itemCount": 12,
+        "points": 3,
+        "responseType": "multiple_choice"
+      },
+      {
+        "id": "tf",
+        "title": "Phần II. Trắc nghiệm Đúng/Sai",
+        "itemCount": 2,
+        "points": 2,
+        "responseType": "true_false_cluster"
+      },
+      {
+        "id": "short",
+        "title": "Phần III. Trả lời ngắn",
+        "itemCount": 4,
+        "points": 2,
+        "responseType": "short_answer"
+      },
+      {
+        "id": "essay",
+        "title": "Phần IV. Tự luận",
+        "itemCount": 3,
+        "points": 3,
+        "responseType": "constructed_response"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "math10-ss-2025-ck2-q01",
+      "subjectId": "math",
+      "topicId": "math10-t6",
+      "questionTypeId": "math10-qt9",
+      "content": "Số cách xếp $5$ học sinh ngồi vào một dãy gồm $8$ chiếc ghế kê thành hàng ngang bằng",
+      "options": [
+        "A. $C_8^5$.",
+        "B. $5!$.",
+        "C. $A_8^5$.",
+        "D. $8!$."
+      ],
+      "responseType": "single_choice",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Hà Nội",
+      "year": 2025,
+      "correctAnswer": "C",
+      "acceptedAnswers": [
+        "C",
+        "c"
+      ],
+      "validatorType": "choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "MATH10-M6-O02"
+      ],
+      "competency": "mathematical_problem_solving",
+      "cognitiveLevel": "recognition",
+      "estimatedSeconds": 30
+    },
+    {
+      "id": "math10-ss-2025-ck2-q02",
+      "subjectId": "math",
+      "topicId": "math10-t8",
+      "questionTypeId": "math10-qt14",
+      "content": "Trong mặt phẳng $Oxy$, cho điểm $A(1; 2)$ và đường thẳng $d : x + 2y - 3 = 0$. Đường thẳng đi qua điểm $A$ và song song với đường thẳng $d$ có phương trình là",
+      "options": [
+        "A. $x + 2y - 1 = 0$.",
+        "B. $2x - y = 0$.",
+        "C. $x + 2y - 5 = 0$.",
+        "D. $2x - y - 5 = 0$."
+      ],
+      "responseType": "single_choice",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Hà Nội",
+      "year": 2025,
+      "correctAnswer": "C",
+      "acceptedAnswers": [
+        "C",
+        "c"
+      ],
+      "validatorType": "choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "MATH10-M8-O01"
+      ],
+      "competency": "mathematical_problem_solving",
+      "cognitiveLevel": "understanding",
+      "estimatedSeconds": 40
+    },
+    {
+      "id": "math10-ss-2025-ck2-q03",
+      "subjectId": "math",
+      "topicId": "math10-t8",
+      "questionTypeId": "math10-qt16",
+      "content": "Tiêu điểm của parabol $y^2 = \\sqrt{3}x$ là",
+      "options": [
+        "A. $F\\left(-\\dfrac{\\sqrt{3}}{2}; 0\\right)$.",
+        "B. $F\\left(-\\dfrac{\\sqrt{3}}{4}; 0\\right)$.",
+        "C. $F\\left(\\dfrac{\\sqrt{3}}{2}; 0\\right)$.",
+        "D. $F\\left(\\dfrac{\\sqrt{3}}{4}; 0\\right)$."
+      ],
+      "responseType": "single_choice",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Hà Nội",
+      "year": 2025,
+      "correctAnswer": "D",
+      "acceptedAnswers": [
+        "D",
+        "d"
+      ],
+      "validatorType": "choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "MATH10-M8-O04"
+      ],
+      "competency": "mathematical_reasoning",
+      "cognitiveLevel": "recognition",
+      "estimatedSeconds": 35
+    },
+    {
+      "id": "math10-ss-2025-ck2-q04",
+      "subjectId": "math",
+      "topicId": "math10-t6",
+      "questionTypeId": "math10-qt10",
+      "content": "Khai triển biểu thức $(x^2 + 2y)^5$ là",
+      "options": [
+        "A. $x^{10} + 10x^8y + 40x^6y^2 + 80x^4y^3 + 80x^2y^4 + 32y^5$.",
+        "B. $32x^{10} + 80x^8y + 80x^6y^2 + 40x^4y^3 + 10x^2y^4 + y^5$.",
+        "C. $32x^{10} - 80x^8y + 80x^6y^2 - 40x^4y^3 + 10x^2y^4 - y^5$.",
+        "D. $x^{10} - 10x^8y + 40x^6y^2 - 80x^4y^3 + 80x^2y^4 - 32y^5$."
+      ],
+      "responseType": "single_choice",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Hà Nội",
+      "year": 2025,
+      "correctAnswer": "A",
+      "acceptedAnswers": [
+        "A",
+        "a"
+      ],
+      "validatorType": "choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "MATH10-M6-O03"
+      ],
+      "competency": "mathematical_problem_solving",
+      "cognitiveLevel": "understanding",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "math10-ss-2025-ck2-q05",
+      "subjectId": "math",
+      "topicId": "math10-t3",
+      "questionTypeId": "math10-qt4",
+      "content": "Cho parabol $(P) : y = ax^2 + bx + c$ đi qua điểm $A(0; 3)$ và có đỉnh $I(-1; 2)$. Tính $S = a + b + c$.",
+      "options": [
+        "A. $-6$.",
+        "B. $5$.",
+        "C. $-5$.",
+        "D. $6$."
+      ],
+      "responseType": "single_choice",
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "Hà Nội",
+      "year": 2025,
+      "correctAnswer": "D",
+      "acceptedAnswers": [
+        "D",
+        "d"
+      ],
+      "validatorType": "choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "MATH10-M3-O02"
+      ],
+      "competency": "mathematical_problem_solving",
+      "cognitiveLevel": "understanding",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "math10-ss-2025-ck2-q06",
+      "subjectId": "math",
+      "topicId": "math10-t6",
+      "questionTypeId": "math10-qt8",
+      "content": "Một tổ có $6$ học sinh nữ và $8$ học sinh nam. Hỏi có bao nhiêu cách chọn ngẫu nhiên một học sinh của tổ đó đi trực nhật?",
+      "options": [
+        "A. $8$.",
+        "B. $28$.",
+        "C. $48$.",
+        "D. $14$."
+      ],
+      "responseType": "single_choice",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Hà Nội",
+      "year": 2025,
+      "correctAnswer": "D",
+      "acceptedAnswers": [
+        "D",
+        "d"
+      ],
+      "validatorType": "choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "MATH10-M6-O01"
+      ],
+      "competency": "mathematical_reasoning",
+      "cognitiveLevel": "recognition",
+      "estimatedSeconds": 25
+    },
+    {
+      "id": "math10-ss-2025-ck2-q07",
+      "subjectId": "math",
+      "topicId": "math10-t8",
+      "questionTypeId": "math10-qt15",
+      "content": "Trong mặt phẳng $Oxy$, cho đường tròn $(C) : (x - 2)^2 + (y + 4)^2 = 16$. Đường tròn $(C)$ có toạ độ tâm $I$ và bán kính $R$ bằng",
+      "options": [
+        "A. $I(2; -4); R = 4$.",
+        "B. $I(-2; 4); R = 4$.",
+        "C. $I(-2; 4); R = 16$.",
+        "D. $I(2; -4); R = 16$."
+      ],
+      "responseType": "single_choice",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Hà Nội",
+      "year": 2025,
+      "correctAnswer": "A",
+      "acceptedAnswers": [
+        "A",
+        "a"
+      ],
+      "validatorType": "choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "MATH10-M8-O03"
+      ],
+      "competency": "mathematical_reasoning",
+      "cognitiveLevel": "recognition",
+      "estimatedSeconds": 25
+    },
+    {
+      "id": "math10-ss-2025-ck2-q08",
+      "subjectId": "math",
+      "topicId": "math10-t9",
+      "questionTypeId": "math10-qt13",
+      "content": "Biết rằng biến cố $A$ liên quan đến một phép thử nào đó có xác suất là $\\dfrac{1}{5}$. Xác suất của biến cố $\\overline{A}$ là",
+      "options": [
+        "A. $\\dfrac{5}{1}$.",
+        "B. $\\dfrac{2}{5}$.",
+        "C. $\\dfrac{4}{5}$.",
+        "D. $-\\dfrac{1}{5}$."
+      ],
+      "responseType": "single_choice",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Hà Nội",
+      "year": 2025,
+      "correctAnswer": "C",
+      "acceptedAnswers": [
+        "C",
+        "c"
+      ],
+      "validatorType": "choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "MATH10-M7-O03"
+      ],
+      "competency": "mathematical_reasoning",
+      "cognitiveLevel": "recognition",
+      "estimatedSeconds": 25
+    },
+    {
+      "id": "math10-ss-2025-ck2-q09",
+      "subjectId": "math",
+      "topicId": "math10-t9",
+      "questionTypeId": "math10-qt13",
+      "content": "Khi gieo một đồng tiền (có hai mặt $S, N$) cân đối và đồng chất hai lần. Không gian mẫu của phép thử là:",
+      "options": [
+        "A. $\\{SS, NN, SN\\}$.",
+        "B. $\\{SS, NN, SN, NS\\}$.",
+        "C. $\\{S, N\\}$.",
+        "D. $\\{SS, NN, NS\\}$."
+      ],
+      "responseType": "single_choice",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Hà Nội",
+      "year": 2025,
+      "correctAnswer": "B",
+      "acceptedAnswers": [
+        "B",
+        "b"
+      ],
+      "validatorType": "choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "MATH10-M7-O03"
+      ],
+      "competency": "mathematical_reasoning",
+      "cognitiveLevel": "recognition",
+      "estimatedSeconds": 25
+    },
+    {
+      "id": "math10-ss-2025-ck2-q10",
+      "subjectId": "math",
+      "topicId": "math10-t3",
+      "questionTypeId": "math10-qt20",
+      "content": "Cho tam thức bậc hai $y = f(x)$ có bảng xét dấu như hình sau. Nhận xét nào sau đây đúng về dấu của tam thức bậc hai trên?",
+      "media": [
+        {
+          "id": "ss-2025-p1-q10-sign-table",
+          "src": "exams/grade10/math/math10-ss-2025-ck2/diagrams/ss-2025-p1-q10-sign-table.svg",
+          "alt": "Bảng xét dấu tam thức bậc hai y = f(x) có nghiệm x = -1 và x = 3: mang dấu + trên (-∞; -1), dấu - trên (-1; 3), dấu + trên (3; +∞).",
+          "type": "diagram",
+          "width": 640,
+          "height": 176
+        }
+      ],
+      "options": [
+        "A. $f(x) > 0, \\forall x \\in (3; +\\infty)$.",
+        "B. $f(x) < 0, \\forall x \\in (-\\infty; -1)$.",
+        "C. $f(x) < 0, \\forall x \\in (-1; 4)$.",
+        "D. $f(x) > 0, \\forall x \\in (-1; +\\infty)$."
+      ],
+      "responseType": "single_choice",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Hà Nội",
+      "year": 2025,
+      "correctAnswer": "A",
+      "acceptedAnswers": [
+        "A",
+        "a"
+      ],
+      "validatorType": "choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "MATH10-M3-O04"
+      ],
+      "competency": "mathematical_reasoning",
+      "cognitiveLevel": "recognition",
+      "estimatedSeconds": 30
+    },
+    {
+      "id": "math10-ss-2025-ck2-q11",
+      "subjectId": "math",
+      "topicId": "math10-t8",
+      "questionTypeId": "math10-qt16",
+      "content": "Trong mặt phẳng tọa độ $Oxy$, xác định phương trình chính tắc của elip biết elip có hai tiêu điểm $F_1(-2; 0)$, $F_2(2; 0)$ và đi qua $M(0; \\sqrt{32})$.",
+      "options": [
+        "A. $\\dfrac{x^2}{144} + \\dfrac{y^2}{4} = 1$.",
+        "B. $\\dfrac{x^2}{36} + \\dfrac{y^2}{4} = 1$.",
+        "C. $\\dfrac{x^2}{36} + \\dfrac{y^2}{32} = 0$.",
+        "D. $\\dfrac{x^2}{36} + \\dfrac{y^2}{32} = 1$."
+      ],
+      "responseType": "single_choice",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Hà Nội",
+      "year": 2025,
+      "correctAnswer": "D",
+      "acceptedAnswers": [
+        "D",
+        "d"
+      ],
+      "validatorType": "choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "MATH10-M8-O04"
+      ],
+      "competency": "mathematical_problem_solving",
+      "cognitiveLevel": "understanding",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "math10-ss-2025-ck2-q12",
+      "subjectId": "math",
+      "topicId": "math10-t3",
+      "questionTypeId": "math10-qt23",
+      "content": "Bác An có một mảnh đất hình tam giác vuông có cạnh huyền bằng $100\\text{ m}$. Bác đã dùng $240\\text{ m}$ hàng rào để rào mảnh đất và trồng hoa. Biết mỗi mét vuông trồng hoa hết $10\\,000$ đồng. Tính số tiền bác An đầu tư để trồng hoa (đơn vị là triệu đồng).",
+      "options": [
+        "A. $48$.",
+        "B. $24$.",
+        "C. $46$.",
+        "D. $47{,}5$."
+      ],
+      "responseType": "single_choice",
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "Hà Nội",
+      "year": 2025,
+      "correctAnswer": "B",
+      "acceptedAnswers": [
+        "B",
+        "b"
+      ],
+      "validatorType": "choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "MATH10-M3-O06"
+      ],
+      "competency": "mathematical_modeling",
+      "cognitiveLevel": "application",
+      "estimatedSeconds": 90
+    },
+    {
+      "id": "math10-ss-2025-ck2-q13",
+      "subjectId": "math",
+      "topicId": "math10-t6",
+      "questionTypeId": "math10-qt9",
+      "content": "Có $5$ bông hồng vàng, $4$ bông hồng đỏ (mỗi bông đều khác nhau về hình dáng). Một người cần chọn một bó bông từ số bông này. Trong mỗi ý a), b), c), d) chọn Đúng hoặc Sai:",
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "Hà Nội",
+      "year": 2025,
+      "responseType": "true_false_cluster",
+      "points": 1,
+      "outcomeIds": [
+        "MATH10-M6-O02",
+        "MATH10-M7-O03"
+      ],
+      "competency": "mathematical_problem_solving",
+      "cognitiveLevel": "understanding",
+      "estimatedSeconds": 150,
+      "correctAnswer": "a: Đ; b: S; c: S; d: Đ",
+      "acceptedAnswers": [
+        "a: Đ; b: S; c: S; d: Đ",
+        "ĐSSĐ",
+        "DSSD"
+      ],
+      "validatorType": "exact",
+      "answerSchema": {
+        "type": "true-false-cluster",
+        "proofImageRequired": false,
+        "autoCheckMode": "exact",
+        "scoringMode": "per_field",
+        "fieldWeights": {
+          "a": 1,
+          "b": 1,
+          "c": 1,
+          "d": 1
+        },
+        "fields": [
+          {
+            "key": "a",
+            "label": "a) Số cách chọn $4$ bông tùy ý là $126$ cách.",
+            "valueType": "choice",
+            "required": true
+          },
+          {
+            "key": "b",
+            "label": "b) Số cách chọn $4$ bông, trong đó có ít nhất $3$ bông hồng vàng là $40$ cách.",
+            "valueType": "choice",
+            "required": true
+          },
+          {
+            "key": "c",
+            "label": "c) Số cách chọn $4$ bông mà số bông mỗi màu bằng nhau là $50$ cách.",
+            "valueType": "choice",
+            "required": true
+          },
+          {
+            "key": "d",
+            "label": "d) Xác suất để chọn $4$ bông có đủ hai màu là $\\dfrac{20}{21}$.",
+            "valueType": "choice",
+            "required": true
+          }
+        ]
+      },
+      "correctFinalAnswer": {
+        "a": "Đ",
+        "b": "S",
+        "c": "S",
+        "d": "Đ"
+      },
+      "acceptedFinalAnswers": [
+        {
+          "a": "Đ",
+          "b": "S",
+          "c": "S",
+          "d": "Đ"
+        },
+        {
+          "a": "D",
+          "b": "S",
+          "c": "S",
+          "d": "D"
+        }
+      ]
+    },
+    {
+      "id": "math10-ss-2025-ck2-q14",
+      "subjectId": "math",
+      "topicId": "math10-t8",
+      "questionTypeId": "math10-qt16",
+      "content": "Trong mặt phẳng $Oxy$, cho đường thẳng $\\Delta : 3x - 4y + 3 = 0$ và elip $(E) : \\dfrac{x^2}{16} + \\dfrac{y^2}{9} = 1$. Các khẳng định sau đúng hay sai?",
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "Hà Nội",
+      "year": 2025,
+      "responseType": "true_false_cluster",
+      "points": 1,
+      "outcomeIds": [
+        "MATH10-M8-O04",
+        "MATH10-M8-O03",
+        "MATH10-M8-O01",
+        "MATH10-M8-O02"
+      ],
+      "competency": "mathematical_reasoning",
+      "cognitiveLevel": "understanding",
+      "estimatedSeconds": 180,
+      "correctAnswer": "a: Đ; b: Đ; c: S; d: Đ",
+      "acceptedAnswers": [
+        "a: Đ; b: Đ; c: S; d: Đ",
+        "ĐĐSĐ",
+        "DDSD"
+      ],
+      "validatorType": "exact",
+      "answerSchema": {
+        "type": "true-false-cluster",
+        "proofImageRequired": false,
+        "autoCheckMode": "exact",
+        "scoringMode": "per_field",
+        "fieldWeights": {
+          "a": 1,
+          "b": 1,
+          "c": 1,
+          "d": 1
+        },
+        "fields": [
+          {
+            "key": "a",
+            "label": "a) Cho $M$ là điểm thuộc $(E)$ thoả mãn $MF_1 + 2MF_2 = 11$. Khi đó $2MF_1 + MF_2 = 13$.",
+            "valueType": "choice",
+            "required": true
+          },
+          {
+            "key": "b",
+            "label": "b) Đường tròn tâm $A(1; -1)$ tiếp xúc với $\\Delta$ có phương trình là $(x - 1)^2 + (y + 1)^2 = 4$.",
+            "valueType": "choice",
+            "required": true
+          },
+          {
+            "key": "c",
+            "label": "c) Một vectơ chỉ phương của $\\Delta$ là $\\vec{u} = (-4; 3)$.",
+            "valueType": "choice",
+            "required": true
+          },
+          {
+            "key": "d",
+            "label": "d) Đường thẳng $d : 4x + 3y - 1 = 0$ vuông góc với đường thẳng $\\Delta$.",
+            "valueType": "choice",
+            "required": true
+          }
+        ]
+      },
+      "correctFinalAnswer": {
+        "a": "Đ",
+        "b": "Đ",
+        "c": "S",
+        "d": "Đ"
+      },
+      "acceptedFinalAnswers": [
+        {
+          "a": "Đ",
+          "b": "Đ",
+          "c": "S",
+          "d": "Đ"
+        },
+        {
+          "a": "D",
+          "b": "D",
+          "c": "S",
+          "d": "D"
+        }
+      ]
+    },
+    {
+      "id": "math10-ss-2025-ck2-q15",
+      "subjectId": "math",
+      "topicId": "math10-t8",
+      "questionTypeId": "math10-qt16",
+      "content": "Một gương lõm có mặt cắt hình parabol như hình vẽ dưới, có tiêu điểm cách đỉnh $5\\text{ cm}$, bề sâu của gương là $15\\text{ cm}$. Xét trong hệ tọa độ $Oxy$ với đơn vị đo tương ứng $1\\text{ cm}$. Tính khoảng cách $AB$ (kết quả làm tròn đến hàng phần mười).",
+      "media": [
+        {
+          "id": "ss-2025-p3-q1-mirror",
+          "src": "exams/grade10/math/math10-ss-2025-ck2/diagrams/ss-2025-p3-q1-mirror.svg",
+          "alt": "Mặt cắt gương lõm hình parabol đỉnh O(0; 0), trục đối xứng Ox, mở sang phải, bề sâu 15 cm, miệng gương là đoạn thẳng đứng AB.",
+          "type": "diagram",
+          "width": 560,
+          "height": 420
+        }
+      ],
+      "difficulty": "hard",
+      "sourceType": "official_exam",
+      "province": "Hà Nội",
+      "year": 2025,
+      "responseType": "short_answer",
+      "points": 0.5,
+      "outcomeIds": [
+        "MATH10-M8-O04"
+      ],
+      "competency": "mathematical_modeling",
+      "cognitiveLevel": "application",
+      "estimatedSeconds": 180,
+      "correctAnswer": "34,6",
+      "acceptedAnswers": [
+        "34,6",
+        "34.6"
+      ],
+      "validatorType": "number"
+    },
+    {
+      "id": "math10-ss-2025-ck2-q16",
+      "subjectId": "math",
+      "topicId": "math10-t8",
+      "questionTypeId": "math10-qt14",
+      "content": "Trong mặt phẳng $Oxy$, đường thẳng $\\Delta$ đi qua điểm $A(-5; 2)$ và vuông góc với đường thẳng $d : \\begin{cases} x = 2 + t \\\\ y = -3 - 2t \\end{cases}$ có phương trình $2x + by + c = 0$. Tính $b + c$.",
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "Hà Nội",
+      "year": 2025,
+      "responseType": "short_answer",
+      "points": 0.5,
+      "outcomeIds": [
+        "MATH10-M8-O01"
+      ],
+      "competency": "mathematical_problem_solving",
+      "cognitiveLevel": "understanding",
+      "estimatedSeconds": 120,
+      "correctAnswer": "14",
+      "acceptedAnswers": [
+        "14"
+      ],
+      "validatorType": "number"
+    },
+    {
+      "id": "math10-ss-2025-ck2-q17",
+      "subjectId": "math",
+      "topicId": "math10-t6",
+      "questionTypeId": "math10-qt9",
+      "content": "Một hộp chứa $7$ quả cầu màu đỏ khác nhau và $5$ quả cầu màu xanh khác nhau. Có bao nhiêu cách chọn ra $3$ quả cầu khác màu phải có đủ $2$ màu?",
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "Hà Nội",
+      "year": 2025,
+      "responseType": "short_answer",
+      "points": 0.5,
+      "outcomeIds": [
+        "MATH10-M6-O02"
+      ],
+      "competency": "mathematical_problem_solving",
+      "cognitiveLevel": "application",
+      "estimatedSeconds": 100,
+      "correctAnswer": "175",
+      "acceptedAnswers": [
+        "175"
+      ],
+      "validatorType": "number"
+    },
+    {
+      "id": "math10-ss-2025-ck2-q18",
+      "subjectId": "math",
+      "topicId": "math10-t3",
+      "questionTypeId": "math10-qt23",
+      "content": "Tính $A = 4x_1 + 3x_2$ với $x_1; x_2$ ($x_1 < x_2$) là các nghiệm của phương trình $\\sqrt{x^2 - 3x + 5} = \\sqrt{-2x^2 + 4x + 1}$.",
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "Hà Nội",
+      "year": 2025,
+      "responseType": "short_answer",
+      "points": 0.5,
+      "outcomeIds": [
+        "MATH10-M3-O06"
+      ],
+      "competency": "mathematical_problem_solving",
+      "cognitiveLevel": "understanding",
+      "estimatedSeconds": 120,
+      "correctAnswer": "8",
+      "acceptedAnswers": [
+        "8"
+      ],
+      "validatorType": "number"
+    },
+    {
+      "id": "math10-ss-2025-ck2-q19",
+      "subjectId": "math",
+      "topicId": "math10-t6",
+      "questionTypeId": "math10-qt10",
+      "content": "**Câu 1 (1,0 điểm):** Tìm hệ số của số hạng chứa $x^4$ trong khai triển biểu thức $\\left(x^2 + \\dfrac{2}{x}\\right)^5, x \\ne 0$.",
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "Hà Nội",
+      "year": 2025,
+      "responseType": "constructed_response",
+      "points": 1,
+      "outcomeIds": [
+        "MATH10-M6-O03"
+      ],
+      "competency": "mathematical_problem_solving",
+      "cognitiveLevel": "application",
+      "estimatedSeconds": 180,
+      "correctAnswer": "40",
+      "acceptedAnswers": [
+        "40"
+      ],
+      "validatorType": "manual"
+    },
+    {
+      "id": "math10-ss-2025-ck2-q20",
+      "subjectId": "math",
+      "topicId": "math10-t9",
+      "questionTypeId": "math10-qt13",
+      "content": "**Câu 2 (1,0 điểm):** Một hộp đựng $12$ viên bi khác nhau, trong đó có $7$ viên bi màu đỏ và $5$ viên bi màu xanh. Lấy ngẫu nhiên $3$ viên bi. Tính xác suất để lấy được ít nhất $2$ viên bi màu đỏ.",
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "Hà Nội",
+      "year": 2025,
+      "responseType": "constructed_response",
+      "points": 1,
+      "outcomeIds": [
+        "MATH10-M7-O03"
+      ],
+      "competency": "mathematical_problem_solving",
+      "cognitiveLevel": "application",
+      "estimatedSeconds": 240,
+      "correctAnswer": "7/11",
+      "acceptedAnswers": [
+        "7/11"
+      ],
+      "validatorType": "manual"
+    },
+    {
+      "id": "math10-ss-2025-ck2-q21",
+      "subjectId": "math",
+      "topicId": "math10-t8",
+      "questionTypeId": "math10-qt15",
+      "content": "**Câu 3 (1,0 điểm):** Hình vẽ bên mô phỏng một trạm thu phát sóng điện thoại di động đặt ở vị trí $I$ có tọa độ $(3; -1)$ trong mặt phẳng tọa độ (đơn vị trên hai trục là ki-lô-mét).\na) Lập phương trình đường tròn mô tả ranh giới bên ngoài của vùng phủ sóng, biết rằng trạm thu phát sóng được thiết kế với bán kính phủ sóng $3\\text{ km}$.\nb) Nếu người dùng điện thoại ở vị trí $A$ có tọa độ $(2; 2)$ thì có thể sử dụng dịch vụ của trạm này không? Giải thích.",
+      "media": [
+        {
+          "id": "ss-2025-p4-q3-cell-tower",
+          "src": "exams/grade10/math/math10-ss-2025-ck2/diagrams/ss-2025-p4-q3-cell-tower.svg",
+          "alt": "Hệ trục tọa độ Oxy (đơn vị km) mô phỏng vùng phủ sóng hình tròn tâm I(3; -1), bán kính 3 km, tiếp xúc trục tung tại B(0; -1).",
+          "type": "diagram",
+          "width": 640,
+          "height": 460
+        }
+      ],
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "Hà Nội",
+      "year": 2025,
+      "responseType": "constructed_response",
+      "points": 1,
+      "outcomeIds": [
+        "MATH10-M8-O03"
+      ],
+      "competency": "mathematical_modeling",
+      "cognitiveLevel": "application",
+      "estimatedSeconds": 240,
+      "correctAnswer": "a) (x - 3)^2 + (y + 1)^2 = 9; b) Không, vì IA = √10 > 3 = R.",
+      "acceptedAnswers": [
+        "a) (x - 3)^2 + (y + 1)^2 = 9; b) Không, vì IA = √10 > 3 = R."
+      ],
+      "validatorType": "manual"
+    }
+  ],
+  "solutions": [
+    {
+      "id": "sol-math10-ss-2025-ck2-q01",
+      "questionId": "math10-ss-2025-ck2-q01",
+      "recognition": "Đếm số cách xếp $5$ phần tử vào $8$ vị trí có phân biệt thứ tự (chỉnh hợp).",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Áp dụng công thức chỉnh hợp",
+          "explanation": "Mỗi cách xếp $5$ học sinh vào $5$ chiếc ghế trong dãy $8$ ghế kê thành hàng ngang là một chỉnh hợp chập $5$ của $8$ phần tử, nên có $A_8^5$ cách."
+        }
+      ],
+      "finalAnswer": "C",
+      "commonMistakes": [
+        "Nhầm với tổ hợp $C_8^5$ khi bỏ quên yếu tố thứ tự chỗ ngồi."
+      ],
+      "reviewSuggestions": [
+        "Xếp người vào ghế có phân biệt vị trí nên luôn dùng chỉnh hợp $A_n^k$."
+      ]
+    },
+    {
+      "id": "sol-math10-ss-2025-ck2-q02",
+      "questionId": "math10-ss-2025-ck2-q02",
+      "recognition": "Lập phương trình đường thẳng đi qua một điểm và song song với đường thẳng cho trước.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Xác định dạng phương trình và thay tọa độ điểm $A$",
+          "explanation": "Đường thẳng $\\Delta$ song song với $d : x + 2y - 3 = 0$ có dạng $x + 2y + c = 0$ ($c \\ne -3$). Do $A(1; 2) \\in \\Delta$ nên $1 + 2\\cdot 2 + c = 0 \\Leftrightarrow c = -5$. Vậy phương trình là $x + 2y - 5 = 0$."
+        }
+      ],
+      "finalAnswer": "C",
+      "commonMistakes": [
+        "Nhầm vectơ pháp tuyến với vectơ chỉ phương dẫn đến viết dạng $2x - y + c = 0$."
+      ],
+      "reviewSuggestions": [
+        "Hai đường thẳng song song có cùng dạng hệ số $ax + by + c = 0$."
+      ]
+    },
+    {
+      "id": "sol-math10-ss-2025-ck2-q03",
+      "questionId": "math10-ss-2025-ck2-q03",
+      "recognition": "Tìm tiêu điểm của parabol chính tắc $y^2 = 2px$.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Tìm tham số $p$ và suy ra tiêu điểm",
+          "explanation": "So sánh $y^2 = \\sqrt{3}x$ với dạng chính tắc $y^2 = 2px$, ta có $2p = \\sqrt{3} \\Rightarrow p = \\dfrac{\\sqrt{3}}{2}$. Tiêu điểm là $F\\left(\\dfrac{p}{2}; 0\\right) = F\\left(\\dfrac{\\sqrt{3}}{4}; 0\\right)$."
+        }
+      ],
+      "finalAnswer": "D",
+      "commonMistakes": [
+        "Lấy nhầm hoành độ tiêu điểm là $p = \\dfrac{\\sqrt{3}}{2}$ thay vì $\\dfrac{p}{2} = \\dfrac{\\sqrt{3}}{4}$."
+      ],
+      "reviewSuggestions": [
+        "Parabol chính tắc $y^2 = 2px$ ($p > 0$) có tiêu điểm $F\\left(\\dfrac{p}{2}; 0\\right)$ và đường chuẩn $x = -\\dfrac{p}{2}$."
+      ]
+    },
+    {
+      "id": "sol-math10-ss-2025-ck2-q04",
+      "questionId": "math10-ss-2025-ck2-q04",
+      "recognition": "Khai triển nhị thức Newton bậc $5$ cho $(x^2 + 2y)^5$.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Viết đầy đủ $6$ số hạng khai triển",
+          "explanation": "$(x^2 + 2y)^5 = C_5^0(x^2)^5 + C_5^1(x^2)^4(2y) + C_5^2(x^2)^3(2y)^2 + C_5^3(x^2)^2(2y)^3 + C_5^4(x^2)(2y)^4 + C_5^5(2y)^5 = x^{10} + 10x^8y + 40x^6y^2 + 80x^4y^3 + 80x^2y^4 + 32y^5$."
+        }
+      ],
+      "finalAnswer": "A",
+      "commonMistakes": [
+        "Gắn nhầm hệ số $2$ vào lũy thừa của $x^2$ thay vì $y$ (phương án B)."
+      ],
+      "reviewSuggestions": [
+        "Dùng tam giác Pascal hàng $5$: $1, 5, 10, 10, 5, 1$ rồi nhân đúng lũy thừa của $2y$."
+      ]
+    },
+    {
+      "id": "sol-math10-ss-2025-ck2-q05",
+      "questionId": "math10-ss-2025-ck2-q05",
+      "recognition": "Xác định hệ số của parabol $y = ax^2 + bx + c$ từ một điểm đi qua và tọa độ đỉnh.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Lập hệ phương trình tìm $a, b, c$",
+          "explanation": "Vì $(P)$ đi qua $A(0; 3)$ nên $c = 3$. Vì đỉnh là $I(-1; 2)$ nên $-\\dfrac{b}{2a} = -1 \\Leftrightarrow b = 2a$ và $a(-1)^2 + b(-1) + c = 2 \\Leftrightarrow a - 2a + 3 = 2 \\Leftrightarrow a = 1$. Do đó $b = 2, c = 3$."
+        },
+        {
+          "order": 2,
+          "title": "Tính tổng $S = a + b + c$",
+          "explanation": "$S = 1 + 2 + 3 = 6$."
+        }
+      ],
+      "finalAnswer": "D",
+      "commonMistakes": [
+        "Nhầm công thức hoành độ đỉnh thành $\\dfrac{b}{2a}$ nên ra sai dấu của $a, b$."
+      ],
+      "reviewSuggestions": [
+        "Ghi nhớ: hoành độ đỉnh $x_I = -\\dfrac{b}{2a}$ và có thể thử lại $y = (x + 1)^2 + 2 = x^2 + 2x + 3$."
+      ]
+    },
+    {
+      "id": "sol-math10-ss-2025-ck2-q06",
+      "questionId": "math10-ss-2025-ck2-q06",
+      "recognition": "Áp dụng quy tắc cộng cho hai phương án loại trừ nhau.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Áp dụng quy tắc cộng",
+          "explanation": "Chọn $1$ học sinh nữ có $6$ cách, chọn $1$ học sinh nam có $8$ cách. Theo quy tắc cộng có $6 + 8 = 14$ cách."
+        }
+      ],
+      "finalAnswer": "D",
+      "commonMistakes": [
+        "Dùng nhầm quy tắc nhân $6 \\cdot 8 = 48$."
+      ],
+      "reviewSuggestions": [
+        "Chỉ chọn $1$ học sinh nên đây là hai trường hợp loại trừ nhau: cộng lại."
+      ]
+    },
+    {
+      "id": "sol-math10-ss-2025-ck2-q07",
+      "questionId": "math10-ss-2025-ck2-q07",
+      "recognition": "Đọc tâm và bán kính từ phương trình đường tròn $(x - a)^2 + (y - b)^2 = R^2$.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Đối chiếu phương trình chuẩn",
+          "explanation": "Đường tròn $(x - 2)^2 + (y + 4)^2 = 16 = 4^2$ có tâm $I(2; -4)$ và bán kính $R = 4$."
+        }
+      ],
+      "finalAnswer": "A",
+      "commonMistakes": [
+        "Đổi sai dấu tọa độ tâm thành $(-2; 4)$ hoặc quên lấy căn bậc hai của $16$."
+      ],
+      "reviewSuggestions": [
+        "Trong $(x - a)^2 + (y - b)^2 = R^2$, tâm là $(a; b)$ và bán kính là $\\sqrt{R^2}$."
+      ]
+    },
+    {
+      "id": "sol-math10-ss-2025-ck2-q08",
+      "questionId": "math10-ss-2025-ck2-q08",
+      "recognition": "Tính xác suất biến cố đối $P(\\overline{A}) = 1 - P(A)$.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Áp dụng công thức biến cố đối",
+          "explanation": "$P(\\overline{A}) = 1 - P(A) = 1 - \\dfrac{1}{5} = \\dfrac{4}{5}$."
+        }
+      ],
+      "finalAnswer": "C",
+      "commonMistakes": [
+        "Lấy nhầm số đối $-\\dfrac{1}{5}$ hoặc nghịch đảo $\\dfrac{5}{1}$."
+      ],
+      "reviewSuggestions": [
+        "Xác suất luôn nằm trong $[0; 1]$ và $P(A) + P(\\overline{A}) = 1$."
+      ]
+    },
+    {
+      "id": "sol-math10-ss-2025-ck2-q09",
+      "questionId": "math10-ss-2025-ck2-q09",
+      "recognition": "Liệt kê không gian mẫu khi gieo một đồng tiền hai lần liên tiếp.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Liệt kê đủ $2 \\cdot 2 = 4$ kết quả có thứ tự",
+          "explanation": "Hai lần gieo đồng tiền cho các cặp kết quả theo thứ tự lần $1$ – lần $2$ là: $\\Omega = \\{SS, NN, SN, NS\\}$."
+        }
+      ],
+      "finalAnswer": "B",
+      "commonMistakes": [
+        "Đồng nhất $SN$ và $NS$ nên chỉ liệt kê $3$ phần tử."
+      ],
+      "reviewSuggestions": [
+        "Phép thử thực hiện liên tiếp hai lần có $n(\\Omega) = 2^2 = 4$ kết quả đồng khả năng."
+      ]
+    },
+    {
+      "id": "sol-math10-ss-2025-ck2-q10",
+      "questionId": "math10-ss-2025-ck2-q10",
+      "recognition": "Đọc khoảng mang dấu dương/âm từ bảng xét dấu tam thức bậc hai.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Đối chiếu từng khẳng định với bảng xét dấu",
+          "explanation": "Từ bảng xét dấu: $f(x) > 0$ khi $x \\in (-\\infty; -1) \\cup (3; +\\infty)$ và $f(x) < 0$ khi $x \\in (-1; 3)$. Do đó chỉ có khẳng định A: $f(x) > 0, \\forall x \\in (3; +\\infty)$ là đúng."
+        }
+      ],
+      "finalAnswer": "A",
+      "commonMistakes": [
+        "Không để ý đầu mút $4$ nằm ngoài khoảng $(-1; 3)$ ở phương án C."
+      ],
+      "reviewSuggestions": [
+        "Luôn đối chiếu kỹ cả dấu lẫn hai đầu mút của khoảng."
+      ]
+    },
+    {
+      "id": "sol-math10-ss-2025-ck2-q11",
+      "questionId": "math10-ss-2025-ck2-q11",
+      "recognition": "Lập phương trình chính tắc của elip khi biết tiêu cự $2c$ và điểm nằm trên trục tung.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Tìm $b^2$ và $a^2$",
+          "explanation": "Từ $F_1(-2; 0), F_2(2; 0)$ suy ra $c = 2 \\Rightarrow c^2 = 4$. Elip đi qua $M(0; \\sqrt{32})$ nên $\\dfrac{32}{b^2} = 1 \\Rightarrow b^2 = 32$. Suy ra $a^2 = b^2 + c^2 = 32 + 4 = 36$."
+        },
+        {
+          "order": 2,
+          "title": "Viết phương trình chính tắc",
+          "explanation": "Phương trình chính tắc của elip là $\\dfrac{x^2}{36} + \\dfrac{y^2}{32} = 1$."
+        }
+      ],
+      "finalAnswer": "D",
+      "commonMistakes": [
+        "Trừ nhầm $a^2 = b^2 - c^2 = 28$ hoặc chọn phương án C có vế phải bằng $0$."
+      ],
+      "reviewSuggestions": [
+        "Trong elip luôn có $a > b > 0$ và $a^2 = b^2 + c^2$, vế phải luôn bằng $1$."
+      ]
+    },
+    {
+      "id": "sol-math10-ss-2025-ck2-q12",
+      "questionId": "math10-ss-2025-ck2-q12",
+      "recognition": "Mô hình hóa tam giác vuông từ chu vi và cạnh huyền để tính diện tích và chi phí.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Tìm tích hai cạnh góc vuông $ab$",
+          "explanation": "Gọi hai cạnh góc vuông là $a, b > 0$ (m). Ta có $a + b + 100 = 240 \\Rightarrow a + b = 140$ và theo định lí Pythagore: $a^2 + b^2 = 100^2 = 10\\,000$. Từ đó $2ab = (a + b)^2 - (a^2 + b^2) = 140^2 - 10\\,000 = 9\\,600 \\Rightarrow ab = 4\\,800$."
+        },
+        {
+          "order": 2,
+          "title": "Tính diện tích và chi phí",
+          "explanation": "Diện tích mảnh đất là $S = \\dfrac{1}{2}ab = 2\\,400\\text{ m}^2$. Chi phí trồng hoa là $2\\,400 \\cdot 10\\,000 = 24\\,000\\,000$ đồng $= 24$ triệu đồng."
+        }
+      ],
+      "finalAnswer": "B",
+      "commonMistakes": [
+        "Quên nhân $\\dfrac{1}{2}$ trong công thức diện tích tam giác vuông nên chọn $48$."
+      ],
+      "reviewSuggestions": [
+        "Với bài toán biết $a + b$ và $a^2 + b^2$, khai thác hằng đẳng thức $(a+b)^2 - (a^2+b^2) = 2ab$ giúp tính nhanh diện tích mà không cần tìm riêng $a, b$."
+      ]
+    },
+    {
+      "id": "sol-math10-ss-2025-ck2-q13",
+      "questionId": "math10-ss-2025-ck2-q13",
+      "recognition": "Vận dụng tổ hợp và xác suất cổ điển khi chọn $4$ bông hồng từ $5$ vàng, $4$ đỏ.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Kiểm tra ý a) và b)",
+          "explanation": "- a) Tổng số bông là $5 + 4 = 9$. Số cách chọn $4$ bông tùy ý là $C_9^4 = 126$ cách (a Đúng).\n- b) Ít nhất $3$ bông vàng gồm hai trường hợp: $3$ vàng $1$ đỏ ($C_5^3 \\cdot C_4^1 = 40$ cách) và $4$ vàng ($C_5^4 = 5$ cách). Tổng là $40 + 5 = 45$ cách $\\ne 40$ (b Sai)."
+        },
+        {
+          "order": 2,
+          "title": "Kiểm tra ý c) và d)",
+          "explanation": "- c) Số bông mỗi màu bằng nhau nghĩa là $2$ vàng và $2$ đỏ: $C_5^2 \\cdot C_4^2 = 10 \\cdot 6 = 60$ cách $\\ne 50$ (c Sai).\n- d) Số cách chọn $4$ bông cùng một màu là $C_5^4 + C_4^4 = 5 + 1 = 6$. Số cách có đủ hai màu là $126 - 6 = 120$. Xác suất là $\\dfrac{120}{126} = \\dfrac{20}{21}$ (d Đúng)."
+        }
+      ],
+      "finalAnswer": "a) Đúng, b) Sai, c) Sai, d) Đúng",
+      "commonMistakes": [
+        "Ở ý b) bỏ sót trường hợp chọn cả $4$ bông hồng vàng."
+      ],
+      "reviewSuggestions": [
+        "Với điều kiện \"ít nhất $k$\", liệt kê đủ mọi trường hợp từ $k$ đến tối đa; với \"có đủ hai màu\", dùng biến cố đối rất nhanh."
+      ]
+    },
+    {
+      "id": "sol-math10-ss-2025-ck2-q14",
+      "questionId": "math10-ss-2025-ck2-q14",
+      "recognition": "Kết hợp định nghĩa elip, khoảng cách từ điểm đến đường thẳng, vectơ chỉ phương và quan hệ vuông góc.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Kiểm tra ý a) và b)",
+          "explanation": "- a) Elip $(E)$ có $a^2 = 16 \\Rightarrow a = 4$, nên $MF_1 + MF_2 = 2a = 8$. Cộng hai đẳng thức: $(MF_1 + 2MF_2) + (2MF_1 + MF_2) = 3(MF_1 + MF_2) = 24$. Do $MF_1 + 2MF_2 = 11$ nên $2MF_1 + MF_2 = 24 - 11 = 13$ (a Đúng).\n- b) Đường tròn tâm $A(1; -1)$ tiếp xúc với $\\Delta : 3x - 4y + 3 = 0$ có bán kính $R = d(A, \\Delta) = \\dfrac{|3(1) - 4(-1) + 3|}{\\sqrt{3^2 + (-4)^2}} = \\dfrac{10}{5} = 2$. Phương trình là $(x - 1)^2 + (y + 1)^2 = 4$ (b Đúng)."
+        },
+        {
+          "order": 2,
+          "title": "Kiểm tra ý c) và d)",
+          "explanation": "- c) Đường thẳng $\\Delta$ có vectơ pháp tuyến $\\vec{n}_\\Delta = (3; -4)$. Vectơ $\\vec{u} = (-4; 3)$ có $\\vec{n}_\\Delta \\cdot \\vec{u} = -12 - 12 = -24 \\ne 0$ nên không phải vectơ chỉ phương của $\\Delta$ (c Sai).\n- d) Đường thẳng $d : 4x + 3y - 1 = 0$ có $\\vec{n}_d = (4; 3)$. Vì $\\vec{n}_\\Delta \\cdot \\vec{n}_d = 3\\cdot 4 + (-4)\\cdot 3 = 0$ nên $d \\perp \\Delta$ (d Đúng)."
+        }
+      ],
+      "finalAnswer": "a) Đúng, b) Đúng, c) Sai, d) Đúng",
+      "commonMistakes": [
+        "Nhầm dấu khi chuyển từ vectơ pháp tuyến $(3; -4)$ sang vectơ chỉ phương $(4; 3)$."
+      ],
+      "reviewSuggestions": [
+        "Luôn kiểm tra $\\vec{n} \\cdot \\vec{u} = 0$ để xác nhận vectơ chỉ phương của đường thẳng."
+      ]
+    },
+    {
+      "id": "sol-math10-ss-2025-ck2-q15",
+      "questionId": "math10-ss-2025-ck2-q15",
+      "recognition": "Lập phương trình chính tắc của parabol từ vị trí tiêu điểm để tính độ rộng miệng gương.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Lập phương trình parabol",
+          "explanation": "Chọn hệ trục tọa độ như hình vẽ, parabol có phương trình $y^2 = 2px$ ($p > 0$). Tiêu điểm cách đỉnh $5\\text{ cm}$ nên $\\dfrac{p}{2} = 5 \\Rightarrow p = 10 \\Rightarrow y^2 = 20x$."
+        },
+        {
+          "order": 2,
+          "title": "Tính khoảng cách $AB$",
+          "explanation": "Bề sâu của gương là $15\\text{ cm}$ nên điểm $A, B$ có hoành độ $x = 15$. Thay vào phương trình: $y^2 = 20 \\cdot 15 = 300 \\Rightarrow y = \\pm 10\\sqrt{3}$. Do đó $AB = 2 \\cdot 10\\sqrt{3} = 20\\sqrt{3} \\approx 34{,}6\\text{ cm}$."
+        }
+      ],
+      "finalAnswer": "34,6",
+      "commonMistakes": [
+        "Nhầm $p = 5$ thay vì $\\dfrac{p}{2} = 5$, hoặc chỉ lấy $y_A = 10\\sqrt{3} \\approx 17{,}3$ mà quên nhân $2$."
+      ],
+      "reviewSuggestions": [
+        "Với gương parabol $y^2 = 2px$, khoảng cách từ tiêu điểm đến đỉnh là $\\dfrac{p}{2}$ và bề rộng miệng là $2|y_A|$."
+      ]
+    },
+    {
+      "id": "sol-math10-ss-2025-ck2-q16",
+      "questionId": "math10-ss-2025-ck2-q16",
+      "recognition": "Lập phương trình tổng quát đường thẳng đi qua điểm và vuông góc với đường thẳng tham số.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Tìm vectơ pháp tuyến của $\\Delta$",
+          "explanation": "Đường thẳng $d$ có vectơ chỉ phương $\\vec{u}_d = (1; -2)$. Vì $\\Delta \\perp d$ nên $\\Delta$ nhận $\\vec{u}_d = (1; -2)$ (hoặc $\\vec{n} = (2; -4)$) làm vectơ pháp tuyến."
+        },
+        {
+          "order": 2,
+          "title": "Viết phương trình và tính $b + c$",
+          "explanation": "Phương trình $\\Delta$ qua $A(-5; 2)$ với $\\vec{n} = (2; -4)$: $2(x + 5) - 4(y - 2) = 0 \\Leftrightarrow 2x - 4y + 18 = 0$. Đối chiếu $2x + by + c = 0$ được $b = -4, c = 18 \\Rightarrow b + c = 14$."
+        }
+      ],
+      "finalAnswer": "14",
+      "commonMistakes": [
+        "Rút gọn còn $x - 2y + 9 = 0$ mà quên nhân đôi để khớp hệ số $2$ của $x$."
+      ],
+      "reviewSuggestions": [
+        "Luôn chuẩn hóa đúng hệ số đề yêu cầu trước khi đọc $b$ và $c$."
+      ]
+    },
+    {
+      "id": "sol-math10-ss-2025-ck2-q17",
+      "questionId": "math10-ss-2025-ck2-q17",
+      "recognition": "Đếm số cách chọn $3$ quả cầu từ $2$ màu sao cho có đủ cả $2$ màu.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Chia trường hợp (hoặc dùng phần bù)",
+          "explanation": "Cách 1 (phần bù): $C_{12}^3 - C_7^3 - C_5^3 = 220 - 35 - 10 = 175$ cách.\nCách 2 (chia trường hợp): ($2$ đỏ, $1$ xanh) có $C_7^2 \\cdot C_5^1 = 105$ cách; ($1$ đỏ, $2$ xanh) có $C_7^1 \\cdot C_5^2 = 70$ cách. Tổng là $105 + 70 = 175$ cách."
+        }
+      ],
+      "finalAnswer": "175",
+      "commonMistakes": [
+        "Quên loại cả hai trường hợp đồng màu (3 đỏ hoặc 3 xanh)."
+      ],
+      "reviewSuggestions": [
+        "Dùng cách trực tiếp và cách phần bù đối chiếu nhau để chắc chắn kết quả."
+      ]
+    },
+    {
+      "id": "sol-math10-ss-2025-ck2-q18",
+      "questionId": "math10-ss-2025-ck2-q18",
+      "recognition": "Giải phương trình dạng $\\sqrt{f(x)} = \\sqrt{g(x)}$ bằng bình phương hai vế và thử lại nghiệm.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Bình phương và giải phương trình hệ quả",
+          "explanation": "Từ phương trình suy ra $x^2 - 3x + 5 = -2x^2 + 4x + 1 \\Leftrightarrow 3x^2 - 7x + 4 = 0 \\Leftrightarrow x = 1$ hoặc $x = \\dfrac{4}{3}$."
+        },
+        {
+          "order": 2,
+          "title": "Thử lại nghiệm và tính $A$",
+          "explanation": "Thay vào phương trình ban đầu:\n- Với $x = 1$: $\\sqrt{3} = \\sqrt{3}$ (thỏa mãn).\n- Với $x = \\dfrac{4}{3}$: $\\sqrt{\\dfrac{25}{9}} = \\sqrt{\\dfrac{25}{9}}$ (thỏa mãn).\nDo $x_1 < x_2$ nên $x_1 = 1, x_2 = \\dfrac{4}{3} \\Rightarrow A = 4 \\cdot 1 + 3 \\cdot \\dfrac{4}{3} = 4 + 4 = 8$."
+        }
+      ],
+      "finalAnswer": "8",
+      "commonMistakes": [
+        "Gán ngược $x_1 = \\dfrac{4}{3}, x_2 = 1$ hoặc quên thử lại điều kiện dưới căn không âm."
+      ],
+      "reviewSuggestions": [
+        "Luôn sắp thứ tự $x_1 < x_2$ sau khi thử lại nghiệm vào phương trình gốc."
+      ]
+    },
+    {
+      "id": "sol-math10-ss-2025-ck2-q19",
+      "questionId": "math10-ss-2025-ck2-q19",
+      "recognition": "Tìm hệ số của số hạng chứa $x^4$ bằng số hạng tổng quát nhị thức Newton.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Viết số hạng tổng quát (0,5 điểm)",
+          "explanation": "Số hạng tổng quát thứ $k + 1$ trong khai triển $\\left(x^2 + \\dfrac{2}{x}\\right)^5$ là $C_5^k (x^2)^{5-k} \\left(\\dfrac{2}{x}\\right)^k = C_5^k \\cdot 2^k \\cdot x^{10 - 3k}$, với $0 \\le k \\le 5, k \\in \\mathbb{N}$."
+        },
+        {
+          "order": 2,
+          "title": "Tìm $k$ ứng với số hạng chứa $x^4$ (0,25 điểm)",
+          "explanation": "Số hạng chứa $x^4$ ứng với $k$ thỏa mãn $\\begin{cases} 10 - 3k = 4 \\\\ 0 \\le k \\le 5 \\\\ k \\in \\mathbb{N} \\end{cases} \\Leftrightarrow k = 2$."
+        },
+        {
+          "order": 3,
+          "title": "Tính hệ số (0,25 điểm)",
+          "explanation": "Hệ số của số hạng chứa $x^4$ trong khai triển là $C_5^2 \\cdot 2^2 = 10 \\cdot 4 = 40$."
+        }
+      ],
+      "finalAnswer": "40",
+      "commonMistakes": [
+        "Quên nhân thừa số $2^k$ hoặc ghi cả $40x^4$ khi đề chỉ hỏi hệ số."
+      ],
+      "reviewSuggestions": [
+        "Đọc kỹ đề hỏi \"số hạng\" (có biến $x^4$) hay \"hệ số\" (chỉ phần số $40$)."
+      ],
+      "rubric": [
+        {
+          "id": "ss-tl1-r1",
+          "description": "Viết đúng số hạng tổng quát thứ $k + 1$: $C_5^k (x^2)^{5-k} \\left(\\dfrac{2}{x}\\right)^k = C_5^k \\cdot 2^k \\cdot x^{10-3k}$ ($0 \\le k \\le 5, k \\in \\mathbb{N}$)",
+          "points": 0.5,
+          "evidence": [
+            "Số hạng tổng quát và điều kiện của $k$ chính xác"
+          ]
+        },
+        {
+          "id": "ss-tl1-r2",
+          "description": "Lập điều kiện $10 - 3k = 4$ và giải đúng $k = 2$",
+          "points": 0.25,
+          "evidence": [
+            "Giải đúng $k = 2$ thỏa mãn điều kiện"
+          ]
+        },
+        {
+          "id": "ss-tl1-r3",
+          "description": "Tính đúng hệ số $C_5^2 \\cdot 2^2 = 40$",
+          "points": 0.25,
+          "evidence": [
+            "Kết luận đúng hệ số bằng $40$"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sol-math10-ss-2025-ck2-q20",
+      "questionId": "math10-ss-2025-ck2-q20",
+      "recognition": "Tính xác suất cổ điển lấy $3$ viên bi sao cho có ít nhất $2$ viên bi đỏ.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Tính số phần tử không gian mẫu (0,25 điểm)",
+          "explanation": "Mỗi cách lấy ngẫu nhiên $3$ viên bi từ $12$ viên bi là một tổ hợp chập $3$ của $12$, nên $n(\\Omega) = C_{12}^3 = 220$."
+        },
+        {
+          "order": 2,
+          "title": "Xét trường hợp 1: 2 bi đỏ và 1 bi xanh (0,25 điểm)",
+          "explanation": "Gọi $A$ là biến cố \"$3$ viên bi lấy ra có ít nhất $2$ viên bi màu đỏ\". TH1: lấy $2$ bi đỏ từ $7$ bi đỏ có $C_7^2$ cách; lấy $1$ bi xanh từ $5$ bi xanh có $C_5^1$ cách. Suy ra có $C_7^2 \\cdot C_5^1$ cách."
+        },
+        {
+          "order": 3,
+          "title": "Xét trường hợp 2 và tổng hợp $n(A)$ (0,25 điểm)",
+          "explanation": "TH2: lấy $3$ bi đỏ từ $7$ bi đỏ có $C_7^3$ cách. Theo quy tắc cộng, $n(A) = C_7^2 \\cdot C_5^1 + C_7^3 = 105 + 35 = 140$."
+        },
+        {
+          "order": 4,
+          "title": "Tính xác suất $P(A)$ (0,25 điểm)",
+          "explanation": "Xác suất cần tìm là $P(A) = \\dfrac{n(A)}{n(\\Omega)} = \\dfrac{140}{220} = \\dfrac{7}{11}$."
+        }
+      ],
+      "finalAnswer": "7/11",
+      "commonMistakes": [
+        "Quên trường hợp lấy được cả $3$ viên bi đỏ hoặc chưa rút gọn phân số $\\dfrac{140}{220}$."
+      ],
+      "reviewSuggestions": [
+        "Luôn gọi tên biến cố, tính $n(\\Omega)$, $n(A)$ và rút gọn phân số kết quả."
+      ],
+      "rubric": [
+        {
+          "id": "ss-tl2-r1",
+          "description": "Tính đúng số phần tử của không gian mẫu $n(\\Omega) = C_{12}^3 = 220$",
+          "points": 0.25,
+          "evidence": [
+            "Xác định đúng $n(\\Omega) = 220$"
+          ]
+        },
+        {
+          "id": "ss-tl2-r2",
+          "description": "Gọi biến cố $A$ và tính đúng số cách của TH1 (2 bi đỏ, 1 bi xanh): $C_7^2 \\cdot C_5^1$",
+          "points": 0.25,
+          "evidence": [
+            "Lập đúng $C_7^2 \\cdot C_5^1$"
+          ]
+        },
+        {
+          "id": "ss-tl2-r3",
+          "description": "Tính đúng số cách của TH2 (3 bi đỏ): $C_7^3$ và tổng hợp $n(A) = C_7^2 \\cdot C_5^1 + C_7^3 = 140$",
+          "points": 0.25,
+          "evidence": [
+            "Áp dụng quy tắc cộng ra $n(A) = 140$"
+          ]
+        },
+        {
+          "id": "ss-tl2-r4",
+          "description": "Tính và rút gọn đúng xác suất $P(A) = \\dfrac{140}{220} = \\dfrac{7}{11}$",
+          "points": 0.25,
+          "evidence": [
+            "Kết luận đúng $P(A) = \\dfrac{7}{11}$"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sol-math10-ss-2025-ck2-q21",
+      "questionId": "math10-ss-2025-ck2-q21",
+      "recognition": "Lập phương trình đường tròn và kiểm tra vị trí tương đối của một điểm đối với đường tròn.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Xác định tâm, bán kính và phương trình đường tròn (0,5 điểm)",
+          "explanation": "Đường tròn mô tả ranh giới vùng phủ sóng có tâm $I(3; -1)$ và bán kính $R = 3$. Phương trình đường tròn là $(x - 3)^2 + (y + 1)^2 = 9$."
+        },
+        {
+          "order": 2,
+          "title": "Tính khoảng cách $IA$ và kết luận (0,5 điểm)",
+          "explanation": "Khoảng cách từ trạm $I(3; -1)$ đến người dùng $A(2; 2)$ là $IA = \\sqrt{(2 - 3)^2 + (2 + 1)^2} = \\sqrt{10} > 3 = R$. Vậy người dùng điện thoại ở vị trí $A(2; 2)$ không thể sử dụng dịch vụ của trạm này."
+        }
+      ],
+      "finalAnswer": "a) (x - 3)^2 + (y + 1)^2 = 9; b) Không, vì IA = √10 > 3 = R.",
+      "commonMistakes": [
+        "Ghi vế phải phương trình đường tròn là $3$ thay vì $R^2 = 9$, hoặc đổi sai dấu tọa độ tâm."
+      ],
+      "reviewSuggestions": [
+        "Một điểm $A$ nằm trong vùng phủ sóng khi và chỉ khi $IA \\le R$."
+      ],
+      "rubric": [
+        {
+          "id": "ss-tl3-r1",
+          "description": "Xác định đúng tâm $I(3; -1)$ và bán kính $R = 3$",
+          "points": 0.25,
+          "evidence": [
+            "Nêu đúng $I(3; -1)$ và $R = 3$"
+          ]
+        },
+        {
+          "id": "ss-tl3-r2",
+          "description": "Lập đúng phương trình đường tròn ranh giới $(x - 3)^2 + (y + 1)^2 = 9$",
+          "points": 0.25,
+          "evidence": [
+            "Viết đúng $(x - 3)^2 + (y + 1)^2 = 9$"
+          ]
+        },
+        {
+          "id": "ss-tl3-r3",
+          "description": "Tính và so sánh đúng $IA = \\sqrt{(2 - 3)^2 + (2 + 1)^2} = \\sqrt{10} > 3 = R$",
+          "points": 0.25,
+          "evidence": [
+            "Tính đúng $IA = \\sqrt{10}$ và so sánh với $R = 3$"
+          ]
+        },
+        {
+          "id": "ss-tl3-r4",
+          "description": "Kết luận người dùng ở vị trí $A(2; 2)$ không thể sử dụng dịch vụ của trạm này",
+          "points": 0.25,
+          "evidence": [
+            "Kết luận rõ ràng không sử dụng được dịch vụ"
+          ]
+        }
+      ]
+    }
+  ]
+}

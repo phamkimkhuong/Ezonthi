@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 410" role="img" aria-labelledby="ring-title ring-desc">
+  <title id="ring-title">Sơ đồ sửa chiếc nhẫn và dây cung CD</title>
+  <desc id="ring-desc">Hai đường tròn tiếp xúc trong tại đỉnh gắn mặt nhẫn: đường tròn ngoài có đường kính 20 mm, đường tròn trong có đường kính 16 mm. Dây cung CD nằm ngang của đường tròn ngoài tiếp xúc với đường tròn trong tại điểm thấp nhất của nó.</desc>
+  <rect width="480" height="410" rx="16" fill="#f8fafc"/>
+  <!-- Gem / ring setting on top tangent to (240, 95) -->
+  <polygon points="222,97 204,52 240,36 276,52 258,97" fill="#cbd5e1" stroke="#1e293b" stroke-width="2.2" stroke-linejoin="round"/>
+  <line x1="231" y1="96" x2="225" y2="43" stroke="#334155" stroke-width="1.6"/>
+  <line x1="249" y1="96" x2="255" y2="43" stroke="#334155" stroke-width="1.6"/>
+  <!-- Outer circle: center (240, 225), r = 130 (scale 13 px/mm, diameter 20 mm) -->
+  <circle cx="240" cy="225" r="130" fill="#e2e8f0" fill-opacity="0.35" stroke="#0f172a" stroke-width="2.6"/>
+  <!-- Inner circle: center (240, 199), r = 104 (diameter 16 mm), tangent at (240, 95) -->
+  <circle cx="240" cy="199" r="104" fill="#ffffff" stroke="#0f172a" stroke-width="2.4"/>
+  <!-- Horizontal chord CD tangent to inner circle bottom (240, 303); x = 240 +- 104 -->
+  <line x1="136" y1="303" x2="344" y2="303" stroke="#1d4ed8" stroke-width="2.8"/>
+  <!-- Intersection dots C and D -->
+  <g fill="#1d4ed8">
+    <circle cx="136" cy="303" r="4.5"/>
+    <circle cx="344" cy="303" r="4.5"/>
+  </g>
+  <!-- Labels -->
+  <g font-family="Arial, sans-serif" font-size="20" font-weight="700" font-style="italic" fill="#0f172a">
+    <text x="110" y="311">C</text>
+    <text x="355" y="311">D</text>
+  </g>
+</svg>

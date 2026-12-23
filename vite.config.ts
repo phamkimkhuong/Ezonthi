@@ -92,7 +92,7 @@ export default defineConfig({
             },
             {
               name: 'recharts-vendor',
-              test: /node_modules[\\/](?:recharts|d3-|victory-vendor|react-is|es-toolkit|eventemitter3|reselect|decimal\.js-light)[\\/]/,
+              test: /node_modules[\\/](?:recharts|d3-[^\\/]+|internmap|victory-vendor|react-is|es-toolkit|eventemitter3|reselect|decimal\.js-light|@reduxjs[\\/]toolkit|redux|redux-thunk|react-redux|immer|tiny-invariant|use-sync-external-store)[\\/]/,
               priority: 35,
             },
             {
@@ -107,13 +107,29 @@ export default defineConfig({
             },
             {
               name: 'firebase-core',
-              test: /node_modules[\\/](?:@firebase|firebase)[\\/]/,
+              test: /node_modules[\\/](?:@firebase|firebase|web-vitals)[\\/]/,
               priority: 30,
             },
             {
               name: 'ui-vendor',
               test: /node_modules[\\/](?:lucide-react|clsx|tailwind-merge|class-variance-authority|zustand|canvas-confetti)[\\/]/,
               priority: 25,
+            },
+            {
+              debugName: 'course-shared-helpers',
+              name: (id) => {
+                const normalized = id.replace(/\\/g, '/');
+                const helperMatch = normalized.match(
+                  /\/src\/data\/(grade\d+)\/([a-z]+)\/(assessments\/theory\/helpers|curriculum)\b/
+                );
+                if (helperMatch) {
+                  const suffix = helperMatch[3] === 'curriculum' ? 'curriculum' : 'theory-helpers';
+                  return `data-${helperMatch[1]}-${helperMatch[2]}-${suffix}`;
+                }
+                return null;
+              },
+              minSize: 0,
+              priority: 22,
             },
             {
               debugName: 'course-data-chunks',

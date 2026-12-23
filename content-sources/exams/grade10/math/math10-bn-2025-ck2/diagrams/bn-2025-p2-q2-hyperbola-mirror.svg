@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 380" role="img" aria-labelledby="title desc">
+  <title id="title">Mô hình gương hypebol chụp toàn cảnh trên hệ trục tọa độ Oxy</title>
+  <desc id="desc">Mặt cắt gương là nhánh trái của hypebol (H): x^2/16 - y^2/9 = 1 đi qua đỉnh A1(-4; 0), có hai tiêu điểm F1(-5; 0) và F2(5; 0). Máy ảnh hướng về phía đỉnh gương với tâm quang học đặt tại tiêu điểm F2.</desc>
+  <defs>
+    <pattern id="mirror-hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <line x1="0" y1="0" x2="0" y2="8" stroke="#94a3b8" stroke-width="1.4"/>
+    </pattern>
+    <marker id="axis-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M0 1L10 5L0 9z" fill="#334155"/>
+    </marker>
+    <marker id="label-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto">
+      <path d="M0 1L10 5L0 9z" fill="#475569"/>
+    </marker>
+  </defs>
+
+  <rect width="640" height="380" rx="24" fill="#f8fafc"/>
+
+  <!-- Subtle coordinate grid (1 unit = 27px around O(326, 196)) -->
+  <g stroke="#e2e8f0" stroke-width="1">
+    <path d="M56 88H586M56 142H586M56 250H586M56 304H586"/>
+    <path d="M110 38V346M164 38V346M218 38V346M272 38V346M380 38V346M434 38V346M488 38V346M542 38V346"/>
+  </g>
+
+  <!-- Mirror backing cross-section -->
+  <path d="M103.61,50.20 L107.85,53.84 L112.06,57.49 L116.24,61.13 L120.39,64.78 L124.51,68.42 L128.60,72.07 L132.65,75.72 L136.66,79.36 L140.63,83.00 L144.56,86.65 L148.44,90.30 L152.27,93.94 L156.05,97.58 L159.77,101.23 L163.44,104.87 L167.04,108.52 L170.57,112.17 L174.03,115.81 L177.41,119.45 L180.70,123.10 L183.91,126.74 L187.02,130.39 L190.02,134.03 L192.92,137.68 L195.70,141.32 L198.35,144.97 L200.88,148.62 L203.26,152.26 L205.49,155.91 L207.57,159.55 L209.48,163.19 L211.21,166.84 L212.77,170.48 L214.13,174.13 L215.30,177.77 L216.26,181.42 L217.02,185.06 L217.56,188.71 L217.89,192.36 L218.00,196.00 L217.89,199.64 L217.56,203.29 L217.02,206.94 L216.26,210.58 L215.30,214.23 L214.13,217.87 L212.77,221.52 L211.21,225.16 L209.48,228.81 L207.57,232.45 L205.49,236.09 L203.26,239.74 L200.88,243.39 L198.35,247.03 L195.70,250.67 L192.92,254.32 L190.02,257.96 L187.02,261.61 L183.91,265.25 L180.70,268.90 L177.41,272.55 L174.03,276.19 L170.57,279.84 L167.04,283.48 L163.44,287.13 L159.77,290.77 L156.05,294.41 L152.27,298.06 L148.44,301.71 L144.56,305.35 L140.63,309.00 L136.66,312.64 L132.65,316.28 L128.60,319.93 L124.51,323.57 L120.39,327.22 L116.24,330.87 L112.06,334.51 L107.85,338.16 L103.61,341.80 L103.61,50.20 Z" fill="url(#mirror-hatch)" opacity="0.55"/>
+  <line x1="103.61" y1="50.20" x2="103.61" y2="341.80" stroke="#475569" stroke-width="1.5"/>
+
+  <!-- Coordinate axes -->
+  <line x1="48" y1="196" x2="594" y2="196" stroke="#334155" stroke-width="2" marker-end="url(#axis-arrow)"/>
+  <line x1="326" y1="348" x2="326" y2="30" stroke="#334155" stroke-width="2" marker-end="url(#axis-arrow)"/>
+
+  <!-- Optical rays from mirror surface to F2 -->
+  <line x1="162.76" y1="104.20" x2="461" y2="196" stroke="#2563eb" stroke-width="1.4" stroke-dasharray="6 5" opacity="0.65"/>
+  <line x1="162.76" y1="287.80" x2="461" y2="196" stroke="#2563eb" stroke-width="1.4" stroke-dasharray="6 5" opacity="0.65"/>
+
+  <!-- Exact smooth left branch of (H): x^2/16 - y^2/9 = 1 -->
+  <path d="M103.61,50.20 L107.85,53.84 L112.06,57.49 L116.24,61.13 L120.39,64.78 L124.51,68.42 L128.60,72.07 L132.65,75.72 L136.66,79.36 L140.63,83.00 L144.56,86.65 L148.44,90.30 L152.27,93.94 L156.05,97.58 L159.77,101.23 L163.44,104.87 L167.04,108.52 L170.57,112.17 L174.03,115.81 L177.41,119.45 L180.70,123.10 L183.91,126.74 L187.02,130.39 L190.02,134.03 L192.92,137.68 L195.70,141.32 L198.35,144.97 L200.88,148.62 L203.26,152.26 L205.49,155.91 L207.57,159.55 L209.48,163.19 L211.21,166.84 L212.77,170.48 L214.13,174.13 L215.30,177.77 L216.26,181.42 L217.02,185.06 L217.56,188.71 L217.89,192.36 L218.00,196.00 L217.89,199.64 L217.56,203.29 L217.02,206.94 L216.26,210.58 L215.30,214.23 L214.13,217.87 L212.77,221.52 L211.21,225.16 L209.48,228.81 L207.57,232.45 L205.49,236.09 L203.26,239.74 L200.88,243.39 L198.35,247.03 L195.70,250.67 L192.92,254.32 L190.02,257.96 L187.02,261.61 L183.91,265.25 L180.70,268.90 L177.41,272.55 L174.03,276.19 L170.57,279.84 L167.04,283.48 L163.44,287.13 L159.77,290.77 L156.05,294.41 L152.27,298.06 L148.44,301.71 L144.56,305.35 L140.63,309.00 L136.66,312.64 L132.65,316.28 L128.60,319.93 L124.51,323.57 L120.39,327.22 L116.24,330.87 L112.06,334.51 L107.85,338.16 L103.61,341.80" fill="none" stroke="#1e293b" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round"/>
+
+  <!-- Camera facing left with optical center at F2 -->
+  <g transform="translate(461 196)" stroke="#334155" stroke-width="2" stroke-linejoin="round">
+    <path d="M0 -18 L24 -12 L24 12 L0 18 Z" fill="#cbd5e1"/>
+    <ellipse cx="0" cy="0" rx="5" ry="18" fill="#e2e8f0"/>
+    <rect x="24" y="-14" width="30" height="28" rx="3" fill="#94a3b8"/>
+    <line x1="34" y1="-14" x2="34" y2="14" stroke="#475569" stroke-width="1.5"/>
+    <line x1="44" y1="-14" x2="44" y2="14" stroke="#475569" stroke-width="1.5"/>
+    <rect x="54" y="-22" width="52" height="44" rx="5" fill="#cbd5e1"/>
+    <path d="M66 -22 L72 -32 L92 -32 L98 -22 Z" fill="#94a3b8"/>
+    <rect x="106" y="-10" width="11" height="20" rx="2" fill="#64748b"/>
+  </g>
+
+  <!-- Key points -->
+  <circle cx="191" cy="196" r="5" fill="#2563eb" stroke="#f8fafc" stroke-width="1.5"/>
+  <circle cx="218" cy="196" r="5" fill="#0f172a" stroke="#f8fafc" stroke-width="1.5"/>
+  <circle cx="326" cy="196" r="3.5" fill="#334155"/>
+  <circle cx="461" cy="196" r="5" fill="#dc2626" stroke="#f8fafc" stroke-width="1.5"/>
+
+  <!-- Labels & callouts -->
+  <g font-family="Arial, sans-serif" fill="#0f172a">
+    <text x="602" y="201" font-size="16" font-weight="700" font-style="italic">x</text>
+    <text x="336" y="35" font-size="16" font-weight="700" font-style="italic">y</text>
+    <text x="308" y="216" font-size="15" font-weight="700" font-style="italic">O</text>
+
+    <text x="181" y="219" text-anchor="middle" font-size="14" font-weight="700" fill="#1d4ed8" stroke="#f8fafc" stroke-width="4" paint-order="stroke">F₁</text>
+    <text x="230" y="219" text-anchor="middle" font-size="14" font-weight="700" fill="#0f172a" stroke="#f8fafc" stroke-width="4" paint-order="stroke">A₁</text>
+    <text x="461" y="232" text-anchor="middle" font-size="14" font-weight="700" fill="#b91c1c">F₂</text>
+
+    <text x="150" y="42" font-size="15" font-weight="700" fill="#0f172a">Gương Hypebol</text>
+    <line x1="172" y1="48" x2="146.2" y2="80.6" stroke="#475569" stroke-width="1.5" marker-end="url(#label-arrow)"/>
+
+    <text x="461" y="118" text-anchor="middle" font-size="15" font-weight="700" fill="#0f172a">Tâm máy ảnh</text>
+    <line x1="461" y1="126" x2="461" y2="184" stroke="#475569" stroke-width="1.5" marker-end="url(#label-arrow)"/>
+
+    <text x="320" y="366" text-anchor="middle" font-size="14" fill="#475569">(H): x²/16 − y²/9 = 1   |   F₁(−5; 0), A₁(−4; 0), F₂(5; 0)</text>
+  </g>
+</svg>

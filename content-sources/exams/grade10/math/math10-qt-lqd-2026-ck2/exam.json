@@ -1,0 +1,1454 @@
+{
+  "schemaVersion": "1.0.0",
+  "exam": {
+    "id": "math10-qt-lqd-2026-ck2",
+    "subjectId": "math",
+    "title": "Kiểm tra Cuối học kỳ II",
+    "duration": 90,
+    "kind": "final",
+    "focus": "mixed",
+    "semester": 2,
+    "province": "Quảng Trị",
+    "sourceOrganization": "Trường THPT Lê Quý Đôn",
+    "academicYear": "2025–2026",
+    "examOrigin": "official_reference",
+    "scopeTopicIds": [
+      "math10-t3",
+      "math10-t6",
+      "math10-t7",
+      "math10-t8",
+      "math10-t9"
+    ],
+    "totalPoints": 10,
+    "formCode": "001",
+    "blueprintId": "math10-blueprint-qt-lqd-2026-ck2",
+    "assessmentVersion": "1.0.0",
+    "resultReleasePolicy": "after_submit",
+    "sourceDocuments": [
+      {
+        "id": "page-1",
+        "label": "Trang 1",
+        "path": "exams/grade10/math/math10-qt-lqd-2026-ck2/page-1.webp",
+        "kind": "exam_page",
+        "pageNumber": 1
+      },
+      {
+        "id": "page-2",
+        "label": "Trang 2",
+        "path": "exams/grade10/math/math10-qt-lqd-2026-ck2/page-2.webp",
+        "kind": "exam_page",
+        "pageNumber": 2
+      },
+      {
+        "id": "page-3",
+        "label": "Trang 3",
+        "path": "exams/grade10/math/math10-qt-lqd-2026-ck2/page-3.webp",
+        "kind": "exam_page",
+        "pageNumber": 3
+      }
+    ],
+    "instructions": [
+      "Đề kiểm tra cuối học kỳ II Trường THPT Lê Quý Đôn (Quảng Trị) năm học 2025–2026 – Mã đề 001.",
+      "Phần I–III. Trắc nghiệm (7,0 điểm): 12 câu nhiều lựa chọn (3,0đ), 2 câu Đúng/Sai (2,0đ) và 4 câu trả lời ngắn (2,0đ).",
+      "Phần IV. Tự luận (3,0 điểm): 3 câu tự luận. Học sinh trình bày lời giải chi tiết ra giấy, nhập tóm tắt hoặc tải ảnh bài làm và tự đối chiếu barem sau khi nộp."
+    ],
+    "questionIds": [
+      "math10-qt-lqd-2026-ck2-q01",
+      "math10-qt-lqd-2026-ck2-q02",
+      "math10-qt-lqd-2026-ck2-q03",
+      "math10-qt-lqd-2026-ck2-q04",
+      "math10-qt-lqd-2026-ck2-q05",
+      "math10-qt-lqd-2026-ck2-q06",
+      "math10-qt-lqd-2026-ck2-q07",
+      "math10-qt-lqd-2026-ck2-q08",
+      "math10-qt-lqd-2026-ck2-q09",
+      "math10-qt-lqd-2026-ck2-q10",
+      "math10-qt-lqd-2026-ck2-q11",
+      "math10-qt-lqd-2026-ck2-q12",
+      "math10-qt-lqd-2026-ck2-q13",
+      "math10-qt-lqd-2026-ck2-q14",
+      "math10-qt-lqd-2026-ck2-q15",
+      "math10-qt-lqd-2026-ck2-q16",
+      "math10-qt-lqd-2026-ck2-q17",
+      "math10-qt-lqd-2026-ck2-q18",
+      "math10-qt-lqd-2026-ck2-q19",
+      "math10-qt-lqd-2026-ck2-q20",
+      "math10-qt-lqd-2026-ck2-q21"
+    ],
+    "createdAt": "2026-12-23T14:20:00.000Z",
+    "dataSource": "r2",
+    "externalDataPath": "exams/grade10/math/math10-qt-lqd-2026-ck2/exam.json"
+  },
+  "blueprint": {
+    "id": "math10-blueprint-qt-lqd-2026-ck2",
+    "subjectId": "math",
+    "title": "Đề kiểm tra Cuối học kỳ II – Trường THPT Lê Quý Đôn (2025–2026)",
+    "kind": "final",
+    "focus": "mixed",
+    "semester": 2,
+    "duration": 90,
+    "totalPoints": 10,
+    "scopeTopicIds": [
+      "math10-t3",
+      "math10-t6",
+      "math10-t7",
+      "math10-t8",
+      "math10-t9"
+    ],
+    "topicWeights": {
+      "math10-t3": 0.05,
+      "math10-t6": 0.55,
+      "math10-t7": 0.1,
+      "math10-t8": 0.25,
+      "math10-t9": 0.05
+    },
+    "outcomeIds": [
+      "MATH10-M3-O02",
+      "MATH10-M3-O03",
+      "MATH10-M7-O01",
+      "MATH10-M7-O03",
+      "MATH10-M6-O01",
+      "MATH10-M8-O01",
+      "MATH10-M6-O02",
+      "MATH10-M8-O03",
+      "MATH10-M6-O03",
+      "MATH10-M8-O02",
+      "MATH10-M3-O05"
+    ],
+    "competencyWeights": {
+      "mathematical_reasoning": 0.15,
+      "mathematical_problem_solving": 0.75,
+      "mathematical_modeling": 0.1
+    },
+    "difficultyWeights": {
+      "easy": 0.5,
+      "medium": 0.4,
+      "hard": 0.1
+    },
+    "sections": [
+      {
+        "id": "mcq",
+        "title": "Phần I. Trắc nghiệm nhiều lựa chọn",
+        "itemCount": 12,
+        "points": 3,
+        "responseType": "multiple_choice"
+      },
+      {
+        "id": "tf",
+        "title": "Phần II. Trắc nghiệm Đúng/Sai",
+        "itemCount": 2,
+        "points": 2,
+        "responseType": "true_false_cluster"
+      },
+      {
+        "id": "short",
+        "title": "Phần III. Trả lời ngắn",
+        "itemCount": 4,
+        "points": 2,
+        "responseType": "short_answer"
+      },
+      {
+        "id": "essay",
+        "title": "Phần IV. Tự luận",
+        "itemCount": 3,
+        "points": 3,
+        "responseType": "constructed_response"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "math10-qt-lqd-2026-ck2-q01",
+      "subjectId": "math",
+      "topicId": "math10-t3",
+      "questionTypeId": "math10-qt4",
+      "content": "Hoành độ đỉnh của parabol $(P): y = 2x^2 - 4x + 3$ bằng",
+      "options": [
+        "A. $-2$.",
+        "B. $2$.",
+        "C. $-1$.",
+        "D. $1$."
+      ],
+      "responseType": "single_choice",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Quảng Trị",
+      "year": 2026,
+      "correctAnswer": "D",
+      "acceptedAnswers": [
+        "D",
+        "d"
+      ],
+      "validatorType": "choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "MATH10-M3-O02"
+      ],
+      "competency": "mathematical_problem_solving",
+      "cognitiveLevel": "recognition",
+      "estimatedSeconds": 30
+    },
+    {
+      "id": "math10-qt-lqd-2026-ck2-q02",
+      "subjectId": "math",
+      "topicId": "math10-t3",
+      "questionTypeId": "math10-qt4",
+      "content": "Cho hàm số bậc hai có đồ thị như hình vẽ. Hàm số đã cho đồng biến trên khoảng nào dưới đây?",
+      "media": [
+        {
+          "id": "math10-qt-lqd-2026-ck2-q02-fig1",
+          "src": "exams/grade10/math/math10-qt-lqd-2026-ck2/diagrams/cau2-parabol-dong-bien.svg",
+          "alt": "Đồ thị parabol quay bề lõm xuống dưới có đỉnh (2; 1), cắt trục hoành tại (1; 0) và (3; 0), cắt trục tung tại (0; -3).",
+          "type": "diagram",
+          "width": 420,
+          "height": 380
+        }
+      ],
+      "options": [
+        "A. $(1; 3)$.",
+        "B. $(2; +\\infty)$.",
+        "C. $(-\\infty; 2)$.",
+        "D. $(2; 3)$."
+      ],
+      "responseType": "single_choice",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Quảng Trị",
+      "year": 2026,
+      "correctAnswer": "C",
+      "acceptedAnswers": [
+        "C",
+        "c"
+      ],
+      "validatorType": "choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "MATH10-M3-O03"
+      ],
+      "competency": "mathematical_reasoning",
+      "cognitiveLevel": "recognition",
+      "estimatedSeconds": 30
+    },
+    {
+      "id": "math10-qt-lqd-2026-ck2-q03",
+      "subjectId": "math",
+      "topicId": "math10-t7",
+      "questionTypeId": "math10-qt11",
+      "content": "Trong mặt phẳng tọa độ $Oxy$, cho đường thẳng $d: 2x - 3y + 1 = 0$. Một vectơ pháp tuyến của đường thẳng $d$ là",
+      "options": [
+        "A. $\\vec{n} = (2; -3)$.",
+        "B. $\\vec{n} = (3; 2)$.",
+        "C. $\\vec{n} = (3; -2)$.",
+        "D. $\\vec{n} = (2; 3)$."
+      ],
+      "responseType": "single_choice",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Quảng Trị",
+      "year": 2026,
+      "correctAnswer": "A",
+      "acceptedAnswers": [
+        "A",
+        "a"
+      ],
+      "validatorType": "choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "MATH10-M7-O01"
+      ],
+      "competency": "mathematical_reasoning",
+      "cognitiveLevel": "recognition",
+      "estimatedSeconds": 30
+    },
+    {
+      "id": "math10-qt-lqd-2026-ck2-q04",
+      "subjectId": "math",
+      "topicId": "math10-t7",
+      "questionTypeId": "math10-qt11",
+      "content": "Trong mặt phẳng tọa độ $Oxy$, một vectơ chỉ phương của đường thẳng $d: \\begin{cases} x = 1 - 2t \\\\ y = 2 + 3t \\end{cases}$ là",
+      "options": [
+        "A. $\\vec{a} = (2; 3)$.",
+        "B. $\\vec{b} = (3; 2)$.",
+        "C. $\\vec{c} = (3; -2)$.",
+        "D. $\\vec{d} = (2; -3)$."
+      ],
+      "responseType": "single_choice",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Quảng Trị",
+      "year": 2026,
+      "correctAnswer": "D",
+      "acceptedAnswers": [
+        "D",
+        "d"
+      ],
+      "validatorType": "choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "MATH10-M7-O01"
+      ],
+      "competency": "mathematical_reasoning",
+      "cognitiveLevel": "recognition",
+      "estimatedSeconds": 35
+    },
+    {
+      "id": "math10-qt-lqd-2026-ck2-q05",
+      "subjectId": "math",
+      "topicId": "math10-t7",
+      "questionTypeId": "math10-qt11",
+      "content": "Xét vị trí tương đối của hai đường thẳng $d_1: x - y - 4 = 0$ và $d_2: -2x + 2y + 6 = 0$.",
+      "options": [
+        "A. Trùng nhau.",
+        "B. Song song.",
+        "C. Vuông góc.",
+        "D. Cắt nhau nhưng không vuông góc."
+      ],
+      "responseType": "single_choice",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Quảng Trị",
+      "year": 2026,
+      "correctAnswer": "B",
+      "acceptedAnswers": [
+        "B",
+        "b"
+      ],
+      "validatorType": "choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "MATH10-M7-O01"
+      ],
+      "competency": "mathematical_reasoning",
+      "cognitiveLevel": "understanding",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "math10-qt-lqd-2026-ck2-q06",
+      "subjectId": "math",
+      "topicId": "math10-t7",
+      "questionTypeId": "math10-qt11",
+      "content": "Trong mặt phẳng tọa độ $Oxy$, đường thẳng $d: x - 2y - 1 = 0$ vuông góc với đường thẳng có phương trình nào sau đây?",
+      "options": [
+        "A. $x + 2y + 1 = 0$.",
+        "B. $2x - y = 0$.",
+        "C. $4x + 2y + 1 = 0$.",
+        "D. $-2x + 4y - 1 = 0$."
+      ],
+      "responseType": "single_choice",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Quảng Trị",
+      "year": 2026,
+      "correctAnswer": "C",
+      "acceptedAnswers": [
+        "C",
+        "c"
+      ],
+      "validatorType": "choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "MATH10-M7-O01"
+      ],
+      "competency": "mathematical_problem_solving",
+      "cognitiveLevel": "understanding",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "math10-qt-lqd-2026-ck2-q07",
+      "subjectId": "math",
+      "topicId": "math10-t9",
+      "questionTypeId": "math10-qt13",
+      "content": "Trong mặt phẳng tọa độ $Oxy$, phương trình nào sau đây là phương trình chính tắc của elip?",
+      "options": [
+        "A. $x^2 + y^2 = 4$.",
+        "B. $\\dfrac{x^2}{16} + \\dfrac{y^2}{4} = 1$.",
+        "C. $\\dfrac{x^2}{144} - \\dfrac{y^2}{9} = 1$.",
+        "D. $y^2 = 4x$."
+      ],
+      "responseType": "single_choice",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Quảng Trị",
+      "year": 2026,
+      "correctAnswer": "B",
+      "acceptedAnswers": [
+        "B",
+        "b"
+      ],
+      "validatorType": "choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "MATH10-M7-O03"
+      ],
+      "competency": "mathematical_reasoning",
+      "cognitiveLevel": "recognition",
+      "estimatedSeconds": 30
+    },
+    {
+      "id": "math10-qt-lqd-2026-ck2-q08",
+      "subjectId": "math",
+      "topicId": "math10-t9",
+      "questionTypeId": "math10-qt13",
+      "content": "Đường cong trong hình vẽ bên dưới là đường gì?",
+      "media": [
+        {
+          "id": "math10-qt-lqd-2026-ck2-q08-fig1",
+          "src": "exams/grade10/math/math10-qt-lqd-2026-ck2/diagrams/cau8-hypebol.svg",
+          "alt": "Hình vẽ hai nhánh đường cong mở sang hai bên trái phải, đối xứng qua trục Ox và Oy.",
+          "type": "diagram",
+          "width": 380,
+          "height": 260
+        }
+      ],
+      "options": [
+        "A. Đường tròn.",
+        "B. Elip.",
+        "C. Parabol.",
+        "D. Hypebol."
+      ],
+      "responseType": "single_choice",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Quảng Trị",
+      "year": 2026,
+      "correctAnswer": "D",
+      "acceptedAnswers": [
+        "D",
+        "d"
+      ],
+      "validatorType": "choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "MATH10-M7-O03"
+      ],
+      "competency": "mathematical_reasoning",
+      "cognitiveLevel": "recognition",
+      "estimatedSeconds": 25
+    },
+    {
+      "id": "math10-qt-lqd-2026-ck2-q09",
+      "subjectId": "math",
+      "topicId": "math10-t6",
+      "questionTypeId": "math10-qt8",
+      "content": "Một tổ có $5$ học sinh nữ và $6$ học sinh nam. Hỏi có bao nhiêu cách chọn ngẫu nhiên một học sinh của tổ đó đi trực nhật?",
+      "options": [
+        "A. $20$.",
+        "B. $11$.",
+        "C. $30$.",
+        "D. $10$."
+      ],
+      "responseType": "single_choice",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Quảng Trị",
+      "year": 2026,
+      "correctAnswer": "B",
+      "acceptedAnswers": [
+        "B",
+        "b"
+      ],
+      "validatorType": "choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "MATH10-M6-O01"
+      ],
+      "competency": "mathematical_problem_solving",
+      "cognitiveLevel": "recognition",
+      "estimatedSeconds": 25
+    },
+    {
+      "id": "math10-qt-lqd-2026-ck2-q10",
+      "subjectId": "math",
+      "topicId": "math10-t6",
+      "questionTypeId": "math10-qt8",
+      "content": "Một hộp đựng $2$ viên bi màu xanh và $3$ viên bi màu đỏ. Có bao nhiêu cách lấy ra hai viên bi khác màu trong hộp?",
+      "options": [
+        "A. $10$.",
+        "B. $20$.",
+        "C. $5$.",
+        "D. $6$."
+      ],
+      "responseType": "single_choice",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Quảng Trị",
+      "year": 2026,
+      "correctAnswer": "D",
+      "acceptedAnswers": [
+        "D",
+        "d"
+      ],
+      "validatorType": "choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "MATH10-M6-O01"
+      ],
+      "competency": "mathematical_problem_solving",
+      "cognitiveLevel": "recognition",
+      "estimatedSeconds": 30
+    },
+    {
+      "id": "math10-qt-lqd-2026-ck2-q11",
+      "subjectId": "math",
+      "topicId": "math10-t8",
+      "questionTypeId": "math10-qt14",
+      "content": "Gieo đồng xu hai lần. Số phần tử của biến cố “Mặt ngửa xuất hiện đúng $1$ lần” là",
+      "options": [
+        "A. $2$.",
+        "B. $3$.",
+        "C. $1$.",
+        "D. $4$."
+      ],
+      "responseType": "single_choice",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Quảng Trị",
+      "year": 2026,
+      "correctAnswer": "A",
+      "acceptedAnswers": [
+        "A",
+        "a"
+      ],
+      "validatorType": "choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "MATH10-M8-O01"
+      ],
+      "competency": "mathematical_problem_solving",
+      "cognitiveLevel": "understanding",
+      "estimatedSeconds": 35
+    },
+    {
+      "id": "math10-qt-lqd-2026-ck2-q12",
+      "subjectId": "math",
+      "topicId": "math10-t8",
+      "questionTypeId": "math10-qt14",
+      "content": "Gieo một đồng xu liên tiếp $3$ lần thì số phần tử của không gian mẫu là",
+      "options": [
+        "A. $4$.",
+        "B. $6$.",
+        "C. $8$.",
+        "D. $16$."
+      ],
+      "responseType": "single_choice",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Quảng Trị",
+      "year": 2026,
+      "correctAnswer": "C",
+      "acceptedAnswers": [
+        "C",
+        "c"
+      ],
+      "validatorType": "choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "MATH10-M8-O01"
+      ],
+      "competency": "mathematical_problem_solving",
+      "cognitiveLevel": "recognition",
+      "estimatedSeconds": 30
+    },
+    {
+      "id": "math10-qt-lqd-2026-ck2-q13",
+      "subjectId": "math",
+      "topicId": "math10-t6",
+      "questionTypeId": "math10-qt9",
+      "content": "Câu lạc bộ Toán có $5$ học sinh nam và $6$ học sinh nữ. Trong mỗi ý a), b), c), d) chọn Đúng hoặc Sai:",
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "Quảng Trị",
+      "year": 2026,
+      "responseType": "true_false_cluster",
+      "points": 1,
+      "outcomeIds": [
+        "MATH10-M6-O02"
+      ],
+      "competency": "mathematical_problem_solving",
+      "cognitiveLevel": "understanding",
+      "estimatedSeconds": 150,
+      "correctAnswer": "a: Đ; b: S; c: S; d: S",
+      "acceptedAnswers": [
+        "a: Đ; b: S; c: S; d: S",
+        "ĐSSS",
+        "DSSS"
+      ],
+      "validatorType": "exact",
+      "answerSchema": {
+        "type": "true-false-cluster",
+        "proofImageRequired": false,
+        "autoCheckMode": "exact",
+        "scoringMode": "per_field",
+        "fieldWeights": {
+          "a": 1,
+          "b": 1,
+          "c": 1,
+          "d": 1
+        },
+        "fields": [
+          {
+            "key": "a",
+            "label": "a) Số cách chọn $1$ nhóm trưởng của nhóm học sinh trên là $11$.",
+            "valueType": "choice",
+            "required": true
+          },
+          {
+            "key": "b",
+            "label": "b) Số cách chọn $1$ bạn học sinh nam làm nhóm trưởng và $1$ bạn học sinh nữ làm nhóm phó từ câu lạc bộ trên là $110$.",
+            "valueType": "choice",
+            "required": true
+          },
+          {
+            "key": "c",
+            "label": "c) Số cách chọn $2$ học sinh bất kì từ nhóm học sinh trên là $A_{11}^2$.",
+            "valueType": "choice",
+            "required": true
+          },
+          {
+            "key": "d",
+            "label": "d) Số cách sắp xếp nhóm học sinh trên vào $1$ hàng dọc sao cho hai đầu của hàng luôn là học sinh nữ là $10884600$.",
+            "valueType": "choice",
+            "required": true
+          }
+        ]
+      },
+      "correctFinalAnswer": {
+        "a": "Đ",
+        "b": "S",
+        "c": "S",
+        "d": "S"
+      },
+      "acceptedFinalAnswers": [
+        {
+          "a": "Đ",
+          "b": "S",
+          "c": "S",
+          "d": "S"
+        },
+        {
+          "a": "D",
+          "b": "S",
+          "c": "S",
+          "d": "S"
+        }
+      ]
+    },
+    {
+      "id": "math10-qt-lqd-2026-ck2-q14",
+      "subjectId": "math",
+      "topicId": "math10-t8",
+      "questionTypeId": "math10-qt15",
+      "content": "Một hộp chứa $15$ tấm thẻ giống hệt nhau được đánh số từ $1$ đến $15$. Chọn ngẫu nhiên một tấm thẻ. Gọi $D$ là biến cố “Số ghi trên thẻ là số chia hết cho $3$”. Trong mỗi ý a), b), c), d) chọn Đúng hoặc Sai:",
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "Quảng Trị",
+      "year": 2026,
+      "responseType": "true_false_cluster",
+      "points": 1,
+      "outcomeIds": [
+        "MATH10-M8-O03"
+      ],
+      "competency": "mathematical_problem_solving",
+      "cognitiveLevel": "understanding",
+      "estimatedSeconds": 120,
+      "correctAnswer": "a: Đ; b: S; c: S; d: Đ",
+      "acceptedAnswers": [
+        "a: Đ; b: S; c: S; d: Đ",
+        "ĐSSĐ",
+        "DSSD"
+      ],
+      "validatorType": "exact",
+      "answerSchema": {
+        "type": "true-false-cluster",
+        "proofImageRequired": false,
+        "autoCheckMode": "exact",
+        "scoringMode": "per_field",
+        "fieldWeights": {
+          "a": 1,
+          "b": 1,
+          "c": 1,
+          "d": 1
+        },
+        "fields": [
+          {
+            "key": "a",
+            "label": "a) Không gian mẫu $\\Omega$ có $15$ phần tử.",
+            "valueType": "choice",
+            "required": true
+          },
+          {
+            "key": "b",
+            "label": "b) Số phần tử của biến cố $D$ là $4$.",
+            "valueType": "choice",
+            "required": true
+          },
+          {
+            "key": "c",
+            "label": "c) Xác suất của biến cố $D$ là $P(D) = \\dfrac{4}{15}$.",
+            "valueType": "choice",
+            "required": true
+          },
+          {
+            "key": "d",
+            "label": "d) Biến cố đối của biến cố $D$ là $\\overline{D}$: “Số ghi trên thẻ là số không chia hết cho $3$”.",
+            "valueType": "choice",
+            "required": true
+          }
+        ]
+      },
+      "correctFinalAnswer": {
+        "a": "Đ",
+        "b": "S",
+        "c": "S",
+        "d": "Đ"
+      },
+      "acceptedFinalAnswers": [
+        {
+          "a": "Đ",
+          "b": "S",
+          "c": "S",
+          "d": "Đ"
+        },
+        {
+          "a": "D",
+          "b": "S",
+          "c": "S",
+          "d": "D"
+        }
+      ]
+    },
+    {
+      "id": "math10-qt-lqd-2026-ck2-q15",
+      "subjectId": "math",
+      "topicId": "math10-t6",
+      "questionTypeId": "math10-qt8",
+      "content": "Trên giá sách có $7$ quyển sách Toán khác nhau, $8$ quyển sách Ngữ Văn khác nhau và $9$ quyển sách Tiếng Anh khác nhau. Hỏi có bao nhiêu cách chọn một quyển sách?",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Quảng Trị",
+      "year": 2026,
+      "responseType": "short_answer",
+      "points": 0.5,
+      "outcomeIds": [
+        "MATH10-M6-O01"
+      ],
+      "competency": "mathematical_problem_solving",
+      "cognitiveLevel": "recognition",
+      "estimatedSeconds": 30,
+      "correctAnswer": "24",
+      "acceptedAnswers": [
+        "24"
+      ],
+      "validatorType": "number"
+    },
+    {
+      "id": "math10-qt-lqd-2026-ck2-q16",
+      "subjectId": "math",
+      "topicId": "math10-t6",
+      "questionTypeId": "math10-qt9",
+      "content": "Tính $2C_5^2 + 4!$.",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Quảng Trị",
+      "year": 2026,
+      "responseType": "short_answer",
+      "points": 0.5,
+      "outcomeIds": [
+        "MATH10-M6-O02"
+      ],
+      "competency": "mathematical_problem_solving",
+      "cognitiveLevel": "understanding",
+      "estimatedSeconds": 60,
+      "correctAnswer": "44",
+      "acceptedAnswers": [
+        "44"
+      ],
+      "validatorType": "number"
+    },
+    {
+      "id": "math10-qt-lqd-2026-ck2-q17",
+      "subjectId": "math",
+      "topicId": "math10-t6",
+      "questionTypeId": "math10-qt9",
+      "content": "Có bao nhiêu cách sắp xếp $4$ học sinh đứng thành một hàng dọc?",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Quảng Trị",
+      "year": 2026,
+      "responseType": "short_answer",
+      "points": 0.5,
+      "outcomeIds": [
+        "MATH10-M6-O02"
+      ],
+      "competency": "mathematical_problem_solving",
+      "cognitiveLevel": "recognition",
+      "estimatedSeconds": 30,
+      "correctAnswer": "24",
+      "acceptedAnswers": [
+        "24"
+      ],
+      "validatorType": "number"
+    },
+    {
+      "id": "math10-qt-lqd-2026-ck2-q18",
+      "subjectId": "math",
+      "topicId": "math10-t6",
+      "questionTypeId": "math10-qt9",
+      "content": "Một tổ có $10$ học sinh. Hỏi có bao nhiêu cách chọn ra $2$ học sinh từ tổ đó để một học sinh làm tổ trưởng và một học sinh làm tổ phó?",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Quảng Trị",
+      "year": 2026,
+      "responseType": "short_answer",
+      "points": 0.5,
+      "outcomeIds": [
+        "MATH10-M6-O02"
+      ],
+      "competency": "mathematical_problem_solving",
+      "cognitiveLevel": "understanding",
+      "estimatedSeconds": 45,
+      "correctAnswer": "90",
+      "acceptedAnswers": [
+        "90"
+      ],
+      "validatorType": "number"
+    },
+    {
+      "id": "math10-qt-lqd-2026-ck2-q19",
+      "subjectId": "math",
+      "topicId": "math10-t6",
+      "questionTypeId": "math10-qt10",
+      "content": "a) Khai triển nhị thức $(x + 3y)^5$.\n\nb) Tìm hệ số của số hạng chứa $x^2$ trong khai triển $(3x - 2)^4$.",
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "Quảng Trị",
+      "year": 2026,
+      "responseType": "constructed_response",
+      "points": 1,
+      "outcomeIds": [
+        "MATH10-M6-O03"
+      ],
+      "competency": "mathematical_problem_solving",
+      "cognitiveLevel": "understanding",
+      "estimatedSeconds": 240,
+      "correctAnswer": "a) x^5 + 15x^4y + 90x^3y^2 + 270x^2y^3 + 405xy^4 + 243y^5; b) 216",
+      "acceptedAnswers": [
+        "a) x^5 + 15x^4y + 90x^3y^2 + 270x^2y^3 + 405xy^4 + 243y^5; b) 216"
+      ],
+      "validatorType": "manual"
+    },
+    {
+      "id": "math10-qt-lqd-2026-ck2-q20",
+      "subjectId": "math",
+      "topicId": "math10-t6",
+      "questionTypeId": "math10-qt9",
+      "content": "a) Từ các chữ số $0; 1; 2; 3; 4; 5$ có thể lập được bao nhiêu số tự nhiên có $4$ chữ số khác nhau và chia hết cho $5$?\n\nb) Lớp 10A có $16$ học sinh nam và $15$ học sinh nữ. Có bao nhiêu cách chọn ra $4$ học sinh từ lớp 10A sao cho có ít nhất $1$ nam?",
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "Quảng Trị",
+      "year": 2026,
+      "responseType": "constructed_response",
+      "points": 1,
+      "outcomeIds": [
+        "MATH10-M6-O02"
+      ],
+      "competency": "mathematical_problem_solving",
+      "cognitiveLevel": "application",
+      "estimatedSeconds": 300,
+      "correctAnswer": "a) 108 số; b) 30100 cách",
+      "acceptedAnswers": [
+        "a) 108 số; b) 30100 cách"
+      ],
+      "validatorType": "manual"
+    },
+    {
+      "id": "math10-qt-lqd-2026-ck2-q21",
+      "subjectId": "math",
+      "topicId": "math10-t8",
+      "questionTypeId": "math10-qt15",
+      "content": "a) Bộ phận nghiên cứu thị trường của một xí nghiệp xác định tổng chi phí để sản xuất $x$ sản phẩm là $x^2 + 180x + 140000$ nghìn đồng. Giả sử giá mỗi sản phẩm bán ra thị trường là $930$ nghìn đồng. Xí nghiệp cần sản xuất số sản phẩm là bao nhiêu để không bị lỗ?\n\nb) Trong một đợt áp thấp nhiệt đới, tâm bão được dự báo sẽ di chuyển theo một quỹ đạo là đường tròn $(C)$ có tâm là trạm quan sát $O(0; 0)$ và bán kính $R = 100\\text{ km}$. Cùng lúc đó, một tàu vận tải đang di chuyển từ cảng A đến cảng B. Lộ trình của tàu là một đường thẳng $\\Delta$ có phương trình $3x - 4y + 600 = 0$.\n\nĐể đảm bảo an toàn cho tàu, các chuyên gia khí tượng khuyến cáo tàu phải giữ khoảng cách với tâm bão ít nhất là $30\\text{ km}$ (vùng nguy hiểm có bán kính $30\\text{ km}$ quanh tâm bão).\n\nHãy viết phương trình đường tròn $(C)$ biểu diễn cho đường đi của tâm bão. Dựa vào khuyến cáo của chuyên gia, lộ trình này của tàu có được xem là an toàn không?",
+      "difficulty": "hard",
+      "sourceType": "official_exam",
+      "province": "Quảng Trị",
+      "year": 2026,
+      "responseType": "constructed_response",
+      "points": 1,
+      "outcomeIds": [
+        "MATH10-M8-O03",
+        "MATH10-M8-O02",
+        "MATH10-M3-O05"
+      ],
+      "competency": "mathematical_modeling",
+      "cognitiveLevel": "application",
+      "estimatedSeconds": 360,
+      "correctAnswer": "a) Từ 350 đến 400 sản phẩm; b) (C): x^2 + y^2 = 10000; lộ trình không an toàn (khoảng cách ngắn nhất là 20 km < 30 km)",
+      "acceptedAnswers": [
+        "a) Từ 350 đến 400 sản phẩm; b) (C): x^2 + y^2 = 10000; lộ trình không an toàn (khoảng cách ngắn nhất là 20 km < 30 km)"
+      ],
+      "validatorType": "manual"
+    }
+  ],
+  "solutions": [
+    {
+      "id": "sol-math10-qt-lqd-2026-ck2-q01",
+      "questionId": "math10-qt-lqd-2026-ck2-q01",
+      "recognition": "Tìm hoành độ đỉnh của parabol $y = ax^2 + bx + c$.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Áp dụng công thức hoành độ đỉnh",
+          "explanation": "Với $a = 2, b = -4$, hoành độ đỉnh của parabol là $x_I = -\\dfrac{b}{2a} = -\\dfrac{-4}{2 \\cdot 2} = 1$."
+        }
+      ],
+      "finalAnswer": "D",
+      "commonMistakes": [
+        "Quên dấu trừ trong công thức $x_I = -\\dfrac{b}{2a}$ dẫn đến chọn $-1$."
+      ],
+      "reviewSuggestions": [
+        "Ghi nhớ công thức hoành độ đỉnh $x_I = -\\dfrac{b}{2a}$."
+      ]
+    },
+    {
+      "id": "sol-math10-qt-lqd-2026-ck2-q02",
+      "questionId": "math10-qt-lqd-2026-ck2-q02",
+      "recognition": "Đọc khoảng đồng biến của hàm số bậc hai từ đồ thị.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Quan sát chiều đi lên của đồ thị",
+          "explanation": "Đồ thị là parabol quay bề lõm xuống dưới với đỉnh có hoành độ $x = 2$. Từ trái sang phải, đồ thị đi lên trên khoảng $(-\\infty; 2)$ nên hàm số đồng biến trên $(-\\infty; 2)$."
+        }
+      ],
+      "finalAnswer": "C",
+      "commonMistakes": [
+        "Nhầm khoảng đồng biến với khoảng giá trị dương $(1; 3)$."
+      ],
+      "reviewSuggestions": [
+        "Khoảng đồng biến luôn xét theo trục hoành $x$ nơi đồ thị đi lên."
+      ]
+    },
+    {
+      "id": "sol-math10-qt-lqd-2026-ck2-q03",
+      "questionId": "math10-qt-lqd-2026-ck2-q03",
+      "recognition": "Đọc vectơ pháp tuyến từ phương trình tổng quát đường thẳng.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Xác định hệ số $a, b$",
+          "explanation": "Đường thẳng $d: ax + by + c = 0$ có một vectơ pháp tuyến là $\\vec{n} = (a; b)$. Từ $2x - 3y + 1 = 0$, ta có $\\vec{n} = (2; -3)$."
+        }
+      ],
+      "finalAnswer": "A",
+      "commonMistakes": [
+        "Lấy nhầm vectơ chỉ phương $(3; 2)$ làm vectơ pháp tuyến."
+      ],
+      "reviewSuggestions": [
+        "Phân biệt rõ vectơ pháp tuyến $(a; b)$ và vectơ chỉ phương $(-b; a)$."
+      ]
+    },
+    {
+      "id": "sol-math10-qt-lqd-2026-ck2-q04",
+      "questionId": "math10-qt-lqd-2026-ck2-q04",
+      "recognition": "Xác định vectơ chỉ phương từ phương trình tham số đường thẳng.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Lấy vectơ cùng phương với hệ số của $t$",
+          "explanation": "Từ phương trình tham số $\\begin{cases} x = 1 - 2t \\\\ y = 2 + 3t \\end{cases}$, một vectơ chỉ phương là $\\vec{u} = (-2; 3)$. Vectơ đối $\\vec{d} = -\\vec{u} = (2; -3)$ cũng là một vectơ chỉ phương của $d$."
+        }
+      ],
+      "finalAnswer": "D",
+      "commonMistakes": [
+        "Chọn nhầm điểm đi qua hoặc đảo dấu chỉ một tọa độ thành $(2; 3)$."
+      ],
+      "reviewSuggestions": [
+        "Mọi vectơ $k\\vec{u}$ ($k \\neq 0$) đều là vectơ chỉ phương của đường thẳng."
+      ]
+    },
+    {
+      "id": "sol-math10-qt-lqd-2026-ck2-q05",
+      "questionId": "math10-qt-lqd-2026-ck2-q05",
+      "recognition": "Xét vị trí tương đối hai đường thẳng qua tỉ lệ hệ số.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "So sánh các tỉ số hệ số",
+          "explanation": "Với $d_1: x - y - 4 = 0$ và $d_2: -2x + 2y + 6 = 0$, ta có $\\dfrac{1}{-2} = \\dfrac{-1}{2} \\neq \\dfrac{-4}{6}$. Do đó hai đường thẳng $d_1$ và $d_2$ song song."
+        }
+      ],
+      "finalAnswer": "B",
+      "commonMistakes": [
+        "Không kiểm tra tỉ số hệ số tự do nên kết luận nhầm là trùng nhau."
+      ],
+      "reviewSuggestions": [
+        "Hai đường thẳng song song khi $\\dfrac{a_1}{a_2} = \\dfrac{b_1}{b_2} \\neq \\dfrac{c_1}{c_2}$."
+      ]
+    },
+    {
+      "id": "sol-math10-qt-lqd-2026-ck2-q06",
+      "questionId": "math10-qt-lqd-2026-ck2-q06",
+      "recognition": "Nhận diện hai đường thẳng vuông góc qua tích vô hướng vectơ pháp tuyến.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Kiểm tra điều kiện $\\vec{n}_1 \\cdot \\vec{n}_2 = 0$",
+          "explanation": "Đường thẳng $d$ có vectơ pháp tuyến $\\vec{n}_d = (1; -2)$. Đường thẳng $4x + 2y + 1 = 0$ có $\\vec{n} = (4; 2)$, thỏa mãn $\\vec{n}_d \\cdot \\vec{n} = 1 \\cdot 4 + (-2) \\cdot 2 = 0$. Vậy hai đường thẳng vuông góc."
+        }
+      ],
+      "finalAnswer": "C",
+      "commonMistakes": [
+        "Nhầm dấu giữa điều kiện song song và vuông góc."
+      ],
+      "reviewSuggestions": [
+        "Hai đường thẳng vuông góc khi tích vô hướng hai vectơ pháp tuyến bằng $0$."
+      ]
+    },
+    {
+      "id": "sol-math10-qt-lqd-2026-ck2-q07",
+      "questionId": "math10-qt-lqd-2026-ck2-q07",
+      "recognition": "Nhận dạng phương trình chính tắc của elip.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Đối chiếu dạng chuẩn của elip",
+          "explanation": "Phương trình chính tắc của elip có dạng $\\dfrac{x^2}{a^2} + \\dfrac{y^2}{b^2} = 1$ với $a > b > 0$. Do đó $\\dfrac{x^2}{16} + \\dfrac{y^2}{4} = 1$ (với $a = 4, b = 2$) là phương trình chính tắc của elip."
+        }
+      ],
+      "finalAnswer": "B",
+      "commonMistakes": [
+        "Nhầm phương trình hypebol (dấu trừ) hoặc đường tròn với elip."
+      ],
+      "reviewSuggestions": [
+        "Phân biệt ba đường conic: elip ($+$), hypebol ($-$), parabol ($y^2 = 2px$)."
+      ]
+    },
+    {
+      "id": "sol-math10-qt-lqd-2026-ck2-q08",
+      "questionId": "math10-qt-lqd-2026-ck2-q08",
+      "recognition": "Nhận diện hình dạng đồ thị đường hypebol.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Quan sát số nhánh và tính đối xứng",
+          "explanation": "Đường cong gồm hai nhánh rời nhau mở sang hai phía trái và phải, đối xứng qua hai trục $Ox, Oy$ và gốc tọa độ $O$. Đây là hình dạng đặc trưng của đường hypebol."
+        }
+      ],
+      "finalAnswer": "D",
+      "commonMistakes": [
+        "Nhầm hypebol với hai parabol tách biệt."
+      ],
+      "reviewSuggestions": [
+        "Ghi nhớ hình dạng đồ thị cơ bản của đường tròn, elip, parabol và hypebol."
+      ]
+    },
+    {
+      "id": "sol-math10-qt-lqd-2026-ck2-q09",
+      "questionId": "math10-qt-lqd-2026-ck2-q09",
+      "recognition": "Áp dụng quy tắc cộng.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Đếm theo hai phương án rời nhau",
+          "explanation": "Chọn $1$ học sinh nữ có $5$ cách hoặc chọn $1$ học sinh nam có $6$ cách. Theo quy tắc cộng, tổng số cách chọn là $5 + 6 = 11$."
+        }
+      ],
+      "finalAnswer": "B",
+      "commonMistakes": [
+        "Dùng nhầm quy tắc nhân thành $5 \\cdot 6 = 30$."
+      ],
+      "reviewSuggestions": [
+        "Dùng quy tắc cộng khi chọn một phương án trong các trường hợp rời nhau."
+      ]
+    },
+    {
+      "id": "sol-math10-qt-lqd-2026-ck2-q10",
+      "questionId": "math10-qt-lqd-2026-ck2-q10",
+      "recognition": "Áp dụng quy tắc nhân.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Chia công việc thành hai bước liên tiếp",
+          "explanation": "Chọn $1$ viên bi xanh có $2$ cách, sau đó chọn $1$ viên bi đỏ có $3$ cách. Theo quy tắc nhân, số cách lấy $2$ viên bi khác màu là $2 \\cdot 3 = 6$."
+        }
+      ],
+      "finalAnswer": "D",
+      "commonMistakes": [
+        "Dùng nhầm quy tắc cộng thành $2 + 3 = 5$."
+      ],
+      "reviewSuggestions": [
+        "Hai hành động liên tiếp để hoàn thành công việc thì áp dụng quy tắc nhân."
+      ]
+    },
+    {
+      "id": "sol-math10-qt-lqd-2026-ck2-q11",
+      "questionId": "math10-qt-lqd-2026-ck2-q11",
+      "recognition": "Liệt kê các kết quả thuận lợi của biến cố trong phép thử gieo đồng xu.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Liệt kê không gian mẫu và biến cố",
+          "explanation": "Kí hiệu S (sấp), N (ngửa). Các kết quả có đúng $1$ lần mặt ngửa là $SN$ và $NS$. Vậy số phần tử của biến cố là $2$."
+        }
+      ],
+      "finalAnswer": "A",
+      "commonMistakes": [
+        "Đếm luôn trường hợp $NN$ (hai mặt ngửa) hoặc bỏ sót thứ tự $NS, SN$."
+      ],
+      "reviewSuggestions": [
+        "Gieo đồng xu nhiều lần cần phân biệt thứ tự từng lần gieo."
+      ]
+    },
+    {
+      "id": "sol-math10-qt-lqd-2026-ck2-q12",
+      "questionId": "math10-qt-lqd-2026-ck2-q12",
+      "recognition": "Tính số phần tử không gian mẫu khi gieo đồng xu $3$ lần.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Áp dụng quy tắc nhân",
+          "explanation": "Mỗi lần gieo đồng xu có $2$ kết quả (S hoặc N). Gieo liên tiếp $3$ lần nên số phần tử không gian mẫu là $n(\\Omega) = 2 \\cdot 2 \\cdot 2 = 2^3 = 8$."
+        }
+      ],
+      "finalAnswer": "C",
+      "commonMistakes": [
+        "Lấy $2 \\cdot 3 = 6$ thay vì $2^3 = 8$."
+      ],
+      "reviewSuggestions": [
+        "Gieo đồng xu $n$ lần thì $n(\\Omega) = 2^n$."
+      ]
+    },
+    {
+      "id": "sol-math10-qt-lqd-2026-ck2-q13",
+      "questionId": "math10-qt-lqd-2026-ck2-q13",
+      "recognition": "Áp dụng quy tắc cộng, quy tắc nhân, tổ hợp và hoán vị.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Xét ý a) và ý b)",
+          "explanation": "- Ý a): Chọn $1$ học sinh trong $5 + 6 = 11$ học sinh làm nhóm trưởng có $11$ cách $\\Rightarrow$ Đúng.\n- Ý b): Chọn $1$ nam làm nhóm trưởng ($5$ cách) và $1$ nữ làm nhóm phó ($6$ cách) có $5 \\cdot 6 = 30$ cách (không phải $110$) $\\Rightarrow$ Sai."
+        },
+        {
+          "order": 2,
+          "title": "Xét ý c) và ý d)",
+          "explanation": "- Ý c): Chọn $2$ học sinh bất kì không phân biệt thứ tự là tổ hợp $C_{11}^2$, không phải chỉnh hợp $A_{11}^2$ $\\Rightarrow$ Sai.\n- Ý d): Xếp $2$ học sinh nữ vào hai đầu hàng có $A_6^2 = 30$ cách; xếp $9$ học sinh còn lại vào $9$ vị trí giữa có $9! = 362880$ cách. Tổng số cách là $30 \\cdot 362880 = 10886400$ (khác $10884600$) $\\Rightarrow$ Sai."
+        }
+      ],
+      "finalAnswer": "a) Đúng, b) Sai, c) Sai, d) Sai",
+      "commonMistakes": [
+        "Đọc lướt con số $10884600$ nhầm thành $10886400$ ở ý d).",
+        "Nhầm giữa tổ hợp $C_{11}^2$ và chỉnh hợp $A_{11}^2$ ở ý c)."
+      ],
+      "reviewSuggestions": [
+        "Kiểm tra kỹ từng chữ số kết quả nhân giai thừa và phân biệt rõ chọn có thứ tự ($A_n^k$) với không thứ tự ($C_n^k$)."
+      ]
+    },
+    {
+      "id": "sol-math10-qt-lqd-2026-ck2-q14",
+      "questionId": "math10-qt-lqd-2026-ck2-q14",
+      "recognition": "Tính xác suất cổ điển và nhận diện biến cố đối.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Xác định không gian mẫu và biến cố $D$",
+          "explanation": "- Ý a): Chọn ngẫu nhiên $1$ thẻ từ $15$ thẻ nên $n(\\Omega) = 15$ $\\Rightarrow$ Đúng.\n- Ý b): Các số từ $1$ đến $15$ chia hết cho $3$ là $D = \\{3; 6; 9; 12; 15\\}$, nên $n(D) = 5$ (không phải $4$) $\\Rightarrow$ Sai."
+        },
+        {
+          "order": 2,
+          "title": "Tính xác suất và xét biến cố đối",
+          "explanation": "- Ý c): $P(D) = \\dfrac{n(D)}{n(\\Omega)} = \\dfrac{5}{15} = \\dfrac{1}{3}$ (không phải $\\dfrac{4}{15}$) $\\Rightarrow$ Sai.\n- Ý d): Biến cố đối $\\overline{D}$ là mệnh đề phủ định của $D$: “Số ghi trên thẻ là số không chia hết cho $3$” $\\Rightarrow$ Đúng."
+        }
+      ],
+      "finalAnswer": "a) Đúng, b) Sai, c) Sai, d) Đúng",
+      "commonMistakes": [
+        "Đếm sót phần tử $15$ hoặc $3$ trong tập các bội của $3$ thuộc $\\{1; \\dots; 15\\}$."
+      ],
+      "reviewSuggestions": [
+        "Luôn liệt kê đầy đủ các phần tử của biến cố khi tập nhỏ để tránh sai sót."
+      ]
+    },
+    {
+      "id": "sol-math10-qt-lqd-2026-ck2-q15",
+      "questionId": "math10-qt-lqd-2026-ck2-q15",
+      "recognition": "Áp dụng quy tắc cộng với $3$ loại sách khác nhau.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Tính tổng số cách chọn",
+          "explanation": "Chọn $1$ quyển sách Toán ($7$ cách), hoặc Ngữ Văn ($8$ cách), hoặc Tiếng Anh ($9$ cách). Số cách chọn là $7 + 8 + 9 = 24$."
+        }
+      ],
+      "finalAnswer": "24",
+      "commonMistakes": [
+        "Dùng nhầm quy tắc nhân thay vì quy tắc cộng."
+      ],
+      "reviewSuggestions": [
+        "Chỉ chọn $1$ đối tượng từ nhiều nhóm rời nhau thì cộng số phần tử các nhóm."
+      ]
+    },
+    {
+      "id": "sol-math10-qt-lqd-2026-ck2-q16",
+      "questionId": "math10-qt-lqd-2026-ck2-q16",
+      "recognition": "Tính giá trị biểu thức chứa tổ hợp và giai thừa.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Tính từng hạng tử",
+          "explanation": "Ta có $C_5^2 = \\dfrac{5 \\cdot 4}{2} = 10$ và $4! = 4 \\cdot 3 \\cdot 2 \\cdot 1 = 24$. Suy ra $2C_5^2 + 4! = 2 \\cdot 10 + 24 = 44$."
+        }
+      ],
+      "finalAnswer": "44",
+      "commonMistakes": [
+        "Tính nhầm $C_5^2$ thành $A_5^2 = 20$."
+      ],
+      "reviewSuggestions": [
+        "Ôn công thức $C_n^k = \\dfrac{n!}{k!(n-k)!}$ và giá trị $n!$ nhỏ."
+      ]
+    },
+    {
+      "id": "sol-math10-qt-lqd-2026-ck2-q17",
+      "questionId": "math10-qt-lqd-2026-ck2-q17",
+      "recognition": "Tính số hoán vị của $4$ phần tử.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Áp dụng công thức hoán vị $P_n = n!$",
+          "explanation": "Số cách sắp xếp $4$ học sinh thành một hàng dọc là $P_4 = 4! = 24$."
+        }
+      ],
+      "finalAnswer": "24",
+      "commonMistakes": [
+        "Nhầm $4!$ với $4 \\cdot 4 = 16$ hoặc $4 + 3 + 2 + 1 = 10$."
+      ],
+      "reviewSuggestions": [
+        "Sắp xếp $n$ phần tử phân biệt thành một hàng có $n!$ cách."
+      ]
+    },
+    {
+      "id": "sol-math10-qt-lqd-2026-ck2-q18",
+      "questionId": "math10-qt-lqd-2026-ck2-q18",
+      "recognition": "Tính chỉnh hợp chập $2$ của $10$ phần tử (phân biệt chức vụ).",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Áp dụng công thức chỉnh hợp",
+          "explanation": "Vì tổ trưởng và tổ phó là hai chức vụ khác nhau nên số cách chọn là $A_{10}^2 = 10 \\cdot 9 = 90$."
+        }
+      ],
+      "finalAnswer": "90",
+      "commonMistakes": [
+        "Dùng nhầm tổ hợp $C_{10}^2 = 45$ do bỏ qua yếu tố phân biệt vai trò."
+      ],
+      "reviewSuggestions": [
+        "Khi chọn người vào các vị trí/chức vụ khác nhau, dùng chỉnh hợp $A_n^k$."
+      ]
+    },
+    {
+      "id": "sol-math10-qt-lqd-2026-ck2-q19",
+      "questionId": "math10-qt-lqd-2026-ck2-q19",
+      "recognition": "Áp dụng công thức nhị thức Newton với $n = 5$ và $n = 4$.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "a) Lập biểu thức khai triển $(x + 3y)^5$ (0,25 điểm)",
+          "explanation": "$(x + 3y)^5 = x^5 + 5x^4 \\cdot 3y + 10x^3 \\cdot (3y)^2 + 10x^2 \\cdot (3y)^3 + 5x \\cdot (3y)^4 + (3y)^5$."
+        },
+        {
+          "order": 2,
+          "title": "a) Rút gọn kết quả khai triển (0,25 điểm)",
+          "explanation": "$(x + 3y)^5 = x^5 + 15x^4 y + 90x^3 y^2 + 270x^2 y^3 + 405xy^4 + 243y^5$."
+        },
+        {
+          "order": 3,
+          "title": "b) Xác định số hạng chứa $x^2$ trong $(3x - 2)^4$ (0,25 điểm)",
+          "explanation": "Số hạng chứa $x^k$ trong khai triển $(3x - 2)^4$ là $C_4^{4-k} (3x)^k (-2)^{4-k} = C_4^{4-k} \\cdot 3^k \\cdot (-2)^{4-k} x^k$.\nCho $k = 2$, số hạng chứa $x^2$ là $C_4^2 \\cdot 3^2 \\cdot (-2)^2 x^2 = 216x^2$."
+        },
+        {
+          "order": 4,
+          "title": "b) Kết luận hệ số (0,25 điểm)",
+          "explanation": "Vậy hệ số của số hạng chứa $x^2$ trong khai triển $(3x - 2)^4$ là $216$."
+        }
+      ],
+      "finalAnswer": "a) x^5 + 15x^4y + 90x^3y^2 + 270x^2y^3 + 405xy^4 + 243y^5; b) 216",
+      "commonMistakes": [
+        "Quên lũy thừa hệ số $3$ khi tính $(3y)^k$ hoặc $(3x)^k$.",
+        "Trả lời cả $216x^2$ thay vì chỉ nêu hệ số $216$ ở câu b)."
+      ],
+      "reviewSuggestions": [
+        "Luôn tách riêng phần hệ số và phần biến khi khai triển nhị thức Newton và kiểm tra kỹ dấu âm $(-2)^{4-k}$."
+      ],
+      "rubric": [
+        {
+          "id": "qt-lqd-tl19-r1",
+          "description": "a) Viết đúng khai triển Newton của $(x + 3y)^5$ trước khi rút gọn",
+          "points": 0.25,
+          "evidence": [
+            "Áp dụng đúng hệ số $(1; 5; 10; 10; 5; 1)$ và lũy thừa của $x, 3y$"
+          ]
+        },
+        {
+          "id": "qt-lqd-tl19-r2",
+          "description": "a) Rút gọn chính xác thành $x^5 + 15x^4 y + 90x^3 y^2 + 270x^2 y^3 + 405xy^4 + 243y^5$",
+          "points": 0.25,
+          "evidence": [
+            "Tính đúng mọi hệ số và đủ cả $x, y$ ở từng số hạng"
+          ]
+        },
+        {
+          "id": "qt-lqd-tl19-r3",
+          "description": "b) Viết số hạng tổng quát, tìm $k = 2$ và tính đúng số hạng $216x^2$",
+          "points": 0.25,
+          "evidence": [
+            "Tìm đúng $k = 2$ và $C_4^2 \\cdot 3^2 \\cdot (-2)^2 x^2 = 216x^2$"
+          ]
+        },
+        {
+          "id": "qt-lqd-tl19-r4",
+          "description": "b) Kết luận đúng hệ số của số hạng chứa $x^2$ là $216$",
+          "points": 0.25,
+          "evidence": [
+            "Kết luận rõ hệ số là $216$"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sol-math10-qt-lqd-2026-ck2-q20",
+      "questionId": "math10-qt-lqd-2026-ck2-q20",
+      "recognition": "Bài toán đếm có điều kiện chữ số chia hết cho $5$ và bài toán chọn dùng biến cố đối.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "a) Trường hợp 1: chữ số tận cùng $d = 0$ (0,25 điểm)",
+          "explanation": "Gọi số cần lập là $\\overline{abcd}$ ($a \\neq 0$, các chữ số đôi một khác nhau, $d \\in \\{0; 5\\}$).\n- TH1: Chọn $d = 0$. Chọn bộ $\\overline{abc}$ từ $5$ chữ số còn lại $\\{1; 2; 3; 4; 5\\}$ có $A_5^3 = 60$ số."
+        },
+        {
+          "order": 2,
+          "title": "a) Trường hợp 2: chữ số tận cùng $d = 5$ và tổng kết (0,25 điểm)",
+          "explanation": "- TH2: Chọn $d = 5$. Chọn $a \\neq 0, a \\neq 5$ có $4$ cách; chọn bộ $\\overline{bc}$ từ $4$ chữ số còn lại (có thể chứa $0$) có $A_4^2 = 12$ cách. Có $4 \\cdot A_4^2 = 48$ số.\nTừ hai trường hợp, có tất cả $60 + 48 = 108$ số thỏa mãn."
+        },
+        {
+          "order": 3,
+          "title": "b) Tính tổng số cách chọn $4$ học sinh bất kì (0,25 điểm)",
+          "explanation": "Lớp 10A có $16 + 15 = 31$ học sinh. Số cách chọn $4$ học sinh bất kì là $C_{31}^4 = 31465$ cách."
+        },
+        {
+          "order": 4,
+          "title": "b) Loại trừ trường hợp toàn nữ (0,25 điểm)",
+          "explanation": "Số cách chọn $4$ học sinh nữ (không có học sinh nam nào) là $C_{15}^4 = 1365$ cách.\nVậy số cách chọn $4$ học sinh sao cho có ít nhất $1$ nam là $C_{31}^4 - C_{15}^4 = 31465 - 1365 = 30100$ cách."
+        }
+      ],
+      "finalAnswer": "a) 108 số; b) 30100 cách",
+      "commonMistakes": [
+        "Gộp chung $d \\in \\{0; 5\\}$ mà không tách trường hợp khi tập chữ số có số $0$.",
+        "Ở câu b), quên điều kiện “ít nhất $1$ nam” dễ giải bằng phần bù $C_{31}^4 - C_{15}^4$."
+      ],
+      "reviewSuggestions": [
+        "Với bài toán lập số có chứa chữ số $0$, luôn tách riêng trường hợp chữ số tận cùng bằng $0$.",
+        "Gặp cụm từ “có ít nhất $1$” nên ưu tiên lấy tổng trừ đi trường hợp không có."
+      ],
+      "rubric": [
+        {
+          "id": "qt-lqd-tl20-r1",
+          "description": "a) Xét đúng trường hợp $d = 0$, tìm được $A_5^3 = 60$ số",
+          "points": 0.25,
+          "evidence": [
+            "Gọi dạng $\\overline{abcd}$ và tính đúng TH1: $d = 0 \\Rightarrow 60$ số"
+          ]
+        },
+        {
+          "id": "qt-lqd-tl20-r2",
+          "description": "a) Xét đúng trường hợp $d = 5$ ($4 \\cdot A_4^2 = 48$ số) và kết luận $108$ số",
+          "points": 0.25,
+          "evidence": [
+            "Tính đúng TH2: $48$ số và cộng ra $108$ số"
+          ]
+        },
+        {
+          "id": "qt-lqd-tl20-r3",
+          "description": "b) Tính đúng số cách chọn $4$ học sinh bất kì là $C_{31}^4$",
+          "points": 0.25,
+          "evidence": [
+            "Xác định đúng $C_{31}^4$"
+          ]
+        },
+        {
+          "id": "qt-lqd-tl20-r4",
+          "description": "b) Trừ trường hợp $4$ nữ $C_{15}^4$ và tính đúng kết quả $30100$ cách",
+          "points": 0.25,
+          "evidence": [
+            "Viết và tính đúng $C_{31}^4 - C_{15}^4 = 30100$"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sol-math10-qt-lqd-2026-ck2-q21",
+      "questionId": "math10-qt-lqd-2026-ck2-q21",
+      "recognition": "Ứng dụng bất phương trình bậc hai (kinh tế) và phương trình đường tròn – khoảng cách điểm đến đường thẳng (thực tế).",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "a) Lập và giải bất phương trình không bị lỗ (0,25 điểm)",
+          "explanation": "Điều kiện $x > 0$ ($x \\in \\mathbb{N}^*$). Tổng chi phí là $x^2 + 180x + 140000$ (nghìn đồng), doanh thu khi bán $x$ sản phẩm là $930x$ (nghìn đồng).\nĐể xí nghiệp không bị lỗ thì doanh thu lớn hơn hoặc bằng tổng chi phí:\n$930x \\ge x^2 + 180x + 140000 \\Leftrightarrow -x^2 + 750x - 140000 \\ge 0 \\Leftrightarrow 350 \\le x \\le 400$."
+        },
+        {
+          "order": 2,
+          "title": "a) Kết luận số sản phẩm (0,25 điểm)",
+          "explanation": "Vậy xí nghiệp cần sản xuất từ $350$ đến $400$ sản phẩm thì sẽ không bị lỗ."
+        },
+        {
+          "order": 3,
+          "title": "b) Viết phương trình đường tròn $(C)$ (0,25 điểm)",
+          "explanation": "Đường tròn $(C)$ có tâm $O(0; 0)$ và bán kính $R = 100\\text{ km}$ nên có phương trình:\n$x^2 + y^2 = 100^2 \\Leftrightarrow x^2 + y^2 = 10000$."
+        },
+        {
+          "order": 4,
+          "title": "b) Tính khoảng cách và kết luận an toàn (0,25 điểm)",
+          "explanation": "Khoảng cách từ tâm $O(0; 0)$ đến đường thẳng $\\Delta: 3x - 4y + 600 = 0$ là:\n$d(O; \\Delta) = \\dfrac{|3 \\cdot 0 - 4 \\cdot 0 + 600|}{\\sqrt{3^2 + (-4)^2}} = \\dfrac{600}{5} = 120\\text{ (km)}$.\nVì tâm bão luôn nằm trên đường tròn tâm $O$ bán kính $100\\text{ km}$, nên khoảng cách ngắn nhất giữa một điểm trên $\\Delta$ (tàu) và một điểm trên $(C)$ (tâm bão) là $120 - 100 = 20\\text{ km}$.\nDo $20\\text{ km} < 30\\text{ km}$ nên lộ trình này của tàu **không được xem là an toàn**."
+        }
+      ],
+      "finalAnswer": "a) Từ 350 đến 400 sản phẩm; b) (C): x^2 + y^2 = 10000; lộ trình không an toàn (khoảng cách ngắn nhất là 20 km < 30 km)",
+      "commonMistakes": [
+        "Ở câu a), đặt ngược dấu bất đẳng thức (chi phí $\\ge$ doanh thu).",
+        "Ở câu b), so sánh trực tiếp $d(O; \\Delta) = 120\\text{ km}$ với $30\\text{ km}$ mà quên trừ bán kính quỹ đạo $R = 100\\text{ km}$."
+      ],
+      "reviewSuggestions": [
+        "Ôn cách lập bất phương trình từ bài toán chi phí – doanh thu và công thức khoảng cách ngắn nhất từ đường thẳng ngoài đường tròn đến đường tròn là $d(O; \\Delta) - R$."
+      ],
+      "rubric": [
+        {
+          "id": "qt-lqd-tl21-r1",
+          "description": "a) Lập đúng bất phương trình doanh thu $\\ge$ chi phí và giải ra $350 \\le x \\le 400$",
+          "points": 0.25,
+          "evidence": [
+            "Viết đúng $930x \\ge x^2 + 180x + 140000$ và tìm khoảng $350 \\le x \\le 400$"
+          ]
+        },
+        {
+          "id": "qt-lqd-tl21-r2",
+          "description": "a) Kết luận xí nghiệp cần sản xuất từ $350$ đến $400$ sản phẩm",
+          "points": 0.25,
+          "evidence": [
+            "Kết luận đúng khoảng sản phẩm để không bị lỗ"
+          ]
+        },
+        {
+          "id": "qt-lqd-tl21-r3",
+          "description": "b) Viết đúng phương trình đường tròn $(C): x^2 + y^2 = 10000$",
+          "points": 0.25,
+          "evidence": [
+            "Nêu đúng phương trình $x^2 + y^2 = 10000$"
+          ]
+        },
+        {
+          "id": "qt-lqd-tl21-r4",
+          "description": "b) Tính $d(O; \\Delta) = 120\\text{ km}$, suy ra khoảng cách ngắn nhất $20\\text{ km} < 30\\text{ km}$ và kết luận không an toàn",
+          "points": 0.25,
+          "evidence": [
+            "Tính đúng $120 - 100 = 20\\text{ km}$ và kết luận không an toàn"
+          ]
+        }
+      ]
+    }
+  ]
+}

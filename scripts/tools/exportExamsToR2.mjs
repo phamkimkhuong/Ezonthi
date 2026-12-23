@@ -38,6 +38,7 @@ async function main() {
 
   const groupedByCourse = new Map();
   let exportedExamCount = 0;
+  let copiedPageCount = 0;
   let copiedDiagramCount = 0;
 
   for (const record of records) {
@@ -56,20 +57,38 @@ async function main() {
       questions: pkg.questions,
       solutions: pkg.solutions,
     };
-    fs.writeFileSync(path.join(examOutDir, 'exam.json'), JSON.stringify(examPayload), 'utf8');
+    const examJsonPath = path.join(examOutDir, 'exam.json');
+    const examJsonStr = JSON.stringify(examPayload);
+    if (!fs.existsSync(examJsonPath) || fs.readFileSync(examJsonPath, 'utf8') !== examJsonStr) {
+      fs.writeFileSync(examJsonPath, examJsonStr, 'utf8');
+    }
     exportedExamCount++;
 
-    // Sao chép thư mục diagrams/*.svg (nếu có), không xóa page-*.webp đã nén sẵn
+    // Sao chép ảnh trang đề gốc page-*.webp (nếu có) từ content-sources sang dist-exams-r2
+    for (const fileName of fs.readdirSync(examDirAbs)) {
+      if (!/^page-\d+\.(?:webp|png|jpe?g)$/i.test(fileName)) continue;
+      const srcPage = path.join(examDirAbs, fileName);
+      if (!fs.statSync(srcPage).isFile()) continue;
+      const destPage = path.join(examOutDir, fileName);
+      if (!fs.existsSync(destPage) || !fs.readFileSync(srcPage).equals(fs.readFileSync(destPage))) {
+        fs.copyFileSync(srcPage, destPage);
+      }
+      copiedPageCount++;
+    }
+
+    // Sao chép thư mục diagrams/* (nếu có), không xóa page-*.webp đã nén sẵn
     const srcDiagramsDir = path.join(examDirAbs, 'diagrams');
     if (fs.existsSync(srcDiagramsDir) && fs.statSync(srcDiagramsDir).isDirectory()) {
       const destDiagramsDir = path.join(examOutDir, 'diagrams');
       fs.mkdirSync(destDiagramsDir, { recursive: true });
       for (const fileName of fs.readdirSync(srcDiagramsDir)) {
         const srcFile = path.join(srcDiagramsDir, fileName);
-        if (fs.statSync(srcFile).isFile()) {
-          fs.copyFileSync(srcFile, path.join(destDiagramsDir, fileName));
-          copiedDiagramCount++;
+        if (!fs.statSync(srcFile).isFile()) continue;
+        const destFile = path.join(destDiagramsDir, fileName);
+        if (!fs.existsSync(destFile) || !fs.readFileSync(srcFile).equals(fs.readFileSync(destFile))) {
+          fs.copyFileSync(srcFile, destFile);
         }
+        copiedDiagramCount++;
       }
     }
 
@@ -90,36 +109,76 @@ async function main() {
     const { grade, subject, entries } = group;
     entries.sort((a, b) => (a.exam.seriesOrder ?? 9999) - (b.exam.seriesOrder ?? 9999) || a.exam.id.localeCompare(b.exam.id, 'en'));
 
+    const courseOutDir = path.join(outRoot, grade, subject);
+    fs.mkdirSync(courseOutDir, { recursive: true });
+    const courseIndexPath = path.join(courseOutDir, 'index.json');
+
+    // Giữ nguyên updatedAt nếu danh sách đề không đổi để upload R2 bỏ qua tệp này
+    let courseUpdatedAt = nowIso;
+    let shouldWriteCourseIndex = true;
+    const serializedEntries = JSON.stringify(entries);
+    if (fs.existsSync(courseIndexPath)) {
+      try {
+        const prev = JSON.parse(fs.readFileSync(courseIndexPath, 'utf8'));
+        if (prev?.schemaVersion === '1.0.0' && JSON.stringify(prev.exams) === serializedEntries && prev.updatedAt) {
+          courseUpdatedAt = prev.updatedAt;
+          shouldWriteCourseIndex = false;
+        }
+      } catch {
+        // Ghi lại nếu tệp cũ hỏng JSON
+      }
+    }
+
     const courseIndex = {
       schemaVersion: '1.0.0',
-      updatedAt: nowIso,
+      updatedAt: courseUpdatedAt,
       grade,
       subject,
       exams: entries,
     };
-    const courseOutDir = path.join(outRoot, grade, subject);
-    fs.mkdirSync(courseOutDir, { recursive: true });
-    fs.writeFileSync(path.join(courseOutDir, 'index.json'), JSON.stringify(courseIndex), 'utf8');
+    const courseIndexJson = JSON.stringify(courseIndex);
+    if (shouldWriteCourseIndex) {
+      fs.writeFileSync(courseIndexPath, courseIndexJson, 'utf8');
+    }
 
     const manifestPath = `exams/${grade}/${subject}/index.json`;
     globalCourses[courseKey] = {
       path: manifestPath,
       examCount: entries.length,
-      updatedAt: nowIso,
+      updatedAt: courseUpdatedAt,
     };
 
-    const kb = (Buffer.byteLength(JSON.stringify(courseIndex), 'utf8') / 1024).toFixed(1);
-    console.log(`  📦 ${manifestPath}: ${entries.length} đề (${kb} KB)`);
+    const kb = (Buffer.byteLength(courseIndexJson, 'utf8') / 1024).toFixed(1);
+    console.log(`  📦 ${manifestPath}: ${entries.length} đề (${kb} KB)${shouldWriteCourseIndex ? ' [cập nhật]' : ''}`);
   }
 
+  const sortedGlobalCourses = Object.fromEntries(
+    Object.entries(globalCourses).sort(([a], [b]) => a.localeCompare(b, 'en'))
+  );
+  const globalIndexPath = path.join(outRoot, 'index.json');
+  let globalUpdatedAt = nowIso;
+  let shouldWriteGlobalIndex = true;
+  if (fs.existsSync(globalIndexPath)) {
+    try {
+      const prev = JSON.parse(fs.readFileSync(globalIndexPath, 'utf8'));
+      if (prev?.schemaVersion === '1.0.0' && JSON.stringify(prev.courses) === JSON.stringify(sortedGlobalCourses) && prev.updatedAt) {
+        globalUpdatedAt = prev.updatedAt;
+        shouldWriteGlobalIndex = false;
+      }
+    } catch {
+      // Ghi lại nếu tệp cũ hỏng JSON
+    }
+  }
   const globalIndex = {
     schemaVersion: '1.0.0',
-    updatedAt: nowIso,
-    courses: globalCourses,
+    updatedAt: globalUpdatedAt,
+    courses: sortedGlobalCourses,
   };
-  fs.writeFileSync(path.join(outRoot, 'index.json'), JSON.stringify(globalIndex), 'utf8');
+  if (shouldWriteGlobalIndex) {
+    fs.writeFileSync(globalIndexPath, JSON.stringify(globalIndex), 'utf8');
+  }
 
-  console.log(`\n✅ Đã xuất ${exportedExamCount} đề R2, ${copiedDiagramCount} hình vẽ SVG và ${Object.keys(globalCourses).length} mục lục môn vào dist-exams-r2/exams/.`);
+  console.log(`\n✅ Đã xuất ${exportedExamCount} đề R2, ${copiedPageCount} ảnh trang đề, ${copiedDiagramCount} hình vẽ và ${Object.keys(sortedGlobalCourses).length} mục lục môn vào dist-exams-r2/exams/.`);
 }
 
 main().catch((err) => {

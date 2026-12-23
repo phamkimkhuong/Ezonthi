@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 460" role="img" aria-labelledby="title desc">
+  <title id="title">Đường tròn vùng phủ sóng của trạm thu phát sóng tâm I(3; -1)</title>
+  <desc id="desc">Hệ trục tọa độ Oxy với đơn vị ki-lô-mét. Đường tròn vùng phủ sóng có tâm I tại (3; -1), bán kính 3 km, tiếp xúc với trục tung tại điểm B(0; -1).</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto">
+      <path d="M0 1L9 5L0 9Z" fill="#1e293b"/>
+    </marker>
+  </defs>
+  <rect width="640" height="460" rx="20" fill="#f8fafc"/>
+  <!-- Origin O(200, 230), scale 44px per unit -->
+  <!-- Subtle grid -->
+  <g stroke="#e2e8f0" stroke-width="1">
+    <path d="M68 54V406M112 54V406M156 54V406M244 54V406M288 54V406M332 54V406M376 54V406M420 54V406M464 54V406M508 54V406M552 54V406"/>
+    <path d="M68 54H552M68 98H552M68 142H552M68 186H552M68 274H552M68 318H552M68 362H552M68 406H552"/>
+  </g>
+  <!-- Coverage circle: center I(3; -1) -> (332, 274), radius 3 -> 132px -->
+  <circle cx="332" cy="274" r="132" fill="#dbeafe" fill-opacity="0.28" stroke="#1e293b" stroke-width="2.2"/>
+  <!-- Axes -->
+  <line x1="48" y1="230" x2="594" y2="230" stroke="#1e293b" stroke-width="2" marker-end="url(#arrow)"/>
+  <line x1="200" y1="428" x2="200" y2="26" stroke="#1e293b" stroke-width="2" marker-end="url(#arrow)"/>
+  <!-- Ticks on x-axis -->
+  <g stroke="#1e293b" stroke-width="1.6">
+    <path d="M68 226V234M112 226V234M156 226V234M244 226V234M288 226V234M332 226V234M376 226V234M420 226V234M464 226V234M508 226V234M552 226V234"/>
+    <path d="M196 54H204M196 98H204M196 142H204M196 186H204M196 274H204M196 318H204M196 362H204M196 406H204"/>
+  </g>
+  <!-- Dashed coordinate lines from I(3; -1) -->
+  <line x1="200" y1="274" x2="332" y2="274" stroke="#334155" stroke-width="1.8" stroke-dasharray="7 5"/>
+  <line x1="332" y1="274" x2="332" y2="230" stroke="#334155" stroke-width="1.8" stroke-dasharray="7 5"/>
+  <!-- Points I and B -->
+  <circle cx="332" cy="274" r="5" fill="#2563eb" stroke="#0f172a" stroke-width="1.2"/>
+  <circle cx="200" cy="274" r="5" fill="#eff6ff" stroke="#1d4ed8" stroke-width="2"/>
+  <!-- Axis tick labels -->
+  <g font-family="Arial, sans-serif" font-size="13" fill="#334155" text-anchor="middle">
+    <text x="68" y="248">−3</text>
+    <text x="112" y="248">−2</text>
+    <text x="156" y="248">−1</text>
+    <text x="188" y="248">0</text>
+    <text x="244" y="248">1</text>
+    <text x="288" y="248">2</text>
+    <text x="323" y="222" font-weight="700">3</text>
+    <text x="376" y="248">4</text>
+    <text x="420" y="248">5</text>
+    <text x="473" y="248">6</text>
+    <text x="508" y="248">7</text>
+    <text x="552" y="248">8</text>
+  </g>
+  <g font-family="Arial, sans-serif" font-size="13" fill="#334155" text-anchor="end">
+    <text x="190" y="59">4</text>
+    <text x="190" y="103">3</text>
+    <text x="190" y="147">2</text>
+    <text x="190" y="191">1</text>
+    <text x="190" y="279">−1</text>
+    <text x="190" y="323">−2</text>
+    <text x="190" y="367">−3</text>
+    <text x="190" y="411">−4</text>
+  </g>
+  <!-- Axis names & point labels -->
+  <g font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#0f172a">
+    <text x="588" y="216" font-style="italic">x</text>
+    <text x="212" y="38" font-style="italic">y</text>
+    <text x="342" y="266" fill="#1d4ed8">I</text>
+    <text x="210" y="266" fill="#1d4ed8">B</text>
+  </g>
+  <!-- Station text inside upper circle -->
+  <g font-family="Arial, sans-serif" font-size="15" font-weight="600" fill="#0f172a" text-anchor="middle">
+    <text x="332" y="180">Trạm phát</text>
+    <text x="332" y="201">sóng</text>
+  </g>
+</svg>
