@@ -1,0 +1,1427 @@
+{
+  "schemaVersion": "1.0.0",
+  "exam": {
+    "id": "bio11-bn-2026-ck1",
+    "title": "Đề kiểm tra cuối Học kỳ I",
+    "duration": 45,
+    "kind": "final",
+    "focus": "mixed",
+    "semester": 1,
+    "province": "Bắc Ninh",
+    "sourceOrganization": "Sở GD&ĐT Bắc Ninh",
+    "academicYear": "2025–2026",
+    "seriesOrder": 1,
+    "blueprintId": "bio11-blueprint-bn-2026-ck1",
+    "instructions": [
+      "Đề kiểm tra cuối Học kỳ I năm học 2025–2026 – Sở GD&ĐT Bắc Ninh.",
+      "Phần I (4,5 điểm): 18 câu trắc nghiệm nhiều lựa chọn (0,25đ/câu).",
+      "Phần II (2,0 điểm): 2 câu Đúng/Sai (1,0đ/câu).",
+      "Phần III (0,5 điểm): 2 câu trả lời ngắn (0,25đ/câu).",
+      "Phần IV (3,0 điểm): 2 câu tự luận kèm thang điểm chấm chi tiết (HDC chính thức)."
+    ],
+    "subjectId": "biology",
+    "scopeTopicIds": [
+      "bio11-t01",
+      "bio11-t02"
+    ],
+    "totalPoints": 10,
+    "resultReleasePolicy": "after_submit",
+    "assessmentVersion": "1.0.0",
+    "examOrigin": "official_reference",
+    "sourceDocuments": [
+      {
+        "id": "page-1",
+        "label": "Trang 1",
+        "path": "exams/grade11/biology/bio11-bn-2026-ck1/page-1.webp",
+        "kind": "exam_page",
+        "pageNumber": 1
+      },
+      {
+        "id": "page-2",
+        "label": "Trang 2",
+        "path": "exams/grade11/biology/bio11-bn-2026-ck1/page-2.webp",
+        "kind": "exam_page",
+        "pageNumber": 2
+      },
+      {
+        "id": "page-3",
+        "label": "Trang 3",
+        "path": "exams/grade11/biology/bio11-bn-2026-ck1/page-3.webp",
+        "kind": "exam_page",
+        "pageNumber": 3
+      }
+    ],
+    "questionIds": [
+      "bio11-bn-2026-ck1-q01",
+      "bio11-bn-2026-ck1-q02",
+      "bio11-bn-2026-ck1-q03",
+      "bio11-bn-2026-ck1-q04",
+      "bio11-bn-2026-ck1-q05",
+      "bio11-bn-2026-ck1-q06",
+      "bio11-bn-2026-ck1-q07",
+      "bio11-bn-2026-ck1-q08",
+      "bio11-bn-2026-ck1-q09",
+      "bio11-bn-2026-ck1-q10",
+      "bio11-bn-2026-ck1-q11",
+      "bio11-bn-2026-ck1-q12",
+      "bio11-bn-2026-ck1-q13",
+      "bio11-bn-2026-ck1-q14",
+      "bio11-bn-2026-ck1-q15",
+      "bio11-bn-2026-ck1-q16",
+      "bio11-bn-2026-ck1-q17",
+      "bio11-bn-2026-ck1-q18",
+      "bio11-bn-2026-ck1-q19",
+      "bio11-bn-2026-ck1-q20",
+      "bio11-bn-2026-ck1-q21",
+      "bio11-bn-2026-ck1-q22",
+      "bio11-bn-2026-ck1-q23",
+      "bio11-bn-2026-ck1-q24"
+    ],
+    "dataSource": "r2",
+    "externalDataPath": "exams/grade11/biology/bio11-bn-2026-ck1/exam.json",
+    "createdAt": "2026-12-23T11:30:00.000Z"
+  },
+  "blueprint": {
+    "id": "bio11-blueprint-bn-2026-ck1",
+    "subjectId": "biology",
+    "title": "Đề kiểm tra cuối Học kỳ I – Sở GD&ĐT Bắc Ninh (2025–2026)",
+    "kind": "final",
+    "focus": "mixed",
+    "semester": 1,
+    "duration": 45,
+    "totalPoints": 10,
+    "scopeTopicIds": [
+      "bio11-t01",
+      "bio11-t02"
+    ],
+    "topicWeights": {
+      "bio11-t01": 0.8,
+      "bio11-t02": 0.2
+    },
+    "outcomeIds": [
+      "out-bio11-01",
+      "out-bio11-02",
+      "out-bio11-03",
+      "out-bio11-04",
+      "out-bio11-05",
+      "out-bio11-07",
+      "out-bio11-09",
+      "out-bio11-11",
+      "out-bio11-13",
+      "out-bio11-14",
+      "out-bio11-15",
+      "out-bio11-17",
+      "out-bio11-18",
+      "out-bio11-21",
+      "out-bio11-22"
+    ],
+    "competencyWeights": {
+      "biological_cognition": 0.475,
+      "biological_inquiry": 0.225,
+      "biological_application": 0.3
+    },
+    "difficultyWeights": {
+      "easy": 0.525,
+      "medium": 0.475
+    },
+    "sections": [
+      {
+        "id": "mcq",
+        "title": "Phần I. Trắc nghiệm nhiều lựa chọn",
+        "itemCount": 18,
+        "points": 4.5,
+        "responseType": "multiple_choice"
+      },
+      {
+        "id": "tf",
+        "title": "Phần II. Trắc nghiệm Đúng/Sai",
+        "itemCount": 2,
+        "points": 2,
+        "responseType": "true_false_cluster"
+      },
+      {
+        "id": "short",
+        "title": "Phần III. Trả lời ngắn",
+        "itemCount": 2,
+        "points": 0.5,
+        "responseType": "short_answer"
+      },
+      {
+        "id": "essay",
+        "title": "Phần IV. Tự luận",
+        "itemCount": 2,
+        "points": 3,
+        "responseType": "constructed_response"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "bio11-bn-2026-ck1-q01",
+      "subjectId": "biology",
+      "topicId": "bio11-t01",
+      "questionTypeId": "bio11-qt02",
+      "content": "Rễ cây trên cạn hấp thụ nước và ion muối khoáng chủ yếu qua",
+      "options": [
+        "A. miền lông hút.",
+        "B. miền chóp rễ.",
+        "C. miền sinh trưởng.",
+        "D. miền trưởng thành."
+      ],
+      "responseType": "single_choice",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Bắc Ninh",
+      "year": 2025,
+      "correctAnswer": "A",
+      "acceptedAnswers": [
+        "A",
+        "a"
+      ],
+      "validatorType": "choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "out-bio11-02"
+      ],
+      "competency": "biological_cognition",
+      "cognitiveLevel": "recognition",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "bio11-bn-2026-ck1-q02",
+      "subjectId": "biology",
+      "topicId": "bio11-t01",
+      "questionTypeId": "bio11-qt13",
+      "content": "Động vật nào dưới đây có túi tiêu hóa",
+      "options": [
+        "A. Giun đất.",
+        "B. Cá.",
+        "C. Giun dẹp.",
+        "D. Châu chấu."
+      ],
+      "responseType": "single_choice",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Bắc Ninh",
+      "year": 2025,
+      "correctAnswer": "C",
+      "acceptedAnswers": [
+        "C",
+        "c"
+      ],
+      "validatorType": "choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "out-bio11-13"
+      ],
+      "competency": "biological_cognition",
+      "cognitiveLevel": "recognition",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "bio11-bn-2026-ck1-q03",
+      "subjectId": "biology",
+      "topicId": "bio11-t02",
+      "questionTypeId": "bio11-qt21",
+      "content": "Cảm ứng ở thực vật là phản ứng",
+      "options": [
+        "A. vận động của các cơ quan thực vật đối với kích thích.",
+        "B. sinh trưởng của các cơ quan thực vật đối với kích thích.",
+        "C. vươn tới của các cơ quan thực vật đối với kích thích.",
+        "D. tránh xa của các cơ quan thực vật đối với kích thích."
+      ],
+      "responseType": "single_choice",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Bắc Ninh",
+      "year": 2025,
+      "correctAnswer": "A",
+      "acceptedAnswers": [
+        "A",
+        "a"
+      ],
+      "validatorType": "choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "out-bio11-21"
+      ],
+      "competency": "biological_cognition",
+      "cognitiveLevel": "recognition",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "bio11-bn-2026-ck1-q04",
+      "subjectId": "biology",
+      "topicId": "bio11-t01",
+      "questionTypeId": "bio11-qt01",
+      "content": "Quá trình chuyển hoá năng lượng trong sinh giới gồm các giai đoạn và diễn ra theo trình tự nào dưới đây?",
+      "options": [
+        "A. Quang hợp → Hô hấp → Tổng hợp ATP.",
+        "B. Hô hấp → Giải phóng năng lượng → Huy động năng lượng.",
+        "C. Quang hợp → Hô hấp → Huy động năng lượng.",
+        "D. Tổng hợp → Phân giải → Huy động năng lượng."
+      ],
+      "responseType": "single_choice",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Bắc Ninh",
+      "year": 2025,
+      "correctAnswer": "D",
+      "acceptedAnswers": [
+        "D",
+        "d"
+      ],
+      "validatorType": "choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "out-bio11-01"
+      ],
+      "competency": "biological_cognition",
+      "cognitiveLevel": "recognition",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "bio11-bn-2026-ck1-q05",
+      "subjectId": "biology",
+      "topicId": "bio11-t02",
+      "questionTypeId": "bio11-qt21",
+      "content": "Cảm ứng ở sinh vật là khả năng cơ thể sinh vật",
+      "options": [
+        "A. phản ứng thích hợp với các kích thích từ môi trường, đảm bảo cho sinh vật tồn tại và phát triển.",
+        "B. tiếp nhận với các kích thích từ môi trường, đảm bảo cho sinh vật tồn tại và phát triển.",
+        "C. tiếp nhận và biến đổi thích hợp với các kích thích từ môi trường, đảm bảo cho sinh vật tồn tại và phát triển.",
+        "D. tiếp nhận và phản ứng thích hợp với các kích thích từ môi trường, đảm bảo cho sinh vật tồn tại và phát triển."
+      ],
+      "responseType": "single_choice",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Bắc Ninh",
+      "year": 2025,
+      "correctAnswer": "D",
+      "acceptedAnswers": [
+        "D",
+        "d"
+      ],
+      "validatorType": "choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "out-bio11-21"
+      ],
+      "competency": "biological_cognition",
+      "cognitiveLevel": "recognition",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "bio11-bn-2026-ck1-q06",
+      "subjectId": "biology",
+      "topicId": "bio11-t01",
+      "questionTypeId": "bio11-qt04",
+      "content": "Nước được vận chuyển ở thân chủ yếu",
+      "options": [
+        "A. qua mạch rây theo chiều từ trên xuống.",
+        "B. từ mạch gỗ sang mạch rây.",
+        "C. từ mạch rây sang mạch gỗ.",
+        "D. qua mạch gỗ."
+      ],
+      "responseType": "single_choice",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Bắc Ninh",
+      "year": 2025,
+      "correctAnswer": "D",
+      "acceptedAnswers": [
+        "D",
+        "d"
+      ],
+      "validatorType": "choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "out-bio11-04"
+      ],
+      "competency": "biological_cognition",
+      "cognitiveLevel": "recognition",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "bio11-bn-2026-ck1-q07",
+      "subjectId": "biology",
+      "topicId": "bio11-t01",
+      "questionTypeId": "bio11-qt13",
+      "content": "Lipid được tiêu hoá ở cơ quan nào trong hệ tiêu hoá?",
+      "options": [
+        "A. Ruột già.",
+        "B. Ruột non.",
+        "C. Khoang miệng.",
+        "D. Dạ dày."
+      ],
+      "responseType": "single_choice",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Bắc Ninh",
+      "year": 2025,
+      "correctAnswer": "B",
+      "acceptedAnswers": [
+        "B",
+        "b"
+      ],
+      "validatorType": "choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "out-bio11-13"
+      ],
+      "competency": "biological_cognition",
+      "cognitiveLevel": "recognition",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "bio11-bn-2026-ck1-q08",
+      "subjectId": "biology",
+      "topicId": "bio11-t01",
+      "questionTypeId": "bio11-qt05",
+      "content": "Nhân tố nào dưới đây **không** ảnh hưởng đến quá trình đóng, mở khí khổng?",
+      "options": [
+        "A. Độ pH của đất.",
+        "B. Nhiệt độ môi trường.",
+        "C. Hàm lượng nước trong tế bào khí khổng.",
+        "D. Nồng độ ion khoáng trong tế bào khí khổng."
+      ],
+      "responseType": "single_choice",
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "Bắc Ninh",
+      "year": 2025,
+      "correctAnswer": "A",
+      "acceptedAnswers": [
+        "A",
+        "a"
+      ],
+      "validatorType": "choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "out-bio11-05"
+      ],
+      "competency": "biological_cognition",
+      "cognitiveLevel": "understanding",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "bio11-bn-2026-ck1-q09",
+      "subjectId": "biology",
+      "topicId": "bio11-t01",
+      "questionTypeId": "bio11-qt14",
+      "content": "Nhận định nào dưới đây **không** đúng khi nói về hình thức trao đổi khí của các loài động vật?",
+      "options": [
+        "A. Giun dẹp có hình thức trao đổi khí qua bề mặt cơ thể.",
+        "B. Châu chấu có hình thức trao đổi khí qua ống khí.",
+        "C. Cá voi có hình thức trao đổi khí qua mang.",
+        "D. Nai có hình thức trao đổi khí qua phổi."
+      ],
+      "responseType": "single_choice",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Bắc Ninh",
+      "year": 2025,
+      "correctAnswer": "C",
+      "acceptedAnswers": [
+        "C",
+        "c"
+      ],
+      "validatorType": "choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "out-bio11-14"
+      ],
+      "competency": "biological_cognition",
+      "cognitiveLevel": "recognition",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "bio11-bn-2026-ck1-q10",
+      "subjectId": "biology",
+      "topicId": "bio11-t02",
+      "questionTypeId": "bio11-qt21",
+      "content": "Đặc điểm cảm ứng ở thực vật là",
+      "options": [
+        "A. xảy ra nhanh, dễ nhận thấy.",
+        "B. xảy ra nhanh, khó nhận thấy.",
+        "C. xảy ra chậm, khó nhận thấy.",
+        "D. xảy ra chậm, dễ nhận thấy."
+      ],
+      "responseType": "single_choice",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Bắc Ninh",
+      "year": 2025,
+      "correctAnswer": "C",
+      "acceptedAnswers": [
+        "C",
+        "c"
+      ],
+      "validatorType": "choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "out-bio11-21"
+      ],
+      "competency": "biological_cognition",
+      "cognitiveLevel": "recognition",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "bio11-bn-2026-ck1-q11",
+      "subjectId": "biology",
+      "topicId": "bio11-t01",
+      "questionTypeId": "bio11-qt01",
+      "content": "“Lipid trong thức ăn cung cấp nguyên liệu cho việc xây dựng màng tế bào”. Đây là ví dụ về vai trò nào dưới đây của quá trình trao đổi chất và chuyển hóa năng lượng?",
+      "options": [
+        "A. Cung cấp nguyên vật liệu để xây dựng cơ thể.",
+        "B. Bài tiết các chất thải ra ngoài môi trường.",
+        "C. Cung cấp năng lượng cho các hoạt động sống của sinh vật.",
+        "D. Cung cấp chất hóa học cần thiết để cơ thể sinh trưởng và phát triển."
+      ],
+      "responseType": "single_choice",
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "Bắc Ninh",
+      "year": 2025,
+      "correctAnswer": "A",
+      "acceptedAnswers": [
+        "A",
+        "a"
+      ],
+      "validatorType": "choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "out-bio11-01"
+      ],
+      "competency": "biological_cognition",
+      "cognitiveLevel": "understanding",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "bio11-bn-2026-ck1-q12",
+      "subjectId": "biology",
+      "topicId": "bio11-t01",
+      "questionTypeId": "bio11-qt07",
+      "content": "Phân tử $\\text{O}_2$ giải phóng từ quang hợp có nguồn gốc từ",
+      "options": [
+        "A. pha tối.",
+        "B. pha cố định $\\text{CO}_2$.",
+        "C. chu trình Calvin.",
+        "D. quá trình quang phân li nước."
+      ],
+      "responseType": "single_choice",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Bắc Ninh",
+      "year": 2025,
+      "correctAnswer": "D",
+      "acceptedAnswers": [
+        "D",
+        "d"
+      ],
+      "validatorType": "choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "out-bio11-07"
+      ],
+      "competency": "biological_cognition",
+      "cognitiveLevel": "recognition",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "bio11-bn-2026-ck1-q13",
+      "subjectId": "biology",
+      "topicId": "bio11-t01",
+      "questionTypeId": "bio11-qt11",
+      "content": "Trong giới hạn nhất định, khi nhiệt độ tăng",
+      "options": [
+        "A. cường độ hô hấp cũng tăng.",
+        "B. cường độ hô hấp giảm.",
+        "C. cường độ hô hấp sẽ không đổi.",
+        "D. cây sẽ ngừng quá trình hô hấp."
+      ],
+      "responseType": "single_choice",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Bắc Ninh",
+      "year": 2025,
+      "correctAnswer": "A",
+      "acceptedAnswers": [
+        "A",
+        "a"
+      ],
+      "validatorType": "choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "out-bio11-11"
+      ],
+      "competency": "biological_cognition",
+      "cognitiveLevel": "recognition",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "bio11-bn-2026-ck1-q14",
+      "subjectId": "biology",
+      "topicId": "bio11-t02",
+      "questionTypeId": "bio11-qt21",
+      "content": "Thực vật **không** có quá trình nào dưới đây trong cơ chế cảm ứng?",
+      "options": [
+        "A. Thu nhận kích thích.",
+        "B. Dẫn truyền tín hiệu.",
+        "C. Phân tích tổng hợp kích thích.",
+        "D. Trả lời kích thích."
+      ],
+      "responseType": "single_choice",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Bắc Ninh",
+      "year": 2025,
+      "correctAnswer": "C",
+      "acceptedAnswers": [
+        "C",
+        "c"
+      ],
+      "validatorType": "choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "out-bio11-21"
+      ],
+      "competency": "biological_cognition",
+      "cognitiveLevel": "recognition",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "bio11-bn-2026-ck1-q15",
+      "subjectId": "biology",
+      "topicId": "bio11-t01",
+      "questionTypeId": "bio11-qt15",
+      "content": "Trong hệ mạch tuần hoàn máu ở người, huyết áp cao nhất ở",
+      "options": [
+        "A. động mạch chủ.",
+        "B. tĩnh mạch.",
+        "C. Mao mạch.",
+        "D. tiểu động mạch."
+      ],
+      "responseType": "single_choice",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Bắc Ninh",
+      "year": 2025,
+      "correctAnswer": "A",
+      "acceptedAnswers": [
+        "A",
+        "a"
+      ],
+      "validatorType": "choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "out-bio11-15"
+      ],
+      "competency": "biological_cognition",
+      "cognitiveLevel": "recognition",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "bio11-bn-2026-ck1-q16",
+      "subjectId": "biology",
+      "topicId": "bio11-t01",
+      "questionTypeId": "bio11-qt18",
+      "content": "Sản phẩm thải của thận là",
+      "options": [
+        "A. mồ hôi.",
+        "B. nước tiểu.",
+        "C. khí $\\text{CO}_2$.",
+        "D. Bilirubin."
+      ],
+      "responseType": "single_choice",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Bắc Ninh",
+      "year": 2025,
+      "correctAnswer": "B",
+      "acceptedAnswers": [
+        "B",
+        "b"
+      ],
+      "validatorType": "choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "out-bio11-18"
+      ],
+      "competency": "biological_cognition",
+      "cognitiveLevel": "recognition",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "bio11-bn-2026-ck1-q17",
+      "subjectId": "biology",
+      "topicId": "bio11-t01",
+      "questionTypeId": "bio11-qt11",
+      "content": "Phát biểu nào **không** đúng khi nói về hô hấp ở thực vật?",
+      "options": [
+        "A. Ti thể là bào quan thực hiện quá trình hô hấp.",
+        "B. Nguyên liệu của quá trình hô hấp hiếu khí là $\\text{C}_6\\text{H}_{12}\\text{O}_6$ và $\\text{O}_2$.",
+        "C. Hô hấp hiếu khí chỉ diễn ra ở lá và quả.",
+        "D. Hạt đang nảy mầm có cường độ hô hấp mạnh."
+      ],
+      "responseType": "single_choice",
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "Bắc Ninh",
+      "year": 2025,
+      "correctAnswer": "C",
+      "acceptedAnswers": [
+        "C",
+        "c"
+      ],
+      "validatorType": "choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "out-bio11-11"
+      ],
+      "competency": "biological_cognition",
+      "cognitiveLevel": "understanding",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "bio11-bn-2026-ck1-q18",
+      "subjectId": "biology",
+      "topicId": "bio11-t01",
+      "questionTypeId": "bio11-qt13",
+      "content": "Quá trình dinh dưỡng gồm 5 giai đoạn theo thứ tự nào dưới đây?",
+      "options": [
+        "A. Lấy thức ăn → Hấp thụ → Đồng hoá → Tiêu hoá thức ăn → Thải chất cặn bã.",
+        "B. Lấy thức ăn → Tiêu hoá thức ăn → Hấp thụ → Đồng hoá → Thải chất cặn bã.",
+        "C. Đồng hoá → Tiêu hoá thức ăn → Lấy thức ăn → Hấp thụ → Thải chất cặn bã.",
+        "D. Tiêu hoá thức ăn → Lấy thức ăn → Hấp thụ → Đồng hoá → Thải chất cặn bã."
+      ],
+      "responseType": "single_choice",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Bắc Ninh",
+      "year": 2025,
+      "correctAnswer": "B",
+      "acceptedAnswers": [
+        "B",
+        "b"
+      ],
+      "validatorType": "choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "out-bio11-13"
+      ],
+      "competency": "biological_cognition",
+      "cognitiveLevel": "recognition",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "bio11-bn-2026-ck1-q19",
+      "subjectId": "biology",
+      "topicId": "bio11-t01",
+      "questionTypeId": "bio11-qt03",
+      "content": "Phân đạm là “thức ăn” chính của cây, giúp cho chồi, cành lá phát triển; lá có kích thước to sẽ tăng khả năng quang hợp từ đó tăng năng suất cây trồng. Bón thiếu phân đạm, cây sẽ còi cọc, lá thường chuyển vàng, toàn bộ quá trình sinh trưởng của cây sẽ bị trì trệ do thiếu chất hình thành tế bào, các quá trình sinh hóa cũng bị ngừng trệ. Bón thừa phân đạm, cây trồng sẽ lớn nhanh, đẻ nhánh nhiều, dễ bị đổ ngã, chậm ra hoa và khó đậu quả. Mặt khác, thừa đạm làm tăng mức độ lây nhiễm sâu bệnh do cây thiếu sức đề kháng, lá mềm, màu sắc xanh đậm của lá thu hút các loại côn trùng và nấm bệnh gây hại. Một số nông dân cho rằng khi bón phân đạm quá mức cần thiết thì đạm là chất độc.\n(Trích nguồn: giatieu.com)",
+      "responseType": "true_false_cluster",
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "Bắc Ninh",
+      "year": 2025,
+      "correctAnswer": "ĐĐĐS",
+      "acceptedAnswers": [
+        "ĐĐĐS",
+        "DDDS"
+      ],
+      "validatorType": "exact",
+      "points": 1,
+      "outcomeIds": [
+        "out-bio11-03"
+      ],
+      "competency": "biological_inquiry",
+      "cognitiveLevel": "understanding",
+      "estimatedSeconds": 120,
+      "answerSchema": {
+        "type": "true-false-cluster",
+        "proofImageRequired": false,
+        "autoCheckMode": "exact",
+        "fields": [
+          {
+            "key": "a",
+            "label": "a) Khi bón thiếu phân đạm cây sẽ còi cọc, lá cây thường có màu vàng.",
+            "valueType": "choice",
+            "placeholder": "Đ hoặc S",
+            "hint": "Chọn Đúng hoặc Sai"
+          },
+          {
+            "key": "b",
+            "label": "b) Nguyên tố khoáng chủ yếu trong phân đạm là N nên phân đạm ảnh hưởng mạnh mẽ tới các quá trình sinh lý, sinh hóa trong cây.",
+            "valueType": "choice",
+            "placeholder": "Đ hoặc S",
+            "hint": "Chọn Đúng hoặc Sai"
+          },
+          {
+            "key": "c",
+            "label": "c) Với cây lúa, bón thừa phân đạm cây thường dễ bị sâu bệnh, dễ bị gãy đổ.",
+            "valueType": "choice",
+            "placeholder": "Đ hoặc S",
+            "hint": "Chọn Đúng hoặc Sai"
+          },
+          {
+            "key": "d",
+            "label": "d) Giai đoạn cây ra hoa tạo quả, tăng cường bón phân đạm cho cây cùng với các loại phân hóa học khác để tăng năng suất cây trồng.",
+            "valueType": "choice",
+            "placeholder": "Đ hoặc S",
+            "hint": "Chọn Đúng hoặc Sai"
+          }
+        ]
+      },
+      "correctFinalAnswer": {
+        "a": "Đ",
+        "b": "Đ",
+        "c": "Đ",
+        "d": "S"
+      },
+      "acceptedFinalAnswers": [
+        {
+          "a": "Đ",
+          "b": "Đ",
+          "c": "Đ",
+          "d": "S"
+        },
+        {
+          "a": "D",
+          "b": "D",
+          "c": "D",
+          "d": "S"
+        }
+      ]
+    },
+    {
+      "id": "bio11-bn-2026-ck1-q20",
+      "subjectId": "biology",
+      "topicId": "bio11-t01",
+      "questionTypeId": "bio11-qt15",
+      "content": "Bảng dưới đây ghi lại huyết áp trong tâm nhĩ trái, tâm thất trái và động mạch chủ tại các thời điểm khác nhau trong một phần của chu kì tim ở một loài động vật:\n\n| Thời gian (giây) | Tâm nhĩ trái (kPa) | Tâm thất trái (kPa) | Động mạch chủ (kPa) |\n| :---: | :---: | :---: | :---: |\n| 0,0 | 0,5 | 0,4 | 10,6 |\n| 0,1 | 1,2 | 0,7 | 10,6 |\n| 0,2 | 0,3 | 6,7 | 10,6 |\n| 0,3 | 0,4 | 17,3 | 16,0 |\n| 0,4 | 0,8 | 8,0 | 12,0 |",
+      "responseType": "true_false_cluster",
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "Bắc Ninh",
+      "year": 2025,
+      "correctAnswer": "SĐĐĐ",
+      "acceptedAnswers": [
+        "SĐĐĐ",
+        "SDDD"
+      ],
+      "validatorType": "exact",
+      "points": 1,
+      "outcomeIds": [
+        "out-bio11-15"
+      ],
+      "competency": "biological_inquiry",
+      "cognitiveLevel": "application",
+      "estimatedSeconds": 120,
+      "answerSchema": {
+        "type": "true-false-cluster",
+        "proofImageRequired": false,
+        "autoCheckMode": "exact",
+        "fields": [
+          {
+            "key": "a",
+            "label": "a) Tại thời điểm 0,2 giây áp lực máu trong tâm thất trái cao nhất.",
+            "valueType": "choice",
+            "placeholder": "Đ hoặc S",
+            "hint": "Chọn Đúng hoặc Sai"
+          },
+          {
+            "key": "b",
+            "label": "b) Áp lực máu trong chu kì tim ảnh hưởng đến hoạt động đóng mở của các van tim.",
+            "valueType": "choice",
+            "placeholder": "Đ hoặc S",
+            "hint": "Chọn Đúng hoặc Sai"
+          },
+          {
+            "key": "c",
+            "label": "c) Tại thời điểm 0,3 giây máu được đẩy từ tâm thất trái vào động mạch chủ.",
+            "valueType": "choice",
+            "placeholder": "Đ hoặc S",
+            "hint": "Chọn Đúng hoặc Sai"
+          },
+          {
+            "key": "d",
+            "label": "d) Sử dụng Adrelanin kích thích lên tim, làm tim đập nhanh và mạnh hơn, làm thay đổi huyết áp và áp lực máu lên động mạch chủ.",
+            "valueType": "choice",
+            "placeholder": "Đ hoặc S",
+            "hint": "Chọn Đúng hoặc Sai"
+          }
+        ]
+      },
+      "correctFinalAnswer": {
+        "a": "S",
+        "b": "Đ",
+        "c": "Đ",
+        "d": "Đ"
+      },
+      "acceptedFinalAnswers": [
+        {
+          "a": "S",
+          "b": "Đ",
+          "c": "Đ",
+          "d": "Đ"
+        },
+        {
+          "a": "S",
+          "b": "D",
+          "c": "D",
+          "d": "D"
+        }
+      ]
+    },
+    {
+      "id": "bio11-bn-2026-ck1-q21",
+      "subjectId": "biology",
+      "topicId": "bio11-t01",
+      "questionTypeId": "bio11-qt17",
+      "content": "Cho các bệnh sau: (1) cảm cúm, (2) béo phì, (3) hở van tim, (4) sốt xuất huyết, (5) viêm đường hô hấp cấp, (6) ghẻ. Xếp theo thứ tự từ nhỏ đến lớn những bệnh do nguyên nhân bên ngoài gây ra.",
+      "responseType": "short_answer",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Bắc Ninh",
+      "year": 2025,
+      "correctAnswer": "1456",
+      "acceptedAnswers": [
+        "1456"
+      ],
+      "validatorType": "number",
+      "points": 0.25,
+      "outcomeIds": [
+        "out-bio11-17"
+      ],
+      "competency": "biological_cognition",
+      "cognitiveLevel": "understanding",
+      "estimatedSeconds": 90
+    },
+    {
+      "id": "bio11-bn-2026-ck1-q22",
+      "subjectId": "biology",
+      "topicId": "bio11-t01",
+      "questionTypeId": "bio11-qt09",
+      "content": "Để tìm hiểu sự quang hợp của cây cà chua, người ta đặt các cây cà chua ở các nhiệt độ khác nhau, từ $5^\\circ\\text{C}$ đến $50^\\circ\\text{C}$ và ở hàm lượng khí $\\text{CO}_2$ khác nhau. Người ta đang nghiên cứu bao nhiêu yếu tố ảnh hưởng đến cây cà chua trong thí nghiệm đó?",
+      "responseType": "short_answer",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Bắc Ninh",
+      "year": 2025,
+      "correctAnswer": "2",
+      "acceptedAnswers": [
+        "2"
+      ],
+      "validatorType": "number",
+      "points": 0.25,
+      "outcomeIds": [
+        "out-bio11-09"
+      ],
+      "competency": "biological_inquiry",
+      "cognitiveLevel": "understanding",
+      "estimatedSeconds": 90
+    },
+    {
+      "id": "bio11-bn-2026-ck1-q23",
+      "subjectId": "biology",
+      "topicId": "bio11-t01",
+      "questionTypeId": "bio11-qt13",
+      "content": "**Câu 1 (2,0 điểm):** Quan sát bảng 1, hãy cho biết sự khác nhau về nhu cầu năng lượng, protein, lipid, carbohydrate ở các độ tuổi, giới tính, tình trạng mang thai và cho con bú. Giải thích.\n\n**Bảng 1: Nhu cầu năng lượng và protein, lipid, carbohydrate theo lứa tuổi và giới tính**\n\n| Tuổi | Năng lượng Nam (kcal/ngày) | Năng lượng Nữ (kcal/ngày) | Protein Nam (g/ngày) | Protein Nữ (g/ngày) | Lipid Nam (g/ngày) | Lipid Nữ (g/ngày) | Carbohydrate Nam (g/ngày) | Carbohydrate Nữ (g/ngày) |\n| :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |\n| 1-2 | 1 000 | 930 | 20 | 20 | 33-44 | 31-41 | 140-150 | 135-145 |\n| 3-5 | 1 320 | 1 230 | 25 | 25 | 36-51 | 34-48 | 190-200 | 175-190 |\n| 6-7 | 1 570 | 1 460 | 33 | 32 | 35-52 | 32-49 | 210-230 | 200-220 |\n| 8-9 | 1 820 | 1 730 | 40 | 40 | 40-61 | 38-58 | 250-270 | 230-250 |\n| 10-11 | 2 150 | 1 980 | 50 | 48 | 48-72 | 44-66 | 230-320 | 230-260 |\n| 12-14 | 2 500 | 2 040 | 65 | 60 | 58-63 | 51-77 | 300-340 | 280-300 |\n| 15-19 | 2 820 | 2 110 | 74 | 63 | 63-94 | 53-79 | 400-440 | 330-370 |\n| 20-29 | 2 570 | 2 050 | 69 | 60 | 57-71 | 46-57 | 370-400 | 320-360 |\n| 30-49 | 2 350 | 2010 | 68 | 60 | 52-65 | 45-56 | 330-360 | 290-320 |\n| 50-69 | 2 330 | 1 980 | 70 | 62 | 52-65 | 44-55 | 320-350 | 280-310 |\n| >= 70 | 2 190 | 1 820 | 68 | 59 | 49-61 | 40-51 | 300-320 | 250-280 |\n| Phụ nữ mang thai (3 tháng giữa) | — | +250 | — | +10 | — | +7,5 | — | + (35-40) |\n| Phụ nữ mang thai (3 tháng cuối) | — | +450 | — | +31 | — | +15 | — | + (65-70) |\n| Phụ nữ cho con bú | — | +500 | — | + (13-19) | — | +10 | — | + (50-55) |\n\n(Nguồn: Viện dinh dưỡng, Bộ Y tế năm 2016)",
+      "responseType": "constructed_response",
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "Bắc Ninh",
+      "year": 2025,
+      "correctAnswer": "Nhu cầu năng lượng và chất dinh dưỡng khác nhau tùy độ tuổi (tăng đến 15–19 tuổi rồi giảm), giới tính (nam cao hơn nữ), và tăng rõ ở phụ nữ mang thai hoặc cho con bú do nhu cầu sinh trưởng, hoạt động thể lực và nuôi thai nhi/con nhỏ.",
+      "acceptedAnswers": [
+        "Nhu cầu năng lượng và chất dinh dưỡng khác nhau tùy độ tuổi (tăng đến 15–19 tuổi rồi giảm), giới tính (nam cao hơn nữ), và tăng rõ ở phụ nữ mang thai hoặc cho con bú do nhu cầu sinh trưởng, hoạt động thể lực và nuôi thai nhi/con nhỏ."
+      ],
+      "validatorType": "manual",
+      "points": 2,
+      "outcomeIds": [
+        "out-bio11-13"
+      ],
+      "competency": "biological_application",
+      "cognitiveLevel": "application",
+      "estimatedSeconds": 300
+    },
+    {
+      "id": "bio11-bn-2026-ck1-q24",
+      "subjectId": "biology",
+      "topicId": "bio11-t02",
+      "questionTypeId": "bio11-qt22",
+      "content": "**Câu 2 (1,0 điểm):** Hãy dự đoán cây sẽ phản ứng như thế nào trong các trường hợp sau đây? Giải thích.\n2.1. Treo chậu cây nằm ngang so với mặt đất.\n2.2. Treo chậu cây ở tư thế úp ngược.",
+      "responseType": "constructed_response",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Bắc Ninh",
+      "year": 2025,
+      "correctAnswer": "Ở cả hai trường hợp (treo ngang và úp ngược), sau một thời gian thân cây sẽ uốn cong hướng lên trên, còn rễ cây hướng xuống dưới do thân hướng trọng lực âm – hướng sáng dương, rễ hướng trọng lực dương – hướng sáng âm.",
+      "acceptedAnswers": [
+        "Ở cả hai trường hợp (treo ngang và úp ngược), sau một thời gian thân cây sẽ uốn cong hướng lên trên, còn rễ cây hướng xuống dưới do thân hướng trọng lực âm – hướng sáng dương, rễ hướng trọng lực dương – hướng sáng âm."
+      ],
+      "validatorType": "manual",
+      "points": 1,
+      "outcomeIds": [
+        "out-bio11-22"
+      ],
+      "competency": "biological_application",
+      "cognitiveLevel": "understanding",
+      "estimatedSeconds": 300
+    }
+  ],
+  "solutions": [
+    {
+      "id": "sol-bio11-bn-2026-ck1-q01",
+      "questionId": "bio11-bn-2026-ck1-q01",
+      "recognition": "Xác định đúng khái niệm, cơ chế sinh học trọng tâm của câu hỏi.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Chọn đáp án A",
+          "explanation": "Tế bào lông hút có thành mỏng, không có lớp cutin, không bào trung tâm lớn giúp tăng diện tích tiếp xúc với đất để hấp thụ nước và ion khoáng chủ yếu."
+        }
+      ],
+      "finalAnswer": "A"
+    },
+    {
+      "id": "sol-bio11-bn-2026-ck1-q02",
+      "questionId": "bio11-bn-2026-ck1-q02",
+      "recognition": "Xác định đúng khái niệm, cơ chế sinh học trọng tâm của câu hỏi.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Chọn đáp án C",
+          "explanation": "Động vật ngành Ruột khoang và Giun dẹp có túi tiêu hóa (một lỗ thông duy nhất vừa là miệng vừa là hậu môn). Giun đất, cá và châu chấu đều có ống tiêu hóa."
+        }
+      ],
+      "finalAnswer": "C"
+    },
+    {
+      "id": "sol-bio11-bn-2026-ck1-q03",
+      "questionId": "bio11-bn-2026-ck1-q03",
+      "recognition": "Xác định đúng khái niệm, cơ chế sinh học trọng tâm của câu hỏi.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Chọn đáp án A",
+          "explanation": "Theo định nghĩa và đáp án chính thức (HDC Sở Bắc Ninh), cảm ứng ở thực vật là phản ứng vận động của các cơ quan thực vật đối với kích thích (gồm hướng động và ứng động)."
+        }
+      ],
+      "finalAnswer": "A"
+    },
+    {
+      "id": "sol-bio11-bn-2026-ck1-q04",
+      "questionId": "bio11-bn-2026-ck1-q04",
+      "recognition": "Xác định đúng khái niệm, cơ chế sinh học trọng tâm của câu hỏi.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Chọn đáp án D",
+          "explanation": "Chuyển hóa năng lượng trong sinh giới gồm 3 giai đoạn lần lượt: Tổng hợp (quang năng → hóa năng) → Phân giải (giải phóng ATP) → Huy động năng lượng (sử dụng ATP cho hoạt động sống)."
+        }
+      ],
+      "finalAnswer": "D"
+    },
+    {
+      "id": "sol-bio11-bn-2026-ck1-q05",
+      "questionId": "bio11-bn-2026-ck1-q05",
+      "recognition": "Xác định đúng khái niệm, cơ chế sinh học trọng tâm của câu hỏi.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Chọn đáp án D",
+          "explanation": "Cảm ứng ở sinh vật bao gồm cả hai khâu: tiếp nhận kích thích và phản ứng thích hợp với các kích thích từ môi trường, giúp sinh vật tồn tại và phát triển."
+        }
+      ],
+      "finalAnswer": "D"
+    },
+    {
+      "id": "sol-bio11-bn-2026-ck1-q06",
+      "questionId": "bio11-bn-2026-ck1-q06",
+      "recognition": "Xác định đúng khái niệm, cơ chế sinh học trọng tâm của câu hỏi.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Chọn đáp án D",
+          "explanation": "Nước và ion khoáng được vận chuyển trong thân chủ yếu theo mạch gỗ (xylem) từ rễ lên thân và lá."
+        }
+      ],
+      "finalAnswer": "D"
+    },
+    {
+      "id": "sol-bio11-bn-2026-ck1-q07",
+      "questionId": "bio11-bn-2026-ck1-q07",
+      "recognition": "Xác định đúng khái niệm, cơ chế sinh học trọng tâm của câu hỏi.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Chọn đáp án B",
+          "explanation": "Tại ruột non, dịch mật nhũ tương hóa lipid và enzyme lipase của dịch tụy, dịch ruột phân giải lipid thành glycerol và acid béo để hấp thụ."
+        }
+      ],
+      "finalAnswer": "B"
+    },
+    {
+      "id": "sol-bio11-bn-2026-ck1-q08",
+      "questionId": "bio11-bn-2026-ck1-q08",
+      "recognition": "Xác định đúng khái niệm, cơ chế sinh học trọng tâm của câu hỏi.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Chọn đáp án A",
+          "explanation": "Độ mở khí khổng phụ thuộc trực tiếp vào hàm lượng nước, nồng độ ion khoáng (như $\\text{K}^+$) trong tế bào khí khổng và các yếu tố môi trường như ánh sáng, nhiệt độ. Độ pH đất không ảnh hưởng trực tiếp tới đóng mở khí khổng."
+        }
+      ],
+      "finalAnswer": "A"
+    },
+    {
+      "id": "sol-bio11-bn-2026-ck1-q09",
+      "questionId": "bio11-bn-2026-ck1-q09",
+      "recognition": "Xác định đúng khái niệm, cơ chế sinh học trọng tâm của câu hỏi.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Chọn đáp án C",
+          "explanation": "Cá voi là động vật thuộc lớp Thú sống dưới nước, trao đổi khí bằng **phổi** chứ không phải bằng mang."
+        }
+      ],
+      "finalAnswer": "C"
+    },
+    {
+      "id": "sol-bio11-bn-2026-ck1-q10",
+      "questionId": "bio11-bn-2026-ck1-q10",
+      "recognition": "Xác định đúng khái niệm, cơ chế sinh học trọng tâm của câu hỏi.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Chọn đáp án C",
+          "explanation": "Do thực vật chưa có hệ thần kinh, phản ứng cảm ứng chủ yếu thông qua hormone và biến đổi sức trương nên diễn ra chậm, khó nhận thấy bằng mắt thường trong thời gian ngắn."
+        }
+      ],
+      "finalAnswer": "C"
+    },
+    {
+      "id": "sol-bio11-bn-2026-ck1-q11",
+      "questionId": "bio11-bn-2026-ck1-q11",
+      "recognition": "Xác định đúng khái niệm, cơ chế sinh học trọng tâm của câu hỏi.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Chọn đáp án A",
+          "explanation": "Phospholipid và cholesterol từ lipid là thành phần cấu trúc chính tạo nên lớp kép màng tế bào → vai trò cung cấp nguyên vật liệu xây dựng cơ thể."
+        }
+      ],
+      "finalAnswer": "A"
+    },
+    {
+      "id": "sol-bio11-bn-2026-ck1-q12",
+      "questionId": "bio11-bn-2026-ck1-q12",
+      "recognition": "Xác định đúng khái niệm, cơ chế sinh học trọng tâm của câu hỏi.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Chọn đáp án D",
+          "explanation": "Ở pha sáng quang hợp, phân tử nước bị quang phân li ($2\\text{H}_2\\text{O} \\to 4\\text{H}^+ + 4e^- + \\text{O}_2$) giải phóng khí $\\text{O}_2$."
+        }
+      ],
+      "finalAnswer": "D"
+    },
+    {
+      "id": "sol-bio11-bn-2026-ck1-q13",
+      "questionId": "bio11-bn-2026-ck1-q13",
+      "recognition": "Xác định đúng khái niệm, cơ chế sinh học trọng tâm của câu hỏi.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Chọn đáp án A",
+          "explanation": "Trong giới hạn chịu nhiệt (chưa làm biến tính enzyme), nhiệt độ tăng làm tăng hoạt tính enzyme nên cường độ hô hấp tăng."
+        }
+      ],
+      "finalAnswer": "A"
+    },
+    {
+      "id": "sol-bio11-bn-2026-ck1-q14",
+      "questionId": "bio11-bn-2026-ck1-q14",
+      "recognition": "Xác định đúng khái niệm, cơ chế sinh học trọng tâm của câu hỏi.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Chọn đáp án C",
+          "explanation": "Thực vật không có hệ thần kinh trung ương nên không có khâu phân tích, tổng hợp kích thích (khâu này chỉ có ở động vật có hệ thần kinh)."
+        }
+      ],
+      "finalAnswer": "C"
+    },
+    {
+      "id": "sol-bio11-bn-2026-ck1-q15",
+      "questionId": "bio11-bn-2026-ck1-q15",
+      "recognition": "Xác định đúng khái niệm, cơ chế sinh học trọng tâm của câu hỏi.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Chọn đáp án A",
+          "explanation": "Huyết áp giảm dần từ động mạch chủ → động mạch nhỏ → tiểu động mạch → mao mạch → tiểu tĩnh mạch → tĩnh mạch chủ. Do đó cao nhất ở động mạch chủ."
+        }
+      ],
+      "finalAnswer": "A"
+    },
+    {
+      "id": "sol-bio11-bn-2026-ck1-q16",
+      "questionId": "bio11-bn-2026-ck1-q16",
+      "recognition": "Xác định đúng khái niệm, cơ chế sinh học trọng tâm của câu hỏi.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Chọn đáp án B",
+          "explanation": "Thận lọc máu và thải chất cặn bã, dư thừa ra ngoài dưới dạng nước tiểu. Mồ hôi qua da, $\\text{CO}_2$ qua phổi, bilirubin thải qua mật/gan."
+        }
+      ],
+      "finalAnswer": "B"
+    },
+    {
+      "id": "sol-bio11-bn-2026-ck1-q17",
+      "questionId": "bio11-bn-2026-ck1-q17",
+      "recognition": "Xác định đúng khái niệm, cơ chế sinh học trọng tâm của câu hỏi.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Chọn đáp án C",
+          "explanation": "Hô hấp hiếu khí diễn ra ở **tất cả các cơ quan sống** của cây (rễ, thân, lá, hoa, quả, hạt), mạnh nhất ở các cơ quan đang sinh trưởng mạnh như hạt nảy mầm, chồi non."
+        }
+      ],
+      "finalAnswer": "C"
+    },
+    {
+      "id": "sol-bio11-bn-2026-ck1-q18",
+      "questionId": "bio11-bn-2026-ck1-q18",
+      "recognition": "Xác định đúng khái niệm, cơ chế sinh học trọng tâm của câu hỏi.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Chọn đáp án B",
+          "explanation": "Trình tự 5 giai đoạn dinh dưỡng ở động vật: Lấy thức ăn → Tiêu hóa thức ăn → Hấp thụ → Đồng hóa → Thải chất cặn bã."
+        }
+      ],
+      "finalAnswer": "B"
+    },
+    {
+      "id": "sol-bio11-bn-2026-ck1-q19",
+      "questionId": "bio11-bn-2026-ck1-q19",
+      "recognition": "Đánh giá độc lập từng mệnh đề a, b, c, d dựa vào kiến thức sinh học và dữ kiện đề bài.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "a) Đúng",
+          "explanation": "Thiếu đạm (N) làm giảm tổng hợp diệp lục và protein nên cây còi cọc, lá vàng."
+        },
+        {
+          "order": 2,
+          "title": "b) Đúng",
+          "explanation": "N là nguyên tố đại lượng tham gia cấu tạo protein, enzyme, nucleic acid, diệp lục nên ảnh hưởng mạnh tới sinh lý, sinh hóa."
+        },
+        {
+          "order": 3,
+          "title": "c) Đúng",
+          "explanation": "Thừa đạm làm thân lá phát triển mạnh nhưng mềm yếu, dễ đổ ngã và tăng nguy cơ sâu bệnh hại."
+        },
+        {
+          "order": 4,
+          "title": "d) Sai",
+          "explanation": "Giai đoạn ra hoa, tạo quả cần hạn chế bón thừa đạm (vì thừa đạm làm chậm ra hoa, khó đậu quả) và tăng cường phân lân, kali."
+        }
+      ],
+      "finalAnswer": "a: Đ; b: Đ; c: Đ; d: S"
+    },
+    {
+      "id": "sol-bio11-bn-2026-ck1-q20",
+      "questionId": "bio11-bn-2026-ck1-q20",
+      "recognition": "Đánh giá độc lập từng mệnh đề a, b, c, d dựa vào kiến thức sinh học và dữ kiện đề bài.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "a) Sai",
+          "explanation": "Theo bảng số liệu, áp lực máu trong tâm thất trái cao nhất tại thời điểm **0,3 giây** (17,3 kPa), không phải 0,2 giây (6,7 kPa)."
+        },
+        {
+          "order": 2,
+          "title": "b) Đúng",
+          "explanation": "Sự chênh lệch áp lực giữa các buồng tim và mạch máu là cơ chế trực tiếp làm đóng/mở thụ động van nhĩ-thất và van bán nguyệt."
+        },
+        {
+          "order": 3,
+          "title": "c) Đúng",
+          "explanation": "Tại 0,3 giây, áp lực tâm thất trái (17,3 kPa) lớn hơn áp lực động mạch chủ (16,0 kPa) → van động mạch chủ mở, máu bị đẩy vào động mạch chủ."
+        },
+        {
+          "order": 4,
+          "title": "d) Đúng",
+          "explanation": "Adrenaline kích thích tim đập nhanh và co bóp mạnh hơn làm tăng lưu lượng tim và áp lực máu lên động mạch chủ."
+        }
+      ],
+      "finalAnswer": "a: S; b: Đ; c: Đ; d: Đ"
+    },
+    {
+      "id": "sol-bio11-bn-2026-ck1-q21",
+      "questionId": "bio11-bn-2026-ck1-q21",
+      "recognition": "Đọc kỹ yêu cầu đếm/sắp xếp/đọc số liệu và điền đúng định dạng.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Lời giải",
+          "explanation": "Các bệnh do tác nhân bên ngoài (virus, vi khuẩn, ký sinh trùng): (1) cảm cúm, (4) sốt xuất huyết, (5) viêm đường hô hấp cấp, (6) ghẻ. (2) béo phì và (3) hở van tim thuộc nhóm rối loạn bên trong/dinh dưỡng/cấu tạo tim. Xếp tăng dần: **1456**."
+        }
+      ],
+      "finalAnswer": "1456"
+    },
+    {
+      "id": "sol-bio11-bn-2026-ck1-q22",
+      "questionId": "bio11-bn-2026-ck1-q22",
+      "recognition": "Đọc kỹ yêu cầu đếm/sắp xếp/đọc số liệu và điền đúng định dạng.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Lời giải",
+          "explanation": "Có **2** yếu tố môi trường đang được biến đổi để khảo sát là **nhiệt độ** ($5^\\circ\\text{C}$–$50^\\circ\\text{C}$) và **hàm lượng khí $\\text{CO}_2$**."
+        }
+      ],
+      "finalAnswer": "2"
+    },
+    {
+      "id": "sol-bio11-bn-2026-ck1-q23",
+      "questionId": "bio11-bn-2026-ck1-q23",
+      "recognition": "Áp dụng đúng Hướng dẫn chấm chính thức của đề thi.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Nhận xét chung (0,5đ)",
+          "explanation": "Nhu cầu về năng lượng, protein, lipid, carbohydrate ở các độ tuổi, giới tính, tình trạng mang thai và cho con bú là khác nhau."
+        },
+        {
+          "order": 2,
+          "title": "Xu hướng so sánh (0,5đ)",
+          "explanation": "Người trẻ có nhu cầu cao hơn người cao tuổi; nam giới có nhu cầu cao hơn nữ giới; phụ nữ mang thai và cho con bú có nhu cầu cao hơn phụ nữ không mang thai."
+        },
+        {
+          "order": 3,
+          "title": "Giải thích theo độ tuổi (0,5đ)",
+          "explanation": "Nhu cầu tăng dần đến tuổi 15–19 do cần nhiều năng lượng và nguyên liệu cho sinh trưởng, phát triển thể chất mạnh mẽ; khi về già, quá trình sinh trưởng giảm dần nên nhu cầu giảm."
+        },
+        {
+          "order": 4,
+          "title": "Giải thích theo giới tính (0,25đ)",
+          "explanation": "Nam giới thường có tốc độ sinh trưởng, khối lượng cơ và cường độ hoạt động thể lực cao hơn nên cần nhiều năng lượng và nguyên liệu hơn."
+        },
+        {
+          "order": 5,
+          "title": "Giải thích theo mang thai, cho con bú (0,25đ)",
+          "explanation": "Phụ nữ mang thai và cho con bú cần thêm năng lượng và dưỡng chất để vừa duy trì cơ thể mẹ vừa nuôi thai nhi/trẻ sơ sinh phát triển bình thường."
+        }
+      ],
+      "finalAnswer": "Nhu cầu năng lượng và chất dinh dưỡng khác nhau tùy độ tuổi (tăng đến 15–19 tuổi rồi giảm), giới tính (nam cao hơn nữ), và tăng rõ ở phụ nữ mang thai hoặc cho con bú do nhu cầu sinh trưởng, hoạt động thể lực và nuôi thai nhi/con nhỏ.",
+      "rubric": [
+        {
+          "id": "bn-tl1-1",
+          "description": "Nêu được nhu cầu về năng lượng, protein, lipid, carbohydrate ở các độ tuổi, giới tính, tình trạng mang thai và cho con bú là khác nhau.",
+          "points": 0.5,
+          "evidence": [
+            "khác nhau"
+          ]
+        },
+        {
+          "id": "bn-tl1-2",
+          "description": "So sánh đúng: người trẻ > người cao tuổi; nam > nữ; phụ nữ mang thai/cho con bú > không mang thai.",
+          "points": 0.5,
+          "evidence": [
+            "nam giới",
+            "mang thai",
+            "cho con bú"
+          ]
+        },
+        {
+          "id": "bn-tl1-3",
+          "description": "Giải thích theo độ tuổi: tăng dần đến 15–19 tuổi (sinh trưởng mạnh), giảm khi tuổi già.",
+          "points": 0.5,
+          "evidence": [
+            "15",
+            "19",
+            "tuổi già"
+          ]
+        },
+        {
+          "id": "bn-tl1-4",
+          "description": "Giải thích theo giới tính: nam sinh trưởng mạnh và hoạt động thể lực cao hơn.",
+          "points": 0.25,
+          "evidence": [
+            "giới tính",
+            "thể lực"
+          ]
+        },
+        {
+          "id": "bn-tl1-5",
+          "description": "Giải thích theo tình trạng mang thai, cho con bú: cần cung cấp cho cả mẹ và thai nhi/con.",
+          "points": 0.25,
+          "evidence": [
+            "thai nhi",
+            "mẹ"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sol-bio11-bn-2026-ck1-q24",
+      "questionId": "bio11-bn-2026-ck1-q24",
+      "recognition": "Áp dụng đúng Hướng dẫn chấm chính thức của đề thi.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "2.1. Treo chậu cây nằm ngang (0,5đ)",
+          "explanation": "Dự đoán: sau một thời gian thân cây hướng lên trên, rễ cây hướng xuống dưới (0,25đ). Giải thích: do thân cây hướng trọng lực âm, hướng sáng dương; rễ cây hướng trọng lực dương, hướng sáng âm (0,25đ)."
+        },
+        {
+          "order": 2,
+          "title": "2.2. Treo chậu cây úp ngược (0,5đ)",
+          "explanation": "Dự đoán: sau một thời gian thân cây uốn cong hướng lên trên, rễ cây hướng xuống dưới (0,25đ). Giải thích: do thân cây hướng trọng lực âm, hướng sáng dương; rễ cây hướng trọng lực dương, hướng sáng âm (0,25đ)."
+        }
+      ],
+      "finalAnswer": "Ở cả hai trường hợp (treo ngang và úp ngược), sau một thời gian thân cây sẽ uốn cong hướng lên trên, còn rễ cây hướng xuống dưới do thân hướng trọng lực âm – hướng sáng dương, rễ hướng trọng lực dương – hướng sáng âm.",
+      "rubric": [
+        {
+          "id": "bn-tl2-1a",
+          "description": "2.1 Dự đoán đúng: thân hướng lên trên, rễ hướng xuống dưới.",
+          "points": 0.25,
+          "evidence": [
+            "hướng lên",
+            "hướng xuống"
+          ]
+        },
+        {
+          "id": "bn-tl2-1b",
+          "description": "2.1 Giải thích đúng: thân hướng trọng lực âm/sáng dương; rễ hướng trọng lực dương/sáng âm.",
+          "points": 0.25,
+          "evidence": [
+            "trọng lực"
+          ]
+        },
+        {
+          "id": "bn-tl2-2a",
+          "description": "2.2 Dự đoán đúng: thân hướng lên trên, rễ hướng xuống dưới.",
+          "points": 0.25,
+          "evidence": [
+            "hướng lên",
+            "hướng xuống"
+          ]
+        },
+        {
+          "id": "bn-tl2-2b",
+          "description": "2.2 Giải thích đúng: thân hướng trọng lực âm/sáng dương; rễ hướng trọng lực dương/sáng âm.",
+          "points": 0.25,
+          "evidence": [
+            "trọng lực"
+          ]
+        }
+      ]
+    }
+  ]
+}

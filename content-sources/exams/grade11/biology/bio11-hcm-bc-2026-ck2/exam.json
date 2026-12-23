@@ -1,0 +1,1484 @@
+{
+  "schemaVersion": "1.0.0",
+  "exam": {
+    "id": "bio11-hcm-bc-2026-ck2",
+    "title": "Đề kiểm tra Học kỳ II",
+    "duration": 45,
+    "kind": "final",
+    "focus": "mixed",
+    "semester": 2,
+    "province": "TP.HCM",
+    "sourceOrganization": "THPT Bình Chiểu",
+    "academicYear": "2025–2026",
+    "formCode": "1150",
+    "seriesOrder": 2,
+    "blueprintId": "bio11-blueprint-hcm-bc-2026-ck2",
+    "instructions": [
+      "Đề kiểm tra Học kỳ II năm học 2025–2026 – Trường THPT Bình Chiểu, TP.HCM (Ngày 08/5/2026, Mã đề 1150).",
+      "Phần I (4,0 điểm): 16 câu trắc nghiệm nhiều lựa chọn (0,25đ/câu).",
+      "Phần II (3,0 điểm): 3 câu Đúng/Sai (1,0đ/câu).",
+      "Phần III (3,0 điểm): 6 câu tự luận (0,5đ/câu) kèm hướng dẫn chấm chính thức."
+    ],
+    "subjectId": "biology",
+    "scopeTopicIds": [
+      "bio11-t03",
+      "bio11-t04"
+    ],
+    "totalPoints": 10,
+    "resultReleasePolicy": "after_submit",
+    "assessmentVersion": "1.0.0",
+    "examOrigin": "official_reference",
+    "sourceDocuments": [
+      {
+        "id": "page-1",
+        "label": "Trang 1",
+        "path": "exams/grade11/biology/bio11-hcm-bc-2026-ck2/page-1.webp",
+        "kind": "exam_page",
+        "pageNumber": 1
+      },
+      {
+        "id": "page-2",
+        "label": "Trang 2",
+        "path": "exams/grade11/biology/bio11-hcm-bc-2026-ck2/page-2.webp",
+        "kind": "exam_page",
+        "pageNumber": 2
+      },
+      {
+        "id": "page-3",
+        "label": "Trang 3",
+        "path": "exams/grade11/biology/bio11-hcm-bc-2026-ck2/page-3.webp",
+        "kind": "exam_page",
+        "pageNumber": 3
+      }
+    ],
+    "questionIds": [
+      "bio11-hcm-bc-2026-ck2-q01",
+      "bio11-hcm-bc-2026-ck2-q02",
+      "bio11-hcm-bc-2026-ck2-q03",
+      "bio11-hcm-bc-2026-ck2-q04",
+      "bio11-hcm-bc-2026-ck2-q05",
+      "bio11-hcm-bc-2026-ck2-q06",
+      "bio11-hcm-bc-2026-ck2-q07",
+      "bio11-hcm-bc-2026-ck2-q08",
+      "bio11-hcm-bc-2026-ck2-q09",
+      "bio11-hcm-bc-2026-ck2-q10",
+      "bio11-hcm-bc-2026-ck2-q11",
+      "bio11-hcm-bc-2026-ck2-q12",
+      "bio11-hcm-bc-2026-ck2-q13",
+      "bio11-hcm-bc-2026-ck2-q14",
+      "bio11-hcm-bc-2026-ck2-q15",
+      "bio11-hcm-bc-2026-ck2-q16",
+      "bio11-hcm-bc-2026-ck2-q17",
+      "bio11-hcm-bc-2026-ck2-q18",
+      "bio11-hcm-bc-2026-ck2-q19",
+      "bio11-hcm-bc-2026-ck2-q20",
+      "bio11-hcm-bc-2026-ck2-q21",
+      "bio11-hcm-bc-2026-ck2-q22",
+      "bio11-hcm-bc-2026-ck2-q23",
+      "bio11-hcm-bc-2026-ck2-q24",
+      "bio11-hcm-bc-2026-ck2-q25"
+    ],
+    "dataSource": "r2",
+    "externalDataPath": "exams/grade11/biology/bio11-hcm-bc-2026-ck2/exam.json",
+    "createdAt": "2026-12-23T11:30:00.000Z"
+  },
+  "blueprint": {
+    "id": "bio11-blueprint-hcm-bc-2026-ck2",
+    "subjectId": "biology",
+    "title": "Đề kiểm tra Học kỳ II – THPT Bình Chiểu, TP.HCM (2025–2026)",
+    "kind": "final",
+    "focus": "mixed",
+    "semester": 2,
+    "duration": 45,
+    "totalPoints": 10,
+    "scopeTopicIds": [
+      "bio11-t03",
+      "bio11-t04"
+    ],
+    "topicWeights": {
+      "bio11-t03": 0.625,
+      "bio11-t04": 0.375
+    },
+    "outcomeIds": [
+      "out-bio11-30",
+      "out-bio11-31",
+      "out-bio11-32",
+      "out-bio11-33",
+      "out-bio11-35",
+      "out-bio11-36",
+      "out-bio11-37",
+      "out-bio11-39",
+      "out-bio11-40",
+      "out-bio11-41",
+      "out-bio11-42",
+      "out-bio11-43",
+      "out-bio11-45",
+      "out-bio11-46"
+    ],
+    "competencyWeights": {
+      "biological_cognition": 0.625,
+      "biological_inquiry": 0.225,
+      "biological_application": 0.15
+    },
+    "difficultyWeights": {
+      "easy": 0.525,
+      "medium": 0.475
+    },
+    "sections": [
+      {
+        "id": "mcq",
+        "title": "Phần I. Trắc nghiệm nhiều lựa chọn",
+        "itemCount": 16,
+        "points": 4,
+        "responseType": "multiple_choice"
+      },
+      {
+        "id": "tf",
+        "title": "Phần II. Trắc nghiệm Đúng/Sai",
+        "itemCount": 3,
+        "points": 3,
+        "responseType": "true_false_cluster"
+      },
+      {
+        "id": "essay",
+        "title": "Phần III. Tự luận",
+        "itemCount": 6,
+        "points": 3,
+        "responseType": "constructed_response"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "bio11-hcm-bc-2026-ck2-q01",
+      "subjectId": "biology",
+      "topicId": "bio11-t03",
+      "questionTypeId": "bio11-qt30",
+      "content": "Kết quả của quá trình phát triển ở thực vật có hoa là",
+      "options": [
+        "A. làm cho cây ngừng sinh trưởng và ra hoa.",
+        "B. làm cho cây lớn lên và to ra.",
+        "C. làm cho cây sinh sản và chuyển sang già cỗi.",
+        "D. hình thành các cơ quan rễ, thân, lá, hoa, quả."
+      ],
+      "responseType": "single_choice",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "TP.HCM",
+      "year": 2026,
+      "correctAnswer": "D",
+      "acceptedAnswers": [
+        "D",
+        "d"
+      ],
+      "validatorType": "choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "out-bio11-30"
+      ],
+      "competency": "biological_cognition",
+      "cognitiveLevel": "recognition",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "bio11-hcm-bc-2026-ck2-q02",
+      "subjectId": "biology",
+      "topicId": "bio11-t04",
+      "questionTypeId": "bio11-qt41",
+      "content": "Thể giao tử cái ở cây có hoa là:",
+      "options": [
+        "A. bầu noãn.",
+        "B. noãn.",
+        "C. phôi nhũ.",
+        "D. túi phôi."
+      ],
+      "responseType": "single_choice",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "TP.HCM",
+      "year": 2026,
+      "correctAnswer": "D",
+      "acceptedAnswers": [
+        "D",
+        "d"
+      ],
+      "validatorType": "choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "out-bio11-41"
+      ],
+      "competency": "biological_cognition",
+      "cognitiveLevel": "recognition",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "bio11-hcm-bc-2026-ck2-q03",
+      "subjectId": "biology",
+      "topicId": "bio11-t04",
+      "questionTypeId": "bio11-qt46",
+      "content": "Ở động vật đẻ trứng, sự sinh trưởng và phát triển của giai đoạn phôi theo trật tự:",
+      "options": [
+        "A. Phôi → hợp tử → mô và các cơ quan",
+        "B. Phôi → mô và các cơ quan → hợp tử",
+        "C. Hợp tử → phôi → mầm cơ quan",
+        "D. Hợp tử → mô và các cơ quan → phôi"
+      ],
+      "responseType": "single_choice",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "TP.HCM",
+      "year": 2026,
+      "correctAnswer": "C",
+      "acceptedAnswers": [
+        "C",
+        "c"
+      ],
+      "validatorType": "choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "out-bio11-46"
+      ],
+      "competency": "biological_cognition",
+      "cognitiveLevel": "recognition",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "bio11-hcm-bc-2026-ck2-q04",
+      "subjectId": "biology",
+      "topicId": "bio11-t03",
+      "questionTypeId": "bio11-qt32",
+      "content": "Vai trò chủ yếu của abscisic acid (AAB) là kìm hãm sự sinh trưởng của",
+      "options": [
+        "A. cành, lóng, gây trạng thái ngủ của chồi, của hạt, làm khí khổng đóng",
+        "B. cây, lóng, trạng thái ngủ của chồi, của hạt, làm khí khổng mở",
+        "C. cành, lóng, làm mất trạng thái ngủ của chồi, của hạt, làm khí khổng mở",
+        "D. cành, lóng, làm mất trạng thái ngủ của chồi, của hạt, làm khí khổng đóng"
+      ],
+      "responseType": "single_choice",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "TP.HCM",
+      "year": 2026,
+      "correctAnswer": "A",
+      "acceptedAnswers": [
+        "A",
+        "a"
+      ],
+      "validatorType": "choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "out-bio11-32"
+      ],
+      "competency": "biological_cognition",
+      "cognitiveLevel": "recognition",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "bio11-hcm-bc-2026-ck2-q05",
+      "subjectId": "biology",
+      "topicId": "bio11-t03",
+      "questionTypeId": "bio11-qt35",
+      "content": "Khi nói về sinh trưởng và phát triển ở người, có bao nhiêu phát biểu sau đây đúng?\n(1) Sự kết hợp nhân tinh trùng và nhân tế bào trứng tạo thành hợp tử được gọi là sự thụ tinh.\n(2) Giai đoạn trước sinh diễn ra sự thụ tinh → phát triển phôi → phát triển thai.\n(3) Giai đoạn trước sinh diễn ra trong tử cung của người mẹ.\n(4) Giai đoạn dậy thì là mốc phát triển quan trọng trong giai đoạn sau sinh.",
+      "options": [
+        "A. 3.",
+        "B. 1.",
+        "C. 4.",
+        "D. 2."
+      ],
+      "responseType": "single_choice",
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "TP.HCM",
+      "year": 2026,
+      "correctAnswer": "C",
+      "acceptedAnswers": [
+        "C",
+        "c"
+      ],
+      "validatorType": "choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "out-bio11-35"
+      ],
+      "competency": "biological_cognition",
+      "cognitiveLevel": "understanding",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "bio11-hcm-bc-2026-ck2-q06",
+      "subjectId": "biology",
+      "topicId": "bio11-t03",
+      "questionTypeId": "bio11-qt32",
+      "content": "Đối với các cây trồng lấy sợi như: đay; cây trồng lấy gỗ người ta không cắt ngọn",
+      "options": [
+        "A. Kích thích mọc các nhánh bên để nâng cao hiệu quả kinh tế",
+        "B. Để cho thân cây to, có nhiều nhánh",
+        "C. Để cây có thể vươn đón ánh sáng",
+        "D. Duy trì ưu thế đỉnh để giúp thân dài nhất"
+      ],
+      "responseType": "single_choice",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "TP.HCM",
+      "year": 2026,
+      "correctAnswer": "D",
+      "acceptedAnswers": [
+        "D",
+        "d"
+      ],
+      "validatorType": "choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "out-bio11-32"
+      ],
+      "competency": "biological_cognition",
+      "cognitiveLevel": "recognition",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "bio11-hcm-bc-2026-ck2-q07",
+      "subjectId": "biology",
+      "topicId": "bio11-t03",
+      "questionTypeId": "bio11-qt35",
+      "content": "Hầu hết bướm trưởng thành sống bằng mật hoa, trong ống tiêu hóa chỉ có enzyme saccarase tiêu hóa đường saccarose; thông qua quá trình hút mật, bướm sẽ thụ phấn cho hoa. Trong khi đó, sâu bướm ăn lá cây, chúng có đầy đủ các enzyme tiêu hóa protein, lipid và cacbohydrate. Căn cứ vào các thông tin trên, có bao nhiêu kết luận sau đây đúng?\n(1) Trong chu trình phát triển của bướm, giai đoạn sâu bướm gây hại cho cây trồng.\n(2) Chỉ nên sử dụng thuốc trừ sâu để tiêu diệt sâu hại nhằm giảm chi phí sản xuất.\n(3) Vòng đời phát triển của bướm thuộc kiểu phát triển qua biến thái hoàn toàn.\n(4) Quá trình phát triển của bướm chịu tác động của 2 hormone là ecdysone và juvenile.",
+      "options": [
+        "A. 4.",
+        "B. 3.",
+        "C. 1.",
+        "D. 2."
+      ],
+      "responseType": "single_choice",
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "TP.HCM",
+      "year": 2026,
+      "correctAnswer": "B",
+      "acceptedAnswers": [
+        "B",
+        "b"
+      ],
+      "validatorType": "choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "out-bio11-35"
+      ],
+      "competency": "biological_inquiry",
+      "cognitiveLevel": "understanding",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "bio11-hcm-bc-2026-ck2-q08",
+      "subjectId": "biology",
+      "topicId": "bio11-t04",
+      "questionTypeId": "bio11-qt40",
+      "content": "Loài thực vật sinh sản bằng bào tử là:",
+      "options": [
+        "A. vạn tuế.",
+        "B. xương rồng.",
+        "C. hướng dương.",
+        "D. dương xỉ."
+      ],
+      "responseType": "single_choice",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "TP.HCM",
+      "year": 2026,
+      "correctAnswer": "D",
+      "acceptedAnswers": [
+        "D",
+        "d"
+      ],
+      "validatorType": "choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "out-bio11-40"
+      ],
+      "competency": "biological_cognition",
+      "cognitiveLevel": "recognition",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "bio11-hcm-bc-2026-ck2-q09",
+      "subjectId": "biology",
+      "topicId": "bio11-t03",
+      "questionTypeId": "bio11-qt31",
+      "content": "Phát biểu đúng về mô phân sinh bên và mô phân sinh lóng là:",
+      "options": [
+        "A. mô phân sinh bên có ở thân cây hai lá mầm, còn mô phân sinh lóng có ở thân cây một lá mầm.",
+        "B. mô phân sinh bên có ở thân cây một lá mầm, còn mô phân sinh lóng có ở thân cây hai lá mầm.",
+        "C. mô phân sinh bên và mô phân sinh lóng có ở thân cây một lá mầm.",
+        "D. mô phân sinh bên và mô phân sinh lóng có ở thân cây hai lá mầm."
+      ],
+      "responseType": "single_choice",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "TP.HCM",
+      "year": 2026,
+      "correctAnswer": "A",
+      "acceptedAnswers": [
+        "A",
+        "a"
+      ],
+      "validatorType": "choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "out-bio11-31"
+      ],
+      "competency": "biological_cognition",
+      "cognitiveLevel": "recognition",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "bio11-hcm-bc-2026-ck2-q10",
+      "subjectId": "biology",
+      "topicId": "bio11-t03",
+      "questionTypeId": "bio11-qt32",
+      "content": "Loại auxin phổ biến nhất ở thực vật là:",
+      "options": [
+        "A. IAA.",
+        "B. IBA",
+        "C. NAA.",
+        "D. 2,4 - D"
+      ],
+      "responseType": "single_choice",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "TP.HCM",
+      "year": 2026,
+      "correctAnswer": "A",
+      "acceptedAnswers": [
+        "A",
+        "a"
+      ],
+      "validatorType": "choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "out-bio11-32"
+      ],
+      "competency": "biological_cognition",
+      "cognitiveLevel": "recognition",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "bio11-hcm-bc-2026-ck2-q11",
+      "subjectId": "biology",
+      "topicId": "bio11-t04",
+      "questionTypeId": "bio11-qt39",
+      "content": "Trong các ý sau đây, có bao nhiêu dấu hiệu của sinh sản hữu tính?\n(1). Là hình thức sinh sản có sự tái tổ hợp vật liệu di truyền của hai cơ thể bố mẹ.\n(2). Cơ thể con nhận được vật chất di truyền từ cả bố và mẹ nên chỉ có các đặc điểm của bố và mẹ.\n(3). Sinh sản hữu tính làm tăng khả năng thích nghi của thế hệ sau khi môi trường thay đổi.\n(4). Quá trình phát sinh giao tử đực, cái được điều hòa bởi hormone.",
+      "options": [
+        "A. 4.",
+        "B. 3.",
+        "C. 1.",
+        "D. 2."
+      ],
+      "responseType": "single_choice",
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "TP.HCM",
+      "year": 2026,
+      "correctAnswer": "B",
+      "acceptedAnswers": [
+        "B",
+        "b"
+      ],
+      "validatorType": "choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "out-bio11-39"
+      ],
+      "competency": "biological_cognition",
+      "cognitiveLevel": "understanding",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "bio11-hcm-bc-2026-ck2-q12",
+      "subjectId": "biology",
+      "topicId": "bio11-t03",
+      "questionTypeId": "bio11-qt35",
+      "content": "Trong quá trình phát triển qua biến thái không hoàn toàn, hiện tượng nào giúp cho ấu trùng lớn lên thành con trưởng thành?",
+      "options": [
+        "A. Hóa nhộng.",
+        "B. Giảm phân.",
+        "C. Lột xác.",
+        "D. Đột biến."
+      ],
+      "responseType": "single_choice",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "TP.HCM",
+      "year": 2026,
+      "correctAnswer": "C",
+      "acceptedAnswers": [
+        "C",
+        "c"
+      ],
+      "validatorType": "choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "out-bio11-35"
+      ],
+      "competency": "biological_cognition",
+      "cognitiveLevel": "recognition",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "bio11-hcm-bc-2026-ck2-q13",
+      "subjectId": "biology",
+      "topicId": "bio11-t03",
+      "questionTypeId": "bio11-qt37",
+      "content": "Đặc điểm nào sau đây **không** phải là dấu hiệu dậy thì đặc trưng ở nam?",
+      "options": [
+        "A. Sụn giáp phát triển.",
+        "B. Mọc râu.",
+        "C. Xương chậu phát triển.",
+        "D. Có hiện tượng xuất hiện tinh trùng lần đầu (theo đề gốc)."
+      ],
+      "responseType": "single_choice",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "TP.HCM",
+      "year": 2026,
+      "correctAnswer": "C",
+      "acceptedAnswers": [
+        "C",
+        "c"
+      ],
+      "validatorType": "choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "out-bio11-37"
+      ],
+      "competency": "biological_cognition",
+      "cognitiveLevel": "recognition",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "bio11-hcm-bc-2026-ck2-q14",
+      "subjectId": "biology",
+      "topicId": "bio11-t04",
+      "questionTypeId": "bio11-qt39",
+      "content": "Trong sinh sản, quá trình sinh ra cá thể mới mà có sự kết hợp giữa giao tử đực và giao tử cái được gọi là:",
+      "options": [
+        "A. Sinh sản hữu tính.",
+        "B. Sinh sản vô tính.",
+        "C. Sinh sản sinh dưỡng.",
+        "D. Trinh sinh."
+      ],
+      "responseType": "single_choice",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "TP.HCM",
+      "year": 2026,
+      "correctAnswer": "A",
+      "acceptedAnswers": [
+        "A",
+        "a"
+      ],
+      "validatorType": "choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "out-bio11-39"
+      ],
+      "competency": "biological_cognition",
+      "cognitiveLevel": "recognition",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "bio11-hcm-bc-2026-ck2-q15",
+      "subjectId": "biology",
+      "topicId": "bio11-t04",
+      "questionTypeId": "bio11-qt45",
+      "content": "Đặc điểm của sinh sản vô tính ở động vật là:",
+      "options": [
+        "A. Từ một cá thể luôn sinh ra nhiều cá thể giống mình, không có sự kết hợp giữa tinh trùng và trứng.",
+        "B. Từ một cá thể luôn sinh ra nhiều cá thể giống mình, có sự kết hợp giữa tinh trùng và trứng.",
+        "C. Từ một cá thể sinh ra một hay nhiều cá thể giống hoặc khác mình, có sự kết hợp giữa tinh trùng và trứng.",
+        "D. Từ một cá thể sinh ra một hay nhiều cá thể giống hoặc khác mình, không có sự kết hợp giữa tinh trùng và trứng."
+      ],
+      "responseType": "single_choice",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "TP.HCM",
+      "year": 2026,
+      "correctAnswer": "A",
+      "acceptedAnswers": [
+        "A",
+        "a"
+      ],
+      "validatorType": "choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "out-bio11-45"
+      ],
+      "competency": "biological_cognition",
+      "cognitiveLevel": "recognition",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "bio11-hcm-bc-2026-ck2-q16",
+      "subjectId": "biology",
+      "topicId": "bio11-t04",
+      "questionTypeId": "bio11-qt39",
+      "content": "Hình thức sinh sản vô tính ít phổ biến ở sinh vật nào sau đây?",
+      "options": [
+        "A. Vi khuẩn.",
+        "B. Thực vật.",
+        "C. Động vật.",
+        "D. Vi sinh vật."
+      ],
+      "responseType": "single_choice",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "TP.HCM",
+      "year": 2026,
+      "correctAnswer": "C",
+      "acceptedAnswers": [
+        "C",
+        "c"
+      ],
+      "validatorType": "choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "out-bio11-39"
+      ],
+      "competency": "biological_cognition",
+      "cognitiveLevel": "recognition",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "bio11-hcm-bc-2026-ck2-q17",
+      "subjectId": "biology",
+      "topicId": "bio11-t03",
+      "questionTypeId": "bio11-qt37",
+      "content": "Các phát biểu sau đây đúng hay sai khi nói về các nhân tố ảnh hưởng đến sinh trưởng và phát triển ở động vật?",
+      "responseType": "true_false_cluster",
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "TP.HCM",
+      "year": 2026,
+      "correctAnswer": "SSĐĐ",
+      "acceptedAnswers": [
+        "SSĐĐ",
+        "SSDD"
+      ],
+      "validatorType": "exact",
+      "points": 1,
+      "outcomeIds": [
+        "out-bio11-37"
+      ],
+      "competency": "biological_inquiry",
+      "cognitiveLevel": "understanding",
+      "estimatedSeconds": 120,
+      "answerSchema": {
+        "type": "true-false-cluster",
+        "proofImageRequired": false,
+        "autoCheckMode": "exact",
+        "fields": [
+          {
+            "key": "a",
+            "label": "a) Điều kiện môi trường là yếu tố quyết định kiểu phát triển ở động vật.",
+            "valueType": "choice",
+            "placeholder": "Đ hoặc S",
+            "hint": "Chọn Đúng hoặc Sai"
+          },
+          {
+            "key": "b",
+            "label": "b) Thyroxin là hormone được tiết ra từ tuyến yên, kích thích tế bào phân chia, kích thích phát triển xương.",
+            "valueType": "choice",
+            "placeholder": "Đ hoặc S",
+            "hint": "Chọn Đúng hoặc Sai"
+          },
+          {
+            "key": "c",
+            "label": "c) Chất dinh dưỡng từ thức ăn cung cấp các chất cần thiết cho sự phát triển, duy trì và sản xuất năng lượng cho cơ thể động vật.",
+            "valueType": "choice",
+            "placeholder": "Đ hoặc S",
+            "hint": "Chọn Đúng hoặc Sai"
+          },
+          {
+            "key": "d",
+            "label": "d) Tắm nắng cho trẻ vào buổi sáng giúp trẻ hấp thu calcium tốt hơn, tránh bệnh còi xương.",
+            "valueType": "choice",
+            "placeholder": "Đ hoặc S",
+            "hint": "Chọn Đúng hoặc Sai"
+          }
+        ]
+      },
+      "correctFinalAnswer": {
+        "a": "S",
+        "b": "S",
+        "c": "Đ",
+        "d": "Đ"
+      },
+      "acceptedFinalAnswers": [
+        {
+          "a": "S",
+          "b": "S",
+          "c": "Đ",
+          "d": "Đ"
+        },
+        {
+          "a": "S",
+          "b": "S",
+          "c": "D",
+          "d": "D"
+        }
+      ]
+    },
+    {
+      "id": "bio11-hcm-bc-2026-ck2-q18",
+      "subjectId": "biology",
+      "topicId": "bio11-t03",
+      "questionTypeId": "bio11-qt33",
+      "content": "Các phát biểu sau đây đúng hay sai khi nói về các nhân tố ảnh hưởng đến sinh trưởng và phát triển ở thực vật?",
+      "responseType": "true_false_cluster",
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "TP.HCM",
+      "year": 2026,
+      "correctAnswer": "SĐĐĐ",
+      "acceptedAnswers": [
+        "SĐĐĐ",
+        "SDDD"
+      ],
+      "validatorType": "exact",
+      "points": 1,
+      "outcomeIds": [
+        "out-bio11-33"
+      ],
+      "competency": "biological_inquiry",
+      "cognitiveLevel": "understanding",
+      "estimatedSeconds": 120,
+      "answerSchema": {
+        "type": "true-false-cluster",
+        "proofImageRequired": false,
+        "autoCheckMode": "exact",
+        "fields": [
+          {
+            "key": "a",
+            "label": "a) Nhiều loài thực vật có khả năng sinh trưởng và phát triển trong điều kiện không có ánh sáng.",
+            "valueType": "choice",
+            "placeholder": "Đ hoặc S",
+            "hint": "Chọn Đúng hoặc Sai"
+          },
+          {
+            "key": "b",
+            "label": "b) Xuân hóa là hiện tượng ra hoa của cây phụ thuộc vào nhiệt độ thấp.",
+            "valueType": "choice",
+            "placeholder": "Đ hoặc S",
+            "hint": "Chọn Đúng hoặc Sai"
+          },
+          {
+            "key": "c",
+            "label": "c) Để bảo quản hạt giống (lúa, đậu) đạt hiệu quả cần phơi hoặc sấy trước khi đưa vào bảo quản.",
+            "valueType": "choice",
+            "placeholder": "Đ hoặc S",
+            "hint": "Chọn Đúng hoặc Sai"
+          },
+          {
+            "key": "d",
+            "label": "d) Các hormone ức chế sinh trưởng được tổng hợp ít lúc cây còn non sau đó tăng dần khi cây về già.",
+            "valueType": "choice",
+            "placeholder": "Đ hoặc S",
+            "hint": "Chọn Đúng hoặc Sai"
+          }
+        ]
+      },
+      "correctFinalAnswer": {
+        "a": "S",
+        "b": "Đ",
+        "c": "Đ",
+        "d": "Đ"
+      },
+      "acceptedFinalAnswers": [
+        {
+          "a": "S",
+          "b": "Đ",
+          "c": "Đ",
+          "d": "Đ"
+        },
+        {
+          "a": "S",
+          "b": "D",
+          "c": "D",
+          "d": "D"
+        }
+      ]
+    },
+    {
+      "id": "bio11-hcm-bc-2026-ck2-q19",
+      "subjectId": "biology",
+      "topicId": "bio11-t04",
+      "questionTypeId": "bio11-qt43",
+      "content": "Hình dưới đây mô tả một trong những kĩ thuật nhân bản vô tính ở thực vật. Hãy cho biết mỗi phát biểu sau đây đúng hay sai về kĩ thuật này?",
+      "responseType": "true_false_cluster",
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "TP.HCM",
+      "year": 2026,
+      "correctAnswer": "ĐSĐĐ",
+      "acceptedAnswers": [
+        "ĐSĐĐ",
+        "DSDD"
+      ],
+      "validatorType": "exact",
+      "points": 1,
+      "outcomeIds": [
+        "out-bio11-43"
+      ],
+      "competency": "biological_application",
+      "cognitiveLevel": "application",
+      "estimatedSeconds": 120,
+      "answerSchema": {
+        "type": "true-false-cluster",
+        "proofImageRequired": false,
+        "autoCheckMode": "exact",
+        "fields": [
+          {
+            "key": "a",
+            "label": "a) Kĩ thuật này phải được thực hiện trên cây non, vỏ mỏng và gốc ghép phải đang lên nhựa.",
+            "valueType": "choice",
+            "placeholder": "Đ hoặc S",
+            "hint": "Chọn Đúng hoặc Sai"
+          },
+          {
+            "key": "b",
+            "label": "b) Kĩ thuật này chỉ thành công khi thực hiện giữa các cây cùng loài.",
+            "valueType": "choice",
+            "placeholder": "Đ hoặc S",
+            "hint": "Chọn Đúng hoặc Sai"
+          },
+          {
+            "key": "c",
+            "label": "c) Nên cắt phần ngọn của gốc ghép để cây tập trung dinh dưỡng nuôi cành ghép.",
+            "valueType": "choice",
+            "placeholder": "Đ hoặc S",
+            "hint": "Chọn Đúng hoặc Sai"
+          },
+          {
+            "key": "d",
+            "label": "d) Kĩ thuật được mô tả trên hình là ghép chồi.",
+            "valueType": "choice",
+            "placeholder": "Đ hoặc S",
+            "hint": "Chọn Đúng hoặc Sai"
+          }
+        ]
+      },
+      "correctFinalAnswer": {
+        "a": "Đ",
+        "b": "S",
+        "c": "Đ",
+        "d": "Đ"
+      },
+      "acceptedFinalAnswers": [
+        {
+          "a": "Đ",
+          "b": "S",
+          "c": "Đ",
+          "d": "Đ"
+        },
+        {
+          "a": "D",
+          "b": "S",
+          "c": "D",
+          "d": "D"
+        }
+      ],
+      "media": [
+        {
+          "id": "bio11-hcm-bc-2026-ck2-bc-2026-p2-q03-bud-grafting",
+          "type": "diagram",
+          "src": "exams/grade11/biology/bio11-hcm-bc-2026-ck2/diagrams/bc-2026-p2-q03-bud-grafting.webp",
+          "alt": "Sơ đồ các bước thực hiện kĩ thuật ghép chồi (ghép mắt) ở thực vật",
+          "width": 832,
+          "height": 303
+        }
+      ]
+    },
+    {
+      "id": "bio11-hcm-bc-2026-ck2-q20",
+      "subjectId": "biology",
+      "topicId": "bio11-t03",
+      "questionTypeId": "bio11-qt32",
+      "content": "**Câu 1 (0,5 điểm):** Kể tên các loại hormone kích thích sinh trưởng của thực vật?",
+      "responseType": "constructed_response",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "TP.HCM",
+      "year": 2026,
+      "correctAnswer": "Auxin, gibberellin, cytokinin.",
+      "acceptedAnswers": [
+        "Auxin, gibberellin, cytokinin."
+      ],
+      "validatorType": "manual",
+      "points": 0.5,
+      "outcomeIds": [
+        "out-bio11-32"
+      ],
+      "competency": "biological_cognition",
+      "cognitiveLevel": "recognition",
+      "estimatedSeconds": 300
+    },
+    {
+      "id": "bio11-hcm-bc-2026-ck2-q21",
+      "subjectId": "biology",
+      "topicId": "bio11-t03",
+      "questionTypeId": "bio11-qt33",
+      "content": "**Câu 2 (0,5 điểm):** Sắc tố tiếp nhận ánh sáng trong phản ứng quang chu kì của thực vật là gì?",
+      "responseType": "constructed_response",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "TP.HCM",
+      "year": 2026,
+      "correctAnswer": "Phytochrome.",
+      "acceptedAnswers": [
+        "Phytochrome."
+      ],
+      "validatorType": "manual",
+      "points": 0.5,
+      "outcomeIds": [
+        "out-bio11-33"
+      ],
+      "competency": "biological_cognition",
+      "cognitiveLevel": "recognition",
+      "estimatedSeconds": 300
+    },
+    {
+      "id": "bio11-hcm-bc-2026-ck2-q22",
+      "subjectId": "biology",
+      "topicId": "bio11-t03",
+      "questionTypeId": "bio11-qt35",
+      "content": "**Câu 3 (0,5 điểm):** Cho các loài động vật: tôm, gà, chó, cua, muỗi và rắn. Những loài động vật sinh trưởng và phát triển qua biến thái?",
+      "responseType": "constructed_response",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "TP.HCM",
+      "year": 2026,
+      "correctAnswer": "Tôm, cua, muỗi.",
+      "acceptedAnswers": [
+        "Tôm, cua, muỗi."
+      ],
+      "validatorType": "manual",
+      "points": 0.5,
+      "outcomeIds": [
+        "out-bio11-35"
+      ],
+      "competency": "biological_cognition",
+      "cognitiveLevel": "understanding",
+      "estimatedSeconds": 300
+    },
+    {
+      "id": "bio11-hcm-bc-2026-ck2-q23",
+      "subjectId": "biology",
+      "topicId": "bio11-t03",
+      "questionTypeId": "bio11-qt36",
+      "content": "**Câu 4 (0,5 điểm):** Kể tên các hormone gây biến thái ở sâu bướm?",
+      "responseType": "constructed_response",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "TP.HCM",
+      "year": 2026,
+      "correctAnswer": "Juvenile và Ecdysone.",
+      "acceptedAnswers": [
+        "Juvenile và Ecdysone."
+      ],
+      "validatorType": "manual",
+      "points": 0.5,
+      "outcomeIds": [
+        "out-bio11-36"
+      ],
+      "competency": "biological_cognition",
+      "cognitiveLevel": "recognition",
+      "estimatedSeconds": 300
+    },
+    {
+      "id": "bio11-hcm-bc-2026-ck2-q24",
+      "subjectId": "biology",
+      "topicId": "bio11-t04",
+      "questionTypeId": "bio11-qt41",
+      "content": "**Câu 5 (0,5 điểm):** Hãy tóm tắt bằng sơ đồ về quá trình hình thành hạt phấn ở thực vật có hoa.",
+      "responseType": "constructed_response",
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "TP.HCM",
+      "year": 2026,
+      "correctAnswer": "Tế bào mẹ hạt phấn (2n) giảm phân → 4 tiểu bào tử (n) → mỗi tiểu bào tử nguyên phân 1 lần → 1 tế bào sinh sản (n) + 1 tế bào sinh dưỡng (n) trong hạt phấn → tế bào sinh sản nguyên phân 1 lần → 2 giao tử đực (n).",
+      "acceptedAnswers": [
+        "Tế bào mẹ hạt phấn (2n) giảm phân → 4 tiểu bào tử (n) → mỗi tiểu bào tử nguyên phân 1 lần → 1 tế bào sinh sản (n) + 1 tế bào sinh dưỡng (n) trong hạt phấn → tế bào sinh sản nguyên phân 1 lần → 2 giao tử đực (n)."
+      ],
+      "validatorType": "manual",
+      "points": 0.5,
+      "outcomeIds": [
+        "out-bio11-41"
+      ],
+      "competency": "biological_cognition",
+      "cognitiveLevel": "understanding",
+      "estimatedSeconds": 300
+    },
+    {
+      "id": "bio11-hcm-bc-2026-ck2-q25",
+      "subjectId": "biology",
+      "topicId": "bio11-t04",
+      "questionTypeId": "bio11-qt42",
+      "content": "**Câu 6 (0,5 điểm):** Quá trình thụ phấn, giống cây, thời gian nảy mầm ảnh hưởng đến việc trồng và sản xuất cây trồng như thế nào?",
+      "responseType": "constructed_response",
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "TP.HCM",
+      "year": 2026,
+      "correctAnswer": "Thụ phấn quyết định hình thành quả/hạt và tỉ lệ đậu quả; giống cây quyết định khả năng sinh trưởng, năng suất, chất lượng và chống chịu; thời gian nảy mầm ảnh hưởng thời vụ gieo trồng và khả năng thích nghi môi trường.",
+      "acceptedAnswers": [
+        "Thụ phấn quyết định hình thành quả/hạt và tỉ lệ đậu quả; giống cây quyết định khả năng sinh trưởng, năng suất, chất lượng và chống chịu; thời gian nảy mầm ảnh hưởng thời vụ gieo trồng và khả năng thích nghi môi trường."
+      ],
+      "validatorType": "manual",
+      "points": 0.5,
+      "outcomeIds": [
+        "out-bio11-42"
+      ],
+      "competency": "biological_application",
+      "cognitiveLevel": "application",
+      "estimatedSeconds": 300
+    }
+  ],
+  "solutions": [
+    {
+      "id": "sol-bio11-hcm-bc-2026-ck2-q01",
+      "questionId": "bio11-hcm-bc-2026-ck2-q01",
+      "recognition": "Xác định đúng khái niệm, cơ chế sinh học trọng tâm của câu hỏi.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Chọn đáp án D",
+          "explanation": "Quá trình phát triển ở thực vật có hoa bao gồm sinh trưởng, phân hóa tế bào và phát sinh hình thái để tạo ra đầy đủ các cơ quan rễ, thân, lá, hoa, quả."
+        }
+      ],
+      "finalAnswer": "D"
+    },
+    {
+      "id": "sol-bio11-hcm-bc-2026-ck2-q02",
+      "questionId": "bio11-hcm-bc-2026-ck2-q02",
+      "recognition": "Xác định đúng khái niệm, cơ chế sinh học trọng tâm của câu hỏi.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Chọn đáp án D",
+          "explanation": "Ở thực vật có hoa (hạt kín), thể giao tử cái chính là **túi phôi** chứa tế bào trứng, 2 tế bào kèm, 3 tế bào đối cực và 1 tế bào trung tâm (2 nhân cực)."
+        }
+      ],
+      "finalAnswer": "D"
+    },
+    {
+      "id": "sol-bio11-hcm-bc-2026-ck2-q03",
+      "questionId": "bio11-hcm-bc-2026-ck2-q03",
+      "recognition": "Xác định đúng khái niệm, cơ chế sinh học trọng tâm của câu hỏi.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Chọn đáp án C",
+          "explanation": "Ở giai đoạn phôi, hợp tử phân cắt nhiều lần tạo phôi, sau đó phân hóa tạo các mầm cơ quan."
+        }
+      ],
+      "finalAnswer": "C"
+    },
+    {
+      "id": "sol-bio11-hcm-bc-2026-ck2-q04",
+      "questionId": "bio11-hcm-bc-2026-ck2-q04",
+      "recognition": "Xác định đúng khái niệm, cơ chế sinh học trọng tâm của câu hỏi.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Chọn đáp án A",
+          "explanation": "Abscisic acid (ABA/AAB) là hormone ức chế sinh trưởng: kìm hãm cành và lóng, duy trì trạng thái ngủ nghỉ của chồi và hạt, đồng thời gây đóng khí khổng khi cây thiếu nước."
+        }
+      ],
+      "finalAnswer": "A"
+    },
+    {
+      "id": "sol-bio11-hcm-bc-2026-ck2-q05",
+      "questionId": "bio11-hcm-bc-2026-ck2-q05",
+      "recognition": "Xác định đúng khái niệm, cơ chế sinh học trọng tâm của câu hỏi.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Chọn đáp án C",
+          "explanation": "Cả **4** phát biểu (1), (2), (3), (4) đều đúng theo đáp án chính thức của trường."
+        }
+      ],
+      "finalAnswer": "C"
+    },
+    {
+      "id": "sol-bio11-hcm-bc-2026-ck2-q06",
+      "questionId": "bio11-hcm-bc-2026-ck2-q06",
+      "recognition": "Xác định đúng khái niệm, cơ chế sinh học trọng tâm của câu hỏi.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Chọn đáp án D",
+          "explanation": "Không cắt ngọn giúp duy trì ưu thế đỉnh (auxin ức chế chồi bên), giúp cây vươn cao, thân thẳng, ít nhánh để tăng chiều dài gỗ và sợi."
+        }
+      ],
+      "finalAnswer": "D"
+    },
+    {
+      "id": "sol-bio11-hcm-bc-2026-ck2-q07",
+      "questionId": "bio11-hcm-bc-2026-ck2-q07",
+      "recognition": "Xác định đúng khái niệm, cơ chế sinh học trọng tâm của câu hỏi.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Chọn đáp án B",
+          "explanation": "Có **3** kết luận đúng là (1), (3), (4). Kết luận (2) sai vì chỉ dùng thuốc trừ sâu gây ô nhiễm môi trường, mất cân bằng sinh thái và tạo tính kháng thuốc."
+        }
+      ],
+      "finalAnswer": "B"
+    },
+    {
+      "id": "sol-bio11-hcm-bc-2026-ck2-q08",
+      "questionId": "bio11-hcm-bc-2026-ck2-q08",
+      "recognition": "Xác định đúng khái niệm, cơ chế sinh học trọng tâm của câu hỏi.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Chọn đáp án D",
+          "explanation": "Dương xỉ (ngành Dương xỉ) sinh sản vô tính bằng bào tử. Vạn tuế thuộc Hạt trần; xương rồng và hướng dương thuộc Hạt kín (sinh sản bằng hạt)."
+        }
+      ],
+      "finalAnswer": "D"
+    },
+    {
+      "id": "sol-bio11-hcm-bc-2026-ck2-q09",
+      "questionId": "bio11-hcm-bc-2026-ck2-q09",
+      "recognition": "Xác định đúng khái niệm, cơ chế sinh học trọng tâm của câu hỏi.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Chọn đáp án A",
+          "explanation": "Mô phân sinh bên có ở cây Hai lá mầm (và Hạt trần) giúp tăng đường kính thân/rễ; mô phân sinh lóng có ở mắt thân cây Một lá mầm giúp lóng dài ra."
+        }
+      ],
+      "finalAnswer": "A"
+    },
+    {
+      "id": "sol-bio11-hcm-bc-2026-ck2-q10",
+      "questionId": "bio11-hcm-bc-2026-ck2-q10",
+      "recognition": "Xác định đúng khái niệm, cơ chế sinh học trọng tâm của câu hỏi.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Chọn đáp án A",
+          "explanation": "IAA (Indole-3-acetic acid) là loại auxin tự nhiên phổ biến nhất trong cơ thể thực vật. IBA, NAA và 2,4-D là auxin tổng hợp."
+        }
+      ],
+      "finalAnswer": "A"
+    },
+    {
+      "id": "sol-bio11-hcm-bc-2026-ck2-q11",
+      "questionId": "bio11-hcm-bc-2026-ck2-q11",
+      "recognition": "Xác định đúng khái niệm, cơ chế sinh học trọng tâm của câu hỏi.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Chọn đáp án B",
+          "explanation": "Có **3** ý đúng là (1), (3), (4). Ý (2) sai vì nhờ tái tổ hợp di truyền, đời con có thêm nhiều biến dị tổ hợp mới chứ không \"chỉ có các đặc điểm của bố và mẹ\"."
+        }
+      ],
+      "finalAnswer": "B"
+    },
+    {
+      "id": "sol-bio11-hcm-bc-2026-ck2-q12",
+      "questionId": "bio11-hcm-bc-2026-ck2-q12",
+      "recognition": "Xác định đúng khái niệm, cơ chế sinh học trọng tâm của câu hỏi.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Chọn đáp án C",
+          "explanation": "Ấu trùng ở động vật biến thái không hoàn toàn (châu chấu, gián...) phải trải qua nhiều lần **lột xác** để lớn lên và hoàn thiện thành con trưởng thành."
+        }
+      ],
+      "finalAnswer": "C"
+    },
+    {
+      "id": "sol-bio11-hcm-bc-2026-ck2-q13",
+      "questionId": "bio11-hcm-bc-2026-ck2-q13",
+      "recognition": "Xác định đúng khái niệm, cơ chế sinh học trọng tâm của câu hỏi.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Chọn đáp án C",
+          "explanation": "Xương chậu phát triển rộng là đặc điểm dậy thì đặc trưng ở **nữ giới**, còn sụn giáp phát triển (vỡ tiếng), mọc râu là dấu hiệu ở nam giới. (Tham chiếu nguyên văn câu 13 trên ảnh đề gốc trang 2)."
+        }
+      ],
+      "finalAnswer": "C"
+    },
+    {
+      "id": "sol-bio11-hcm-bc-2026-ck2-q14",
+      "questionId": "bio11-hcm-bc-2026-ck2-q14",
+      "recognition": "Xác định đúng khái niệm, cơ chế sinh học trọng tâm của câu hỏi.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Chọn đáp án A",
+          "explanation": "Sinh sản hữu tính luôn gắn với quá trình hình thành và hợp nhất giữa giao tử đực và giao tử cái tạo hợp tử."
+        }
+      ],
+      "finalAnswer": "A"
+    },
+    {
+      "id": "sol-bio11-hcm-bc-2026-ck2-q15",
+      "questionId": "bio11-hcm-bc-2026-ck2-q15",
+      "recognition": "Xác định đúng khái niệm, cơ chế sinh học trọng tâm của câu hỏi.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Chọn đáp án A",
+          "explanation": "Theo đáp án chính thức của trường: **A** (không có sự kết hợp giữa tinh trùng và trứng, con sinh ra giống cơ thể mẹ về đặc điểm di truyền)."
+        }
+      ],
+      "finalAnswer": "A"
+    },
+    {
+      "id": "sol-bio11-hcm-bc-2026-ck2-q16",
+      "questionId": "bio11-hcm-bc-2026-ck2-q16",
+      "recognition": "Xác định đúng khái niệm, cơ chế sinh học trọng tâm của câu hỏi.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Chọn đáp án C",
+          "explanation": "Sinh sản vô tính ít phổ biến ở động vật hơn so với vi khuẩn, vi sinh vật và thực vật (đa số động vật bậc cao sinh sản hữu tính)."
+        }
+      ],
+      "finalAnswer": "C"
+    },
+    {
+      "id": "sol-bio11-hcm-bc-2026-ck2-q17",
+      "questionId": "bio11-hcm-bc-2026-ck2-q17",
+      "recognition": "Đánh giá độc lập từng mệnh đề a, b, c, d dựa vào kiến thức sinh học và dữ kiện đề bài.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "a) Sai",
+          "explanation": "Yếu tố **di truyền** mới quyết định kiểu phát triển (qua biến thái hay không qua biến thái), không phải môi trường."
+        },
+        {
+          "order": 2,
+          "title": "b) Sai",
+          "explanation": "Thyroxin do **tuyến giáp** tiết ra (không phải tuyến yên)."
+        },
+        {
+          "order": 3,
+          "title": "c) Đúng",
+          "explanation": "Thức ăn cung cấp nguyên liệu xây dựng tế bào, duy trì cơ thể và tạo năng lượng ATP."
+        },
+        {
+          "order": 4,
+          "title": "d) Đúng",
+          "explanation": "Tia UV nhẹ trong nắng sáng giúp da tổng hợp vitamin D, hỗ trợ hấp thu calcium và phòng còi xương."
+        }
+      ],
+      "finalAnswer": "a: S; b: S; c: Đ; d: Đ"
+    },
+    {
+      "id": "sol-bio11-hcm-bc-2026-ck2-q18",
+      "questionId": "bio11-hcm-bc-2026-ck2-q18",
+      "recognition": "Đánh giá độc lập từng mệnh đề a, b, c, d dựa vào kiến thức sinh học và dữ kiện đề bài.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "a) Sai",
+          "explanation": "Ánh sáng là nhân tố thiết yếu giúp thực vật quang hợp và điều tiết hình thái (không thể phát triển bình thường nếu hoàn toàn thiếu ánh sáng)."
+        },
+        {
+          "order": 2,
+          "title": "b) Đúng",
+          "explanation": "Xuân hóa là hiện tượng ra hoa phụ thuộc vào xử lý nhiệt độ thấp kéo dài (ví dụ lúa mì mùa đông, bắp cải)."
+        },
+        {
+          "order": 3,
+          "title": "c) Đúng",
+          "explanation": "Phơi/sấy làm giảm độ ẩm hạt, giảm cường độ hô hấp và ngăn nấm mốc, kéo dài tuổi thọ hạt giống."
+        },
+        {
+          "order": 4,
+          "title": "d) Đúng",
+          "explanation": "Hàm lượng hormone ức chế (như ABA, ethylene) thường thấp khi mô còn non và tăng dần theo quá trình già hóa."
+        }
+      ],
+      "finalAnswer": "a: S; b: Đ; c: Đ; d: Đ"
+    },
+    {
+      "id": "sol-bio11-hcm-bc-2026-ck2-q19",
+      "questionId": "bio11-hcm-bc-2026-ck2-q19",
+      "recognition": "Đánh giá độc lập từng mệnh đề a, b, c, d dựa vào kiến thức sinh học và dữ kiện đề bài.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "a) Đúng",
+          "explanation": "Ghép chồi/mắt cần thực hiện lúc gốc ghép đang lên nhựa, vỏ dễ tách để tầng sinh mạch hai bên nhanh tiếp hợp."
+        },
+        {
+          "order": 2,
+          "title": "b) Sai",
+          "explanation": "Ghép vẫn có thể thành công giữa các cây **khác loài nhưng gần gũi về mặt di truyền** (cùng họ/chi, ví dụ bưởi ghép trên gốc chanh)."
+        },
+        {
+          "order": 3,
+          "title": "c) Đúng",
+          "explanation": "Cắt tỉa ngọn gốc ghép giúp giảm cạnh tranh dinh dưỡng, tập trung nuôi mắt/chồi ghép phát triển."
+        },
+        {
+          "order": 4,
+          "title": "d) Đúng",
+          "explanation": "Hình minh họa đúng kĩ thuật rạch vỏ chữ T và đặt mắt chồi vào rồi buộc cố định (**ghép chồi / ghép mắt**)."
+        }
+      ],
+      "finalAnswer": "a: Đ; b: S; c: Đ; d: Đ"
+    },
+    {
+      "id": "sol-bio11-hcm-bc-2026-ck2-q20",
+      "questionId": "bio11-hcm-bc-2026-ck2-q20",
+      "recognition": "Áp dụng đúng Hướng dẫn chấm chính thức của đề thi.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Nêu đủ 3 nhóm hormone kích thích",
+          "explanation": "Gồm 3 loại: **auxin**, **gibberellin** và **cytokinin**. (Đúng 1–2 ý: 0,25đ; đúng đủ 3 ý: 0,5đ)."
+        }
+      ],
+      "finalAnswer": "Auxin, gibberellin, cytokinin.",
+      "rubric": [
+        {
+          "id": "bc-tl1-1",
+          "description": "Nêu được 3 loại hormone kích thích sinh trưởng: auxin, gibberellin, cytokinin (đúng 1–2 ý được 0,25đ).",
+          "points": 0.5,
+          "evidence": [
+            "auxin",
+            "gibberellin",
+            "cytokinin"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sol-bio11-hcm-bc-2026-ck2-q21",
+      "questionId": "bio11-hcm-bc-2026-ck2-q21",
+      "recognition": "Áp dụng đúng Hướng dẫn chấm chính thức của đề thi.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Xác định sắc tố",
+          "explanation": "Sắc tố tiếp nhận ánh sáng trong phản ứng quang chu kì là **phytochrome** ($P_r$ và $P_{fr}$)."
+        }
+      ],
+      "finalAnswer": "Phytochrome.",
+      "rubric": [
+        {
+          "id": "bc-tl2-1",
+          "description": "Trả lời đúng: Phytochrome.",
+          "points": 0.5,
+          "evidence": [
+            "phytochrome"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sol-bio11-hcm-bc-2026-ck2-q22",
+      "questionId": "bio11-hcm-bc-2026-ck2-q22",
+      "recognition": "Áp dụng đúng Hướng dẫn chấm chính thức của đề thi.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Chọn các loài qua biến thái",
+          "explanation": "**Tôm, cua, muỗi** phát triển qua biến thái (gà, chó, rắn phát triển không qua biến thái). (Đúng 1–2 ý: 0,25đ; đúng đủ 3 ý: 0,5đ)."
+        }
+      ],
+      "finalAnswer": "Tôm, cua, muỗi.",
+      "rubric": [
+        {
+          "id": "bc-tl3-1",
+          "description": "Kể đúng cả 3 loài: tôm, cua, muỗi (đúng 1–2 ý được 0,25đ).",
+          "points": 0.5,
+          "evidence": [
+            "tôm",
+            "cua",
+            "muỗi"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sol-bio11-hcm-bc-2026-ck2-q23",
+      "questionId": "bio11-hcm-bc-2026-ck2-q23",
+      "recognition": "Áp dụng đúng Hướng dẫn chấm chính thức của đề thi.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Nêu tên 2 hormone",
+          "explanation": "Quá trình lột xác và biến thái ở sâu bướm chịu sự điều khiển của **juvenile** và **ecdysone**. (Đúng 1 ý: 0,25đ; đúng đủ 2 ý: 0,5đ)."
+        }
+      ],
+      "finalAnswer": "Juvenile và Ecdysone.",
+      "rubric": [
+        {
+          "id": "bc-tl4-1",
+          "description": "Nêu đúng 2 hormone: Juvenile và Ecdysone (đúng 1 ý được 0,25đ).",
+          "points": 0.5,
+          "evidence": [
+            "juvenile",
+            "ecdysone"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sol-bio11-hcm-bc-2026-ck2-q24",
+      "questionId": "bio11-hcm-bc-2026-ck2-q24",
+      "recognition": "Áp dụng đúng Hướng dẫn chấm chính thức của đề thi.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Sơ đồ hình thành hạt phấn",
+          "explanation": "Tế bào mẹ hạt phấn ($2n$) $\\xrightarrow{\\text{giảm phân}}$ 4 tiểu bào tử ($n$) $\\xrightarrow{\\text{nguyên phân 1 lần}}$ 1 tế bào sinh sản ($n$) + 1 tế bào sinh dưỡng ($n$) nằm trong hạt phấn → tế bào sinh sản nguyên phân 1 lần → 2 giao tử đực ($n$). (Đúng 1–3 ý: 0,25đ; đúng đủ 4 ý: 0,5đ)."
+        }
+      ],
+      "finalAnswer": "Tế bào mẹ hạt phấn (2n) giảm phân → 4 tiểu bào tử (n) → mỗi tiểu bào tử nguyên phân 1 lần → 1 tế bào sinh sản (n) + 1 tế bào sinh dưỡng (n) trong hạt phấn → tế bào sinh sản nguyên phân 1 lần → 2 giao tử đực (n).",
+      "rubric": [
+        {
+          "id": "bc-tl5-1",
+          "description": "Trình bày đủ 4 chặng: TB mẹ (2n) giảm phân tạo 4 tiểu bào tử (n), nguyên phân tạo TB sinh sản & TB sinh dưỡng (n), TB sinh sản nguyên phân tạo 2 giao tử đực (n) (đúng 1–3 ý được 0,25đ).",
+          "points": 0.5,
+          "evidence": [
+            "tiểu bào tử",
+            "tế bào sinh sản",
+            "giao tử đực"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sol-bio11-hcm-bc-2026-ck2-q25",
+      "questionId": "bio11-hcm-bc-2026-ck2-q25",
+      "recognition": "Áp dụng đúng Hướng dẫn chấm chính thức của đề thi.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Phân tích 3 yếu tố",
+          "explanation": "- **Thụ phấn:** Quyết định sự hình thành quả và hạt → ảnh hưởng đến năng suất (tỉ lệ đậu quả).\n- **Giống cây:** Quyết định khả năng sinh trưởng, năng suất, chất lượng nông sản, khả năng chống sâu bệnh và chịu hạn, chịu mặn...\n- **Thời gian nảy mầm:** Ảnh hưởng đến thời vụ gieo trồng và khả năng thích nghi với môi trường của cây trồng.\n(Đúng 1–2 ý: 0,25đ; đúng đủ 3 ý: 0,5đ)."
+        }
+      ],
+      "finalAnswer": "Thụ phấn quyết định hình thành quả/hạt và tỉ lệ đậu quả; giống cây quyết định khả năng sinh trưởng, năng suất, chất lượng và chống chịu; thời gian nảy mầm ảnh hưởng thời vụ gieo trồng và khả năng thích nghi môi trường.",
+      "rubric": [
+        {
+          "id": "bc-tl6-1",
+          "description": "Nêu đúng ảnh hưởng của cả 3 yếu tố: thụ phấn, giống cây và thời gian nảy mầm (đúng 1–2 ý được 0,25đ).",
+          "points": 0.5,
+          "evidence": [
+            "thụ phấn",
+            "giống cây",
+            "nảy mầm"
+          ]
+        }
+      ]
+    }
+  ]
+}

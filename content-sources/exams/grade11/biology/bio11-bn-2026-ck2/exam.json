@@ -1,0 +1,1441 @@
+{
+  "schemaVersion": "1.0.0",
+  "exam": {
+    "id": "bio11-bn-2026-ck2",
+    "title": "Đề kiểm tra cuối Học kỳ II",
+    "duration": 45,
+    "kind": "final",
+    "focus": "mixed",
+    "semester": 2,
+    "province": "Bắc Ninh",
+    "sourceOrganization": "Sở GD&ĐT Bắc Ninh",
+    "academicYear": "2025–2026",
+    "formCode": "4101",
+    "seriesOrder": 1,
+    "blueprintId": "bio11-blueprint-bn-2026-ck2",
+    "instructions": [
+      "Đề kiểm tra cuối Học kỳ II năm học 2025–2026 – Sở GD&ĐT Bắc Ninh (Mã đề 4101).",
+      "Phần I (4,5 điểm): 18 câu trắc nghiệm nhiều lựa chọn (0,25đ/câu).",
+      "Phần II (2,0 điểm): 2 câu Đúng/Sai (1,0đ/câu).",
+      "Phần III (0,5 điểm): 2 câu trả lời ngắn (0,25đ/câu).",
+      "Phần IV (3,0 điểm): 2 câu tự luận kèm thang điểm chấm chi tiết (HDC chính thức)."
+    ],
+    "subjectId": "biology",
+    "scopeTopicIds": [
+      "bio11-t02",
+      "bio11-t03",
+      "bio11-t04"
+    ],
+    "totalPoints": 10,
+    "resultReleasePolicy": "after_submit",
+    "assessmentVersion": "1.0.0",
+    "examOrigin": "official_reference",
+    "sourceDocuments": [
+      {
+        "id": "page-1",
+        "label": "Trang 1",
+        "path": "exams/grade11/biology/bio11-bn-2026-ck2/page-1.webp",
+        "kind": "exam_page",
+        "pageNumber": 1
+      },
+      {
+        "id": "page-2",
+        "label": "Trang 2",
+        "path": "exams/grade11/biology/bio11-bn-2026-ck2/page-2.webp",
+        "kind": "exam_page",
+        "pageNumber": 2
+      },
+      {
+        "id": "page-3",
+        "label": "Trang 3",
+        "path": "exams/grade11/biology/bio11-bn-2026-ck2/page-3.webp",
+        "kind": "exam_page",
+        "pageNumber": 3
+      },
+      {
+        "id": "page-4",
+        "label": "Trang 4",
+        "path": "exams/grade11/biology/bio11-bn-2026-ck2/page-4.webp",
+        "kind": "exam_page",
+        "pageNumber": 4
+      }
+    ],
+    "questionIds": [
+      "bio11-bn-2026-ck2-q01",
+      "bio11-bn-2026-ck2-q02",
+      "bio11-bn-2026-ck2-q03",
+      "bio11-bn-2026-ck2-q04",
+      "bio11-bn-2026-ck2-q05",
+      "bio11-bn-2026-ck2-q06",
+      "bio11-bn-2026-ck2-q07",
+      "bio11-bn-2026-ck2-q08",
+      "bio11-bn-2026-ck2-q09",
+      "bio11-bn-2026-ck2-q10",
+      "bio11-bn-2026-ck2-q11",
+      "bio11-bn-2026-ck2-q12",
+      "bio11-bn-2026-ck2-q13",
+      "bio11-bn-2026-ck2-q14",
+      "bio11-bn-2026-ck2-q15",
+      "bio11-bn-2026-ck2-q16",
+      "bio11-bn-2026-ck2-q17",
+      "bio11-bn-2026-ck2-q18",
+      "bio11-bn-2026-ck2-q19",
+      "bio11-bn-2026-ck2-q20",
+      "bio11-bn-2026-ck2-q21",
+      "bio11-bn-2026-ck2-q22",
+      "bio11-bn-2026-ck2-q23",
+      "bio11-bn-2026-ck2-q24"
+    ],
+    "dataSource": "r2",
+    "externalDataPath": "exams/grade11/biology/bio11-bn-2026-ck2/exam.json",
+    "createdAt": "2026-12-23T11:30:00.000Z"
+  },
+  "blueprint": {
+    "id": "bio11-blueprint-bn-2026-ck2",
+    "subjectId": "biology",
+    "title": "Đề kiểm tra cuối Học kỳ II – Sở GD&ĐT Bắc Ninh (2025–2026)",
+    "kind": "final",
+    "focus": "mixed",
+    "semester": 2,
+    "duration": 45,
+    "totalPoints": 10,
+    "scopeTopicIds": [
+      "bio11-t02",
+      "bio11-t03",
+      "bio11-t04"
+    ],
+    "topicWeights": {
+      "bio11-t02": 0.125,
+      "bio11-t03": 0.625,
+      "bio11-t04": 0.25
+    },
+    "outcomeIds": [
+      "out-bio11-25",
+      "out-bio11-28",
+      "out-bio11-30",
+      "out-bio11-31",
+      "out-bio11-32",
+      "out-bio11-33",
+      "out-bio11-35",
+      "out-bio11-37",
+      "out-bio11-39",
+      "out-bio11-40"
+    ],
+    "competencyWeights": {
+      "biological_cognition": 0.6,
+      "biological_inquiry": 0.2,
+      "biological_application": 0.2
+    },
+    "difficultyWeights": {
+      "easy": 0.5,
+      "medium": 0.5
+    },
+    "sections": [
+      {
+        "id": "mcq",
+        "title": "Phần I. Trắc nghiệm nhiều lựa chọn",
+        "itemCount": 18,
+        "points": 4.5,
+        "responseType": "multiple_choice"
+      },
+      {
+        "id": "tf",
+        "title": "Phần II. Trắc nghiệm Đúng/Sai",
+        "itemCount": 2,
+        "points": 2,
+        "responseType": "true_false_cluster"
+      },
+      {
+        "id": "short",
+        "title": "Phần III. Trả lời ngắn",
+        "itemCount": 2,
+        "points": 0.5,
+        "responseType": "short_answer"
+      },
+      {
+        "id": "essay",
+        "title": "Phần IV. Tự luận",
+        "itemCount": 2,
+        "points": 3,
+        "responseType": "constructed_response"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "bio11-bn-2026-ck2-q01",
+      "subjectId": "biology",
+      "topicId": "bio11-t02",
+      "questionTypeId": "bio11-qt28",
+      "content": "Tập tính bảo vệ lãnh thổ diễn ra giữa",
+      "options": [
+        "A. những cá thể cùng loài.",
+        "B. những cá thể khác loài.",
+        "C. những cá thể cùng lứa trong loài.",
+        "D. con với bố mẹ."
+      ],
+      "responseType": "single_choice",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Bắc Ninh",
+      "year": 2026,
+      "correctAnswer": "A",
+      "acceptedAnswers": [
+        "A",
+        "a"
+      ],
+      "validatorType": "choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "out-bio11-28"
+      ],
+      "competency": "biological_cognition",
+      "cognitiveLevel": "recognition",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "bio11-bn-2026-ck2-q02",
+      "subjectId": "biology",
+      "topicId": "bio11-t02",
+      "questionTypeId": "bio11-qt28",
+      "content": "Chim én (Delichon dasypus) thường bay về Phương Nam vào mùa đông và bay trở lại miền Bắc vào mùa xuân khi thời tiết ấm áp. Đó là ví dụ về loại tập tính",
+      "options": [
+        "A. xã hội.",
+        "B. sinh sản.",
+        "C. di cư.",
+        "D. lãnh thổ."
+      ],
+      "responseType": "single_choice",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Bắc Ninh",
+      "year": 2026,
+      "correctAnswer": "C",
+      "acceptedAnswers": [
+        "C",
+        "c"
+      ],
+      "validatorType": "choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "out-bio11-28"
+      ],
+      "competency": "biological_cognition",
+      "cognitiveLevel": "recognition",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "bio11-bn-2026-ck2-q03",
+      "subjectId": "biology",
+      "topicId": "bio11-t02",
+      "questionTypeId": "bio11-qt25",
+      "content": "Chức năng của neuron là tiếp nhận",
+      "options": [
+        "A. kích thích, tạo ra xung thần kinh và truyền xung thần kinh ra toàn cơ thể.",
+        "B. kích thích, tạo ra xung thần kinh và truyền xung thần kinh đến neuron khác hoặc tế bào khác.",
+        "C. xung thần kinh, tạo các kích thích và dẫn truyền đến neuron khác hoặc tế bào khác.",
+        "D. xung thần kinh, tạo các kích thích và dẫn truyền ra toàn cơ thể."
+      ],
+      "responseType": "single_choice",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Bắc Ninh",
+      "year": 2026,
+      "correctAnswer": "B",
+      "acceptedAnswers": [
+        "B",
+        "b"
+      ],
+      "validatorType": "choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "out-bio11-25"
+      ],
+      "competency": "biological_cognition",
+      "cognitiveLevel": "recognition",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "bio11-bn-2026-ck2-q04",
+      "subjectId": "biology",
+      "topicId": "bio11-t02",
+      "questionTypeId": "bio11-qt25",
+      "content": "Trường hợp nào dưới đây là phản xạ không có điều kiện?",
+      "options": [
+        "A. Nghe tiếng gọi “chít chít”, gà chạy tới.",
+        "B. Nhìn thấy quả chanh ta tiết nước bọt.",
+        "C. Nhìn thấy con quạ bay trên trời, gà con núp vào cánh gà mẹ.",
+        "D. Hít phải bụi ta “hắt xì hơi”."
+      ],
+      "responseType": "single_choice",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Bắc Ninh",
+      "year": 2026,
+      "correctAnswer": "D",
+      "acceptedAnswers": [
+        "D",
+        "d"
+      ],
+      "validatorType": "choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "out-bio11-25"
+      ],
+      "competency": "biological_cognition",
+      "cognitiveLevel": "recognition",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "bio11-bn-2026-ck2-q05",
+      "subjectId": "biology",
+      "topicId": "bio11-t03",
+      "questionTypeId": "bio11-qt30",
+      "content": "Tuổi thọ của sinh vật là thời gian",
+      "options": [
+        "A. sinh trưởng của sinh vật.",
+        "B. sinh con của sinh vật.",
+        "C. tuổi già của sinh vật.",
+        "D. sống của một sinh vật."
+      ],
+      "responseType": "single_choice",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Bắc Ninh",
+      "year": 2026,
+      "correctAnswer": "D",
+      "acceptedAnswers": [
+        "D",
+        "d"
+      ],
+      "validatorType": "choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "out-bio11-30"
+      ],
+      "competency": "biological_cognition",
+      "cognitiveLevel": "recognition",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "bio11-bn-2026-ck2-q06",
+      "subjectId": "biology",
+      "topicId": "bio11-t03",
+      "questionTypeId": "bio11-qt31",
+      "content": "Mô phân sinh ở thực vật là nhóm các tế bào",
+      "options": [
+        "A. chưa phân hóa, nhưng khả năng nguyên phân rất hạn chế.",
+        "B. chưa phân hóa, có khả năng phân chia tạo tế bào mới.",
+        "C. chưa phân hóa, mất dần khả năng nguyên phân tạo tế bào mới trong suốt đời sống của thực vật.",
+        "D. phân hóa, chuyên hóa về chức năng."
+      ],
+      "responseType": "single_choice",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Bắc Ninh",
+      "year": 2026,
+      "correctAnswer": "B",
+      "acceptedAnswers": [
+        "B",
+        "b"
+      ],
+      "validatorType": "choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "out-bio11-31"
+      ],
+      "competency": "biological_cognition",
+      "cognitiveLevel": "recognition",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "bio11-bn-2026-ck2-q07",
+      "subjectId": "biology",
+      "topicId": "bio11-t03",
+      "questionTypeId": "bio11-qt35",
+      "content": "Phát triển ở động vật không qua biến thái là quá trình phát triển trong đó con non",
+      "options": [
+        "A. có cấu tạo khác con trưởng thành.",
+        "B. có sự lột xác biến đổi thành con trưởng thành.",
+        "C. lột xác hoàn thiện cơ thể giống con trưởng thành.",
+        "D. có cấu tạo giống con trưởng thành."
+      ],
+      "responseType": "single_choice",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Bắc Ninh",
+      "year": 2026,
+      "correctAnswer": "D",
+      "acceptedAnswers": [
+        "D",
+        "d"
+      ],
+      "validatorType": "choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "out-bio11-35"
+      ],
+      "competency": "biological_cognition",
+      "cognitiveLevel": "recognition",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "bio11-bn-2026-ck2-q08",
+      "subjectId": "biology",
+      "topicId": "bio11-t03",
+      "questionTypeId": "bio11-qt37",
+      "content": "Giai đoạn sinh trưởng và phát triển diễn ra mạnh mẽ nhất ở người là",
+      "options": [
+        "A. giai đoạn dậy thì.",
+        "B. giai đoạn phôi thai.",
+        "C. giai đoạn lão hoá.",
+        "D. giai đoạn trưởng thành."
+      ],
+      "responseType": "single_choice",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Bắc Ninh",
+      "year": 2026,
+      "correctAnswer": "A",
+      "acceptedAnswers": [
+        "A",
+        "a"
+      ],
+      "validatorType": "choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "out-bio11-37"
+      ],
+      "competency": "biological_cognition",
+      "cognitiveLevel": "recognition",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "bio11-bn-2026-ck2-q09",
+      "subjectId": "biology",
+      "topicId": "bio11-t03",
+      "questionTypeId": "bio11-qt30",
+      "content": "Vòng đời là khoảng thời gian tính từ khi cơ thể",
+      "options": [
+        "A. chết đi, sinh ra, lớn lên đẻ con và chết đi.",
+        "B. sinh ra, lớn lên, phát triển thành cơ thể trưởng thành, sinh sản tạo cơ thể mới.",
+        "C. sinh ra, lớn lên, phát triển thành cơ thể trưởng thành, sinh sản tạo cơ thể mới, già rồi chết đi.",
+        "D. sinh ra và chết đi."
+      ],
+      "responseType": "single_choice",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Bắc Ninh",
+      "year": 2026,
+      "correctAnswer": "C",
+      "acceptedAnswers": [
+        "C",
+        "c"
+      ],
+      "validatorType": "choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "out-bio11-30"
+      ],
+      "competency": "biological_cognition",
+      "cognitiveLevel": "recognition",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "bio11-bn-2026-ck2-q10",
+      "subjectId": "biology",
+      "topicId": "bio11-t03",
+      "questionTypeId": "bio11-qt31",
+      "content": "Đặc điểm **không** có ở sinh trưởng sơ cấp là",
+      "options": [
+        "A. làm tăng kích thước chiều dài của cây.",
+        "B. diễn ra cả ở cây Một lá mầm và cây Hai lá mầm.",
+        "C. diễn ra hoạt động của tầng sinh bần.",
+        "D. diễn ra hoạt động của mô phân sinh đỉnh."
+      ],
+      "responseType": "single_choice",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Bắc Ninh",
+      "year": 2026,
+      "correctAnswer": "C",
+      "acceptedAnswers": [
+        "C",
+        "c"
+      ],
+      "validatorType": "choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "out-bio11-31"
+      ],
+      "competency": "biological_cognition",
+      "cognitiveLevel": "recognition",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "bio11-bn-2026-ck2-q11",
+      "subjectId": "biology",
+      "topicId": "bio11-t03",
+      "questionTypeId": "bio11-qt35",
+      "content": "Phát biểu nào sau đây là đúng khi nói về sinh trưởng và phát triển của động vật?",
+      "options": [
+        "A. Vòng đời của động vật là khác nhau tùy thuộc vào đặc điểm của mỗi loài.",
+        "B. Tốc độ sinh trưởng và phát triển của động vật ở mọi giai đoạn là giống nhau.",
+        "C. Sự sinh trưởng diễn ra liên tục còn sự phát triển chỉ diễn ra ở giai đoạn phôi.",
+        "D. Sự phát triển diễn ra liên tục còn sự sinh trưởng chỉ diễn ra ở giai đoạn hậu phôi."
+      ],
+      "responseType": "single_choice",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Bắc Ninh",
+      "year": 2026,
+      "correctAnswer": "A",
+      "acceptedAnswers": [
+        "A",
+        "a"
+      ],
+      "validatorType": "choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "out-bio11-35"
+      ],
+      "competency": "biological_cognition",
+      "cognitiveLevel": "recognition",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "bio11-bn-2026-ck2-q12",
+      "subjectId": "biology",
+      "topicId": "bio11-t03",
+      "questionTypeId": "bio11-qt31",
+      "content": "Khi nói về sinh trưởng thứ cấp, phát biểu nào dưới đây đúng?",
+      "options": [
+        "A. Sinh trưởng thứ cấp là sự gia tăng về chiều dài của cơ thể thực vật.",
+        "B. Sinh trưởng thứ cấp có ở tất cả các loài thực vật hạt kín.",
+        "C. Sinh trưởng thứ cấp chỉ có ở thực vật một lá mầm.",
+        "D. Sinh trưởng thứ cấp là do hoạt động của mô phân sinh bên."
+      ],
+      "responseType": "single_choice",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Bắc Ninh",
+      "year": 2026,
+      "correctAnswer": "D",
+      "acceptedAnswers": [
+        "D",
+        "d"
+      ],
+      "validatorType": "choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "out-bio11-31"
+      ],
+      "competency": "biological_cognition",
+      "cognitiveLevel": "recognition",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "bio11-bn-2026-ck2-q13",
+      "subjectId": "biology",
+      "topicId": "bio11-t03",
+      "questionTypeId": "bio11-qt32",
+      "content": "Hormone thực vật là những chất hữu cơ do cơ thể thực vật tiết ra",
+      "options": [
+        "A. có tác dụng điều tiết các hoạt động sống của thực vật.",
+        "B. chỉ có tác dụng ức chế hoạt động của cây.",
+        "C. có tác dụng kháng bệnh cho cây.",
+        "D. chỉ có tác dụng kích thích sinh trưởng của cây."
+      ],
+      "responseType": "single_choice",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Bắc Ninh",
+      "year": 2026,
+      "correctAnswer": "A",
+      "acceptedAnswers": [
+        "A",
+        "a"
+      ],
+      "validatorType": "choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "out-bio11-32"
+      ],
+      "competency": "biological_cognition",
+      "cognitiveLevel": "recognition",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "bio11-bn-2026-ck2-q14",
+      "subjectId": "biology",
+      "topicId": "bio11-t03",
+      "questionTypeId": "bio11-qt30",
+      "content": "Khi nói về sự phát triển của động vật, phát biểu nào dưới đây đúng?",
+      "options": [
+        "A. Quá trình phân chia tế bào sinh dưỡng làm tăng trưởng các bộ phận cơ quan của cơ thể.",
+        "B. Quá trình phát triển làm tăng số lượng các thể trong quần thể.",
+        "C. Quá trình biến đổi bao gồm sinh trưởng, phân hóa (biệt hóa) tế bào và phát sinh các cơ quan và cơ thể.",
+        "D. Giai đoạn cơ thể phát dục, có khả năng sinh sản."
+      ],
+      "responseType": "single_choice",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Bắc Ninh",
+      "year": 2026,
+      "correctAnswer": "C",
+      "acceptedAnswers": [
+        "C",
+        "c"
+      ],
+      "validatorType": "choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "out-bio11-30"
+      ],
+      "competency": "biological_cognition",
+      "cognitiveLevel": "recognition",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "bio11-bn-2026-ck2-q15",
+      "subjectId": "biology",
+      "topicId": "bio11-t03",
+      "questionTypeId": "bio11-qt35",
+      "content": "Sinh trưởng và phát triển không qua biến thái chủ yếu xảy ra ở đối tượng nào sau đây?",
+      "options": [
+        "A. Hầu hết các động vật có xương sống.",
+        "B. Hầu hết các động vật không xương sống.",
+        "C. Tất cả các loài động vật không xương sống và động vật có xương sống.",
+        "D. Chân khớp, ruột khoang và giáp xác."
+      ],
+      "responseType": "single_choice",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Bắc Ninh",
+      "year": 2026,
+      "correctAnswer": "A",
+      "acceptedAnswers": [
+        "A",
+        "a"
+      ],
+      "validatorType": "choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "out-bio11-35"
+      ],
+      "competency": "biological_cognition",
+      "cognitiveLevel": "recognition",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "bio11-bn-2026-ck2-q16",
+      "subjectId": "biology",
+      "topicId": "bio11-t03",
+      "questionTypeId": "bio11-qt30",
+      "content": "Biểu hiện nào sau đây **không** phải là dấu hiệu của sinh trưởng ở sinh vật?",
+      "options": [
+        "A. Sự dài ra của rễ.",
+        "B. Lợn con tăng từ 2 kg lên 4 kg.",
+        "C. Nòng nọc rụng đuôi biến thành ếch.",
+        "D. Cây đậu trồng sau 1 tháng tăng 20 cm."
+      ],
+      "responseType": "single_choice",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Bắc Ninh",
+      "year": 2026,
+      "correctAnswer": "C",
+      "acceptedAnswers": [
+        "C",
+        "c"
+      ],
+      "validatorType": "choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "out-bio11-30"
+      ],
+      "competency": "biological_cognition",
+      "cognitiveLevel": "recognition",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "bio11-bn-2026-ck2-q17",
+      "subjectId": "biology",
+      "topicId": "bio11-t04",
+      "questionTypeId": "bio11-qt39",
+      "content": "Sinh sản là quá trình tạo ra",
+      "options": [
+        "A. cơ thể mới, đảm bảo sự phát triển liên tục của loài.",
+        "B. những cá thể mới cần thiết qua nhiều thế hệ.",
+        "C. những cá thể mới bảo đảm sự phát triển không liên tục của loài.",
+        "D. những cá thể mới sống sót qua nhiều thế hệ."
+      ],
+      "responseType": "single_choice",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Bắc Ninh",
+      "year": 2026,
+      "correctAnswer": "A",
+      "acceptedAnswers": [
+        "A",
+        "a"
+      ],
+      "validatorType": "choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "out-bio11-39"
+      ],
+      "competency": "biological_cognition",
+      "cognitiveLevel": "recognition",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "bio11-bn-2026-ck2-q18",
+      "subjectId": "biology",
+      "topicId": "bio11-t04",
+      "questionTypeId": "bio11-qt39",
+      "content": "Sinh sản vô tính là hình thức sinh sản",
+      "options": [
+        "A. cần 2 cá thể.",
+        "B. không có sự hợp nhất giữa giao tử đực và giao tử cái.",
+        "C. có sự hợp nhất giữa giao tử đực và giao tử cái.",
+        "D. chỉ cần giao tử cái."
+      ],
+      "responseType": "single_choice",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Bắc Ninh",
+      "year": 2026,
+      "correctAnswer": "B",
+      "acceptedAnswers": [
+        "B",
+        "b"
+      ],
+      "validatorType": "choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "out-bio11-39"
+      ],
+      "competency": "biological_cognition",
+      "cognitiveLevel": "recognition",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "bio11-bn-2026-ck2-q19",
+      "subjectId": "biology",
+      "topicId": "bio11-t03",
+      "questionTypeId": "bio11-qt33",
+      "content": "Hoa cúc là một trong những loài hoa được ưa chuộng có giá trị kinh tế cao, màu sắc đa dạng, bảo quản và vận chuyển dễ dàng. Hoa cúc trồng được quanh năm, nếu muốn có hoa bán vào dịp Tết Dương lịch (tháng 12 và tháng 1), người ta phải trồng hoa vào vụ Thu Đông (tháng 8 và 9). Hoa cúc nở vào mùa thu. Do đó, người ta đã sử dụng ánh sáng (dùng bóng điện loại 100W treo cách ngọn cây khoảng 50 – 60 cm với mật độ 1 bóng/10 $\\text{m}^2$) để làm chậm sự ra hoa của cúc. Hằng ngày, chiếu sáng từ 22 giờ đêm đến 2 giờ sáng liên tục trong khoảng 1 tháng sẽ làm cho cây không phân hóa mầm hoa và không nở sớm (Theo tài liệu của Học viện nông nghiệp).",
+      "responseType": "true_false_cluster",
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "Bắc Ninh",
+      "year": 2026,
+      "correctAnswer": "ĐSSĐ",
+      "acceptedAnswers": [
+        "ĐSSĐ",
+        "DSSD"
+      ],
+      "validatorType": "exact",
+      "points": 1,
+      "outcomeIds": [
+        "out-bio11-33"
+      ],
+      "competency": "biological_inquiry",
+      "cognitiveLevel": "understanding",
+      "estimatedSeconds": 120,
+      "answerSchema": {
+        "type": "true-false-cluster",
+        "proofImageRequired": false,
+        "autoCheckMode": "exact",
+        "fields": [
+          {
+            "key": "a",
+            "label": "a) Nhân tố ánh sáng chi phối sự ra hoa của cây hoa cúc.",
+            "valueType": "choice",
+            "placeholder": "Đ hoặc S",
+            "hint": "Chọn Đúng hoặc Sai"
+          },
+          {
+            "key": "b",
+            "label": "b) Làm chậm quá trình ra hoa của cây hoa cúc là do khi sử dụng bóng điện loại 100W treo cách ngọn cây khoảng 50 – 60 cm với mật độ 1 bóng/10 $\\text{m}^2$ làm thay đổi phổ ánh sáng do thay đổi sắc tố phytochrome, kích thích sự ra hoa của hoa cúc.",
+            "valueType": "choice",
+            "placeholder": "Đ hoặc S",
+            "hint": "Chọn Đúng hoặc Sai"
+          },
+          {
+            "key": "c",
+            "label": "c) Quá trình điều khiển ra hoa trái vụ của cây hoa cúc là vận dụng việc nghiên cứu ảnh hưởng các nhân tố bên trong để điều khiển cây hoa cúc ra hoa đúng thời điểm con người mong muốn.",
+            "valueType": "choice",
+            "placeholder": "Đ hoặc S",
+            "hint": "Chọn Đúng hoặc Sai"
+          },
+          {
+            "key": "d",
+            "label": "d) Hoa cúc thuộc nhóm cây đêm dài (ngày ngắn), ra hoa trong điều kiện đêm dài hơn thời gian tối tới hạn; không ra hoa nếu đêm ngắn hơn thời gian tối tới hạn hoặc chiếu sáng vào ban đêm làm gián đoạn thời gian tối, do đó chiếu sáng từ 22 giờ đêm đến 2 giờ sáng, liên tục trong khoảng một tháng sẽ làm cây không phân hóa mầm hoa và không nở sớm.",
+            "valueType": "choice",
+            "placeholder": "Đ hoặc S",
+            "hint": "Chọn Đúng hoặc Sai"
+          }
+        ]
+      },
+      "correctFinalAnswer": {
+        "a": "Đ",
+        "b": "S",
+        "c": "S",
+        "d": "Đ"
+      },
+      "acceptedFinalAnswers": [
+        {
+          "a": "Đ",
+          "b": "S",
+          "c": "S",
+          "d": "Đ"
+        },
+        {
+          "a": "D",
+          "b": "S",
+          "c": "S",
+          "d": "D"
+        }
+      ]
+    },
+    {
+      "id": "bio11-bn-2026-ck2-q20",
+      "subjectId": "biology",
+      "topicId": "bio11-t03",
+      "questionTypeId": "bio11-qt35",
+      "content": "Muỗi Aedes Aegypti có màu đen; chân, thân, bụng có khoang đen trắng rõ rệt nên thường gọi là muỗi vằn. Đây là loại muỗi có khả năng mang virus sốt xuất huyết Dengue và truyền từ người này sang người khác thông qua việc đốt và hút máu người. Muỗi vằn Aedes Aegypti thường đẻ trứng, sinh sản ở các ao, vũng nước hoặc các dụng cụ chứa nước. Vòng đời của muỗi Aedes Aegypti được minh họa ở hình bên dưới (Theo tài liệu của Cục Y tế dự phòng, Bộ Y tế).",
+      "responseType": "true_false_cluster",
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "Bắc Ninh",
+      "year": 2026,
+      "correctAnswer": "ĐSĐS",
+      "acceptedAnswers": [
+        "ĐSĐS",
+        "DSDS"
+      ],
+      "validatorType": "exact",
+      "points": 1,
+      "outcomeIds": [
+        "out-bio11-35"
+      ],
+      "competency": "biological_inquiry",
+      "cognitiveLevel": "understanding",
+      "estimatedSeconds": 120,
+      "answerSchema": {
+        "type": "true-false-cluster",
+        "proofImageRequired": false,
+        "autoCheckMode": "exact",
+        "fields": [
+          {
+            "key": "a",
+            "label": "a) Vòng đời của muỗi Aedes Aegypti trải qua 4 giai đoạn.",
+            "valueType": "choice",
+            "placeholder": "Đ hoặc S",
+            "hint": "Chọn Đúng hoặc Sai"
+          },
+          {
+            "key": "b",
+            "label": "b) Chu kì sống của muỗi Aedes Aegypti được tính từ lúc muỗi trưởng thành, sinh sản rồi chết.",
+            "valueType": "choice",
+            "placeholder": "Đ hoặc S",
+            "hint": "Chọn Đúng hoặc Sai"
+          },
+          {
+            "key": "c",
+            "label": "c) Có thể phòng ngừa bệnh sốt xuất huyết bằng cách che đậy kín các dụng cụ chứa nước, ngăn không cho muỗi sinh sản.",
+            "valueType": "choice",
+            "placeholder": "Đ hoặc S",
+            "hint": "Chọn Đúng hoặc Sai"
+          },
+          {
+            "key": "d",
+            "label": "d) Tuổi thọ của muỗi Aedes Aegypti được tính kể từ khi bọ gậy lột xác thành ấu trùng quăng đến lúc chết.",
+            "valueType": "choice",
+            "placeholder": "Đ hoặc S",
+            "hint": "Chọn Đúng hoặc Sai"
+          }
+        ]
+      },
+      "correctFinalAnswer": {
+        "a": "Đ",
+        "b": "S",
+        "c": "Đ",
+        "d": "S"
+      },
+      "acceptedFinalAnswers": [
+        {
+          "a": "Đ",
+          "b": "S",
+          "c": "Đ",
+          "d": "S"
+        },
+        {
+          "a": "D",
+          "b": "S",
+          "c": "D",
+          "d": "S"
+        }
+      ],
+      "media": [
+        {
+          "id": "bio11-bn-2026-ck2-bn-2026-ck2-p2-q02-aedes",
+          "type": "diagram",
+          "src": "exams/grade11/biology/bio11-bn-2026-ck2/diagrams/bn-2026-ck2-p2-q02-aedes.webp",
+          "alt": "Sơ đồ vòng đời của muỗi Aedes gồm 4 giai đoạn: Muỗi trưởng thành, Trứng, Bọ gậy, Quăng",
+          "width": 274,
+          "height": 236
+        }
+      ]
+    },
+    {
+      "id": "bio11-bn-2026-ck2-q21",
+      "subjectId": "biology",
+      "topicId": "bio11-t02",
+      "questionTypeId": "bio11-qt28",
+      "content": "Động vật có một số tập tính sau: (1) gà con thấy diều hâu sẽ trốn vào chỗ gà mẹ, (2) sếu đầu đỏ di cư theo mùa, (3) chó sói sống thành bầy đàn, (4) cá heo biểu diễn xiếc, (5) gà trống gáy vào mỗi sáng sớm. Viết theo thứ tự từ nhỏ đến lớn tập tính bẩm sinh trong các tập tính vừa kể trên ở động vật.",
+      "responseType": "short_answer",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Bắc Ninh",
+      "year": 2026,
+      "correctAnswer": "235",
+      "acceptedAnswers": [
+        "235"
+      ],
+      "validatorType": "number",
+      "points": 0.25,
+      "outcomeIds": [
+        "out-bio11-28"
+      ],
+      "competency": "biological_cognition",
+      "cognitiveLevel": "understanding",
+      "estimatedSeconds": 90
+    },
+    {
+      "id": "bio11-bn-2026-ck2-q22",
+      "subjectId": "biology",
+      "topicId": "bio11-t03",
+      "questionTypeId": "bio11-qt30",
+      "content": "Cho một số nhận định sau khi quan sát sự sinh trưởng và phát triển ở cây xoài:\n(1) Quả xoài già có màu xanh, sau khi thu hoạch vài ngày sẽ chuyển sang màu vàng, có vị ngọt thơm.\n(2) Hạt xoài khi gieo trong đất ẩm và đầy đủ dinh dưỡng sẽ mọc rễ và nảy mầm sau 1-2 tuần.\n(3) Khi cây xoài được 3-4 năm tuổi, cây có thể ra hoa và cho lượt trái bói đầu tiên.\n(4) Sau khi hoa xoài được thụ phấn, thụ tinh thành công, hợp tử phát triển thành phôi, noãn phát triển thành hạt, bầu nhụy phát triển thành quả chứa hạt.\nHãy viết theo thứ tự từ nhỏ đến lớn các nhận định là dấu hiệu đặc trưng của sự phát triển.",
+      "responseType": "short_answer",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Bắc Ninh",
+      "year": 2026,
+      "correctAnswer": "234",
+      "acceptedAnswers": [
+        "234"
+      ],
+      "validatorType": "number",
+      "points": 0.25,
+      "outcomeIds": [
+        "out-bio11-30"
+      ],
+      "competency": "biological_cognition",
+      "cognitiveLevel": "understanding",
+      "estimatedSeconds": 90
+    },
+    {
+      "id": "bio11-bn-2026-ck2-q23",
+      "subjectId": "biology",
+      "topicId": "bio11-t03",
+      "questionTypeId": "bio11-qt35",
+      "content": "**Câu 1 (1,0 điểm):** Hình 1 mô tả vòng đời của sâu bướm và vòng đời của cào cào.\n1.1. Hãy xác định kiểu biến thái ở sâu bướm và ở cào cào.\n1.2. Phân biệt 2 kiểu biến thái ở sâu bướm và ở cào cào theo tiêu chí: Đặc điểm con non so với con trưởng thành, giai đoạn nhộng, thức ăn/tập tính.",
+      "responseType": "constructed_response",
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "Bắc Ninh",
+      "year": 2026,
+      "correctAnswer": "1.1: Sâu bướm biến thái hoàn toàn; cào cào biến thái không hoàn toàn. 1.2: Phân biệt theo đặc điểm con non, giai đoạn nhộng (có/không) và thức ăn/tập tính (khác nhau giảm cạnh tranh / giống nhau).",
+      "acceptedAnswers": [
+        "1.1: Sâu bướm biến thái hoàn toàn; cào cào biến thái không hoàn toàn. 1.2: Phân biệt theo đặc điểm con non, giai đoạn nhộng (có/không) và thức ăn/tập tính (khác nhau giảm cạnh tranh / giống nhau)."
+      ],
+      "validatorType": "manual",
+      "points": 1,
+      "outcomeIds": [
+        "out-bio11-35"
+      ],
+      "competency": "biological_cognition",
+      "cognitiveLevel": "understanding",
+      "estimatedSeconds": 300,
+      "media": [
+        {
+          "id": "bio11-bn-2026-ck2-bn-2026-ck2-tl1-metamorphosis",
+          "type": "diagram",
+          "src": "exams/grade11/biology/bio11-bn-2026-ck2/diagrams/bn-2026-ck2-tl1-metamorphosis.webp",
+          "alt": "Hình 1: Vòng đời sâu bướm (trứng, sâu non, nhộng, con trưởng thành) và vòng đời cào cào",
+          "width": 528,
+          "height": 211
+        }
+      ]
+    },
+    {
+      "id": "bio11-bn-2026-ck2-q24",
+      "subjectId": "biology",
+      "topicId": "bio11-t04",
+      "questionTypeId": "bio11-qt40",
+      "content": "**Câu 2 (2,0 điểm):**\n2.1. Hãy sắp xếp các ví dụ sau vào hình thức sinh sản vô tính phù hợp ở thực vật (sinh sản bằng bào tử, sinh sản sinh dưỡng): (1) Sinh sản ở cây thuốc bỏng; (2) sinh sản ở cây khoai lang; (3) sinh sản ở rêu; (4) sinh sản ở cây gừng; (5) sinh sản ở dương xỉ; (6) sinh sản ở cây dâu tây; (7) sinh sản ở bèo tổ ong; (8) sinh sản cây rau bợ.\n2.2. Phân biệt hình thức sinh sản bằng bào tử với hình thức sinh sản sinh dưỡng ở thực vật theo các tiêu chí: nguồn gốc cây con, số lượng cá thể con, diễn biến quá trình, phát tán.",
+      "responseType": "constructed_response",
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "Bắc Ninh",
+      "year": 2026,
+      "correctAnswer": "2.1: Bào tử: (3), (5), (7), (8); Sinh dưỡng: (1), (2), (4), (6), (8) — rau bợ có cả hai. 2.2: Phân biệt theo nguồn gốc (bào tử / cơ quan sinh dưỡng), số lượng (nhiều / ít), xen kẽ thế hệ (có / không), phát tán (rộng / không rộng).",
+      "acceptedAnswers": [
+        "2.1: Bào tử: (3), (5), (7), (8); Sinh dưỡng: (1), (2), (4), (6), (8) — rau bợ có cả hai. 2.2: Phân biệt theo nguồn gốc (bào tử / cơ quan sinh dưỡng), số lượng (nhiều / ít), xen kẽ thế hệ (có / không), phát tán (rộng / không rộng)."
+      ],
+      "validatorType": "manual",
+      "points": 2,
+      "outcomeIds": [
+        "out-bio11-40"
+      ],
+      "competency": "biological_application",
+      "cognitiveLevel": "understanding",
+      "estimatedSeconds": 300
+    }
+  ],
+  "solutions": [
+    {
+      "id": "sol-bio11-bn-2026-ck2-q01",
+      "questionId": "bio11-bn-2026-ck2-q01",
+      "recognition": "Xác định đúng khái niệm, cơ chế sinh học trọng tâm của câu hỏi.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Chọn đáp án A",
+          "explanation": "Tập tính bảo vệ lãnh thổ giúp bảo vệ nguồn thức ăn, nơi ở và nơi sinh sản trước sự xâm nhập của những cá thể **cùng loài** khác."
+        }
+      ],
+      "finalAnswer": "A"
+    },
+    {
+      "id": "sol-bio11-bn-2026-ck2-q02",
+      "questionId": "bio11-bn-2026-ck2-q02",
+      "recognition": "Xác định đúng khái niệm, cơ chế sinh học trọng tâm của câu hỏi.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Chọn đáp án C",
+          "explanation": "Sự di chuyển theo mùa của chim én giữa vùng trú đông và vùng sinh sản là ví dụ điển hình về tập tính **di cư**."
+        }
+      ],
+      "finalAnswer": "C"
+    },
+    {
+      "id": "sol-bio11-bn-2026-ck2-q03",
+      "questionId": "bio11-bn-2026-ck2-q03",
+      "recognition": "Xác định đúng khái niệm, cơ chế sinh học trọng tâm của câu hỏi.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Chọn đáp án B",
+          "explanation": "Neuron có chức năng tiếp nhận kích thích, phát sinh xung thần kinh và dẫn truyền xung thần kinh đến neuron khác hoặc tế bào cơ, tuyến."
+        }
+      ],
+      "finalAnswer": "B"
+    },
+    {
+      "id": "sol-bio11-bn-2026-ck2-q04",
+      "questionId": "bio11-bn-2026-ck2-q04",
+      "recognition": "Xác định đúng khái niệm, cơ chế sinh học trọng tâm của câu hỏi.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Chọn đáp án D",
+          "explanation": "Hít phải bụi gây phản xạ hắt xì hơi là phản xạ bẩm sinh, không cần học tập (phản xạ không điều kiện). Các phương án A, B, C đều hình thành qua học tập/trải nghiệm."
+        }
+      ],
+      "finalAnswer": "D"
+    },
+    {
+      "id": "sol-bio11-bn-2026-ck2-q05",
+      "questionId": "bio11-bn-2026-ck2-q05",
+      "recognition": "Xác định đúng khái niệm, cơ chế sinh học trọng tâm của câu hỏi.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Chọn đáp án D",
+          "explanation": "Tuổi thọ là thời gian sống của một sinh vật tính từ khi sinh ra đến khi chết đi."
+        }
+      ],
+      "finalAnswer": "D"
+    },
+    {
+      "id": "sol-bio11-bn-2026-ck2-q06",
+      "questionId": "bio11-bn-2026-ck2-q06",
+      "recognition": "Xác định đúng khái niệm, cơ chế sinh học trọng tâm của câu hỏi.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Chọn đáp án B",
+          "explanation": "Mô phân sinh gồm nhóm tế bào chưa phân hóa, duy trì khả năng phân chia liên tục để tạo tế bào mới giúp cây sinh trưởng."
+        }
+      ],
+      "finalAnswer": "B"
+    },
+    {
+      "id": "sol-bio11-bn-2026-ck2-q07",
+      "questionId": "bio11-bn-2026-ck2-q07",
+      "recognition": "Xác định đúng khái niệm, cơ chế sinh học trọng tâm của câu hỏi.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Chọn đáp án D",
+          "explanation": "Phát triển không qua biến thái có con non mang đặc điểm hình thái, cấu tạo và sinh lí tương tự con trưởng thành (như người, thú, chim, bò sát)."
+        }
+      ],
+      "finalAnswer": "D"
+    },
+    {
+      "id": "sol-bio11-bn-2026-ck2-q08",
+      "questionId": "bio11-bn-2026-ck2-q08",
+      "recognition": "Xác định đúng khái niệm, cơ chế sinh học trọng tâm của câu hỏi.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Chọn đáp án A",
+          "explanation": "Theo đáp án chính thức (HDC Sở Bắc Ninh), giai đoạn dậy thì diễn ra sự bứt phá mạnh mẽ cả về thể chất lẫn tâm sinh lí."
+        }
+      ],
+      "finalAnswer": "A"
+    },
+    {
+      "id": "sol-bio11-bn-2026-ck2-q09",
+      "questionId": "bio11-bn-2026-ck2-q09",
+      "recognition": "Xác định đúng khái niệm, cơ chế sinh học trọng tâm của câu hỏi.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Chọn đáp án C",
+          "explanation": "Vòng đời (chu kì sống) là khoảng thời gian từ khi cơ thể sinh ra, lớn lên, phát triển thành cơ thể trưởng thành, sinh sản tạo cơ thể mới, già rồi chết đi."
+        }
+      ],
+      "finalAnswer": "C"
+    },
+    {
+      "id": "sol-bio11-bn-2026-ck2-q10",
+      "questionId": "bio11-bn-2026-ck2-q10",
+      "recognition": "Xác định đúng khái niệm, cơ chế sinh học trọng tâm của câu hỏi.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Chọn đáp án C",
+          "explanation": "Tầng sinh bần (cùng tầng sinh mạch) là mô phân sinh bên chỉ có ở **sinh trưởng thứ cấp**, làm tăng đường kính thân và rễ."
+        }
+      ],
+      "finalAnswer": "C"
+    },
+    {
+      "id": "sol-bio11-bn-2026-ck2-q11",
+      "questionId": "bio11-bn-2026-ck2-q11",
+      "recognition": "Xác định đúng khái niệm, cơ chế sinh học trọng tâm của câu hỏi.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Chọn đáp án A",
+          "explanation": "Mỗi loài động vật có thời gian sống và các giai đoạn trong vòng đời đặc trưng khác nhau; tốc độ sinh trưởng không đồng đều qua các giai đoạn."
+        }
+      ],
+      "finalAnswer": "A"
+    },
+    {
+      "id": "sol-bio11-bn-2026-ck2-q12",
+      "questionId": "bio11-bn-2026-ck2-q12",
+      "recognition": "Xác định đúng khái niệm, cơ chế sinh học trọng tâm của câu hỏi.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Chọn đáp án D",
+          "explanation": "Sinh trưởng thứ cấp diễn ra do hoạt động của mô phân sinh bên (tầng sinh mạch, tầng sinh bần), làm tăng độ dày/đường kính thân và rễ ở cây Hai lá mầm và Hạt trần."
+        }
+      ],
+      "finalAnswer": "D"
+    },
+    {
+      "id": "sol-bio11-bn-2026-ck2-q13",
+      "questionId": "bio11-bn-2026-ck2-q13",
+      "recognition": "Xác định đúng khái niệm, cơ chế sinh học trọng tâm của câu hỏi.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Chọn đáp án A",
+          "explanation": "Hormone thực vật gồm cả nhóm kích thích và nhóm ức chế, có vai trò chung là điều tiết các hoạt động sống (sinh trưởng, phát triển, ra hoa, rụng lá...)."
+        }
+      ],
+      "finalAnswer": "A"
+    },
+    {
+      "id": "sol-bio11-bn-2026-ck2-q14",
+      "questionId": "bio11-bn-2026-ck2-q14",
+      "recognition": "Xác định đúng khái niệm, cơ chế sinh học trọng tâm của câu hỏi.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Chọn đáp án C",
+          "explanation": "Phát triển ở sinh vật bao gồm 3 quá trình liên quan mật thiết: sinh trưởng, phân hóa tế bào và phát sinh hình thái các cơ quan, cơ thể."
+        }
+      ],
+      "finalAnswer": "C"
+    },
+    {
+      "id": "sol-bio11-bn-2026-ck2-q15",
+      "questionId": "bio11-bn-2026-ck2-q15",
+      "recognition": "Xác định đúng khái niệm, cơ chế sinh học trọng tâm của câu hỏi.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Chọn đáp án A",
+          "explanation": "Phát triển không qua biến thái phổ biến ở hầu hết động vật có xương sống (cá, bò sát, chim, thú) và một số ít động vật không xương sống."
+        }
+      ],
+      "finalAnswer": "A"
+    },
+    {
+      "id": "sol-bio11-bn-2026-ck2-q16",
+      "questionId": "bio11-bn-2026-ck2-q16",
+      "recognition": "Xác định đúng khái niệm, cơ chế sinh học trọng tâm của câu hỏi.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Chọn đáp án C",
+          "explanation": "Nòng nọc rụng đuôi biến thành ếch là sự biến đổi hình thái, cấu tạo thuộc quá trình **biến thái (phát triển)**, không phải chỉ tăng kích thước/khối lượng (sinh trưởng)."
+        }
+      ],
+      "finalAnswer": "C"
+    },
+    {
+      "id": "sol-bio11-bn-2026-ck2-q17",
+      "questionId": "bio11-bn-2026-ck2-q17",
+      "recognition": "Xác định đúng khái niệm, cơ chế sinh học trọng tâm của câu hỏi.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Chọn đáp án A",
+          "explanation": "Sinh sản là quá trình tạo ra những cá thể mới đảm bảo sự phát triển liên tục của loài."
+        }
+      ],
+      "finalAnswer": "A"
+    },
+    {
+      "id": "sol-bio11-bn-2026-ck2-q18",
+      "questionId": "bio11-bn-2026-ck2-q18",
+      "recognition": "Xác định đúng khái niệm, cơ chế sinh học trọng tâm của câu hỏi.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Chọn đáp án B",
+          "explanation": "Đặc trưng cốt lõi của sinh sản vô tính là **không có sự hợp nhất giữa giao tử đực và giao tử cái**; con cái giống nhau và giống cơ thể mẹ."
+        }
+      ],
+      "finalAnswer": "B"
+    },
+    {
+      "id": "sol-bio11-bn-2026-ck2-q19",
+      "questionId": "bio11-bn-2026-ck2-q19",
+      "recognition": "Đánh giá độc lập từng mệnh đề a, b, c, d dựa vào kiến thức sinh học và dữ kiện đề bài.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "a) Đúng",
+          "explanation": "Sự ra hoa của hoa cúc chịu chi phối trực tiếp bởi quang chu kì (thời gian chiếu sáng/tối)."
+        },
+        {
+          "order": 2,
+          "title": "b) Sai",
+          "explanation": "Chiếu sáng ban đêm làm ngắt quãng đêm dài ở cây ngày ngắn → **ức chế** sự ra hoa của hoa cúc, chứ không kích thích ra hoa."
+        },
+        {
+          "order": 3,
+          "title": "c) Sai",
+          "explanation": "Ánh sáng/quang chu kì là nhân tố **bên ngoài** (môi trường), không phải nhân tố bên trong."
+        },
+        {
+          "order": 4,
+          "title": "d) Đúng",
+          "explanation": "Đúng với cơ chế quang chu kì của cây ngày ngắn (đêm dài): cắt ngang đêm tối bằng ánh sáng nhân tạo giúp ngăn phân hóa mầm hoa."
+        }
+      ],
+      "finalAnswer": "a: Đ; b: S; c: S; d: Đ"
+    },
+    {
+      "id": "sol-bio11-bn-2026-ck2-q20",
+      "questionId": "bio11-bn-2026-ck2-q20",
+      "recognition": "Đánh giá độc lập từng mệnh đề a, b, c, d dựa vào kiến thức sinh học và dữ kiện đề bài.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "a) Đúng",
+          "explanation": "Vòng đời muỗi Aedes gồm 4 giai đoạn rõ rệt: Trứng → Bọ gậy (ấu trùng) → Quăng (nhộng) → Muỗi trưởng thành."
+        },
+        {
+          "order": 2,
+          "title": "b) Sai",
+          "explanation": "Chu kì sống (vòng đời) tính từ lúc **bắt đầu hình thành cá thể (trứng)** qua các giai đoạn sinh trưởng, sinh sản rồi chết."
+        },
+        {
+          "order": 3,
+          "title": "c) Đúng",
+          "explanation": "Che đậy kín các dụng cụ chứa nước làm mất nơi đẻ trứng của muỗi, cắt đứt vòng đời truyền bệnh."
+        },
+        {
+          "order": 4,
+          "title": "d) Sai",
+          "explanation": "Tuổi thọ tính từ khi cá thể **sinh ra (nở ra)** đến lúc chết, không phải từ lúc bọ gậy lột xác thành quăng."
+        }
+      ],
+      "finalAnswer": "a: Đ; b: S; c: Đ; d: S"
+    },
+    {
+      "id": "sol-bio11-bn-2026-ck2-q21",
+      "questionId": "bio11-bn-2026-ck2-q21",
+      "recognition": "Đọc kỹ yêu cầu đếm/sắp xếp/đọc số liệu và điền đúng định dạng.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Lời giải",
+          "explanation": "Theo đáp án chính thức (HDC Sở Bắc Ninh): **(2), (3), (5)** → **235**. (4) cá heo biểu diễn xiếc chắc chắn là tập tính học được; (1) gà con trốn vào chỗ gà mẹ có sự tham gia của phản ứng in vết nhận biết gà mẹ."
+        }
+      ],
+      "finalAnswer": "235"
+    },
+    {
+      "id": "sol-bio11-bn-2026-ck2-q22",
+      "questionId": "bio11-bn-2026-ck2-q22",
+      "recognition": "Đọc kỹ yêu cầu đếm/sắp xếp/đọc số liệu và điền đúng định dạng.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Lời giải",
+          "explanation": "Các dấu hiệu phát sinh cơ quan/giai đoạn mới đặc trưng của sự phát triển ở cây xoài gồm: **(2)** hạt nảy mầm, **(3)** ra hoa kết trái, **(4)** thụ tinh tạo hạt và quả → **234**. Ý (1) là biến đổi sinh lí chín của quả sau thu hoạch."
+        }
+      ],
+      "finalAnswer": "234"
+    },
+    {
+      "id": "sol-bio11-bn-2026-ck2-q23",
+      "questionId": "bio11-bn-2026-ck2-q23",
+      "recognition": "Áp dụng đúng Hướng dẫn chấm chính thức của đề thi.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "1.1. Xác định kiểu biến thái (0,25đ)",
+          "explanation": "- Sâu bướm: biến thái hoàn toàn (0,125đ).\n- Cào cào: biến thái không hoàn toàn (0,125đ)."
+        },
+        {
+          "order": 2,
+          "title": "1.2. Bảng phân biệt (0,75đ)",
+          "explanation": "- **Con non so với con trưởng thành (0,25đ):** Sâu bướm khác hoàn toàn về hình thái, cấu tạo, sinh lí; cào cào non gần giống con trưởng thành (chưa có/chưa phát triển cánh và cơ quan sinh sản).\n- **Giai đoạn nhộng (0,25đ):** Sâu bướm có; cào cào không.\n- **Thức ăn/tập tính (0,25đ):** Sâu non ăn lá, bướm hút mật → giảm cạnh tranh dinh dưỡng; cào cào non và trưởng thành dùng chung nguồn thức ăn (lá cây, chồi non)."
+        }
+      ],
+      "finalAnswer": "1.1: Sâu bướm biến thái hoàn toàn; cào cào biến thái không hoàn toàn. 1.2: Phân biệt theo đặc điểm con non, giai đoạn nhộng (có/không) và thức ăn/tập tính (khác nhau giảm cạnh tranh / giống nhau).",
+      "rubric": [
+        {
+          "id": "bn2-tl1-1a",
+          "description": "Xác định sâu bướm: biến thái hoàn toàn.",
+          "points": 0.125,
+          "evidence": [
+            "biến thái hoàn toàn"
+          ]
+        },
+        {
+          "id": "bn2-tl1-1b",
+          "description": "Xác định cào cào: biến thái không hoàn toàn.",
+          "points": 0.125,
+          "evidence": [
+            "không hoàn toàn"
+          ]
+        },
+        {
+          "id": "bn2-tl1-2a",
+          "description": "Phân biệt đặc điểm con non so với con trưởng thành ở 2 loài.",
+          "points": 0.25,
+          "evidence": [
+            "khác hoàn toàn",
+            "gần giống"
+          ]
+        },
+        {
+          "id": "bn2-tl1-2b",
+          "description": "Phân biệt giai đoạn nhộng (sâu bướm có, cào cào không).",
+          "points": 0.25,
+          "evidence": [
+            "nhộng"
+          ]
+        },
+        {
+          "id": "bn2-tl1-2c",
+          "description": "Phân biệt thức ăn/tập tính (sâu/bướm khác nhau giảm cạnh tranh; cào cào giống nhau).",
+          "points": 0.25,
+          "evidence": [
+            "thức ăn"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sol-bio11-bn-2026-ck2-q24",
+      "questionId": "bio11-bn-2026-ck2-q24",
+      "recognition": "Áp dụng đúng Hướng dẫn chấm chính thức của đề thi.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "2.1. Phân loại các ví dụ (1,0đ)",
+          "explanation": "- **Sinh sản bằng bào tử:** (3) rêu, (5) dương xỉ, (7) bèo tổ ong, (8) rau bợ.\n- **Sinh sản sinh dưỡng:** (1) thuốc bỏng, (2) khoai lang, (4) gừng, (6) dâu tây, (8) rau bợ.\n(Cây rau bợ vừa sinh sản bằng bào tử vừa sinh sản sinh dưỡng bằng thân; mỗi ví dụ đúng 0,125đ)."
+        },
+        {
+          "order": 2,
+          "title": "2.2. Phân biệt theo 4 tiêu chí (1,0đ)",
+          "explanation": "- **Nguồn gốc cây con:** bào tử vs. một phần cơ quan sinh dưỡng (rễ, thân, lá).\n- **Số lượng cá thể con:** nhiều vs. ít.\n- **Diễn biến quá trình:** bào tử thể → túi bào tử → bào tử → cá thể mới (có xen kẽ thế hệ) vs. cơ quan sinh dưỡng → nảy chồi → cá thể mới (không xen kẽ thế hệ).\n- **Phát tán:** rộng (nhờ gió, nước, động vật) vs. không phát tán rộng.\n(Lưu ý: HDC gốc ghi 0,2đ/ý nhỏ; chuẩn hóa 0,25đ/tiêu chí để khớp đúng tổng 2,0đ câu 2)."
+        }
+      ],
+      "finalAnswer": "2.1: Bào tử: (3), (5), (7), (8); Sinh dưỡng: (1), (2), (4), (6), (8) — rau bợ có cả hai. 2.2: Phân biệt theo nguồn gốc (bào tử / cơ quan sinh dưỡng), số lượng (nhiều / ít), xen kẽ thế hệ (có / không), phát tán (rộng / không rộng).",
+      "rubric": [
+        {
+          "id": "bn2-tl2-1",
+          "description": "2.1 Phân loại đúng cả 8 ví dụ (bào tử: 3, 5, 7, 8; sinh dưỡng: 1, 2, 4, 6, 8; mỗi ý đúng 0,125đ).",
+          "points": 1,
+          "evidence": [
+            "bào tử",
+            "sinh dưỡng"
+          ]
+        },
+        {
+          "id": "bn2-tl2-2a",
+          "description": "2.2 Nguồn gốc cây con: từ bào tử vs. từ rễ, thân, lá.",
+          "points": 0.25,
+          "evidence": [
+            "nguồn gốc"
+          ]
+        },
+        {
+          "id": "bn2-tl2-2b",
+          "description": "2.2 Số lượng cá thể con: nhiều vs. ít.",
+          "points": 0.25,
+          "evidence": [
+            "nhiều",
+            "ít"
+          ]
+        },
+        {
+          "id": "bn2-tl2-2c",
+          "description": "2.2 Diễn biến quá trình: có xen kẽ thế hệ vs. không xen kẽ thế hệ.",
+          "points": 0.25,
+          "evidence": [
+            "xen kẽ"
+          ]
+        },
+        {
+          "id": "bn2-tl2-2d",
+          "description": "2.2 Phát tán: phát tán rộng (gió, nước, động vật) vs. không phát tán rộng.",
+          "points": 0.25,
+          "evidence": [
+            "phát tán"
+          ]
+        }
+      ]
+    }
+  ]
+}
