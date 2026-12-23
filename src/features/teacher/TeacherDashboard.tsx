@@ -1,4 +1,4 @@
-import React, { useState, useEffect, useCallback, useMemo } from 'react';
+import React, { Suspense, useState, useEffect, useCallback, useMemo } from 'react';
 import { useNavigate, Navigate, useSearchParams } from 'react-router-dom';
 import { useAppStore } from '../../services/store';
 import { progressService } from '../../services/progressService';
@@ -29,9 +29,6 @@ import {
 } from 'lucide-react';
 import { cn } from '../../utils/cn';
 import { getStarsFromScore } from '../../utils/theme';
-import { TeacherAiStatistics } from './TeacherAiStatistics';
-import { TeacherAffiliateManager } from './TeacherAffiliateManager';
-import { EmailBroadcastManager } from './components/EmailBroadcastManager';
 import { supportService } from '../../services/supportService';
 import { StudentSidebar } from './components/StudentSidebar';
 import { StudentSummary } from './components/StudentSummary';
@@ -40,11 +37,34 @@ import { StudentAdvancedTab } from './components/StudentAdvancedTab';
 import { StudentExamsTab } from './components/StudentExamsTab';
 import type { StudentAdvancedSubjectData } from '../../services/teacherService';
 import { MessageSquareHeart, Bell, MessageCircleCode } from 'lucide-react';
-import { TeacherSurveyReport } from './components/TeacherSurveyReport';
-import { TeacherNotificationManager } from './components/TeacherNotificationManager';
-import { TeacherAdminChatInbox } from './components/TeacherAdminChatInbox';
 import { MONETIZATION_ENABLED } from '../../utils/premium';
 import { toLocalDateKey } from '../../utils/stats';
+
+const TeacherAiStatistics = React.lazy(() =>
+  import('./TeacherAiStatistics').then(m => ({ default: m.TeacherAiStatistics }))
+);
+const TeacherAffiliateManager = React.lazy(() =>
+  import('./TeacherAffiliateManager').then(m => ({ default: m.TeacherAffiliateManager }))
+);
+const EmailBroadcastManager = React.lazy(() =>
+  import('./components/EmailBroadcastManager').then(m => ({ default: m.EmailBroadcastManager }))
+);
+const TeacherSurveyReport = React.lazy(() =>
+  import('./components/TeacherSurveyReport').then(m => ({ default: m.TeacherSurveyReport }))
+);
+const TeacherNotificationManager = React.lazy(() =>
+  import('./components/TeacherNotificationManager').then(m => ({ default: m.TeacherNotificationManager }))
+);
+const TeacherAdminChatInbox = React.lazy(() =>
+  import('./components/TeacherAdminChatInbox').then(m => ({ default: m.TeacherAdminChatInbox }))
+);
+
+const TeacherTabFallback: React.FC = () => (
+  <div className="h-48 flex flex-col items-center justify-center gap-3 bg-card border border-border/40 rounded-2xl">
+    <Loader size={28} className="animate-spin text-emerald-600" />
+    <p className="text-xs font-semibold text-muted-foreground">Đang tải bảng quản trị...</p>
+  </div>
+);
 
 type TeacherTabKey = 'students' | 'premium' | 'ai_statistics' | 'support' | 'affiliate_admin' | 'email_broadcast' | 'survey_report' | 'system_notification' | 'admin_chat_inbox';
 
@@ -792,7 +812,9 @@ export const TeacherDashboard: React.FC = () => {
         </div>
       ) : activeTab === 'ai_statistics' ? (
         /* Thống kê AI & Token */
-        <TeacherAiStatistics />
+        <Suspense fallback={<TeacherTabFallback />}>
+          <TeacherAiStatistics />
+        </Suspense>
       ) : activeTab === 'support' ? (
         /* Hỗ trợ Học sinh */
         <div className="grid grid-cols-1 lg:grid-cols-3 gap-6 animate-fade-in">
@@ -1117,15 +1139,25 @@ export const TeacherDashboard: React.FC = () => {
           </Card>
         </div>
       ) : MONETIZATION_ENABLED && activeTab === 'affiliate_admin' ? (
-        <TeacherAffiliateManager />
+        <Suspense fallback={<TeacherTabFallback />}>
+          <TeacherAffiliateManager />
+        </Suspense>
       ) : activeTab === 'email_broadcast' ? (
-        <EmailBroadcastManager />
+        <Suspense fallback={<TeacherTabFallback />}>
+          <EmailBroadcastManager />
+        </Suspense>
       ) : activeTab === 'survey_report' ? (
-        <TeacherSurveyReport />
+        <Suspense fallback={<TeacherTabFallback />}>
+          <TeacherSurveyReport />
+        </Suspense>
       ) : activeTab === 'system_notification' ? (
-        <TeacherNotificationManager />
+        <Suspense fallback={<TeacherTabFallback />}>
+          <TeacherNotificationManager />
+        </Suspense>
       ) : activeTab === 'admin_chat_inbox' ? (
-        <TeacherAdminChatInbox />
+        <Suspense fallback={<TeacherTabFallback />}>
+          <TeacherAdminChatInbox />
+        </Suspense>
       ) : null}
 
     </div>

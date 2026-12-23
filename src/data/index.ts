@@ -64,15 +64,17 @@ export const loadSubjectData = async (grade: GradeCode, subject: SubjectCode): P
           mockExams
         };
       } else if (subject === 'english') {
-        const [topics, questionTypes, questions, solutions, mockExams, mockSolutions, englishMockQuestions] = await Promise.all([
+        const [topics, questionTypes, questions, solutionsPart1, solutionsPart2, mockExams, mockSolutions, englishMockQuestions] = await Promise.all([
           import('./grade9/english/topics.json').then(m => m.default as Topic[]),
           import('./grade9/english/questionTypes.json').then(m => m.default as QuestionType[]),
           import('./grade9/english/questions.json').then(m => m.default as Question[]),
-          import('./grade9/english/solutions.json').then(m => m.default as Solution[]),
+          import('./grade9/english/solutionsPart1.json').then(m => m.default as Solution[]),
+          import('./grade9/english/solutionsPart2.json').then(m => m.default as Solution[]),
           import('./grade9/mockExamsList.json').then(m => (m.default as MockExam[]).filter(e => e.subjectId === 'english')),
           import('./grade9/mockSolutionsList.json').then(m => m.default as Solution[]),
           import('./grade9/englishMockQuestions.json').then(m => m.default as Question[])
         ]);
+        const solutions = [...solutionsPart1, ...solutionsPart2];
 
         data = {
           topics,
