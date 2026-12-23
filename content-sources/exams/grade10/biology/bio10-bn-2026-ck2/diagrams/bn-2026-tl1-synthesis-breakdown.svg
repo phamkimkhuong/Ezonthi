@@ -1,0 +1,107 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 355" width="680" height="355" role="img" aria-labelledby="syn-title syn-desc">
+  <title id="syn-title">Sơ đồ 1: Mối quan hệ giữa tổng hợp và phân giải các chất trong tế bào</title>
+  <desc id="syn-desc">Chu trình hai chiều giữa Các chất đơn giản ở dưới và Các chất phức tạp ở trên. Nhánh trái là Tổng hợp đi từ Các chất đơn giản lên Các chất phức tạp, nhận năng lượng từ hai nguồn bên ngoài và một phần năng lượng chuyển từ nhánh phân giải. Nhánh phải là Phân giải đi từ Các chất phức tạp xuống Các chất đơn giản, giải phóng năng lượng ra bên ngoài và truyền năng lượng trở lại cho quá trình tổng hợp.</desc>
+  <defs>
+    <marker id="flow-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto">
+      <path d="M 0 1.2 L 9.5 5 L 0 8.8 z" fill="#1e293b" />
+    </marker>
+    <marker id="cycle-arrow" viewBox="0 0 12 12" refX="4.5" refY="6" markerWidth="2.8" markerHeight="2.8" orient="auto">
+      <path d="M 1 1.5 L 10.5 6 L 1 10.5 z" fill="#94a3b8" />
+    </marker>
+  </defs>
+
+  <rect width="680" height="355" rx="12" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1" />
+
+  <!-- Thick curved cycle arrows -->
+  <!-- Left upward arc: Simple -> Complex (Synthesis) -->
+  <path
+    d="M 272 264 C 166 264 156 86 244 69"
+    fill="none"
+    stroke="#94a3b8"
+    stroke-width="16"
+    marker-end="url(#cycle-arrow)"
+  />
+  <!-- Right downward arc: Complex -> Simple (Breakdown) -->
+  <path
+    d="M 408 66 C 514 66 524 244 436 261"
+    fill="none"
+    stroke="#94a3b8"
+    stroke-width="16"
+    marker-end="url(#cycle-arrow)"
+  />
+
+  <!-- Center boxes -->
+  <g font-family="Arial, 'DejaVu Sans', sans-serif" font-size="16" font-weight="700" fill="#0f172a" text-anchor="middle">
+    <rect x="272" y="28" width="136" height="72" rx="4" fill="#ffffff" stroke="#0f172a" stroke-width="2" />
+    <text x="340" y="60">Các chất</text>
+    <text x="340" y="82">phức tạp</text>
+
+    <rect x="272" y="226" width="136" height="72" rx="4" fill="#ffffff" stroke="#0f172a" stroke-width="2" />
+    <text x="340" y="258">Các chất</text>
+    <text x="340" y="280">đơn giản</text>
+  </g>
+
+  <!-- Callout boxes: Tổng hợp (left) & Phân giải (right) -->
+  <g font-family="Arial, 'DejaVu Sans', sans-serif" font-size="15.5" font-weight="600" fill="#0f172a" text-anchor="middle">
+    <!-- Tổng hợp callout with tail pointing to ascending arc -->
+    <path d="M 102 140 L 180 140 Q 190 140 190 150 L 190 178 Q 190 188 180 188 L 164 188 L 180 218 L 144 188 L 102 188 Q 92 188 92 178 L 92 150 Q 92 140 102 140 Z" fill="#ffffff" stroke="#0f172a" stroke-width="1.8" stroke-linejoin="round" />
+    <text x="141" y="169">Tổng hợp</text>
+
+    <!-- Phân giải callout with tail pointing to descending arc -->
+    <path d="M 500 140 L 578 140 Q 588 140 588 150 L 588 178 Q 588 188 578 188 L 536 188 L 500 218 L 516 188 L 500 188 Q 490 188 490 178 L 490 150 Q 490 140 500 140 Z" fill="#ffffff" stroke="#0f172a" stroke-width="1.8" stroke-linejoin="round" />
+    <text x="539" y="169">Phân giải</text>
+  </g>
+
+  <!-- Energy starbursts -->
+  <!-- Top-left green energy (entering synthesis) -->
+  <g transform="translate(88, 108)">
+    <polygon points="0,-24 8,-16 20,-20 18,-8 31,-6 22,3 29,12 16,13 15,24 4,17 -4,25 -9,16 -22,20 -19,9 -31,5 -21,-3 -28,-13 -16,-13 -13,-24 -4,-16" fill="#86efac" stroke="#0369a1" stroke-width="1.4" />
+    <text y="-2" text-anchor="middle" font-family="Arial, 'DejaVu Sans', sans-serif" font-size="11" font-weight="600" fill="#0f172a">Năng</text>
+    <text y="11" text-anchor="middle" font-family="Arial, 'DejaVu Sans', sans-serif" font-size="11" font-weight="600" fill="#0f172a">lượng</text>
+  </g>
+
+  <!-- Bottom-left blue energy (entering synthesis) -->
+  <g transform="translate(106, 266)">
+    <polygon points="0,-24 8,-16 20,-20 18,-8 31,-6 22,3 29,12 16,13 15,24 4,17 -4,25 -9,16 -22,20 -19,9 -31,5 -21,-3 -28,-13 -16,-13 -13,-24 -4,-16" fill="#cbd5e1" stroke="#0369a1" stroke-width="1.4" />
+    <text y="-2" text-anchor="middle" font-family="Arial, 'DejaVu Sans', sans-serif" font-size="11" font-weight="600" fill="#0f172a">Năng</text>
+    <text y="11" text-anchor="middle" font-family="Arial, 'DejaVu Sans', sans-serif" font-size="11" font-weight="600" fill="#0f172a">lượng</text>
+  </g>
+
+  <!-- Center orange energy (transferred from breakdown to synthesis) -->
+  <g transform="translate(340, 174)">
+    <polygon points="0,-25 9,-17 22,-21 20,-9 33,-6 23,3 31,13 18,14 16,25 4,18 -4,26 -10,17 -23,21 -20,9 -33,5 -22,-3 -30,-13 -17,-14 -14,-25 -4,-17" fill="#fed7aa" stroke="#0369a1" stroke-width="1.4" />
+    <text y="-2" text-anchor="middle" font-family="Arial, 'DejaVu Sans', sans-serif" font-size="11" font-weight="600" fill="#0f172a">Năng</text>
+    <text y="11" text-anchor="middle" font-family="Arial, 'DejaVu Sans', sans-serif" font-size="11" font-weight="600" fill="#0f172a">lượng</text>
+  </g>
+
+  <!-- Top-right yellow energy (leaving breakdown) -->
+  <g transform="translate(592, 108)">
+    <polygon points="0,-24 8,-16 20,-20 18,-8 31,-6 22,3 29,12 16,13 15,24 4,17 -4,25 -9,16 -22,20 -19,9 -31,5 -21,-3 -28,-13 -16,-13 -13,-24 -4,-16" fill="#fef08a" stroke="#0369a1" stroke-width="1.4" />
+    <text y="-2" text-anchor="middle" font-family="Arial, 'DejaVu Sans', sans-serif" font-size="11" font-weight="600" fill="#0f172a">Năng</text>
+    <text y="11" text-anchor="middle" font-family="Arial, 'DejaVu Sans', sans-serif" font-size="11" font-weight="600" fill="#0f172a">lượng</text>
+  </g>
+
+  <!-- Bottom-right cream energy (leaving breakdown) -->
+  <g transform="translate(574, 266)">
+    <polygon points="0,-24 8,-16 20,-20 18,-8 31,-6 22,3 29,12 16,13 15,24 4,17 -4,25 -9,16 -22,20 -19,9 -31,5 -21,-3 -28,-13 -16,-13 -13,-24 -4,-16" fill="#fef9c3" stroke="#0369a1" stroke-width="1.4" />
+    <text y="-2" text-anchor="middle" font-family="Arial, 'DejaVu Sans', sans-serif" font-size="11" font-weight="600" fill="#0f172a">Năng</text>
+    <text y="11" text-anchor="middle" font-family="Arial, 'DejaVu Sans', sans-serif" font-size="11" font-weight="600" fill="#0f172a">lượng</text>
+  </g>
+
+  <!-- Energy flow arrows -->
+  <!-- Top-left -> Synthesis arc -->
+  <path d="M 118 118 Q 152 126 177 104" fill="none" stroke="#1e293b" stroke-width="2" marker-end="url(#flow-arrow)" />
+  <!-- Bottom-left -> Synthesis arc -->
+  <path d="M 136 254 Q 168 232 200 245" fill="none" stroke="#1e293b" stroke-width="2" marker-end="url(#flow-arrow)" />
+  <!-- Breakdown arc -> Center energy -->
+  <path d="M 488 134 Q 444 184 374 179" fill="none" stroke="#1e293b" stroke-width="2" marker-end="url(#flow-arrow)" />
+  <!-- Center energy -> Synthesis arc -->
+  <path d="M 308 178 Q 246 198 198 134" fill="none" stroke="#1e293b" stroke-width="2" marker-end="url(#flow-arrow)" />
+  <!-- Breakdown arc -> Top-right energy -->
+  <path d="M 484 96 Q 522 114 558 111" fill="none" stroke="#1e293b" stroke-width="2" marker-end="url(#flow-arrow)" />
+  <!-- Breakdown arc -> Bottom-right energy -->
+  <path d="M 489 224 Q 520 228 548 247" fill="none" stroke="#1e293b" stroke-width="2" marker-end="url(#flow-arrow)" />
+
+  <!-- Caption -->
+  <text x="340" y="335" text-anchor="middle" font-family="Arial, 'DejaVu Sans', sans-serif" font-size="14.5" font-weight="700" fill="#0f172a">Sơ đồ 1: Mối quan hệ giữa tổng hợp và phân giải các chất trong tế bào</text>
+</svg>

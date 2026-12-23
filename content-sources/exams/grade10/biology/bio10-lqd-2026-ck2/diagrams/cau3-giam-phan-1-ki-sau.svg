@@ -1,0 +1,129 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 300" width="360" height="300" role="img" aria-labelledby="q3-title q3-desc">
+  <title id="q3-title">Sơ đồ một tế bào lưỡng bội đang phân bào</title>
+  <desc id="q3-desc">Sơ đồ minh họa một tế bào động vật có bộ nhiễm sắc thể lưỡng bội đang ở giai đoạn phân li của thoi phân bào, gồm hai nhóm nhiễm sắc thể kép (mỗi nhóm có một nhiễm sắc thể kép nhỏ và một nhiễm sắc thể kép lớn) đang di chuyển về hai cực tế bào.</desc>
+  <defs>
+    <radialGradient id="cellGrad" cx="62%" cy="56%" r="58%">
+      <stop offset="0%" stop-color="#fef9c3"/>
+      <stop offset="55%" stop-color="#fde68a" stop-opacity="0.65"/>
+      <stop offset="100%" stop-color="#e9c8cf"/>
+    </radialGradient>
+    <linearGradient id="chromGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#818cf8"/>
+      <stop offset="100%" stop-color="#4338ca"/>
+    </linearGradient>
+    <filter id="softShadow" x="-10%" y="-10%" width="125%" height="125%">
+      <feDropShadow dx="4" dy="5" stdDeviation="3" flood-color="#94a3b8" flood-opacity="0.35"/>
+    </filter>
+  </defs>
+
+  <rect width="360" height="300" rx="12" fill="#f8fafc"/>
+
+  <!-- Cell body -->
+  <ellipse cx="180" cy="150" rx="116" ry="120" fill="url(#cellGrad)" stroke="#64748b" stroke-width="2" filter="url(#softShadow)"/>
+
+  <!-- Polar (non-kinetochore) spindle fibers -->
+  <g fill="none" stroke="#c0842f" stroke-width="2" stroke-linecap="round" opacity="0.78">
+    <!-- Top to equator -->
+    <path d="M180 54 C118 82, 102 126, 104 162"/>
+    <path d="M180 54 C132 82, 118 124, 120 158"/>
+    <path d="M180 54 C150 86, 138 124, 140 160"/>
+    <path d="M180 54 C168 88, 162 122, 164 156"/>
+    <path d="M180 54 C188 88, 190 122, 188 158"/>
+    <path d="M180 54 C208 86, 222 124, 220 160"/>
+    <path d="M180 54 C228 82, 244 124, 242 158"/>
+    <path d="M180 54 C244 82, 258 126, 256 162"/>
+
+    <!-- Bottom to equator -->
+    <path d="M180 246 C118 218, 102 174, 104 138"/>
+    <path d="M180 246 C132 218, 118 176, 120 142"/>
+    <path d="M180 246 C150 214, 138 176, 140 140"/>
+    <path d="M180 246 C168 212, 162 178, 164 144"/>
+    <path d="M180 246 C188 212, 190 178, 188 142"/>
+    <path d="M180 246 C208 214, 222 176, 220 140"/>
+    <path d="M180 246 C228 218, 244 176, 242 142"/>
+    <path d="M180 246 C244 218, 258 174, 256 138"/>
+  </g>
+
+  <!-- Kinetochore fibers attached to centromeres -->
+  <g fill="none" stroke="#a16207" stroke-width="2.2" stroke-linecap="round">
+    <path d="M180 54 C166 74, 152 88, 144 108"/>
+    <path d="M180 54 C194 74, 208 88, 216 108"/>
+    <path d="M180 246 C166 226, 152 212, 144 192"/>
+    <path d="M180 246 C194 226, 208 212, 216 192"/>
+  </g>
+
+  <!-- Equator subtle dashed reference (matching subtle textbook look) -->
+  <line x1="88" y1="150" x2="272" y2="150" stroke="#94a3b8" stroke-width="1" stroke-dasharray="4 5" opacity="0.35"/>
+
+  <!-- Top-left SMALL double chromosome (centromere ~144,108) -->
+  <g transform="translate(144,108)" stroke="#312e81" stroke-width="1.2" stroke-linejoin="round">
+    <path d="M-2 -1 C-8 -5, -14 -4, -15 -1 C-16 2, -10 4, -2 2 Z" fill="url(#chromGrad)"/>
+    <path d="M2 -1 C8 -5, 14 -4, 15 -1 C16 2, 10 4, 2 2 Z" fill="url(#chromGrad)"/>
+    <path d="M-1 2 C-8 6, -15 11, -13 15 C-11 18, -5 12, 0 5 Z" fill="url(#chromGrad)"/>
+    <path d="M1 2 C8 6, 15 11, 13 15 C11 18, 5 12, 0 5 Z" fill="url(#chromGrad)"/>
+    <circle cx="-1.5" cy="1" r="2.1" fill="#0f172a" stroke="none"/>
+    <circle cx="1.5" cy="1" r="2.1" fill="#0f172a" stroke="none"/>
+  </g>
+
+  <!-- Top-right LARGE double chromosome (centromere ~216,108) -->
+  <g transform="translate(216,108)" stroke="#312e81" stroke-width="1.2" stroke-linejoin="round">
+    <path d="M-2 -1 C-12 -6, -24 -5, -26 -1 C-27 3, -15 5, -2 2 Z" fill="url(#chromGrad)"/>
+    <path d="M2 -1 C12 -6, 24 -5, 26 -1 C27 3, 15 5, 2 2 Z" fill="url(#chromGrad)"/>
+    <path d="M-1 2 C-12 7, -25 14, -22 19 C-19 22, -8 14, 0 5 Z" fill="url(#chromGrad)"/>
+    <path d="M1 2 C12 7, 25 14, 22 19 C19 22, 8 14, 0 5 Z" fill="url(#chromGrad)"/>
+    <circle cx="-1.8" cy="1" r="2.3" fill="#0f172a" stroke="none"/>
+    <circle cx="1.8" cy="1" r="2.3" fill="#0f172a" stroke="none"/>
+  </g>
+
+  <!-- Bottom-left SMALL double chromosome (centromere ~144,192) -->
+  <g transform="translate(144,192) scale(1,-1)" stroke="#312e81" stroke-width="1.2" stroke-linejoin="round">
+    <path d="M-2 -1 C-8 -5, -14 -4, -15 -1 C-16 2, -10 4, -2 2 Z" fill="url(#chromGrad)"/>
+    <path d="M2 -1 C8 -5, 14 -4, 15 -1 C16 2, 10 4, 2 2 Z" fill="url(#chromGrad)"/>
+    <path d="M-1 2 C-8 6, -15 11, -13 15 C-11 18, -5 12, 0 5 Z" fill="url(#chromGrad)"/>
+    <path d="M1 2 C8 6, 15 11, 13 15 C11 18, 5 12, 0 5 Z" fill="url(#chromGrad)"/>
+    <circle cx="-1.5" cy="1" r="2.1" fill="#0f172a" stroke="none"/>
+    <circle cx="1.5" cy="1" r="2.1" fill="#0f172a" stroke="none"/>
+  </g>
+
+  <!-- Bottom-right LARGE double chromosome (centromere ~216,192) -->
+  <g transform="translate(216,192) scale(1,-1)" stroke="#312e81" stroke-width="1.2" stroke-linejoin="round">
+    <path d="M-2 -1 C-12 -6, -24 -5, -26 -1 C-27 3, -15 5, -2 2 Z" fill="url(#chromGrad)"/>
+    <path d="M2 -1 C12 -6, 24 -5, 26 -1 C27 3, 15 5, 2 2 Z" fill="url(#chromGrad)"/>
+    <path d="M-1 2 C-12 7, -25 14, -22 19 C-19 22, -8 14, 0 5 Z" fill="url(#chromGrad)"/>
+    <path d="M1 2 C12 7, 25 14, 22 19 C19 22, 8 14, 0 5 Z" fill="url(#chromGrad)"/>
+    <circle cx="-1.8" cy="1" r="2.3" fill="#0f172a" stroke="none"/>
+    <circle cx="1.8" cy="1" r="2.3" fill="#0f172a" stroke="none"/>
+  </g>
+
+  <!-- Top centrosome & aster -->
+  <g transform="translate(180,54)">
+    <g stroke="#b45309" stroke-width="1.4" stroke-linecap="round">
+      <line x1="0" y1="-16" x2="0" y2="-11"/>
+      <line x1="-10" y1="-13" x2="-7" y2="-9"/>
+      <line x1="10" y1="-13" x2="7" y2="-9"/>
+      <line x1="-16" y1="-5" x2="-11" y2="-3"/>
+      <line x1="16" y1="-5" x2="11" y2="-3"/>
+      <line x1="-17" y1="3" x2="-12" y2="2"/>
+      <line x1="17" y1="3" x2="12" y2="2"/>
+    </g>
+    <circle r="10.5" fill="#fef3c7" stroke="#b45309" stroke-width="1.2"/>
+    <rect x="-5" y="-4" width="9" height="4" rx="1" fill="#d97706" stroke="#78350f" stroke-width="0.9" transform="rotate(-18)"/>
+    <rect x="-3" y="0" width="4" height="9" rx="1" fill="#d97706" stroke="#78350f" stroke-width="0.9" transform="rotate(24)"/>
+  </g>
+
+  <!-- Bottom centrosome & aster -->
+  <g transform="translate(180,246) scale(1,-1)">
+    <g stroke="#b45309" stroke-width="1.4" stroke-linecap="round">
+      <line x1="0" y1="-16" x2="0" y2="-11"/>
+      <line x1="-10" y1="-13" x2="-7" y2="-9"/>
+      <line x1="10" y1="-13" x2="7" y2="-9"/>
+      <line x1="-16" y1="-5" x2="-11" y2="-3"/>
+      <line x1="16" y1="-5" x2="11" y2="-3"/>
+      <line x1="-17" y1="3" x2="-12" y2="2"/>
+      <line x1="17" y1="3" x2="12" y2="2"/>
+    </g>
+    <circle r="10.5" fill="#fef3c7" stroke="#b45309" stroke-width="1.2"/>
+    <rect x="-5" y="-4" width="9" height="4" rx="1" fill="#d97706" stroke="#78350f" stroke-width="0.9" transform="rotate(-18)"/>
+    <rect x="-3" y="0" width="4" height="9" rx="1" fill="#d97706" stroke="#78350f" stroke-width="0.9" transform="rotate(24)"/>
+  </g>
+</svg>

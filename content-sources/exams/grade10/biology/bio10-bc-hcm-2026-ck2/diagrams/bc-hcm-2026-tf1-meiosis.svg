@@ -1,0 +1,233 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 680" width="600" height="680" role="img" aria-labelledby="meiosis-title meiosis-desc">
+  <title id="meiosis-title">Sơ đồ quá trình giảm phân của tế bào 2n = 2</title>
+  <desc id="meiosis-desc">Sơ đồ minh họa quá trình giảm phân bắt đầu từ 1 tế bào có cặp nhiễm sắc thể tương đồng gồm 2 chiếc (sáng và sọc chéo), nhân đôi thành nhiễm sắc thể kép, tiếp hợp và trao đổi chéo ở kì đầu I, xếp hàng và phân li về 2 cực ở giảm phân I tạo 2 tế bào con, sau đó tách chromatid chị em ở giảm phân II tạo 4 tế bào đơn bội khác nhau về tổ hợp đoạn nhiễm sắc thể.</desc>
+  <defs>
+    <pattern id="hatch" width="6" height="6" patternTransform="rotate(45 0 0)" patternUnits="userSpaceOnUse">
+      <rect width="6" height="6" fill="#cbd5e1"/>
+      <line x1="0" y1="0" x2="0" y2="6" stroke="#475569" stroke-width="2.2"/>
+    </pattern>
+    <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="#334155"/>
+    </marker>
+    <marker id="arr-pull" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M 0 1.5 L 8.5 5 L 0 8.5" fill="none" stroke="#1e293b" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+    </marker>
+  </defs>
+
+  <!-- Background -->
+  <rect width="600" height="680" rx="12" fill="#f8fafc" stroke="#e2e8f0"/>
+
+  <!-- Stage 1: Initial diploid cell (2 single homologous chromosomes) -->
+  <ellipse cx="300" cy="50" rx="88" ry="30" fill="#ffffff" stroke="#334155" stroke-width="1.6"/>
+  <!-- Left chromosome (white/light) -->
+  <rect x="285" y="30" width="9" height="40" rx="4.5" fill="#f1f5f9" stroke="#1e293b" stroke-width="1.3"/>
+  <rect x="285" y="46" width="9" height="7" fill="#0f172a"/>
+  <!-- Right chromosome (hatched) -->
+  <rect x="306" y="30" width="9" height="40" rx="4.5" fill="url(#hatch)" stroke="#1e293b" stroke-width="1.3"/>
+  <rect x="306" y="46" width="9" height="7" fill="#0f172a"/>
+
+  <!-- Arrow 1 -> 2 -->
+  <line x1="300" y1="81" x2="300" y2="101" stroke="#334155" stroke-width="1.5" marker-end="url(#arr)"/>
+
+  <!-- Stage 2: Replicated chromosomes (2 double X-shaped) -->
+  <ellipse cx="300" cy="134" rx="88" ry="30" fill="#ffffff" stroke="#334155" stroke-width="1.6"/>
+  <!-- Left X (light) -->
+  <g transform="translate(284,134)">
+    <path d="M -8 -20 C -5 -8 -3 -4 0 0 C 3 -4 5 -8 8 -20" fill="none" stroke="#1e293b" stroke-width="7.5" stroke-linecap="round"/>
+    <path d="M -8 -20 C -5 -8 -3 -4 0 0 C 3 -4 5 -8 8 -20" fill="none" stroke="#f1f5f9" stroke-width="5" stroke-linecap="round"/>
+    <path d="M -8 20 C -5 8 -3 4 0 0 C 3 4 5 8 8 20" fill="none" stroke="#1e293b" stroke-width="7.5" stroke-linecap="round"/>
+    <path d="M -8 20 C -5 8 -3 4 0 0 C 3 4 5 8 8 20" fill="none" stroke="#f1f5f9" stroke-width="5" stroke-linecap="round"/>
+    <circle cx="0" cy="0" r="3.6" fill="#0f172a"/>
+  </g>
+  <!-- Right X (hatched) -->
+  <g transform="translate(316,134)">
+    <path d="M -8 -20 C -5 -8 -3 -4 0 0 C 3 -4 5 -8 8 -20" fill="none" stroke="#1e293b" stroke-width="7.5" stroke-linecap="round"/>
+    <path d="M -8 -20 C -5 -8 -3 -4 0 0 C 3 -4 5 -8 8 -20" fill="none" stroke="url(#hatch)" stroke-width="5" stroke-linecap="round"/>
+    <path d="M -8 20 C -5 8 -3 4 0 0 C 3 4 5 8 8 20" fill="none" stroke="#1e293b" stroke-width="7.5" stroke-linecap="round"/>
+    <path d="M -8 20 C -5 8 -3 4 0 0 C 3 4 5 8 8 20" fill="none" stroke="url(#hatch)" stroke-width="5" stroke-linecap="round"/>
+    <circle cx="0" cy="0" r="3.6" fill="#0f172a"/>
+  </g>
+
+  <!-- Arrow 2 -> 3 -->
+  <line x1="300" y1="165" x2="300" y2="185" stroke="#334155" stroke-width="1.5" marker-end="url(#arr)"/>
+
+  <!-- Stage 3: Crossing over (Prophase I) -->
+  <ellipse cx="300" cy="218" rx="88" ry="30" fill="#ffffff" stroke="#334155" stroke-width="1.6"/>
+  <line x1="300" y1="191" x2="300" y2="245" stroke="#64748b" stroke-width="1.2" stroke-dasharray="4 3"/>
+  <!-- Left X crossing inner bottom arm toward right -->
+  <g transform="translate(287,218)">
+    <path d="M -9 -20 C -6 -8 -3 -4 0 0 C 3 -4 6 -8 9 -20" fill="none" stroke="#1e293b" stroke-width="7.5" stroke-linecap="round"/>
+    <path d="M -9 -20 C -6 -8 -3 -4 0 0 C 3 -4 6 -8 9 -20" fill="none" stroke="#f1f5f9" stroke-width="5" stroke-linecap="round"/>
+    <path d="M -9 20 C -6 8 -3 4 0 0" fill="none" stroke="#1e293b" stroke-width="7.5" stroke-linecap="round"/>
+    <path d="M -9 20 C -6 8 -3 4 0 0" fill="none" stroke="#f1f5f9" stroke-width="5" stroke-linecap="round"/>
+    <!-- crossed arm -->
+    <path d="M 0 0 C 4 5 11 10 17 18" fill="none" stroke="#1e293b" stroke-width="7.5" stroke-linecap="round"/>
+    <path d="M 0 0 C 4 5 11 10 17 18" fill="none" stroke="#f1f5f9" stroke-width="5" stroke-linecap="round"/>
+    <circle cx="0" cy="0" r="3.6" fill="#0f172a"/>
+  </g>
+  <!-- Right X crossing inner bottom arm toward left -->
+  <g transform="translate(313,218)">
+    <path d="M -9 -20 C -6 -8 -3 -4 0 0 C 3 -4 6 -8 9 -20" fill="none" stroke="#1e293b" stroke-width="7.5" stroke-linecap="round"/>
+    <path d="M -9 -20 C -6 -8 -3 -4 0 0 C 3 -4 6 -8 9 -20" fill="none" stroke="url(#hatch)" stroke-width="5" stroke-linecap="round"/>
+    <path d="M 9 20 C 6 8 3 4 0 0" fill="none" stroke="#1e293b" stroke-width="7.5" stroke-linecap="round"/>
+    <path d="M 9 20 C 6 8 3 4 0 0" fill="none" stroke="url(#hatch)" stroke-width="5" stroke-linecap="round"/>
+    <!-- crossed arm over -->
+    <path d="M 0 0 C -4 5 -11 10 -17 18" fill="none" stroke="#1e293b" stroke-width="7.5" stroke-linecap="round"/>
+    <path d="M 0 0 C -4 5 -11 10 -17 18" fill="none" stroke="url(#hatch)" stroke-width="5" stroke-linecap="round"/>
+    <circle cx="0" cy="0" r="3.6" fill="#0f172a"/>
+  </g>
+
+  <!-- Arrow 3 -> 4 -->
+  <line x1="300" y1="249" x2="300" y2="269" stroke="#334155" stroke-width="1.5" marker-end="url(#arr)"/>
+
+  <!-- Stage 4: Post crossing-over (recombinant inner chromatids) -->
+  <ellipse cx="300" cy="302" rx="88" ry="30" fill="#ffffff" stroke="#334155" stroke-width="1.6"/>
+  <!-- Left X (inner bottom tip hatched) -->
+  <g transform="translate(284,302)">
+    <path d="M -8 -20 C -5 -8 -3 -4 0 0 C 3 -4 5 -8 8 -20" fill="none" stroke="#1e293b" stroke-width="7.5" stroke-linecap="round"/>
+    <path d="M -8 -20 C -5 -8 -3 -4 0 0 C 3 -4 5 -8 8 -20" fill="none" stroke="#f1f5f9" stroke-width="5" stroke-linecap="round"/>
+    <path d="M -8 20 C -5 8 -3 4 0 0" fill="none" stroke="#1e293b" stroke-width="7.5" stroke-linecap="round"/>
+    <path d="M -8 20 C -5 8 -3 4 0 0" fill="none" stroke="#f1f5f9" stroke-width="5" stroke-linecap="round"/>
+    <path d="M 0 0 C 3 4 5 8 8 20" fill="none" stroke="#1e293b" stroke-width="7.5" stroke-linecap="round"/>
+    <path d="M 0 0 C 3 4 4 7 6 12" fill="none" stroke="#f1f5f9" stroke-width="5" stroke-linecap="round"/>
+    <path d="M 6 12 C 6.8 14.8 7.5 17.5 8 20" fill="none" stroke="url(#hatch)" stroke-width="5" stroke-linecap="round"/>
+    <circle cx="0" cy="0" r="3.6" fill="#0f172a"/>
+  </g>
+  <!-- Right X (inner bottom tip light) -->
+  <g transform="translate(316,302)">
+    <path d="M -8 -20 C -5 -8 -3 -4 0 0 C 3 -4 5 -8 8 -20" fill="none" stroke="#1e293b" stroke-width="7.5" stroke-linecap="round"/>
+    <path d="M -8 -20 C -5 -8 -3 -4 0 0 C 3 -4 5 -8 8 -20" fill="none" stroke="url(#hatch)" stroke-width="5" stroke-linecap="round"/>
+    <path d="M 8 20 C 5 8 3 4 0 0" fill="none" stroke="#1e293b" stroke-width="7.5" stroke-linecap="round"/>
+    <path d="M 8 20 C 5 8 3 4 0 0" fill="none" stroke="url(#hatch)" stroke-width="5" stroke-linecap="round"/>
+    <path d="M 0 0 C -3 4 -5 8 -8 20" fill="none" stroke="#1e293b" stroke-width="7.5" stroke-linecap="round"/>
+    <path d="M 0 0 C -3 4 -4 7 -6 12" fill="none" stroke="url(#hatch)" stroke-width="5" stroke-linecap="round"/>
+    <path d="M -6 12 C -6.8 14.8 -7.5 17.5 -8 20" fill="none" stroke="#f1f5f9" stroke-width="5" stroke-linecap="round"/>
+    <circle cx="0" cy="0" r="3.6" fill="#0f172a"/>
+  </g>
+
+  <!-- Arrow 4 -> 5 -->
+  <line x1="300" y1="333" x2="300" y2="353" stroke="#334155" stroke-width="1.5" marker-end="url(#arr)"/>
+
+  <!-- Stage 5: Anaphase I / separating homologs -->
+  <ellipse cx="300" cy="386" rx="96" ry="30" fill="#ffffff" stroke="#334155" stroke-width="1.6"/>
+  <line x1="300" y1="358" x2="300" y2="414" stroke="#64748b" stroke-width="1.2" stroke-dasharray="4 3"/>
+  <line x1="258" y1="386" x2="216" y2="386" stroke="#1e293b" stroke-width="1.6" marker-end="url(#arr-pull)"/>
+  <line x1="342" y1="386" x2="384" y2="386" stroke="#1e293b" stroke-width="1.6" marker-end="url(#arr-pull)"/>
+  <!-- Left X -->
+  <g transform="translate(279,386)">
+    <path d="M -7 -19 C -4 -8 -2.5 -4 0 0 C 2.5 -4 4 -8 7 -19" fill="none" stroke="#1e293b" stroke-width="7" stroke-linecap="round"/>
+    <path d="M -7 -19 C -4 -8 -2.5 -4 0 0 C 2.5 -4 4 -8 7 -19" fill="none" stroke="#f1f5f9" stroke-width="4.6" stroke-linecap="round"/>
+    <path d="M -7 19 C -4 8 -2.5 4 0 0" fill="none" stroke="#1e293b" stroke-width="7" stroke-linecap="round"/>
+    <path d="M -7 19 C -4 8 -2.5 4 0 0" fill="none" stroke="#f1f5f9" stroke-width="4.6" stroke-linecap="round"/>
+    <path d="M 0 0 C 2.5 4 4 8 7 19" fill="none" stroke="#1e293b" stroke-width="7" stroke-linecap="round"/>
+    <path d="M 0 0 C 2.5 4 3.5 7 5 11" fill="none" stroke="#f1f5f9" stroke-width="4.6" stroke-linecap="round"/>
+    <path d="M 5 11 C 5.8 13.8 6.5 16.5 7 19" fill="none" stroke="url(#hatch)" stroke-width="4.6" stroke-linecap="round"/>
+    <circle cx="0" cy="0" r="3.4" fill="#0f172a"/>
+  </g>
+  <!-- Right X -->
+  <g transform="translate(321,386)">
+    <path d="M -7 -19 C -4 -8 -2.5 -4 0 0 C 2.5 -4 4 -8 7 -19" fill="none" stroke="#1e293b" stroke-width="7" stroke-linecap="round"/>
+    <path d="M -7 -19 C -4 -8 -2.5 -4 0 0 C 2.5 -4 4 -8 7 -19" fill="none" stroke="url(#hatch)" stroke-width="4.6" stroke-linecap="round"/>
+    <path d="M 7 19 C 4 8 2.5 4 0 0" fill="none" stroke="#1e293b" stroke-width="7" stroke-linecap="round"/>
+    <path d="M 7 19 C 4 8 2.5 4 0 0" fill="none" stroke="url(#hatch)" stroke-width="4.6" stroke-linecap="round"/>
+    <path d="M 0 0 C -2.5 4 -4 8 -7 19" fill="none" stroke="#1e293b" stroke-width="7" stroke-linecap="round"/>
+    <path d="M 0 0 C -2.5 4 -3.5 7 -5 11" fill="none" stroke="url(#hatch)" stroke-width="4.6" stroke-linecap="round"/>
+    <path d="M -5 11 C -5.8 13.8 -6.5 16.5 -7 19" fill="none" stroke="#f1f5f9" stroke-width="4.6" stroke-linecap="round"/>
+    <circle cx="0" cy="0" r="3.4" fill="#0f172a"/>
+  </g>
+
+  <!-- Branch arrows from 5 -> 6L and 6R -->
+  <path d="M 300 417 L 300 429 L 175 446" fill="none" stroke="#334155" stroke-width="1.5" marker-end="url(#arr)"/>
+  <path d="M 300 429 L 425 446" fill="none" stroke="#334155" stroke-width="1.5" marker-end="url(#arr)"/>
+
+  <!-- Stage 6: Two secondary cells (n kép) -->
+  <!-- Left secondary cell -->
+  <ellipse cx="165" cy="482" rx="68" ry="27" fill="#ffffff" stroke="#334155" stroke-width="1.6"/>
+  <g transform="translate(165,482)">
+    <path d="M -7 -18 C -4 -7 -2.5 -3 0 0 C 2.5 -3 4 -7 7 -18" fill="none" stroke="#1e293b" stroke-width="7" stroke-linecap="round"/>
+    <path d="M -7 -18 C -4 -7 -2.5 -3 0 0 C 2.5 -3 4 -7 7 -18" fill="none" stroke="#f1f5f9" stroke-width="4.5" stroke-linecap="round"/>
+    <path d="M -7 18 C -4 7 -2.5 3 0 0" fill="none" stroke="#1e293b" stroke-width="7" stroke-linecap="round"/>
+    <path d="M -7 18 C -4 7 -2.5 3 0 0" fill="none" stroke="#f1f5f9" stroke-width="4.5" stroke-linecap="round"/>
+    <path d="M 0 0 C 2.5 3 4 7 7 18" fill="none" stroke="#1e293b" stroke-width="7" stroke-linecap="round"/>
+    <path d="M 0 0 C 2.5 3 3.5 6 5 10" fill="none" stroke="#f1f5f9" stroke-width="4.5" stroke-linecap="round"/>
+    <path d="M 5 10 C 5.8 13 6.5 15.5 7 18" fill="none" stroke="url(#hatch)" stroke-width="4.5" stroke-linecap="round"/>
+    <circle cx="0" cy="0" r="3.4" fill="#0f172a"/>
+  </g>
+
+  <!-- Right secondary cell -->
+  <ellipse cx="435" cy="482" rx="68" ry="27" fill="#ffffff" stroke="#334155" stroke-width="1.6"/>
+  <g transform="translate(435,482)">
+    <path d="M -7 -18 C -4 -7 -2.5 -3 0 0 C 2.5 -3 4 -7 7 -18" fill="none" stroke="#1e293b" stroke-width="7" stroke-linecap="round"/>
+    <path d="M -7 -18 C -4 -7 -2.5 -3 0 0 C 2.5 -3 4 -7 7 -18" fill="none" stroke="url(#hatch)" stroke-width="4.5" stroke-linecap="round"/>
+    <path d="M 7 18 C 4 7 2.5 3 0 0" fill="none" stroke="#1e293b" stroke-width="7" stroke-linecap="round"/>
+    <path d="M 7 18 C 4 7 2.5 3 0 0" fill="none" stroke="url(#hatch)" stroke-width="4.5" stroke-linecap="round"/>
+    <path d="M 0 0 C -2.5 3 -4 7 -7 18" fill="none" stroke="#1e293b" stroke-width="7" stroke-linecap="round"/>
+    <path d="M 0 0 C -2.5 3 -3.5 6 -5 10" fill="none" stroke="url(#hatch)" stroke-width="4.5" stroke-linecap="round"/>
+    <path d="M -5 10 C -5.8 13 -6.5 15.5 -7 18" fill="none" stroke="#f1f5f9" stroke-width="4.5" stroke-linecap="round"/>
+    <circle cx="0" cy="0" r="3.4" fill="#0f172a"/>
+  </g>
+
+  <!-- Arrows 6 -> 7 -->
+  <line x1="165" y1="510" x2="165" y2="525" stroke="#334155" stroke-width="1.5" marker-end="url(#arr)"/>
+  <line x1="435" y1="510" x2="435" y2="525" stroke="#334155" stroke-width="1.5" marker-end="url(#arr)"/>
+
+  <!-- Stage 7: Meiosis II separating sister chromatids -->
+  <!-- Left -->
+  <ellipse cx="165" cy="555" rx="68" ry="27" fill="#ffffff" stroke="#334155" stroke-width="1.6"/>
+  <line x1="145" y1="555" x2="108" y2="555" stroke="#1e293b" stroke-width="1.5" marker-end="url(#arr-pull)"/>
+  <line x1="185" y1="555" x2="222" y2="555" stroke="#1e293b" stroke-width="1.5" marker-end="url(#arr-pull)"/>
+  <g transform="translate(165,555)">
+    <path d="M -7 -18 C -4 -7 -2.5 -3 0 0 C 2.5 -3 4 -7 7 -18" fill="none" stroke="#1e293b" stroke-width="7" stroke-linecap="round"/>
+    <path d="M -7 -18 C -4 -7 -2.5 -3 0 0 C 2.5 -3 4 -7 7 -18" fill="none" stroke="#f1f5f9" stroke-width="4.5" stroke-linecap="round"/>
+    <path d="M -7 18 C -4 7 -2.5 3 0 0" fill="none" stroke="#1e293b" stroke-width="7" stroke-linecap="round"/>
+    <path d="M -7 18 C -4 7 -2.5 3 0 0" fill="none" stroke="#f1f5f9" stroke-width="4.5" stroke-linecap="round"/>
+    <path d="M 0 0 C 2.5 3 4 7 7 18" fill="none" stroke="#1e293b" stroke-width="7" stroke-linecap="round"/>
+    <path d="M 0 0 C 2.5 3 3.5 6 5 10" fill="none" stroke="#f1f5f9" stroke-width="4.5" stroke-linecap="round"/>
+    <path d="M 5 10 C 5.8 13 6.5 15.5 7 18" fill="none" stroke="url(#hatch)" stroke-width="4.5" stroke-linecap="round"/>
+    <circle cx="0" cy="0" r="3.4" fill="#0f172a"/>
+  </g>
+
+  <!-- Right -->
+  <ellipse cx="435" cy="555" rx="68" ry="27" fill="#ffffff" stroke="#334155" stroke-width="1.6"/>
+  <line x1="415" y1="555" x2="378" y2="555" stroke="#1e293b" stroke-width="1.5" marker-end="url(#arr-pull)"/>
+  <line x1="455" y1="555" x2="492" y2="555" stroke="#1e293b" stroke-width="1.5" marker-end="url(#arr-pull)"/>
+  <g transform="translate(435,555)">
+    <path d="M -7 -18 C -4 -7 -2.5 -3 0 0 C 2.5 -3 4 -7 7 -18" fill="none" stroke="#1e293b" stroke-width="7" stroke-linecap="round"/>
+    <path d="M -7 -18 C -4 -7 -2.5 -3 0 0 C 2.5 -3 4 -7 7 -18" fill="none" stroke="url(#hatch)" stroke-width="4.5" stroke-linecap="round"/>
+    <path d="M 7 18 C 4 7 2.5 3 0 0" fill="none" stroke="#1e293b" stroke-width="7" stroke-linecap="round"/>
+    <path d="M 7 18 C 4 7 2.5 3 0 0" fill="none" stroke="url(#hatch)" stroke-width="4.5" stroke-linecap="round"/>
+    <path d="M 0 0 C -2.5 3 -4 7 -7 18" fill="none" stroke="#1e293b" stroke-width="7" stroke-linecap="round"/>
+    <path d="M 0 0 C -2.5 3 -3.5 6 -5 10" fill="none" stroke="url(#hatch)" stroke-width="4.5" stroke-linecap="round"/>
+    <path d="M -5 10 C -5.8 13 -6.5 15.5 -7 18" fill="none" stroke="#f1f5f9" stroke-width="4.5" stroke-linecap="round"/>
+    <circle cx="0" cy="0" r="3.4" fill="#0f172a"/>
+  </g>
+
+  <!-- Branch arrows 7 -> 8 (4 gametes) -->
+  <path d="M 165 583 L 165 594 L 94 606" fill="none" stroke="#334155" stroke-width="1.5" marker-end="url(#arr)"/>
+  <path d="M 165 594 L 236 606" fill="none" stroke="#334155" stroke-width="1.5" marker-end="url(#arr)"/>
+  <path d="M 435 583 L 435 594 L 364 606" fill="none" stroke="#334155" stroke-width="1.5" marker-end="url(#arr)"/>
+  <path d="M 435 594 L 506 606" fill="none" stroke="#334155" stroke-width="1.5" marker-end="url(#arr)"/>
+
+  <!-- Stage 8: 4 Haploid cells -->
+  <!-- Cell 1: non-recombinant light -->
+  <ellipse cx="90" cy="638" rx="60" ry="26" fill="#ffffff" stroke="#334155" stroke-width="1.6"/>
+  <rect x="85.5" y="619" width="9" height="38" rx="4.5" fill="#f1f5f9" stroke="#1e293b" stroke-width="1.3"/>
+  <rect x="85.5" y="635" width="9" height="6.5" fill="#0f172a"/>
+
+  <!-- Cell 2: recombinant light + hatched bottom tip -->
+  <ellipse cx="235" cy="638" rx="60" ry="26" fill="#ffffff" stroke="#334155" stroke-width="1.6"/>
+  <rect x="230.5" y="619" width="9" height="38" rx="4.5" fill="#f1f5f9" stroke="#1e293b" stroke-width="1.3"/>
+  <path d="M 230.5 647 H 239.5 V 652.5 A 4.5 4.5 0 0 1 230.5 652.5 Z" fill="url(#hatch)" stroke="#1e293b" stroke-width="1.1"/>
+  <rect x="230.5" y="635" width="9" height="6.5" fill="#0f172a"/>
+
+  <!-- Cell 3: recombinant hatched + light bottom tip -->
+  <ellipse cx="365" cy="638" rx="60" ry="26" fill="#ffffff" stroke="#334155" stroke-width="1.6"/>
+  <rect x="360.5" y="619" width="9" height="38" rx="4.5" fill="url(#hatch)" stroke="#1e293b" stroke-width="1.3"/>
+  <path d="M 360.5 647 H 369.5 V 652.5 A 4.5 4.5 0 0 1 360.5 652.5 Z" fill="#f1f5f9" stroke="#1e293b" stroke-width="1.1"/>
+  <rect x="360.5" y="635" width="9" height="6.5" fill="#0f172a"/>
+
+  <!-- Cell 4: non-recombinant hatched -->
+  <ellipse cx="510" cy="638" rx="60" ry="26" fill="#ffffff" stroke="#334155" stroke-width="1.6"/>
+  <rect x="505.5" y="619" width="9" height="38" rx="4.5" fill="url(#hatch)" stroke="#1e293b" stroke-width="1.3"/>
+  <rect x="505.5" y="635" width="9" height="6.5" fill="#0f172a"/>
+</svg>

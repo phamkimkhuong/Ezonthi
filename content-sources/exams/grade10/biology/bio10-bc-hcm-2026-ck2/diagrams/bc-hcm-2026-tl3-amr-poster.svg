@@ -1,0 +1,96 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" width="640" height="360" role="img" aria-labelledby="amr-title amr-desc">
+  <title id="amr-title">Áp phích tuyên truyền phòng, chống kháng thuốc kháng sinh</title>
+  <desc id="amr-desc">Áp phích tuyên truyền trên nền xanh dương có hình vỉ thuốc và các viên kháng sinh vương vãi, thông điệp chính: Tỷ lệ kháng thuốc ở Việt Nam ở mức cao; khẩu hiệu: Hãy dùng kháng sinh đúng cách vì tương lai của chính chúng ta — Thông điệp Tuần lễ truyền thông phòng, chống kháng thuốc (18/11 đến 24/11/2020).</desc>
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#60cdf0"/>
+      <stop offset="100%" stop-color="#7dd9f7"/>
+    </linearGradient>
+    <filter id="sh" x="-15%" y="-15%" width="140%" height="140%">
+      <feDropShadow dx="2" dy="4" stdDeviation="3" flood-color="#0369a1" flood-opacity="0.22"/>
+    </filter>
+  </defs>
+
+  <!-- Outer card -->
+  <rect width="640" height="360" rx="12" fill="#f8fafc" stroke="#cbd5e1"/>
+  <!-- Upper blue poster area -->
+  <rect x="20" y="18" width="600" height="228" rx="8" fill="url(#sky)"/>
+
+  <!-- Blister pack on left -->
+  <g transform="translate(26,38) rotate(12)" filter="url(#sh)">
+    <rect x="0" y="0" width="128" height="72" rx="8" fill="#cbd5e1" fill-opacity="0.92" stroke="#94a3b8" stroke-width="1.5"/>
+    <!-- 4x2 blue-white capsules inside blister -->
+    <g>
+      <rect x="10" y="11" width="22" height="19" rx="9" fill="#0ea5e9" stroke="#e2e8f0" stroke-width="1.5"/>
+      <rect x="10" y="21" width="22" height="9" rx="4.5" fill="#f8fafc"/>
+      <rect x="38" y="11" width="22" height="19" rx="9" fill="#0ea5e9" stroke="#e2e8f0" stroke-width="1.5"/>
+      <rect x="38" y="21" width="22" height="9" rx="4.5" fill="#f8fafc"/>
+      <rect x="66" y="11" width="22" height="19" rx="9" fill="#0ea5e9" stroke="#e2e8f0" stroke-width="1.5"/>
+      <rect x="66" y="21" width="22" height="9" rx="4.5" fill="#f8fafc"/>
+      <rect x="94" y="11" width="22" height="19" rx="9" fill="#0ea5e9" stroke="#e2e8f0" stroke-width="1.5"/>
+      <rect x="94" y="21" width="22" height="9" rx="4.5" fill="#f8fafc"/>
+
+      <rect x="10" y="40" width="22" height="19" rx="9" fill="#0284c7" stroke="#e2e8f0" stroke-width="1.5"/>
+      <rect x="10" y="50" width="22" height="9" rx="4.5" fill="#f8fafc"/>
+      <rect x="38" y="40" width="22" height="19" rx="9" fill="#0284c7" stroke="#e2e8f0" stroke-width="1.5"/>
+      <rect x="38" y="50" width="22" height="9" rx="4.5" fill="#f8fafc"/>
+      <rect x="66" y="40" width="22" height="19" rx="9" fill="#0284c7" stroke="#e2e8f0" stroke-width="1.5"/>
+      <rect x="66" y="50" width="22" height="9" rx="4.5" fill="#f8fafc"/>
+      <rect x="94" y="40" width="22" height="19" rx="9" fill="#0284c7" stroke="#e2e8f0" stroke-width="1.5"/>
+      <rect x="94" y="50" width="22" height="9" rx="4.5" fill="#f8fafc"/>
+    </g>
+  </g>
+
+  <!-- Scattered pills & capsules (vector illustration) -->
+  <g filter="url(#sh)">
+    <!-- Red/cream capsule -->
+    <g transform="translate(260,55) rotate(-25)">
+      <rect x="-20" y="-8" width="40" height="16" rx="8" fill="#fef3c7"/>
+      <path d="M -20 0 A 8 8 0 0 1 -12 -8 H 0 V 8 H -12 A 8 8 0 0 1 -20 0 Z" fill="#881337"/>
+    </g>
+    <!-- Red/white capsule -->
+    <g transform="translate(335,78) rotate(18)">
+      <rect x="-20" y="-8" width="40" height="16" rx="8" fill="#f8fafc"/>
+      <path d="M 0 -8 H 12 A 8 8 0 0 1 20 0 A 8 8 0 0 1 12 8 H 0 Z" fill="#9f1239"/>
+    </g>
+    <!-- Orange oblong tablet -->
+    <g transform="translate(225,88) rotate(-8)">
+      <rect x="-15" y="-7.5" width="30" height="15" rx="7.5" fill="#fb923c" stroke="#fed7aa" stroke-width="1"/>
+    </g>
+    <!-- Orange tablet right -->
+    <g transform="translate(302,102) rotate(32)">
+      <rect x="-14" y="-7" width="28" height="14" rx="7" fill="#f97316" stroke="#fed7aa" stroke-width="1"/>
+    </g>
+    <!-- White round tablets -->
+    <ellipse cx="192" cy="112" rx="12" ry="8" fill="#ffffff" stroke="#e2e8f0" stroke-width="1"/>
+    <ellipse cx="264" cy="108" rx="11" ry="7.5" fill="#ffffff" stroke="#e2e8f0" stroke-width="1"/>
+    <ellipse cx="366" cy="54" rx="11" ry="7.5" fill="#ecfdf5" stroke="#d1fae5" stroke-width="1"/>
+    <ellipse cx="395" cy="96" rx="11" ry="7.5" fill="#ffffff" stroke="#e2e8f0" stroke-width="1"/>
+    <!-- Dark burgundy/cream capsule far right -->
+    <g transform="translate(505,60) rotate(-42)">
+      <rect x="-18" y="-7.5" width="36" height="15" rx="7.5" fill="#fef3c7"/>
+      <path d="M 0 -7.5 H 10.5 A 7.5 7.5 0 0 1 18 0 A 7.5 7.5 0 0 1 10.5 7.5 H 0 Z" fill="#7f1d1d"/>
+    </g>
+    <!-- Teal/white capsule -->
+    <g transform="translate(310,48) rotate(12)">
+      <rect x="-16" y="-6.5" width="32" height="13" rx="6.5" fill="#f8fafc"/>
+      <path d="M -16 0 A 6.5 6.5 0 0 1 -9.5 -6.5 H 0 V 6.5 H -9.5 A 6.5 6.5 0 0 1 -16 0 Z" fill="#0d9488"/>
+    </g>
+    <!-- Green/white tablet -->
+    <g transform="translate(215,52) rotate(40)">
+      <rect x="-12" y="-6" width="24" height="12" rx="6" fill="#bbf7d0" stroke="#86efac" stroke-width="1"/>
+    </g>
+    <!-- Blue tablet -->
+    <ellipse cx="352" cy="108" rx="10" ry="7" fill="#fef9c3" stroke="#fde68a" stroke-width="1"/>
+  </g>
+
+  <!-- Main poster headline -->
+  <text x="320" y="176" text-anchor="middle" font-family="Arial, sans-serif" font-size="33" font-weight="800" fill="#0b4f6c" letter-spacing="0.5">TỶ LỆ KHÁNG THUỐC</text>
+  <text x="320" y="218" text-anchor="middle" font-family="Arial, sans-serif" font-size="33" font-weight="800" fill="#0b4f6c" letter-spacing="0.5">Ở VIỆT NAM Ở MỨC CAO</text>
+
+  <!-- Bottom banner -->
+  <rect x="20" y="252" width="600" height="90" rx="8" fill="#dbeafe" stroke="#bfdbfe"/>
+  <text x="320" y="284" text-anchor="middle" font-family="Arial, sans-serif" font-size="18.5" font-weight="700" fill="#0f172a">“Hãy dùng kháng sinh đúng cách vì tương lai của chính chúng ta”</text>
+  <text x="320" y="309" text-anchor="middle" font-family="Arial, sans-serif" font-size="13.5" font-style="italic" fill="#334155">Thông điệp Tuần lễ truyền thông phòng, chống kháng thuốc</text>
+  <text x="320" y="328" text-anchor="middle" font-family="Arial, sans-serif" font-size="13.5" font-style="italic" fill="#334155">(18/11 đến 24/11/2020)</text>
+</svg>

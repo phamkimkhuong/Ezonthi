@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 310" width="640" height="310" role="img" aria-labelledby="growth-title growth-desc">
+  <title id="growth-title">Đường cong sinh trưởng của quần thể vi khuẩn trong nuôi cấy không liên tục</title>
+  <desc id="growth-desc">Đồ thị thể hiện log hoá của tế bào vi khuẩn sống theo thời gian trong môi trường nuôi cấy không liên tục gồm 4 giai đoạn: (1) đi ngang ở mức thấp, (2) tăng mạnh theo đường dốc lên, (3) duy trì gần như nằm ngang ở mức cao, (4) giảm dần về cuối.</desc>
+  <defs>
+    <marker id="axis-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#0f172a" />
+    </marker>
+  </defs>
+
+  <rect width="640" height="310" rx="12" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1" />
+
+  <!-- Subtle horizontal guide gridlines -->
+  <line x1="72" y1="74" x2="585" y2="74" stroke="#e2e8f0" stroke-width="1" stroke-dasharray="3 4" />
+  <line x1="72" y1="150" x2="585" y2="150" stroke="#e2e8f0" stroke-width="1" stroke-dasharray="3 4" />
+  <line x1="72" y1="218" x2="585" y2="218" stroke="#e2e8f0" stroke-width="1" stroke-dasharray="3 4" />
+
+  <!-- Dashed vertical phase separators -->
+  <line x1="112" y1="218" x2="112" y2="262" stroke="#475569" stroke-width="1.6" stroke-dasharray="6 5" />
+  <line x1="228" y1="74" x2="228" y2="262" stroke="#475569" stroke-width="1.6" stroke-dasharray="6 5" />
+  <line x1="490" y1="74" x2="490" y2="262" stroke="#475569" stroke-width="1.6" stroke-dasharray="6 5" />
+
+  <!-- Growth curve -->
+  <path
+    d="M 72 218 L 112 218 C 122 218 128 210 138 196 L 216 86 C 222 77 225 74 236 74 C 310 71 415 71 482 74 C 492 74 498 78 508 86 L 575 152"
+    fill="none"
+    stroke="#1e293b"
+    stroke-width="2.8"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
+
+  <!-- Axes -->
+  <line x1="72" y1="262" x2="600" y2="262" stroke="#0f172a" stroke-width="2.2" marker-end="url(#axis-arrow)" />
+  <line x1="72" y1="262" x2="72" y2="26" stroke="#0f172a" stroke-width="2.2" marker-end="url(#axis-arrow)" />
+
+  <!-- Phase labels -->
+  <g font-family="Arial, 'DejaVu Sans', sans-serif" font-size="16" font-weight="700" fill="#0f172a" text-anchor="middle">
+    <text x="92" y="200">(1)</text>
+    <text x="155" y="132">(2)</text>
+    <text x="359" y="56">(3)</text>
+    <text x="546" y="102">(4)</text>
+  </g>
+
+  <!-- Axis titles -->
+  <text
+    x="38"
+    y="148"
+    transform="rotate(-90 38 148)"
+    text-anchor="middle"
+    font-family="Arial, 'DejaVu Sans', sans-serif"
+    font-size="14"
+    font-weight="600"
+    fill="#0f172a"
+  >Log hoá của tế bào vi khuẩn sống</text>
+
+  <text
+    x="572"
+    y="289"
+    text-anchor="middle"
+    font-family="Arial, 'DejaVu Sans', sans-serif"
+    font-size="14"
+    font-weight="600"
+    fill="#0f172a"
+  >Thời gian</text>
+</svg>

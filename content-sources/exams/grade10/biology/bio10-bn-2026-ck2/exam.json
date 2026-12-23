@@ -1,0 +1,1438 @@
+{
+  "schemaVersion": "1.0.0",
+  "exam": {
+    "id": "bio10-bn-2026-ck2",
+    "subjectId": "biology",
+    "title": "Kiểm tra Cuối học kỳ II",
+    "duration": 45,
+    "kind": "final",
+    "focus": "mixed",
+    "semester": 2,
+    "province": "Bắc Ninh",
+    "sourceOrganization": "Sở GD&ĐT Bắc Ninh",
+    "academicYear": "2025–2026",
+    "formCode": "4001",
+    "examOrigin": "official_reference",
+    "seriesOrder": 1,
+    "scopeTopicIds": [
+      "bio10-t4",
+      "bio10-t6"
+    ],
+    "totalPoints": 10,
+    "blueprintId": "bio10-blueprint-bn-2026-ck2",
+    "assessmentVersion": "1.0.0",
+    "resultReleasePolicy": "after_submit",
+    "sourceDocuments": [
+      {
+        "id": "page-1",
+        "label": "Trang 1",
+        "path": "exams/grade10/biology/bio10-bn-2026-ck2/page-1.webp",
+        "kind": "exam_page",
+        "pageNumber": 1
+      },
+      {
+        "id": "page-2",
+        "label": "Trang 2",
+        "path": "exams/grade10/biology/bio10-bn-2026-ck2/page-2.webp",
+        "kind": "exam_page",
+        "pageNumber": 2
+      },
+      {
+        "id": "page-3",
+        "label": "Trang 3",
+        "path": "exams/grade10/biology/bio10-bn-2026-ck2/page-3.webp",
+        "kind": "exam_page",
+        "pageNumber": 3
+      },
+      {
+        "id": "page-4",
+        "label": "Trang 4",
+        "path": "exams/grade10/biology/bio10-bn-2026-ck2/page-4.webp",
+        "kind": "exam_page",
+        "pageNumber": 4
+      }
+    ],
+    "instructions": [
+      "Thời gian làm bài: 45 phút (Đề kiểm tra chính thức Sở GD&ĐT Bắc Ninh, Mã đề 4001).",
+      "A. Trắc nghiệm (7,0 điểm): Phần I gồm 18 câu nhiều lựa chọn (4,5 điểm, mỗi câu đúng 0,25 điểm), Phần II gồm 2 câu Đúng/Sai (2,0 điểm — theo HDC Sở, mỗi lệnh hỏi đúng được 0,25 điểm), Phần III gồm 2 câu trả lời ngắn (0,5 điểm, mỗi câu đúng 0,25 điểm).",
+      "B. Tự luận (3,0 điểm): 2 câu (Câu 1: 1,0 điểm; Câu 2: 2,0 điểm), chấm đối chiếu theo từng ý của Hướng dẫn chấm chính thức."
+    ],
+    "questionIds": [
+      "bio10-bn-2026-ck2-q01",
+      "bio10-bn-2026-ck2-q02",
+      "bio10-bn-2026-ck2-q03",
+      "bio10-bn-2026-ck2-q04",
+      "bio10-bn-2026-ck2-q05",
+      "bio10-bn-2026-ck2-q06",
+      "bio10-bn-2026-ck2-q07",
+      "bio10-bn-2026-ck2-q08",
+      "bio10-bn-2026-ck2-q09",
+      "bio10-bn-2026-ck2-q10",
+      "bio10-bn-2026-ck2-q11",
+      "bio10-bn-2026-ck2-q12",
+      "bio10-bn-2026-ck2-q13",
+      "bio10-bn-2026-ck2-q14",
+      "bio10-bn-2026-ck2-q15",
+      "bio10-bn-2026-ck2-q16",
+      "bio10-bn-2026-ck2-q17",
+      "bio10-bn-2026-ck2-q18",
+      "bio10-bn-2026-ck2-q19",
+      "bio10-bn-2026-ck2-q20",
+      "bio10-bn-2026-ck2-q21",
+      "bio10-bn-2026-ck2-q22",
+      "bio10-bn-2026-ck2-q23",
+      "bio10-bn-2026-ck2-q24"
+    ],
+    "createdAt": "2026-12-23T00:00:00.000Z",
+    "dataSource": "r2",
+    "externalDataPath": "exams/grade10/biology/bio10-bn-2026-ck2/exam.json"
+  },
+  "blueprint": {
+    "id": "bio10-blueprint-bn-2026-ck2",
+    "subjectId": "biology",
+    "title": "Kiểm tra Cuối học kỳ II – Sở GD&ĐT Bắc Ninh, Bắc Ninh (2025–2026)",
+    "kind": "final",
+    "focus": "mixed",
+    "semester": 2,
+    "duration": 45,
+    "totalPoints": 10,
+    "scopeTopicIds": [
+      "bio10-t4",
+      "bio10-t6"
+    ],
+    "topicWeights": {
+      "bio10-t4": 0.375,
+      "bio10-t6": 0.625
+    },
+    "outcomeIds": [
+      "BIO10-M4-O05",
+      "BIO10-M4-O06",
+      "BIO10-M4-O07",
+      "BIO10-M6-O01",
+      "BIO10-M6-O02",
+      "BIO10-M6-O03",
+      "BIO10-M6-O04",
+      "BIO10-M6-O05",
+      "BIO10-M6-O08",
+      "BIO10-M6-O09"
+    ],
+    "competencyWeights": {
+      "biological_cognition": 0.625,
+      "biological_inquiry": 0.225,
+      "biological_application": 0.15
+    },
+    "difficultyWeights": {
+      "easy": 0.375,
+      "medium": 0.325,
+      "hard": 0.3
+    },
+    "sections": [
+      {
+        "id": "mcq",
+        "title": "Phần I. Câu hỏi trắc nghiệm nhiều phương án lựa chọn",
+        "itemCount": 18,
+        "points": 4.5,
+        "responseType": "multiple_choice"
+      },
+      {
+        "id": "tf",
+        "title": "Phần II. Câu trắc nghiệm đúng, sai",
+        "itemCount": 2,
+        "points": 2,
+        "responseType": "true_false_cluster"
+      },
+      {
+        "id": "short",
+        "title": "Phần III. Câu trắc nghiệm trả lời ngắn",
+        "itemCount": 2,
+        "points": 0.5,
+        "responseType": "short_answer"
+      },
+      {
+        "id": "essay",
+        "title": "B. Phần Tự luận",
+        "itemCount": 2,
+        "points": 3,
+        "responseType": "constructed_response"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "bio10-bn-2026-ck2-q01",
+      "subjectId": "biology",
+      "topicId": "bio10-t4",
+      "questionTypeId": "bio10-qt34",
+      "content": "Tổng hợp chất trong tế bào là quá trình hình thành các chất",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Bắc Ninh",
+      "year": 2026,
+      "responseType": "single_choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "BIO10-M4-O05"
+      ],
+      "competency": "biological_cognition",
+      "cognitiveLevel": "recognition",
+      "options": [
+        "A. đơn giản từ các chất hữu cơ phức tạp dưới sự xúc tác của enzyme.",
+        "B. hữu cơ phức tạp từ các chất đơn giản dưới sự xúc tác của enzyme.",
+        "C. đơn giản từ các chất hữu cơ phức tạp dưới sự xúc tác của hormone.",
+        "D. hữu cơ phức tạp từ các chất đơn giản dưới sự xúc tác của hormone."
+      ],
+      "correctAnswer": "B",
+      "acceptedAnswers": [
+        "B",
+        "b"
+      ]
+    },
+    {
+      "id": "bio10-bn-2026-ck2-q02",
+      "subjectId": "biology",
+      "topicId": "bio10-t4",
+      "questionTypeId": "bio10-qt34",
+      "content": "Vai trò nào dưới đây **không** phải của quá trình quang hợp?",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Bắc Ninh",
+      "year": 2026,
+      "responseType": "single_choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "BIO10-M4-O05"
+      ],
+      "competency": "biological_cognition",
+      "cognitiveLevel": "understanding",
+      "options": [
+        "A. Điều hòa lượng khí $\\text{O}_2$ và $\\text{CO}_2$ trong không khí.",
+        "B. Cung cấp nguồn dinh dưỡng nuôi sống gần như toàn bộ sinh giới.",
+        "C. Phân giải các chất hữu cơ thành các chất vô cơ cung cấp dinh dưỡng cho đất.",
+        "D. Tích trữ năng lượng cho sự sống của hầu hết các sinh vật."
+      ],
+      "correctAnswer": "C",
+      "acceptedAnswers": [
+        "C",
+        "c"
+      ]
+    },
+    {
+      "id": "bio10-bn-2026-ck2-q03",
+      "subjectId": "biology",
+      "topicId": "bio10-t4",
+      "questionTypeId": "bio10-qt35",
+      "content": "Quá trình biến đổi các chất hữu cơ phức tạp thành các chất đơn giản nhờ quá trình bẻ gãy các liên kết hóa học được gọi là quá trình",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Bắc Ninh",
+      "year": 2026,
+      "responseType": "single_choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "BIO10-M4-O06"
+      ],
+      "competency": "biological_cognition",
+      "cognitiveLevel": "recognition",
+      "options": [
+        "A. tổng hợp.",
+        "B. phân giải.",
+        "C. tự dưỡng.",
+        "D. dị dưỡng."
+      ],
+      "correctAnswer": "B",
+      "acceptedAnswers": [
+        "B",
+        "b"
+      ]
+    },
+    {
+      "id": "bio10-bn-2026-ck2-q04",
+      "subjectId": "biology",
+      "topicId": "bio10-t4",
+      "questionTypeId": "bio10-qt35",
+      "content": "Quá trình nào dưới đây **không** phải là quá trình phân giải các chất?",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Bắc Ninh",
+      "year": 2026,
+      "responseType": "single_choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "BIO10-M4-O07"
+      ],
+      "competency": "biological_cognition",
+      "cognitiveLevel": "understanding",
+      "options": [
+        "A. Quá trình biến đổi từ tinh bột thành glucose.",
+        "B. Quá trình biến đổi từ protein thành các chuỗi peptide ngắn.",
+        "C. Quá trình biến đổi từ lipid thành glycerol và acid béo.",
+        "D. Quá trình biến đổi từ $\\text{CO}_2$ và nước thành các chất hữu cơ."
+      ],
+      "correctAnswer": "D",
+      "acceptedAnswers": [
+        "D",
+        "d"
+      ]
+    },
+    {
+      "id": "bio10-bn-2026-ck2-q05",
+      "subjectId": "biology",
+      "topicId": "bio10-t4",
+      "questionTypeId": "bio10-qt35",
+      "content": "Phát biểu nào dưới đây đúng khi nói về mối quan hệ giữa tổng hợp và phân giải các chất trong tế bào?",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Bắc Ninh",
+      "year": 2026,
+      "responseType": "single_choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "BIO10-M4-O07"
+      ],
+      "competency": "biological_cognition",
+      "cognitiveLevel": "understanding",
+      "options": [
+        "A. Tổng hợp và phân giải là hai quá trình đối lập nhưng có sự thống nhất với nhau.",
+        "B. Tổng hợp và phân giải là hai quá trình độc lập, không có sự liên quan với nhau.",
+        "C. Tổng hợp và phân giải là hai quá trình không bao giờ diễn ra đồng thời với nhau.",
+        "D. Tổng hợp và phân giải là hai quá trình có sự cạnh tranh nguyên liệu với nhau."
+      ],
+      "correctAnswer": "A",
+      "acceptedAnswers": [
+        "A",
+        "a"
+      ]
+    },
+    {
+      "id": "bio10-bn-2026-ck2-q06",
+      "subjectId": "biology",
+      "topicId": "bio10-t4",
+      "questionTypeId": "bio10-qt35",
+      "content": "Giai đoạn oxi hóa pyruvic acid và chu trình Krebs diễn ra ở",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Bắc Ninh",
+      "year": 2026,
+      "responseType": "single_choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "BIO10-M4-O06"
+      ],
+      "competency": "biological_cognition",
+      "cognitiveLevel": "recognition",
+      "options": [
+        "A. tế bào chất.",
+        "B. chất nền của lục lạp.",
+        "C. chất nền của ti thể.",
+        "D. màng trong của ti thể."
+      ],
+      "correctAnswer": "C",
+      "acceptedAnswers": [
+        "C",
+        "c"
+      ]
+    },
+    {
+      "id": "bio10-bn-2026-ck2-q07",
+      "subjectId": "biology",
+      "topicId": "bio10-t4",
+      "questionTypeId": "bio10-qt35",
+      "content": "Giai đoạn nào sau đây **không** thuộc quá trình hô hấp hiếu khí?",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Bắc Ninh",
+      "year": 2026,
+      "responseType": "single_choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "BIO10-M4-O06"
+      ],
+      "competency": "biological_cognition",
+      "cognitiveLevel": "recognition",
+      "options": [
+        "A. Chu trình Calvin.",
+        "B. Chu trình Krebs.",
+        "C. Đường phân.",
+        "D. Chuỗi truyền electron hô hấp."
+      ],
+      "correctAnswer": "A",
+      "acceptedAnswers": [
+        "A",
+        "a"
+      ]
+    },
+    {
+      "id": "bio10-bn-2026-ck2-q08",
+      "subjectId": "biology",
+      "topicId": "bio10-t4",
+      "questionTypeId": "bio10-qt34",
+      "content": "Cây xanh có khả năng tổng hợp chất hữu cơ từ $\\text{CO}_2$ và $\\text{H}_2\\text{O}$ dưới tác dụng của năng lượng ánh sáng. Quá trình chuyển hóa năng lượng kèm theo quá trình này là:",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Bắc Ninh",
+      "year": 2026,
+      "responseType": "single_choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "BIO10-M4-O05"
+      ],
+      "competency": "biological_cognition",
+      "cognitiveLevel": "understanding",
+      "options": [
+        "A. Chuyển hóa từ quang năng sang hóa năng.",
+        "B. Chuyển hóa từ hóa năng sang quang năng.",
+        "C. Chuyển hóa từ nhiệt năng sang quang năng.",
+        "D. Chuyển hóa từ hóa năng sang nhiệt năng."
+      ],
+      "correctAnswer": "A",
+      "acceptedAnswers": [
+        "A",
+        "a"
+      ]
+    },
+    {
+      "id": "bio10-bn-2026-ck2-q09",
+      "subjectId": "biology",
+      "topicId": "bio10-t4",
+      "questionTypeId": "bio10-qt35",
+      "content": "Đối với quá trình tổng hợp, quá trình phân giải có vai trò cung cấp",
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "Bắc Ninh",
+      "year": 2026,
+      "responseType": "single_choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "BIO10-M4-O07"
+      ],
+      "competency": "biological_cognition",
+      "cognitiveLevel": "understanding",
+      "options": [
+        "A. năng lượng.",
+        "B. năng lượng và nguyên liệu phù hợp.",
+        "C. nguyên liệu phù hợp.",
+        "D. năng lượng và chất xúc tác sinh học."
+      ],
+      "correctAnswer": "B",
+      "acceptedAnswers": [
+        "B",
+        "b"
+      ]
+    },
+    {
+      "id": "bio10-bn-2026-ck2-q10",
+      "subjectId": "biology",
+      "topicId": "bio10-t6",
+      "questionTypeId": "bio10-qt40",
+      "content": "Dị hóa ở vi sinh vật là quá trình",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Bắc Ninh",
+      "year": 2026,
+      "responseType": "single_choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "BIO10-M6-O04"
+      ],
+      "competency": "biological_cognition",
+      "cognitiveLevel": "recognition",
+      "options": [
+        "A. tổng hợp các chất hữu cơ và tích lũy năng lượng.",
+        "B. phân giải các chất hữu cơ và tích lũy năng lượng.",
+        "C. phân giải các chất hữu cơ và giải phóng năng lượng.",
+        "D. tổng hợp các chất hữu cơ và giải phóng năng lượng."
+      ],
+      "correctAnswer": "C",
+      "acceptedAnswers": [
+        "C",
+        "c"
+      ]
+    },
+    {
+      "id": "bio10-bn-2026-ck2-q11",
+      "subjectId": "biology",
+      "topicId": "bio10-t4",
+      "questionTypeId": "bio10-qt35",
+      "content": "Phát biểu nào dưới đây **không** đúng khi nói về hô hấp tế bào?",
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "Bắc Ninh",
+      "year": 2026,
+      "responseType": "single_choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "BIO10-M4-O06"
+      ],
+      "competency": "biological_cognition",
+      "cognitiveLevel": "understanding",
+      "options": [
+        "A. Trong quá trình hô hấp tế bào, năng lượng trong các hợp chất hữu cơ được giải phóng từng phần thông qua một chuỗi các phản ứng oxi hóa khử.",
+        "B. Tùy vào nhu cầu năng lượng của cơ thể mà tốc độ của quá trình hô hấp tế bào có thể diễn ra nhanh hay chậm.",
+        "C. Trong 3 giai đoạn của quá trình hô hấp tế bào, giai đoạn chuỗi truyền electron là giai đoạn tổng hợp được nhiều ATP nhất.",
+        "D. Quá trình hô hấp tế bào ở mọi loài sinh vật đều có giai đoạn đường phân diễn ra trong tế bào chất và hai giai đoạn còn lại diễn ra ở trong ti thể."
+      ],
+      "correctAnswer": "D",
+      "acceptedAnswers": [
+        "D",
+        "d"
+      ]
+    },
+    {
+      "id": "bio10-bn-2026-ck2-q12",
+      "subjectId": "biology",
+      "topicId": "bio10-t4",
+      "questionTypeId": "bio10-qt35",
+      "content": "Cho các giai đoạn sau:\n(1) Oxi hoá pyruvic acid và chu trình Krebs. (2) Đường phân. (3) Chuỗi truyền electron và tổng hợp ATP.\nTrình tự sắp xếp đúng thể hiện các giai đoạn của quá trình hô hấp tế bào là:",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Bắc Ninh",
+      "year": 2026,
+      "responseType": "single_choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "BIO10-M4-O06"
+      ],
+      "competency": "biological_cognition",
+      "cognitiveLevel": "recognition",
+      "options": [
+        "A. $(1) \\rightarrow (2) \\rightarrow (3)$.",
+        "B. $(1) \\rightarrow (3) \\rightarrow (2)$.",
+        "C. $(2) \\rightarrow (3) \\rightarrow (1)$.",
+        "D. $(2) \\rightarrow (1) \\rightarrow (3)$."
+      ],
+      "correctAnswer": "D",
+      "acceptedAnswers": [
+        "D",
+        "d"
+      ]
+    },
+    {
+      "id": "bio10-bn-2026-ck2-q13",
+      "subjectId": "biology",
+      "topicId": "bio10-t6",
+      "questionTypeId": "bio10-qt7",
+      "content": "Căn cứ vào nguồn carbon, vi sinh vật có các kiểu dinh dưỡng là",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Bắc Ninh",
+      "year": 2026,
+      "responseType": "single_choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "BIO10-M6-O02"
+      ],
+      "competency": "biological_cognition",
+      "cognitiveLevel": "recognition",
+      "options": [
+        "A. quang tự dưỡng và quang dị dưỡng.",
+        "B. quang dưỡng và hóa dưỡng.",
+        "C. tự dưỡng và dị dưỡng.",
+        "D. hóa tự dưỡng và hóa dị dưỡng."
+      ],
+      "correctAnswer": "C",
+      "acceptedAnswers": [
+        "C",
+        "c"
+      ]
+    },
+    {
+      "id": "bio10-bn-2026-ck2-q14",
+      "subjectId": "biology",
+      "topicId": "bio10-t6",
+      "questionTypeId": "bio10-qt39",
+      "content": "Để nghiên cứu hình dạng, kích thước của một nhóm vi sinh vật cần sử dụng phương pháp nào dưới đây?",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Bắc Ninh",
+      "year": 2026,
+      "responseType": "single_choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "BIO10-M6-O03"
+      ],
+      "competency": "biological_inquiry",
+      "cognitiveLevel": "recognition",
+      "options": [
+        "A. Phương pháp quan sát bằng kính hiển vi.",
+        "B. Phương pháp nuôi cấy.",
+        "C. Phương pháp phân lập vi sinh vật.",
+        "D. Phương pháp định danh vi khuẩn."
+      ],
+      "correctAnswer": "A",
+      "acceptedAnswers": [
+        "A",
+        "a"
+      ]
+    },
+    {
+      "id": "bio10-bn-2026-ck2-q15",
+      "subjectId": "biology",
+      "topicId": "bio10-t6",
+      "questionTypeId": "bio10-qt7",
+      "content": "Nhóm sinh vật nào dưới đây **không** thuộc nhóm vi sinh vật?",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Bắc Ninh",
+      "year": 2026,
+      "responseType": "single_choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "BIO10-M6-O01"
+      ],
+      "competency": "biological_cognition",
+      "cognitiveLevel": "recognition",
+      "options": [
+        "A. Động vật nguyên sinh.",
+        "B. Vi tảo.",
+        "C. Vi nấm.",
+        "D. Động vật không xương sống."
+      ],
+      "correctAnswer": "D",
+      "acceptedAnswers": [
+        "D",
+        "d"
+      ]
+    },
+    {
+      "id": "bio10-bn-2026-ck2-q16",
+      "subjectId": "biology",
+      "topicId": "bio10-t6",
+      "questionTypeId": "bio10-qt7",
+      "content": "Một loài vi sinh vật có thể phát triển trong môi trường có ánh sáng, giàu $\\text{CO}_2$, giàu một số chất vô cơ khác. Loài sinh vật đó có hình thức dinh dưỡng là",
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "Bắc Ninh",
+      "year": 2026,
+      "responseType": "single_choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "BIO10-M6-O02"
+      ],
+      "competency": "biological_cognition",
+      "cognitiveLevel": "understanding",
+      "options": [
+        "A. quang dị dưỡng.",
+        "B. quang tự dưỡng.",
+        "C. hóa dị dưỡng.",
+        "D. hóa tự dưỡng."
+      ],
+      "correctAnswer": "B",
+      "acceptedAnswers": [
+        "B",
+        "b"
+      ]
+    },
+    {
+      "id": "bio10-bn-2026-ck2-q17",
+      "subjectId": "biology",
+      "topicId": "bio10-t6",
+      "questionTypeId": "bio10-qt40",
+      "content": "Để tổng hợp protein, vi sinh vật đã thực hiện liên kết các amino acid bằng loại liên kết nào dưới đây?",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Bắc Ninh",
+      "year": 2026,
+      "responseType": "single_choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "BIO10-M6-O04"
+      ],
+      "competency": "biological_cognition",
+      "cognitiveLevel": "recognition",
+      "options": [
+        "A. Liên kết peptide.",
+        "B. Liên kết hóa trị.",
+        "C. Liên kết hydrogen.",
+        "D. Liên kết glycoside."
+      ],
+      "correctAnswer": "A",
+      "acceptedAnswers": [
+        "A",
+        "a"
+      ]
+    },
+    {
+      "id": "bio10-bn-2026-ck2-q18",
+      "subjectId": "biology",
+      "topicId": "bio10-t6",
+      "questionTypeId": "bio10-qt40",
+      "content": "Vai trò nào sau đây **không** phải là vai trò của vi sinh vật đối với tự nhiên?",
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "Bắc Ninh",
+      "year": 2026,
+      "responseType": "single_choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "BIO10-M6-O04"
+      ],
+      "competency": "biological_cognition",
+      "cognitiveLevel": "understanding",
+      "options": [
+        "A. Chuyển hóa vật chất trong tự nhiên.",
+        "B. Làm sạch môi trường.",
+        "C. Tăng sức đề kháng cho vật nuôi.",
+        "D. Cải thiện chất lượng đất."
+      ],
+      "correctAnswer": "C",
+      "acceptedAnswers": [
+        "C",
+        "c"
+      ]
+    },
+    {
+      "id": "bio10-bn-2026-ck2-q19",
+      "subjectId": "biology",
+      "topicId": "bio10-t6",
+      "questionTypeId": "bio10-qt40",
+      "content": "Sinh trưởng của quần thể vi khuẩn phụ thuộc vào quá trình nuôi cấy. Có 2 hình thức nuôi cấy: nuôi cấy không liên tục là quá trình nuôi cấy không được bổ sung chất dinh dưỡng và không lấy đi các sản phẩm nuôi cấy; Nuôi cấy liên tục là quá trình nuôi cấy thường xuyên bổ sung chất dinh dưỡng, đồng thời lấy đi một lượng dịch nuôi cấy tương đương. Hình dưới đây thể hiện các pha sinh trưởng của quần thể vi khuẩn trong môi trường nuôi cấy không liên tục.",
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "Bắc Ninh",
+      "year": 2026,
+      "responseType": "true_false_cluster",
+      "points": 1,
+      "outcomeIds": [
+        "BIO10-M6-O05"
+      ],
+      "competency": "biological_inquiry",
+      "cognitiveLevel": "application",
+      "media": [
+        {
+          "id": "bio10-bn-2026-ck2-q19-img",
+          "type": "diagram",
+          "src": "exams/grade10/biology/bio10-bn-2026-ck2/diagrams/bn-2026-p2-q1-growth-curve.svg",
+          "alt": "Đồ thị đường cong sinh trưởng của quần thể vi khuẩn trong môi trường nuôi cấy không liên tục gồm 4 giai đoạn: (1) nằm ngang thấp, (2) tăng dốc, (3) nằm ngang cao, (4) giảm dần",
+          "caption": "Các pha sinh trưởng của quần thể vi khuẩn trong môi trường nuôi cấy không liên tục.",
+          "width": 640,
+          "height": 310
+        }
+      ],
+      "correctAnswer": "ĐĐSS",
+      "acceptedAnswers": [
+        "ĐĐSS",
+        "DDSS"
+      ],
+      "validatorType": "exact",
+      "answerSchema": {
+        "type": "true-false-cluster",
+        "proofImageRequired": false,
+        "autoCheckMode": "exact",
+        "scoringMode": "per_field",
+        "fieldWeights": {
+          "a": 1,
+          "b": 1,
+          "c": 1,
+          "d": 1
+        },
+        "fields": [
+          {
+            "key": "a",
+            "label": "a) Giai đoạn (2) là giai đoạn quần thể vi khuẩn có tốc độ sinh trưởng lớn nhất.",
+            "valueType": "choice",
+            "placeholder": "Đ hoặc S",
+            "hint": "Chọn Đúng hoặc Sai"
+          },
+          {
+            "key": "b",
+            "label": "b) Nguyên nhân dẫn đến số lượng cá thể của quần thể vi khuẩn giảm dần ở giai đoạn (4) là do nguồn chất dinh dưỡng cạn kiệt, nguồn chất độc hại tăng.",
+            "valueType": "choice",
+            "placeholder": "Đ hoặc S",
+            "hint": "Chọn Đúng hoặc Sai"
+          },
+          {
+            "key": "c",
+            "label": "c) Các giai đoạn: (1), (3), (4), (2) trong hình trên tương ứng với các pha: tiềm phát, lũy thừa, cân bằng, suy vong.",
+            "valueType": "choice",
+            "placeholder": "Đ hoặc S",
+            "hint": "Chọn Đúng hoặc Sai"
+          },
+          {
+            "key": "d",
+            "label": "d) Trong công nghệ vi sinh, việc nuôi cấy vi sinh vật thu sinh khối để sản xuất các chế phẩm sinh học có giá trị thì môi trường nuôi cấy cần được giữ ổn định trong suốt quá trình nuôi cấy, không được lấy đi các sản phẩm chuyển hoá, cũng như không được bổ sung thêm bất kì chất dinh dưỡng nào.",
+            "valueType": "choice",
+            "placeholder": "Đ hoặc S",
+            "hint": "Chọn Đúng hoặc Sai"
+          }
+        ]
+      },
+      "correctFinalAnswer": {
+        "a": "Đ",
+        "b": "Đ",
+        "c": "S",
+        "d": "S"
+      },
+      "acceptedFinalAnswers": [
+        {
+          "a": "Đ",
+          "b": "Đ",
+          "c": "S",
+          "d": "S"
+        },
+        {
+          "a": "D",
+          "b": "D",
+          "c": "S",
+          "d": "S"
+        }
+      ]
+    },
+    {
+      "id": "bio10-bn-2026-ck2-q20",
+      "subjectId": "biology",
+      "topicId": "bio10-t6",
+      "questionTypeId": "bio10-qt41",
+      "content": "Dưa cải muối chua là món ăn phổ biến của các gia đình Việt, giúp \"đưa cơm\" rất hiệu quả. Để muối dưa cải ngon, sau khi làm sạch nguyên liệu cho vào lọ sạch, người ta thường đun sôi nước rồi để nguội đến khi còn âm ấm (cứ 1 kg cải thì cần 1 lít nước), pha với 60 gr muối, 20 gr đường trắng, khuấy tan đổ vào lọ thủy tinh dùng muối dưa. Sau đó dùng phên hoặc đĩa đậy lên trên giữ cho cải không trồi lên khỏi mặt nước.",
+      "difficulty": "hard",
+      "sourceType": "official_exam",
+      "province": "Bắc Ninh",
+      "year": 2026,
+      "responseType": "true_false_cluster",
+      "points": 1,
+      "outcomeIds": [
+        "BIO10-M6-O08",
+        "BIO10-M6-O09"
+      ],
+      "competency": "biological_application",
+      "cognitiveLevel": "application",
+      "correctAnswer": "ĐSĐĐ",
+      "acceptedAnswers": [
+        "ĐSĐĐ",
+        "DSDD"
+      ],
+      "validatorType": "exact",
+      "answerSchema": {
+        "type": "true-false-cluster",
+        "proofImageRequired": false,
+        "autoCheckMode": "exact",
+        "scoringMode": "per_field",
+        "fieldWeights": {
+          "a": 1,
+          "b": 1,
+          "c": 1,
+          "d": 1
+        },
+        "fields": [
+          {
+            "key": "a",
+            "label": "a) Dưa cải muối chua là một trong những ứng dụng vi sinh vật trong thực tiễn dựa trên những hiểu biết về đặc điểm có lợi của vi sinh vật tạo sản phẩm cho con người.",
+            "valueType": "choice",
+            "placeholder": "Đ hoặc S",
+            "hint": "Chọn Đúng hoặc Sai"
+          },
+          {
+            "key": "b",
+            "label": "b) Đun sôi nước rồi để nguội đến khi còn âm ấm có tác dụng chính làm tan hết muối và đường trắng khi cho vào lọ thủy tinh muối dưa.",
+            "valueType": "choice",
+            "placeholder": "Đ hoặc S",
+            "hint": "Chọn Đúng hoặc Sai"
+          },
+          {
+            "key": "c",
+            "label": "c) Muối chua dưa cải là hình thức lên men lactic tự nhiên do hoạt động của vi khuẩn lactic. Khi muối dưa cần đảm bảo đúng nồng độ muối, điều này có tác dụng để vi khuẩn lactic lấn át được vi khuẩn gây thối.",
+            "valueType": "choice",
+            "placeholder": "Đ hoặc S",
+            "hint": "Chọn Đúng hoặc Sai"
+          },
+          {
+            "key": "d",
+            "label": "d) Khi muối dưa, người ta thường cho một lượng đường vừa đủ để cung cấp thức ăn ban đầu cho vi khuẩn lactic lên men tạo lactic acid làm giảm pH trong dung dịch nên sẽ làm ức chế các vi sinh vật khác gây thối hỏng.",
+            "valueType": "choice",
+            "placeholder": "Đ hoặc S",
+            "hint": "Chọn Đúng hoặc Sai"
+          }
+        ]
+      },
+      "correctFinalAnswer": {
+        "a": "Đ",
+        "b": "S",
+        "c": "Đ",
+        "d": "Đ"
+      },
+      "acceptedFinalAnswers": [
+        {
+          "a": "Đ",
+          "b": "S",
+          "c": "Đ",
+          "d": "Đ"
+        },
+        {
+          "a": "D",
+          "b": "S",
+          "c": "D",
+          "d": "D"
+        }
+      ]
+    },
+    {
+      "id": "bio10-bn-2026-ck2-q21",
+      "subjectId": "biology",
+      "topicId": "bio10-t6",
+      "questionTypeId": "bio10-qt41",
+      "content": "Cho các sản phẩm: (1) rượu, (2) sữa chua, (3) bánh mì, (4) nước mắm, (5) dưa muối, (6) bia. Hãy viết liên tiếp theo thứ tự từ nhỏ đến lớn sản phẩm là ứng dụng của quá trình lên men lactic trong các sản phẩm kể trên.",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Bắc Ninh",
+      "year": 2026,
+      "responseType": "short_answer",
+      "points": 0.25,
+      "outcomeIds": [
+        "BIO10-M6-O08"
+      ],
+      "competency": "biological_application",
+      "cognitiveLevel": "understanding",
+      "correctAnswer": "25",
+      "acceptedAnswers": [
+        "25"
+      ],
+      "validatorType": "number"
+    },
+    {
+      "id": "bio10-bn-2026-ck2-q22",
+      "subjectId": "biology",
+      "topicId": "bio10-t6",
+      "questionTypeId": "bio10-qt40",
+      "content": "Vi sinh vật có khả năng phân giải các hợp chất hữu cơ và chuyển hóa các hợp chất vô cơ, nhờ đó mà vòng tuần hoàn vật chất trong tự nhiên được khép kín. Phân giải các hợp chất hữu cơ của vi sinh vật có thể có tác động có lợi nhưng cũng có thể có tác động có hại cho đời sống con người. Viết liên tiếp theo thứ tự từ lớn đến nhỏ các quá trình phân giải các chất ở vi sinh vật dưới đây gây hại cho đời sống con người.\n(1) Phân giải đường làm chua dưa muối.\n(2) Phân giải protein làm nước mắm và tương.\n(3) Phân giải protein của thức ăn.\n(4) Phân giải cellulose ở các mặt hàng tre nứa.\n(5) Phân giải cellulose trong đất.",
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "Bắc Ninh",
+      "year": 2026,
+      "responseType": "short_answer",
+      "points": 0.25,
+      "outcomeIds": [
+        "BIO10-M6-O04"
+      ],
+      "competency": "biological_application",
+      "cognitiveLevel": "understanding",
+      "correctAnswer": "43",
+      "acceptedAnswers": [
+        "43"
+      ],
+      "validatorType": "number"
+    },
+    {
+      "id": "bio10-bn-2026-ck2-q23",
+      "subjectId": "biology",
+      "topicId": "bio10-t4",
+      "questionTypeId": "bio10-qt35",
+      "content": "**Câu 1 (1,0 điểm):** Dựa vào sơ đồ 1 hãy nêu mối quan hệ giữa tổng hợp và phân giải các chất trong tế bào.",
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "Bắc Ninh",
+      "year": 2026,
+      "responseType": "constructed_response",
+      "points": 1,
+      "outcomeIds": [
+        "BIO10-M4-O07"
+      ],
+      "competency": "biological_inquiry",
+      "cognitiveLevel": "understanding",
+      "media": [
+        {
+          "id": "bio10-bn-2026-ck2-q23-img",
+          "type": "diagram",
+          "src": "exams/grade10/biology/bio10-bn-2026-ck2/diagrams/bn-2026-tl1-synthesis-breakdown.svg",
+          "alt": "Sơ đồ 1 chu trình mối quan hệ giữa tổng hợp và phân giải các chất trong tế bào nối Các chất đơn giản và Các chất phức tạp kèm các mũi tên năng lượng",
+          "caption": "Sơ đồ 1: Mối quan hệ giữa tổng hợp và phân giải các chất trong tế bào.",
+          "width": 680,
+          "height": 355
+        }
+      ],
+      "correctAnswer": "Tổng hợp và phân giải vừa phụ thuộc nhau (tổng hợp cung cấp phân tử phức tạp làm nguyên liệu cho phân giải; phân giải giải phóng năng lượng và tạo nguyên liệu trung gian cho tổng hợp), vừa trái ngược nhưng thống nhất (tổng hợp tạo hợp chất phức tạp từ đơn giản và tiêu tốn năng lượng; phân giải phá vỡ hợp chất phức tạp thành đơn giản và giải phóng năng lượng).",
+      "acceptedAnswers": [
+        "Tổng hợp và phân giải vừa phụ thuộc nhau (tổng hợp cung cấp phân tử phức tạp làm nguyên liệu cho phân giải; phân giải giải phóng năng lượng và tạo nguyên liệu trung gian cho tổng hợp), vừa trái ngược nhưng thống nhất (tổng hợp tạo hợp chất phức tạp từ đơn giản và tiêu tốn năng lượng; phân giải phá vỡ hợp chất phức tạp thành đơn giản và giải phóng năng lượng)."
+      ],
+      "validatorType": "manual"
+    },
+    {
+      "id": "bio10-bn-2026-ck2-q24",
+      "subjectId": "biology",
+      "topicId": "bio10-t6",
+      "questionTypeId": "bio10-qt7",
+      "content": "**Câu 2 (2,0 điểm):**\n**2.1.** Phân biệt các kiểu dinh dưỡng: quang tự dưỡng, hóa tự dưỡng, quang dị dưỡng, hóa dị dưỡng ở vi sinh vật theo tiêu chí nguồn năng lượng và nguồn carbon.\n**2.2.** Hãy sắp xếp các sinh vật sau vào các kiểu dinh dưỡng cho phù hợp: vi khuẩn lam, trùng roi xanh, nấm men, tảo lục, vi khuẩn nitrate hóa, vi khuẩn màu tía, tập đoàn Volvox.",
+      "difficulty": "hard",
+      "sourceType": "official_exam",
+      "province": "Bắc Ninh",
+      "year": 2026,
+      "responseType": "constructed_response",
+      "points": 2,
+      "outcomeIds": [
+        "BIO10-M6-O02"
+      ],
+      "competency": "biological_cognition",
+      "cognitiveLevel": "understanding",
+      "correctAnswer": "2.1) Quang tự dưỡng (ánh sáng; CO2/HCO3-); Hóa tự dưỡng (chất vô cơ H2S, NH3, Fe2+; CO2/HCO3-); Quang dị dưỡng (ánh sáng; chất hữu cơ); Hóa dị dưỡng (chất hữu cơ; chất hữu cơ). 2.2) Quang tự dưỡng: vi khuẩn lam, trùng roi xanh, tảo lục; Hóa tự dưỡng: vi khuẩn nitrate hóa; Quang dị dưỡng: vi khuẩn màu tía; Hóa dị dưỡng: nấm men, tập đoàn Volvox (theo HDC chính thức).",
+      "acceptedAnswers": [
+        "2.1) Quang tự dưỡng (ánh sáng; CO2/HCO3-); Hóa tự dưỡng (chất vô cơ H2S, NH3, Fe2+; CO2/HCO3-); Quang dị dưỡng (ánh sáng; chất hữu cơ); Hóa dị dưỡng (chất hữu cơ; chất hữu cơ). 2.2) Quang tự dưỡng: vi khuẩn lam, trùng roi xanh, tảo lục; Hóa tự dưỡng: vi khuẩn nitrate hóa; Quang dị dưỡng: vi khuẩn màu tía; Hóa dị dưỡng: nấm men, tập đoàn Volvox (theo HDC chính thức)."
+      ],
+      "validatorType": "manual"
+    }
+  ],
+  "solutions": [
+    {
+      "id": "sol-bio10-bn-2026-ck2-q01",
+      "questionId": "bio10-bn-2026-ck2-q01",
+      "recognition": "Khái niệm quá trình tổng hợp (đồng hóa) trong tế bào.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Xác định nguyên liệu, sản phẩm và chất xúc tác",
+          "explanation": "Tổng hợp chất trong tế bào là quá trình hình thành các chất hữu cơ phức tạp từ các chất đơn giản dưới sự xúc tác của **enzyme** (không phải hormone) và tiêu tốn năng lượng."
+        }
+      ],
+      "finalAnswer": "B"
+    },
+    {
+      "id": "sol-bio10-bn-2026-ck2-q02",
+      "questionId": "bio10-bn-2026-ck2-q02",
+      "recognition": "Quang hợp là quá trình tổng hợp chất hữu cơ, không phải quá trình phân giải chất hữu cơ.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Loại trừ các vai trò đúng của quang hợp",
+          "explanation": "Các phương án A, B, D đều là vai trò của quang hợp. Phương án **C** (phân giải các chất hữu cơ thành chất vô cơ cung cấp dinh dưỡng cho đất) là vai trò của nhóm sinh vật phân giải."
+        }
+      ],
+      "finalAnswer": "C"
+    },
+    {
+      "id": "sol-bio10-bn-2026-ck2-q03",
+      "questionId": "bio10-bn-2026-ck2-q03",
+      "recognition": "Định nghĩa quá trình phân giải (dị hóa).",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Nhận diện bản chất quá trình",
+          "explanation": "Quá trình biến đổi các chất hữu cơ phức tạp thành các chất đơn giản nhờ bẻ gãy các liên kết hóa học (giải phóng năng lượng) được gọi là quá trình **phân giải**."
+        }
+      ],
+      "finalAnswer": "B"
+    },
+    {
+      "id": "sol-bio10-bn-2026-ck2-q04",
+      "questionId": "bio10-bn-2026-ck2-q04",
+      "recognition": "Phân biệt phản ứng đồng hóa (từ đơn giản → phức tạp) với phản ứng dị hóa (từ phức tạp → đơn giản).",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Đối chiếu từng quá trình",
+          "explanation": "A, B, C đều phân giải đại phân tử thành đơn phân/phân tử nhỏ hơn. **D** biến đổi $\\text{CO}_2$ và nước thành chất hữu cơ nên là quá trình **tổng hợp** (quang hợp)."
+        }
+      ],
+      "finalAnswer": "D"
+    },
+    {
+      "id": "sol-bio10-bn-2026-ck2-q05",
+      "questionId": "bio10-bn-2026-ck2-q05",
+      "recognition": "Hai mặt đối lập nhưng thống nhất của chuyển hóa vật chất trong tế bào.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Xác định mối quan hệ",
+          "explanation": "Tổng hợp (tạo chất phức tạp, tích lũy năng lượng) và phân giải (bẻ gãy chất phức tạp, giải phóng năng lượng) là hai quá trình đối lập nhưng diễn ra đồng thời, gắn bó chặt chẽ và thống nhất với nhau."
+        }
+      ],
+      "finalAnswer": "A"
+    },
+    {
+      "id": "sol-bio10-bn-2026-ck2-q06",
+      "questionId": "bio10-bn-2026-ck2-q06",
+      "recognition": "Vị trí các giai đoạn của hô hấp tế bào ở sinh vật nhân thực.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Xác định nơi diễn ra",
+          "explanation": "Đường phân diễn ra ở tế bào chất; oxi hóa pyruvic acid và chu trình Krebs diễn ra ở **chất nền của ti thể**; chuỗi truyền electron hô hấp diễn ra ở màng trong của ti thể."
+        }
+      ],
+      "finalAnswer": "C"
+    },
+    {
+      "id": "sol-bio10-bn-2026-ck2-q07",
+      "questionId": "bio10-bn-2026-ck2-q07",
+      "recognition": "Phân biệt các giai đoạn của quang hợp với hô hấp hiếu khí.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Loại trừ giai đoạn thuộc quang hợp",
+          "explanation": "Hô hấp hiếu khí gồm 3 giai đoạn: đường phân, oxi hóa pyruvic acid và chu trình Krebs, chuỗi truyền electron hô hấp. **Chu trình Calvin** là pha tối của quang hợp."
+        }
+      ],
+      "finalAnswer": "A"
+    },
+    {
+      "id": "sol-bio10-bn-2026-ck2-q08",
+      "questionId": "bio10-bn-2026-ck2-q08",
+      "recognition": "Bản chất chuyển hóa năng lượng của quang hợp.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Xác định dạng năng lượng đầu vào và đầu ra",
+          "explanation": "Cây xanh hấp thụ năng lượng ánh sáng (**quang năng**) để tổng hợp và tích lũy trong các liên kết hóa học của chất hữu cơ (**hóa năng**)."
+        }
+      ],
+      "finalAnswer": "A"
+    },
+    {
+      "id": "sol-bio10-bn-2026-ck2-q09",
+      "questionId": "bio10-bn-2026-ck2-q09",
+      "recognition": "Vai trò của phân giải đối với tổng hợp trong tế bào.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Xác định hai yếu tố được cung cấp",
+          "explanation": "Quá trình phân giải vừa giải phóng **năng lượng** (tích lũy dưới dạng ATP), vừa tạo ra các **nguyên liệu (sản phẩm trung gian) phù hợp** cho quá trình tổng hợp chất mới."
+        }
+      ],
+      "finalAnswer": "B"
+    },
+    {
+      "id": "sol-bio10-bn-2026-ck2-q10",
+      "questionId": "bio10-bn-2026-ck2-q10",
+      "recognition": "Khái niệm dị hóa ở vi sinh vật.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Chọn định nghĩa đúng",
+          "explanation": "Dị hóa (phân giải) là quá trình phân giải các hợp chất hữu cơ phức tạp thành chất đơn giản hơn và **giải phóng năng lượng**."
+        }
+      ],
+      "finalAnswer": "C"
+    },
+    {
+      "id": "sol-bio10-bn-2026-ck2-q11",
+      "questionId": "bio10-bn-2026-ck2-q11",
+      "recognition": "Sinh vật nhân sơ (vi khuẩn) chưa có bào quan ti thể.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Phát hiện phát biểu sai",
+          "explanation": "Các phát biểu A, B, C đều đúng. Phát biểu **D sai** vì nói \"mọi loài sinh vật\" đều có hai giai đoạn sau diễn ra trong ti thể; ở sinh vật nhân sơ không có ti thể, các giai đoạn này diễn ra ở tế bào chất và màng sinh chất."
+        }
+      ],
+      "finalAnswer": "D"
+    },
+    {
+      "id": "sol-bio10-bn-2026-ck2-q12",
+      "questionId": "bio10-bn-2026-ck2-q12",
+      "recognition": "Trình tự 3 giai đoạn của hô hấp tế bào hiếu khí.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Sắp xếp đúng thứ tự",
+          "explanation": "Hô hấp tế bào diễn ra theo trình tự: (2) Đường phân → (1) Oxi hoá pyruvic acid và chu trình Krebs → (3) Chuỗi truyền electron và tổng hợp ATP. Vậy đáp án là **D**."
+        }
+      ],
+      "finalAnswer": "D"
+    },
+    {
+      "id": "sol-bio10-bn-2026-ck2-q13",
+      "questionId": "bio10-bn-2026-ck2-q13",
+      "recognition": "Phân loại kiểu dinh dưỡng của vi sinh vật theo hai tiêu chí độc lập.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Tách hai trục phân loại",
+          "explanation": "- Căn cứ vào **nguồn năng lượng**: quang dưỡng và hóa dưỡng.\n- Căn cứ vào **nguồn carbon**: **tự dưỡng** ($\\text{CO}_2$) và **dị dưỡng** (chất hữu cơ)."
+        }
+      ],
+      "finalAnswer": "C"
+    },
+    {
+      "id": "sol-bio10-bn-2026-ck2-q14",
+      "questionId": "bio10-bn-2026-ck2-q14",
+      "recognition": "Kích thước vi sinh vật rất nhỏ, không nhìn rõ bằng mắt thường.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Chọn phương pháp phù hợp",
+          "explanation": "Để quan sát hình dạng, kích thước của vi sinh vật cần dùng **phương pháp quan sát bằng kính hiển vi**."
+        }
+      ],
+      "finalAnswer": "A"
+    },
+    {
+      "id": "sol-bio10-bn-2026-ck2-q15",
+      "questionId": "bio10-bn-2026-ck2-q15",
+      "recognition": "Các nhóm sinh vật chính thuộc giới/nhóm vi sinh vật.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Nhận diện nhóm không phải vi sinh vật",
+          "explanation": "Vi sinh vật gồm vi khuẩn, vi khuẩn cổ, động vật nguyên sinh, vi tảo, vi nấm... **Động vật không xương sống** (như giun, côn trùng, thân mềm...) là động vật đa bào có kích thước lớn, không thuộc nhóm vi sinh vật."
+        }
+      ],
+      "finalAnswer": "D"
+    },
+    {
+      "id": "sol-bio10-bn-2026-ck2-q16",
+      "questionId": "bio10-bn-2026-ck2-q16",
+      "recognition": "Xác định kiểu dinh dưỡng từ nguồn năng lượng và nguồn carbon.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Ghép hai tiêu chí",
+          "explanation": "Môi trường có ánh sáng (nguồn năng lượng quang học → **quang**) và giàu $\\text{CO}_2$, chất vô cơ (nguồn carbon vô cơ → **tự dưỡng**). Vậy kiểu dinh dưỡng là **quang tự dưỡng**."
+        }
+      ],
+      "finalAnswer": "B"
+    },
+    {
+      "id": "sol-bio10-bn-2026-ck2-q17",
+      "questionId": "bio10-bn-2026-ck2-q17",
+      "recognition": "Liên kết đặc trưng giữa các đơn phân amino acid trong chuỗi polypeptide/protein.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Xác định tên liên kết",
+          "explanation": "Các amino acid liên kết với nhau bằng **liên kết peptide** để tạo thành chuỗi polypeptide và phân tử protein."
+        }
+      ],
+      "finalAnswer": "A"
+    },
+    {
+      "id": "sol-bio10-bn-2026-ck2-q18",
+      "questionId": "bio10-bn-2026-ck2-q18",
+      "recognition": "Phân biệt vai trò của vi sinh vật trong tự nhiên với ứng dụng thực tiễn của con người.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Loại trừ ứng dụng nhân tạo",
+          "explanation": "Chuyển hóa vật chất, làm sạch môi trường và cải thiện chất lượng đất là vai trò sinh thái trong tự nhiên. **Tăng sức đề kháng cho vật nuôi** là ứng dụng công nghệ vi sinh (chế phẩm sinh học/probiotic) đối với đời sống và chăn nuôi của con người."
+        }
+      ],
+      "finalAnswer": "C"
+    },
+    {
+      "id": "sol-bio10-bn-2026-ck2-q19",
+      "questionId": "bio10-bn-2026-ck2-q19",
+      "recognition": "Phân tích 4 pha trên đường cong sinh trưởng của quần thể vi khuẩn trong nuôi cấy không liên tục theo HDC Mã đề 4001.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Ý a) Đúng",
+          "explanation": "Giai đoạn (2) là pha lũy thừa (pha log), tốc độ phân chia và sinh trưởng của quần thể vi khuẩn đạt lớn nhất."
+        },
+        {
+          "order": 2,
+          "title": "Ý b) Đúng",
+          "explanation": "Ở giai đoạn (4) — pha suy vong, chất dinh dưỡng đã cạn kiệt và chất độc hại tích lũy nhiều khiến số tế bào chết vượt quá số tế bào sinh ra, làm số lượng vi khuẩn sống giảm dần."
+        },
+        {
+          "order": 3,
+          "title": "Ý c) Sai",
+          "explanation": "Thứ tự đúng tương ứng với các pha tiềm phát, lũy thừa, cân bằng, suy vong phải là **(1), (2), (3), (4)** (không phải (1), (3), (4), (2))."
+        },
+        {
+          "order": 4,
+          "title": "Ý d) Sai",
+          "explanation": "Để thu sinh khối và giữ môi trường nuôi cấy ổn định, công nghệ vi sinh áp dụng **nuôi cấy liên tục** (thường xuyên bổ sung chất dinh dưỡng mới đồng thời lấy đi một lượng dịch nuôi cấy tương đương), trái ngược với mô tả nuôi cấy không liên tục trong phát biểu."
+        }
+      ],
+      "finalAnswer": "a) Đúng, b) Đúng, c) Sai, d) Sai"
+    },
+    {
+      "id": "sol-bio10-bn-2026-ck2-q20",
+      "questionId": "bio10-bn-2026-ck2-q20",
+      "recognition": "Cơ sở vi sinh học của quy trình muối chua dưa cải theo HDC Mã đề 4001.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Ý a) Đúng",
+          "explanation": "Muối chua dưa cải là ứng dụng hoạt động lên men có lợi của vi khuẩn lactic để tạo thực phẩm bảo quản được lâu và có hương vị chua ngon."
+        },
+        {
+          "order": 2,
+          "title": "Ý b) Sai",
+          "explanation": "Tác dụng chính của việc đun sôi nước là diệt bớt vi sinh vật gây hại trong nước và để nguội âm ấm giúp tạo nhiệt độ thích hợp cho vi khuẩn lactic phát triển, không phải chỉ để hòa tan muối và đường."
+        },
+        {
+          "order": 3,
+          "title": "Ý c) Đúng",
+          "explanation": "Đúng nồng độ muối giúp ức chế các vi khuẩn gây thối (nhạy cảm hơn với áp suất thẩm thấu của muối), tạo ưu thế cho vi khuẩn lactic phát triển."
+        },
+        {
+          "order": 4,
+          "title": "Ý d) Đúng",
+          "explanation": "Lượng đường bổ sung là nguồn cơ chất ban đầu để vi khuẩn lactic lên men tạo lactic acid, làm giảm pH dung dịch và ức chế các vi sinh vật gây thối hỏng."
+        }
+      ],
+      "finalAnswer": "a) Đúng, b) Sai, c) Đúng, d) Đúng"
+    },
+    {
+      "id": "sol-bio10-bn-2026-ck2-q21",
+      "questionId": "bio10-bn-2026-ck2-q21",
+      "recognition": "Phân biệt sản phẩm của lên men lactic với lên men ethanol và thủy phân protein.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Lọc các sản phẩm lên men lactic",
+          "explanation": "- Lên men lactic: **(2) sữa chua**, **(5) dưa muối**.\n- Lên men ethanol: (1) rượu, (3) bánh mì, (6) bia.\n- Phân giải protein: (4) nước mắm.\nViết liên tiếp từ nhỏ đến lớn: `25`."
+        }
+      ],
+      "finalAnswer": "25"
+    },
+    {
+      "id": "sol-bio10-bn-2026-ck2-q22",
+      "questionId": "bio10-bn-2026-ck2-q22",
+      "recognition": "Phân biệt quá trình phân giải có lợi và có hại cho đời sống con người; chú ý thứ tự từ lớn đến nhỏ.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Chọn quá trình gây hại và xếp giảm dần",
+          "explanation": "- Có lợi: (1) làm chua dưa muối, (2) làm nước mắm và tương, (5) phân giải cellulose trong đất (tạo mùn, khép kín chu trình vật chất).\n- Gây hại: **(3)** phân giải protein làm hỏng thức ăn, **(4)** phân giải cellulose làm hỏng đồ dùng tre nứa.\nViết liên tiếp theo thứ tự **từ lớn đến nhỏ**: `43`."
+        }
+      ],
+      "finalAnswer": "43"
+    },
+    {
+      "id": "sol-bio10-bn-2026-ck2-q23",
+      "questionId": "bio10-bn-2026-ck2-q23",
+      "recognition": "Áp dụng đúng Hướng dẫn chấm chính thức Sở GD&ĐT Bắc Ninh (1,0 điểm).",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Hai quá trình phụ thuộc nhau (0,5đ)",
+          "explanation": "- Quá trình tổng hợp cung cấp các phân tử phức tạp (protein, tinh bột, lipid...) làm nguyên liệu cho quá trình phân giải (`0,25đ`).\n- Quá trình phân giải giải phóng năng lượng và tạo ra các nguyên liệu trung gian cần thiết để tổng hợp nên các chất hữu cơ mới (`0,25đ`)."
+        },
+        {
+          "order": 2,
+          "title": "Hai quá trình trái ngược nhưng thống nhất (0,5đ)",
+          "explanation": "- Quá trình tổng hợp: Tạo hợp chất phức tạp từ đơn giản, tiêu tốn năng lượng (nội năng) (`0,25đ`).\n- Quá trình phân giải: Phá vỡ hợp chất phức tạp thành đơn giản, giải phóng năng lượng (ngoại năng) (`0,25đ`).\n*(Lưu ý: trong cách diễn đạt sinh học phổ thông, tổng hợp là phản ứng thu/tích lũy năng lượng trong liên kết hóa học, còn phân giải là phản ứng tỏa/giải phóng năng lượng.)*"
+        }
+      ],
+      "finalAnswer": "Tổng hợp và phân giải vừa phụ thuộc nhau (tổng hợp cung cấp phân tử phức tạp làm nguyên liệu cho phân giải; phân giải giải phóng năng lượng và tạo nguyên liệu trung gian cho tổng hợp), vừa trái ngược nhưng thống nhất (tổng hợp tạo hợp chất phức tạp từ đơn giản và tiêu tốn năng lượng; phân giải phá vỡ hợp chất phức tạp thành đơn giản và giải phóng năng lượng).",
+      "rubric": [
+        {
+          "id": "bn26-tl1-dep-syn",
+          "description": "Phụ thuộc nhau: Quá trình tổng hợp cung cấp các phân tử phức tạp (protein, tinh bột, lipid...) làm nguyên liệu cho quá trình phân giải",
+          "points": 0.25,
+          "evidence": [
+            "phân tử phức tạp",
+            "nguyên liệu cho quá trình phân giải"
+          ]
+        },
+        {
+          "id": "bn26-tl1-dep-brk",
+          "description": "Phụ thuộc nhau: Quá trình phân giải giải phóng năng lượng và tạo ra các nguyên liệu trung gian cần thiết để tổng hợp nên các chất hữu cơ mới",
+          "points": 0.25,
+          "evidence": [
+            "giải phóng năng lượng",
+            "nguyên liệu trung gian"
+          ]
+        },
+        {
+          "id": "bn26-tl1-opp-syn",
+          "description": "Trái ngược nhưng thống nhất: Quá trình tổng hợp tạo hợp chất phức tạp từ đơn giản, tiêu tốn năng lượng (nội năng)",
+          "points": 0.25,
+          "evidence": [
+            "phức tạp từ đơn giản",
+            "tiêu tốn năng lượng"
+          ]
+        },
+        {
+          "id": "bn26-tl1-opp-brk",
+          "description": "Trái ngược nhưng thống nhất: Quá trình phân giải phá vỡ hợp chất phức tạp thành đơn giản, giải phóng năng lượng (ngoại năng)",
+          "points": 0.25,
+          "evidence": [
+            "phức tạp thành đơn giản",
+            "giải phóng năng lượng"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sol-bio10-bn-2026-ck2-q24",
+      "questionId": "bio10-bn-2026-ck2-q24",
+      "recognition": "Áp dụng đúng Hướng dẫn chấm chính thức Sở GD&ĐT Bắc Ninh (2,0 điểm).",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "2.1 — Phân biệt 4 kiểu dinh dưỡng ở vi sinh vật (1,0đ)",
+          "explanation": "- **Quang tự dưỡng** (`0,25đ`): Nguồn năng lượng là **ánh sáng**; nguồn carbon là $\\text{CO}_2$, $\\text{HCO}_3^-$ hoặc các chất vô cơ tương tự.\n- **Hóa tự dưỡng** (`0,25đ`): Nguồn năng lượng là **chất vô cơ** ($\\text{H}_2\\text{S}$, $\\text{NH}_3$ hoặc $\\text{Fe}^{2+}$); nguồn carbon là $\\text{CO}_2$, $\\text{HCO}_3^-$ hoặc các chất vô cơ tương tự.\n- **Quang dị dưỡng** (`0,25đ`): Nguồn năng lượng là **ánh sáng**; nguồn carbon là **chất hữu cơ**.\n- **Hóa dị dưỡng** (`0,25đ`): Nguồn năng lượng là **chất hữu cơ**; nguồn carbon là **chất hữu cơ**."
+        },
+        {
+          "order": 2,
+          "title": "2.2 — Sắp xếp các sinh vật vào kiểu dinh dưỡng (1,0đ)",
+          "explanation": "- **Quang tự dưỡng** (`0,25đ`): vi khuẩn lam, trùng roi xanh, tảo lục.\n- **Hóa tự dưỡng** (`0,25đ`): vi khuẩn nitrate hóa.\n- **Quang dị dưỡng** (`0,25đ`): vi khuẩn màu tía.\n- **Hóa dị dưỡng** (`0,25đ`): nấm men, tập đoàn Volvox.\n*(Lưu ý khoa học tham khảo: đáp án trên giữ nguyên theo HDC chính thức của Sở GD&ĐT Bắc Ninh; về mặt sinh học thực tế, tập đoàn Volvox là tảo lục tập đoàn có lục lạp quang hợp nên chủ yếu là sinh vật quang tự dưỡng.)*"
+        }
+      ],
+      "finalAnswer": "2.1) Quang tự dưỡng (ánh sáng; CO2/HCO3-); Hóa tự dưỡng (chất vô cơ H2S, NH3, Fe2+; CO2/HCO3-); Quang dị dưỡng (ánh sáng; chất hữu cơ); Hóa dị dưỡng (chất hữu cơ; chất hữu cơ). 2.2) Quang tự dưỡng: vi khuẩn lam, trùng roi xanh, tảo lục; Hóa tự dưỡng: vi khuẩn nitrate hóa; Quang dị dưỡng: vi khuẩn màu tía; Hóa dị dưỡng: nấm men, tập đoàn Volvox (theo HDC chính thức).",
+      "rubric": [
+        {
+          "id": "bn26-tl2-1-qtu",
+          "description": "2.1: Quang tự dưỡng — Nguồn năng lượng: Ánh sáng; Nguồn carbon: $\\text{CO}_2$, $\\text{HCO}_3^-$ hoặc các chất vô cơ tương tự",
+          "points": 0.25,
+          "evidence": [
+            "Quang tự dưỡng",
+            "Ánh sáng",
+            "CO2"
+          ]
+        },
+        {
+          "id": "bn26-tl2-1-htu",
+          "description": "2.1: Hóa tự dưỡng — Nguồn năng lượng: Chất vô cơ ($\\text{H}_2\\text{S}$, $\\text{NH}_3$ hoặc $\\text{Fe}^{2+}$); Nguồn carbon: $\\text{CO}_2$, $\\text{HCO}_3^-$ hoặc các chất vô cơ tương tự",
+          "points": 0.25,
+          "evidence": [
+            "Hóa tự dưỡng",
+            "Chất vô cơ"
+          ]
+        },
+        {
+          "id": "bn26-tl2-1-qdi",
+          "description": "2.1: Quang dị dưỡng — Nguồn năng lượng: Ánh sáng; Nguồn carbon: Chất hữu cơ",
+          "points": 0.25,
+          "evidence": [
+            "Quang dị dưỡng",
+            "Ánh sáng",
+            "Chất hữu cơ"
+          ]
+        },
+        {
+          "id": "bn26-tl2-1-hdi",
+          "description": "2.1: Hóa dị dưỡng — Nguồn năng lượng: Chất hữu cơ; Nguồn carbon: Chất hữu cơ",
+          "points": 0.25,
+          "evidence": [
+            "Hóa dị dưỡng",
+            "Chất hữu cơ"
+          ]
+        },
+        {
+          "id": "bn26-tl2-2-qtu",
+          "description": "2.2: Quang tự dưỡng: vi khuẩn lam, trùng roi xanh, tảo lục",
+          "points": 0.25,
+          "evidence": [
+            "vi khuẩn lam",
+            "trùng roi xanh",
+            "tảo lục"
+          ]
+        },
+        {
+          "id": "bn26-tl2-2-htu",
+          "description": "2.2: Hóa tự dưỡng: vi khuẩn nitrate hóa",
+          "points": 0.25,
+          "evidence": [
+            "vi khuẩn nitrate hóa"
+          ]
+        },
+        {
+          "id": "bn26-tl2-2-qdi",
+          "description": "2.2: Quang dị dưỡng: vi khuẩn màu tía",
+          "points": 0.25,
+          "evidence": [
+            "vi khuẩn màu tía"
+          ]
+        },
+        {
+          "id": "bn26-tl2-2-hdi",
+          "description": "2.2: Hóa dị dưỡng: nấm men, tập đoàn Volvox (theo HDC chính thức)",
+          "points": 0.25,
+          "evidence": [
+            "nấm men",
+            "Volvox"
+          ]
+        }
+      ]
+    }
+  ]
+}

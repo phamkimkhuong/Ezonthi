@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 310" width="420" height="310" role="img" aria-labelledby="v-title v-desc">
+  <title id="v-title">Sơ đồ cấu tạo một loại virus</title>
+  <desc id="v-desc">Sơ đồ mặt cắt một hạt virus gồm màng bao ngoài với các gai bề mặt, lớp protein nền màu xanh ngọc, lớp vỏ bên trong dạng hạt màu xanh dương đậm và lõi sợi bên trong, kèm các chú thích số 1, 2 và 3.</desc>
+  <defs>
+    <radialGradient id="knobGrad" cx="35%" cy="30%" r="70%">
+      <stop offset="0%" stop-color="#d8b4fe"/>
+      <stop offset="55%" stop-color="#9333ea"/>
+      <stop offset="100%" stop-color="#581c87"/>
+    </radialGradient>
+    <g id="spike">
+      <!-- Green transmembrane stalk -->
+      <path d="M-4,-86 L-5,-108 M0,-86 L0,-110 M4,-86 L5,-108" stroke="#15803d" stroke-width="2.6" stroke-linecap="round"/>
+      <!-- 3-lobed purple glycoprotein head -->
+      <ellipse cx="-6.5" cy="-116" rx="5.5" ry="9" transform="rotate(-14,-6.5,-116)" fill="url(#knobGrad)" stroke="#4c1d95" stroke-width="1"/>
+      <ellipse cx="6.5" cy="-116" rx="5.5" ry="9" transform="rotate(14,6.5,-116)" fill="url(#knobGrad)" stroke="#4c1d95" stroke-width="1"/>
+      <ellipse cx="0" cy="-118" rx="6" ry="10" fill="url(#knobGrad)" stroke="#4c1d95" stroke-width="1"/>
+    </g>
+  </defs>
+
+  <rect width="420" height="310" rx="12" fill="#f8fafc"/>
+
+  <!-- Glycoprotein spikes around circumference (18 spikes, 20 deg apart) -->
+  <g transform="translate(170,155)">
+    <use href="#spike" transform="rotate(10)"/>
+    <use href="#spike" transform="rotate(30)"/>
+    <use href="#spike" transform="rotate(50)"/>
+    <use href="#spike" transform="rotate(70)"/>
+    <use href="#spike" transform="rotate(90)"/>
+    <use href="#spike" transform="rotate(110)"/>
+    <use href="#spike" transform="rotate(130)"/>
+    <use href="#spike" transform="rotate(150)"/>
+    <use href="#spike" transform="rotate(170)"/>
+    <use href="#spike" transform="rotate(190)"/>
+    <use href="#spike" transform="rotate(210)"/>
+    <use href="#spike" transform="rotate(230)"/>
+    <use href="#spike" transform="rotate(250)"/>
+    <use href="#spike" transform="rotate(270)"/>
+    <use href="#spike" transform="rotate(290)"/>
+    <use href="#spike" transform="rotate(310)"/>
+    <use href="#spike" transform="rotate(330)"/>
+    <use href="#spike" transform="rotate(350)"/>
+  </g>
+
+  <!-- Outer lipid bilayer envelope -->
+  <circle cx="170" cy="155" r="95" fill="#e2e8f0" stroke="#64748b" stroke-width="1.6"/>
+  <circle cx="170" cy="155" r="85" fill="#ffffff" stroke="#64748b" stroke-width="1.4"/>
+
+  <!-- Inner matrix ring (beaded cyan/teal dots) -->
+  <circle cx="170" cy="155" r="79" fill="none" stroke="#0891b2" stroke-width="6.5" stroke-linecap="round" stroke-dasharray="0 9.02"/>
+
+  <!-- Inner dark blue beaded capsid shell (conical/trapezoid outline matching original) -->
+  <path d="M150,98 Q170,86 190,98 L210,192 Q212,216 170,218 Q128,216 130,192 Z"
+        fill="#f8fafc" stroke="#1e3a8a" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="0 8.8"/>
+
+  <!-- Two coiled nucleic acid strands (1) -->
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <!-- Upper strand -->
+    <path d="M161,116 C178,113 185,123 173,131 C160,138 156,149 175,149" stroke="#713f12" stroke-width="9.5"/>
+    <path d="M161,116 C178,113 185,123 173,131 C160,138 156,149 175,149" stroke="#ca8a04" stroke-width="6.8"/>
+    <path d="M161,116 C178,113 185,123 173,131 C160,138 156,149 175,149" stroke="#facc15" stroke-width="2" stroke-dasharray="2 6"/>
+    <!-- Lower strand -->
+    <path d="M174,160 C156,162 152,172 167,178 C182,184 184,196 164,198" stroke="#713f12" stroke-width="9.5"/>
+    <path d="M174,160 C156,162 152,172 167,178 C182,184 184,196 164,198" stroke="#ca8a04" stroke-width="6.8"/>
+    <path d="M174,160 C156,162 152,172 167,178 C182,184 184,196 164,198" stroke="#facc15" stroke-width="2" stroke-dasharray="2 6"/>
+  </g>
+
+  <!-- Two small enzyme molecules -->
+  <circle cx="182" cy="144" r="4.5" fill="#ea580c" stroke="#9a3412" stroke-width="1"/>
+  <circle cx="158" cy="166" r="4.5" fill="#ea580c" stroke="#9a3412" stroke-width="1"/>
+
+  <!-- Callout lines and numbers (1, 2, 3) -->
+  <g stroke="#0f172a" stroke-width="2" stroke-linecap="round">
+    <!-- 1 -> upper nucleic acid strand -->
+    <line x1="176" y1="126" x2="322" y2="126"/>
+    <!-- 2 -> dark blue beaded capsid wall -->
+    <line x1="208" y1="184" x2="322" y2="184"/>
+    <!-- 3 -> lower-right glycoprotein spike (at angle 130 deg: sin=0.766, -cos=0.643, r=118 -> 260, 231) -->
+    <line x1="262" y1="234" x2="322" y2="234"/>
+  </g>
+  <g fill="#0f172a">
+    <circle cx="176" cy="126" r="2.6"/>
+    <circle cx="208" cy="184" r="2.6"/>
+    <circle cx="262" cy="234" r="2.6"/>
+  </g>
+  <g font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="24" font-weight="700" fill="#0f172a">
+    <text x="334" y="134">1</text>
+    <text x="334" y="192">2</text>
+    <text x="334" y="242">3</text>
+  </g>
+</svg>

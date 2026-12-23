@@ -1,0 +1,112 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 650 305" width="650" height="305" role="img" aria-labelledby="g-title g-desc">
+  <title id="g-title">Đồ thị ảnh hưởng của nhiệt độ đến tốc độ sinh trưởng của 4 loài vi sinh vật</title>
+  <desc id="g-desc">Đồ thị trục hoành là Nhiệt độ (°C) từ -10 đến 120, trục tung là Tốc độ sinh trưởng, biểu diễn bốn đường cong sinh trưởng của Loài 1 (khoảng -5°C đến 18°C, tối ưu gần 11°C), Loài 2 (khoảng 16°C đến 46°C, tối ưu gần 37°C), Loài 3 (khoảng 48°C đến 81°C, tối ưu gần 65°C) và Loài 4 (khoảng 72°C đến 111°C, tối ưu gần 94°C).</desc>
+
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#1e293b"/>
+    </marker>
+  </defs>
+
+  <rect width="650" height="305" rx="12" fill="#f8fafc"/>
+
+  <!-- Plot area subtle white background -->
+  <rect x="76" y="34" width="481" height="214" fill="#ffffff"/>
+
+  <!-- Subtle vertical grid lines every 10°C (0..110) -->
+  <g stroke="#e2e8f0" stroke-width="1" stroke-dasharray="3 4">
+    <line x1="113" y1="34" x2="113" y2="248"/>
+    <line x1="150" y1="34" x2="150" y2="248"/>
+    <line x1="187" y1="34" x2="187" y2="248"/>
+    <line x1="224" y1="34" x2="224" y2="248"/>
+    <line x1="261" y1="34" x2="261" y2="248"/>
+    <line x1="298" y1="34" x2="298" y2="248"/>
+    <line x1="335" y1="34" x2="335" y2="248"/>
+    <line x1="372" y1="34" x2="372" y2="248"/>
+    <line x1="409" y1="34" x2="409" y2="248"/>
+    <line x1="446" y1="34" x2="446" y2="248"/>
+    <line x1="483" y1="34" x2="483" y2="248"/>
+    <line x1="520" y1="34" x2="520" y2="248"/>
+  </g>
+
+  <!-- Subtle horizontal grid lines -->
+  <g stroke="#f1f5f9" stroke-width="1">
+    <line x1="76" y1="88" x2="557" y2="88"/>
+    <line x1="76" y1="142" x2="557" y2="142"/>
+    <line x1="76" y1="195" x2="557" y2="195"/>
+  </g>
+
+  <!-- Top & right plot frame borders matching original -->
+  <polyline points="76,34 557,34 557,248" fill="none" stroke="#334155" stroke-width="1.4"/>
+
+  <!-- Species growth curves (asymmetric thermal performance curves matching img-13) -->
+  <!-- x(T) = 76 + (T + 10) * 3.7 -->
+  <!-- Loài 1: -5°C (94.5) -> peak 11°C (153.7, 88) -> 18°C (179.6) -->
+  <path d="M94.5,248 C114,195 135,112 146,94 C150,86 159,86 162,96 C168,125 174,192 179.6,248"
+        fill="none" stroke="#0284c7" stroke-width="2.6" stroke-linecap="round"/>
+
+  <!-- Loài 2: 16°C (172.2) -> peak 37°C (249.9, 88) -> 46°C (283.2) -->
+  <path d="M172.2,248 C197,196 226,112 241,94 C246,86 256,86 261,96 C269,124 277,192 283.2,248"
+        fill="none" stroke="#059669" stroke-width="2.6" stroke-linecap="round"/>
+
+  <!-- Loài 3: 48°C (290.6) -> peak 65°C (353.5, 88) -> 81°C (412.7) -->
+  <path d="M290.6,248 C312,194 334,112 345,94 C350,86 361,86 366,96 C377,128 396,192 412.7,248"
+        fill="none" stroke="#d97706" stroke-width="2.6" stroke-linecap="round"/>
+
+  <!-- Loài 4: 72°C (379.4) -> peak 94°C (460.8, 88) -> 111°C (523.7) -->
+  <path d="M379.4,248 C406,192 434,112 450,94 C456,86 468,86 474,96 C490,126 508,194 523.7,248"
+        fill="none" stroke="#dc2626" stroke-width="2.6" stroke-linecap="round"/>
+
+  <!-- Species labels above peaks -->
+  <g font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" font-weight="700" text-anchor="middle">
+    <text x="148" y="68" fill="#0369a1">Loài 1</text>
+    <text x="249" y="68" fill="#047857">Loài 2</text>
+    <text x="354" y="68" fill="#b45309">Loài 3</text>
+    <text x="462" y="68" fill="#b91c1c">Loài 4</text>
+  </g>
+
+  <!-- Main axes with arrows -->
+  <line x1="76" y1="248" x2="76" y2="20" stroke="#1e293b" stroke-width="1.9" marker-end="url(#arrow)"/>
+  <line x1="76" y1="248" x2="574" y2="248" stroke="#1e293b" stroke-width="1.9" marker-end="url(#arrow)"/>
+
+  <!-- X-axis tick marks -->
+  <g stroke="#1e293b" stroke-width="1.4">
+    <line x1="76" y1="242" x2="76" y2="248"/>
+    <line x1="113" y1="242" x2="113" y2="248"/>
+    <line x1="150" y1="242" x2="150" y2="248"/>
+    <line x1="187" y1="242" x2="187" y2="248"/>
+    <line x1="224" y1="242" x2="224" y2="248"/>
+    <line x1="261" y1="242" x2="261" y2="248"/>
+    <line x1="298" y1="242" x2="298" y2="248"/>
+    <line x1="335" y1="242" x2="335" y2="248"/>
+    <line x1="372" y1="242" x2="372" y2="248"/>
+    <line x1="409" y1="242" x2="409" y2="248"/>
+    <line x1="446" y1="242" x2="446" y2="248"/>
+    <line x1="483" y1="242" x2="483" y2="248"/>
+    <line x1="520" y1="242" x2="520" y2="248"/>
+    <line x1="557" y1="242" x2="557" y2="248"/>
+  </g>
+
+  <!-- X-axis numeric labels -->
+  <g font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="12" font-weight="600" fill="#1e293b" text-anchor="middle">
+    <text x="76" y="268">-10</text>
+    <text x="113" y="268">0</text>
+    <text x="150" y="268">10</text>
+    <text x="187" y="268">20</text>
+    <text x="224" y="268">30</text>
+    <text x="261" y="268">40</text>
+    <text x="298" y="268">50</text>
+    <text x="335" y="268">60</text>
+    <text x="372" y="268">70</text>
+    <text x="409" y="268">80</text>
+    <text x="446" y="268">90</text>
+    <text x="483" y="268">100</text>
+    <text x="520" y="268">110</text>
+    <text x="557" y="268">120</text>
+  </g>
+
+  <!-- Axis titles -->
+  <text x="34" y="142" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" font-weight="700" fill="#0f172a" text-anchor="middle" transform="rotate(-90 34 142)">Tốc độ sinh trưởng</text>
+  <text x="582" y="268" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="12.5" font-weight="700" fill="#0f172a" text-anchor="start">Nhiệt độ</text>
+  <text x="592" y="284" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="12.5" font-weight="700" fill="#0f172a" text-anchor="start">(°C)</text>
+</svg>

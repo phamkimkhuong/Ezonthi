@@ -1,0 +1,1264 @@
+{
+  "schemaVersion": "1.0.0",
+  "exam": {
+    "id": "bio10-ddt-2026-ck2",
+    "subjectId": "biology",
+    "title": "Kiểm tra Cuối học kỳ II",
+    "duration": 45,
+    "kind": "final",
+    "focus": "mixed",
+    "semester": 2,
+    "province": "Đà Nẵng",
+    "sourceOrganization": "Trường THPT Đỗ Đăng Tuyển",
+    "academicYear": "2025–2026",
+    "examOrigin": "official_reference",
+    "seriesOrder": 1,
+    "scopeTopicIds": [
+      "bio10-t5",
+      "bio10-t6",
+      "bio10-t7"
+    ],
+    "totalPoints": 10,
+    "blueprintId": "bio10-blueprint-ddt-2026-ck2",
+    "assessmentVersion": "1.0.0",
+    "resultReleasePolicy": "after_submit",
+    "sourceDocuments": [
+      {
+        "id": "page-1",
+        "label": "Trang 1",
+        "path": "exams/grade10/biology/bio10-ddt-2026-ck2/page-1.webp",
+        "kind": "exam_page",
+        "pageNumber": 1
+      },
+      {
+        "id": "page-2",
+        "label": "Trang 2",
+        "path": "exams/grade10/biology/bio10-ddt-2026-ck2/page-2.webp",
+        "kind": "exam_page",
+        "pageNumber": 2
+      }
+    ],
+    "instructions": [
+      "Thời gian làm bài: 45 phút (Đề kiểm tra chính thức Trường THPT Đỗ Đăng Tuyển, TP. Đà Nẵng — Mã đề 1001 G).",
+      "Phần I gồm 12 câu trắc nghiệm nhiều phương án lựa chọn (3,0 điểm); Phần II gồm 2 câu Đúng/Sai (2,0 điểm — mỗi ý đúng 0,25 điểm); Phần III gồm 4 câu trả lời ngắn (2,0 điểm — mỗi câu đúng 0,5 điểm).",
+      "Phần IV gồm 3 câu Tự luận (3,0 điểm — mỗi câu 1,0 điểm), chấm đối chiếu theo Hướng dẫn chấm chính thức."
+    ],
+    "questionIds": [
+      "bio10-ddt-2026-ck2-q01",
+      "bio10-ddt-2026-ck2-q02",
+      "bio10-ddt-2026-ck2-q03",
+      "bio10-ddt-2026-ck2-q04",
+      "bio10-ddt-2026-ck2-q05",
+      "bio10-ddt-2026-ck2-q06",
+      "bio10-ddt-2026-ck2-q07",
+      "bio10-ddt-2026-ck2-q08",
+      "bio10-ddt-2026-ck2-q09",
+      "bio10-ddt-2026-ck2-q10",
+      "bio10-ddt-2026-ck2-q11",
+      "bio10-ddt-2026-ck2-q12",
+      "bio10-ddt-2026-ck2-q13",
+      "bio10-ddt-2026-ck2-q14",
+      "bio10-ddt-2026-ck2-q15",
+      "bio10-ddt-2026-ck2-q16",
+      "bio10-ddt-2026-ck2-q17",
+      "bio10-ddt-2026-ck2-q18",
+      "bio10-ddt-2026-ck2-q19",
+      "bio10-ddt-2026-ck2-q20",
+      "bio10-ddt-2026-ck2-q21"
+    ],
+    "createdAt": "2026-12-23T00:00:00.000Z",
+    "dataSource": "r2",
+    "externalDataPath": "exams/grade10/biology/bio10-ddt-2026-ck2/exam.json"
+  },
+  "blueprint": {
+    "id": "bio10-blueprint-ddt-2026-ck2",
+    "subjectId": "biology",
+    "title": "Kiểm tra Cuối học kỳ II – Trường THPT Đỗ Đăng Tuyển, Đà Nẵng (2025–2026)",
+    "kind": "final",
+    "focus": "mixed",
+    "semester": 2,
+    "duration": 45,
+    "totalPoints": 10,
+    "scopeTopicIds": [
+      "bio10-t5",
+      "bio10-t6",
+      "bio10-t7"
+    ],
+    "topicWeights": {
+      "bio10-t5": 0.25,
+      "bio10-t6": 0.575,
+      "bio10-t7": 0.175
+    },
+    "outcomeIds": [
+      "BIO10-M5-O01",
+      "BIO10-M5-O02",
+      "BIO10-M5-O08",
+      "BIO10-M6-O04",
+      "BIO10-M6-O06",
+      "BIO10-M6-O07",
+      "BIO10-M6-O08",
+      "BIO10-M7-O01",
+      "BIO10-M7-O02",
+      "BIO10-M6-O05",
+      "BIO10-M6-O02",
+      "BIO10-M5-O04",
+      "BIO10-M7-O04"
+    ],
+    "competencyWeights": {
+      "biological_application": 0.25,
+      "biological_cognition": 0.45,
+      "biological_inquiry": 0.3
+    },
+    "difficultyWeights": {
+      "easy": 0.375,
+      "hard": 0.2,
+      "medium": 0.425
+    },
+    "sections": [
+      {
+        "id": "mcq",
+        "title": "Phần I. Câu trắc nghiệm nhiều phương án lựa chọn",
+        "itemCount": 12,
+        "points": 3,
+        "responseType": "multiple_choice"
+      },
+      {
+        "id": "tf",
+        "title": "Phần II. Câu trắc nghiệm đúng sai",
+        "itemCount": 2,
+        "points": 2,
+        "responseType": "true_false_cluster"
+      },
+      {
+        "id": "short",
+        "title": "Phần III. Câu trắc nghiệm trả lời ngắn",
+        "itemCount": 4,
+        "points": 2,
+        "responseType": "short_answer"
+      },
+      {
+        "id": "essay",
+        "title": "Phần IV. Tự luận",
+        "itemCount": 3,
+        "points": 3,
+        "responseType": "constructed_response"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "bio10-ddt-2026-ck2-q01",
+      "subjectId": "biology",
+      "topicId": "bio10-t5",
+      "questionTypeId": "bio10-qt6",
+      "content": "Trong chu kì tế bào, kì trung gian **không** có pha nào sau đây?",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Đà Nẵng",
+      "year": 2026,
+      "responseType": "single_choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "BIO10-M5-O01"
+      ],
+      "competency": "biological_cognition",
+      "cognitiveLevel": "recognition",
+      "options": [
+        "A. Pha S.",
+        "B. Pha $\\text{G}_1$.",
+        "C. Pha M.",
+        "D. Pha $\\text{G}_2$."
+      ],
+      "correctAnswer": "C",
+      "acceptedAnswers": [
+        "C",
+        "c"
+      ]
+    },
+    {
+      "id": "bio10-ddt-2026-ck2-q02",
+      "subjectId": "biology",
+      "topicId": "bio10-t5",
+      "questionTypeId": "bio10-qt6",
+      "content": "Trong quá trình nguyên phân, thoi phân bào bắt đầu hình thành ở kì nào?",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Đà Nẵng",
+      "year": 2026,
+      "responseType": "single_choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "BIO10-M5-O02"
+      ],
+      "competency": "biological_cognition",
+      "cognitiveLevel": "recognition",
+      "options": [
+        "A. Kì sau.",
+        "B. Kì đầu.",
+        "C. Kì giữa.",
+        "D. Kì cuối."
+      ],
+      "correctAnswer": "B",
+      "acceptedAnswers": [
+        "B",
+        "b"
+      ]
+    },
+    {
+      "id": "bio10-ddt-2026-ck2-q03",
+      "subjectId": "biology",
+      "topicId": "bio10-t5",
+      "questionTypeId": "bio10-qt38",
+      "content": "Thành tựu nào dưới đây là của công nghệ tế bào động vật?",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Đà Nẵng",
+      "year": 2026,
+      "responseType": "single_choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "BIO10-M5-O08"
+      ],
+      "competency": "biological_cognition",
+      "cognitiveLevel": "recognition",
+      "options": [
+        "A. Nuôi cấy mô tế bào.",
+        "B. Nuôi cấy hạt phấn chưa thụ tinh.",
+        "C. Liệu pháp tế bào gốc.",
+        "D. Lai tế bào sinh dưỡng."
+      ],
+      "correctAnswer": "C",
+      "acceptedAnswers": [
+        "C",
+        "c"
+      ]
+    },
+    {
+      "id": "bio10-ddt-2026-ck2-q04",
+      "subjectId": "biology",
+      "topicId": "bio10-t5",
+      "questionTypeId": "bio10-qt38",
+      "content": "Ưu điểm của phương pháp nuôi cấy mô tế bào là",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Đà Nẵng",
+      "year": 2026,
+      "responseType": "single_choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "BIO10-M5-O08"
+      ],
+      "competency": "biological_cognition",
+      "cognitiveLevel": "understanding",
+      "options": [
+        "A. thời gian tạo giống dài.",
+        "B. không tạo được nhiều cây.",
+        "C. nhân nhanh với số lượng lớn.",
+        "D. tạo giống cây trồng biến đổi gene."
+      ],
+      "correctAnswer": "C",
+      "acceptedAnswers": [
+        "C",
+        "c"
+      ]
+    },
+    {
+      "id": "bio10-ddt-2026-ck2-q05",
+      "subjectId": "biology",
+      "topicId": "bio10-t6",
+      "questionTypeId": "bio10-qt40",
+      "content": "Đơn phân nào sau đây tham gia tổng hợp protein ở vi sinh vật?",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Đà Nẵng",
+      "year": 2026,
+      "responseType": "single_choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "BIO10-M6-O04"
+      ],
+      "competency": "biological_cognition",
+      "cognitiveLevel": "recognition",
+      "options": [
+        "A. Glucose.",
+        "B. Amino acid.",
+        "C. Nucleotide.",
+        "D. Glycerol."
+      ],
+      "correctAnswer": "B",
+      "acceptedAnswers": [
+        "B",
+        "b"
+      ]
+    },
+    {
+      "id": "bio10-ddt-2026-ck2-q06",
+      "subjectId": "biology",
+      "topicId": "bio10-t6",
+      "questionTypeId": "bio10-qt40",
+      "content": "Hình thức sinh sản nào sau đây **không** có ở vi sinh vật?",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Đà Nẵng",
+      "year": 2026,
+      "responseType": "single_choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "BIO10-M6-O06"
+      ],
+      "competency": "biological_cognition",
+      "cognitiveLevel": "recognition",
+      "options": [
+        "A. Nảy chồi.",
+        "B. Bào tử.",
+        "C. Phân đôi.",
+        "D. Sinh sản hữu tính."
+      ],
+      "correctAnswer": "D",
+      "acceptedAnswers": [
+        "D",
+        "d"
+      ]
+    },
+    {
+      "id": "bio10-ddt-2026-ck2-q07",
+      "subjectId": "biology",
+      "topicId": "bio10-t6",
+      "questionTypeId": "bio10-qt40",
+      "content": "Có bao nhiêu nhận định sau đây đúng khi nói về các yếu tố ảnh hưởng đến sinh trưởng của quần thể vi sinh vật?\n1. Vi sinh vật kí sinh ở động vật thuộc nhóm vi sinh vật ưa ấm.\n2. Vi khuẩn lactic thuộc nhóm vi sinh vật ưa kiềm.\n3. Mỗi loại vi sinh vật sinh trưởng trong một giới hạn độ ẩm nhất định.\n4. Thức ăn có thể bảo quản khá lâu trong tủ lạnh mà không bị hỏng vì vi sinh vật bị chết khi nhiệt độ môi trường thấp.",
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "Đà Nẵng",
+      "year": 2026,
+      "responseType": "single_choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "BIO10-M6-O07"
+      ],
+      "competency": "biological_cognition",
+      "cognitiveLevel": "understanding",
+      "options": [
+        "A. 1.",
+        "B. 2.",
+        "C. 3.",
+        "D. 4."
+      ],
+      "correctAnswer": "B",
+      "acceptedAnswers": [
+        "B",
+        "b"
+      ]
+    },
+    {
+      "id": "bio10-ddt-2026-ck2-q08",
+      "subjectId": "biology",
+      "topicId": "bio10-t6",
+      "questionTypeId": "bio10-qt41",
+      "content": "Thành tựu nào sau đây **không** phải là ứng dụng của công nghệ vi sinh vật trong y dược?",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Đà Nẵng",
+      "year": 2026,
+      "responseType": "single_choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "BIO10-M6-O08"
+      ],
+      "competency": "biological_cognition",
+      "cognitiveLevel": "recognition",
+      "options": [
+        "A. Sản xuất thuốc kháng sinh.",
+        "B. Sản xuất vaccine.",
+        "C. Sản xuất bột giặt.",
+        "D. Sản xuất protein đơn bào."
+      ],
+      "correctAnswer": "C",
+      "acceptedAnswers": [
+        "C",
+        "c"
+      ]
+    },
+    {
+      "id": "bio10-ddt-2026-ck2-q09",
+      "subjectId": "biology",
+      "topicId": "bio10-t6",
+      "questionTypeId": "bio10-qt41",
+      "content": "Phát biểu nào sau đây **sai** khi nói về cơ sở khoa học của việc ứng dụng vi sinh vật trong thực tiễn?",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Đà Nẵng",
+      "year": 2026,
+      "responseType": "single_choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "BIO10-M6-O08"
+      ],
+      "competency": "biological_cognition",
+      "cognitiveLevel": "understanding",
+      "options": [
+        "A. Đa dạng về di truyền.",
+        "B. Phổ sinh thái và dinh dưỡng hẹp.",
+        "C. Kích thước hiển vi.",
+        "D. Sinh trưởng nhanh, sinh sản mạnh."
+      ],
+      "correctAnswer": "B",
+      "acceptedAnswers": [
+        "B",
+        "b"
+      ]
+    },
+    {
+      "id": "bio10-ddt-2026-ck2-q10",
+      "subjectId": "biology",
+      "topicId": "bio10-t7",
+      "questionTypeId": "bio10-qt8",
+      "content": "Về mặt cấu trúc, thành phần nào sau đây có ở tất cả các virus?\n1. Lõi nucleic acid.\n2. Vỏ capsid.\n3. Vỏ ngoài.\n4. Sợi đuôi.",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Đà Nẵng",
+      "year": 2026,
+      "responseType": "single_choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "BIO10-M7-O01"
+      ],
+      "competency": "biological_cognition",
+      "cognitiveLevel": "recognition",
+      "options": [
+        "A. 1, 2.",
+        "B. 1, 3.",
+        "C. 1, 2 và 3.",
+        "D. 1, 2 và 4."
+      ],
+      "correctAnswer": "A",
+      "acceptedAnswers": [
+        "A",
+        "a"
+      ]
+    },
+    {
+      "id": "bio10-ddt-2026-ck2-q11",
+      "subjectId": "biology",
+      "topicId": "bio10-t7",
+      "questionTypeId": "bio10-qt8",
+      "content": "Thực thể chưa có cấu tạo tế bào, có kích thước vô cùng nhỏ bé, chỉ được nhân lên trong tế bào của sinh vật sống được gọi là",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Đà Nẵng",
+      "year": 2026,
+      "responseType": "single_choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "BIO10-M7-O01"
+      ],
+      "competency": "biological_cognition",
+      "cognitiveLevel": "recognition",
+      "options": [
+        "A. vi khuẩn.",
+        "B. vi sinh vật.",
+        "C. virus.",
+        "D. kí sinh."
+      ],
+      "correctAnswer": "C",
+      "acceptedAnswers": [
+        "C",
+        "c"
+      ]
+    },
+    {
+      "id": "bio10-ddt-2026-ck2-q12",
+      "subjectId": "biology",
+      "topicId": "bio10-t7",
+      "questionTypeId": "bio10-qt42",
+      "content": "Quá trình nhân lên của virus **không** có giai đoạn nào sau đây?",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Đà Nẵng",
+      "year": 2026,
+      "responseType": "single_choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "BIO10-M7-O02"
+      ],
+      "competency": "biological_cognition",
+      "cognitiveLevel": "recognition",
+      "options": [
+        "A. Xâm nhập.",
+        "B. Hấp phụ.",
+        "C. Lắp ráp.",
+        "D. Phân giải."
+      ],
+      "correctAnswer": "D",
+      "acceptedAnswers": [
+        "D",
+        "d"
+      ]
+    },
+    {
+      "id": "bio10-ddt-2026-ck2-q13",
+      "subjectId": "biology",
+      "topicId": "bio10-t6",
+      "questionTypeId": "bio10-qt40",
+      "content": "Hình bên là sơ đồ đường cong sinh trưởng của quần thể vi khuẩn:\nMỗi nhận định sau đây là đúng hay sai?",
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "Đà Nẵng",
+      "year": 2026,
+      "responseType": "true_false_cluster",
+      "points": 1,
+      "outcomeIds": [
+        "BIO10-M6-O05"
+      ],
+      "competency": "biological_inquiry",
+      "cognitiveLevel": "understanding",
+      "media": [
+        {
+          "id": "bio10-ddt-2026-ck2-q13-img",
+          "type": "diagram",
+          "src": "exams/grade10/biology/bio10-ddt-2026-ck2/diagrams/ddt-2026-p2-q1-growth-curve.svg",
+          "alt": "Sơ đồ đường cong sinh trưởng của quần thể vi khuẩn trong môi trường nuôi cấy không liên tục gồm 4 giai đoạn được đánh số 1, 2, 3 và 4",
+          "caption": "Đường cong sinh trưởng của quần thể vi khuẩn.",
+          "width": 640,
+          "height": 310
+        }
+      ],
+      "correctAnswer": "ĐSSS",
+      "acceptedAnswers": [
+        "ĐSSS",
+        "DSSS"
+      ],
+      "validatorType": "exact",
+      "answerSchema": {
+        "type": "true-false-cluster",
+        "proofImageRequired": false,
+        "autoCheckMode": "exact",
+        "scoringMode": "per_field",
+        "fieldWeights": {
+          "a": 1,
+          "b": 1,
+          "c": 1,
+          "d": 1
+        },
+        "fields": [
+          {
+            "key": "a",
+            "label": "a) Đây là đường cong sinh trưởng của quần thể vi khuẩn trong môi trường nuôi cấy không liên tục.",
+            "valueType": "choice",
+            "placeholder": "Đ hoặc S",
+            "hint": "Chọn Đúng hoặc Sai"
+          },
+          {
+            "key": "b",
+            "label": "b) Thứ tự các chú thích 1, 2, 3, 4 lần lượt là pha tiềm phát, pha cân bằng, pha lũy thừa và pha suy vong.",
+            "valueType": "choice",
+            "placeholder": "Đ hoặc S",
+            "hint": "Chọn Đúng hoặc Sai"
+          },
+          {
+            "key": "c",
+            "label": "c) Đặc điểm ở chú thích 3 là số lượng tế bào trong quần thể tăng rất nhanh và đạt cân bằng.",
+            "valueType": "choice",
+            "placeholder": "Đ hoặc S",
+            "hint": "Chọn Đúng hoặc Sai"
+          },
+          {
+            "key": "d",
+            "label": "d) Để thu được nhiều sinh khối nhất nên dừng ở giai đoạn giữa của chú thích 4.",
+            "valueType": "choice",
+            "placeholder": "Đ hoặc S",
+            "hint": "Chọn Đúng hoặc Sai"
+          }
+        ]
+      },
+      "correctFinalAnswer": {
+        "a": "Đ",
+        "b": "S",
+        "c": "S",
+        "d": "S"
+      },
+      "acceptedFinalAnswers": [
+        {
+          "a": "Đ",
+          "b": "S",
+          "c": "S",
+          "d": "S"
+        },
+        {
+          "a": "D",
+          "b": "S",
+          "c": "S",
+          "d": "S"
+        }
+      ]
+    },
+    {
+      "id": "bio10-ddt-2026-ck2-q14",
+      "subjectId": "biology",
+      "topicId": "bio10-t6",
+      "questionTypeId": "bio10-qt40",
+      "content": "Một nhóm học sinh thảo luận về vai trò của vi sinh vật đối với tự nhiên và con người, có một số nhận định sau:",
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "Đà Nẵng",
+      "year": 2026,
+      "responseType": "true_false_cluster",
+      "points": 1,
+      "outcomeIds": [
+        "BIO10-M6-O04"
+      ],
+      "competency": "biological_cognition",
+      "cognitiveLevel": "understanding",
+      "correctAnswer": "ĐĐĐS",
+      "acceptedAnswers": [
+        "ĐĐĐS",
+        "DDDS"
+      ],
+      "validatorType": "exact",
+      "answerSchema": {
+        "type": "true-false-cluster",
+        "proofImageRequired": false,
+        "autoCheckMode": "exact",
+        "scoringMode": "per_field",
+        "fieldWeights": {
+          "a": 1,
+          "b": 1,
+          "c": 1,
+          "d": 1
+        },
+        "fields": [
+          {
+            "key": "a",
+            "label": "a) Vi sinh vật tự dưỡng tạo ra $\\text{O}_2$ và chất dinh dưỡng cung cấp cho các sinh vật dị dưỡng.",
+            "valueType": "choice",
+            "placeholder": "Đ hoặc S",
+            "hint": "Chọn Đúng hoặc Sai"
+          },
+          {
+            "key": "b",
+            "label": "b) Cộng sinh với nhiều loài sinh vật, đảm bảo sự tồn tại và phát triển của các loài đó trong tự nhiên.",
+            "valueType": "choice",
+            "placeholder": "Đ hoặc S",
+            "hint": "Chọn Đúng hoặc Sai"
+          },
+          {
+            "key": "c",
+            "label": "c) Các vi khuẩn phân giải xác động, thực vật vừa giúp làm sạch môi trường tự nhiên vừa giúp cung cấp chất dinh dưỡng cho đất.",
+            "valueType": "choice",
+            "placeholder": "Đ hoặc S",
+            "hint": "Chọn Đúng hoặc Sai"
+          },
+          {
+            "key": "d",
+            "label": "d) Tất cả vi sinh vật đều có hại vì chúng gây bệnh cho con người, vật nuôi và cây trồng nên phải kìm hãm và tiêu diệt chúng.",
+            "valueType": "choice",
+            "placeholder": "Đ hoặc S",
+            "hint": "Chọn Đúng hoặc Sai"
+          }
+        ]
+      },
+      "correctFinalAnswer": {
+        "a": "Đ",
+        "b": "Đ",
+        "c": "Đ",
+        "d": "S"
+      },
+      "acceptedFinalAnswers": [
+        {
+          "a": "Đ",
+          "b": "Đ",
+          "c": "Đ",
+          "d": "S"
+        },
+        {
+          "a": "D",
+          "b": "D",
+          "c": "D",
+          "d": "S"
+        }
+      ]
+    },
+    {
+      "id": "bio10-ddt-2026-ck2-q15",
+      "subjectId": "biology",
+      "topicId": "bio10-t5",
+      "questionTypeId": "bio10-qt6",
+      "content": "Trong một cơ thể sinh vật, một nhóm tế bào nguyên phân liên tiếp 5 lần tạo ra 128 tế bào con. Hỏi ban đầu có bao nhiêu tế bào tham gia nguyên phân?",
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "Đà Nẵng",
+      "year": 2026,
+      "responseType": "short_answer",
+      "points": 0.5,
+      "outcomeIds": [
+        "BIO10-M5-O02"
+      ],
+      "competency": "biological_inquiry",
+      "cognitiveLevel": "application",
+      "correctAnswer": "4",
+      "acceptedAnswers": [
+        "4"
+      ],
+      "validatorType": "number"
+    },
+    {
+      "id": "bio10-ddt-2026-ck2-q16",
+      "subjectId": "biology",
+      "topicId": "bio10-t6",
+      "questionTypeId": "bio10-qt7",
+      "content": "Cho các kiểu dinh dưỡng ở vi sinh vật:\n1. Quang tự dưỡng.\n2. Hóa tự dưỡng.\n3. Quang dị dưỡng.\n4. Hóa dị dưỡng.\nVi sinh vật sử dụng nguồn năng lượng là ánh sáng và nguồn carbon là chất hữu cơ. Hãy cho biết kiểu dinh dưỡng trên là số mấy?",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Đà Nẵng",
+      "year": 2026,
+      "responseType": "short_answer",
+      "points": 0.5,
+      "outcomeIds": [
+        "BIO10-M6-O02"
+      ],
+      "competency": "biological_cognition",
+      "cognitiveLevel": "understanding",
+      "correctAnswer": "3",
+      "acceptedAnswers": [
+        "3"
+      ],
+      "validatorType": "number"
+    },
+    {
+      "id": "bio10-ddt-2026-ck2-q17",
+      "subjectId": "biology",
+      "topicId": "bio10-t6",
+      "questionTypeId": "bio10-qt40",
+      "content": "Một quần thể vi khuẩn *E. coli* ban đầu có 25 tế bào được nuôi trong điều kiện thích hợp. Sau 1 giờ, số lượng tế bào trung bình trong quần thể này là bao nhiêu? (Biết rằng thời gian thế hệ của vi khuẩn *E. coli* là 20 phút).",
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "Đà Nẵng",
+      "year": 2026,
+      "responseType": "short_answer",
+      "points": 0.5,
+      "outcomeIds": [
+        "BIO10-M6-O05"
+      ],
+      "competency": "biological_inquiry",
+      "cognitiveLevel": "application",
+      "correctAnswer": "200",
+      "acceptedAnswers": [
+        "200"
+      ],
+      "validatorType": "number"
+    },
+    {
+      "id": "bio10-ddt-2026-ck2-q18",
+      "subjectId": "biology",
+      "topicId": "bio10-t6",
+      "questionTypeId": "bio10-qt41",
+      "content": "Những nội dung nào sau đây là ứng dụng của công nghệ vi sinh vật trong nông nghiệp? (Xếp theo thứ tự từ bé đến lớn)\n1. Sản xuất thuốc trừ sâu vi sinh.\n2. Sản xuất nước tương, xì dầu.\n3. Sản xuất phân bón vi sinh.\n4. Làm sữa chua và pho mát.",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Đà Nẵng",
+      "year": 2026,
+      "responseType": "short_answer",
+      "points": 0.5,
+      "outcomeIds": [
+        "BIO10-M6-O08"
+      ],
+      "competency": "biological_application",
+      "cognitiveLevel": "understanding",
+      "correctAnswer": "13",
+      "acceptedAnswers": [
+        "13"
+      ],
+      "validatorType": "number"
+    },
+    {
+      "id": "bio10-ddt-2026-ck2-q19",
+      "subjectId": "biology",
+      "topicId": "bio10-t5",
+      "questionTypeId": "bio10-qt37",
+      "content": "**Câu 1 (1,0 điểm):** Ở đậu Hà lan (bộ nhiễm sắc thể $2n = 14$), xét năm tế bào sinh hạt phấn tham gia quá trình giảm phân bình thường để hình thành giao tử. Hãy tính số nhiễm sắc thể trong các tế bào con sau khi kết thúc giảm phân.",
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "Đà Nẵng",
+      "year": 2026,
+      "responseType": "constructed_response",
+      "points": 1,
+      "outcomeIds": [
+        "BIO10-M5-O04"
+      ],
+      "competency": "biological_inquiry",
+      "cognitiveLevel": "application",
+      "correctAnswer": "20 tế bào con; mỗi tế bào con có n = 7 NST đơn; tổng số NST trong các tế bào con là 140 NST đơn.",
+      "acceptedAnswers": [
+        "20 tế bào con; mỗi tế bào con có n = 7 NST đơn; tổng số NST trong các tế bào con là 140 NST đơn."
+      ],
+      "validatorType": "manual"
+    },
+    {
+      "id": "bio10-ddt-2026-ck2-q20",
+      "subjectId": "biology",
+      "topicId": "bio10-t6",
+      "questionTypeId": "bio10-qt40",
+      "content": "**Câu 2 (1,0 điểm):** Khi bị bệnh, một số người thường tự mua thuốc kháng sinh để điều trị, thậm chí có người còn mua 2-3 loại kháng sinh để uống cho nhanh khỏi bệnh. Theo em, việc làm của họ là nên hay không nên? Vì sao?",
+      "difficulty": "hard",
+      "sourceType": "official_exam",
+      "province": "Đà Nẵng",
+      "year": 2026,
+      "responseType": "constructed_response",
+      "points": 1,
+      "outcomeIds": [
+        "BIO10-M6-O07"
+      ],
+      "competency": "biological_application",
+      "cognitiveLevel": "application",
+      "correctAnswer": "Không nên, vì gây ra tình trạng kháng thuốc kháng sinh (lờn thuốc), làm giảm hiệu quả điều trị bệnh và gây tốn kém, lãng phí.",
+      "acceptedAnswers": [
+        "Không nên, vì gây ra tình trạng kháng thuốc kháng sinh (lờn thuốc), làm giảm hiệu quả điều trị bệnh và gây tốn kém, lãng phí."
+      ],
+      "validatorType": "manual"
+    },
+    {
+      "id": "bio10-ddt-2026-ck2-q21",
+      "subjectId": "biology",
+      "topicId": "bio10-t7",
+      "questionTypeId": "bio10-qt43",
+      "content": "**Câu 3 (1,0 điểm):** Dựa trên quy trình nhân lên của virus, em hãy đề xuất cách ngăn cản virus xâm nhập vào tế bào.",
+      "difficulty": "hard",
+      "sourceType": "official_exam",
+      "province": "Đà Nẵng",
+      "year": 2026,
+      "responseType": "constructed_response",
+      "points": 1,
+      "outcomeIds": [
+        "BIO10-M7-O02",
+        "BIO10-M7-O04"
+      ],
+      "competency": "biological_application",
+      "cognitiveLevel": "application",
+      "correctAnswer": "Bổ sung đầy đủ dinh dưỡng để tăng sức đề kháng; vệ sinh sạch sẽ vật dụng và thường xuyên rửa tay bằng xà phòng diệt khuẩn; tiêm vaccine phòng ngừa; sử dụng thuốc kháng virus để ngăn virus xâm nhập vào tế bào.",
+      "acceptedAnswers": [
+        "Bổ sung đầy đủ dinh dưỡng để tăng sức đề kháng; vệ sinh sạch sẽ vật dụng và thường xuyên rửa tay bằng xà phòng diệt khuẩn; tiêm vaccine phòng ngừa; sử dụng thuốc kháng virus để ngăn virus xâm nhập vào tế bào."
+      ],
+      "validatorType": "manual"
+    }
+  ],
+  "solutions": [
+    {
+      "id": "sol-bio10-ddt-2026-ck2-q01",
+      "questionId": "bio10-ddt-2026-ck2-q01",
+      "recognition": "Chu kì tế bào gồm kì trung gian ($\\text{G}_1$, S, $\\text{G}_2$) và pha phân bào (pha M).",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Xác định pha không thuộc kì trung gian",
+          "explanation": "Kì trung gian gồm ba pha: $\\text{G}_1$, S và $\\text{G}_2$. Pha M là giai đoạn phân bào (gồm phân chia nhân và phân chia tế bào chất), không thuộc kì trung gian."
+        }
+      ],
+      "finalAnswer": "C"
+    },
+    {
+      "id": "sol-bio10-ddt-2026-ck2-q02",
+      "questionId": "bio10-ddt-2026-ck2-q02",
+      "recognition": "Diễn biến đặc trưng của các kì trong nguyên phân.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Nhận diện kì hình thành thoi phân bào",
+          "explanation": "Ở kì đầu nguyên phân, các NST kép bắt đầu đóng xoắn co ngắn, màng nhân dần tiêu biến và thoi phân bào bắt đầu hình thành từ trung thể (ở tế bào động vật) hoặc vùng tổ chức vi ống (ở tế bào thực vật)."
+        }
+      ],
+      "finalAnswer": "B"
+    },
+    {
+      "id": "sol-bio10-ddt-2026-ck2-q03",
+      "questionId": "bio10-ddt-2026-ck2-q03",
+      "recognition": "Phân biệt thành tựu công nghệ tế bào thực vật và công nghệ tế bào động vật.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Loại trừ các thành tựu ở thực vật",
+          "explanation": "Nuôi cấy mô tế bào (A), nuôi cấy hạt phấn chưa thụ tinh (B) và lai tế bào sinh dưỡng (D) đều là thành tựu của công nghệ tế bào thực vật. **Liệu pháp tế bào gốc** (C) là thành tựu tiêu biểu của công nghệ tế bào động vật."
+        }
+      ],
+      "finalAnswer": "C"
+    },
+    {
+      "id": "sol-bio10-ddt-2026-ck2-q04",
+      "questionId": "bio10-ddt-2026-ck2-q04",
+      "recognition": "Ý nghĩa và ưu điểm của phương pháp vi nhân giống (nuôi cấy mô tế bào thực vật).",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Xác định ưu điểm chính",
+          "explanation": "Nuôi cấy mô tế bào giúp **nhân nhanh với số lượng lớn** cây giống sạch bệnh, đồng nhất về kiểu gene trong thời gian ngắn. Phương án D là của công nghệ gene, còn A và B là phát biểu sai."
+        }
+      ],
+      "finalAnswer": "C"
+    },
+    {
+      "id": "sol-bio10-ddt-2026-ck2-q05",
+      "questionId": "bio10-ddt-2026-ck2-q05",
+      "recognition": "Protein là đại phân tử sinh học cấu tạo theo nguyên tắc đa phân từ các amino acid.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Đối chiếu đơn phân của từng hợp chất",
+          "explanation": "Glucose là đơn phân của polysaccharide; nucleotide là đơn phân của nucleic acid; glycerol là thành phần của lipid; **amino acid** là đơn phân tham gia tổng hợp protein ở vi sinh vật."
+        }
+      ],
+      "finalAnswer": "B"
+    },
+    {
+      "id": "sol-bio10-ddt-2026-ck2-q06",
+      "questionId": "bio10-ddt-2026-ck2-q06",
+      "recognition": "Theo đáp án chính thức của Trường THPT Đỗ Đăng Tuyển (xét các hình thức sinh sản vô tính điển hình ở vi sinh vật).",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Xác định các hình thức sinh sản đặc trưng",
+          "explanation": "Các hình thức sinh sản vô tính phổ biến của vi sinh vật được nhấn mạnh gồm phân đôi, nảy chồi và hình thành bào tử; theo đáp án chính thức của đề, phương án không chọn là **D. Sinh sản hữu tính**."
+        }
+      ],
+      "finalAnswer": "D"
+    },
+    {
+      "id": "sol-bio10-ddt-2026-ck2-q07",
+      "questionId": "bio10-ddt-2026-ck2-q07",
+      "recognition": "Đánh giá từng nhận định về các yếu tố vật lí ảnh hưởng đến sinh trưởng vi sinh vật.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Kiểm tra từng nhận định",
+          "explanation": "- (1) **Đúng**: Vi sinh vật kí sinh trong cơ thể động vật thường sinh trưởng tốt quanh nhiệt độ cơ thể ($20$–$40^\\circ\\text{C}$), thuộc nhóm ưa ấm.\n- (2) **Sai**: Vi khuẩn lactic tạo acid lactic nên thuộc nhóm ưa acid, không phải ưa kiềm.\n- (3) **Đúng**: Mỗi loài vi sinh vật chỉ sinh trưởng trong một giới hạn độ ẩm nhất định.\n- (4) **Sai**: Nhiệt độ thấp trong tủ lạnh chỉ kìm hãm/làm chậm tốc độ sinh trưởng của vi sinh vật chứ không làm vi sinh vật chết hoàn toàn.\n\nVậy có **2** nhận định đúng (1 và 3)."
+        }
+      ],
+      "finalAnswer": "B"
+    },
+    {
+      "id": "sol-bio10-ddt-2026-ck2-q08",
+      "questionId": "bio10-ddt-2026-ck2-q08",
+      "recognition": "Phân biệt các lĩnh vực ứng dụng của công nghệ vi sinh vật.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Nhận diện ứng dụng không thuộc lĩnh vực y dược",
+          "explanation": "Sản xuất thuốc kháng sinh, vaccine và protein đơn bào (bổ sung dinh dưỡng/chế phẩm y dược theo đáp án chính thức của đề) gắn với y dược và chăm sóc sức khỏe. **Sản xuất bột giặt** là ứng dụng trong công nghiệp tẩy rửa (hóa phẩm), không phải y dược."
+        }
+      ],
+      "finalAnswer": "C"
+    },
+    {
+      "id": "sol-bio10-ddt-2026-ck2-q09",
+      "questionId": "bio10-ddt-2026-ck2-q09",
+      "recognition": "Các đặc điểm cơ sở khoa học của việc ứng dụng vi sinh vật trong thực tiễn.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Tìm phát biểu sai",
+          "explanation": "Vi sinh vật có kích thước hiển vi, đa dạng về di truyền, sinh trưởng nhanh, sinh sản mạnh và có **phổ sinh thái, dinh dưỡng rất rộng** (không phải hẹp). Vì vậy B là phát biểu sai."
+        }
+      ],
+      "finalAnswer": "B"
+    },
+    {
+      "id": "sol-bio10-ddt-2026-ck2-q10",
+      "questionId": "bio10-ddt-2026-ck2-q10",
+      "recognition": "Phân biệt cấu tạo bắt buộc và cấu tạo chỉ có ở một số nhóm virus.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Xác định hai thành phần cơ bản nhất",
+          "explanation": "Tất cả các virus đều có **lõi nucleic acid** (1 — DNA hoặc RNA) và **vỏ capsid** (2 — cấu tạo từ protein). Vỏ ngoài (3) chỉ có ở virus có vỏ ngoài; sợi đuôi (4) chỉ có ở một số thể thực khuẩn (phage)."
+        }
+      ],
+      "finalAnswer": "A"
+    },
+    {
+      "id": "sol-bio10-ddt-2026-ck2-q11",
+      "questionId": "bio10-ddt-2026-ck2-q11",
+      "recognition": "Khái niệm cơ bản về virus.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Nhận diện đối tượng",
+          "explanation": "Virus là thực thể chưa có cấu tạo tế bào, kích thước vô cùng nhỏ bé và sống kí sinh nội bào bắt buộc (chỉ nhân lên được bên trong tế bào vật chủ sống)."
+        }
+      ],
+      "finalAnswer": "C"
+    },
+    {
+      "id": "sol-bio10-ddt-2026-ck2-q12",
+      "questionId": "bio10-ddt-2026-ck2-q12",
+      "recognition": "Năm giai đoạn của chu trình nhân lên của virus trong tế bào chủ.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Đối chiếu 5 giai đoạn chuẩn",
+          "explanation": "Chu trình nhân lên của virus gồm 5 giai đoạn: **Hấp phụ → Xâm nhập → Tổng hợp → Lắp ráp → Giải phóng**. Không có giai đoạn **Phân giải**."
+        }
+      ],
+      "finalAnswer": "D"
+    },
+    {
+      "id": "sol-bio10-ddt-2026-ck2-q13",
+      "questionId": "bio10-ddt-2026-ck2-q13",
+      "recognition": "Đường cong sinh trưởng của quần thể vi khuẩn trong môi trường nuôi cấy không liên tục gồm 4 pha theo đúng thứ tự: tiềm phát (1) → lũy thừa (2) → cân bằng (3) → suy vong (4).",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Ý a) Đúng",
+          "explanation": "Môi trường nuôi cấy không liên tục không được bổ sung thêm chất dinh dưỡng và không lấy đi sản phẩm chuyển hóa nên tạo ra đường cong 4 pha điển hình như hình vẽ."
+        },
+        {
+          "order": 2,
+          "title": "Ý b) Sai",
+          "explanation": "Thứ tự đúng phải là: 1 — pha tiềm phát, 2 — **pha lũy thừa**, 3 — **pha cân bằng**, 4 — pha suy vong (đề đã đảo vị trí pha cân bằng và pha lũy thừa)."
+        },
+        {
+          "order": 3,
+          "title": "Ý c) Sai",
+          "explanation": "Chú thích 3 là **pha cân bằng**, số lượng tế bào đạt cực đại và không đổi theo thời gian (số tế bào sinh ra tương đương số chết đi). Việc tăng số lượng rất nhanh là đặc điểm của pha lũy thừa (chú thích 2)."
+        },
+        {
+          "order": 4,
+          "title": "Ý d) Sai",
+          "explanation": "Ở giai đoạn giữa của chú thích 4 (pha suy vong), số tế bào sống đã giảm mạnh. Để thu được sinh khối nhiều nhất, cần thu hoạch ở cuối pha lũy thừa hoặc đầu pha cân bằng."
+        }
+      ],
+      "finalAnswer": "a) Đúng, b) Sai, c) Sai, d) Sai"
+    },
+    {
+      "id": "sol-bio10-ddt-2026-ck2-q14",
+      "questionId": "bio10-ddt-2026-ck2-q14",
+      "recognition": "Đánh giá vai trò đa dạng của vi sinh vật trong tự nhiên và đối với con người.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Ý a) Đúng",
+          "explanation": "Theo đáp án chính thức của đề (điển hình ở các vi sinh vật quang tự dưỡng như vi khuẩn lam, vi tảo quang hợp), chúng tạo ra $\\text{O}_2$ và chất hữu cơ làm nguồn dinh dưỡng cho các sinh vật dị dưỡng."
+        },
+        {
+          "order": 2,
+          "title": "Ý b) Đúng",
+          "explanation": "Nhiều vi sinh vật sống cộng sinh (như vi khuẩn cố định đạm ở rễ cây họ Đậu, trùng roi cộng sinh trong ruột mối, hệ vi sinh đường ruột ở người) giúp bảo đảm sự tồn tại và phát triển của sinh vật chủ."
+        },
+        {
+          "order": 3,
+          "title": "Ý c) Đúng",
+          "explanation": "Vi sinh vật phân giải biến đổi xác động, thực vật và chất thải hữu cơ thành chất vô cơ, vừa làm sạch môi trường vừa trả lại dinh dưỡng khoáng cho đất."
+        },
+        {
+          "order": 4,
+          "title": "Ý d) Sai",
+          "explanation": "Chỉ một số ít vi sinh vật gây bệnh; phần lớn vi sinh vật có lợi hoặc vô hại và giữ vai trò không thể thiếu trong sinh thái, nông nghiệp, thực phẩm, y dược và xử lí môi trường."
+        }
+      ],
+      "finalAnswer": "a) Đúng, b) Đúng, c) Đúng, d) Sai"
+    },
+    {
+      "id": "sol-bio10-ddt-2026-ck2-q15",
+      "questionId": "bio10-ddt-2026-ck2-q15",
+      "recognition": "Công thức số tế bào con tạo thành sau $k$ lần nguyên phân từ $x$ tế bào ban đầu: $N = x \\cdot 2^k$.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Tính số tế bào ban đầu",
+          "explanation": "Với $k = 5$ và $N = 128$, ta có:\n$$x \\cdot 2^5 = 128 \\Rightarrow 32x = 128 \\Rightarrow x = \\frac{128}{32} = 4$$\nVậy ban đầu có **4** tế bào tham gia nguyên phân."
+        }
+      ],
+      "finalAnswer": "4"
+    },
+    {
+      "id": "sol-bio10-ddt-2026-ck2-q16",
+      "questionId": "bio10-ddt-2026-ck2-q16",
+      "recognition": "Phân loại kiểu dinh dưỡng dựa vào nguồn năng lượng (quang/hóa) và nguồn carbon (tự dưỡng/dị dưỡng).",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Ghép hai tiêu chí phân loại",
+          "explanation": "- Nguồn năng lượng là ánh sáng → **Quang**.\n- Nguồn carbon là chất hữu cơ → **Dị dưỡng**.\n\nVậy kiểu dinh dưỡng là **Quang dị dưỡng**, tương ứng với số **3**."
+        }
+      ],
+      "finalAnswer": "3"
+    },
+    {
+      "id": "sol-bio10-ddt-2026-ck2-q17",
+      "questionId": "bio10-ddt-2026-ck2-q17",
+      "recognition": "Công thức tính số tế bào vi khuẩn sau thời gian $t$ với thời gian thế hệ $g$: $N_t = N_0 \\cdot 2^{n}$ trong đó $n = \\frac{t}{g}$.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Tính số lần phân chia",
+          "explanation": "Đổi $1\\text{ giờ} = 60\\text{ phút}$. Số lần phân chia trong $1$ giờ là:\n$$n = \\frac{60}{20} = 3$$"
+        },
+        {
+          "order": 2,
+          "title": "Tính số tế bào sau 1 giờ",
+          "explanation": "$$N_t = 25 \\cdot 2^3 = 25 \\cdot 8 = 200\\text{ (tế bào)}$$"
+        }
+      ],
+      "finalAnswer": "200"
+    },
+    {
+      "id": "sol-bio10-ddt-2026-ck2-q18",
+      "questionId": "bio10-ddt-2026-ck2-q18",
+      "recognition": "Phân biệt ứng dụng của công nghệ vi sinh vật trong nông nghiệp và trong chế biến thực phẩm.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Chọn các nội dung thuộc lĩnh vực nông nghiệp",
+          "explanation": "- (1) Sản xuất thuốc trừ sâu vi sinh → **Nông nghiệp**.\n- (2) Sản xuất nước tương, xì dầu → Chế biến thực phẩm.\n- (3) Sản xuất phân bón vi sinh → **Nông nghiệp**.\n- (4) Làm sữa chua và pho mát → Chế biến thực phẩm.\n\nXếp theo thứ tự từ bé đến lớn thu được: `13`."
+        }
+      ],
+      "finalAnswer": "13"
+    },
+    {
+      "id": "sol-bio10-ddt-2026-ck2-q19",
+      "questionId": "bio10-ddt-2026-ck2-q19",
+      "recognition": "Áp dụng đúng Hướng dẫn chấm chính thức Trường THPT Đỗ Đăng Tuyển (1,0 điểm).",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Tính số tế bào con tạo thành (0,25đ)",
+          "explanation": "Mỗi tế bào sinh hạt phấn giảm phân bình thường tạo 4 tế bào con. Số tế bào con được tạo ra sau khi kết thúc giảm phân là:\n$$5 \\times 4 = 20\\text{ (tế bào)}$$"
+        },
+        {
+          "order": 2,
+          "title": "Tính số NST trong 1 tế bào con (0,25đ)",
+          "explanation": "Sau giảm phân, bộ NST giảm đi một nửa về trạng thái đơn bội đơn:\n$$n = \\frac{14}{2} = 7\\text{ (NST đơn)}$$"
+        },
+        {
+          "order": 3,
+          "title": "Tính tổng số NST trong các tế bào con (0,5đ)",
+          "explanation": "Số nhiễm sắc thể trong các tế bào con sau khi kết thúc giảm phân là:\n$$20 \\times 7 = 140\\text{ (NST đơn)}$$\n*(Học sinh giải cách khác đúng vẫn cho điểm tối đa.)*"
+        }
+      ],
+      "finalAnswer": "20 tế bào con; mỗi tế bào con có n = 7 NST đơn; tổng số NST trong các tế bào con là 140 NST đơn.",
+      "rubric": [
+        {
+          "id": "ddt-tl1-cells",
+          "description": "Tính đúng số tế bào con được tạo ra sau giảm phân: 5 × 4 = 20 (tế bào)",
+          "points": 0.25,
+          "evidence": [
+            "20",
+            "tế bào"
+          ]
+        },
+        {
+          "id": "ddt-tl1-haploid",
+          "description": "Xác định đúng số NST trong 1 tế bào con: n = 14 : 2 = 7 NST đơn",
+          "points": 0.25,
+          "evidence": [
+            "7",
+            "NST đơn"
+          ]
+        },
+        {
+          "id": "ddt-tl1-total",
+          "description": "Tính đúng tổng số NST trong các tế bào con: 20 × 7 = 140 NST đơn",
+          "points": 0.5,
+          "evidence": [
+            "140",
+            "NST đơn"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sol-bio10-ddt-2026-ck2-q20",
+      "questionId": "bio10-ddt-2026-ck2-q20",
+      "recognition": "Áp dụng đúng Hướng dẫn chấm chính thức Trường THPT Đỗ Đăng Tuyển (1,0 điểm).",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Đưa ra quan điểm (0,5đ)",
+          "explanation": "**Không nên.**"
+        },
+        {
+          "order": 2,
+          "title": "Giải thích hậu quả (0,5đ)",
+          "explanation": "Vì việc tự ý dùng hoặc phối hợp nhiều loại kháng sinh không theo chỉ định gây nên một số hậu quả:\n- Gây **kháng thuốc kháng sinh (lờn thuốc)** (`0,25đ`).\n- Làm **giảm hiệu quả điều trị bệnh, gây tốn kém, lãng phí** (`0,25đ`)."
+        }
+      ],
+      "finalAnswer": "Không nên, vì gây ra tình trạng kháng thuốc kháng sinh (lờn thuốc), làm giảm hiệu quả điều trị bệnh và gây tốn kém, lãng phí.",
+      "rubric": [
+        {
+          "id": "ddt-tl2-stance",
+          "description": "Nêu rõ kết luận: Không nên",
+          "points": 0.5,
+          "evidence": [
+            "Không nên"
+          ]
+        },
+        {
+          "id": "ddt-tl2-resistance",
+          "description": "Nêu được hậu quả kháng thuốc kháng sinh (lờn thuốc)",
+          "points": 0.25,
+          "evidence": [
+            "kháng thuốc",
+            "lờn thuốc"
+          ]
+        },
+        {
+          "id": "ddt-tl2-cost",
+          "description": "Nêu được hậu quả giảm hiệu quả điều trị bệnh, gây tốn kém, lãng phí",
+          "points": 0.25,
+          "evidence": [
+            "giảm hiệu quả",
+            "tốn kém",
+            "lãng phí"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sol-bio10-ddt-2026-ck2-q21",
+      "questionId": "bio10-ddt-2026-ck2-q21",
+      "recognition": "Áp dụng đúng Hướng dẫn chấm chính thức Trường THPT Đỗ Đăng Tuyển (1,0 điểm — mỗi ý đúng 0,25 điểm).",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "4 biện pháp ngăn cản virus xâm nhập tế bào (4 × 0,25đ)",
+          "explanation": "- Bổ sung đầy đủ dinh dưỡng cho cơ thể giúp tăng sức đề kháng (`0,25đ`).\n- Vệ sinh sạch sẽ các vật dụng trong nhà và thường xuyên rửa tay bằng xà phòng diệt khuẩn (`0,25đ`).\n- Dùng vaccine phòng ngừa virus xâm nhập vào tế bào bằng cách kích thích hệ miễn dịch (`0,25đ`).\n- Sử dụng thuốc kháng virus để ngăn virus xâm nhập vào tế bào (`0,25đ`)."
+        }
+      ],
+      "finalAnswer": "Bổ sung đầy đủ dinh dưỡng để tăng sức đề kháng; vệ sinh sạch sẽ vật dụng và thường xuyên rửa tay bằng xà phòng diệt khuẩn; tiêm vaccine phòng ngừa; sử dụng thuốc kháng virus để ngăn virus xâm nhập vào tế bào.",
+      "rubric": [
+        {
+          "id": "ddt-tl3-nutrition",
+          "description": "Bổ sung đầy đủ dinh dưỡng cho cơ thể giúp tăng sức đề kháng",
+          "points": 0.25,
+          "evidence": [
+            "dinh dưỡng",
+            "sức đề kháng"
+          ]
+        },
+        {
+          "id": "ddt-tl3-hygiene",
+          "description": "Vệ sinh sạch sẽ các vật dụng trong nhà và thường xuyên rửa tay bằng xà phòng diệt khuẩn",
+          "points": 0.25,
+          "evidence": [
+            "vệ sinh",
+            "rửa tay",
+            "xà phòng"
+          ]
+        },
+        {
+          "id": "ddt-tl3-vaccine",
+          "description": "Dùng vaccine phòng ngừa virus xâm nhập vào tế bào bằng cách kích thích hệ miễn dịch",
+          "points": 0.25,
+          "evidence": [
+            "vaccine",
+            "miễn dịch"
+          ]
+        },
+        {
+          "id": "ddt-tl3-antiviral",
+          "description": "Sử dụng thuốc kháng virus để ngăn virus xâm nhập vào tế bào",
+          "points": 0.25,
+          "evidence": [
+            "thuốc kháng virus"
+          ]
+        }
+      ]
+    }
+  ]
+}

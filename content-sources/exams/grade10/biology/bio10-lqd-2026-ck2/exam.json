@@ -1,0 +1,1555 @@
+{
+  "schemaVersion": "1.0.0",
+  "exam": {
+    "id": "bio10-lqd-2026-ck2",
+    "subjectId": "biology",
+    "title": "Kiểm tra Cuối học kỳ II",
+    "duration": 45,
+    "kind": "final",
+    "focus": "mixed",
+    "semester": 2,
+    "province": "Quảng Trị",
+    "sourceOrganization": "Trường THPT Lê Quý Đôn",
+    "academicYear": "2025–2026",
+    "examOrigin": "official_reference",
+    "formCode": "101",
+    "scopeTopicIds": [
+      "bio10-t0",
+      "bio10-t4",
+      "bio10-t5",
+      "bio10-t6",
+      "bio10-t7"
+    ],
+    "totalPoints": 10,
+    "blueprintId": "bio10-blueprint-lqd-2026-ck2",
+    "assessmentVersion": "1.0.0",
+    "resultReleasePolicy": "after_submit",
+    "sourceDocuments": [
+      {
+        "id": "page-1",
+        "label": "Trang 1",
+        "path": "exams/grade10/biology/bio10-lqd-2026-ck2/page-1.webp",
+        "kind": "exam_page",
+        "pageNumber": 1
+      },
+      {
+        "id": "page-2",
+        "label": "Trang 2",
+        "path": "exams/grade10/biology/bio10-lqd-2026-ck2/page-2.webp",
+        "kind": "exam_page",
+        "pageNumber": 2
+      }
+    ],
+    "instructions": [
+      "Thời gian làm bài: 45 phút, không kể thời gian phát đề (Đề kiểm tra gồm có 02 trang, Mã đề 101).",
+      "Phần I–III. Trắc nghiệm (7,0 điểm): Phần I gồm 16 câu nhiều lựa chọn (4,0 điểm), Phần II gồm 2 câu Đúng/Sai (2,0 điểm, chấm từng ý theo barem đều), Phần III gồm 4 câu trả lời ngắn (1,0 điểm).",
+      "Phần IV. Tự luận (3,0 điểm): 3 câu (mỗi câu 1,0 điểm), chấm đối chiếu theo từng ý của Hướng dẫn chấm chính thức."
+    ],
+    "questionIds": [
+      "bio10-lqd-2026-ck2-q01",
+      "bio10-lqd-2026-ck2-q02",
+      "bio10-lqd-2026-ck2-q03",
+      "bio10-lqd-2026-ck2-q04",
+      "bio10-lqd-2026-ck2-q05",
+      "bio10-lqd-2026-ck2-q06",
+      "bio10-lqd-2026-ck2-q07",
+      "bio10-lqd-2026-ck2-q08",
+      "bio10-lqd-2026-ck2-q09",
+      "bio10-lqd-2026-ck2-q10",
+      "bio10-lqd-2026-ck2-q11",
+      "bio10-lqd-2026-ck2-q12",
+      "bio10-lqd-2026-ck2-q13",
+      "bio10-lqd-2026-ck2-q14",
+      "bio10-lqd-2026-ck2-q15",
+      "bio10-lqd-2026-ck2-q16",
+      "bio10-lqd-2026-ck2-q17",
+      "bio10-lqd-2026-ck2-q18",
+      "bio10-lqd-2026-ck2-q19",
+      "bio10-lqd-2026-ck2-q20",
+      "bio10-lqd-2026-ck2-q21",
+      "bio10-lqd-2026-ck2-q22",
+      "bio10-lqd-2026-ck2-q23",
+      "bio10-lqd-2026-ck2-q24",
+      "bio10-lqd-2026-ck2-q25"
+    ],
+    "createdAt": "2026-12-23T17:15:00.000Z",
+    "dataSource": "r2",
+    "externalDataPath": "exams/grade10/biology/bio10-lqd-2026-ck2/exam.json"
+  },
+  "blueprint": {
+    "id": "bio10-blueprint-lqd-2026-ck2",
+    "subjectId": "biology",
+    "title": "Kiểm tra Cuối học kỳ II – Trường THPT Lê Quý Đôn, Quảng Trị (2025–2026)",
+    "kind": "final",
+    "focus": "mixed",
+    "semester": 2,
+    "duration": 45,
+    "totalPoints": 10,
+    "scopeTopicIds": [
+      "bio10-t0",
+      "bio10-t4",
+      "bio10-t5",
+      "bio10-t6",
+      "bio10-t7"
+    ],
+    "topicWeights": {
+      "bio10-t0": 0.025,
+      "bio10-t4": 0.025,
+      "bio10-t5": 0.2,
+      "bio10-t6": 0.625,
+      "bio10-t7": 0.125
+    },
+    "outcomeIds": [
+      "BIO10-M0-O02",
+      "BIO10-M4-O06",
+      "BIO10-M5-O02",
+      "BIO10-M5-O04",
+      "BIO10-M5-O05",
+      "BIO10-M5-O08",
+      "BIO10-M6-O01",
+      "BIO10-M6-O04",
+      "BIO10-M6-O05",
+      "BIO10-M6-O07",
+      "BIO10-M6-O08",
+      "BIO10-M6-O09",
+      "BIO10-M7-O01",
+      "BIO10-M7-O04"
+    ],
+    "competencyWeights": {
+      "biological_application": 0.375,
+      "biological_cognition": 0.375,
+      "biological_inquiry": 0.25
+    },
+    "difficultyWeights": {
+      "easy": 0.275,
+      "hard": 0.225,
+      "medium": 0.5
+    },
+    "sections": [
+      {
+        "id": "mcq",
+        "title": "Phần I. Trắc nghiệm nhiều lựa chọn",
+        "itemCount": 16,
+        "points": 4,
+        "responseType": "multiple_choice"
+      },
+      {
+        "id": "tf",
+        "title": "Phần II. Trắc nghiệm Đúng/Sai",
+        "itemCount": 2,
+        "points": 2,
+        "responseType": "true_false_cluster"
+      },
+      {
+        "id": "short",
+        "title": "Phần III. Trắc nghiệm trả lời ngắn",
+        "itemCount": 4,
+        "points": 1,
+        "responseType": "short_answer"
+      },
+      {
+        "id": "essay",
+        "title": "Phần IV. Tự luận",
+        "itemCount": 3,
+        "points": 3,
+        "responseType": "constructed_response"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "bio10-lqd-2026-ck2-q01",
+      "subjectId": "biology",
+      "topicId": "bio10-t4",
+      "questionTypeId": "bio10-qt35",
+      "content": "Khi nói về quá trình phân giải (dị hóa) các chất trong tế bào, phát biểu nào sau đây là **sai**?",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Quảng Trị",
+      "year": 2026,
+      "responseType": "single_choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "BIO10-M4-O06"
+      ],
+      "competency": "biological_cognition",
+      "cognitiveLevel": "understanding",
+      "options": [
+        "A. Là quá trình biến đổi các hợp chất hữu cơ phức tạp thành các chất đơn giản hơn.",
+        "B. Quá trình này thường đi kèm với sự giải phóng năng lượng từ các liên kết hóa học.",
+        "C. Các phản ứng phân giải trong tế bào diễn ra tự phát mà không cần sự xúc tác của enzyme.",
+        "D. Kết quả của quá trình phân giải giúp cung cấp nguyên liệu và năng lượng (ATP) cho các hoạt động sống."
+      ],
+      "correctAnswer": "C",
+      "acceptedAnswers": [
+        "C",
+        "c"
+      ]
+    },
+    {
+      "id": "bio10-lqd-2026-ck2-q02",
+      "subjectId": "biology",
+      "topicId": "bio10-t5",
+      "questionTypeId": "bio10-qt6",
+      "content": "Nhiễm sắc thể đóng xoắn và xếp thành 1 hàng trên mặt phẳng xích đạo của thoi phân bào là đặc điểm ở giai đoạn nào nguyên phân?",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Quảng Trị",
+      "year": 2026,
+      "responseType": "single_choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "BIO10-M5-O02"
+      ],
+      "competency": "biological_cognition",
+      "cognitiveLevel": "recognition",
+      "options": [
+        "A. Kì đầu.",
+        "B. Kì giữa.",
+        "C. Kì sau.",
+        "D. Kì cuối."
+      ],
+      "correctAnswer": "B",
+      "acceptedAnswers": [
+        "B",
+        "b"
+      ]
+    },
+    {
+      "id": "bio10-lqd-2026-ck2-q03",
+      "subjectId": "biology",
+      "topicId": "bio10-t5",
+      "questionTypeId": "bio10-qt37",
+      "content": "Theo dõi quá trình phân bào ở một nhóm tế bào của một sinh vật lưỡng bội bình thường, người ta vẽ được sơ đồ minh họa như hình bên. Cho biết quá trình phân bào bình thường, không xảy ra đột biến. Hình này mô tả",
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "Quảng Trị",
+      "year": 2026,
+      "responseType": "single_choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "BIO10-M5-O04"
+      ],
+      "competency": "biological_inquiry",
+      "cognitiveLevel": "understanding",
+      "media": [
+        {
+          "id": "bio10-lqd-2026-ck2-q03-fig1",
+          "type": "diagram",
+          "src": "exams/grade10/biology/bio10-lqd-2026-ck2/diagrams/cau3-giam-phan-1-ki-sau.svg",
+          "alt": "Sơ đồ tế bào lưỡng bội đang phân bào với các cặp nhiễm sắc thể kép tách nhau di chuyển về hai cực của thoi phân bào",
+          "caption": "Sơ đồ minh họa quá trình phân bào của tế bào lưỡng bội.",
+          "width": 360,
+          "height": 300
+        }
+      ],
+      "options": [
+        "A. kì sau của giảm phân I.",
+        "B. kì sau của nguyên phân.",
+        "C. kì sau của giảm phân II.",
+        "D. kì giữa của nguyên phân."
+      ],
+      "correctAnswer": "A",
+      "acceptedAnswers": [
+        "A",
+        "a"
+      ]
+    },
+    {
+      "id": "bio10-lqd-2026-ck2-q04",
+      "subjectId": "biology",
+      "topicId": "bio10-t5",
+      "questionTypeId": "bio10-qt38",
+      "content": "Khi nói về kỹ thuật nuôi cấy mô tế bào thực vật, một nhà khoa học đã tiến hành nuôi cấy các hạt phấn của một cây có kiểu gen AaBb để tạo ra các dòng đơn bội, sau đó lưỡng bội hóa bằng hóa chất cônsixin. Theo lý thuyết, phát biểu nào sau đây là **sai** về các dòng cây thu được?",
+      "difficulty": "hard",
+      "sourceType": "official_exam",
+      "province": "Quảng Trị",
+      "year": 2026,
+      "responseType": "single_choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "BIO10-M5-O08"
+      ],
+      "competency": "biological_application",
+      "cognitiveLevel": "application",
+      "options": [
+        "A. Tất cả các dòng cây con đều có kiểu gen đồng hợp tử về tất cả các cặp gen.",
+        "B. Các cây con được tạo ra từ phương pháp này có độ đồng đều rất cao về mặt di truyền.",
+        "C. Có thể tạo ra tối đa 4 dòng cây có kiểu gen khác nhau từ quy trình này.",
+        "D. Các cây con thu được sẽ có kiểu gen giống hệt với cây mẹ ban đầu (AaBb)."
+      ],
+      "correctAnswer": "D",
+      "acceptedAnswers": [
+        "D",
+        "d"
+      ]
+    },
+    {
+      "id": "bio10-lqd-2026-ck2-q05",
+      "subjectId": "biology",
+      "topicId": "bio10-t6",
+      "questionTypeId": "bio10-qt7",
+      "content": "Nhóm vi sinh vật nào sau đây có cấu tạo tế bào nhân sơ?",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Quảng Trị",
+      "year": 2026,
+      "responseType": "single_choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "BIO10-M6-O01"
+      ],
+      "competency": "biological_cognition",
+      "cognitiveLevel": "recognition",
+      "options": [
+        "A. Vi nấm.",
+        "B. Vi khuẩn.",
+        "C. Tảo đơn bào.",
+        "D. Động vật nguyên sinh."
+      ],
+      "correctAnswer": "B",
+      "acceptedAnswers": [
+        "B",
+        "b"
+      ]
+    },
+    {
+      "id": "bio10-lqd-2026-ck2-q06",
+      "subjectId": "biology",
+      "topicId": "bio10-t6",
+      "questionTypeId": "bio10-qt41",
+      "content": "Trong quá trình muối dưa cải hoặc làm kim chi, việc tạo điều kiện môi trường kị khí và bổ sung đường (nếu cần) thực chất là để tạo điều kiện cho quá trình nào sau đây xảy ra?",
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "Quảng Trị",
+      "year": 2026,
+      "responseType": "single_choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "BIO10-M6-O08"
+      ],
+      "competency": "biological_application",
+      "cognitiveLevel": "understanding",
+      "options": [
+        "A. Phân giải protein để tạo hương vị.",
+        "B. Phân giải lipid có trong rau quả.",
+        "C. Lên men lactic nhờ vi khuẩn lactic.",
+        "D. Phân giải xenlulozo để làm mềm rau."
+      ],
+      "correctAnswer": "C",
+      "acceptedAnswers": [
+        "C",
+        "c"
+      ]
+    },
+    {
+      "id": "bio10-lqd-2026-ck2-q07",
+      "subjectId": "biology",
+      "topicId": "bio10-t6",
+      "questionTypeId": "bio10-qt40",
+      "content": "Dưới tác dụng của enzyme nuclease do vi sinh vật tiết ra, các nucleic acid sẽ được phân giải thành các đơn phân là",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Quảng Trị",
+      "year": 2026,
+      "responseType": "single_choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "BIO10-M6-O04"
+      ],
+      "competency": "biological_cognition",
+      "cognitiveLevel": "recognition",
+      "options": [
+        "A. amino acid.",
+        "B. glucose.",
+        "C. fatty acid và glycerol.",
+        "D. nucleotide."
+      ],
+      "correctAnswer": "D",
+      "acceptedAnswers": [
+        "D",
+        "d"
+      ]
+    },
+    {
+      "id": "bio10-lqd-2026-ck2-q08",
+      "subjectId": "biology",
+      "topicId": "bio10-t6",
+      "questionTypeId": "bio10-qt40",
+      "content": "Sinh trưởng của quần thể vi sinh vật là",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Quảng Trị",
+      "year": 2026,
+      "responseType": "single_choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "BIO10-M6-O05"
+      ],
+      "competency": "biological_cognition",
+      "cognitiveLevel": "recognition",
+      "options": [
+        "A. tăng số lượng tế bào của quần thể.",
+        "B. tăng số lượng của quần thể.",
+        "C. tăng về kích thước của tế bào.",
+        "D. tăng trọng lượng từng cá thể."
+      ],
+      "correctAnswer": "A",
+      "acceptedAnswers": [
+        "A",
+        "a"
+      ]
+    },
+    {
+      "id": "bio10-lqd-2026-ck2-q09",
+      "subjectId": "biology",
+      "topicId": "bio10-t6",
+      "questionTypeId": "bio10-qt41",
+      "content": "Vi sinh vật được sử dụng trong ứng dụng lên men, muối chua nông sản là",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Quảng Trị",
+      "year": 2026,
+      "responseType": "single_choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "BIO10-M6-O08"
+      ],
+      "competency": "biological_application",
+      "cognitiveLevel": "recognition",
+      "options": [
+        "A. nấm men.",
+        "B. vi khuẩn bacter bacillus.",
+        "C. nấm mốc.",
+        "D. vi khuẩn Lactic."
+      ],
+      "correctAnswer": "D",
+      "acceptedAnswers": [
+        "D",
+        "d"
+      ]
+    },
+    {
+      "id": "bio10-lqd-2026-ck2-q10",
+      "subjectId": "biology",
+      "topicId": "bio10-t6",
+      "questionTypeId": "bio10-qt41",
+      "content": "Ứng dụng nào sau đây của vi sinh vật được dùng để làm sạch môi trường nước bị ô nhiễm dầu loang?",
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "Quảng Trị",
+      "year": 2026,
+      "responseType": "single_choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "BIO10-M6-O08"
+      ],
+      "competency": "biological_application",
+      "cognitiveLevel": "understanding",
+      "options": [
+        "A. Sử dụng vi sinh vật để lên men tạo rượu ethylic.",
+        "B. Sử dụng vi sinh vật cố định đạm cho cây trồng.",
+        "C. Sử dụng vi sinh vật có khả năng phân giải hydrocarbon.",
+        "D. Sử dụng vi sinh vật để sản xuất các loại thuốc trừ sâu sinh học."
+      ],
+      "correctAnswer": "C",
+      "acceptedAnswers": [
+        "C",
+        "c"
+      ]
+    },
+    {
+      "id": "bio10-lqd-2026-ck2-q11",
+      "subjectId": "biology",
+      "topicId": "bio10-t6",
+      "questionTypeId": "bio10-qt41",
+      "content": "Trong thực tiễn, người ta thường ứng dụng các vi sinh vật có khả năng tiết enzyme protease mạnh mẽ vào mục đích nào sau đây?",
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "Quảng Trị",
+      "year": 2026,
+      "responseType": "single_choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "BIO10-M6-O08"
+      ],
+      "competency": "biological_application",
+      "cognitiveLevel": "understanding",
+      "options": [
+        "A. Muối dưa cải và kim chi.",
+        "B. Sản xuất sinh khối làm bánh mì.",
+        "C. Sản xuất nước mắm và nước tương.",
+        "D. Sản xuất rượu vang và bia."
+      ],
+      "correctAnswer": "C",
+      "acceptedAnswers": [
+        "C",
+        "c"
+      ]
+    },
+    {
+      "id": "bio10-lqd-2026-ck2-q12",
+      "subjectId": "biology",
+      "topicId": "bio10-t0",
+      "questionTypeId": "bio10-qt9",
+      "content": "Một học sinh yêu thích môn Sinh học và muốn làm việc trong lĩnh vực sản xuất các chế phẩm sinh học để bảo vệ môi trường. Theo em, bạn đó nên định hướng theo học ngành nghề nào sau đây?",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Quảng Trị",
+      "year": 2026,
+      "responseType": "single_choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "BIO10-M0-O02"
+      ],
+      "competency": "biological_application",
+      "cognitiveLevel": "recognition",
+      "options": [
+        "A. Kĩ thuật phần mềm.",
+        "B. Kĩ sư cơ khí động lực.",
+        "C. Công nghệ sinh học.",
+        "D. Quản trị kinh doanh."
+      ],
+      "correctAnswer": "C",
+      "acceptedAnswers": [
+        "C",
+        "c"
+      ]
+    },
+    {
+      "id": "bio10-lqd-2026-ck2-q13",
+      "subjectId": "biology",
+      "topicId": "bio10-t7",
+      "questionTypeId": "bio10-qt8",
+      "content": "Trong các đặc điểm sau, đặc điểm nào *đúng* với virus?",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Quảng Trị",
+      "year": 2026,
+      "responseType": "single_choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "BIO10-M7-O01"
+      ],
+      "competency": "biological_cognition",
+      "cognitiveLevel": "recognition",
+      "options": [
+        "A. Một dạng sống đặc biệt chưa có cấu trúc tế bào.",
+        "B. Có cấu trúc tế bào hoàn chỉnh.",
+        "C. Có thể tự sinh sản ngoài môi trường.",
+        "D. Có hệ thống trao đổi chất độc lập."
+      ],
+      "correctAnswer": "A",
+      "acceptedAnswers": [
+        "A",
+        "a"
+      ]
+    },
+    {
+      "id": "bio10-lqd-2026-ck2-q14",
+      "subjectId": "biology",
+      "topicId": "bio10-t7",
+      "questionTypeId": "bio10-qt8",
+      "content": "Quan sát hình ảnh bên và cho biết chú thích số (1) và (2) lần lượt tương ứng với các thành phần cấu tạo nào của virus?",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Quảng Trị",
+      "year": 2026,
+      "responseType": "single_choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "BIO10-M7-O01"
+      ],
+      "competency": "biological_cognition",
+      "cognitiveLevel": "understanding",
+      "media": [
+        {
+          "id": "bio10-lqd-2026-ck2-q14-fig1",
+          "type": "diagram",
+          "src": "exams/grade10/biology/bio10-lqd-2026-ck2/diagrams/cau14-cau-tao-virus.svg",
+          "alt": "Sơ đồ cấu tạo một loại virus có màng bao với ba thành phần được đánh số 1, 2 và 3",
+          "caption": "Sơ đồ cấu tạo virus dùng cho các câu 14, 15 và 16.",
+          "width": 420,
+          "height": 310
+        }
+      ],
+      "options": [
+        "A. (1) Vỏ ngoài; (2) Lõi nucleic acid.",
+        "B. (1) Vỏ capsid; (2) Vỏ ngoài.",
+        "C. (1) Lõi nucleic acid; (2) Vỏ capsid.",
+        "D. (1) Gai glycoprotein; (2) Vỏ ngoài."
+      ],
+      "correctAnswer": "C",
+      "acceptedAnswers": [
+        "C",
+        "c"
+      ]
+    },
+    {
+      "id": "bio10-lqd-2026-ck2-q15",
+      "subjectId": "biology",
+      "topicId": "bio10-t7",
+      "questionTypeId": "bio10-qt8",
+      "content": "Dựa vào hình ảnh, loại virus này có cấu trúc hình thái nào?",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Quảng Trị",
+      "year": 2026,
+      "responseType": "single_choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "BIO10-M7-O01"
+      ],
+      "competency": "biological_cognition",
+      "cognitiveLevel": "understanding",
+      "media": [
+        {
+          "id": "bio10-lqd-2026-ck2-q15-fig1",
+          "type": "diagram",
+          "src": "exams/grade10/biology/bio10-lqd-2026-ck2/diagrams/cau14-cau-tao-virus.svg",
+          "alt": "Sơ đồ cấu tạo một loại virus có màng bao với ba thành phần được đánh số 1, 2 và 3",
+          "caption": "Sơ đồ cấu tạo virus dùng cho các câu 14, 15 và 16.",
+          "width": 420,
+          "height": 310
+        }
+      ],
+      "options": [
+        "A. Cấu trúc xoắn.",
+        "B. Cấu trúc khối.",
+        "C. Cấu trúc hỗn hợp.",
+        "D. Cấu trúc dạng sợi."
+      ],
+      "correctAnswer": "B",
+      "acceptedAnswers": [
+        "B",
+        "b"
+      ]
+    },
+    {
+      "id": "bio10-lqd-2026-ck2-q16",
+      "subjectId": "biology",
+      "topicId": "bio10-t7",
+      "questionTypeId": "bio10-qt8",
+      "content": "Virus trong hình thành phần số (3) vai trò chính là gì?",
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "Quảng Trị",
+      "year": 2026,
+      "responseType": "single_choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "BIO10-M7-O01"
+      ],
+      "competency": "biological_cognition",
+      "cognitiveLevel": "understanding",
+      "media": [
+        {
+          "id": "bio10-lqd-2026-ck2-q16-fig1",
+          "type": "diagram",
+          "src": "exams/grade10/biology/bio10-lqd-2026-ck2/diagrams/cau14-cau-tao-virus.svg",
+          "alt": "Sơ đồ cấu tạo một loại virus có màng bao với ba thành phần được đánh số 1, 2 và 3",
+          "caption": "Sơ đồ cấu tạo virus dùng cho các câu 14, 15 và 16.",
+          "width": 420,
+          "height": 310
+        }
+      ],
+      "options": [
+        "A. Giúp virus di chuyển trong môi trường dịch thể.",
+        "B. Bảo vệ virus khỏi tác động của các enzyme phân giải.",
+        "C. Đóng vai trò là thụ thể giúp virus bám dính đặc hiệu vào tế bào chủ.",
+        "D. Thực hiện quá trình trao đổi chất trực tiếp với môi trường ngoài."
+      ],
+      "correctAnswer": "C",
+      "acceptedAnswers": [
+        "C",
+        "c"
+      ]
+    },
+    {
+      "id": "bio10-lqd-2026-ck2-q17",
+      "subjectId": "biology",
+      "topicId": "bio10-t6",
+      "questionTypeId": "bio10-qt40",
+      "content": "Quan sát đồ thị mô tả ảnh hưởng của nhiệt độ đến tốc độ sinh trưởng của 4 loài vi sinh vật dưới đây.",
+      "difficulty": "hard",
+      "sourceType": "official_exam",
+      "province": "Quảng Trị",
+      "year": 2026,
+      "responseType": "true_false_cluster",
+      "points": 1,
+      "outcomeIds": [
+        "BIO10-M6-O07"
+      ],
+      "competency": "biological_inquiry",
+      "cognitiveLevel": "application",
+      "media": [
+        {
+          "id": "bio10-lqd-2026-ck2-q17-fig1",
+          "type": "diagram",
+          "src": "exams/grade10/biology/bio10-lqd-2026-ck2/diagrams/p2-cau1-nhiet-do-sinh-truong.svg",
+          "alt": "Đồ thị tốc độ sinh trưởng theo nhiệt độ (°C) từ -10 đến 120 của Loài 1, Loài 2, Loài 3 và Loài 4",
+          "caption": "Ảnh hưởng của nhiệt độ đến tốc độ sinh trưởng của 4 loài vi sinh vật.",
+          "width": 650,
+          "height": 305
+        }
+      ],
+      "correctAnswer": "ĐĐSS",
+      "acceptedAnswers": [
+        "ĐĐSS",
+        "DDSS"
+      ],
+      "validatorType": "exact",
+      "answerSchema": {
+        "type": "true-false-cluster",
+        "proofImageRequired": false,
+        "autoCheckMode": "exact",
+        "scoringMode": "per_field",
+        "fieldWeights": {
+          "a": 1,
+          "b": 1,
+          "c": 1,
+          "d": 1
+        },
+        "fields": [
+          {
+            "key": "a",
+            "label": "a) Loài 1 thường sống ở Nam Cực và Bắc Cực.",
+            "valueType": "choice",
+            "placeholder": "Đ hoặc S",
+            "hint": "Chọn Đúng hoặc Sai",
+            "required": true
+          },
+          {
+            "key": "b",
+            "label": "b) Loài 2 có thể là vi khuẩn gây bệnh ở người vì có nhiệt độ sinh trưởng tối ưu phù hợp với nhiệt độ cơ thể người.",
+            "valueType": "choice",
+            "placeholder": "Đ hoặc S",
+            "hint": "Chọn Đúng hoặc Sai",
+            "required": true
+          },
+          {
+            "key": "c",
+            "label": "c) Nếu đưa loài 3 vào môi trường nuôi cấy có nhiệt độ 20°C, loài này sẽ tăng trưởng mạnh mẽ và đạt mật độ tối đa.",
+            "valueType": "choice",
+            "placeholder": "Đ hoặc S",
+            "hint": "Chọn Đúng hoặc Sai",
+            "required": true
+          },
+          {
+            "key": "d",
+            "label": "d) Tại nhiệt độ 80°C, cả loài 3 và loài 4 đều sinh trưởng mạnh mẽ dẫn đến cạnh tranh gay gắt.",
+            "valueType": "choice",
+            "placeholder": "Đ hoặc S",
+            "hint": "Chọn Đúng hoặc Sai",
+            "required": true
+          }
+        ]
+      },
+      "correctFinalAnswer": {
+        "a": "Đ",
+        "b": "Đ",
+        "c": "S",
+        "d": "S"
+      },
+      "acceptedFinalAnswers": [
+        {
+          "a": "Đ",
+          "b": "Đ",
+          "c": "S",
+          "d": "S"
+        },
+        {
+          "a": "D",
+          "b": "D",
+          "c": "S",
+          "d": "S"
+        }
+      ]
+    },
+    {
+      "id": "bio10-lqd-2026-ck2-q18",
+      "subjectId": "biology",
+      "topicId": "bio10-t6",
+      "questionTypeId": "bio10-qt41",
+      "content": "Khi nói về vai trò vi sinh vật trong tự nhiên và trong nhiều lĩnh vực như công nghiệp thực phẩm, y dược, nông nghiệp và xử lý môi trường. Có các nhận định sau đây:",
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "Quảng Trị",
+      "year": 2026,
+      "responseType": "true_false_cluster",
+      "points": 1,
+      "outcomeIds": [
+        "BIO10-M6-O08"
+      ],
+      "competency": "biological_application",
+      "cognitiveLevel": "application",
+      "correctAnswer": "ĐSĐS",
+      "acceptedAnswers": [
+        "ĐSĐS",
+        "DSDS"
+      ],
+      "validatorType": "exact",
+      "answerSchema": {
+        "type": "true-false-cluster",
+        "proofImageRequired": false,
+        "autoCheckMode": "exact",
+        "scoringMode": "per_field",
+        "fieldWeights": {
+          "a": 1,
+          "b": 1,
+          "c": 1,
+          "d": 1
+        },
+        "fields": [
+          {
+            "key": "a",
+            "label": "a) Nấm men (*Saccharomyces cerevisiae*) được ứng dụng phổ biến trong công nghiệp sản xuất rượu, bia và làm nở bột mì (làm bánh mì).",
+            "valueType": "choice",
+            "placeholder": "Đ hoặc S",
+            "hint": "Chọn Đúng hoặc Sai",
+            "required": true
+          },
+          {
+            "key": "b",
+            "label": "b) Hầu hết các loại thuốc kháng sinh dùng để điều trị các bệnh nhiễm khuẩn ở người hiện nay đều có nguồn gốc chiết xuất từ các loại virus.",
+            "valueType": "choice",
+            "placeholder": "Đ hoặc S",
+            "hint": "Chọn Đúng hoặc Sai",
+            "required": true
+          },
+          {
+            "key": "c",
+            "label": "c) Trong xử lý nước thải sinh hoạt, con người sử dụng các vi sinh vật dị dưỡng dựa trên cơ sở là khả năng phân giải các hợp chất hữu cơ phức tạp thành các chất vô cơ đơn giản của chúng.",
+            "valueType": "choice",
+            "placeholder": "Đ hoặc S",
+            "hint": "Chọn Đúng hoặc Sai",
+            "required": true
+          },
+          {
+            "key": "d",
+            "label": "d) Để tiết kiệm công sức, người nông dân có thể trộn trực tiếp chế phẩm phân bón vi sinh (chứa các vi khuẩn sống) với phân bón hóa học NPK nồng độ cao rồi bón ngay xuống ruộng mà vẫn đảm bảo hiệu quả của vi sinh vật.",
+            "valueType": "choice",
+            "placeholder": "Đ hoặc S",
+            "hint": "Chọn Đúng hoặc Sai",
+            "required": true
+          }
+        ]
+      },
+      "correctFinalAnswer": {
+        "a": "Đ",
+        "b": "S",
+        "c": "Đ",
+        "d": "S"
+      },
+      "acceptedFinalAnswers": [
+        {
+          "a": "Đ",
+          "b": "S",
+          "c": "Đ",
+          "d": "S"
+        },
+        {
+          "a": "D",
+          "b": "S",
+          "c": "D",
+          "d": "S"
+        }
+      ]
+    },
+    {
+      "id": "bio10-lqd-2026-ck2-q19",
+      "subjectId": "biology",
+      "topicId": "bio10-t5",
+      "questionTypeId": "bio10-qt37",
+      "content": "Một loài thực vật có bộ nhiễm sắc thể lưỡng bội $2n = 24$. Theo lí thuyết, các quá trình xảy ra bình thường, số lượng nhiễm sắc thể có trong một tế bào hạt phấn (giao tử đực) của loài này là bao nhiêu?",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Quảng Trị",
+      "year": 2026,
+      "responseType": "short_answer",
+      "points": 0.25,
+      "outcomeIds": [
+        "BIO10-M5-O04"
+      ],
+      "competency": "biological_cognition",
+      "cognitiveLevel": "understanding",
+      "correctAnswer": "12",
+      "acceptedAnswers": [
+        "12"
+      ],
+      "validatorType": "number"
+    },
+    {
+      "id": "bio10-lqd-2026-ck2-q20",
+      "subjectId": "biology",
+      "topicId": "bio10-t6",
+      "questionTypeId": "bio10-qt41",
+      "content": "Cho các sản phẩm: (1) pho mai; (2) mứt quả; (3) sữa chua; (4) nước mắm truyền thống; (5) chế phẩm *Bacillus thuringiensis*. Những sản phẩm là thành tựu của việc ứng dụng quá trình lên men?",
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "Quảng Trị",
+      "year": 2026,
+      "responseType": "short_answer",
+      "points": 0.25,
+      "outcomeIds": [
+        "BIO10-M6-O08"
+      ],
+      "competency": "biological_application",
+      "cognitiveLevel": "understanding",
+      "correctAnswer": "(1), (3)",
+      "acceptedAnswers": [
+        "(1), (3)",
+        "(1),(3)",
+        "1, 3",
+        "1,3",
+        "13",
+        "(1); (3)",
+        "1; 3",
+        "(1) và (3)",
+        "1 và 3"
+      ],
+      "validatorType": "exact"
+    },
+    {
+      "id": "bio10-lqd-2026-ck2-q21",
+      "subjectId": "biology",
+      "topicId": "bio10-t6",
+      "questionTypeId": "bio10-qt40",
+      "content": "Khi nuôi cấy vi khuẩn *E. coli* trong điều kiện thích hợp thì cứ 20 phút chúng sẽ phân chia một lần. Sau khi được nuôi cấy trong 3 giờ, từ một quần thể ban đầu người ta thu tổng cộng 3584 cá thể. Hãy xác định số lượng tế bào trong quần thể ban đầu.",
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "Quảng Trị",
+      "year": 2026,
+      "responseType": "short_answer",
+      "points": 0.25,
+      "outcomeIds": [
+        "BIO10-M6-O05"
+      ],
+      "competency": "biological_inquiry",
+      "cognitiveLevel": "application",
+      "correctAnswer": "7",
+      "acceptedAnswers": [
+        "7"
+      ],
+      "validatorType": "number"
+    },
+    {
+      "id": "bio10-lqd-2026-ck2-q22",
+      "subjectId": "biology",
+      "topicId": "bio10-t7",
+      "questionTypeId": "bio10-qt8",
+      "content": "Trong các loại virus sau: virus bại liệt, virus hecpet, virus khảm thuốc lá, virus đậu mùa, phage $\\text{T}_2$, virus sởi, virus dại. Có bao nhiêu loại virus ký sinh ở người và động vật?",
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "Quảng Trị",
+      "year": 2026,
+      "responseType": "short_answer",
+      "points": 0.25,
+      "outcomeIds": [
+        "BIO10-M7-O01"
+      ],
+      "competency": "biological_cognition",
+      "cognitiveLevel": "understanding",
+      "correctAnswer": "5",
+      "acceptedAnswers": [
+        "5"
+      ],
+      "validatorType": "number"
+    },
+    {
+      "id": "bio10-lqd-2026-ck2-q23",
+      "subjectId": "biology",
+      "topicId": "bio10-t6",
+      "questionTypeId": "bio10-qt40",
+      "content": "**Câu 1 (1,0 điểm):** Bạn A bị triệu chứng cảm lạnh (đau họng, ho, sổ mũi, nhức đầu) và tự ý mua thuốc kháng sinh để điều trị. Theo em, hành động này có khoa học không? Tại sao?",
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "Quảng Trị",
+      "year": 2026,
+      "responseType": "constructed_response",
+      "points": 1,
+      "outcomeIds": [
+        "BIO10-M6-O07",
+        "BIO10-M7-O04"
+      ],
+      "competency": "biological_application",
+      "cognitiveLevel": "application",
+      "correctAnswer": "Không có cơ sở khoa học và là một việc làm hoàn toàn không nên. Vì cảm lạnh có thể do nhiều nguyên nhân khác nhau (thường do virus), mỗi loại kháng sinh chỉ diệt một số vi sinh vật gây bệnh nhất định; dùng bừa bãi không khỏi bệnh mà còn gây kháng kháng sinh. Khi có triệu chứng cần đi khám bác sĩ để có phác đồ điều trị phù hợp.",
+      "acceptedAnswers": [
+        "Không có cơ sở khoa học và là một việc làm hoàn toàn không nên. Vì cảm lạnh có thể do nhiều nguyên nhân khác nhau (thường do virus), mỗi loại kháng sinh chỉ diệt một số vi sinh vật gây bệnh nhất định; dùng bừa bãi không khỏi bệnh mà còn gây kháng kháng sinh. Khi có triệu chứng cần đi khám bác sĩ để có phác đồ điều trị phù hợp."
+      ],
+      "validatorType": "manual"
+    },
+    {
+      "id": "bio10-lqd-2026-ck2-q24",
+      "subjectId": "biology",
+      "topicId": "bio10-t5",
+      "questionTypeId": "bio10-qt37",
+      "content": "**Câu 2 (1,0 điểm):** Nêu 4 điểm khác nhau cơ bản nhất giữa quá trình nguyên phân và giảm phân?",
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "Quảng Trị",
+      "year": 2026,
+      "responseType": "constructed_response",
+      "points": 1,
+      "outcomeIds": [
+        "BIO10-M5-O05"
+      ],
+      "competency": "biological_cognition",
+      "cognitiveLevel": "understanding",
+      "correctAnswer": "1) Nơi xảy ra: nguyên phân ở tế bào sinh dục sơ khai và tế bào sinh dưỡng; giảm phân ở tế bào sinh dục chín. 2) Số lần phân bào: nguyên phân 1 lần; giảm phân 2 lần. 3) Kết quả: nguyên phân tạo 2 tế bào con giống mẹ (2n); giảm phân tạo 4 tế bào con đơn bội (n). 4) Tiếp hợp và trao đổi chéo: nguyên phân không xảy ra; giảm phân có xảy ra ở kì đầu I.",
+      "acceptedAnswers": [
+        "1) Nơi xảy ra: nguyên phân ở tế bào sinh dục sơ khai và tế bào sinh dưỡng; giảm phân ở tế bào sinh dục chín. 2) Số lần phân bào: nguyên phân 1 lần; giảm phân 2 lần. 3) Kết quả: nguyên phân tạo 2 tế bào con giống mẹ (2n); giảm phân tạo 4 tế bào con đơn bội (n). 4) Tiếp hợp và trao đổi chéo: nguyên phân không xảy ra; giảm phân có xảy ra ở kì đầu I."
+      ],
+      "validatorType": "manual"
+    },
+    {
+      "id": "bio10-lqd-2026-ck2-q25",
+      "subjectId": "biology",
+      "topicId": "bio10-t6",
+      "questionTypeId": "bio10-qt41",
+      "content": "**Câu 3 (1,0 điểm):** Dựa trên các vật liệu: sữa đặc, nước sôi, hộp sữa chua cái, bình thủy tinh; hãy thiết kế các bước tiến hành thực nghiệm để chứng minh quá trình lên men lactic ở vi sinh vật.",
+      "difficulty": "hard",
+      "sourceType": "official_exam",
+      "province": "Quảng Trị",
+      "year": 2026,
+      "responseType": "constructed_response",
+      "points": 1,
+      "outcomeIds": [
+        "BIO10-M6-O09"
+      ],
+      "competency": "biological_inquiry",
+      "cognitiveLevel": "application",
+      "correctAnswer": "Bước 1: Pha sữa đặc có đường với 1 lít nước ấm khoảng 50°C–55°C, khuấy đều. Bước 2: Cho 1 hộp sữa chua cái vào hỗn hợp trên, tiếp tục khuấy đều. Bước 3: Rót hỗn hợp vào các lọ thủy tinh (không đổ quá đầy), đậy kín nắp và ủ ở nhiệt độ ổn định khoảng 40°C. Bước 4: Sau 8–10 giờ ủ, lấy các lọ sữa chua ra bảo quản ngăn mát tủ lạnh.",
+      "acceptedAnswers": [
+        "Bước 1: Pha sữa đặc có đường với 1 lít nước ấm khoảng 50°C–55°C, khuấy đều. Bước 2: Cho 1 hộp sữa chua cái vào hỗn hợp trên, tiếp tục khuấy đều. Bước 3: Rót hỗn hợp vào các lọ thủy tinh (không đổ quá đầy), đậy kín nắp và ủ ở nhiệt độ ổn định khoảng 40°C. Bước 4: Sau 8–10 giờ ủ, lấy các lọ sữa chua ra bảo quản ngăn mát tủ lạnh."
+      ],
+      "validatorType": "manual"
+    }
+  ],
+  "solutions": [
+    {
+      "id": "sol-bio10-lqd-2026-ck2-q01",
+      "questionId": "bio10-lqd-2026-ck2-q01",
+      "recognition": "Nhận diện đặc điểm của quá trình phân giải (dị hóa) các chất trong tế bào.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Xác định phát biểu sai",
+          "explanation": "Các phản ứng phân giải trong tế bào (như hô hấp tế bào, thủy phân đại phân tử) cần có sự xúc tác của các enzyme đặc hiệu để giảm năng lượng hoạt hóa và diễn ra với tốc độ phù hợp. Do đó phát biểu **C** nói không cần sự xúc tác của enzyme là **sai**."
+        }
+      ],
+      "finalAnswer": "C"
+    },
+    {
+      "id": "sol-bio10-lqd-2026-ck2-q02",
+      "questionId": "bio10-lqd-2026-ck2-q02",
+      "recognition": "Đặc điểm nhận dạng các kì của nguyên phân dựa vào trạng thái nhiễm sắc thể.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Đối chiếu kì giữa nguyên phân",
+          "explanation": "Ở **kì giữa** của nguyên phân, các nhiễm sắc thể kép đóng xoắn cực đại, mang hình dạng đặc trưng và xếp thành **1 hàng** trên mặt phẳng xích đạo của thoi phân bào."
+        }
+      ],
+      "finalAnswer": "B"
+    },
+    {
+      "id": "sol-bio10-lqd-2026-ck2-q03",
+      "questionId": "bio10-lqd-2026-ck2-q03",
+      "recognition": "Phân biệt kì sau nguyên phân, giảm phân I và giảm phân II qua trạng thái kép/đơn của nhiễm sắc thể.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Quan sát hình thái nhiễm sắc thể trên sơ đồ",
+          "explanation": "Mỗi nhiễm sắc thể đang di chuyển về hai cực tế bào vẫn ở **trạng thái kép** (chữ X gồm 2 chromatid chị em dính nhau ở tâm động), mỗi cực nhận 1 NST kép nhỏ và 1 NST kép lớn. Đây là đặc trưng của sự phân li cặp nhiễm sắc thể tương đồng ở **kì sau của giảm phân I**."
+        }
+      ],
+      "finalAnswer": "A"
+    },
+    {
+      "id": "sol-bio10-lqd-2026-ck2-q04",
+      "questionId": "bio10-lqd-2026-ck2-q04",
+      "recognition": "Quy trình nuôi cấy hạt phấn rồi lưỡng bội hóa bằng cônsixin tạo dòng thuần chủng.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Xác định kiểu gen các dòng con",
+          "explanation": "Cây mẹ có kiểu gen AaBb giảm phân tạo tối đa 4 loại hạt phấn đơn bội: $AB, Ab, aB, ab$. Khi nuôi cấy rồi lưỡng bội hóa bằng cônsixin sẽ thu được tối đa 4 dòng thuần chủng đồng hợp tử: $AABB, AAbb, aaBB, aabb$."
+        },
+        {
+          "order": 2,
+          "title": "Chọn phát biểu sai",
+          "explanation": "Không dòng con nào có kiểu gen dị hợp giống hệt cây mẹ AaBb, nên phát biểu **D** là **sai**."
+        }
+      ],
+      "finalAnswer": "D"
+    },
+    {
+      "id": "sol-bio10-lqd-2026-ck2-q05",
+      "questionId": "bio10-lqd-2026-ck2-q05",
+      "recognition": "Phân loại các nhóm vi sinh vật theo cấu tạo tế bào (nhân sơ và nhân thực).",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Đối chiếu từng nhóm",
+          "explanation": "**Vi khuẩn** có cấu tạo tế bào nhân sơ (chưa có màng nhân hoàn chỉnh). Vi nấm, tảo đơn bào và động vật nguyên sinh đều là sinh vật nhân thực."
+        }
+      ],
+      "finalAnswer": "B"
+    },
+    {
+      "id": "sol-bio10-lqd-2026-ck2-q06",
+      "questionId": "bio10-lqd-2026-ck2-q06",
+      "recognition": "Cơ sở khoa học của muối chua rau quả (dưa cải, kim chi).",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Xác định điều kiện lên men lactic",
+          "explanation": "Tạo môi trường kị khí (nén chặt, ngập nước) và bổ sung đường giúp **vi khuẩn lactic** thực hiện quá trình **lên men lactic**, chuyển hóa đường thành lactic acid làm giảm pH, tạo vị chua và ức chế vi sinh vật gây thối."
+        }
+      ],
+      "finalAnswer": "C"
+    },
+    {
+      "id": "sol-bio10-lqd-2026-ck2-q07",
+      "questionId": "bio10-lqd-2026-ck2-q07",
+      "recognition": "Phân giải ngoại bào các đại phân tử sinh học nhờ enzyme tương ứng.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Xác định đơn phân của nucleic acid",
+          "explanation": "Enzyme **nuclease** xúc tác thủy phân nucleic acid (DNA, RNA) thành các đơn phân là **nucleotide** (protease → amino acid; amylase → đường đơn; lipase → fatty acid và glycerol)."
+        }
+      ],
+      "finalAnswer": "D"
+    },
+    {
+      "id": "sol-bio10-lqd-2026-ck2-q08",
+      "questionId": "bio10-lqd-2026-ck2-q08",
+      "recognition": "Khái niệm sinh trưởng ở cấp độ quần thể vi sinh vật.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Xác định định nghĩa chuẩn",
+          "explanation": "Vì vi sinh vật có kích thước rất nhỏ nên sinh trưởng của quần thể vi sinh vật được hiểu là sự **tăng số lượng tế bào của quần thể**."
+        }
+      ],
+      "finalAnswer": "A"
+    },
+    {
+      "id": "sol-bio10-lqd-2026-ck2-q09",
+      "questionId": "bio10-lqd-2026-ck2-q09",
+      "recognition": "Ứng dụng vi sinh vật trong lên men thực phẩm muối chua.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Chọn nhóm vi sinh vật phù hợp",
+          "explanation": "**Vi khuẩn Lactic** chuyển hóa đường thành lactic acid, được ứng dụng rộng rãi trong muối chua nông sản (dưa muối, cà muối, kim chi) và sản xuất sữa chua."
+        }
+      ],
+      "finalAnswer": "D"
+    },
+    {
+      "id": "sol-bio10-lqd-2026-ck2-q10",
+      "questionId": "bio10-lqd-2026-ck2-q10",
+      "recognition": "Ứng dụng vi sinh vật trong xử lí ô nhiễm môi trường nước bị dầu loang.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Gắn thành phần dầu với enzyme phân giải",
+          "explanation": "Thành phần chính của dầu mỏ là các hợp chất **hydrocarbon**. Do đó, để xử lí sự cố dầu loang người ta sử dụng các chủng vi sinh vật có khả năng phân giải hydrocarbon."
+        }
+      ],
+      "finalAnswer": "C"
+    },
+    {
+      "id": "sol-bio10-lqd-2026-ck2-q11",
+      "questionId": "bio10-lqd-2026-ck2-q11",
+      "recognition": "Ứng dụng quá trình phân giải protein nhờ enzyme protease.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Liên hệ thực tiễn sản xuất",
+          "explanation": "Trong **sản xuất nước mắm và nước tương**, enzyme **protease** từ vi sinh vật thủy phân protein trong cá hoặc đậu tương thành các amino acid tạo vị ngọt đậm đà."
+        }
+      ],
+      "finalAnswer": "C"
+    },
+    {
+      "id": "sol-bio10-lqd-2026-ck2-q12",
+      "questionId": "bio10-lqd-2026-ck2-q12",
+      "recognition": "Định hướng ngành nghề liên quan đến sinh học và công nghệ môi trường.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Chọn ngành nghề phù hợp",
+          "explanation": "Sản xuất chế phẩm sinh học phục vụ bảo vệ môi trường thuộc lĩnh vực **Công nghệ sinh học**."
+        }
+      ],
+      "finalAnswer": "C"
+    },
+    {
+      "id": "sol-bio10-lqd-2026-ck2-q13",
+      "questionId": "bio10-lqd-2026-ck2-q13",
+      "recognition": "Đặc điểm cơ bản của virus.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Xác định đặc điểm đúng",
+          "explanation": "Virus là thực thể sinh học (dạng sống đặc biệt) **chưa có cấu trúc tế bào**, không có hệ trao đổi chất độc lập và chỉ nhân lên kí sinh bắt buộc trong tế bào chủ."
+        }
+      ],
+      "finalAnswer": "A"
+    },
+    {
+      "id": "sol-bio10-lqd-2026-ck2-q14",
+      "questionId": "bio10-lqd-2026-ck2-q14",
+      "recognition": "Nhận diện các thành phần cấu tạo trên sơ đồ virus có màng bao.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Đối chiếu đường chú thích",
+          "explanation": "- Số **(1)** chỉ vào hai sợi vật chất di truyền bên trong → **lõi nucleic acid**.\n- Số **(2)** chỉ vào lớp vỏ bao bọc trực tiếp lõi → **vỏ capsid**.\n- Số (3) chỉ vào các gai bề mặt (gai glycoprotein)."
+        }
+      ],
+      "finalAnswer": "C"
+    },
+    {
+      "id": "sol-bio10-lqd-2026-ck2-q15",
+      "questionId": "bio10-lqd-2026-ck2-q15",
+      "recognition": "Phân loại hình thái virus dựa trên sơ đồ cấu tạo.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Nhận diện dạng hình thái",
+          "explanation": "Theo đáp án chính thức, virus dạng cầu có lớp màng bao và vỏ capsid đối xứng bao quanh lõi bên trong được xếp vào nhóm **cấu trúc khối** (**B**)."
+        }
+      ],
+      "finalAnswer": "B"
+    },
+    {
+      "id": "sol-bio10-lqd-2026-ck2-q16",
+      "questionId": "bio10-lqd-2026-ck2-q16",
+      "recognition": "Chức năng của gai glycoprotein trên vỏ ngoài của virus.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Xác định vai trò thành phần (3)",
+          "explanation": "Thành phần số **(3)** là **gai glycoprotein** có vai trò như thụ thể bề mặt giúp virus nhận diện và **bám dính đặc hiệu** vào thụ thể của tế bào chủ."
+        }
+      ],
+      "finalAnswer": "C"
+    },
+    {
+      "id": "sol-bio10-lqd-2026-ck2-q17",
+      "questionId": "bio10-lqd-2026-ck2-q17",
+      "recognition": "Đọc khoảng nhiệt độ sinh trưởng và nhiệt độ tối ưu của 4 loài vi sinh vật trên đồ thị.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Ý a) Đúng",
+          "explanation": "Loài 1 sinh trưởng trong khoảng từ khoảng $-5^\\circ\\text{C}$ đến $18^\\circ\\text{C}$ (tối ưu khoảng $11^\\circ\\text{C}$), thuộc nhóm vi sinh vật ưa lạnh nên thường sống ở vùng cực như Nam Cực và Bắc Cực."
+        },
+        {
+          "order": 2,
+          "title": "Ý b) Đúng",
+          "explanation": "Loài 2 có nhiệt độ sinh trưởng tối ưu khoảng $37^\\circ\\text{C}$, phù hợp với thân nhiệt người nên có thể là vi khuẩn gây bệnh ở người."
+        },
+        {
+          "order": 3,
+          "title": "Ý c) Sai",
+          "explanation": "Khoảng nhiệt độ sinh trưởng của loài 3 chỉ từ khoảng $48^\\circ\\text{C}$ đến $81^\\circ\\text{C}$ (tối ưu khoảng $65^\\circ\\text{C}$). Ở $20^\\circ\\text{C}$, loài 3 hoàn toàn không sinh trưởng được."
+        },
+        {
+          "order": 4,
+          "title": "Ý d) Sai",
+          "explanation": "Tại $80^\\circ\\text{C}$, loài 3 đã gần chạm ngưỡng giới hạn trên (tốc độ sinh trưởng gần bằng $0$), còn loài 4 mới ở vùng sinh trưởng thấp chứ chưa đạt mức mạnh mẽ để cạnh tranh gay gắt."
+        }
+      ],
+      "finalAnswer": "a) Đúng, b) Đúng, c) Sai, d) Sai"
+    },
+    {
+      "id": "sol-bio10-lqd-2026-ck2-q18",
+      "questionId": "bio10-lqd-2026-ck2-q18",
+      "recognition": "Đánh giá tính đúng/sai của các ứng dụng vi sinh vật trong thực phẩm, y dược, xử lí môi trường và nông nghiệp.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Ý a) Đúng",
+          "explanation": "Nấm men *Saccharomyces cerevisiae* thực hiện lên men rượu tạo ethanol và $\\text{CO}_2$, được dùng phổ biến trong sản xuất rượu, bia và làm nở bột bánh mì."
+        },
+        {
+          "order": 2,
+          "title": "Ý b) Sai",
+          "explanation": "Hầu hết kháng sinh có nguồn gốc từ **vi khuẩn** (như xạ khuẩn) và **vi nấm** (như nấm *Penicillium*), không phải chiết xuất từ virus."
+        },
+        {
+          "order": 3,
+          "title": "Ý c) Đúng",
+          "explanation": "Vi sinh vật dị dưỡng phân giải chất hữu cơ phức tạp trong nước thải thành các chất vô cơ đơn giản, góp phần làm sạch nước."
+        },
+        {
+          "order": 4,
+          "title": "Ý d) Sai",
+          "explanation": "Không nên trộn trực tiếp chế phẩm phân bón vi sinh với phân hóa học NPK nồng độ cao vì môi trường ưu trương và độ pH thay đổi đột ngột sẽ ức chế hoặc giết chết vi sinh vật sống."
+        }
+      ],
+      "finalAnswer": "a) Đúng, b) Sai, c) Đúng, d) Sai"
+    },
+    {
+      "id": "sol-bio10-lqd-2026-ck2-q19",
+      "questionId": "bio10-lqd-2026-ck2-q19",
+      "recognition": "Hạt phấn (giao tử đực) là tế bào đơn bội ($n$) được hình thành qua giảm phân.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Tính số nhiễm sắc thể đơn bội",
+          "explanation": "Bộ NST lưỡng bội $2n = 24 \\Rightarrow n = \\dfrac{24}{2} = 12$ nhiễm sắc thể."
+        }
+      ],
+      "finalAnswer": "12"
+    },
+    {
+      "id": "sol-bio10-lqd-2026-ck2-q20",
+      "questionId": "bio10-lqd-2026-ck2-q20",
+      "recognition": "Phân biệt sản phẩm lên men với sản phẩm thủy phân/bảo quản/sinh khối.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Xét từng sản phẩm",
+          "explanation": "- **(1) Pho mai**: lên men lactic → Chọn.\n- (2) Mứt quả: bảo quản bằng nồng độ đường cao, không phải lên men.\n- **(3) Sữa chua**: lên men lactic → Chọn.\n- (4) Nước mắm truyền thống: thủy phân protein nhờ enzyme protease.\n- (5) Chế phẩm *Bacillus thuringiensis*: nuôi cấy thu sinh khối và tinh thể độc tố protein làm thuốc trừ sâu sinh học.\nVậy đáp án theo hướng dẫn chấm là **(1), (3)**."
+        }
+      ],
+      "finalAnswer": "(1), (3)"
+    },
+    {
+      "id": "sol-bio10-lqd-2026-ck2-q21",
+      "questionId": "bio10-lqd-2026-ck2-q21",
+      "recognition": "Áp dụng công thức sinh trưởng của quần thể vi khuẩn trong điều kiện thích hợp: $N_t = N_0 \\cdot 2^n$.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Tính số lần phân chia",
+          "explanation": "Đổi $3\\text{ giờ} = 180\\text{ phút}$. Thời gian thế hệ $g = 20\\text{ phút}$ nên số lần phân chia là:\n$$n = \\frac{180}{20} = 9$$"
+        },
+        {
+          "order": 2,
+          "title": "Tìm số lượng tế bào ban đầu",
+          "explanation": "$$N_0 = \\frac{N_t}{2^n} = \\frac{3584}{2^9} = \\frac{3584}{512} = 7\\text{ (tế bào)}$$"
+        }
+      ],
+      "finalAnswer": "7"
+    },
+    {
+      "id": "sol-bio10-lqd-2026-ck2-q22",
+      "questionId": "bio10-lqd-2026-ck2-q22",
+      "recognition": "Phân loại virus theo vật chủ (người/động vật, thực vật, vi khuẩn).",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Phân loại từng virus",
+          "explanation": "- Ký sinh ở **người và động vật** (5 loại): virus bại liệt, virus hecpet, virus đậu mùa, virus sởi, virus dại.\n- Ký sinh ở thực vật (1 loại): virus khảm thuốc lá.\n- Ký sinh ở vi khuẩn (1 loại): phage $\\text{T}_2$.\nTổng cộng có **5** loại."
+        }
+      ],
+      "finalAnswer": "5"
+    },
+    {
+      "id": "sol-bio10-lqd-2026-ck2-q23",
+      "questionId": "bio10-lqd-2026-ck2-q23",
+      "recognition": "Áp dụng đúng Hướng dẫn chấm chính thức Trường THPT Lê Quý Đôn (1,0 điểm).",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Nhận định (0,25đ)",
+          "explanation": "Không có cơ sở khoa học và là một việc làm hoàn toàn không nên."
+        },
+        {
+          "order": 2,
+          "title": "Nguyên nhân triệu chứng cảm lạnh (0,25đ)",
+          "explanation": "Cảm lạnh, đau họng, ho, sổ mũi, nhức đầu có thể do nhiều nguyên nhân khác nhau chứ không phải nhất thiết chỉ là do vi sinh vật gây bệnh gây nên."
+        },
+        {
+          "order": 3,
+          "title": "Cơ chế đặc hiệu và nguy cơ kháng kháng sinh (0,25đ)",
+          "explanation": "Mỗi loại kháng sinh chỉ có tác dụng tiêu diệt một số loại vi sinh vật gây bệnh nhất định. Bởi vậy, nếu chưa biết rõ nguyên nhân mà sử dụng thuốc kháng sinh bừa bãi thì bệnh không khỏi mà thậm chí có thể dẫn đến tình trạng kháng kháng sinh để lại những hậu quả lâu dài cho sức khỏe."
+        },
+        {
+          "order": 4,
+          "title": "Hướng xử trí đúng (0,25đ)",
+          "explanation": "Khi có các triệu chứng bệnh cần phải thăm khám để được bác sĩ có chuyên môn lên phác đồ điều trị thích hợp và hiệu quả."
+        }
+      ],
+      "finalAnswer": "Không có cơ sở khoa học và là một việc làm hoàn toàn không nên. Vì cảm lạnh có thể do nhiều nguyên nhân khác nhau (thường do virus), mỗi loại kháng sinh chỉ diệt một số vi sinh vật gây bệnh nhất định; dùng bừa bãi không khỏi bệnh mà còn gây kháng kháng sinh. Khi có triệu chứng cần đi khám bác sĩ để có phác đồ điều trị phù hợp.",
+      "rubric": [
+        {
+          "id": "lqd-tl1-1",
+          "description": "Khẳng định không có cơ sở khoa học và là việc làm hoàn toàn không nên",
+          "points": 0.25,
+          "evidence": [
+            "Không có cơ sở khoa học",
+            "không nên"
+          ]
+        },
+        {
+          "id": "lqd-tl1-2",
+          "description": "Giải thích cảm lạnh, đau họng, ho, sổ mũi, nhức đầu có thể do nhiều nguyên nhân khác nhau (không nhất thiết do vi sinh vật gây bệnh/vi khuẩn)",
+          "points": 0.25,
+          "evidence": [
+            "nhiều nguyên nhân khác nhau"
+          ]
+        },
+        {
+          "id": "lqd-tl1-3",
+          "description": "Nêu mỗi loại kháng sinh chỉ diệt một số vi sinh vật nhất định; dùng bừa bãi bệnh không khỏi và có thể gây kháng kháng sinh, hậu quả lâu dài cho sức khỏe",
+          "points": 0.25,
+          "evidence": [
+            "kháng kháng sinh",
+            "bừa bãi"
+          ]
+        },
+        {
+          "id": "lqd-tl1-4",
+          "description": "Nêu cần thăm khám để được bác sĩ có chuyên môn lên phác đồ điều trị thích hợp và hiệu quả",
+          "points": 0.25,
+          "evidence": [
+            "bác sĩ",
+            "phác đồ điều trị"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sol-bio10-lqd-2026-ck2-q24",
+      "questionId": "bio10-lqd-2026-ck2-q24",
+      "recognition": "Áp dụng đúng bảng so sánh nguyên phân – giảm phân theo Hướng dẫn chấm chính thức (1,0 điểm).",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Nơi diễn ra (0,25đ)",
+          "explanation": "- **Nguyên phân**: Xảy ra ở tế bào sinh dục sơ khai, tế bào sinh dưỡng.\n- **Giảm phân**: Xảy ra ở tế bào sinh dục chín."
+        },
+        {
+          "order": 2,
+          "title": "Số lần phân bào (0,25đ)",
+          "explanation": "- **Nguyên phân**: Trải qua 1 lần phân bào.\n- **Giảm phân**: Trải qua 2 lần phân bào."
+        },
+        {
+          "order": 3,
+          "title": "Kết quả tạo tế bào con (0,25đ)",
+          "explanation": "- **Nguyên phân**: Từ 1 TB mẹ ($2n$) → 2 tế bào con có bộ NST giống hệt tế bào mẹ ($2n$).\n- **Giảm phân**: Từ 1 TB mẹ ($2n$) → 4 tế bào con ($n$) có bộ NST giảm đi một nửa so với tế bào mẹ."
+        },
+        {
+          "order": 4,
+          "title": "Tiếp hợp và trao đổi chéo (0,25đ)",
+          "explanation": "- **Nguyên phân**: Không xảy ra hiện tượng tiếp hợp và trao đổi chéo.\n- **Giảm phân**: Có xảy ra sự tiếp hợp và trao đổi chéo giữa các chromatid của các NST tương đồng ở kì đầu I."
+        }
+      ],
+      "finalAnswer": "1) Nơi xảy ra: nguyên phân ở tế bào sinh dục sơ khai và tế bào sinh dưỡng; giảm phân ở tế bào sinh dục chín. 2) Số lần phân bào: nguyên phân 1 lần; giảm phân 2 lần. 3) Kết quả: nguyên phân tạo 2 tế bào con giống mẹ (2n); giảm phân tạo 4 tế bào con đơn bội (n). 4) Tiếp hợp và trao đổi chéo: nguyên phân không xảy ra; giảm phân có xảy ra ở kì đầu I.",
+      "rubric": [
+        {
+          "id": "lqd-tl2-1",
+          "description": "Phân biệt nơi xảy ra: nguyên phân (TB sinh dục sơ khai, TB sinh dưỡng) vs giảm phân (TB sinh dục chín)",
+          "points": 0.25,
+          "evidence": [
+            "tế bào sinh dưỡng",
+            "tế bào sinh dục chín"
+          ]
+        },
+        {
+          "id": "lqd-tl2-2",
+          "description": "Phân biệt số lần phân bào: nguyên phân (1 lần) vs giảm phân (2 lần)",
+          "points": 0.25,
+          "evidence": [
+            "1 lần phân bào",
+            "2 lần phân bào"
+          ]
+        },
+        {
+          "id": "lqd-tl2-3",
+          "description": "Phân biệt kết quả: nguyên phân (2 TB con 2n giống mẹ) vs giảm phân (4 TB con n giảm một nửa)",
+          "points": 0.25,
+          "evidence": [
+            "2 tế bào con",
+            "4 tế bào con"
+          ]
+        },
+        {
+          "id": "lqd-tl2-4",
+          "description": "Phân biệt tiếp hợp và trao đổi chéo: nguyên phân (không xảy ra) vs giảm phân (có xảy ra giữa các chromatid của cặp NST tương đồng ở kì đầu I)",
+          "points": 0.25,
+          "evidence": [
+            "tiếp hợp",
+            "trao đổi chéo"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sol-bio10-lqd-2026-ck2-q25",
+      "questionId": "bio10-lqd-2026-ck2-q25",
+      "recognition": "Áp dụng đúng quy trình làm sữa chua theo Hướng dẫn chấm chính thức (1,0 điểm).",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Bước 1 (0,25đ)",
+          "explanation": "Sử dụng 1 lít nước ấm khoảng $50^\\circ\\text{C}$ đến $55^\\circ\\text{C}$, cho sữa đặc có đường vào khuấy đều."
+        },
+        {
+          "order": 2,
+          "title": "Bước 2 (0,25đ)",
+          "explanation": "Đổ 1 hộp sữa chua đã chuẩn bị vào hỗn hợp trên, tiếp tục khuấy đều."
+        },
+        {
+          "order": 3,
+          "title": "Bước 3 (0,25đ)",
+          "explanation": "Đổ hỗn hợp vào các lọ, lưu ý là không đổ đầy quá, sau đó dùng nắp đậy kín miệng lọ. Ủ các lọ sữa ở nhiệt độ ổn định khoảng $40^\\circ\\text{C}$."
+        },
+        {
+          "order": 4,
+          "title": "Bước 4 (0,25đ)",
+          "explanation": "Sau khoảng 8 giờ đến 10 giờ ủ sữa, lấy các lọ sữa chua ra và để vào ngăn mát tủ lạnh."
+        }
+      ],
+      "finalAnswer": "Bước 1: Pha sữa đặc có đường với 1 lít nước ấm khoảng 50°C–55°C, khuấy đều. Bước 2: Cho 1 hộp sữa chua cái vào hỗn hợp trên, tiếp tục khuấy đều. Bước 3: Rót hỗn hợp vào các lọ thủy tinh (không đổ quá đầy), đậy kín nắp và ủ ở nhiệt độ ổn định khoảng 40°C. Bước 4: Sau 8–10 giờ ủ, lấy các lọ sữa chua ra bảo quản ngăn mát tủ lạnh.",
+      "rubric": [
+        {
+          "id": "lqd-tl3-1",
+          "description": "Bước 1: Sử dụng 1 lít nước ấm khoảng 50°C đến 55°C, cho sữa đặc có đường vào khuấy đều",
+          "points": 0.25,
+          "evidence": [
+            "nước ấm",
+            "sữa đặc"
+          ]
+        },
+        {
+          "id": "lqd-tl3-2",
+          "description": "Bước 2: Đổ 1 hộp sữa chua đã chuẩn bị vào hỗn hợp trên, tiếp tục khuấy đều",
+          "points": 0.25,
+          "evidence": [
+            "hộp sữa chua",
+            "khuấy đều"
+          ]
+        },
+        {
+          "id": "lqd-tl3-3",
+          "description": "Bước 3: Đổ hỗn hợp vào các lọ (không đầy quá), đậy kín nắp và ủ ổn định ở khoảng 40°C",
+          "points": 0.25,
+          "evidence": [
+            "đậy kín",
+            "40°C"
+          ]
+        },
+        {
+          "id": "lqd-tl3-4",
+          "description": "Bước 4: Sau 8 đến 10 giờ ủ, lấy các lọ sữa chua ra và để vào ngăn mát tủ lạnh",
+          "points": 0.25,
+          "evidence": [
+            "8 giờ đến 10 giờ",
+            "ngăn mát tủ lạnh"
+          ]
+        }
+      ]
+    }
+  ]
+}
