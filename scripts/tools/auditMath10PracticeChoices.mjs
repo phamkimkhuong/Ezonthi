@@ -31,7 +31,7 @@ try {
 
   if (g10MathQuestions.length !== 928) fail(`Cần 928 câu luyện, nhận ${g10MathQuestions.length}.`);
   if (practiceQuestions.length !== 928) fail(`PracticeEngine nhận ${practiceQuestions.length}/928 câu.`);
-  if (runtimeQuestions.length !== 1114) fail(`Runtime cần 1114 câu gồm assessment, nhận ${runtimeQuestions.length}.`);
+  if (runtimeQuestions.length !== 928) fail(`Runtime cần 928 câu (đề học kỳ hệ thống đã dọn), nhận ${runtimeQuestions.length}.`);
   if (convertedIds.size !== 406) fail(`Cần 406 câu chuyển đổi, nhận ${convertedIds.size}.`);
 
   const answerCounts = { A: 0, B: 0, C: 0, D: 0 };
@@ -79,10 +79,10 @@ try {
     }
   }
 
-  if (runtimeQuestions.filter(question =>
+  if (runtimeQuestions.some(question =>
     question.id.startsWith('mock-math10-') || question.id.startsWith('math10-assess-')
-  ).length !== 186) {
-    fail('Runtime không giữ đủ 186 câu kiểm tra/thi thử.');
+  )) {
+    fail('Runtime còn sót câu đề học kỳ hệ thống đã dọn.');
   }
   if (practiceQuestions.some(question =>
     question.id.startsWith('mock-math10-') || question.id.startsWith('math10-assess-')
@@ -98,7 +98,7 @@ try {
     if (!sampleGroups.has(key)) sampleGroups.set(key, question);
   }
 
-  console.log(`Runtime hợp lệ: 928 câu luyện + 186 câu kiểm tra = ${runtimeQuestions.length} câu.`);
+  console.log(`Runtime hợp lệ: 928 câu luyện (đề học kỳ hệ thống đã dọn) = ${runtimeQuestions.length} câu.`);
   console.log(`Khóa đáp án 928 câu: ${JSON.stringify(answerCounts)}.`);
   console.log('Mẫu câu đã chuyển đổi theo chủ đề và độ khó:');
   for (const question of sampleGroups.values()) {

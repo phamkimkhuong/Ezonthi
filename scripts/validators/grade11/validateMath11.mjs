@@ -14,10 +14,10 @@ const result = await validateCourseDataV4({
   expectedPracticeTargetCount: 792,
   expectedTheoryLessonCount: 33,
   expectedTheoryQuestionTypeCount: 33,
-  expectedAssessmentExamCount: 13,
+  expectedAssessmentExamCount: 9,
   expectedAssessmentBlueprintCount: 13,
-  expectedAssessmentQuestionCount: 129,
-  expectedAssessmentSolutionCount: 129,
+  expectedAssessmentQuestionCount: 90,
+  expectedAssessmentSolutionCount: 90,
   expectedAssessmentQuestionTypeCount: 33,
   allowPartialCoverage: true
 });

@@ -1288,33 +1288,6 @@ const semesterBlueprints: AssessmentBlueprint[] = semesterSpecs.map(spec => ({
   ]
 }));
 
-const semesterExams: MockExam[] = semesterSpecs.map(spec => ({
-  id: `phy11-exam-${spec.id}-a`,
-  subjectId: 'physics',
-  title: `${spec.title} · Mã A`,
-  duration: spec.duration,
-  questionIds: spec.seeds.map((_, index) => semesterQuestionId(spec, index)),
-  createdAt,
-  kind: spec.kind,
-  focus: 'mixed',
-  difficultyBand: 'standard',
-  targetScoreRange: { min: 5, max: 8 },
-  parallelFormGroup: `phy11-${spec.id}`,
-  seriesOrder: spec.seriesOrder,
-  semester: spec.semester,
-  scopeTopicIds: Object.keys(spec.topicWeights),
-  totalPoints: 10,
-  formCode: 'A',
-  instructions: [
-    'Bài gồm 14 câu trắc nghiệm nhiều lựa chọn (7,0 điểm) và 2 câu trả lời ngắn (3,0 điểm).',
-    'Không sử dụng tài liệu; đổi đơn vị và viết quan hệ vật lí ra nháp trước khi thay số.',
-    'Ở câu trả lời ngắn, chỉ nhập giá trị số theo đúng đơn vị được yêu cầu.'
-  ],
-  resultReleasePolicy: 'after_submit',
-  blueprintId: `phy11-blueprint-${spec.id}-v1`,
-  assessmentVersion: '1.0.0'
-}));
-
 interface ParallelSeed extends AssessmentSeed {
   id: string;
   module: 1 | 2 | 3 | 4;
@@ -1746,83 +1719,26 @@ const checkpointBExams: MockExam[] = moduleSpecs.map(spec => ({
   assessmentVersion: '1.1.0'
 }));
 
-const semesterBQuestionIds: Record<SemesterAssessmentSpec['id'], string[]> = {
-  mid1: [
-    'phy11-assess-m1-q01', 'phy11-assess-m1-q02', 'phy11-assess-m1-q03', 'phy11-assess-m1-q04',
-    'phy11-assess-m1-q05', 'phy11-assess-m1-q06', 'phy11-assess-m1-q07', 'phy11-assess-m1-q08',
-    'phy11-sem-final1-q01', 'phy11-sem-final1-q06',
-    'phy11-par-m1-medium-mcq-1', 'phy11-par-m1-medium-mcq-2', 'phy11-par-m1-medium-mcq-3', 'phy11-par-m1-medium-mcq-4',
-    'phy11-assess-m1-q11', 'phy11-assess-m1-q12'
-  ],
-  final1: [
-    'phy11-assess-m1-q01', 'phy11-assess-m1-q02',
-    'phy11-assess-m1-q05', 'phy11-assess-m1-q06', 'phy11-assess-m1-q07', 'phy11-assess-m1-q08',
-    'phy11-assess-m2-q01', 'phy11-assess-m2-q02', 'phy11-assess-m2-q03',
-    'phy11-assess-m2-q05', 'phy11-assess-m2-q06', 'phy11-assess-m2-q07', 'phy11-assess-m2-q08',
-    'phy11-par-m2-medium-mcq-1',
-    'phy11-assess-m1-q11', 'phy11-assess-m2-q11'
-  ],
-  mid2: [
-    'phy11-assess-m3-q01', 'phy11-assess-m3-q02', 'phy11-assess-m3-q03', 'phy11-assess-m3-q04',
-    'phy11-assess-m3-q05', 'phy11-assess-m3-q06', 'phy11-assess-m3-q07', 'phy11-assess-m3-q08',
-    'phy11-sem-final2-q01', 'phy11-sem-final2-q06',
-    'phy11-par-m3-medium-mcq-1', 'phy11-par-m3-medium-mcq-2', 'phy11-par-m3-medium-mcq-3', 'phy11-par-m3-medium-mcq-4',
-    'phy11-assess-m3-q11', 'phy11-assess-m3-q12'
-  ],
-  final2: [
-    'phy11-assess-m3-q01', 'phy11-assess-m3-q04',
-    'phy11-assess-m3-q05', 'phy11-assess-m3-q06', 'phy11-assess-m3-q07', 'phy11-assess-m3-q08',
-    'phy11-assess-m4-q01', 'phy11-assess-m4-q02', 'phy11-assess-m4-q03',
-    'phy11-assess-m4-q05', 'phy11-assess-m4-q06', 'phy11-assess-m4-q07', 'phy11-assess-m4-q08',
-    'phy11-par-m4-medium-mcq-1',
-    'phy11-assess-m3-q11', 'phy11-assess-m4-q11'
-  ]
-};
-
-const semesterBExams: MockExam[] = semesterSpecs.map(spec => ({
-  id: `phy11-exam-${spec.id}-b`,
-  subjectId: 'physics',
-  title: `${spec.title} · Mã B`,
-  duration: spec.duration,
-  questionIds: semesterBQuestionIds[spec.id],
-  createdAt,
-  kind: spec.kind,
-  focus: 'mixed',
-  difficultyBand: 'standard',
-  targetScoreRange: { min: 5, max: 8 },
-  parallelFormGroup: `phy11-${spec.id}`,
-  seriesOrder: spec.seriesOrder,
-  semester: spec.semester,
-  scopeTopicIds: Object.keys(spec.topicWeights),
-  totalPoints: 10,
-  formCode: 'B',
-  instructions: [
-    'Bài gồm 14 câu trắc nghiệm nhiều lựa chọn (7,0 điểm) và 2 câu trả lời ngắn (3,0 điểm).',
-    'Không sử dụng tài liệu; đổi đơn vị và viết quan hệ vật lí ra nháp trước khi thay số.',
-    'Mã B tương đương mã A về trọng số chương, cấu trúc điểm và độ khó.'
-  ],
-  resultReleasePolicy: 'after_submit',
-  blueprintId: `phy11-blueprint-${spec.id}-v1`,
-  assessmentVersion: '1.1.0'
-}));
+const keptCheckpointQuestionIds = new Set<string>([
+  ...checkpointExams.flatMap(exam => exam.questionIds),
+  ...checkpointBExams.flatMap(exam => exam.questionIds)
+]);
 
 export const g11PhysicsAssessmentQuestions: CourseQuestion[] = [
   ...checkpointQuestions,
   ...semesterQuestions,
   ...parallelQuestions
-];
+].filter(question => keptCheckpointQuestionIds.has(question.id));
 export const g11PhysicsAssessmentSolutions: CourseSolution[] = [
   ...checkpointSolutions,
   ...semesterSolutions,
   ...parallelSolutions
-];
+].filter(solution => keptCheckpointQuestionIds.has(solution.questionId));
 export const g11PhysicsAssessmentBlueprints: AssessmentBlueprint[] = [
   ...checkpointBlueprints,
   ...semesterBlueprints
 ];
 export const g11PhysicsAssessmentExams: MockExam[] = [
   ...checkpointExams,
-  ...checkpointBExams,
-  ...semesterExams,
-  ...semesterBExams
+  ...checkpointBExams
 ];

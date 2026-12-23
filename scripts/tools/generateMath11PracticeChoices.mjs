@@ -414,7 +414,7 @@ try {
       id: assessmentSolutionId(solution.id),
       questionId: assessmentQuestionId(solution.questionId),
     }));
-  if (assessmentQuestions.length !== 129 || assessmentSolutions.length !== 129) {
+  if (assessmentQuestions.length !== 90 || assessmentSolutions.length !== 90) {
     throw new Error(
       `Assessment snapshot không đúng: ${assessmentQuestions.length} câu, ${assessmentSolutions.length} lời giải.`
     );

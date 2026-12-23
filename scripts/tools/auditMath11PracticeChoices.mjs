@@ -67,10 +67,10 @@ try {
   if (rawQuestions.length !== 792 || originalShortIds.size !== 174) {
     fail(`Nguồn cần 792 câu và 174 câu nhập, hiện là ${rawQuestions.length}/${originalShortIds.size}.`);
   }
-  if (allQuestions.length !== 921 || practiceQuestions.length !== 792) {
-    fail(`Runtime cần 921 câu tổng và 792 câu luyện, hiện là ${allQuestions.length}/${practiceQuestions.length}.`);
+  if (allQuestions.length !== 882 || practiceQuestions.length !== 792) {
+    fail(`Runtime cần 882 câu tổng và 792 câu luyện, hiện là ${allQuestions.length}/${practiceQuestions.length}.`);
   }
-  if (solutions.length !== 921 || exams.length !== 13 || blueprints.length !== 13) {
+  if (solutions.length !== 882 || exams.length !== 9 || blueprints.length !== 13) {
     fail('Thiếu lời giải, đề hoặc blueprint ở runtime Toán 11.');
   }
 
@@ -122,7 +122,7 @@ try {
   if (suspicious.length > 0) fail(suspicious.join('\n'));
 
   const assessmentQuestions = allQuestions.filter(question => question.id.startsWith('math11-assess-'));
-  if (assessmentQuestions.length !== 129) fail(`Assessment bank có ${assessmentQuestions.length}/129 câu.`);
+  if (assessmentQuestions.length !== 90) fail(`Assessment bank có ${assessmentQuestions.length}/90 câu.`);
   if (practiceQuestions.some(question => question.id.startsWith('math11-assess-'))) {
     fail('Câu assessment còn lọt vào PracticeEngine.');
   }
@@ -134,7 +134,7 @@ try {
       fail(`${question.id}: snapshot assessment thiếu hoặc lệch lời giải.`);
     }
   }
-  if (JSON.stringify(assessmentResponseCounts) !== JSON.stringify({ single_choice: 100, short_answer: 26, true_false_cluster: 3 })) {
+  if (JSON.stringify(assessmentResponseCounts) !== JSON.stringify({ single_choice: 70, short_answer: 18, true_false_cluster: 2 })) {
     fail(`Cấu trúc assessment bank sai: ${JSON.stringify(assessmentResponseCounts)}.`);
   }
 
@@ -167,7 +167,7 @@ try {
     );
     if (sample) convertedSamples.push(sample);
   }
-  console.log('Runtime hợp lệ: 792 practice + 129 assessment = 921 câu.');
+  console.log('Runtime hợp lệ: 792 practice + 90 assessment = 882 câu.');
   console.log(`Practice: ${JSON.stringify(responseCounts)}; khóa ${JSON.stringify(answerCounts)}.`);
   console.log(`Assessment: ${JSON.stringify(assessmentResponseCounts)}; ${exams.length} đề độc lập.`);
   console.log('Mẫu câu chuyển đổi theo 33 dạng:');

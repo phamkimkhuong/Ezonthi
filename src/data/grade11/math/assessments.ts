@@ -255,7 +255,7 @@ const sectionsFor = (spec: AssessmentSpec): AssessmentBlueprint['sections'] => [
   }
 ];
 
-export const g11MathAssessmentExams: MockExam[] = assessmentSpecs.map(spec => ({
+export const g11MathAssessmentExams: MockExam[] = moduleSpecs.map(spec => ({
   id: spec.id,
   subjectId: 'math',
   title: spec.title,
@@ -306,62 +306,6 @@ export const g11MathAssessmentQuestions: CourseQuestion[] = [
       "$-\\frac45$",
       "$\\frac{16}{25}$",
       "$-\\frac{16}{25}$"
-    ],
-    "correctAnswer": "B",
-    "difficulty": "easy",
-    "sourceType": "mock_exam"
-  },
-  {
-    "id": "math11-assess-q002",
-    "courseId": "grade11:math",
-    "moduleId": "math11-m1",
-    "lessonId": "math11-kntt-l1",
-    "subjectId": "math",
-    "topicId": "math11-t01",
-    "questionTypeId": "math11-qt01",
-    "subTypeId": "math11-qt01-st-angle",
-    "practiceRole": "near_transfer",
-    "representationType": "diagram",
-    "isMasteryHoldout": false,
-    "content": "Trên đường tròn lượng giác, góc $\\frac{13\\pi}{6}$ có cùng tia cuối với góc nào?",
-    "responseType": "single_choice",
-    "validatorType": "choice",
-    "outcomeIds": [
-      "out-math11-m1-01"
-    ],
-    "options": [
-      "$\\frac\\pi6$",
-      "$\\frac{5\\pi}{6}$",
-      "$\\frac{7\\pi}{6}$",
-      "$\\frac{11\\pi}{6}$"
-    ],
-    "correctAnswer": "A",
-    "difficulty": "easy",
-    "sourceType": "mock_exam"
-  },
-  {
-    "id": "math11-assess-q009",
-    "courseId": "grade11:math",
-    "moduleId": "math11-m1",
-    "lessonId": "math11-kntt-l1",
-    "subjectId": "math",
-    "topicId": "math11-t01",
-    "questionTypeId": "math11-qt01",
-    "subTypeId": "math11-qt01-st-angle",
-    "practiceRole": "representation_switch",
-    "representationType": "diagram",
-    "isMasteryHoldout": false,
-    "content": "Góc $-\\frac{7\\pi}{6}$ có cùng tia cuối với góc dương nhỏ nhất nào?",
-    "responseType": "single_choice",
-    "validatorType": "choice",
-    "outcomeIds": [
-      "out-math11-m1-01"
-    ],
-    "options": [
-      "$\\frac\\pi6$",
-      "$\\frac{5\\pi}{6}$",
-      "$\\frac{7\\pi}{6}$",
-      "$\\frac{11\\pi}{6}$"
     ],
     "correctAnswer": "B",
     "difficulty": "easy",
@@ -424,62 +368,6 @@ export const g11MathAssessmentQuestions: CourseQuestion[] = [
     "sourceType": "mock_exam"
   },
   {
-    "id": "math11-assess-q016",
-    "courseId": "grade11:math",
-    "moduleId": "math11-m1",
-    "lessonId": "math11-kntt-l1",
-    "subjectId": "math",
-    "topicId": "math11-t01",
-    "questionTypeId": "math11-qt01",
-    "subTypeId": "math11-qt01-st-values",
-    "practiceRole": "representation_switch",
-    "representationType": "diagram",
-    "isMasteryHoldout": false,
-    "content": "Cho $\\cos\\alpha=\\frac{12}{13}$ và $\\frac{3\\pi}{2}<\\alpha<2\\pi$. Tính $\\sin\\alpha$.",
-    "responseType": "single_choice",
-    "validatorType": "choice",
-    "outcomeIds": [
-      "out-math11-m1-01"
-    ],
-    "options": [
-      "$\\frac5{13}$",
-      "$-\\frac5{13}$",
-      "$\\frac{12}{13}$",
-      "$-\\frac{12}{13}$"
-    ],
-    "correctAnswer": "B",
-    "difficulty": "medium",
-    "sourceType": "mock_exam"
-  },
-  {
-    "id": "math11-assess-q019",
-    "courseId": "grade11:math",
-    "moduleId": "math11-m1",
-    "lessonId": "math11-kntt-l2",
-    "subjectId": "math",
-    "topicId": "math11-t01",
-    "questionTypeId": "math11-qt02",
-    "subTypeId": "math11-qt02-st-addition",
-    "practiceRole": "near_transfer",
-    "representationType": "equation",
-    "isMasteryHoldout": false,
-    "content": "Giá trị chính xác của $\\sin75^\\circ$ là:",
-    "responseType": "single_choice",
-    "validatorType": "choice",
-    "outcomeIds": [
-      "out-math11-m1-02"
-    ],
-    "options": [
-      "$\\frac{\\sqrt6+\\sqrt2}{4}$",
-      "$\\frac{\\sqrt6-\\sqrt2}{4}$",
-      "$\\frac{\\sqrt3+1}{2}$",
-      "$\\frac{\\sqrt2+1}{2}$"
-    ],
-    "correctAnswer": "A",
-    "difficulty": "easy",
-    "sourceType": "mock_exam"
-  },
-  {
     "id": "math11-assess-q021",
     "courseId": "grade11:math",
     "moduleId": "math11-m1",
@@ -504,62 +392,6 @@ export const g11MathAssessmentQuestions: CourseQuestion[] = [
       "$1$"
     ],
     "correctAnswer": "C",
-    "difficulty": "medium",
-    "sourceType": "mock_exam"
-  },
-  {
-    "id": "math11-assess-q025",
-    "courseId": "grade11:math",
-    "moduleId": "math11-m1",
-    "lessonId": "math11-kntt-l2",
-    "subjectId": "math",
-    "topicId": "math11-t01",
-    "questionTypeId": "math11-qt02",
-    "subTypeId": "math11-qt02-st-product-sum",
-    "practiceRole": "misconception_check",
-    "representationType": "equation",
-    "isMasteryHoldout": false,
-    "content": "Biến đổi $\\sin a+\\sin b$ thành tích:",
-    "responseType": "single_choice",
-    "validatorType": "choice",
-    "outcomeIds": [
-      "out-math11-m1-02"
-    ],
-    "options": [
-      "$2\\sin\\frac{a+b}{2}\\cos\\frac{a-b}{2}$",
-      "$2\\cos\\frac{a+b}{2}\\sin\\frac{a-b}{2}$",
-      "$2\\sin\\frac{a-b}{2}\\cos\\frac{a+b}{2}$",
-      "$\\sin(a+b)$"
-    ],
-    "correctAnswer": "A",
-    "difficulty": "medium",
-    "sourceType": "mock_exam"
-  },
-  {
-    "id": "math11-assess-q029",
-    "courseId": "grade11:math",
-    "moduleId": "math11-m1",
-    "lessonId": "math11-kntt-l3",
-    "subjectId": "math",
-    "topicId": "math11-t01",
-    "questionTypeId": "math11-qt03",
-    "subTypeId": "math11-qt03-st-properties",
-    "practiceRole": "near_transfer",
-    "representationType": "equation",
-    "isMasteryHoldout": false,
-    "content": "Chu kì nhỏ nhất của hàm số $y=\\sin(3x)$ là:",
-    "responseType": "single_choice",
-    "validatorType": "choice",
-    "outcomeIds": [
-      "out-math11-m1-03"
-    ],
-    "options": [
-      "$\\frac\\pi3$",
-      "$\\frac{2\\pi}{3}$",
-      "$3\\pi$",
-      "$6\\pi$"
-    ],
-    "correctAnswer": "B",
     "difficulty": "medium",
     "sourceType": "mock_exam"
   },
@@ -616,34 +448,6 @@ export const g11MathAssessmentQuestions: CourseQuestion[] = [
       "$y=\\cot x$"
     ],
     "correctAnswer": "C",
-    "difficulty": "medium",
-    "sourceType": "mock_exam"
-  },
-  {
-    "id": "math11-assess-q037",
-    "courseId": "grade11:math",
-    "moduleId": "math11-m1",
-    "lessonId": "math11-kntt-l3",
-    "subjectId": "math",
-    "topicId": "math11-t01",
-    "questionTypeId": "math11-qt03",
-    "subTypeId": "math11-qt03-st-graph",
-    "practiceRole": "far_transfer",
-    "representationType": "graph",
-    "isMasteryHoldout": false,
-    "content": "Đồ thị hình sin có biên độ 2, chu kì $2\\pi$, đi qua gốc và tăng tại gốc biểu diễn hàm:",
-    "responseType": "single_choice",
-    "validatorType": "choice",
-    "outcomeIds": [
-      "out-math11-m1-03"
-    ],
-    "options": [
-      "$y=2\\sin x$",
-      "$y=2\\cos x$",
-      "$y=\\sin2x$",
-      "$y=-2\\sin x$"
-    ],
-    "correctAnswer": "A",
     "difficulty": "medium",
     "sourceType": "mock_exam"
   },
@@ -733,35 +537,6 @@ export const g11MathAssessmentQuestions: CourseQuestion[] = [
     "estimatedSeconds": 100
   },
   {
-    "id": "math11-assess-q662",
-    "courseId": "grade11:math",
-    "moduleId": "math11-m1",
-    "lessonId": "math11-kntt-l4",
-    "subjectId": "math",
-    "topicId": "math11-t01",
-    "questionTypeId": "math11-qt04",
-    "subTypeId": "math11-qt04-st-basic",
-    "practiceRole": "near_transfer",
-    "representationType": "equation",
-    "isMasteryHoldout": false,
-    "content": "Số nghiệm của $\\sin x=1/2$ trên $[0;2\\pi]$ là:",
-    "responseType": "short_answer",
-    "validatorType": "exact",
-    "acceptedAnswers": [
-      "2",
-      "$2$",
-      "2"
-    ],
-    "outcomeIds": [
-      "out-math11-m1-04"
-    ],
-    "correctAnswer": "2",
-    "difficulty": "medium",
-    "sourceType": "mock_exam",
-    "cognitiveLevel": "application",
-    "estimatedSeconds": 100
-  },
-  {
     "id": "math11-assess-q671",
     "courseId": "grade11:math",
     "moduleId": "math11-m1",
@@ -819,34 +594,6 @@ export const g11MathAssessmentQuestions: CourseQuestion[] = [
     "sourceType": "mock_exam"
   },
   {
-    "id": "math11-assess-q050",
-    "courseId": "grade11:math",
-    "moduleId": "math11-m2",
-    "lessonId": "math11-kntt-l5",
-    "subjectId": "math",
-    "topicId": "math11-t02",
-    "questionTypeId": "math11-qt05",
-    "subTypeId": "math11-qt05-st-explicit",
-    "practiceRole": "near_transfer",
-    "representationType": "equation",
-    "isMasteryHoldout": false,
-    "content": "Cho $u_n=n^2+1$. Giá trị số hạng thứ tư là:",
-    "responseType": "single_choice",
-    "validatorType": "choice",
-    "outcomeIds": [
-      "out-math11-m2-01"
-    ],
-    "options": [
-      "$9$",
-      "$15$",
-      "$17$",
-      "$25$"
-    ],
-    "correctAnswer": "C",
-    "difficulty": "easy",
-    "sourceType": "mock_exam"
-  },
-  {
     "id": "math11-assess-q051",
     "courseId": "grade11:math",
     "moduleId": "math11-m2",
@@ -872,34 +619,6 @@ export const g11MathAssessmentQuestions: CourseQuestion[] = [
     ],
     "correctAnswer": "A",
     "difficulty": "medium",
-    "sourceType": "mock_exam"
-  },
-  {
-    "id": "math11-assess-q059",
-    "courseId": "grade11:math",
-    "moduleId": "math11-m2",
-    "lessonId": "math11-kntt-l5",
-    "subjectId": "math",
-    "topicId": "math11-t02",
-    "questionTypeId": "math11-qt05",
-    "subTypeId": "math11-qt05-st-recursive",
-    "practiceRole": "retention",
-    "representationType": "table",
-    "isMasteryHoldout": false,
-    "content": "Cho $u_1=1$, $u_{n+1}=2u_n$. Bốn số hạng đầu là $1,2,4,u_4$. Giá trị $u_4$ bằng:",
-    "responseType": "single_choice",
-    "validatorType": "choice",
-    "outcomeIds": [
-      "out-math11-m2-01"
-    ],
-    "options": [
-      "$4$",
-      "$6$",
-      "$7$",
-      "$8$"
-    ],
-    "correctAnswer": "D",
-    "difficulty": "easy",
     "sourceType": "mock_exam"
   },
   {
@@ -953,34 +672,6 @@ export const g11MathAssessmentQuestions: CourseQuestion[] = [
       "Thứ 10",
       "Thứ 11",
       "Thứ 12"
-    ],
-    "correctAnswer": "C",
-    "difficulty": "medium",
-    "sourceType": "mock_exam"
-  },
-  {
-    "id": "math11-assess-q067",
-    "courseId": "grade11:math",
-    "moduleId": "math11-m2",
-    "lessonId": "math11-kntt-l6",
-    "subjectId": "math",
-    "topicId": "math11-t02",
-    "questionTypeId": "math11-qt06",
-    "subTypeId": "math11-qt06-st-sum",
-    "practiceRole": "guided",
-    "representationType": "equation",
-    "isMasteryHoldout": false,
-    "content": "Cấp số cộng có $u_1=2$, $d=3$. Tổng 10 số hạng đầu là:",
-    "responseType": "single_choice",
-    "validatorType": "choice",
-    "outcomeIds": [
-      "out-math11-m2-02"
-    ],
-    "options": [
-      "$145$",
-      "$150$",
-      "$155$",
-      "$160$"
     ],
     "correctAnswer": "C",
     "difficulty": "medium",
@@ -1071,62 +762,6 @@ export const g11MathAssessmentQuestions: CourseQuestion[] = [
     "sourceType": "mock_exam"
   },
   {
-    "id": "math11-assess-q080",
-    "courseId": "grade11:math",
-    "moduleId": "math11-m2",
-    "lessonId": "math11-kntt-l7",
-    "subjectId": "math",
-    "topicId": "math11-t02",
-    "questionTypeId": "math11-qt07",
-    "subTypeId": "math11-qt07-st-sum",
-    "practiceRole": "near_transfer",
-    "representationType": "equation",
-    "isMasteryHoldout": false,
-    "content": "Cấp số nhân có $u_1=3$, $q=3$. Tổng 4 số hạng đầu là:",
-    "responseType": "single_choice",
-    "validatorType": "choice",
-    "outcomeIds": [
-      "out-math11-m2-03"
-    ],
-    "options": [
-      "$81$",
-      "$120$",
-      "$121$",
-      "$123$"
-    ],
-    "correctAnswer": "B",
-    "difficulty": "medium",
-    "sourceType": "mock_exam"
-  },
-  {
-    "id": "math11-assess-q083",
-    "courseId": "grade11:math",
-    "moduleId": "math11-m2",
-    "lessonId": "math11-kntt-l7",
-    "subjectId": "math",
-    "topicId": "math11-t02",
-    "questionTypeId": "math11-qt07",
-    "subTypeId": "math11-qt07-st-sum",
-    "practiceRole": "far_transfer",
-    "representationType": "text",
-    "isMasteryHoldout": false,
-    "content": "Một người gửi tin cho 3 người mới ở mỗi vòng; mỗi người nhận lại gửi cho 3 người mới. Tính cả người đầu tiên, tổng số người tham gia đến hết vòng 4 là:",
-    "responseType": "single_choice",
-    "validatorType": "choice",
-    "outcomeIds": [
-      "out-math11-m2-03"
-    ],
-    "options": [
-      "$81$",
-      "$108$",
-      "$120$",
-      "$121$"
-    ],
-    "correctAnswer": "D",
-    "difficulty": "hard",
-    "sourceType": "mock_exam"
-  },
-  {
     "id": "math11-assess-q084",
     "courseId": "grade11:math",
     "moduleId": "math11-m2",
@@ -1182,35 +817,6 @@ export const g11MathAssessmentQuestions: CourseQuestion[] = [
     "sourceType": "mock_exam",
     "cognitiveLevel": "application",
     "estimatedSeconds": 100
-  },
-  {
-    "id": "math11-assess-q701",
-    "courseId": "grade11:math",
-    "moduleId": "math11-m2",
-    "lessonId": "math11-kntt-l7",
-    "subjectId": "math",
-    "topicId": "math11-t02",
-    "questionTypeId": "math11-qt07",
-    "subTypeId": "math11-qt07-st-term",
-    "practiceRole": "far_transfer",
-    "representationType": "equation",
-    "isMasteryHoldout": false,
-    "content": "Chèn 3 số dương vào giữa 2 và 162 để được cấp số nhân gồm 5 số. Tính công bội dương.",
-    "responseType": "short_answer",
-    "validatorType": "exact",
-    "acceptedAnswers": [
-      "3",
-      "$3$",
-      "3"
-    ],
-    "outcomeIds": [
-      "out-math11-m2-03"
-    ],
-    "correctAnswer": "3",
-    "difficulty": "hard",
-    "sourceType": "mock_exam",
-    "cognitiveLevel": "application",
-    "estimatedSeconds": 180
   },
   {
     "id": "math11-assess-q707",
@@ -1295,34 +901,6 @@ export const g11MathAssessmentQuestions: CourseQuestion[] = [
     ],
     "correctAnswer": "B",
     "difficulty": "medium",
-    "sourceType": "mock_exam"
-  },
-  {
-    "id": "math11-assess-q089",
-    "courseId": "grade11:math",
-    "moduleId": "math11-m3",
-    "lessonId": "math11-kntt-l8",
-    "subjectId": "math",
-    "topicId": "math11-t03",
-    "questionTypeId": "math11-qt08",
-    "subTypeId": "math11-qt08-st-read",
-    "practiceRole": "retention",
-    "representationType": "text",
-    "isMasteryHoldout": false,
-    "content": "Giá trị nào thuộc nhóm $[10;20)$?",
-    "responseType": "single_choice",
-    "validatorType": "choice",
-    "outcomeIds": [
-      "out-math11-m3-01"
-    ],
-    "options": [
-      "$10$",
-      "$20$",
-      "$21$",
-      "$9{,}9$"
-    ],
-    "correctAnswer": "A",
-    "difficulty": "easy",
     "sourceType": "mock_exam"
   },
   {
@@ -1432,34 +1010,6 @@ export const g11MathAssessmentQuestions: CourseQuestion[] = [
       "$4{,}5$",
       "$5$",
       "$5{,}5$"
-    ],
-    "correctAnswer": "C",
-    "difficulty": "medium",
-    "sourceType": "mock_exam"
-  },
-  {
-    "id": "math11-assess-q101",
-    "courseId": "grade11:math",
-    "moduleId": "math11-m3",
-    "lessonId": "math11-kntt-l9",
-    "subjectId": "math",
-    "topicId": "math11-t03",
-    "questionTypeId": "math11-qt09",
-    "subTypeId": "math11-qt09-st-mean-mode",
-    "practiceRole": "misconception_check",
-    "representationType": "text",
-    "isMasteryHoldout": false,
-    "content": "Vì sao số trung bình tính từ bảng ghép nhóm thường là xấp xỉ?",
-    "responseType": "single_choice",
-    "validatorType": "choice",
-    "outcomeIds": [
-      "out-math11-m3-02"
-    ],
-    "options": [
-      "Vì cỡ mẫu luôn nhỏ",
-      "Vì không cộng tần số",
-      "Vì dùng giá trị đại diện thay dữ liệu gốc",
-      "Vì không có đơn vị"
     ],
     "correctAnswer": "C",
     "difficulty": "medium",
@@ -1748,34 +1298,6 @@ export const g11MathAssessmentQuestions: CourseQuestion[] = [
     "sourceType": "mock_exam"
   },
   {
-    "id": "math11-assess-q147",
-    "courseId": "grade11:math",
-    "moduleId": "math11-m4",
-    "lessonId": "math11-kntt-l13",
-    "subjectId": "math",
-    "topicId": "math11-t04",
-    "questionTypeId": "math11-qt13",
-    "subTypeId": "math11-qt13-st-planes",
-    "practiceRole": "representation_switch",
-    "representationType": "diagram",
-    "isMasteryHoldout": false,
-    "content": "Nếu $(P)\\parallel(Q)$ và $(R)$ cắt chúng theo $a,b$ thì:",
-    "responseType": "single_choice",
-    "validatorType": "choice",
-    "outcomeIds": [
-      "out-math11-m4-04"
-    ],
-    "options": [
-      "$a$ cắt $b$",
-      "$a=b$",
-      "$a\\parallel b$",
-      "$a\\perp b$"
-    ],
-    "correctAnswer": "C",
-    "difficulty": "medium",
-    "sourceType": "mock_exam"
-  },
-  {
     "id": "math11-assess-q150",
     "courseId": "grade11:math",
     "moduleId": "math11-m4",
@@ -1832,63 +1354,6 @@ export const g11MathAssessmentQuestions: CourseQuestion[] = [
     "sourceType": "mock_exam"
   },
   {
-    "id": "math11-assess-q168",
-    "courseId": "grade11:math",
-    "moduleId": "math11-m4",
-    "lessonId": "math11-kntt-l14",
-    "subjectId": "math",
-    "topicId": "math11-t04",
-    "questionTypeId": "math11-qt14",
-    "subTypeId": "math11-qt14-st-representation",
-    "practiceRole": "mastery_holdout",
-    "representationType": "diagram",
-    "isMasteryHoldout": true,
-    "content": "Hình chiếu song song không suy biến của một hình vuông nói chung là:",
-    "responseType": "single_choice",
-    "validatorType": "choice",
-    "outcomeIds": [
-      "out-math11-m4-05"
-    ],
-    "options": [
-      "Luôn hình vuông",
-      "Luôn hình chữ nhật",
-      "Hình thang",
-      "Hình bình hành"
-    ],
-    "correctAnswer": "D",
-    "difficulty": "hard",
-    "sourceType": "mock_exam"
-  },
-  {
-    "id": "math11-assess-q741",
-    "courseId": "grade11:math",
-    "moduleId": "math11-m4",
-    "lessonId": "math11-kntt-l10",
-    "subjectId": "math",
-    "topicId": "math11-t04",
-    "questionTypeId": "math11-qt10",
-    "subTypeId": "math11-qt10-st-intersection",
-    "practiceRole": "representation_switch",
-    "representationType": "diagram",
-    "isMasteryHoldout": false,
-    "content": "Hai mặt phẳng $(ABC)$ và $(ABD)$ với $C,D$ không thuộc $AB$ có giao tuyến là đường nào?",
-    "responseType": "short_answer",
-    "validatorType": "exact",
-    "acceptedAnswers": [
-      "AB",
-      "$AB$",
-      "ab"
-    ],
-    "outcomeIds": [
-      "out-math11-m4-01"
-    ],
-    "correctAnswer": "AB",
-    "difficulty": "medium",
-    "sourceType": "mock_exam",
-    "cognitiveLevel": "application",
-    "estimatedSeconds": 100
-  },
-  {
     "id": "math11-assess-q771",
     "courseId": "grade11:math",
     "moduleId": "math11-m4",
@@ -1916,35 +1381,6 @@ export const g11MathAssessmentQuestions: CourseQuestion[] = [
     "sourceType": "mock_exam",
     "cognitiveLevel": "application",
     "estimatedSeconds": 100
-  },
-  {
-    "id": "math11-assess-q779",
-    "courseId": "grade11:math",
-    "moduleId": "math11-m4",
-    "lessonId": "math11-kntt-l13",
-    "subjectId": "math",
-    "topicId": "math11-t04",
-    "questionTypeId": "math11-qt13",
-    "subTypeId": "math11-qt13-st-thales",
-    "practiceRole": "far_transfer",
-    "representationType": "equation",
-    "isMasteryHoldout": false,
-    "content": "Ba mặt phẳng song song chắn một cát tuyến các đoạn 4 và 6. Trên cát tuyến khác, đoạn thứ nhất dài 10. Tính đoạn thứ hai.",
-    "responseType": "short_answer",
-    "validatorType": "exact",
-    "acceptedAnswers": [
-      "15",
-      "$15$",
-      "15"
-    ],
-    "outcomeIds": [
-      "out-math11-m4-04"
-    ],
-    "correctAnswer": "15",
-    "difficulty": "hard",
-    "sourceType": "mock_exam",
-    "cognitiveLevel": "application",
-    "estimatedSeconds": 180
   },
   {
     "id": "math11-assess-q786",
@@ -2032,118 +1468,6 @@ export const g11MathAssessmentQuestions: CourseQuestion[] = [
     "sourceType": "mock_exam"
   },
   {
-    "id": "math11-assess-q172",
-    "courseId": "grade11:math",
-    "moduleId": "math11-m5",
-    "lessonId": "math11-kntt-l15",
-    "subjectId": "math",
-    "topicId": "math11-t05",
-    "questionTypeId": "math11-qt15",
-    "subTypeId": "math11-qt15-st-finite",
-    "practiceRole": "misconception_check",
-    "representationType": "equation",
-    "isMasteryHoldout": false,
-    "content": "$\\lim\\frac{n+1}{n}$ bằng:",
-    "responseType": "single_choice",
-    "validatorType": "choice",
-    "outcomeIds": [
-      "out-math11-m5-01"
-    ],
-    "options": [
-      "$0$",
-      "$1$",
-      "$2$",
-      "$+\\infty$"
-    ],
-    "correctAnswer": "B",
-    "difficulty": "easy",
-    "sourceType": "mock_exam"
-  },
-  {
-    "id": "math11-assess-q175",
-    "courseId": "grade11:math",
-    "moduleId": "math11-m5",
-    "lessonId": "math11-kntt-l15",
-    "subjectId": "math",
-    "topicId": "math11-t05",
-    "questionTypeId": "math11-qt15",
-    "subTypeId": "math11-qt15-st-infinite",
-    "practiceRole": "guided",
-    "representationType": "equation",
-    "isMasteryHoldout": false,
-    "content": "$\\lim\\left(\\frac12\\right)^n$ bằng:",
-    "responseType": "single_choice",
-    "validatorType": "choice",
-    "outcomeIds": [
-      "out-math11-m5-01"
-    ],
-    "options": [
-      "$1$",
-      "$0$",
-      "$+\\infty$",
-      "Không tồn tại"
-    ],
-    "correctAnswer": "B",
-    "difficulty": "easy",
-    "sourceType": "mock_exam"
-  },
-  {
-    "id": "math11-assess-q176",
-    "courseId": "grade11:math",
-    "moduleId": "math11-m5",
-    "lessonId": "math11-kntt-l15",
-    "subjectId": "math",
-    "topicId": "math11-t05",
-    "questionTypeId": "math11-qt15",
-    "subTypeId": "math11-qt15-st-infinite",
-    "practiceRole": "near_transfer",
-    "representationType": "text",
-    "isMasteryHoldout": false,
-    "content": "Dãy $u_n=n^2$ có giới hạn:",
-    "responseType": "single_choice",
-    "validatorType": "choice",
-    "outcomeIds": [
-      "out-math11-m5-01"
-    ],
-    "options": [
-      "$0$",
-      "$1$",
-      "$+\\infty$",
-      "$-\\infty$"
-    ],
-    "correctAnswer": "C",
-    "difficulty": "easy",
-    "sourceType": "mock_exam"
-  },
-  {
-    "id": "math11-assess-q177",
-    "courseId": "grade11:math",
-    "moduleId": "math11-m5",
-    "lessonId": "math11-kntt-l15",
-    "subjectId": "math",
-    "topicId": "math11-t05",
-    "questionTypeId": "math11-qt15",
-    "subTypeId": "math11-qt15-st-infinite",
-    "practiceRole": "representation_switch",
-    "representationType": "text",
-    "isMasteryHoldout": false,
-    "content": "Dãy $u_n=-3n+2$ có giới hạn:",
-    "responseType": "single_choice",
-    "validatorType": "choice",
-    "outcomeIds": [
-      "out-math11-m5-01"
-    ],
-    "options": [
-      "$0$",
-      "$+\\infty$",
-      "$2$",
-      "$-\\infty$"
-    ],
-    "correctAnswer": "D",
-    "difficulty": "medium",
-    "sourceType": "mock_exam"
-  },
-  {
     "id": "math11-assess-q181",
     "courseId": "grade11:math",
     "moduleId": "math11-m5",
@@ -2172,34 +1496,6 @@ export const g11MathAssessmentQuestions: CourseQuestion[] = [
     "sourceType": "mock_exam"
   },
   {
-    "id": "math11-assess-q182",
-    "courseId": "grade11:math",
-    "moduleId": "math11-m5",
-    "lessonId": "math11-kntt-l16",
-    "subjectId": "math",
-    "topicId": "math11-t05",
-    "questionTypeId": "math11-qt16",
-    "subTypeId": "math11-qt16-st-point",
-    "practiceRole": "near_transfer",
-    "representationType": "equation",
-    "isMasteryHoldout": false,
-    "content": "$\\lim_{x\\to2}\\frac{x^2-4}{x-2}$ bằng:",
-    "responseType": "single_choice",
-    "validatorType": "choice",
-    "outcomeIds": [
-      "out-math11-m5-02"
-    ],
-    "options": [
-      "$2$",
-      "$4$",
-      "$0$",
-      "Không tồn tại"
-    ],
-    "correctAnswer": "B",
-    "difficulty": "medium",
-    "sourceType": "mock_exam"
-  },
-  {
     "id": "math11-assess-q184",
     "courseId": "grade11:math",
     "moduleId": "math11-m5",
@@ -2222,34 +1518,6 @@ export const g11MathAssessmentQuestions: CourseQuestion[] = [
       "Bằng 2",
       "Bằng 3",
       "Không tồn tại"
-    ],
-    "correctAnswer": "D",
-    "difficulty": "medium",
-    "sourceType": "mock_exam"
-  },
-  {
-    "id": "math11-assess-q190",
-    "courseId": "grade11:math",
-    "moduleId": "math11-m5",
-    "lessonId": "math11-kntt-l16",
-    "subjectId": "math",
-    "topicId": "math11-t05",
-    "questionTypeId": "math11-qt16",
-    "subTypeId": "math11-qt16-st-infinity",
-    "practiceRole": "near_transfer",
-    "representationType": "equation",
-    "isMasteryHoldout": false,
-    "content": "$\\lim_{x\\to2^+}\\frac1{x-2}$ bằng:",
-    "responseType": "single_choice",
-    "validatorType": "choice",
-    "outcomeIds": [
-      "out-math11-m5-02"
-    ],
-    "options": [
-      "$0$",
-      "$1$",
-      "$-\\infty$",
-      "$+\\infty$"
     ],
     "correctAnswer": "D",
     "difficulty": "medium",
@@ -2367,35 +1635,6 @@ export const g11MathAssessmentQuestions: CourseQuestion[] = [
       "0,5",
       "1/2",
       "$1/2$"
-    ]
-  },
-  {
-    "id": "math11-assess-q410",
-    "courseId": "grade11:math",
-    "moduleId": "math11-m5",
-    "lessonId": "math11-kntt-l16",
-    "subjectId": "math",
-    "topicId": "math11-t05",
-    "questionTypeId": "math11-qt16",
-    "subTypeId": "math11-qt16-st-point",
-    "practiceRole": "near_transfer",
-    "representationType": "equation",
-    "isMasteryHoldout": false,
-    "content": "Tính $\\lim\\limits_{x\\to4}\\dfrac{\\sqrt{x+5}-3}{x-4}$.",
-    "responseType": "short_answer",
-    "validatorType": "exact",
-    "outcomeIds": [
-      "out-math11-m5-02"
-    ],
-    "correctAnswer": "1/6",
-    "difficulty": "medium",
-    "sourceType": "mock_exam",
-    "cognitiveLevel": "application",
-    "estimatedSeconds": 90,
-    "acceptedAnswers": [
-      "1/6",
-      "$1/6$",
-      "0.1666667"
     ]
   },
   {
@@ -2547,34 +1786,6 @@ export const g11MathAssessmentQuestions: CourseQuestion[] = [
     "sourceType": "mock_exam"
   },
   {
-    "id": "math11-assess-q208",
-    "courseId": "grade11:math",
-    "moduleId": "math11-m6",
-    "lessonId": "math11-kntt-l18",
-    "subjectId": "math",
-    "topicId": "math11-t06",
-    "questionTypeId": "math11-qt18",
-    "subTypeId": "math11-qt18-st-rules",
-    "practiceRole": "representation_switch",
-    "representationType": "text",
-    "isMasteryHoldout": false,
-    "content": "$16^{1/2}$ bằng:",
-    "responseType": "single_choice",
-    "validatorType": "choice",
-    "outcomeIds": [
-      "out-math11-m6-01"
-    ],
-    "options": [
-      "$4$",
-      "$8$",
-      "$2$",
-      "$16$"
-    ],
-    "correctAnswer": "A",
-    "difficulty": "easy",
-    "sourceType": "mock_exam"
-  },
-  {
     "id": "math11-assess-q217",
     "courseId": "grade11:math",
     "moduleId": "math11-m6",
@@ -2603,34 +1814,6 @@ export const g11MathAssessmentQuestions: CourseQuestion[] = [
     "sourceType": "mock_exam"
   },
   {
-    "id": "math11-assess-q219",
-    "courseId": "grade11:math",
-    "moduleId": "math11-m6",
-    "lessonId": "math11-kntt-l19",
-    "subjectId": "math",
-    "topicId": "math11-t06",
-    "questionTypeId": "math11-qt19",
-    "subTypeId": "math11-qt19-st-definition",
-    "practiceRole": "retention",
-    "representationType": "equation",
-    "isMasteryHoldout": false,
-    "content": "$\\log_a1$ bằng:",
-    "responseType": "single_choice",
-    "validatorType": "choice",
-    "outcomeIds": [
-      "out-math11-m6-02"
-    ],
-    "options": [
-      "$0$",
-      "$1$",
-      "$a$",
-      "Không xác định"
-    ],
-    "correctAnswer": "A",
-    "difficulty": "easy",
-    "sourceType": "mock_exam"
-  },
-  {
     "id": "math11-assess-q221",
     "courseId": "grade11:math",
     "moduleId": "math11-m6",
@@ -2653,34 +1836,6 @@ export const g11MathAssessmentQuestions: CourseQuestion[] = [
       "$x\\ne0$",
       "$a>0,a\\ne1,x>0$",
       "$a>1,x\\ge0$"
-    ],
-    "correctAnswer": "C",
-    "difficulty": "medium",
-    "sourceType": "mock_exam"
-  },
-  {
-    "id": "math11-assess-q223",
-    "courseId": "grade11:math",
-    "moduleId": "math11-m6",
-    "lessonId": "math11-kntt-l19",
-    "subjectId": "math",
-    "topicId": "math11-t06",
-    "questionTypeId": "math11-qt19",
-    "subTypeId": "math11-qt19-st-properties",
-    "practiceRole": "guided",
-    "representationType": "equation",
-    "isMasteryHoldout": false,
-    "content": "$\\log_2(8\\cdot4)$ bằng:",
-    "responseType": "single_choice",
-    "validatorType": "choice",
-    "outcomeIds": [
-      "out-math11-m6-02"
-    ],
-    "options": [
-      "$3$",
-      "$4$",
-      "$5$",
-      "$6$"
     ],
     "correctAnswer": "C",
     "difficulty": "medium",
@@ -2743,34 +1898,6 @@ export const g11MathAssessmentQuestions: CourseQuestion[] = [
     "sourceType": "mock_exam"
   },
   {
-    "id": "math11-assess-q246",
-    "courseId": "grade11:math",
-    "moduleId": "math11-m6",
-    "lessonId": "math11-kntt-l21",
-    "subjectId": "math",
-    "topicId": "math11-t06",
-    "questionTypeId": "math11-qt21",
-    "subTypeId": "math11-qt21-st-equation",
-    "practiceRole": "mastery_holdout",
-    "representationType": "equation",
-    "isMasteryHoldout": true,
-    "content": "$4^x=8$ có nghiệm:",
-    "responseType": "single_choice",
-    "validatorType": "choice",
-    "outcomeIds": [
-      "out-math11-m6-04"
-    ],
-    "options": [
-      "$\\frac12$",
-      "$\\frac32$",
-      "$2$",
-      "$3$"
-    ],
-    "correctAnswer": "B",
-    "difficulty": "hard",
-    "sourceType": "mock_exam"
-  },
-  {
     "id": "math11-assess-q252",
     "courseId": "grade11:math",
     "moduleId": "math11-m6",
@@ -2828,35 +1955,6 @@ export const g11MathAssessmentQuestions: CourseQuestion[] = [
     ]
   },
   {
-    "id": "math11-assess-q455",
-    "courseId": "grade11:math",
-    "moduleId": "math11-m6",
-    "lessonId": "math11-kntt-l19",
-    "subjectId": "math",
-    "topicId": "math11-t06",
-    "questionTypeId": "math11-qt19",
-    "subTypeId": "math11-qt19-st-properties",
-    "practiceRole": "far_transfer",
-    "representationType": "equation",
-    "isMasteryHoldout": false,
-    "content": "Giải $\\log_2x+\\log_4x=6$.",
-    "responseType": "short_answer",
-    "validatorType": "exact",
-    "outcomeIds": [
-      "out-math11-m6-02"
-    ],
-    "correctAnswer": "16",
-    "difficulty": "hard",
-    "sourceType": "mock_exam",
-    "cognitiveLevel": "application",
-    "estimatedSeconds": 150,
-    "acceptedAnswers": [
-      "16",
-      "16.0",
-      "16,0"
-    ]
-  },
-  {
     "id": "math11-assess-q460",
     "courseId": "grade11:math",
     "moduleId": "math11-m6",
@@ -2906,68 +2004,6 @@ export const g11MathAssessmentQuestions: CourseQuestion[] = [
         {
           "key": "d",
           "label": "Đồ thị có tiệm cận ngang $y=0$.",
-          "valueType": "choice",
-          "required": true
-        }
-      ]
-    },
-    "correctFinalAnswer": {
-      "a": "Đ",
-      "b": "Đ",
-      "c": "S",
-      "d": "Đ"
-    }
-  },
-  {
-    "id": "math11-assess-q466",
-    "courseId": "grade11:math",
-    "moduleId": "math11-m6",
-    "lessonId": "math11-kntt-l20",
-    "subjectId": "math",
-    "topicId": "math11-t06",
-    "questionTypeId": "math11-qt20",
-    "subTypeId": "math11-qt20-st-model",
-    "practiceRole": "misconception_check",
-    "representationType": "text",
-    "isMasteryHoldout": false,
-    "content": "Chọn Đúng hoặc Sai về mô hình $A_n=A_0(1+r)^n$.",
-    "responseType": "true_false_cluster",
-    "validatorType": "exact",
-    "outcomeIds": [
-      "out-math11-m6-03"
-    ],
-    "correctAnswer": "a:Đ|b:Đ|c:S|d:Đ",
-    "difficulty": "medium",
-    "sourceType": "mock_exam",
-    "cognitiveLevel": "application",
-    "estimatedSeconds": 90,
-    "answerSchema": {
-      "type": "true-false-cluster",
-      "proofImageRequired": false,
-      "autoCheckMode": "exact",
-      "scoringMode": "per_field",
-      "fields": [
-        {
-          "key": "a",
-          "label": "$A_0$ là giá trị ban đầu.",
-          "valueType": "choice",
-          "required": true
-        },
-        {
-          "key": "b",
-          "label": "$n$ là số chu kì.",
-          "valueType": "choice",
-          "required": true
-        },
-        {
-          "key": "c",
-          "label": "Tăng 5% thì $r=5$.",
-          "valueType": "choice",
-          "required": true
-        },
-        {
-          "key": "d",
-          "label": "Nếu giảm 20% mỗi chu kì thì hệ số còn lại là $0{,}8$.",
           "valueType": "choice",
           "required": true
         }
@@ -3035,34 +2071,6 @@ export const g11MathAssessmentQuestions: CourseQuestion[] = [
     ],
     "correctAnswer": "A",
     "difficulty": "easy",
-    "sourceType": "mock_exam"
-  },
-  {
-    "id": "math11-assess-q259",
-    "courseId": "grade11:math",
-    "moduleId": "math11-m7",
-    "lessonId": "math11-kntt-l22",
-    "subjectId": "math",
-    "topicId": "math11-t07",
-    "questionTypeId": "math11-qt22",
-    "subTypeId": "math11-qt22-st-proof",
-    "practiceRole": "guided",
-    "representationType": "equation",
-    "isMasteryHoldout": false,
-    "content": "Nếu hai vectơ chỉ phương có tích vô hướng bằng 0 thì hai đường:",
-    "responseType": "single_choice",
-    "validatorType": "choice",
-    "outcomeIds": [
-      "out-math11-m7-01"
-    ],
-    "options": [
-      "Song song",
-      "Vuông góc",
-      "Trùng nhau",
-      "Cắt với góc $60^\\circ$"
-    ],
-    "correctAnswer": "B",
-    "difficulty": "medium",
     "sourceType": "mock_exam"
   },
   {
@@ -3291,35 +2299,6 @@ export const g11MathAssessmentQuestions: CourseQuestion[] = [
     "estimatedSeconds": 100
   },
   {
-    "id": "math11-assess-q515",
-    "courseId": "grade11:math",
-    "moduleId": "math11-m7",
-    "lessonId": "math11-kntt-l24",
-    "subjectId": "math",
-    "topicId": "math11-t07",
-    "questionTypeId": "math11-qt24",
-    "subTypeId": "math11-qt24-st-angle",
-    "practiceRole": "far_transfer",
-    "representationType": "equation",
-    "isMasteryHoldout": false,
-    "content": "Hình chóp có $SA\\perp(ABC)$, $SA=AB$. Tính góc giữa $SB$ và đáy theo độ.",
-    "responseType": "short_answer",
-    "validatorType": "exact",
-    "acceptedAnswers": [
-      "45",
-      "$45$",
-      "45"
-    ],
-    "outcomeIds": [
-      "out-math11-m7-03"
-    ],
-    "correctAnswer": "45",
-    "difficulty": "hard",
-    "sourceType": "mock_exam",
-    "cognitiveLevel": "application",
-    "estimatedSeconds": 180
-  },
-  {
     "id": "math11-assess-q522",
     "courseId": "grade11:math",
     "moduleId": "math11-m7",
@@ -3433,34 +2412,6 @@ export const g11MathAssessmentQuestions: CourseQuestion[] = [
     "sourceType": "mock_exam"
   },
   {
-    "id": "math11-assess-q338",
-    "courseId": "grade11:math",
-    "moduleId": "math11-m8",
-    "lessonId": "math11-kntt-l29",
-    "subjectId": "math",
-    "topicId": "math11-t08",
-    "questionTypeId": "math11-qt29",
-    "subTypeId": "math11-qt29-st-formula",
-    "practiceRole": "near_transfer",
-    "representationType": "text",
-    "isMasteryHoldout": false,
-    "content": "A, B xung khắc, $P(A)=0{,}3$, $P(B)=0{,}4$. $P(A\\cup B)$ là:",
-    "responseType": "single_choice",
-    "validatorType": "choice",
-    "outcomeIds": [
-      "out-math11-m8-02"
-    ],
-    "options": [
-      "$0{,}1$",
-      "$0{,}7$",
-      "$0{,}12$",
-      "$1$"
-    ],
-    "correctAnswer": "B",
-    "difficulty": "easy",
-    "sourceType": "mock_exam"
-  },
-  {
     "id": "math11-assess-q340",
     "courseId": "grade11:math",
     "moduleId": "math11-m8",
@@ -3483,34 +2434,6 @@ export const g11MathAssessmentQuestions: CourseQuestion[] = [
       "$0{,}2$",
       "$0{,}4$",
       "$0{,}3$"
-    ],
-    "correctAnswer": "D",
-    "difficulty": "medium",
-    "sourceType": "mock_exam"
-  },
-  {
-    "id": "math11-assess-q344",
-    "courseId": "grade11:math",
-    "moduleId": "math11-m8",
-    "lessonId": "math11-kntt-l29",
-    "subjectId": "math",
-    "topicId": "math11-t08",
-    "questionTypeId": "math11-qt29",
-    "subTypeId": "math11-qt29-st-counting",
-    "practiceRole": "near_transfer",
-    "representationType": "text",
-    "isMasteryHoldout": false,
-    "content": "Rút một lá từ bộ 52 lá. Xác suất rút vua hoặc hậu:",
-    "responseType": "single_choice",
-    "validatorType": "choice",
-    "outcomeIds": [
-      "out-math11-m8-02"
-    ],
-    "options": [
-      "$1/13$",
-      "$4/13$",
-      "$1/4$",
-      "$2/13$"
     ],
     "correctAnswer": "D",
     "difficulty": "medium",
@@ -3883,34 +2806,6 @@ export const g11MathAssessmentQuestions: CourseQuestion[] = [
     "sourceType": "mock_exam"
   },
   {
-    "id": "math11-assess-q391",
-    "courseId": "grade11:math",
-    "moduleId": "math11-m9",
-    "lessonId": "math11-kntt-l33",
-    "subjectId": "math",
-    "topicId": "math11-t09",
-    "questionTypeId": "math11-qt33",
-    "subTypeId": "math11-qt33-st-mechanics",
-    "practiceRole": "guided",
-    "representationType": "equation",
-    "isMasteryHoldout": false,
-    "content": "Một vật có tọa độ $s(t)=t^3$. Gia tốc tại $t=2$ bằng:",
-    "responseType": "single_choice",
-    "validatorType": "choice",
-    "outcomeIds": [
-      "out-math11-m9-03"
-    ],
-    "options": [
-      "$6$",
-      "$8$",
-      "$12$",
-      "$24$"
-    ],
-    "correctAnswer": "C",
-    "difficulty": "medium",
-    "sourceType": "mock_exam"
-  },
-  {
     "id": "math11-assess-q396",
     "courseId": "grade11:math",
     "moduleId": "math11-m9",
@@ -3937,35 +2832,6 @@ export const g11MathAssessmentQuestions: CourseQuestion[] = [
     "correctAnswer": "D",
     "difficulty": "hard",
     "sourceType": "mock_exam"
-  },
-  {
-    "id": "math11-assess-q599",
-    "courseId": "grade11:math",
-    "moduleId": "math11-m9",
-    "lessonId": "math11-kntt-l31",
-    "subjectId": "math",
-    "topicId": "math11-t09",
-    "questionTypeId": "math11-qt31",
-    "subTypeId": "math11-qt31-st-meaning",
-    "practiceRole": "far_transfer",
-    "representationType": "equation",
-    "isMasteryHoldout": false,
-    "content": "Tiếp tuyến của $y=x^3-2x$ tại điểm có hoành độ 1 có hệ số góc bằng bao nhiêu?",
-    "responseType": "short_answer",
-    "validatorType": "exact",
-    "acceptedAnswers": [
-      "1",
-      "$1$",
-      "1"
-    ],
-    "outcomeIds": [
-      "out-math11-m9-01"
-    ],
-    "correctAnswer": "1",
-    "difficulty": "hard",
-    "sourceType": "mock_exam",
-    "cognitiveLevel": "application",
-    "estimatedSeconds": 180
   },
   {
     "id": "math11-assess-q602",
@@ -4055,58 +2921,6 @@ export const g11MathAssessmentSolutions: CourseSolution[] = [
     ]
   },
   {
-    "id": "math11-assess-s002",
-    "courseId": "grade11:math",
-    "moduleId": "math11-m1",
-    "questionId": "math11-assess-q002",
-    "recognition": "Hai góc cùng tia cuối nếu sai khác một bội của $2\\pi$.",
-    "detailedSteps": [
-      {
-        "order": 1,
-        "title": "Lập luận",
-        "explanation": "$\\frac{13\\pi}{6}=2\\pi+\\frac\\pi6$."
-      },
-      {
-        "order": 2,
-        "title": "Kết luận",
-        "explanation": "Góc cần tìm là $\\frac\\pi6$."
-      }
-    ],
-    "finalAnswer": "A",
-    "commonMistakes": [
-      "Trừ $\\pi$ thay vì một vòng $2\\pi$."
-    ],
-    "reviewSuggestions": [
-      "Ôn số đo tổng quát của góc lượng giác."
-    ]
-  },
-  {
-    "id": "math11-assess-s009",
-    "courseId": "grade11:math",
-    "moduleId": "math11-m1",
-    "questionId": "math11-assess-q009",
-    "recognition": "Cộng một vòng $2\\pi$ để đưa góc âm về khoảng chuẩn.",
-    "detailedSteps": [
-      {
-        "order": 1,
-        "title": "Lập luận",
-        "explanation": "$-\\frac{7\\pi}{6}+2\\pi=\\frac{5\\pi}{6}$."
-      },
-      {
-        "order": 2,
-        "title": "Kết luận",
-        "explanation": "Góc dương nhỏ nhất là $\\frac{5\\pi}{6}$."
-      }
-    ],
-    "finalAnswer": "B",
-    "commonMistakes": [
-      "Đổi dấu góc thay vì cộng $2\\pi$."
-    ],
-    "reviewSuggestions": [
-      "Ôn góc cùng tia cuối."
-    ]
-  },
-  {
     "id": "math11-assess-s013",
     "courseId": "grade11:math",
     "moduleId": "math11-m1",
@@ -4159,58 +2973,6 @@ export const g11MathAssessmentSolutions: CourseSolution[] = [
     ]
   },
   {
-    "id": "math11-assess-s016",
-    "courseId": "grade11:math",
-    "moduleId": "math11-m1",
-    "questionId": "math11-assess-q016",
-    "recognition": "Tìm độ lớn của sin và xét dấu ở góc phần tư IV.",
-    "detailedSteps": [
-      {
-        "order": 1,
-        "title": "Lập luận",
-        "explanation": "$\\sin^2\\alpha=1-\\frac{144}{169}=\\frac{25}{169}$."
-      },
-      {
-        "order": 2,
-        "title": "Kết luận",
-        "explanation": "Ở phần tư IV, sin âm nên $\\sin\\alpha=-\\frac5{13}$."
-      }
-    ],
-    "finalAnswer": "B",
-    "commonMistakes": [
-      "Chọn sin dương vì cos dương."
-    ],
-    "reviewSuggestions": [
-      "Ôn dấu lượng giác theo góc phần tư."
-    ]
-  },
-  {
-    "id": "math11-assess-s019",
-    "courseId": "grade11:math",
-    "moduleId": "math11-m1",
-    "questionId": "math11-assess-q019",
-    "recognition": "Tách $75^\\circ=45^\\circ+30^\\circ$.",
-    "detailedSteps": [
-      {
-        "order": 1,
-        "title": "Lập luận",
-        "explanation": "$\\sin75^\\circ=\\frac{\\sqrt2}{2}\\frac{\\sqrt3}{2}+\\frac{\\sqrt2}{2}\\frac12$."
-      },
-      {
-        "order": 2,
-        "title": "Kết luận",
-        "explanation": "Suy ra $\\sin75^\\circ=\\frac{\\sqrt6+\\sqrt2}{4}$."
-      }
-    ],
-    "finalAnswer": "A",
-    "commonMistakes": [
-      "Dùng dấu trừ trong công thức sin của tổng."
-    ],
-    "reviewSuggestions": [
-      "Ôn công thức cộng."
-    ]
-  },
-  {
     "id": "math11-assess-s021",
     "courseId": "grade11:math",
     "moduleId": "math11-m1",
@@ -4234,58 +2996,6 @@ export const g11MathAssessmentSolutions: CourseSolution[] = [
     ],
     "reviewSuggestions": [
       "Ôn các công thức góc đôi."
-    ]
-  },
-  {
-    "id": "math11-assess-s025",
-    "courseId": "grade11:math",
-    "moduleId": "math11-m1",
-    "questionId": "math11-assess-q025",
-    "recognition": "Nhận dạng tổng hai sin.",
-    "detailedSteps": [
-      {
-        "order": 1,
-        "title": "Lập luận",
-        "explanation": "$\\sin a+\\sin b=2\\sin\\frac{a+b}{2}\\cos\\frac{a-b}{2}$."
-      },
-      {
-        "order": 2,
-        "title": "Kết luận",
-        "explanation": "Công thức đúng là phương án A."
-      }
-    ],
-    "finalAnswer": "A",
-    "commonMistakes": [
-      "Đổi vị trí sin và cos."
-    ],
-    "reviewSuggestions": [
-      "Ôn biến đổi tổng thành tích."
-    ]
-  },
-  {
-    "id": "math11-assess-s029",
-    "courseId": "grade11:math",
-    "moduleId": "math11-m1",
-    "questionId": "math11-assess-q029",
-    "recognition": "Hàm $\\sin(ax)$ có chu kì nhỏ nhất $\\frac{2\\pi}{|a|}$.",
-    "detailedSteps": [
-      {
-        "order": 1,
-        "title": "Lập luận",
-        "explanation": "Với $a=3$, $T=\\frac{2\\pi}{3}$."
-      },
-      {
-        "order": 2,
-        "title": "Kết luận",
-        "explanation": "Chu kì cần tìm là $\\frac{2\\pi}{3}$."
-      }
-    ],
-    "finalAnswer": "B",
-    "commonMistakes": [
-      "Nhân chu kì với 3 thay vì chia."
-    ],
-    "reviewSuggestions": [
-      "Ôn chu kì của hàm lượng giác hợp."
     ]
   },
   {
@@ -4338,32 +3048,6 @@ export const g11MathAssessmentSolutions: CourseSolution[] = [
     ],
     "reviewSuggestions": [
       "Ôn đồ thị tan và cot."
-    ]
-  },
-  {
-    "id": "math11-assess-s037",
-    "courseId": "grade11:math",
-    "moduleId": "math11-m1",
-    "questionId": "math11-assess-q037",
-    "recognition": "Biên độ 2 loại các hàm hệ số 1; chiều tăng tại gốc xác định dấu.",
-    "detailedSteps": [
-      {
-        "order": 1,
-        "title": "Lập luận",
-        "explanation": "$2\\sin0=0$ và đạo hàm/chiều biến thiên quanh 0 là dương."
-      },
-      {
-        "order": 2,
-        "title": "Kết luận",
-        "explanation": "Hàm phù hợp là $y=2\\sin x$."
-      }
-    ],
-    "finalAnswer": "A",
-    "commonMistakes": [
-      "Nhầm hệ số ngoài với hệ số làm đổi chu kì."
-    ],
-    "reviewSuggestions": [
-      "Ôn ảnh hưởng của hệ số lên đồ thị sin."
     ]
   },
   {
@@ -4445,32 +3129,6 @@ export const g11MathAssessmentSolutions: CourseSolution[] = [
     ]
   },
   {
-    "id": "math11-assess-s662",
-    "courseId": "grade11:math",
-    "moduleId": "math11-m1",
-    "questionId": "math11-assess-q662",
-    "recognition": "Nhận dạng góc, công thức biến đổi, tính chất đồ thị hoặc dạng phương trình lượng giác.",
-    "detailedSteps": [
-      {
-        "order": 1,
-        "title": "Biến đổi lượng giác",
-        "explanation": "Hai nghiệm là $\\pi/6$ và $5\\pi/6$."
-      },
-      {
-        "order": 2,
-        "title": "Kết luận",
-        "explanation": "Đáp án cần chọn hoặc nhập là 2."
-      }
-    ],
-    "finalAnswer": "2",
-    "commonMistakes": [
-      "Sai dấu theo góc phần tư, quên chu kì hoặc thiếu một họ nghiệm."
-    ],
-    "reviewSuggestions": [
-      "Đối chiếu với đường tròn lượng giác và kiểm tra nghiệm trong miền yêu cầu."
-    ]
-  },
-  {
     "id": "math11-assess-s671",
     "courseId": "grade11:math",
     "moduleId": "math11-m1",
@@ -4523,32 +3181,6 @@ export const g11MathAssessmentSolutions: CourseSolution[] = [
     ]
   },
   {
-    "id": "math11-assess-s050",
-    "courseId": "grade11:math",
-    "moduleId": "math11-m2",
-    "questionId": "math11-assess-q050",
-    "recognition": "Thay trực tiếp chỉ số của số hạng thứ tư.",
-    "detailedSteps": [
-      {
-        "order": 1,
-        "title": "Lập luận",
-        "explanation": "$u_4=4^2+1=17$."
-      },
-      {
-        "order": 2,
-        "title": "Kết luận",
-        "explanation": "Chọn phương án C."
-      }
-    ],
-    "finalAnswer": "C",
-    "commonMistakes": [
-      "Tính $4^2$ thành 8."
-    ],
-    "reviewSuggestions": [
-      "Ôn thứ tự thực hiện phép tính."
-    ]
-  },
-  {
     "id": "math11-assess-s051",
     "courseId": "grade11:math",
     "moduleId": "math11-m2",
@@ -4572,32 +3204,6 @@ export const g11MathAssessmentSolutions: CourseSolution[] = [
     ],
     "reviewSuggestions": [
       "Ôn biểu diễn dãy bằng bảng và công thức."
-    ]
-  },
-  {
-    "id": "math11-assess-s059",
-    "courseId": "grade11:math",
-    "moduleId": "math11-m2",
-    "questionId": "math11-assess-q059",
-    "recognition": "Mỗi bước nhân số hạng trước với 2.",
-    "detailedSteps": [
-      {
-        "order": 1,
-        "title": "Lập luận",
-        "explanation": "$u_2=2$, $u_3=4$, $u_4=8$."
-      },
-      {
-        "order": 2,
-        "title": "Kết luận",
-        "explanation": "Giá trị $u_4$ là 8."
-      }
-    ],
-    "finalAnswer": "D",
-    "commonMistakes": [
-      "Cộng 2 thay vì nhân 2."
-    ],
-    "reviewSuggestions": [
-      "Ôn hệ thức truy hồi dạng nhân."
     ]
   },
   {
@@ -4650,32 +3256,6 @@ export const g11MathAssessmentSolutions: CourseSolution[] = [
     ],
     "reviewSuggestions": [
       "Ôn ý nghĩa của $n-1$."
-    ]
-  },
-  {
-    "id": "math11-assess-s067",
-    "courseId": "grade11:math",
-    "moduleId": "math11-m2",
-    "questionId": "math11-assess-q067",
-    "recognition": "Tìm số hạng cuối rồi dùng công thức tổng.",
-    "detailedSteps": [
-      {
-        "order": 1,
-        "title": "Lập luận",
-        "explanation": "$u_{10}=2+9\\cdot3=29$ và $S_{10}=\\frac{10(2+29)}2=155$."
-      },
-      {
-        "order": 2,
-        "title": "Kết luận",
-        "explanation": "Tổng bằng 155."
-      }
-    ],
-    "finalAnswer": "C",
-    "commonMistakes": [
-      "Dùng $u_{10}=2+10\\cdot3$."
-    ],
-    "reviewSuggestions": [
-      "Ôn đồng thời công thức số hạng và tổng."
     ]
   },
   {
@@ -4757,58 +3337,6 @@ export const g11MathAssessmentSolutions: CourseSolution[] = [
     ]
   },
   {
-    "id": "math11-assess-s080",
-    "courseId": "grade11:math",
-    "moduleId": "math11-m2",
-    "questionId": "math11-assess-q080",
-    "recognition": "Tính tổng bốn số hạng đầu của cấp số nhân.",
-    "detailedSteps": [
-      {
-        "order": 1,
-        "title": "Lập luận",
-        "explanation": "$S_4=3\\frac{1-3^4}{1-3}=3\\cdot40=120$."
-      },
-      {
-        "order": 2,
-        "title": "Kết luận",
-        "explanation": "Tổng bằng 120."
-      }
-    ],
-    "finalAnswer": "B",
-    "commonMistakes": [
-      "Bỏ hệ số số hạng đầu 3."
-    ],
-    "reviewSuggestions": [
-      "Ôn vai trò của $u_1$ trong công thức tổng."
-    ]
-  },
-  {
-    "id": "math11-assess-s083",
-    "courseId": "grade11:math",
-    "moduleId": "math11-m2",
-    "questionId": "math11-assess-q083",
-    "recognition": "Số người mới ở các vòng tạo cấp số nhân công bội 3.",
-    "detailedSteps": [
-      {
-        "order": 1,
-        "title": "Lập luận",
-        "explanation": "Tổng đến vòng 4 là $1+3+9+27+81=121$."
-      },
-      {
-        "order": 2,
-        "title": "Kết luận",
-        "explanation": "Có 121 người tham gia."
-      }
-    ],
-    "finalAnswer": "D",
-    "commonMistakes": [
-      "Chỉ tính 81 người ở vòng cuối."
-    ],
-    "reviewSuggestions": [
-      "Ôn phân biệt số hạng cuối và tổng tích lũy."
-    ]
-  },
-  {
     "id": "math11-assess-s084",
     "courseId": "grade11:math",
     "moduleId": "math11-m2",
@@ -4853,32 +3381,6 @@ export const g11MathAssessmentSolutions: CourseSolution[] = [
       }
     ],
     "finalAnswer": "13",
-    "commonMistakes": [
-      "Nhầm chỉ số với giá trị số hạng, dùng $n$ thay $n-1$ hoặc nhầm tăng đều với tăng theo tỉ lệ."
-    ],
-    "reviewSuggestions": [
-      "Viết các số hạng đầu và kiểm tra công sai hoặc công bội trước khi tính."
-    ]
-  },
-  {
-    "id": "math11-assess-s701",
-    "courseId": "grade11:math",
-    "moduleId": "math11-m2",
-    "questionId": "math11-assess-q701",
-    "recognition": "Nhận dạng dãy tổng quát, truy hồi, cấp số cộng hay cấp số nhân trước khi chọn công thức.",
-    "detailedSteps": [
-      {
-        "order": 1,
-        "title": "Phân tích dãy số",
-        "explanation": "$2q^4=162$, nên $q^4=81$ và $q=3$."
-      },
-      {
-        "order": 2,
-        "title": "Kết luận",
-        "explanation": "Đáp án cần chọn hoặc nhập là 3."
-      }
-    ],
-    "finalAnswer": "3",
     "commonMistakes": [
       "Nhầm chỉ số với giá trị số hạng, dùng $n$ thay $n-1$ hoặc nhầm tăng đều với tăng theo tỉ lệ."
     ],
@@ -4957,32 +3459,6 @@ export const g11MathAssessmentSolutions: CourseSolution[] = [
       }
     ],
     "finalAnswer": "B",
-    "commonMistakes": [
-      "Đọc sai đầu mút nhóm hoặc dùng sai tần số tích lũy."
-    ],
-    "reviewSuggestions": [
-      "Ôn bảng ghép nhóm và công thức số đặc trưng tương ứng."
-    ]
-  },
-  {
-    "id": "math11-assess-s089",
-    "courseId": "grade11:math",
-    "moduleId": "math11-m3",
-    "questionId": "math11-assess-q089",
-    "recognition": "Đọc đúng khoảng nhóm, tần số và giá trị đại diện.",
-    "detailedSteps": [
-      {
-        "order": 1,
-        "title": "Xử lí dữ liệu",
-        "explanation": "$10\\in[10;20)$ còn 20 không thuộc nhóm."
-      },
-      {
-        "order": 2,
-        "title": "Kết luận",
-        "explanation": "Phương án đúng là A."
-      }
-    ],
-    "finalAnswer": "A",
     "commonMistakes": [
       "Đọc sai đầu mút nhóm hoặc dùng sai tần số tích lũy."
     ],
@@ -5079,32 +3555,6 @@ export const g11MathAssessmentSolutions: CourseSolution[] = [
         "order": 1,
         "title": "Xử lí dữ liệu",
         "explanation": "$(1\\cdot2+3\\cdot6)/4=5$."
-      },
-      {
-        "order": 2,
-        "title": "Kết luận",
-        "explanation": "Phương án đúng là C."
-      }
-    ],
-    "finalAnswer": "C",
-    "commonMistakes": [
-      "Đọc sai đầu mút nhóm hoặc dùng sai tần số tích lũy."
-    ],
-    "reviewSuggestions": [
-      "Ôn bảng ghép nhóm và công thức số đặc trưng tương ứng."
-    ]
-  },
-  {
-    "id": "math11-assess-s101",
-    "courseId": "grade11:math",
-    "moduleId": "math11-m3",
-    "questionId": "math11-assess-q101",
-    "recognition": "Xác định đúng số đặc trưng và nhóm chứa trước khi thay công thức.",
-    "detailedSteps": [
-      {
-        "order": 1,
-        "title": "Xử lí dữ liệu",
-        "explanation": "Bảng nhóm dùng giá trị đại diện thay cho từng dữ liệu gốc."
       },
       {
         "order": 2,
@@ -5381,32 +3831,6 @@ export const g11MathAssessmentSolutions: CourseSolution[] = [
     ]
   },
   {
-    "id": "math11-assess-s147",
-    "courseId": "grade11:math",
-    "moduleId": "math11-m4",
-    "questionId": "math11-assess-q147",
-    "recognition": "Xác định quan hệ không gian và kiểm tra đủ điều kiện của định nghĩa hoặc định lí.",
-    "detailedSteps": [
-      {
-        "order": 1,
-        "title": "Lập luận hình học",
-        "explanation": "Mặt phẳng thứ ba cắt hai mặt phẳng song song theo hai đường song song."
-      },
-      {
-        "order": 2,
-        "title": "Kết luận",
-        "explanation": "Phương án đúng là C."
-      }
-    ],
-    "finalAnswer": "C",
-    "commonMistakes": [
-      "Suy luận bằng mắt từ hình biểu diễn hoặc bỏ sót điều kiện đồng phẳng, liên thuộc."
-    ],
-    "reviewSuggestions": [
-      "Ôn định nghĩa và dấu hiệu trong phần lý thuyết của bài tương ứng."
-    ]
-  },
-  {
     "id": "math11-assess-s150",
     "courseId": "grade11:math",
     "moduleId": "math11-m4",
@@ -5459,58 +3883,6 @@ export const g11MathAssessmentSolutions: CourseSolution[] = [
     ]
   },
   {
-    "id": "math11-assess-s168",
-    "courseId": "grade11:math",
-    "moduleId": "math11-m4",
-    "questionId": "math11-assess-q168",
-    "recognition": "Xác định quan hệ không gian và kiểm tra đủ điều kiện của định nghĩa hoặc định lí.",
-    "detailedSteps": [
-      {
-        "order": 1,
-        "title": "Lập luận hình học",
-        "explanation": "Hai cặp cạnh song song được giữ nhưng góc vuông không được giữ."
-      },
-      {
-        "order": 2,
-        "title": "Kết luận",
-        "explanation": "Phương án đúng là D."
-      }
-    ],
-    "finalAnswer": "D",
-    "commonMistakes": [
-      "Suy luận bằng mắt từ hình biểu diễn hoặc bỏ sót điều kiện đồng phẳng, liên thuộc."
-    ],
-    "reviewSuggestions": [
-      "Ôn định nghĩa và dấu hiệu trong phần lý thuyết của bài tương ứng."
-    ]
-  },
-  {
-    "id": "math11-assess-s741",
-    "courseId": "grade11:math",
-    "moduleId": "math11-m4",
-    "questionId": "math11-assess-q741",
-    "recognition": "Xác định quan hệ liên thuộc, giao tuyến, vị trí tương đối hoặc tính chất song song cần dùng.",
-    "detailedSteps": [
-      {
-        "order": 1,
-        "title": "Lập luận hình học",
-        "explanation": "Cả hai mặt phẳng cùng chứa hai điểm phân biệt $A,B$."
-      },
-      {
-        "order": 2,
-        "title": "Kết luận",
-        "explanation": "Đáp án cần chọn hoặc nhập là AB."
-      }
-    ],
-    "finalAnswer": "AB",
-    "commonMistakes": [
-      "Suy luận theo hình vẽ, bỏ điều kiện đồng phẳng hoặc chỉ chứng minh một cặp phương."
-    ],
-    "reviewSuggestions": [
-      "Ghi rõ mỗi điểm, đường thuộc mặt phẳng nào và định lí song song được áp dụng."
-    ]
-  },
-  {
     "id": "math11-assess-s771",
     "courseId": "grade11:math",
     "moduleId": "math11-m4",
@@ -5529,32 +3901,6 @@ export const g11MathAssessmentSolutions: CourseSolution[] = [
       }
     ],
     "finalAnswer": "0",
-    "commonMistakes": [
-      "Suy luận theo hình vẽ, bỏ điều kiện đồng phẳng hoặc chỉ chứng minh một cặp phương."
-    ],
-    "reviewSuggestions": [
-      "Ghi rõ mỗi điểm, đường thuộc mặt phẳng nào và định lí song song được áp dụng."
-    ]
-  },
-  {
-    "id": "math11-assess-s779",
-    "courseId": "grade11:math",
-    "moduleId": "math11-m4",
-    "questionId": "math11-assess-q779",
-    "recognition": "Xác định quan hệ liên thuộc, giao tuyến, vị trí tương đối hoặc tính chất song song cần dùng.",
-    "detailedSteps": [
-      {
-        "order": 1,
-        "title": "Lập luận hình học",
-        "explanation": "$4/6=10/x$, nên $x=15$."
-      },
-      {
-        "order": 2,
-        "title": "Kết luận",
-        "explanation": "Đáp án cần chọn hoặc nhập là 15."
-      }
-    ],
-    "finalAnswer": "15",
     "commonMistakes": [
       "Suy luận theo hình vẽ, bỏ điều kiện đồng phẳng hoặc chỉ chứng minh một cặp phương."
     ],
@@ -5641,110 +3987,6 @@ export const g11MathAssessmentSolutions: CourseSolution[] = [
     ]
   },
   {
-    "id": "math11-assess-s172",
-    "courseId": "grade11:math",
-    "moduleId": "math11-m5",
-    "questionId": "math11-assess-q172",
-    "recognition": "Nhận dạng loại giới hạn hoặc điều kiện liên tục trước khi biến đổi.",
-    "detailedSteps": [
-      {
-        "order": 1,
-        "title": "Tính toán",
-        "explanation": "$\\frac{n+1}{n}=1+1/n\\to1$."
-      },
-      {
-        "order": 2,
-        "title": "Kết luận",
-        "explanation": "Phương án đúng là B."
-      }
-    ],
-    "finalAnswer": "B",
-    "commonMistakes": [
-      "Thay trực tiếp vào dạng vô định hoặc bỏ qua giới hạn một phía."
-    ],
-    "reviewSuggestions": [
-      "Ôn công thức và điều kiện trong khối lý thuyết tương ứng."
-    ]
-  },
-  {
-    "id": "math11-assess-s175",
-    "courseId": "grade11:math",
-    "moduleId": "math11-m5",
-    "questionId": "math11-assess-q175",
-    "recognition": "Nhận dạng loại giới hạn hoặc điều kiện liên tục trước khi biến đổi.",
-    "detailedSteps": [
-      {
-        "order": 1,
-        "title": "Tính toán",
-        "explanation": "Vì $|1/2|<1$ nên $(1/2)^n\\to0$."
-      },
-      {
-        "order": 2,
-        "title": "Kết luận",
-        "explanation": "Phương án đúng là B."
-      }
-    ],
-    "finalAnswer": "B",
-    "commonMistakes": [
-      "Thay trực tiếp vào dạng vô định hoặc bỏ qua giới hạn một phía."
-    ],
-    "reviewSuggestions": [
-      "Ôn công thức và điều kiện trong khối lý thuyết tương ứng."
-    ]
-  },
-  {
-    "id": "math11-assess-s176",
-    "courseId": "grade11:math",
-    "moduleId": "math11-m5",
-    "questionId": "math11-assess-q176",
-    "recognition": "Nhận dạng loại giới hạn hoặc điều kiện liên tục trước khi biến đổi.",
-    "detailedSteps": [
-      {
-        "order": 1,
-        "title": "Tính toán",
-        "explanation": "$n^2$ tăng không bị chặn."
-      },
-      {
-        "order": 2,
-        "title": "Kết luận",
-        "explanation": "Phương án đúng là C."
-      }
-    ],
-    "finalAnswer": "C",
-    "commonMistakes": [
-      "Thay trực tiếp vào dạng vô định hoặc bỏ qua giới hạn một phía."
-    ],
-    "reviewSuggestions": [
-      "Ôn công thức và điều kiện trong khối lý thuyết tương ứng."
-    ]
-  },
-  {
-    "id": "math11-assess-s177",
-    "courseId": "grade11:math",
-    "moduleId": "math11-m5",
-    "questionId": "math11-assess-q177",
-    "recognition": "Nhận dạng loại giới hạn hoặc điều kiện liên tục trước khi biến đổi.",
-    "detailedSteps": [
-      {
-        "order": 1,
-        "title": "Tính toán",
-        "explanation": "$-3n+2\\to-\\infty$."
-      },
-      {
-        "order": 2,
-        "title": "Kết luận",
-        "explanation": "Phương án đúng là D."
-      }
-    ],
-    "finalAnswer": "D",
-    "commonMistakes": [
-      "Thay trực tiếp vào dạng vô định hoặc bỏ qua giới hạn một phía."
-    ],
-    "reviewSuggestions": [
-      "Ôn công thức và điều kiện trong khối lý thuyết tương ứng."
-    ]
-  },
-  {
     "id": "math11-assess-s181",
     "courseId": "grade11:math",
     "moduleId": "math11-m5",
@@ -5771,32 +4013,6 @@ export const g11MathAssessmentSolutions: CourseSolution[] = [
     ]
   },
   {
-    "id": "math11-assess-s182",
-    "courseId": "grade11:math",
-    "moduleId": "math11-m5",
-    "questionId": "math11-assess-q182",
-    "recognition": "Nhận dạng loại giới hạn hoặc điều kiện liên tục trước khi biến đổi.",
-    "detailedSteps": [
-      {
-        "order": 1,
-        "title": "Tính toán",
-        "explanation": "Rút gọn thành $x+2$, giới hạn bằng 4."
-      },
-      {
-        "order": 2,
-        "title": "Kết luận",
-        "explanation": "Phương án đúng là B."
-      }
-    ],
-    "finalAnswer": "B",
-    "commonMistakes": [
-      "Thay trực tiếp vào dạng vô định hoặc bỏ qua giới hạn một phía."
-    ],
-    "reviewSuggestions": [
-      "Ôn công thức và điều kiện trong khối lý thuyết tương ứng."
-    ]
-  },
-  {
     "id": "math11-assess-s184",
     "courseId": "grade11:math",
     "moduleId": "math11-m5",
@@ -5807,32 +4023,6 @@ export const g11MathAssessmentSolutions: CourseSolution[] = [
         "order": 1,
         "title": "Tính toán",
         "explanation": "Hai giới hạn một phía khác nhau."
-      },
-      {
-        "order": 2,
-        "title": "Kết luận",
-        "explanation": "Phương án đúng là D."
-      }
-    ],
-    "finalAnswer": "D",
-    "commonMistakes": [
-      "Thay trực tiếp vào dạng vô định hoặc bỏ qua giới hạn một phía."
-    ],
-    "reviewSuggestions": [
-      "Ôn công thức và điều kiện trong khối lý thuyết tương ứng."
-    ]
-  },
-  {
-    "id": "math11-assess-s190",
-    "courseId": "grade11:math",
-    "moduleId": "math11-m5",
-    "questionId": "math11-assess-q190",
-    "recognition": "Nhận dạng loại giới hạn hoặc điều kiện liên tục trước khi biến đổi.",
-    "detailedSteps": [
-      {
-        "order": 1,
-        "title": "Tính toán",
-        "explanation": "Khi $x\\to2^+$, mẫu dương tiến tới 0."
       },
       {
         "order": 2,
@@ -5953,32 +4143,6 @@ export const g11MathAssessmentSolutions: CourseSolution[] = [
     ]
   },
   {
-    "id": "math11-assess-s410",
-    "courseId": "grade11:math",
-    "moduleId": "math11-m5",
-    "questionId": "math11-assess-q410",
-    "recognition": "Nhận dạng loại giới hạn hoặc điều kiện liên tục trước khi biến đổi.",
-    "detailedSteps": [
-      {
-        "order": 1,
-        "title": "Phân tích và tính toán",
-        "explanation": "Nhân liên hợp, rút gọn thành $1/(\\sqrt{x+5}+3)$ rồi cho $x\\to4$."
-      },
-      {
-        "order": 2,
-        "title": "Kết luận",
-        "explanation": "Kết quả cần chọn hoặc nhập là 1/6."
-      }
-    ],
-    "finalAnswer": "1/6",
-    "commonMistakes": [
-      "Không kiểm tra điều kiện, dạng vô định hoặc giới hạn một phía."
-    ],
-    "reviewSuggestions": [
-      "Làm lại phép biến đổi và nêu rõ điều kiện áp dụng."
-    ]
-  },
-  {
     "id": "math11-assess-s412",
     "courseId": "grade11:math",
     "moduleId": "math11-m5",
@@ -6083,32 +4247,6 @@ export const g11MathAssessmentSolutions: CourseSolution[] = [
     ]
   },
   {
-    "id": "math11-assess-s208",
-    "courseId": "grade11:math",
-    "moduleId": "math11-m6",
-    "questionId": "math11-assess-q208",
-    "recognition": "Kiểm tra điều kiện rồi áp dụng quy tắc lũy thừa, lôgarit hoặc tính đơn điệu.",
-    "detailedSteps": [
-      {
-        "order": 1,
-        "title": "Biến đổi",
-        "explanation": "$16^{1/2}=\\sqrt{16}=4$."
-      },
-      {
-        "order": 2,
-        "title": "Kết luận",
-        "explanation": "Phương án đúng là A."
-      }
-    ],
-    "finalAnswer": "A",
-    "commonMistakes": [
-      "Bỏ điều kiện đối số dương hoặc dùng sai chiều đơn điệu của cơ số."
-    ],
-    "reviewSuggestions": [
-      "Ôn định nghĩa và công thức của bài tương ứng."
-    ]
-  },
-  {
     "id": "math11-assess-s217",
     "courseId": "grade11:math",
     "moduleId": "math11-m6",
@@ -6135,32 +4273,6 @@ export const g11MathAssessmentSolutions: CourseSolution[] = [
     ]
   },
   {
-    "id": "math11-assess-s219",
-    "courseId": "grade11:math",
-    "moduleId": "math11-m6",
-    "questionId": "math11-assess-q219",
-    "recognition": "Kiểm tra điều kiện rồi áp dụng quy tắc lũy thừa, lôgarit hoặc tính đơn điệu.",
-    "detailedSteps": [
-      {
-        "order": 1,
-        "title": "Biến đổi",
-        "explanation": "$a^0=1$."
-      },
-      {
-        "order": 2,
-        "title": "Kết luận",
-        "explanation": "Phương án đúng là A."
-      }
-    ],
-    "finalAnswer": "A",
-    "commonMistakes": [
-      "Bỏ điều kiện đối số dương hoặc dùng sai chiều đơn điệu của cơ số."
-    ],
-    "reviewSuggestions": [
-      "Ôn định nghĩa và công thức của bài tương ứng."
-    ]
-  },
-  {
     "id": "math11-assess-s221",
     "courseId": "grade11:math",
     "moduleId": "math11-m6",
@@ -6171,32 +4283,6 @@ export const g11MathAssessmentSolutions: CourseSolution[] = [
         "order": 1,
         "title": "Biến đổi",
         "explanation": "Cơ số dương khác 1 và đối số dương."
-      },
-      {
-        "order": 2,
-        "title": "Kết luận",
-        "explanation": "Phương án đúng là C."
-      }
-    ],
-    "finalAnswer": "C",
-    "commonMistakes": [
-      "Bỏ điều kiện đối số dương hoặc dùng sai chiều đơn điệu của cơ số."
-    ],
-    "reviewSuggestions": [
-      "Ôn định nghĩa và công thức của bài tương ứng."
-    ]
-  },
-  {
-    "id": "math11-assess-s223",
-    "courseId": "grade11:math",
-    "moduleId": "math11-m6",
-    "questionId": "math11-assess-q223",
-    "recognition": "Kiểm tra điều kiện rồi áp dụng quy tắc lũy thừa, lôgarit hoặc tính đơn điệu.",
-    "detailedSteps": [
-      {
-        "order": 1,
-        "title": "Biến đổi",
-        "explanation": "$\\log_2 8+\\log_2 4=3+2=5$."
       },
       {
         "order": 2,
@@ -6265,32 +4351,6 @@ export const g11MathAssessmentSolutions: CourseSolution[] = [
     ]
   },
   {
-    "id": "math11-assess-s246",
-    "courseId": "grade11:math",
-    "moduleId": "math11-m6",
-    "questionId": "math11-assess-q246",
-    "recognition": "Kiểm tra điều kiện rồi áp dụng quy tắc lũy thừa, lôgarit hoặc tính đơn điệu.",
-    "detailedSteps": [
-      {
-        "order": 1,
-        "title": "Biến đổi",
-        "explanation": "$2^{2x}=2^3$ nên $x=3/2$."
-      },
-      {
-        "order": 2,
-        "title": "Kết luận",
-        "explanation": "Phương án đúng là B."
-      }
-    ],
-    "finalAnswer": "B",
-    "commonMistakes": [
-      "Bỏ điều kiện đối số dương hoặc dùng sai chiều đơn điệu của cơ số."
-    ],
-    "reviewSuggestions": [
-      "Ôn định nghĩa và công thức của bài tương ứng."
-    ]
-  },
-  {
     "id": "math11-assess-s252",
     "courseId": "grade11:math",
     "moduleId": "math11-m6",
@@ -6343,32 +4403,6 @@ export const g11MathAssessmentSolutions: CourseSolution[] = [
     ]
   },
   {
-    "id": "math11-assess-s455",
-    "courseId": "grade11:math",
-    "moduleId": "math11-m6",
-    "questionId": "math11-assess-q455",
-    "recognition": "Kiểm tra điều kiện rồi nhận dạng quy tắc lũy thừa, lôgarit hoặc tính đơn điệu.",
-    "detailedSteps": [
-      {
-        "order": 1,
-        "title": "Phân tích và tính toán",
-        "explanation": "Đặt $t=\\log_2x$ thì $\\log_4x=t/2$; $3t/2=6$, nên $t=4$, $x=16$."
-      },
-      {
-        "order": 2,
-        "title": "Kết luận",
-        "explanation": "Kết quả cần chọn hoặc nhập là 16."
-      }
-    ],
-    "finalAnswer": "16",
-    "commonMistakes": [
-      "Bỏ điều kiện xác định hoặc dùng sai chiều đơn điệu của cơ số."
-    ],
-    "reviewSuggestions": [
-      "Đối chiếu công thức và kiểm tra nghiệm trong miền xác định."
-    ]
-  },
-  {
     "id": "math11-assess-s460",
     "courseId": "grade11:math",
     "moduleId": "math11-m6",
@@ -6379,32 +4413,6 @@ export const g11MathAssessmentSolutions: CourseSolution[] = [
         "order": 1,
         "title": "Phân tích và tính toán",
         "explanation": "Đồ thị hàm mũ đi qua $(0;1)$, không đi qua $(1;0)$; các phát biểu khác đúng."
-      },
-      {
-        "order": 2,
-        "title": "Kết luận",
-        "explanation": "Kết quả cần chọn hoặc nhập là a:Đ|b:Đ|c:S|d:Đ."
-      }
-    ],
-    "finalAnswer": "a:Đ|b:Đ|c:S|d:Đ",
-    "commonMistakes": [
-      "Bỏ điều kiện xác định hoặc dùng sai chiều đơn điệu của cơ số."
-    ],
-    "reviewSuggestions": [
-      "Đối chiếu công thức và kiểm tra nghiệm trong miền xác định."
-    ]
-  },
-  {
-    "id": "math11-assess-s466",
-    "courseId": "grade11:math",
-    "moduleId": "math11-m6",
-    "questionId": "math11-assess-q466",
-    "recognition": "Kiểm tra điều kiện rồi nhận dạng quy tắc lũy thừa, lôgarit hoặc tính đơn điệu.",
-    "detailedSteps": [
-      {
-        "order": 1,
-        "title": "Phân tích và tính toán",
-        "explanation": "Tăng 5% phải dùng $r=0{,}05$; các diễn giải còn lại đúng."
       },
       {
         "order": 2,
@@ -6465,32 +4473,6 @@ export const g11MathAssessmentSolutions: CourseSolution[] = [
       }
     ],
     "finalAnswer": "A",
-    "commonMistakes": [
-      "Suy luận từ hình vẽ hoặc chọn sai đường vuông góc, hình chiếu hay đường cao."
-    ],
-    "reviewSuggestions": [
-      "Ôn điều kiện áp dụng trong phần lý thuyết bài tương ứng."
-    ]
-  },
-  {
-    "id": "math11-assess-s259",
-    "courseId": "grade11:math",
-    "moduleId": "math11-m7",
-    "questionId": "math11-assess-q259",
-    "recognition": "Xác định hình chiếu, quan hệ vuông góc, đường cao hoặc công thức hình khối phù hợp.",
-    "detailedSteps": [
-      {
-        "order": 1,
-        "title": "Lập luận",
-        "explanation": "Theo định nghĩa hoặc tính chất tương ứng, kết quả là hai đường vuông góc."
-      },
-      {
-        "order": 2,
-        "title": "Kết luận",
-        "explanation": "Phương án đúng là B."
-      }
-    ],
-    "finalAnswer": "B",
     "commonMistakes": [
       "Suy luận từ hình vẽ hoặc chọn sai đường vuông góc, hình chiếu hay đường cao."
     ],
@@ -6707,32 +4689,6 @@ export const g11MathAssessmentSolutions: CourseSolution[] = [
     ]
   },
   {
-    "id": "math11-assess-s515",
-    "courseId": "grade11:math",
-    "moduleId": "math11-m7",
-    "questionId": "math11-assess-q515",
-    "recognition": "Xác định quan hệ vuông góc, hình chiếu, khoảng cách hoặc công thức thể tích phù hợp.",
-    "detailedSteps": [
-      {
-        "order": 1,
-        "title": "Phân tích cấu hình",
-        "explanation": "Hình chiếu của $SB$ là $AB$; tam giác $SAB$ vuông cân."
-      },
-      {
-        "order": 2,
-        "title": "Kết luận",
-        "explanation": "Đáp án cần chọn hoặc nhập là 45."
-      }
-    ],
-    "finalAnswer": "45",
-    "commonMistakes": [
-      "Suy luận trực tiếp từ hình vẽ hoặc chọn sai đường cao, hình chiếu."
-    ],
-    "reviewSuggestions": [
-      "Vẽ lại cấu hình và ghi rõ định lí được sử dụng."
-    ]
-  },
-  {
     "id": "math11-assess-s522",
     "courseId": "grade11:math",
     "moduleId": "math11-m7",
@@ -6837,32 +4793,6 @@ export const g11MathAssessmentSolutions: CourseSolution[] = [
     ]
   },
   {
-    "id": "math11-assess-s338",
-    "courseId": "grade11:math",
-    "moduleId": "math11-m8",
-    "questionId": "math11-assess-q338",
-    "recognition": "Mô tả biến cố rồi chọn đúng công thức cộng, nhân, biến cố đối hoặc sơ đồ cây.",
-    "detailedSteps": [
-      {
-        "order": 1,
-        "title": "Tính xác suất",
-        "explanation": "Áp dụng định nghĩa hoặc quy tắc phù hợp thu được $0{,}7$."
-      },
-      {
-        "order": 2,
-        "title": "Kết luận",
-        "explanation": "Phương án đúng là B."
-      }
-    ],
-    "finalAnswer": "B",
-    "commonMistakes": [
-      "Nhầm xung khắc với độc lập hoặc bỏ phần giao trong công thức cộng."
-    ],
-    "reviewSuggestions": [
-      "Ôn định nghĩa biến cố và điều kiện áp dụng công thức."
-    ]
-  },
-  {
     "id": "math11-assess-s340",
     "courseId": "grade11:math",
     "moduleId": "math11-m8",
@@ -6873,32 +4803,6 @@ export const g11MathAssessmentSolutions: CourseSolution[] = [
         "order": 1,
         "title": "Tính xác suất",
         "explanation": "Áp dụng định nghĩa hoặc quy tắc phù hợp thu được $0{,}3$."
-      },
-      {
-        "order": 2,
-        "title": "Kết luận",
-        "explanation": "Phương án đúng là D."
-      }
-    ],
-    "finalAnswer": "D",
-    "commonMistakes": [
-      "Nhầm xung khắc với độc lập hoặc bỏ phần giao trong công thức cộng."
-    ],
-    "reviewSuggestions": [
-      "Ôn định nghĩa biến cố và điều kiện áp dụng công thức."
-    ]
-  },
-  {
-    "id": "math11-assess-s344",
-    "courseId": "grade11:math",
-    "moduleId": "math11-m8",
-    "questionId": "math11-assess-q344",
-    "recognition": "Mô tả biến cố rồi chọn đúng công thức cộng, nhân, biến cố đối hoặc sơ đồ cây.",
-    "detailedSteps": [
-      {
-        "order": 1,
-        "title": "Tính xác suất",
-        "explanation": "Áp dụng định nghĩa hoặc quy tắc phù hợp thu được $2/13$."
       },
       {
         "order": 2,
@@ -7253,32 +5157,6 @@ export const g11MathAssessmentSolutions: CourseSolution[] = [
     ]
   },
   {
-    "id": "math11-assess-s391",
-    "courseId": "grade11:math",
-    "moduleId": "math11-m9",
-    "questionId": "math11-assess-q391",
-    "recognition": "Xác định cần lấy đạo hàm lần thứ hai hoặc chuyển từ tọa độ, vận tốc sang gia tốc.",
-    "detailedSteps": [
-      {
-        "order": 1,
-        "title": "Áp dụng kiến thức",
-        "explanation": "$v(t)=s^{\\prime}(t)=3t^2$ và $a(t)=v^{\\prime}(t)=6t$; thay $t=2$ được 12."
-      },
-      {
-        "order": 2,
-        "title": "Đối chiếu phương án",
-        "explanation": "Kết quả là $12$, tương ứng phương án C."
-      }
-    ],
-    "finalAnswer": "C",
-    "commonMistakes": [
-      "Nhầm $f^{\\prime\\prime}$ với $(f^{\\prime})^2$ hoặc lấy sai số lần đạo hàm."
-    ],
-    "reviewSuggestions": [
-      "Viết riêng từng dòng $f^{\\prime}$, $f^{\\prime\\prime}$ hoặc $s$, $v$, $a$ để tránh nhầm."
-    ]
-  },
-  {
     "id": "math11-assess-s396",
     "courseId": "grade11:math",
     "moduleId": "math11-m9",
@@ -7302,32 +5180,6 @@ export const g11MathAssessmentSolutions: CourseSolution[] = [
     ],
     "reviewSuggestions": [
       "Viết riêng từng dòng $f^{\\prime}$, $f^{\\prime\\prime}$ hoặc $s$, $v$, $a$ để tránh nhầm."
-    ]
-  },
-  {
-    "id": "math11-assess-s599",
-    "courseId": "grade11:math",
-    "moduleId": "math11-m9",
-    "questionId": "math11-assess-q599",
-    "recognition": "Xác định đang dùng định nghĩa, ý nghĩa hình học, quy tắc đạo hàm hay đạo hàm cấp hai.",
-    "detailedSteps": [
-      {
-        "order": 1,
-        "title": "Tính đạo hàm",
-        "explanation": "$f^{\\prime}(x)=3x^2-2$, nên $f^{\\prime}(1)=1$."
-      },
-      {
-        "order": 2,
-        "title": "Kết luận",
-        "explanation": "Đáp án cần chọn hoặc nhập là 1."
-      }
-    ],
-    "finalAnswer": "1",
-    "commonMistakes": [
-      "Bỏ đạo hàm hàm trong, dùng sai quy tắc tích hoặc nhầm đạo hàm cấp hai với bình phương."
-    ],
-    "reviewSuggestions": [
-      "Viết riêng từng lần đạo hàm và kiểm tra điều kiện xác định."
     ]
   },
   {

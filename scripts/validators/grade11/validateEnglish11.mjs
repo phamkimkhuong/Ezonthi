@@ -17,7 +17,7 @@ const result = await validateCourseDataV4({
   expectedPracticeTargetCount: 720,
   expectedTheoryLessonCount: 50,
   expectedTheoryQuestionTypeCount: 60,
-  expectedAssessmentExamCount: 8,
+  expectedAssessmentExamCount: 0,
   expectedAssessmentBlueprintCount: 4,
   expectedAssessmentQuestionCount: 0,
   expectedAssessmentSolutionCount: 0,

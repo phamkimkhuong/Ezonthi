@@ -139,22 +139,7 @@ for (let moduleIndex = 1; moduleIndex <= 7; moduleIndex += 1) {
     }
   );
 }
-for (const form of ['A', 'B']) {
-  assessmentSources.push(
-    {
-      questionPath: path.join(chemistryRoot, 'assessments', 'midterm1', `questionsForm${form}.ts`),
-      questionExport: `midterm1QuestionsForm${form}`,
-      solutionPath: path.join(chemistryRoot, 'assessments', 'midterm1', `solutionsForm${form}.ts`),
-      solutionExport: `midterm1SolutionsForm${form}`
-    },
-    {
-      questionPath: path.join(chemistryRoot, 'assessments', 'final2', `questionsForm${form}.ts`),
-      questionExport: `final2QuestionsForm${form}`,
-      solutionPath: path.join(chemistryRoot, 'assessments', 'final2', `solutionsForm${form}.ts`),
-      solutionExport: `final2SolutionsForm${form}`
-    }
-  );
-}
+// Đề học kỳ hệ thống đã được dọn; chỉ nạp nguồn câu đánh giá của 7 chuyên đề.
 
 let assessmentQuestions = assessmentSources.flatMap(source => (
   readExport(source.questionPath, source.questionExport).map(normalizeAssessmentQuestion)
@@ -162,118 +147,6 @@ let assessmentQuestions = assessmentSources.flatMap(source => (
 let assessmentSolutions = assessmentSources.flatMap(source => (
   readExport(source.solutionPath, source.solutionExport).map(normalizeAssessmentSolution)
 ));
-
-const periodicAutoPath = path.join(chemistryRoot, 'assessments', 'periodicAuto.ts');
-const periodicClonePlans = readExport(periodicAutoPath, 'g10ChemistryPeriodicClonePlans');
-const periodicTrueFalseSeeds = readExport(periodicAutoPath, 'g10ChemistryPeriodicTrueFalseSeeds')
-  .map(seed => seed?.__call === 'tfSeed' ? seed.args[0] : seed);
-const periodicExtraShortSeeds = readExport(periodicAutoPath, 'g10ChemistryFinal2ExtraShortSeeds');
-const assessmentSourceById = new Map(assessmentQuestions.map(question => [question.id, question]));
-const periodicGeneratedQuestions = [];
-const periodicGeneratedSolutions = [];
-const periodicAnswerPattern = ['A', 'B', 'C', 'D'];
-const periodicMcqDifficulties = ['easy', 'easy', 'easy', 'easy', 'medium', 'medium', 'medium', 'medium', 'medium', 'medium', 'hard', 'hard'];
-const periodicShortDifficulties = ['easy', 'medium', 'medium', 'medium', 'medium', 'hard'];
-
-for (const plan of periodicClonePlans) {
-  let mcqIndex = 0;
-  for (const moduleNumber of plan.moduleNumbers) {
-    for (const position of plan.mcqPositions) {
-      const sourceId = `chem10-assess-m${moduleNumber}-cp-${plan.form}-q${String(position).padStart(2, '0')}`;
-      const source = assessmentSourceById.get(sourceId);
-      if (!source) throw new Error(`Không tìm thấy câu nguồn ${sourceId} cho đề định kỳ.`);
-      const id = `${plan.prefix}-q${String(mcqIndex + 1).padStart(2, '0')}`;
-      const correctAnswer = periodicAnswerPattern[mcqIndex % periodicAnswerPattern.length];
-      periodicGeneratedQuestions.push({
-        ...source,
-        id,
-        correctAnswer,
-        acceptedAnswers: [correctAnswer, correctAnswer.toLowerCase()],
-        difficulty: periodicMcqDifficulties[mcqIndex],
-        responseType: 'single_choice',
-        points: 0.25
-      });
-      periodicGeneratedSolutions.push({ questionId: id, answerCandidates: [correctAnswer] });
-      mcqIndex += 1;
-    }
-  }
-
-  let shortIndex = 0;
-  for (const moduleNumber of plan.moduleNumbers) {
-    for (const position of plan.shortPositions) {
-      const sourceId = `chem10-assess-m${moduleNumber}-cp-${plan.form}-q${String(position).padStart(2, '0')}`;
-      const source = assessmentSourceById.get(sourceId);
-      if (!source) throw new Error(`Không tìm thấy câu nguồn ${sourceId} cho đề định kỳ.`);
-      const id = `${plan.prefix}-q${String(shortIndex + 17).padStart(2, '0')}`;
-      periodicGeneratedQuestions.push({
-        ...source,
-        id,
-        difficulty: periodicShortDifficulties[shortIndex],
-        responseType: 'short_answer',
-        points: 0.5
-      });
-      periodicGeneratedSolutions.push({ questionId: id, answerCandidates: [String(source.correctAnswer)] });
-      shortIndex += 1;
-    }
-  }
-}
-
-for (const seed of periodicTrueFalseSeeds) {
-  periodicGeneratedQuestions.push({
-    id: seed.id,
-    topicId: seed.topicId,
-    questionTypeId: seed.questionTypeId,
-    content: seed.content,
-    statements: seed.statements,
-    correctAnswer: Object.values(seed.correct).join(''),
-    difficulty: seed.difficulty,
-    responseType: 'true_false_cluster',
-    points: 1
-  });
-  periodicGeneratedSolutions.push({
-    questionId: seed.id,
-    answerCandidates: [Object.values(seed.correct).join('')]
-  });
-}
-
-for (const seed of periodicExtraShortSeeds) {
-  periodicGeneratedQuestions.push({
-    ...seed,
-    difficulty: 'hard',
-    responseType: 'short_answer',
-    points: 0.5
-  });
-  periodicGeneratedSolutions.push({ questionId: seed.id, answerCandidates: [String(seed.correctAnswer)] });
-}
-
-const final2SelectedNumbers = [1, 2, 4, 5, 7, 8, 10, 13, 16, 17, 18, 20];
-const final2ShortDifficulties = ['easy', 'medium', 'medium', 'medium', 'medium'];
-for (const form of ['a', 'b']) {
-  final2SelectedNumbers.forEach((number, index) => {
-    const id = `chem10-assess-final2-${form}-q${String(number).padStart(2, '0')}`;
-    const question = assessmentSourceById.get(id);
-    if (!question) throw new Error(`Không tìm thấy ${id} để dựng đề Cuối kỳ II.`);
-    const correctAnswer = periodicAnswerPattern[index % periodicAnswerPattern.length];
-    question.correctAnswer = correctAnswer;
-    question.acceptedAnswers = [correctAnswer, correctAnswer.toLowerCase()];
-    question.difficulty = periodicMcqDifficulties[index];
-    question.responseType = 'single_choice';
-    question.points = 0.25;
-    const solution = assessmentSolutions.find(item => item.questionId === id);
-    if (solution) solution.answerCandidates = [...new Set([...(solution.answerCandidates ?? []), correctAnswer])];
-  });
-  final2ShortDifficulties.forEach((difficulty, index) => {
-    const id = `chem10-assess-final2-${form}-q${String(index + 21).padStart(2, '0')}`;
-    const question = assessmentSourceById.get(id);
-    if (!question) throw new Error(`Không tìm thấy ${id} để dựng đề Cuối kỳ II.`);
-    question.difficulty = difficulty;
-    question.responseType = 'short_answer';
-    question.points = 0.5;
-  });
-}
-
-assessmentQuestions = [...assessmentQuestions, ...periodicGeneratedQuestions];
-assessmentSolutions = [...assessmentSolutions, ...periodicGeneratedSolutions];
 
 const remediationEntries = readExport(
   path.join(chemistryRoot, 'practiceRemediation.ts'),
@@ -385,15 +258,6 @@ const solutionByQuestionId = new Map(solutions.map(item => [item.questionId, ite
 const assessmentSolutionByQuestionId = new Map(assessmentSolutions.map(item => [item.questionId, item]));
 const assessmentQuestionById = new Map(assessmentQuestions.map(item => [item.id, item]));
 
-const periodicExamSources = [
-  ['midterm1.ts', 'midterm1Exams'],
-  ['final1.ts', 'final1Exams'],
-  ['midterm2.ts', 'midterm2Exams'],
-  ['final2.ts', 'final2Exams']
-];
-const periodicExams = periodicExamSources.flatMap(([fileName, exportName]) => (
-  readExport(path.join(chemistryRoot, 'assessments', 'exams', fileName), exportName)
-));
 const periodicBlueprintSources = [
   ['midterm1.ts', 'midterm1Blueprint'],
   ['final1.ts', 'final1Blueprint'],
@@ -403,119 +267,8 @@ const periodicBlueprintSources = [
 const periodicBlueprints = periodicBlueprintSources.map(([fileName, exportName]) => (
   readExport(path.join(chemistryRoot, 'assessments', 'blueprints', fileName), exportName)
 ));
-const periodicBlueprintById = new Map(periodicBlueprints.map(blueprint => [blueprint.id, blueprint]));
-const expectedPeriodicExams = new Map([
-  ['chem10-midterm1-a', { scope: ['chem10-t1', 'chem10-t2', 'chem10-t3'], structure: [16, 0, 6] }],
-  ['chem10-midterm1-b', { scope: ['chem10-t1', 'chem10-t2', 'chem10-t3'], structure: [16, 0, 6] }],
-  ['chem10-final1-a', { scope: ['chem10-t1', 'chem10-t2', 'chem10-t3'], structure: [12, 4, 6] }],
-  ['chem10-final1-b', { scope: ['chem10-t1', 'chem10-t2', 'chem10-t3'], structure: [12, 4, 6] }],
-  ['chem10-midterm2-a', { scope: ['chem10-t4', 'chem10-t5'], structure: [12, 4, 6] }],
-  ['chem10-midterm2-b', { scope: ['chem10-t4', 'chem10-t5'], structure: [12, 4, 6] }],
-  ['chem10-final2-a', { scope: ['chem10-t1', 'chem10-t2', 'chem10-t3', 'chem10-t4', 'chem10-t5', 'chem10-t6', 'chem10-t7'], structure: [12, 4, 6] }],
-  ['chem10-final2-b', { scope: ['chem10-t1', 'chem10-t2', 'chem10-t3', 'chem10-t4', 'chem10-t5', 'chem10-t6', 'chem10-t7'], structure: [12, 4, 6] }]
-]);
-
-const periodicExamQuestionIds = examId => {
-  const form = examId.endsWith('-a') ? 'a' : 'b';
-  if (examId.startsWith('chem10-midterm1-')) {
-    return Array.from({ length: 22 }, (_, index) => `chem10-assess-mid1-${form}-q${String(index + 1).padStart(2, '0')}`);
-  }
-  if (examId.startsWith('chem10-final1-')) {
-    return Array.from({ length: 22 }, (_, index) => `chem10-assess-final1-${form}-q${String(index + 1).padStart(2, '0')}`);
-  }
-  if (examId.startsWith('chem10-midterm2-')) {
-    return Array.from({ length: 22 }, (_, index) => `chem10-assess-mid2-${form}-q${String(index + 1).padStart(2, '0')}`);
-  }
-  return [
-    ...final2SelectedNumbers.map(number => `chem10-assess-final2-${form}-q${String(number).padStart(2, '0')}`),
-    ...Array.from({ length: 4 }, (_, index) => `chem10-assess-final2-${form}-tf${String(index + 1).padStart(2, '0')}`),
-    ...Array.from({ length: 5 }, (_, index) => `chem10-assess-final2-${form}-q${String(index + 21).padStart(2, '0')}`),
-    `chem10-assess-final2-${form}-extra-short01`
-  ];
-};
-
 const periodicRows = [];
-ensureUnique(periodicExams, exam => exam.id, 'Periodic exam');
 ensureUnique(periodicBlueprints, blueprint => blueprint.id, 'Periodic blueprint');
-for (const expectedId of expectedPeriodicExams.keys()) {
-  if (!periodicExams.some(exam => exam.id === expectedId)) errors.push(`Thiếu đề định kỳ ${expectedId}.`);
-}
-if (periodicExams.length !== expectedPeriodicExams.size) {
-  errors.push(`Hệ thống định kỳ phải có đúng ${expectedPeriodicExams.size} đề A/B, hiện có ${periodicExams.length}.`);
-}
-
-for (const exam of periodicExams) {
-  const expected = expectedPeriodicExams.get(exam.id);
-  if (!expected) {
-    errors.push(`${exam.id}: đề định kỳ ngoài danh mục chuẩn.`);
-    continue;
-  }
-  if (exam.duration !== 45) errors.push(`${exam.id}: thời lượng phải là 45 phút, hiện là ${exam.duration}.`);
-  if (exam.totalPoints !== 10) errors.push(`${exam.id}: tổng điểm khai báo phải bằng 10.`);
-  if (![1, 2].includes(exam.semester)) errors.push(`${exam.id}: thiếu hoặc sai học kỳ.`);
-  if (!exam.blueprintId || !periodicBlueprintById.has(exam.blueprintId)) {
-    errors.push(`${exam.id}: thiếu blueprintId hợp lệ.`);
-  }
-  if (!exam.parallelFormGroup || !exam.assessmentVersion) {
-    errors.push(`${exam.id}: thiếu nhóm mã đề hoặc phiên bản đánh giá.`);
-  }
-  if (JSON.stringify(exam.scopeTopicIds) !== JSON.stringify(expected.scope)) {
-    errors.push(`${exam.id}: phạm vi topic không đúng kế hoạch.`);
-  }
-
-  const questionIds = periodicExamQuestionIds(exam.id);
-  if (new Set(questionIds).size !== questionIds.length) errors.push(`${exam.id}: trùng câu trong cùng đề.`);
-  const examQuestions = questionIds.map(id => assessmentQuestionById.get(id));
-  const missingIds = questionIds.filter((id, index) => !examQuestions[index]);
-  if (missingIds.length > 0) errors.push(`${exam.id}: thiếu câu ${missingIds.join(', ')}.`);
-  const presentQuestions = examQuestions.filter(Boolean);
-  const choiceQuestions = presentQuestions.filter(question => Array.isArray(question.options));
-  const trueFalseQuestions = presentQuestions.filter(question => question.responseType === 'true_false_cluster');
-  const shortQuestions = presentQuestions.filter(question => !Array.isArray(question.options) && question.responseType !== 'true_false_cluster');
-  const actualStructure = [choiceQuestions.length, trueFalseQuestions.length, shortQuestions.length];
-  if (JSON.stringify(actualStructure) !== JSON.stringify(expected.structure)) {
-    errors.push(`${exam.id}: cơ cấu hiện là ${actualStructure.join('/')}, cần ${expected.structure.join('/')}.`);
-  }
-  for (const question of trueFalseQuestions) {
-    if (!Array.isArray(question.statements) || question.statements.length !== 4) {
-      errors.push(`${question.id}: cụm Đúng/Sai phải có đúng 4 phát biểu.`);
-    }
-  }
-
-  const pointTotal = presentQuestions.reduce((sum, question) => sum + (question.points ?? 0), 0);
-  if (Math.abs(pointTotal - 10) > 1e-9) errors.push(`${exam.id}: tổng điểm câu hỏi là ${pointTotal}, phải bằng 10.`);
-  const outOfScope = presentQuestions.filter(question => !expected.scope.includes(question.topicId));
-  if (outOfScope.length > 0) errors.push(`${exam.id}: có câu ngoài phạm vi ${outOfScope.map(question => question.id).join(', ')}.`);
-
-  const keyCounts = Object.fromEntries(periodicAnswerPattern.map(letter => [
-    letter,
-    choiceQuestions.filter(question => String(question.correctAnswer).toUpperCase() === letter).length
-  ]));
-  if (!exam.id.startsWith('chem10-midterm1-')) {
-    if (Object.values(keyCounts).some(count => count !== 3)) {
-      errors.push(`${exam.id}: đáp án 12 câu lựa chọn phải cân bằng A3/B3/C3/D3.`);
-    }
-    const difficultyPoints = Object.fromEntries(['easy', 'medium', 'hard'].map(level => [
-      level,
-      presentQuestions
-        .filter(question => question.difficulty === level)
-        .reduce((sum, question) => sum + (question.points ?? 0), 0)
-    ]));
-    const targetDifficultyPoints = { easy: 2.5, medium: 5.5, hard: 2 };
-    for (const level of Object.keys(targetDifficultyPoints)) {
-      if (Math.abs(difficultyPoints[level] - targetDifficultyPoints[level]) > 1e-9) {
-        errors.push(`${exam.id}: điểm ${level} là ${difficultyPoints[level]}, cần ${targetDifficultyPoints[level]}.`);
-      }
-    }
-  }
-  periodicRows.push({
-    Exam: exam.id,
-    Minutes: exam.duration,
-    Structure: actualStructure.join('/'),
-    Points: pointTotal,
-    Keys: `A${keyCounts.A}/B${keyCounts.B}/C${keyCounts.C}/D${keyCounts.D}`
-  });
-}
 
 for (const blueprint of periodicBlueprints) {
   if (blueprint.duration !== 45 || blueprint.totalPoints !== 10) {
@@ -528,8 +281,8 @@ for (const blueprint of periodicBlueprints) {
   }
 }
 
-if (assessmentQuestions.length !== 444) {
-  errors.push(`Ngân hàng đánh giá Hóa 10 phải có 444 câu, hiện đọc được ${assessmentQuestions.length}.`);
+if (assessmentQuestions.length !== 252) {
+  errors.push(`Ngân hàng đánh giá chuyên đề Hóa 10 phải có 252 câu, hiện đọc được ${assessmentQuestions.length}.`);
 }
 if (assessmentSolutions.length !== assessmentQuestions.length) {
   errors.push(`Ngân hàng đánh giá có ${assessmentQuestions.length} câu nhưng ${assessmentSolutions.length} lời giải.`);
@@ -838,8 +591,8 @@ console.log(
   `Đánh giá Hóa 10: ${assessmentQuestions.length} câu, ${assessmentSolutions.length} lời giải; ` +
   `${assessmentDifficulty.easy}/${assessmentDifficulty.medium}/${assessmentDifficulty.hard} câu dễ/vừa/khó.`
 );
-console.log('\nHỆ THỐNG KIỂM TRA ĐỊNH KỲ');
-console.table(periodicRows);
+console.log(`Ma trận học kỳ (giữ cho Roadmap): ${periodicBlueprints.length} ma trận (đã dọn 8 đề học kỳ + 2 đề lý thuyết tổng hợp + 192 câu).`);
+void periodicRows;
 
 if (migratedTypeRows.length > 0) {
   console.log('\nCHI TIẾT CÁC MODULE ĐÃ ÁNH XẠ ĐẦY ĐỦ');
@@ -858,5 +611,5 @@ if (errors.length > 0) {
 }
 
 console.log(
-  '\n✓ Dữ liệu Hóa học 10 hợp lệ: đủ 8 đề định kỳ A/B, đúng thời lượng và cấu trúc; ngân hàng có đủ câu và lời giải.',
+  '\n✓ Dữ liệu Hóa học 10 hợp lệ: giữ đủ 28 đề chuyên đề + 4 ma trận học kỳ cho Roadmap; ngân hàng có đủ câu và lời giải.',
 );

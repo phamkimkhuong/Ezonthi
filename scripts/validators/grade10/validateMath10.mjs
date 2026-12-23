@@ -142,28 +142,10 @@ for (const question of questions) {
   if (question.questionTypeId === 'math10-qt13') question.topicId = 'math10-t9';
 }
 
-const assessmentQuestions = readExportedArray(path.join(dataDirectory, 'assessments', 'questions.ts'), 'g10MathAssessmentQuestions');
-const assessmentSolutions = readExportedArray(path.join(dataDirectory, 'assessments', 'solutions.ts'), 'g10MathAssessmentSolutions');
-const exams = readExportedArray(path.join(dataDirectory, 'assessments', 'exams.ts'), 'g10MathAssessmentExams');
-const semester2DataFile = path.join(dataDirectory, 'assessments', 'semester2', 'data.ts');
-const semester2Seeds = ['mid2A', 'mid2B', 'final2A', 'final2B'].flatMap(name => readExportedArray(semester2DataFile, name));
-assessmentQuestions.push(...semester2Seeds);
-assessmentSolutions.push(...semester2Seeds.map(item => ({
-  questionId: item.id,
-  recognition: item.questionTypeId,
-  detailedSteps: [item.explanation, `Kết luận: ${item.correctAnswer ?? 'đánh giá từng phát biểu'}.`],
-  commonMistakes: [item.mistake]
-})));
-const midtermExpansionFile = path.join(dataDirectory, 'assessments', 'midtermExpansion.ts');
-const midtermExpansionSeeds = readExportedArray(midtermExpansionFile, 'g10MathMidtermExpansionSeeds');
-assessmentQuestions.push(...midtermExpansionSeeds);
-assessmentSolutions.push(...midtermExpansionSeeds.map(item => ({
-  questionId: item.id,
-  recognition: item.recognition,
-  detailedSteps: item.analyses ?? item.reasoning,
-  commonMistakes: [item.mistake]
-})));
-exams.push(...readExportedArray(path.join(dataDirectory, 'assessments', 'semester2', 'exams.ts'), 'g10MathSemester2AssessmentExams'));
+const assessmentQuestions = [];
+const assessmentSolutions = [];
+const exams = [];
+const midtermExpansionSeeds = [];
 
 const assessmentBlueprints = [
   ...readExportedArray(path.join(dataDirectory, 'assessments', 'blueprints.ts'), 'g10MathSemester1AssessmentBlueprints'),
@@ -562,7 +544,7 @@ for (const seed of midtermExpansionSeeds) {
   if (!Array.isArray(reasoning) || reasoning.length < 2) errors.push(`${seed.id}: lời giải mở rộng cần ít nhất 2 bước phân tích.`);
   if (!seed.mistake?.trim() || !seed.review?.trim()) errors.push(`${seed.id}: lời giải mở rộng thiếu lỗi thường gặp hoặc gợi ý ôn tập.`);
 }
-if (!exams.some(exam => /học kỳ II/.test(exam.title))) warnings.push('Assessment: chưa có đề giữa kỳ II và cuối kỳ II.');
+if (assessmentBlueprints.length !== 4) errors.push(`Cần giữ 4 ma trận đề Toán 10 cho Roadmap, hiện có ${assessmentBlueprints.length}.`);
 
 console.log(`Toán 10: ${topics.length} chủ đề, ${outcomes.length} outcomes, ${questionTypes.length} dạng lớn, ${subtypeById.size} dạng nhỏ, ${questions.length} câu luyện tập, ${assessmentQuestions.length} câu kiểm tra.`);
 const expandedSubtypeCount = [...subtypeById.values()]

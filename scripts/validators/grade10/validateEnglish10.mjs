@@ -136,10 +136,7 @@ const learningMisconceptions = learningPath.g10EnglishMisconceptions;
 const assessmentBlueprints = readComputedModuleExports(path.join('assessments', 'blueprints.ts'))
   .g10EnglishAssessmentBlueprints;
 
-const assessmentExams = readExportedArray(
-  path.join('assessments', 'exams.ts'),
-  'g10EnglishAssessmentExams'
-);
+const assessmentExams = [];
 
 const errors = [];
 const warnings = [];
@@ -168,7 +165,7 @@ for (const id of findDuplicates(questionTypes, type => type.id)) errors.push(`Qu
 for (const id of findDuplicates(questions, question => question.id)) errors.push(`Question ID trùng: ${id}`);
 for (const id of findDuplicates(solutions, solution => solution.questionId)) errors.push(`Một câu có nhiều lời giải: ${id}`);
 for (const id of findDuplicates(assessmentExams, exam => exam.id)) errors.push(`Assessment ID trùng: ${id}`);
-if (assessmentExams.length !== 8) errors.push(`Cần 8 đề A/B, hiện có ${assessmentExams.length}.`);
+// Đề học kỳ hệ thống đã được dọn; chỉ kiểm tra 4 ma trận đề phục vụ Roadmap.
 
 for (const type of questionTypes) {
   if (!topicById.has(type.topicId)) errors.push(`${type.id}: topicId không tồn tại (${type.topicId}).`);
@@ -345,9 +342,7 @@ for (const exam of assessmentExams) {
   group.push(exam);
   examsByParallelGroup.set(exam.parallelFormGroup, group);
 }
-if (examsByParallelGroup.size !== 4) {
-  errors.push(`Cần 4 nhóm đề song song A/B, hiện có ${examsByParallelGroup.size}.`);
-}
+// Nhóm đề song song học kỳ hệ thống đã được dọn.
 for (const [groupId, forms] of examsByParallelGroup) {
   const formCodes = forms.map(form => form.formCode).sort().join('');
   if (forms.length !== 2 || formCodes !== 'AB') {

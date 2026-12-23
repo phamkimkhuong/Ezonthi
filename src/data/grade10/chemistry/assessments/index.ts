@@ -12,13 +12,6 @@ import { module4CheckpointExams } from './exams/module4Checkpoint';
 import { module5CheckpointExams } from './exams/module5Checkpoint';
 import { module6CheckpointExams } from './exams/module6Checkpoint';
 import { module7CheckpointExams } from './exams/module7Checkpoint';
-import { midterm1Questions, midterm1Solutions } from './midterm1';
-import { final2Questions, final2Solutions } from './final2';
-import { g10ChemistryPeriodicAutoQuestions, g10ChemistryPeriodicAutoSolutions } from './periodicAuto';
-import { midterm1Exams } from './exams/midterm1';
-import { final1Exams } from './exams/final1';
-import { midterm2Exams } from './exams/midterm2';
-import { final2Exams } from './exams/final2';
 import { chemistryTheoryExams } from './exams/theory';
 import { module1CheckpointBlueprint } from './blueprints/module1Checkpoint';
 import { module2CheckpointBlueprint } from './blueprints/module2Checkpoint';
@@ -45,6 +38,7 @@ export { final1Blueprint } from './blueprints/final1';
 export { midterm2Blueprint } from './blueprints/midterm2';
 export { final2Blueprint } from './blueprints/final2';
 export { chemistryTheoryModuleBlueprints, chemistryTheoryComprehensiveBlueprint } from './blueprints/theory';
+
 export const g10ChemistryAssessmentBlueprints = [
   module1CheckpointBlueprint,
   module2CheckpointBlueprint,
@@ -60,14 +54,34 @@ export const g10ChemistryAssessmentBlueprints = [
   ...chemistryTheoryModuleBlueprints,
   chemistryTheoryComprehensiveBlueprint
 ];
-export const g10ChemistryAssessmentExams = [...module1CheckpointExams, ...module2CheckpointExams, ...module3CheckpointExams, ...module4CheckpointExams, ...module5CheckpointExams, ...module6CheckpointExams, ...module7CheckpointExams, ...chemistryTheoryExams, ...midterm1Exams, ...final1Exams, ...midterm2Exams, ...final2Exams];
 
-const newPeriodicQuestions = g10ChemistryPeriodicAutoQuestions.filter(question =>
-  question.id.startsWith('chem10-assess-final1-') || question.id.startsWith('chem10-assess-mid2-')
-);
-const newPeriodicSolutions = g10ChemistryPeriodicAutoSolutions.filter(solution =>
-  solution.questionId.startsWith('chem10-assess-final1-') || solution.questionId.startsWith('chem10-assess-mid2-')
-);
+// Đề học kỳ và đề lý thuyết tổng hợp hệ thống đã được dọn; giữ 28 đề chuyên đề (14 hỗn hợp + 14 lý thuyết).
+export const g10ChemistryAssessmentExams = [
+  ...module1CheckpointExams,
+  ...module2CheckpointExams,
+  ...module3CheckpointExams,
+  ...module4CheckpointExams,
+  ...module5CheckpointExams,
+  ...module6CheckpointExams,
+  ...module7CheckpointExams,
+  ...chemistryTheoryExams
+];
 
-export const g10ChemistryAssessmentQuestions = [...m1AssessmentQuestions, ...m2AssessmentQuestions, ...m3AssessmentQuestions, ...m4AssessmentQuestions, ...m5AssessmentQuestions, ...m6AssessmentQuestions, ...m7AssessmentQuestions, ...midterm1Questions, ...newPeriodicQuestions, ...final2Questions];
-export const g10ChemistryAssessmentSolutions = [...m1AssessmentSolutions, ...m2AssessmentSolutions, ...m3AssessmentSolutions, ...m4AssessmentSolutions, ...m5AssessmentSolutions, ...m6AssessmentSolutions, ...m7AssessmentSolutions, ...midterm1Solutions, ...newPeriodicSolutions, ...final2Solutions];
+export const g10ChemistryAssessmentQuestions = [
+  ...m1AssessmentQuestions,
+  ...m2AssessmentQuestions,
+  ...m3AssessmentQuestions,
+  ...m4AssessmentQuestions,
+  ...m5AssessmentQuestions,
+  ...m6AssessmentQuestions,
+  ...m7AssessmentQuestions
+];
+export const g10ChemistryAssessmentSolutions = [
+  ...m1AssessmentSolutions,
+  ...m2AssessmentSolutions,
+  ...m3AssessmentSolutions,
+  ...m4AssessmentSolutions,
+  ...m5AssessmentSolutions,
+  ...m6AssessmentSolutions,
+  ...m7AssessmentSolutions
+];

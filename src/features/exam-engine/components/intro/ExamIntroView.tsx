@@ -130,6 +130,18 @@ export const ExamIntroView: React.FC<ExamIntroViewProps> = ({
     return subjectExams.some(exam => exam.examOrigin === 'official_reference');
   }, [subjectExams]);
 
+  const hasSystemExams = useMemo(() => {
+    return subjectExams.some(exam => exam.examOrigin !== 'official_reference');
+  }, [subjectExams]);
+
+  const hasBothExamOrigins = hasProvincialExams && hasSystemExams;
+
+  useEffect(() => {
+    if (!hasBothExamOrigins && originFilter !== 'all') {
+      setOriginFilter('all');
+    }
+  }, [hasBothExamOrigins, originFilter]);
+
   const availableTabs = useMemo<ExamTab[]>(() => {
     const tabs: ExamTab[] = ['all'];
     if (subjectExams.some(exam => exam.kind === 'diagnostic')) tabs.push('diagnostic');
@@ -418,7 +430,7 @@ export const ExamIntroView: React.FC<ExamIntroViewProps> = ({
           })}
         </div>
 
-        {hasProvincialExams && (
+        {hasBothExamOrigins && (
           <div className="flex flex-wrap items-center gap-2 pt-0.5">
             <span className="text-[11px] font-bold text-muted-foreground uppercase tracking-wider mr-1">Nguồn đề:</span>
             {([

@@ -36,10 +36,7 @@ import {
   m6AssessmentSolutions
 } from '../modules/module6_carbonyl_carboxylic_acid/assessments';
 import {
-  g11ChemistrySemesterBlueprints,
-  g11ChemistrySemesterExams,
-  g11ChemistrySemesterQuestions,
-  g11ChemistrySemesterSolutions
+  g11ChemistrySemesterBlueprints
 } from './semester';
 import { g11ChemistryTheoryBlueprints, g11ChemistryTheoryExams } from './theory';
 
@@ -52,8 +49,7 @@ export const g11ChemistryAssessmentExams: MockExam[] = [
   ...m3AssessmentExams,
   ...m4AssessmentExams,
   ...m5AssessmentExams,
-  ...m6AssessmentExams,
-  ...g11ChemistrySemesterExams
+  ...m6AssessmentExams
 ];
 export const g11ChemistryAssessmentQuestions: Question[] = [
   ...m1AssessmentQuestions,
@@ -61,8 +57,7 @@ export const g11ChemistryAssessmentQuestions: Question[] = [
   ...m3AssessmentQuestions,
   ...m4AssessmentQuestions,
   ...m5AssessmentQuestions,
-  ...m6AssessmentQuestions,
-  ...g11ChemistrySemesterQuestions
+  ...m6AssessmentQuestions
 ];
 export const g11ChemistryAssessmentSolutions: Solution[] = [
   ...m1AssessmentSolutions,
@@ -70,8 +65,7 @@ export const g11ChemistryAssessmentSolutions: Solution[] = [
   ...m3AssessmentSolutions,
   ...m4AssessmentSolutions,
   ...m5AssessmentSolutions,
-  ...m6AssessmentSolutions,
-  ...g11ChemistrySemesterSolutions
+  ...m6AssessmentSolutions
 ];
 export const g11ChemistryAssessmentBlueprints: AssessmentBlueprint[] = [
   ...g11ChemistryTheoryBlueprints,
@@ -85,9 +79,6 @@ export const g11ChemistryAssessmentBlueprints: AssessmentBlueprint[] = [
 ];
 
 export {
-  g11ChemistrySemesterBlueprints,
-  g11ChemistrySemesterExams,
-  g11ChemistrySemesterQuestions,
-  g11ChemistrySemesterSolutions
+  g11ChemistrySemesterBlueprints
 } from './semester';
 export { g11ChemistryTheoryBlueprints, g11ChemistryTheoryExams } from './theory';
