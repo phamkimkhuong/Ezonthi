@@ -146,7 +146,8 @@ const publicPages = [
       { label: 'Đề thi thật Lớp 12', href: '/de-thi-that-lop-12/', description: '23 đề thi thật từ Bộ GD&ĐT và các Sở/trường.' },
       { label: 'Ôn thi vào 10', href: '/on-thi-vao-10/', description: 'Xem lộ trình dành cho học sinh lớp 9.' },
       { label: 'Ôn tập lớp 10', href: '/lop-10/', description: 'Xem các môn học lớp 10.' },
-      { label: 'Ôn tập lớp 11', href: '/lop-11/', description: 'Xem các môn học lớp 11.' }
+      { label: 'Đề thi thật Lớp 11', href: '/de-thi-that-lop-11/', description: '20 đề thi thật HK1 & HK2 từ các Sở/trường.' },
+      { label: 'Ôn tập lớp 11', href: '/lop-11/', description: '5 môn học Lớp 11 chuẩn GDPT 2018.' }
     ]
   },
   ...(monetizationEnabled

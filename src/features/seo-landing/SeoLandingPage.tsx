@@ -128,7 +128,7 @@ const SeoLandingPage: React.FC = () => {
         <section className="w-full reveal-on-scroll" aria-label="Thống kê hệ thống">
           <div className="island-nav grid grid-cols-2 lg:grid-cols-4 gap-6 p-6 sm:p-9 rounded-3xl shadow-xl">
             <div className="text-center sm:text-left space-y-1">
-              <p className="text-3xl sm:text-4xl lg:text-5xl font-black gradient-text">16,800+</p>
+              <p className="text-3xl sm:text-4xl lg:text-5xl font-black gradient-text">17,300+</p>
               <p className="text-xs sm:text-sm text-muted-foreground font-bold">Câu hỏi chuẩn ma trận</p>
             </div>
             <div className="text-center sm:text-left space-y-1 border-l border-border/80 pl-4 sm:pl-6">
@@ -156,7 +156,7 @@ const SeoLandingPage: React.FC = () => {
         defaultGradeId={
           page.route.startsWith('/lop-12') || page.route.startsWith('/luyen-thi-thpt') || page.route.startsWith('/de-thi-that-lop-12')
             ? 'grade-12'
-            : page.route.startsWith('/lop-11')
+            : page.route.startsWith('/lop-11') || page.route.startsWith('/de-thi-that-lop-11')
               ? 'grade-11'
               : page.route.startsWith('/on-thi-vao-10')
                 ? 'grade-9'

@@ -228,7 +228,10 @@ const PublicLayout: React.FC = () => {
                   <Link to="/lop-12/" className="hover:text-primary transition-colors">Chương trình Lớp 12 (5 môn)</Link>
                 </li>
                 <li>
-                  <Link to="/lop-11/" className="hover:text-primary transition-colors">Chương trình Lớp 11</Link>
+                  <Link to="/de-thi-that-lop-11/" className="hover:text-primary transition-colors">Đề thi thật Lớp 11 (20 đề)</Link>
+                </li>
+                <li>
+                  <Link to="/lop-11/" className="hover:text-primary transition-colors">Chương trình Lớp 11 (5 môn)</Link>
                 </li>
                 <li>
                   <Link to="/lop-10/" className="hover:text-primary transition-colors">Chương trình Lớp 10 (6 môn)</Link>
