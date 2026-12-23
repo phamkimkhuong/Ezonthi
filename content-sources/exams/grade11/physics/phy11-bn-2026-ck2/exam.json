@@ -1,0 +1,1699 @@
+{
+  "schemaVersion": "1.0.0",
+  "exam": {
+    "id": "phy11-bn-2026-ck2",
+    "subjectId": "physics",
+    "title": "Kiểm tra Cuối học kỳ II",
+    "duration": 45,
+    "kind": "final",
+    "semester": 2,
+    "focus": "mixed",
+    "province": "Bắc Ninh",
+    "sourceOrganization": "Sở GD&ĐT Bắc Ninh",
+    "academicYear": "2025–2026",
+    "examOrigin": "official_reference",
+    "seriesOrder": 3,
+    "scopeTopicIds": [
+      "phy11-t03",
+      "phy11-t04"
+    ],
+    "totalPoints": 10,
+    "formCode": "0201",
+    "blueprintId": "phy11-blueprint-bn-2026-ck2",
+    "assessmentVersion": "1.0.0",
+    "resultReleasePolicy": "after_submit",
+    "sourceDocuments": [
+      {
+        "id": "page-1",
+        "label": "Trang 1",
+        "path": "exams/grade11/physics/phy11-bn-2026-ck2/page-1.webp",
+        "kind": "exam_page",
+        "pageNumber": 1
+      },
+      {
+        "id": "page-2",
+        "label": "Trang 2",
+        "path": "exams/grade11/physics/phy11-bn-2026-ck2/page-2.webp",
+        "kind": "exam_page",
+        "pageNumber": 2
+      },
+      {
+        "id": "page-3",
+        "label": "Trang 3",
+        "path": "exams/grade11/physics/phy11-bn-2026-ck2/page-3.webp",
+        "kind": "exam_page",
+        "pageNumber": 3
+      }
+    ],
+    "instructions": [
+      "Đề kiểm tra Cuối học kỳ II năm học 2025–2026 của Sở GD&ĐT Bắc Ninh – Mã đề 0201.",
+      "Cấu trúc gồm 4 phần: Phần I (18 câu nhiều lựa chọn, 4,5đ); Phần II (2 câu Đúng/Sai, 2,0đ); Phần III (2 câu trả lời ngắn, 0,5đ); II. Tự luận (2 câu, 3,0đ).",
+      "Thời gian làm bài 45 phút, không kể thời gian giao đề."
+    ],
+    "questionIds": [
+      "phy11-bn-2026-ck2-q01",
+      "phy11-bn-2026-ck2-q02",
+      "phy11-bn-2026-ck2-q03",
+      "phy11-bn-2026-ck2-q04",
+      "phy11-bn-2026-ck2-q05",
+      "phy11-bn-2026-ck2-q06",
+      "phy11-bn-2026-ck2-q07",
+      "phy11-bn-2026-ck2-q08",
+      "phy11-bn-2026-ck2-q09",
+      "phy11-bn-2026-ck2-q10",
+      "phy11-bn-2026-ck2-q11",
+      "phy11-bn-2026-ck2-q12",
+      "phy11-bn-2026-ck2-q13",
+      "phy11-bn-2026-ck2-q14",
+      "phy11-bn-2026-ck2-q15",
+      "phy11-bn-2026-ck2-q16",
+      "phy11-bn-2026-ck2-q17",
+      "phy11-bn-2026-ck2-q18",
+      "phy11-bn-2026-ck2-q19",
+      "phy11-bn-2026-ck2-q20",
+      "phy11-bn-2026-ck2-q21",
+      "phy11-bn-2026-ck2-q22",
+      "phy11-bn-2026-ck2-q23",
+      "phy11-bn-2026-ck2-q24"
+    ],
+    "createdAt": "2026-12-23T09:40:00.000Z",
+    "dataSource": "r2",
+    "externalDataPath": "exams/grade11/physics/phy11-bn-2026-ck2/exam.json"
+  },
+  "blueprint": {
+    "id": "phy11-blueprint-bn-2026-ck2",
+    "subjectId": "physics",
+    "title": "Kiểm tra Cuối học kỳ II – Sở GD&ĐT Bắc Ninh (2025–2026)",
+    "kind": "final",
+    "focus": "mixed",
+    "duration": 45,
+    "totalPoints": 10,
+    "scopeTopicIds": [
+      "phy11-t03",
+      "phy11-t04"
+    ],
+    "topicWeights": {
+      "phy11-t03": 0.575,
+      "phy11-t04": 0.425
+    },
+    "outcomeIds": [
+      "out-phy11-m3-01",
+      "out-phy11-m3-02",
+      "out-phy11-m3-03",
+      "out-phy11-m3-04",
+      "out-phy11-m3-05",
+      "out-phy11-m3-06",
+      "out-phy11-m3-07",
+      "out-phy11-m3-09",
+      "out-phy11-m4-01",
+      "out-phy11-m4-02",
+      "out-phy11-m4-03",
+      "out-phy11-m4-04",
+      "out-phy11-m4-05",
+      "out-phy11-m4-06"
+    ],
+    "competencyWeights": {
+      "physical_cognition": 0.425,
+      "physical_application": 0.575
+    },
+    "difficultyWeights": {
+      "easy": 0.475,
+      "medium": 0.525
+    },
+    "sections": [
+      {
+        "id": "mcq",
+        "title": "Phần I. Trắc nghiệm nhiều lựa chọn",
+        "itemCount": 18,
+        "points": 4.5,
+        "responseType": "multiple_choice"
+      },
+      {
+        "id": "tf",
+        "title": "Phần II. Trắc nghiệm Đúng/Sai",
+        "itemCount": 2,
+        "points": 2,
+        "responseType": "true_false_cluster"
+      },
+      {
+        "id": "short",
+        "title": "Phần III. Trả lời ngắn",
+        "itemCount": 2,
+        "points": 0.5,
+        "responseType": "short_answer"
+      },
+      {
+        "id": "essay",
+        "title": "II. Tự luận",
+        "itemCount": 2,
+        "points": 3,
+        "responseType": "constructed_response"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "phy11-bn-2026-ck2-q01",
+      "subjectId": "physics",
+      "topicId": "phy11-t03",
+      "questionTypeId": "phy11-qt15",
+      "content": "Hai điện tích điểm $q_1$ và $q_2$ đặt cách nhau một khoảng $r$ trong chân không. Biết hằng số điện $\\varepsilon_0 = 8,85 \\cdot 10^{-12}\\text{ (C}^2/\\text{N}\\cdot\\text{m}^2)$, khi đó độ lớn lực tương tác giữa hai điện tích trên là",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Bắc Ninh",
+      "year": 2026,
+      "responseType": "single_choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "out-phy11-m3-01"
+      ],
+      "competency": "physical_cognition",
+      "cognitiveLevel": "recognition",
+      "estimatedSeconds": 50,
+      "options": [
+        {
+          "id": "A",
+          "text": "$F = \\frac{|q_1 q_2|}{4\\pi\\varepsilon_0 r^2}$."
+        },
+        {
+          "id": "B",
+          "text": "$F = \\frac{|q_1 q_2|}{\\pi\\varepsilon_0 r^2}$."
+        },
+        {
+          "id": "C",
+          "text": "$F = \\frac{|q_1 q_2|}{4\\pi\\varepsilon_0 r}$."
+        },
+        {
+          "id": "D",
+          "text": "$F = \\frac{4|q_1 q_2|}{\\pi\\varepsilon_0 r^2}$."
+        }
+      ],
+      "correctAnswer": "A",
+      "acceptedAnswers": [
+        "A"
+      ],
+      "validatorType": "exact"
+    },
+    {
+      "id": "phy11-bn-2026-ck2-q02",
+      "subjectId": "physics",
+      "topicId": "phy11-t03",
+      "questionTypeId": "phy11-qt19",
+      "content": "Trong công nghệ sơn tĩnh điện mũi của súng phun làm bằng kim loại được nối với cực dương của máy phát tĩnh điện, vật cần sơn được nối với cực âm của máy phát tĩnh điện. So với lớp sơn phun thông thường thì sơn tĩnh điện bám chắc hơn vì có thêm lực điện hút các hạt sơn vào vật cần sơn. Trong công nghệ này vật cần sơn phổ biến nhất được làm bằng",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Bắc Ninh",
+      "year": 2026,
+      "responseType": "single_choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "out-phy11-m3-05"
+      ],
+      "competency": "physical_cognition",
+      "cognitiveLevel": "recognition",
+      "estimatedSeconds": 50,
+      "options": [
+        {
+          "id": "A",
+          "text": "vật liệu có hằng số điện môi lớn."
+        },
+        {
+          "id": "B",
+          "text": "gỗ."
+        },
+        {
+          "id": "C",
+          "text": "kim loại."
+        },
+        {
+          "id": "D",
+          "text": "vật liệu có hằng số điện môi nhỏ."
+        }
+      ],
+      "correctAnswer": "C",
+      "acceptedAnswers": [
+        "C"
+      ],
+      "validatorType": "exact"
+    },
+    {
+      "id": "phy11-bn-2026-ck2-q03",
+      "subjectId": "physics",
+      "topicId": "phy11-t03",
+      "questionTypeId": "phy11-qt16",
+      "content": "Điện trường được tạo ra bởi các điện tích, là dạng vật chất tồn tại xung quanh điện tích và",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Bắc Ninh",
+      "year": 2026,
+      "responseType": "single_choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "out-phy11-m3-02"
+      ],
+      "competency": "physical_cognition",
+      "cognitiveLevel": "recognition",
+      "estimatedSeconds": 50,
+      "options": [
+        {
+          "id": "A",
+          "text": "tác dụng lực lên mọi vật đặt trong nó."
+        },
+        {
+          "id": "B",
+          "text": "tác dụng lực điện lên mọi vật đặt trong nó."
+        },
+        {
+          "id": "C",
+          "text": "truyền tương tác hấp dẫn cho các điện tích."
+        },
+        {
+          "id": "D",
+          "text": "truyền tương tác giữa các điện tích."
+        }
+      ],
+      "correctAnswer": "D",
+      "acceptedAnswers": [
+        "D"
+      ],
+      "validatorType": "exact"
+    },
+    {
+      "id": "phy11-bn-2026-ck2-q04",
+      "subjectId": "physics",
+      "topicId": "phy11-t03",
+      "questionTypeId": "phy11-qt16",
+      "content": "Đại lượng đặc trưng cho độ mạnh yếu của điện trường là",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Bắc Ninh",
+      "year": 2026,
+      "responseType": "single_choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "out-phy11-m3-02"
+      ],
+      "competency": "physical_cognition",
+      "cognitiveLevel": "recognition",
+      "estimatedSeconds": 50,
+      "options": [
+        {
+          "id": "A",
+          "text": "điện tích thử đặt vào điện trường."
+        },
+        {
+          "id": "B",
+          "text": "cường độ điện trường."
+        },
+        {
+          "id": "C",
+          "text": "hằng số điện môi."
+        },
+        {
+          "id": "D",
+          "text": "độ lớn điện tích thử đặt vào điện trường."
+        }
+      ],
+      "correctAnswer": "B",
+      "acceptedAnswers": [
+        "B"
+      ],
+      "validatorType": "exact"
+    },
+    {
+      "id": "phy11-bn-2026-ck2-q05",
+      "subjectId": "physics",
+      "topicId": "phy11-t03",
+      "questionTypeId": "phy11-qt16",
+      "content": "Một điện tích điểm $q > 0$ khi được đặt trong điện trường của một điện tích điểm $Q$ thì chịu tác dụng của lực điện có độ lớn $F$. Cường độ điện trường do điện tích $Q$ gây ra tại vị trí đặt điện tích $q$ được tính theo công thức nào dưới đây?",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Bắc Ninh",
+      "year": 2026,
+      "responseType": "single_choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "out-phy11-m3-02"
+      ],
+      "competency": "physical_cognition",
+      "cognitiveLevel": "recognition",
+      "estimatedSeconds": 50,
+      "options": [
+        {
+          "id": "A",
+          "text": "$E = \\frac{F}{Qq}$."
+        },
+        {
+          "id": "B",
+          "text": "$E = \\frac{F}{Q}$."
+        },
+        {
+          "id": "C",
+          "text": "$E = \\frac{F}{q}$."
+        },
+        {
+          "id": "D",
+          "text": "$E = FqQ$."
+        }
+      ],
+      "correctAnswer": "C",
+      "acceptedAnswers": [
+        "C"
+      ],
+      "validatorType": "exact"
+    },
+    {
+      "id": "phy11-bn-2026-ck2-q06",
+      "subjectId": "physics",
+      "topicId": "phy11-t03",
+      "questionTypeId": "phy11-qt18",
+      "content": "Trong các hình dưới đây hình nào biểu diễn điện trường đều?",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Bắc Ninh",
+      "year": 2026,
+      "responseType": "single_choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "out-phy11-m3-04"
+      ],
+      "competency": "physical_cognition",
+      "cognitiveLevel": "recognition",
+      "estimatedSeconds": 50,
+      "options": [
+        {
+          "id": "A",
+          "text": "Hình 1."
+        },
+        {
+          "id": "B",
+          "text": "Hình 2."
+        },
+        {
+          "id": "C",
+          "text": "Hình 3."
+        },
+        {
+          "id": "D",
+          "text": "Hình 4."
+        }
+      ],
+      "correctAnswer": "C",
+      "acceptedAnswers": [
+        "C"
+      ],
+      "validatorType": "exact",
+      "media": [
+        {
+          "id": "phy11-bn-2026-ck2-bn-2026-q6-fields",
+          "type": "diagram",
+          "src": "exams/grade11/physics/phy11-bn-2026-ck2/diagrams/bn-2026-q6-fields.webp",
+          "alt": "Bốn hình đường sức điện trường: Hình 1 hội tụ, Hình 2 phân kỳ nhẹ, Hình 3 song song cách đều, Hình 4 tỏa tròn",
+          "caption": "Các hình đường sức điện Câu 6",
+          "width": 657,
+          "height": 99
+        }
+      ]
+    },
+    {
+      "id": "phy11-bn-2026-ck2-q07",
+      "subjectId": "physics",
+      "topicId": "phy11-t03",
+      "questionTypeId": "phy11-qt20",
+      "content": "Khi một điện tích bay vào điện trường đều theo phương vuông góc với đường sức, dưới tác dụng của lực điện trường, vận tốc của điện tích",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Bắc Ninh",
+      "year": 2026,
+      "responseType": "single_choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "out-phy11-m3-06"
+      ],
+      "competency": "physical_cognition",
+      "cognitiveLevel": "recognition",
+      "estimatedSeconds": 50,
+      "options": [
+        {
+          "id": "A",
+          "text": "liên tục đổi phương và tăng dần độ lớn."
+        },
+        {
+          "id": "B",
+          "text": "có phương và độ lớn không đổi."
+        },
+        {
+          "id": "C",
+          "text": "liên tục đổi phương và giảm dần độ lớn."
+        },
+        {
+          "id": "D",
+          "text": "chỉ thay đổi phương."
+        }
+      ],
+      "correctAnswer": "A",
+      "acceptedAnswers": [
+        "A"
+      ],
+      "validatorType": "exact"
+    },
+    {
+      "id": "phy11-bn-2026-ck2-q08",
+      "subjectId": "physics",
+      "topicId": "phy11-t03",
+      "questionTypeId": "phy11-qt21",
+      "content": "Một điện tích $q$ dịch chuyển trong điện trường giữa hai điểm có hiệu điện thế $U$, công của lực điện là",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Bắc Ninh",
+      "year": 2026,
+      "responseType": "single_choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "out-phy11-m3-07"
+      ],
+      "competency": "physical_cognition",
+      "cognitiveLevel": "recognition",
+      "estimatedSeconds": 50,
+      "options": [
+        {
+          "id": "A",
+          "text": "$A = \\frac{q}{U}$."
+        },
+        {
+          "id": "B",
+          "text": "$A = \\frac{U}{q}$."
+        },
+        {
+          "id": "C",
+          "text": "$A = qU$."
+        },
+        {
+          "id": "D",
+          "text": "$A = \\frac{1}{2}qU$."
+        }
+      ],
+      "correctAnswer": "C",
+      "acceptedAnswers": [
+        "C"
+      ],
+      "validatorType": "exact"
+    },
+    {
+      "id": "phy11-bn-2026-ck2-q09",
+      "subjectId": "physics",
+      "topicId": "phy11-t03",
+      "questionTypeId": "phy11-qt21",
+      "content": "Công của lực điện trường trong sự dịch chuyển của điện tích $q$",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Bắc Ninh",
+      "year": 2026,
+      "responseType": "single_choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "out-phy11-m3-07"
+      ],
+      "competency": "physical_cognition",
+      "cognitiveLevel": "recognition",
+      "estimatedSeconds": 50,
+      "options": [
+        {
+          "id": "A",
+          "text": "không phụ thuộc vào hình dạng đường đi."
+        },
+        {
+          "id": "B",
+          "text": "tăng nếu độ lớn điện tích giảm."
+        },
+        {
+          "id": "C",
+          "text": "phụ thuộc vào hình dạng đường đi."
+        },
+        {
+          "id": "D",
+          "text": "giảm nếu độ lớn điện tích tăng."
+        }
+      ],
+      "correctAnswer": "A",
+      "acceptedAnswers": [
+        "A"
+      ],
+      "validatorType": "exact"
+    },
+    {
+      "id": "phy11-bn-2026-ck2-q10",
+      "subjectId": "physics",
+      "topicId": "phy11-t03",
+      "questionTypeId": "phy11-qt21",
+      "content": "Khi đặt điện tích $q = 2 \\cdot 10^{-8}\\text{ C}$ tại điểm $M$ trong điện trường có điện thế $V = 20\\text{ V}$ thì thế năng điện của điện tích $q$ tại $M$ là",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Bắc Ninh",
+      "year": 2026,
+      "responseType": "single_choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "out-phy11-m3-07"
+      ],
+      "competency": "physical_application",
+      "cognitiveLevel": "understanding",
+      "estimatedSeconds": 50,
+      "options": [
+        {
+          "id": "A",
+          "text": "$10^{-7}\\text{ J}$."
+        },
+        {
+          "id": "B",
+          "text": "$4 \\cdot 10^{-7}\\text{ J}$."
+        },
+        {
+          "id": "C",
+          "text": "$10^{-9}\\text{ J}$."
+        },
+        {
+          "id": "D",
+          "text": "$2 \\cdot 10^{-7}\\text{ J}$."
+        }
+      ],
+      "correctAnswer": "B",
+      "acceptedAnswers": [
+        "B"
+      ],
+      "validatorType": "exact"
+    },
+    {
+      "id": "phy11-bn-2026-ck2-q11",
+      "subjectId": "physics",
+      "topicId": "phy11-t03",
+      "questionTypeId": "phy11-qt23",
+      "content": "Tụ điện là một loại linh kiện điện tử gồm hai vật dẫn đặt gần nhau và ngăn cách nhau bởi",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Bắc Ninh",
+      "year": 2026,
+      "responseType": "single_choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "out-phy11-m3-09"
+      ],
+      "competency": "physical_cognition",
+      "cognitiveLevel": "recognition",
+      "estimatedSeconds": 50,
+      "options": [
+        {
+          "id": "A",
+          "text": "môi trường cách điện (điện môi)."
+        },
+        {
+          "id": "B",
+          "text": "dung dịch điện phân."
+        },
+        {
+          "id": "C",
+          "text": "tấm kim loại."
+        },
+        {
+          "id": "D",
+          "text": "lớp không khí bị ion hóa."
+        }
+      ],
+      "correctAnswer": "A",
+      "acceptedAnswers": [
+        "A"
+      ],
+      "validatorType": "exact"
+    },
+    {
+      "id": "phy11-bn-2026-ck2-q12",
+      "subjectId": "physics",
+      "topicId": "phy11-t03",
+      "questionTypeId": "phy11-qt23",
+      "content": "Một tụ điện có các thông số ghi trên vỏ như hình vẽ. Hiệu điện thế giới hạn (tối đa) được phép đặt vào tụ là",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Bắc Ninh",
+      "year": 2026,
+      "responseType": "single_choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "out-phy11-m3-09"
+      ],
+      "competency": "physical_cognition",
+      "cognitiveLevel": "recognition",
+      "estimatedSeconds": 50,
+      "options": [
+        {
+          "id": "A",
+          "text": "$16\\text{ V}$."
+        },
+        {
+          "id": "B",
+          "text": "$47\\text{ V}$."
+        },
+        {
+          "id": "C",
+          "text": "$4700\\text{ V}$."
+        },
+        {
+          "id": "D",
+          "text": "$293,75\\text{ V}$."
+        }
+      ],
+      "correctAnswer": "A",
+      "acceptedAnswers": [
+        "A"
+      ],
+      "validatorType": "exact",
+      "media": [
+        {
+          "id": "phy11-bn-2026-ck2-bn-2026-q12-cap",
+          "type": "diagram",
+          "src": "exams/grade11/physics/phy11-bn-2026-ck2/diagrams/bn-2026-q12-cap.webp",
+          "alt": "Ảnh chụp tụ điện hóa ghi thông số 4700 uF và 16 V",
+          "caption": "Hình minh họa Câu 12",
+          "width": 193,
+          "height": 109
+        }
+      ]
+    },
+    {
+      "id": "phy11-bn-2026-ck2-q13",
+      "subjectId": "physics",
+      "topicId": "phy11-t04",
+      "questionTypeId": "phy11-qt25",
+      "content": "Trong hệ SI, đơn vị đo cường độ dòng điện là",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Bắc Ninh",
+      "year": 2026,
+      "responseType": "single_choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "out-phy11-m4-02"
+      ],
+      "competency": "physical_cognition",
+      "cognitiveLevel": "recognition",
+      "estimatedSeconds": 50,
+      "options": [
+        {
+          "id": "A",
+          "text": "culông (C)."
+        },
+        {
+          "id": "B",
+          "text": "vôn (V)."
+        },
+        {
+          "id": "C",
+          "text": "héc (Hz)."
+        },
+        {
+          "id": "D",
+          "text": "ampe (A)."
+        }
+      ],
+      "correctAnswer": "D",
+      "acceptedAnswers": [
+        "D"
+      ],
+      "validatorType": "exact"
+    },
+    {
+      "id": "phy11-bn-2026-ck2-q14",
+      "subjectId": "physics",
+      "topicId": "phy11-t04",
+      "questionTypeId": "phy11-qt24",
+      "content": "Gọi $S$ là diện tích tiết diện thẳng của dây dẫn, $n$ là mật độ các hạt mang điện, $v$ là tốc độ dịch chuyển có hướng của các hạt mang điện, $e$ là độ lớn điện tích electron. Biểu thức liên hệ giữa cường độ dòng điện trong dây dẫn kim loại với mật độ hạt mang điện và tốc độ dịch chuyển có hướng của các hạt mang điện là",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Bắc Ninh",
+      "year": 2026,
+      "responseType": "single_choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "out-phy11-m4-01"
+      ],
+      "competency": "physical_cognition",
+      "cognitiveLevel": "recognition",
+      "estimatedSeconds": 50,
+      "options": [
+        {
+          "id": "A",
+          "text": "$I = Snv$."
+        },
+        {
+          "id": "B",
+          "text": "$I = Sve$."
+        },
+        {
+          "id": "C",
+          "text": "$I = nve$."
+        },
+        {
+          "id": "D",
+          "text": "$I = Snve$."
+        }
+      ],
+      "correctAnswer": "D",
+      "acceptedAnswers": [
+        "D"
+      ],
+      "validatorType": "exact"
+    },
+    {
+      "id": "phy11-bn-2026-ck2-q15",
+      "subjectId": "physics",
+      "topicId": "phy11-t04",
+      "questionTypeId": "phy11-qt25",
+      "content": "Cường độ dòng điện là đại lượng đặc trưng cho tác dụng mạnh, yếu của dòng điện và được xác định bằng",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Bắc Ninh",
+      "year": 2026,
+      "responseType": "single_choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "out-phy11-m4-02"
+      ],
+      "competency": "physical_cognition",
+      "cognitiveLevel": "recognition",
+      "estimatedSeconds": 50,
+      "options": [
+        {
+          "id": "A",
+          "text": "độ lớn điện lượng chuyển qua tiết diện thẳng của dây dẫn trong một đơn vị thời gian."
+        },
+        {
+          "id": "B",
+          "text": "độ lớn điện lượng chuyển qua tiết diện thẳng của dây dẫn trong một đơn vị diện tích."
+        },
+        {
+          "id": "C",
+          "text": "số điện tích chuyển qua tiết diện thẳng của dây dẫn trong một đơn vị thời gian."
+        },
+        {
+          "id": "D",
+          "text": "số điện tích chuyển qua tiết diện thẳng của dây dẫn trong một đơn vị diện tích."
+        }
+      ],
+      "correctAnswer": "A",
+      "acceptedAnswers": [
+        "A"
+      ],
+      "validatorType": "exact"
+    },
+    {
+      "id": "phy11-bn-2026-ck2-q16",
+      "subjectId": "physics",
+      "topicId": "phy11-t04",
+      "questionTypeId": "phy11-qt26",
+      "content": "Đại lượng đặc trưng cho mức độ cản trở dòng điện của vật dẫn là",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Bắc Ninh",
+      "year": 2026,
+      "responseType": "single_choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "out-phy11-m4-03"
+      ],
+      "competency": "physical_cognition",
+      "cognitiveLevel": "recognition",
+      "estimatedSeconds": 50,
+      "options": [
+        {
+          "id": "A",
+          "text": "cường độ dòng điện."
+        },
+        {
+          "id": "B",
+          "text": "điện trở."
+        },
+        {
+          "id": "C",
+          "text": "suất điện động."
+        },
+        {
+          "id": "D",
+          "text": "hiệu điện thế."
+        }
+      ],
+      "correctAnswer": "B",
+      "acceptedAnswers": [
+        "B"
+      ],
+      "validatorType": "exact"
+    },
+    {
+      "id": "phy11-bn-2026-ck2-q17",
+      "subjectId": "physics",
+      "topicId": "phy11-t04",
+      "questionTypeId": "phy11-qt28",
+      "content": "Biểu thức định luật Ohm thể hiện mối quan hệ giữa hiệu điện thế $U$, cường độ dòng điện $I$ và điện trở $R$ của vật dẫn là",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Bắc Ninh",
+      "year": 2026,
+      "responseType": "single_choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "out-phy11-m4-05"
+      ],
+      "competency": "physical_cognition",
+      "cognitiveLevel": "recognition",
+      "estimatedSeconds": 50,
+      "options": [
+        {
+          "id": "A",
+          "text": "$I = \\frac{R}{U}$."
+        },
+        {
+          "id": "B",
+          "text": "$I = \\frac{U}{R}$."
+        },
+        {
+          "id": "C",
+          "text": "$I = UR$."
+        },
+        {
+          "id": "D",
+          "text": "$I = \\frac{U^2}{R}$."
+        }
+      ],
+      "correctAnswer": "B",
+      "acceptedAnswers": [
+        "B"
+      ],
+      "validatorType": "exact"
+    },
+    {
+      "id": "phy11-bn-2026-ck2-q18",
+      "subjectId": "physics",
+      "topicId": "phy11-t04",
+      "questionTypeId": "phy11-qt27",
+      "content": "Đường đặc trưng vôn – ampe của điện trở dây tóc bóng đèn như hình vẽ. Phát biểu nào đúng?",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Bắc Ninh",
+      "year": 2026,
+      "responseType": "single_choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "out-phy11-m4-04"
+      ],
+      "competency": "physical_cognition",
+      "cognitiveLevel": "understanding",
+      "estimatedSeconds": 50,
+      "options": [
+        {
+          "id": "A",
+          "text": "Điện trở của dây tóc bóng đèn phụ thuộc vào nhiệt độ."
+        },
+        {
+          "id": "B",
+          "text": "Dòng điện qua bóng đèn tuân theo định luật Ohm."
+        },
+        {
+          "id": "C",
+          "text": "Khi hiệu điện thế ở hai đầu bóng đèn là $1\\text{ V}$ thì điện trở đèn lớn nhất."
+        },
+        {
+          "id": "D",
+          "text": "Khi hiệu điện thế ở hai đầu bóng đèn tăng thì điện trở đèn giảm."
+        }
+      ],
+      "correctAnswer": "A",
+      "acceptedAnswers": [
+        "A"
+      ],
+      "validatorType": "exact",
+      "media": [
+        {
+          "id": "phy11-bn-2026-ck2-bn-2026-q18-iu",
+          "type": "diagram",
+          "src": "exams/grade11/physics/phy11-bn-2026-ck2/diagrams/bn-2026-q18-iu.webp",
+          "alt": "Đường đặc trưng Vôn - Ampe cong hướng xuống của dây tóc bóng đèn",
+          "caption": "Đồ thị Câu 18",
+          "width": 183,
+          "height": 147
+        }
+      ]
+    },
+    {
+      "id": "phy11-bn-2026-ck2-q19",
+      "subjectId": "physics",
+      "topicId": "phy11-t03",
+      "questionTypeId": "phy11-qt19",
+      "content": "Hai bản kim loại phẳng, có hình dạng và kích thước giống hệt nhau, được tích điện trái dấu, đặt song song nằm ngang như hình bên. Các điểm $A, B, C$ nằm trong vùng không gian giữa hai bản.",
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "Bắc Ninh",
+      "year": 2026,
+      "responseType": "true_false_cluster",
+      "points": 1,
+      "outcomeIds": [
+        "out-phy11-m3-05"
+      ],
+      "competency": "physical_application",
+      "cognitiveLevel": "understanding",
+      "estimatedSeconds": 180,
+      "correctAnswer": "a: Đ; b: S; c: S; d: Đ",
+      "acceptedAnswers": [
+        "a: Đ; b: S; c: S; d: Đ",
+        "ĐSSĐ",
+        "DSSD"
+      ],
+      "validatorType": "exact",
+      "answerSchema": {
+        "type": "true-false-cluster",
+        "proofImageRequired": false,
+        "autoCheckMode": "exact",
+        "scoringMode": "per_field",
+        "fieldWeights": {
+          "a": 1,
+          "b": 1,
+          "c": 1,
+          "d": 1
+        },
+        "fields": [
+          {
+            "key": "a",
+            "label": "a) Trong khoảng không gian giữa hai bản kim loại có điện trường đều.",
+            "valueType": "choice",
+            "required": true
+          },
+          {
+            "key": "b",
+            "label": "b) Điện thế tại các điểm $A, B, C$ là như nhau.",
+            "valueType": "choice",
+            "required": true
+          },
+          {
+            "key": "c",
+            "label": "c) Nếu đặt tại $B$ một hạt bụi rất nhẹ (bỏ qua trọng lực) mang điện tích âm thì hạt bụi sẽ chuyển động nhanh dần xuống dưới.",
+            "valueType": "choice",
+            "required": true
+          },
+          {
+            "key": "d",
+            "label": "d) Bắn một electron theo phương ngang vào vùng không gian giữa hai bản kim loại, bỏ qua tác dụng của trọng lực, electron bị lệch về bản dương.",
+            "valueType": "choice",
+            "required": true
+          }
+        ]
+      },
+      "correctFinalAnswer": {
+        "a": "Đ",
+        "b": "S",
+        "c": "S",
+        "d": "Đ"
+      },
+      "acceptedFinalAnswers": [
+        {
+          "a": "Đ",
+          "b": "S",
+          "c": "S",
+          "d": "Đ"
+        },
+        {
+          "a": "D",
+          "b": "S",
+          "c": "S",
+          "d": "D"
+        }
+      ],
+      "media": [
+        {
+          "id": "phy11-bn-2026-ck2-bn-2026-tf1-plates",
+          "type": "diagram",
+          "src": "exams/grade11/physics/phy11-bn-2026-ck2/diagrams/bn-2026-tf1-plates.webp",
+          "alt": "Hai bản kim loại phẳng song song tích điện trái dấu và 3 điểm A, B, C",
+          "caption": "Hình minh họa Phần II Câu 1",
+          "width": 137,
+          "height": 106
+        }
+      ]
+    },
+    {
+      "id": "phy11-bn-2026-ck2-q20",
+      "subjectId": "physics",
+      "topicId": "phy11-t04",
+      "questionTypeId": "phy11-qt27",
+      "content": "Để tìm mối liên hệ giữa $U$ và $I$ đối với mỗi vật dẫn, một nhóm học sinh tiến hành thí nghiệm với sơ đồ mạch điện như Hình 1. Vôn kế và Ampe kế lí tưởng. Lần lượt đo với vật dẫn $X$ và vật dẫn $Y$, thu được bảng số liệu và đồ thị vôn–ampe như Hình 2.",
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "Bắc Ninh",
+      "year": 2026,
+      "responseType": "true_false_cluster",
+      "points": 1,
+      "outcomeIds": [
+        "out-phy11-m4-04"
+      ],
+      "competency": "physical_application",
+      "cognitiveLevel": "understanding",
+      "estimatedSeconds": 180,
+      "correctAnswer": "a: Đ; b: S; c: Đ; d: S",
+      "acceptedAnswers": [
+        "a: Đ; b: S; c: Đ; d: S",
+        "ĐSĐS",
+        "DSDS"
+      ],
+      "validatorType": "exact",
+      "answerSchema": {
+        "type": "true-false-cluster",
+        "proofImageRequired": false,
+        "autoCheckMode": "exact",
+        "scoringMode": "per_field",
+        "fieldWeights": {
+          "a": 1,
+          "b": 1,
+          "c": 1,
+          "d": 1
+        },
+        "fields": [
+          {
+            "key": "a",
+            "label": "a) Từ kết quả thí nghiệm cho thấy khi tăng hiệu điện thế đặt vào các vật dẫn $X, Y$ thì cường độ dòng điện qua các vật dẫn đó cũng tăng.",
+            "valueType": "choice",
+            "required": true
+          },
+          {
+            "key": "b",
+            "label": "b) Nếu đặt cùng một hiệu điện thế vào hai đầu vật dẫn $X$ và vật dẫn $Y$ thì cường độ dòng điện chạy qua vật dẫn $X$ có giá trị nhỏ hơn.",
+            "valueType": "choice",
+            "required": true
+          },
+          {
+            "key": "c",
+            "label": "c) Đường đặc trưng vôn–ampe của điện trở vật dẫn $X$ là đường $R_1$.",
+            "valueType": "choice",
+            "required": true
+          },
+          {
+            "key": "d",
+            "label": "d) Mắc vật dẫn $X$ song song vật dẫn $Y$ vào sơ đồ mạch điện và lặp lại thí nghiệm thì đường đặc trưng vôn–ampe của điện trở tương đương có hệ số góc nhỏ hơn đường $R_2$.",
+            "valueType": "choice",
+            "required": true
+          }
+        ]
+      },
+      "correctFinalAnswer": {
+        "a": "Đ",
+        "b": "S",
+        "c": "Đ",
+        "d": "S"
+      },
+      "acceptedFinalAnswers": [
+        {
+          "a": "Đ",
+          "b": "S",
+          "c": "Đ",
+          "d": "S"
+        },
+        {
+          "a": "D",
+          "b": "S",
+          "c": "D",
+          "d": "S"
+        }
+      ],
+      "media": [
+        {
+          "id": "phy11-bn-2026-ck2-bn-2026-tf2-lab",
+          "type": "diagram",
+          "src": "exams/grade11/physics/phy11-bn-2026-ck2/diagrams/bn-2026-tf2-lab.webp",
+          "alt": "Sơ đồ mạch thí nghiệm, bảng số liệu và đồ thị Vôn - Ampe của vật dẫn X và Y",
+          "caption": "Hình 1, bảng số liệu và Hình 2",
+          "width": 676,
+          "height": 220
+        }
+      ]
+    },
+    {
+      "id": "phy11-bn-2026-ck2-q21",
+      "subjectId": "physics",
+      "topicId": "phy11-t03",
+      "questionTypeId": "phy11-qt17",
+      "content": "Cho $3$ điểm $A, B, C$ tạo thành $3$ đỉnh của một tam giác đều cạnh $10\\text{ cm}$ trong một vùng không gian có điện trường đều, véctơ cường độ điện trường $\\vec{E}$ có chiều như hình vẽ ($\\vec{E}$ song song với $BC$) và có độ lớn $4000\\text{ V/m}$. Nếu tại $A$ đặt thêm điện tích $q = 2,5 \\cdot 10^{-9}\\text{ C}$, khi đó cường độ điện trường tổng hợp tại trung điểm của $BC$ có độ lớn là bao nhiêu V/m? Cho $k = 9 \\cdot 10^9\\text{ N}\\cdot\\text{m}^2/\\text{C}^2$ và hằng số điện môi $\\varepsilon = 1$.",
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "Bắc Ninh",
+      "year": 2026,
+      "responseType": "short_answer",
+      "points": 0.25,
+      "outcomeIds": [
+        "out-phy11-m3-03"
+      ],
+      "competency": "physical_application",
+      "cognitiveLevel": "application",
+      "estimatedSeconds": 120,
+      "correctAnswer": "5000",
+      "acceptedAnswers": [
+        "5000"
+      ],
+      "validatorType": "number",
+      "media": [
+        {
+          "id": "phy11-bn-2026-ck2-bn-2026-sa1-tri",
+          "type": "diagram",
+          "src": "exams/grade11/physics/phy11-bn-2026-ck2/diagrams/bn-2026-sa1-tri.webp",
+          "alt": "Tam giác đều ABC cạnh 10 cm trong điện trường đều E song song BC",
+          "caption": "Hình minh họa Phần III Câu 1",
+          "width": 103,
+          "height": 89
+        }
+      ]
+    },
+    {
+      "id": "phy11-bn-2026-ck2-q22",
+      "subjectId": "physics",
+      "topicId": "phy11-t04",
+      "questionTypeId": "phy11-qt25",
+      "content": "Một pin dự phòng đã cạn pin, có dung lượng là $10\\text{ Ah}$. Khi sử dụng dòng điện $2\\text{ A}$ để sạc pin thì thời gian sạc đầy cho pin là bao nhiêu giờ? Bỏ qua mọi hao phí khi sạc điện cho pin.",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Bắc Ninh",
+      "year": 2026,
+      "responseType": "short_answer",
+      "points": 0.25,
+      "outcomeIds": [
+        "out-phy11-m4-02"
+      ],
+      "competency": "physical_application",
+      "cognitiveLevel": "application",
+      "estimatedSeconds": 120,
+      "correctAnswer": "5",
+      "acceptedAnswers": [
+        "5"
+      ],
+      "validatorType": "number"
+    },
+    {
+      "id": "phy11-bn-2026-ck2-q23",
+      "subjectId": "physics",
+      "topicId": "phy11-t03",
+      "questionTypeId": "phy11-qt23",
+      "content": "**Câu 1 (1,5 điểm).**\na) Phát biểu định nghĩa và viết biểu thức điện dung của tụ điện. Nêu đơn vị các đại lượng có trong biểu thức.\nb) Một máy kích thích tim được sạc đầy chứa $0,8\\text{ kJ}$ năng lượng điện trường trong tụ điện của máy. Biết điện dung của tụ điện là $10^{-4}\\text{ F}$. Tính hiệu điện thế giữa hai bản tụ điện.",
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "Bắc Ninh",
+      "year": 2026,
+      "responseType": "constructed_response",
+      "points": 1.5,
+      "outcomeIds": [
+        "out-phy11-m3-09"
+      ],
+      "competency": "physical_application",
+      "cognitiveLevel": "application",
+      "estimatedSeconds": 240,
+      "correctAnswer": "a) $C = \\frac{Q}{U}$ ($C$: F, $Q$: C, $U$: V). b) $U = 4000\\text{ V}$.",
+      "acceptedAnswers": [
+        "a) $C = \\frac{Q}{U}$ ($C$: F, $Q$: C, $U$: V). b) $U = 4000\\text{ V}$."
+      ],
+      "validatorType": "manual"
+    },
+    {
+      "id": "phy11-bn-2026-ck2-q24",
+      "subjectId": "physics",
+      "topicId": "phy11-t04",
+      "questionTypeId": "phy11-qt29",
+      "content": "**Câu 2 (1,5 điểm).** Cho mạch điện như hình vẽ. Nguồn điện có suất điện động $E = 24\\text{ V}$, điện trở trong $r = 1\\text{ }\\Omega$. Mạch ngoài có $R_1 = 7\\text{ }\\Omega$, $R_2 = R_3 = 8\\text{ }\\Omega$.\na) Nêu cách mắc các điện trở mạch ngoài. Tính điện trở tương đương của mạch ngoài.\nb) Tính hiệu điện thế giữa hai cực của nguồn.",
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "Bắc Ninh",
+      "year": 2026,
+      "responseType": "constructed_response",
+      "points": 1.5,
+      "outcomeIds": [
+        "out-phy11-m4-06"
+      ],
+      "competency": "physical_application",
+      "cognitiveLevel": "application",
+      "estimatedSeconds": 240,
+      "correctAnswer": "a) $(R_2 \\parallel R_3)$ nt $R_1$, $R_N = 11\\text{ }\\Omega$. b) $U_N = 22\\text{ V}$.",
+      "acceptedAnswers": [
+        "a) $(R_2 \\parallel R_3)$ nt $R_1$, $R_N = 11\\text{ }\\Omega$. b) $U_N = 22\\text{ V}$."
+      ],
+      "validatorType": "manual",
+      "media": [
+        {
+          "id": "phy11-bn-2026-ck2-bn-2026-tl2-circuit",
+          "type": "diagram",
+          "src": "exams/grade11/physics/phy11-bn-2026-ck2/diagrams/bn-2026-tl2-circuit.webp",
+          "alt": "Sơ đồ mạch điện gồm nguồn E, r và mạch ngoài R1 nối tiếp (R2 song song R3)",
+          "caption": "Sơ đồ mạch điện Câu 2",
+          "width": 185,
+          "height": 128
+        }
+      ]
+    }
+  ],
+  "solutions": [
+    {
+      "id": "sol-phy11-bn-2026-ck2-q01",
+      "questionId": "phy11-bn-2026-ck2-q01",
+      "recognition": "Định luật Coulomb viết theo hằng số điện $\\varepsilon_0$.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Lời giải",
+          "explanation": "Vì $k = \\frac{1}{4\\pi\\varepsilon_0}$ nên $F = \\frac{|q_1 q_2|}{4\\pi\\varepsilon_0 r^2}$."
+        }
+      ],
+      "finalAnswer": "A"
+    },
+    {
+      "id": "sol-phy11-bn-2026-ck2-q02",
+      "questionId": "phy11-bn-2026-ck2-q02",
+      "recognition": "Vật cần sơn phải dẫn điện để nối với cực âm của máy phát tĩnh điện.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Lời giải",
+          "explanation": "Trong công nghệ sơn tĩnh điện, vật cần sơn phổ biến nhất làm bằng kim loại (vật dẫn điện tốt)."
+        }
+      ],
+      "finalAnswer": "C"
+    },
+    {
+      "id": "sol-phy11-bn-2026-ck2-q03",
+      "questionId": "phy11-bn-2026-ck2-q03",
+      "recognition": "Định nghĩa điện trường trong SGK GDPT 2018.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Lời giải",
+          "explanation": "Điện trường là dạng vật chất bao quanh điện tích và gắn liền với điện tích, có chức năng truyền tương tác giữa các điện tích."
+        }
+      ],
+      "finalAnswer": "D"
+    },
+    {
+      "id": "sol-phy11-bn-2026-ck2-q04",
+      "questionId": "phy11-bn-2026-ck2-q04",
+      "recognition": "Ý nghĩa vật lí của cường độ điện trường.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Lời giải",
+          "explanation": "Cường độ điện trường đặc trưng cho điện trường về mặt tác dụng lực (độ mạnh yếu của điện trường)."
+        }
+      ],
+      "finalAnswer": "B"
+    },
+    {
+      "id": "sol-phy11-bn-2026-ck2-q05",
+      "questionId": "phy11-bn-2026-ck2-q05",
+      "recognition": "Chia lực điện cho điện tích thử $q$.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Lời giải",
+          "explanation": "Cường độ điện trường tại vị trí đặt điện tích thử $q$ là $E = \\frac{F}{q}$."
+        }
+      ],
+      "finalAnswer": "C"
+    },
+    {
+      "id": "sol-phy11-bn-2026-ck2-q06",
+      "questionId": "phy11-bn-2026-ck2-q06",
+      "recognition": "Điện trường đều có các đường sức song song, cùng chiều và cách đều nhau.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Lời giải",
+          "explanation": "Chỉ Hình 3 có các đường sức song song và cách đều nhau, biểu diễn điện trường đều."
+        }
+      ],
+      "finalAnswer": "C"
+    },
+    {
+      "id": "sol-phy11-bn-2026-ck2-q07",
+      "questionId": "phy11-bn-2026-ck2-q07",
+      "recognition": "Chuyển động giống ném ngang: $v_x$ không đổi, $|v_y|$ tăng dần.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Lời giải",
+          "explanation": "Thành phần vận tốc vuông góc đường sức không đổi, thành phần dọc theo lực điện tăng dần độ lớn nên vectơ vận tốc liên tục đổi phương và tăng dần độ lớn."
+        }
+      ],
+      "finalAnswer": "A"
+    },
+    {
+      "id": "sol-phy11-bn-2026-ck2-q08",
+      "questionId": "phy11-bn-2026-ck2-q08",
+      "recognition": "Công thức liên hệ $A = qU$.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Lời giải",
+          "explanation": "Công của lực điện khi dịch chuyển điện tích $q$ giữa hai điểm có hiệu điện thế $U$ là $A = qU$."
+        }
+      ],
+      "finalAnswer": "C"
+    },
+    {
+      "id": "sol-phy11-bn-2026-ck2-q09",
+      "questionId": "phy11-bn-2026-ck2-q09",
+      "recognition": "Trường tĩnh điện là trường thế.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Lời giải",
+          "explanation": "Công của lực điện chỉ phụ thuộc vị trí điểm đầu và điểm cuối, không phụ thuộc hình dạng đường đi."
+        }
+      ],
+      "finalAnswer": "A"
+    },
+    {
+      "id": "sol-phy11-bn-2026-ck2-q10",
+      "questionId": "phy11-bn-2026-ck2-q10",
+      "recognition": "Áp dụng $W_M = qV$.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Lời giải",
+          "explanation": "Ta có $W_M = qV = 2 \\cdot 10^{-8} \\cdot 20 = 4 \\cdot 10^{-7}\\text{ J}$."
+        }
+      ],
+      "finalAnswer": "B"
+    },
+    {
+      "id": "sol-phy11-bn-2026-ck2-q11",
+      "questionId": "phy11-bn-2026-ck2-q11",
+      "recognition": "Cấu tạo cơ bản của tụ điện.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Lời giải",
+          "explanation": "Giữa hai bản tụ là lớp điện môi (môi trường cách điện)."
+        }
+      ],
+      "finalAnswer": "A"
+    },
+    {
+      "id": "sol-phy11-bn-2026-ck2-q12",
+      "questionId": "phy11-bn-2026-ck2-q12",
+      "recognition": "Đọc trị số điện áp ghi trực tiếp trên vỏ tụ.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Lời giải",
+          "explanation": "Trên vỏ tụ ghi $4700\\text{ }\\mu\\text{F}$ (điện dung) và $16\\text{ V}$ (hiệu điện thế giới hạn tối đa)."
+        }
+      ],
+      "finalAnswer": "A"
+    },
+    {
+      "id": "sol-phy11-bn-2026-ck2-q13",
+      "questionId": "phy11-bn-2026-ck2-q13",
+      "recognition": "Đơn vị cơ bản cường độ dòng điện trong hệ SI.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Lời giải",
+          "explanation": "Đơn vị đo cường độ dòng điện trong hệ SI là ampe (kí hiệu A)."
+        }
+      ],
+      "finalAnswer": "D"
+    },
+    {
+      "id": "sol-phy11-bn-2026-ck2-q14",
+      "questionId": "phy11-bn-2026-ck2-q14",
+      "recognition": "Biểu thức vi mô của cường độ dòng điện.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Lời giải",
+          "explanation": "Cường độ dòng điện liên hệ theo biểu thức $I = Snve$."
+        }
+      ],
+      "finalAnswer": "D"
+    },
+    {
+      "id": "sol-phy11-bn-2026-ck2-q15",
+      "questionId": "phy11-bn-2026-ck2-q15",
+      "recognition": "Định nghĩa $I = \\frac{\\Delta q}{\\Delta t}$.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Lời giải",
+          "explanation": "Cường độ dòng điện được xác định bằng độ lớn điện lượng chuyển qua tiết diện thẳng của vật dẫn trong một đơn vị thời gian."
+        }
+      ],
+      "finalAnswer": "A"
+    },
+    {
+      "id": "sol-phy11-bn-2026-ck2-q16",
+      "questionId": "phy11-bn-2026-ck2-q16",
+      "recognition": "Ý nghĩa vật lí của điện trở.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Lời giải",
+          "explanation": "Điện trở đặc trưng cho mức độ cản trở dòng điện của vật dẫn."
+        }
+      ],
+      "finalAnswer": "B"
+    },
+    {
+      "id": "sol-phy11-bn-2026-ck2-q17",
+      "questionId": "phy11-bn-2026-ck2-q17",
+      "recognition": "Định luật Ohm cho đoạn mạch thuần trở.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Lời giải",
+          "explanation": "Biểu thức định luật Ohm là $I = \\frac{U}{R}$."
+        }
+      ],
+      "finalAnswer": "B"
+    },
+    {
+      "id": "sol-phy11-bn-2026-ck2-q18",
+      "questionId": "phy11-bn-2026-ck2-q18",
+      "recognition": "Đồ thị $I$–$U$ không tuyến tính chứng tỏ $R$ thay đổi theo nhiệt độ.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Lời giải",
+          "explanation": "Đường đặc trưng cong (tỉ số $U/I$ tăng khi $U$ tăng) vì nhiệt độ dây tóc tăng làm điện trở tăng; vậy điện trở phụ thuộc nhiệt độ."
+        }
+      ],
+      "finalAnswer": "A"
+    },
+    {
+      "id": "sol-phy11-bn-2026-ck2-q19",
+      "questionId": "phy11-bn-2026-ck2-q19",
+      "recognition": "Điện trường hướng từ bản dương (trên) xuống bản âm (dưới).",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Ý a) — Đúng",
+          "explanation": "Khoảng không gian giữa hai bản phẳng lớn song song tích điện trái dấu có điện trường đều."
+        },
+        {
+          "order": 2,
+          "title": "Ý b) — Sai",
+          "explanation": "Điện thế giảm dọc theo chiều đường sức nên $V_A > V_B > V_C$, không bằng nhau."
+        },
+        {
+          "order": 3,
+          "title": "Ý c) — Sai",
+          "explanation": "Hạt bụi mang điện âm chịu lực điện ngược chiều $\\vec{E}$, tức hướng lên trên về phía bản dương."
+        },
+        {
+          "order": 4,
+          "title": "Ý d) — Đúng",
+          "explanation": "Electron mang điện âm chịu lực điện hướng lên bản dương nên bị lệch về bản dương."
+        }
+      ],
+      "finalAnswer": "a: Đ; b: S; c: S; d: Đ"
+    },
+    {
+      "id": "sol-phy11-bn-2026-ck2-q20",
+      "questionId": "phy11-bn-2026-ck2-q20",
+      "recognition": "Hệ số góc đồ thị $I$–$U$ bằng $\\frac{1}{R}$; cùng $U$, $I_X > I_Y$.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Ý a) — Đúng",
+          "explanation": "Cả bảng số liệu và đồ thị đều cho thấy $I$ tăng tuyến tính khi $U$ tăng."
+        },
+        {
+          "order": 2,
+          "title": "Ý b) — Sai",
+          "explanation": "Với cùng $U = 2,0\\text{ V}$: $I_X = 0,86\\text{ mA} > I_Y = 0,43\\text{ mA}$."
+        },
+        {
+          "order": 3,
+          "title": "Ý c) — Đúng",
+          "explanation": "Đường $R_1$ nằm cao hơn (ứng $I$ lớn hơn ở cùng $U$) nên tương ứng với vật dẫn $X$."
+        },
+        {
+          "order": 4,
+          "title": "Ý d) — Sai",
+          "explanation": "Khi mắc $X \\parallel Y$, điện trở tương đương nhỏ hơn cả $R_X$ và $R_Y$, nên hệ số góc $\\frac{1}{R_{\\text{tđ}}}$ lớn hơn cả $R_1$ và $R_2$."
+        }
+      ],
+      "finalAnswer": "a: Đ; b: S; c: Đ; d: S"
+    },
+    {
+      "id": "sol-phy11-bn-2026-ck2-q21",
+      "questionId": "phy11-bn-2026-ck2-q21",
+      "recognition": "Hai vectơ $\\vec{E}$ và $\\vec{E}_q$ vuông góc nhau tại trung điểm $H$ của $BC$.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Bước 1",
+          "explanation": "Khoảng cách $AH = \\frac{0,1\\sqrt{3}}{2}\\text{ m} \\Rightarrow E_q = \\frac{9 \\cdot 10^9 \\cdot 2,5 \\cdot 10^{-9}}{(0,05\\sqrt{3})^2} = 3000\\text{ V/m}$."
+        },
+        {
+          "order": 2,
+          "title": "Bước 2",
+          "explanation": "Vì $AH \\perp BC$ nên $\\vec{E}_q \\perp \\vec{E}$. Độ lớn tổng hợp $E_{\\text{th}} = \\sqrt{4000^2 + 3000^2} = 5000\\text{ V/m}$."
+        }
+      ],
+      "finalAnswer": "5000"
+    },
+    {
+      "id": "sol-phy11-bn-2026-ck2-q22",
+      "questionId": "phy11-bn-2026-ck2-q22",
+      "recognition": "Áp dụng $q = It \\Rightarrow t = \\frac{q}{I}$.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Lời giải",
+          "explanation": "Thời gian sạc đầy pin là $t = \\frac{10\\text{ Ah}}{2\\text{ A}} = 5\\text{ giờ}$."
+        }
+      ],
+      "finalAnswer": "5"
+    },
+    {
+      "id": "sol-phy11-bn-2026-ck2-q23",
+      "questionId": "phy11-bn-2026-ck2-q23",
+      "recognition": "Áp dụng định nghĩa $C = \\frac{Q}{U}$ và năng lượng tụ điện $W = \\frac{1}{2}CU^2$.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Ý a) (1,0 điểm)",
+          "explanation": "Điện dung của tụ điện là đại lượng đặc trưng cho khả năng tích điện của tụ ở một hiệu điện thế nhất định, xác định bằng thương số giữa điện tích và hiệu điện thế giữa hai bản tụ: $C = \\frac{Q}{U}$. Đơn vị: $C$ đo bằng fara (F); $Q$ đo bằng culông (C); $U$ đo bằng vôn (V)."
+        },
+        {
+          "order": 2,
+          "title": "Ý b) (0,5 điểm)",
+          "explanation": "Đổi $W = 0,8\\text{ kJ} = 800\\text{ J}$. Ta có $W = \\frac{1}{2}CU^2 \\Rightarrow U = \\sqrt{\\frac{2W}{C}} = \\sqrt{\\frac{2 \\cdot 800}{10^{-4}}} = 4000\\text{ V}$."
+        }
+      ],
+      "finalAnswer": "a) $C = \\frac{Q}{U}$ ($C$: F, $Q$: C, $U$: V). b) $U = 4000\\text{ V}$.",
+      "rubric": [
+        {
+          "id": "bn26-tl1a1",
+          "description": "Nêu đúng định nghĩa điện dung của tụ điện",
+          "points": 0.5,
+          "evidence": [
+            "tích điện"
+          ]
+        },
+        {
+          "id": "bn26-tl1a2",
+          "description": "Viết đúng biểu thức $C = \\frac{Q}{U}$",
+          "points": 0.25,
+          "evidence": [
+            "Q/U"
+          ]
+        },
+        {
+          "id": "bn26-tl1a3",
+          "description": "Nêu đúng đơn vị $C$ (F), $Q$ (C), $U$ (V)",
+          "points": 0.25,
+          "evidence": [
+            "F",
+            "C",
+            "V"
+          ]
+        },
+        {
+          "id": "bn26-tl1b1",
+          "description": "Viết đúng công thức $W = \\frac{1}{2}CU^2 \\Rightarrow U = \\sqrt{\\frac{2W}{C}}$",
+          "points": 0.25,
+          "evidence": [
+            "1/2 CU^2"
+          ]
+        },
+        {
+          "id": "bn26-tl1b2",
+          "description": "Thay số ra đúng $U = 4000\\text{ V}$",
+          "points": 0.25,
+          "evidence": [
+            "4000 V"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sol-phy11-bn-2026-ck2-q24",
+      "questionId": "phy11-bn-2026-ck2-q24",
+      "recognition": "Phân tích cấu trúc mạch ngoài rồi áp dụng định luật Ohm cho toàn mạch.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Ý a) (0,75 điểm)",
+          "explanation": "Mạch ngoài gồm $(R_2 \\parallel R_3)$ nối tiếp $R_1$. Ta có $R_{23} = \\frac{R_2 R_3}{R_2 + R_3} = \\frac{8 \\cdot 8}{8 + 8} = 4\\text{ }\\Omega$, suy ra $R_N = R_1 + R_{23} = 7 + 4 = 11\\text{ }\\Omega$."
+        },
+        {
+          "order": 2,
+          "title": "Ý b) (0,75 điểm)",
+          "explanation": "Cường độ dòng điện trong mạch chính $I = \\frac{E}{R_N + r} = \\frac{24}{11 + 1} = 2\\text{ A}$. Hiệu điện thế giữa hai cực của nguồn $U_N = I \\cdot R_N = 2 \\cdot 11 = 22\\text{ V}$."
+        }
+      ],
+      "finalAnswer": "a) $(R_2 \\parallel R_3)$ nt $R_1$, $R_N = 11\\text{ }\\Omega$. b) $U_N = 22\\text{ V}$.",
+      "rubric": [
+        {
+          "id": "bn26-tl2a1",
+          "description": "Nêu đúng cách mắc $(R_2 \\parallel R_3)$ nối tiếp $R_1$",
+          "points": 0.25,
+          "evidence": [
+            "song song",
+            "nối tiếp"
+          ]
+        },
+        {
+          "id": "bn26-tl2a2",
+          "description": "Tính đúng $R_{23} = 4\\text{ }\\Omega$",
+          "points": 0.25,
+          "evidence": [
+            "4"
+          ]
+        },
+        {
+          "id": "bn26-tl2a3",
+          "description": "Tính đúng $R_N = 11\\text{ }\\Omega$",
+          "points": 0.25,
+          "evidence": [
+            "11"
+          ]
+        },
+        {
+          "id": "bn26-tl2b1",
+          "description": "Tính đúng dòng điện mạch chính $I = \\frac{E}{R_N + r} = 2\\text{ A}$",
+          "points": 0.5,
+          "evidence": [
+            "2 A"
+          ]
+        },
+        {
+          "id": "bn26-tl2b2",
+          "description": "Tính đúng hiệu điện thế $U_N = I \\cdot R_N = 22\\text{ V}$",
+          "points": 0.25,
+          "evidence": [
+            "22 V"
+          ]
+        }
+      ]
+    }
+  ]
+}
