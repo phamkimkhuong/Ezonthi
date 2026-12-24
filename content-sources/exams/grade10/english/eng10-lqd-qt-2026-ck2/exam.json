@@ -1,0 +1,958 @@
+{
+  "schemaVersion": "1.0.0",
+  "exam": {
+    "id": "eng10-lqd-qt-2026-ck2",
+    "subjectId": "english",
+    "title": "Kiểm tra Cuối học kỳ II",
+    "duration": 60,
+    "kind": "final",
+    "focus": "mixed",
+    "semester": 2,
+    "province": "Quảng Trị",
+    "sourceOrganization": "Trường THPT Lê Quý Đôn",
+    "academicYear": "2025–2026",
+    "examOrigin": "official_reference",
+    "formCode": "01",
+    "scopeTopicIds": [
+      "eng10-t7",
+      "eng10-t8",
+      "eng10-t9",
+      "eng10-t10"
+    ],
+    "totalPoints": 5,
+    "blueprintId": "eng10-blueprint-lqd-qt-2026-ck2",
+    "assessmentVersion": "1.0.0",
+    "resultReleasePolicy": "after_submit",
+    "sourceDocuments": [
+      {
+        "id": "page-1",
+        "label": "Trang 1",
+        "path": "exams/grade10/english/eng10-lqd-qt-2026-ck2/page-1.webp",
+        "kind": "exam_page",
+        "pageNumber": 1
+      },
+      {
+        "id": "page-2",
+        "label": "Trang 2",
+        "path": "exams/grade10/english/eng10-lqd-qt-2026-ck2/page-2.webp",
+        "kind": "exam_page",
+        "pageNumber": 2
+      },
+      {
+        "id": "page-3",
+        "label": "Trang 3",
+        "path": "exams/grade10/english/eng10-lqd-qt-2026-ck2/page-3.webp",
+        "kind": "exam_page",
+        "pageNumber": 3
+      }
+    ],
+    "instructions": [
+      "Đề kiểm tra Cuối học kỳ II chính thức của Trường THPT Lê Quý Đôn, Quảng Trị (Mã đề 01, năm học 2025–2026), thời gian làm bài 60 phút.",
+      "Phần Listening (Câu 1–10 gốc, 2,5 điểm) không có tệp âm thanh công bố (nguồn chỉ in kèm bản tapescript riêng) nên được lược bỏ để bảo đảm tính xác thực của bài nghe trực tuyến. Phần Speaking (2,5 điểm) được tổ chức kiểm tra vấn đáp riêng.",
+      "Hệ thống giữ nguyên thang điểm gốc của các phần còn lại với tổng 5,0 điểm cho 17 câu viết (tương ứng Câu 11–26 và Writing Part 3 của đề gốc): Reading Part 1 – Cloze (5 câu · 1,25đ), Reading Part 2 – Reading Comprehension (5 câu · 1,25đ), Writing Part 1 – Error Identification (3 câu · 0,75đ), Writing Part 2 – Sentence Rewriting (3 câu · 0,75đ) và Writing Part 3 – Paragraph Writing (1 câu · 1,0đ).",
+      "Ở phần viết lại câu (tương ứng Câu 24–26 đề gốc), học sinh nhập toàn bộ câu hoàn chỉnh bắt đầu bằng từ gợi ý. Câu viết đoạn văn (1,0 điểm) được chấm theo khung điểm 3 tiêu chí chính thức (0,4 – 0,2 – 0,4)."
+    ],
+    "questionIds": [
+      "eng10-lqd-qt-2026-ck2-q01",
+      "eng10-lqd-qt-2026-ck2-q02",
+      "eng10-lqd-qt-2026-ck2-q03",
+      "eng10-lqd-qt-2026-ck2-q04",
+      "eng10-lqd-qt-2026-ck2-q05",
+      "eng10-lqd-qt-2026-ck2-q06",
+      "eng10-lqd-qt-2026-ck2-q07",
+      "eng10-lqd-qt-2026-ck2-q08",
+      "eng10-lqd-qt-2026-ck2-q09",
+      "eng10-lqd-qt-2026-ck2-q10",
+      "eng10-lqd-qt-2026-ck2-q11",
+      "eng10-lqd-qt-2026-ck2-q12",
+      "eng10-lqd-qt-2026-ck2-q13",
+      "eng10-lqd-qt-2026-ck2-q14",
+      "eng10-lqd-qt-2026-ck2-q15",
+      "eng10-lqd-qt-2026-ck2-q16",
+      "eng10-lqd-qt-2026-ck2-q17"
+    ],
+    "createdAt": "2026-12-24T00:00:00.000Z",
+    "dataSource": "r2",
+    "externalDataPath": "exams/grade10/english/eng10-lqd-qt-2026-ck2/exam.json"
+  },
+  "blueprint": {
+    "id": "eng10-blueprint-lqd-qt-2026-ck2",
+    "subjectId": "english",
+    "title": "Kiểm tra Cuối học kỳ II – Trường THPT Lê Quý Đôn, Quảng Trị (2025–2026)",
+    "kind": "final",
+    "focus": "mixed",
+    "semester": 2,
+    "duration": 60,
+    "totalPoints": 5,
+    "scopeTopicIds": [
+      "eng10-t7",
+      "eng10-t8",
+      "eng10-t9",
+      "eng10-t10"
+    ],
+    "topicWeights": {
+      "eng10-t7": 0.05,
+      "eng10-t8": 0.05,
+      "eng10-t9": 0.6,
+      "eng10-t10": 0.3
+    },
+    "outcomeIds": [],
+    "competencyWeights": {
+      "english_language_knowledge": 0.25,
+      "english_reading": 0.25,
+      "english_writing": 0.5
+    },
+    "difficultyWeights": {
+      "easy": 0.5294,
+      "medium": 0.4118,
+      "hard": 0.0588
+    },
+    "sections": [
+      {
+        "id": "language",
+        "title": "Reading Part 1. Cloze Passage – Ecotourism (Questions 11–15)",
+        "itemCount": 5,
+        "points": 1.25,
+        "responseType": "multiple_choice"
+      },
+      {
+        "id": "reading",
+        "title": "Reading Part 2. Reading Comprehension (Questions 16–20)",
+        "itemCount": 5,
+        "points": 1.25,
+        "responseType": "multiple_choice"
+      },
+      {
+        "id": "writing",
+        "title": "Writing. Error Identification, Rewriting & Paragraph (Questions 21–26 & Part 3)",
+        "itemCount": 7,
+        "points": 2.5,
+        "responseType": "short_answer"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "eng10-lqd-qt-2026-ck2-q01",
+      "subjectId": "english",
+      "topicId": "eng10-t10",
+      "questionTypeId": "eng10-deep-qt-u10-language-in-context",
+      "content": "Question 11. Choose the correct option that best fits blank **(11)**:",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Quảng Trị",
+      "year": 2026,
+      "responseType": "single_choice",
+      "points": 0.25,
+      "outcomeIds": [],
+      "competency": "english_language_knowledge",
+      "cognitiveLevel": "recognition",
+      "stimulus": {
+        "id": "eng10-lqd-qt-2026-ck2-stim-c1",
+        "title": "READING – PART 1: Choose the letter A, B or C to indicate the correct option that best fits each of the numbered blanks from 11 to 15. (1.25 pts)",
+        "content": "**ECOTOURISM**\n\nEcotourism is a form of travel that aims to protect the environment and support local communities. It allows tourists to explore natural areas **(11) ________** learning about conservation. Many travelers are interested in ecotourism because it gives them a chance to experience nature in a responsible way.\n\nIn addition, ecotourism helps local people earn money and improve their living conditions. It also raises awareness of environmental problems, **(12) ________** encourages people to protect wildlife and natural habitats.\n\n**(13) ________**, ecotourism can cause negative effects if it is not carefully managed. Too many visitors may damage the environment and disturb local traditions. Therefore, it is important to develop ecotourism in a **(14) ________** way to ensure long-term benefits.\n\nTourists should also behave responsibly, such as reducing waste and respecting local cultures. Only by doing this can ecotourism **(15) ________** both nature and human communities."
+      },
+      "options": [
+        "A. but",
+        "B. while",
+        "C. because"
+      ],
+      "correctAnswer": "B",
+      "acceptedAnswers": [
+        "B",
+        "b"
+      ]
+    },
+    {
+      "id": "eng10-lqd-qt-2026-ck2-q02",
+      "subjectId": "english",
+      "topicId": "eng10-t8",
+      "questionTypeId": "eng10-qt25",
+      "content": "Question 12. Choose the correct option that best fits blank **(12)**:",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Quảng Trị",
+      "year": 2026,
+      "responseType": "single_choice",
+      "points": 0.25,
+      "outcomeIds": [],
+      "competency": "english_language_knowledge",
+      "cognitiveLevel": "understanding",
+      "stimulus": {
+        "id": "eng10-lqd-qt-2026-ck2-stim-c1",
+        "title": "READING – PART 1: Choose the letter A, B or C to indicate the correct option that best fits each of the numbered blanks from 11 to 15. (1.25 pts)",
+        "content": "**ECOTOURISM**\n\nEcotourism is a form of travel that aims to protect the environment and support local communities. It allows tourists to explore natural areas **(11) ________** learning about conservation. Many travelers are interested in ecotourism because it gives them a chance to experience nature in a responsible way.\n\nIn addition, ecotourism helps local people earn money and improve their living conditions. It also raises awareness of environmental problems, **(12) ________** encourages people to protect wildlife and natural habitats.\n\n**(13) ________**, ecotourism can cause negative effects if it is not carefully managed. Too many visitors may damage the environment and disturb local traditions. Therefore, it is important to develop ecotourism in a **(14) ________** way to ensure long-term benefits.\n\nTourists should also behave responsibly, such as reducing waste and respecting local cultures. Only by doing this can ecotourism **(15) ________** both nature and human communities."
+      },
+      "options": [
+        "A. who",
+        "B. which",
+        "C. where"
+      ],
+      "correctAnswer": "B",
+      "acceptedAnswers": [
+        "B",
+        "b"
+      ]
+    },
+    {
+      "id": "eng10-lqd-qt-2026-ck2-q03",
+      "subjectId": "english",
+      "topicId": "eng10-t10",
+      "questionTypeId": "eng10-deep-qt-u10-language-in-context",
+      "content": "Question 13. Choose the correct option that best fits blank **(13)**:",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Quảng Trị",
+      "year": 2026,
+      "responseType": "single_choice",
+      "points": 0.25,
+      "outcomeIds": [],
+      "competency": "english_language_knowledge",
+      "cognitiveLevel": "understanding",
+      "stimulus": {
+        "id": "eng10-lqd-qt-2026-ck2-stim-c1",
+        "title": "READING – PART 1: Choose the letter A, B or C to indicate the correct option that best fits each of the numbered blanks from 11 to 15. (1.25 pts)",
+        "content": "**ECOTOURISM**\n\nEcotourism is a form of travel that aims to protect the environment and support local communities. It allows tourists to explore natural areas **(11) ________** learning about conservation. Many travelers are interested in ecotourism because it gives them a chance to experience nature in a responsible way.\n\nIn addition, ecotourism helps local people earn money and improve their living conditions. It also raises awareness of environmental problems, **(12) ________** encourages people to protect wildlife and natural habitats.\n\n**(13) ________**, ecotourism can cause negative effects if it is not carefully managed. Too many visitors may damage the environment and disturb local traditions. Therefore, it is important to develop ecotourism in a **(14) ________** way to ensure long-term benefits.\n\nTourists should also behave responsibly, such as reducing waste and respecting local cultures. Only by doing this can ecotourism **(15) ________** both nature and human communities."
+      },
+      "options": [
+        "A. Therefore",
+        "B. Moreover",
+        "C. However"
+      ],
+      "correctAnswer": "C",
+      "acceptedAnswers": [
+        "C",
+        "c"
+      ]
+    },
+    {
+      "id": "eng10-lqd-qt-2026-ck2-q04",
+      "subjectId": "english",
+      "topicId": "eng10-t10",
+      "questionTypeId": "eng10-qt32",
+      "content": "Question 14. Choose the correct option that best fits blank **(14)**:",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Quảng Trị",
+      "year": 2026,
+      "responseType": "single_choice",
+      "points": 0.25,
+      "outcomeIds": [],
+      "competency": "english_language_knowledge",
+      "cognitiveLevel": "recognition",
+      "stimulus": {
+        "id": "eng10-lqd-qt-2026-ck2-stim-c1",
+        "title": "READING – PART 1: Choose the letter A, B or C to indicate the correct option that best fits each of the numbered blanks from 11 to 15. (1.25 pts)",
+        "content": "**ECOTOURISM**\n\nEcotourism is a form of travel that aims to protect the environment and support local communities. It allows tourists to explore natural areas **(11) ________** learning about conservation. Many travelers are interested in ecotourism because it gives them a chance to experience nature in a responsible way.\n\nIn addition, ecotourism helps local people earn money and improve their living conditions. It also raises awareness of environmental problems, **(12) ________** encourages people to protect wildlife and natural habitats.\n\n**(13) ________**, ecotourism can cause negative effects if it is not carefully managed. Too many visitors may damage the environment and disturb local traditions. Therefore, it is important to develop ecotourism in a **(14) ________** way to ensure long-term benefits.\n\nTourists should also behave responsibly, such as reducing waste and respecting local cultures. Only by doing this can ecotourism **(15) ________** both nature and human communities."
+      },
+      "options": [
+        "A. careless",
+        "B. harmful",
+        "C. sustainable"
+      ],
+      "correctAnswer": "C",
+      "acceptedAnswers": [
+        "C",
+        "c"
+      ]
+    },
+    {
+      "id": "eng10-lqd-qt-2026-ck2-q05",
+      "subjectId": "english",
+      "topicId": "eng10-t10",
+      "questionTypeId": "eng10-qt32",
+      "content": "Question 15. Choose the correct option that best fits blank **(15)**:",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Quảng Trị",
+      "year": 2026,
+      "responseType": "single_choice",
+      "points": 0.25,
+      "outcomeIds": [],
+      "competency": "english_language_knowledge",
+      "cognitiveLevel": "recognition",
+      "stimulus": {
+        "id": "eng10-lqd-qt-2026-ck2-stim-c1",
+        "title": "READING – PART 1: Choose the letter A, B or C to indicate the correct option that best fits each of the numbered blanks from 11 to 15. (1.25 pts)",
+        "content": "**ECOTOURISM**\n\nEcotourism is a form of travel that aims to protect the environment and support local communities. It allows tourists to explore natural areas **(11) ________** learning about conservation. Many travelers are interested in ecotourism because it gives them a chance to experience nature in a responsible way.\n\nIn addition, ecotourism helps local people earn money and improve their living conditions. It also raises awareness of environmental problems, **(12) ________** encourages people to protect wildlife and natural habitats.\n\n**(13) ________**, ecotourism can cause negative effects if it is not carefully managed. Too many visitors may damage the environment and disturb local traditions. Therefore, it is important to develop ecotourism in a **(14) ________** way to ensure long-term benefits.\n\nTourists should also behave responsibly, such as reducing waste and respecting local cultures. Only by doing this can ecotourism **(15) ________** both nature and human communities."
+      },
+      "options": [
+        "A. benefit",
+        "B. destroy",
+        "C. replace"
+      ],
+      "correctAnswer": "A",
+      "acceptedAnswers": [
+        "A",
+        "a"
+      ]
+    },
+    {
+      "id": "eng10-lqd-qt-2026-ck2-q06",
+      "subjectId": "english",
+      "topicId": "eng10-t9",
+      "questionTypeId": "eng10-skill-qt-u9-reading",
+      "content": "Question 16. What could be the best title for the passage?",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Quảng Trị",
+      "year": 2026,
+      "responseType": "single_choice",
+      "points": 0.25,
+      "outcomeIds": [],
+      "competency": "english_reading",
+      "cognitiveLevel": "understanding",
+      "stimulus": {
+        "id": "eng10-lqd-qt-2026-ck2-stim-r1",
+        "title": "READING – PART 2: Read the following passage and choose the letter A, B, or C to indicate the correct answer to each of the questions from 16–20. (1.25 pts)",
+        "content": "Climate change is one of the most intuitive changes in global warming. As a result of a large amount of carbon dioxide emissions, there is a sharp rise in high-temperature weather, **which** has an irreversible impact on our environment and ecology. Scientists say, “Changing weather patterns linked to rising global temperatures have resulted in a dearth of wind across northern China, according to several recent studies, exacerbating a wave of severe pollution that has been blamed for millions of premature deaths”. However, when I returned home last Christmas, there was no snow on the street, instead, it was a warm winter with sunshine. The continuation of global warming may not only bring about changes in climate. The world may undergo more unpredictable changes due to global warming in the future.\n\nGlobal climate change has seriously affected the living environment of animals, the change of climate, the quality of human life, and the threat to human security. Global warming has become a very difficult trend to **reverse**. It and rising temperatures have caused very serious consequences for human beings, brought great impact on the Earth’s organisms and seriously affected people’s lives, but people didn’t realize the seriousness of the problem. It is urgent to protect the environment and people should take active measures to deal with it.\n\n*(Source: https://www.ukessays.com/essays/geography)*"
+      },
+      "options": [
+        "A. Climate Change and Global Warming",
+        "B. The History of Ozone Development",
+        "C. The Destruction of Animals’ Habitat"
+      ],
+      "correctAnswer": "A",
+      "acceptedAnswers": [
+        "A",
+        "a"
+      ]
+    },
+    {
+      "id": "eng10-lqd-qt-2026-ck2-q07",
+      "subjectId": "english",
+      "topicId": "eng10-t9",
+      "questionTypeId": "eng10-skill-qt-u9-reading",
+      "content": "Question 17. The word **which** in paragraph 1 refers to ________.",
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "Quảng Trị",
+      "year": 2026,
+      "responseType": "single_choice",
+      "points": 0.25,
+      "outcomeIds": [],
+      "competency": "english_reading",
+      "cognitiveLevel": "understanding",
+      "stimulus": {
+        "id": "eng10-lqd-qt-2026-ck2-stim-r1",
+        "title": "READING – PART 2: Read the following passage and choose the letter A, B, or C to indicate the correct answer to each of the questions from 16–20. (1.25 pts)",
+        "content": "Climate change is one of the most intuitive changes in global warming. As a result of a large amount of carbon dioxide emissions, there is a sharp rise in high-temperature weather, **which** has an irreversible impact on our environment and ecology. Scientists say, “Changing weather patterns linked to rising global temperatures have resulted in a dearth of wind across northern China, according to several recent studies, exacerbating a wave of severe pollution that has been blamed for millions of premature deaths”. However, when I returned home last Christmas, there was no snow on the street, instead, it was a warm winter with sunshine. The continuation of global warming may not only bring about changes in climate. The world may undergo more unpredictable changes due to global warming in the future.\n\nGlobal climate change has seriously affected the living environment of animals, the change of climate, the quality of human life, and the threat to human security. Global warming has become a very difficult trend to **reverse**. It and rising temperatures have caused very serious consequences for human beings, brought great impact on the Earth’s organisms and seriously affected people’s lives, but people didn’t realize the seriousness of the problem. It is urgent to protect the environment and people should take active measures to deal with it.\n\n*(Source: https://www.ukessays.com/essays/geography)*"
+      },
+      "options": [
+        "A. a wave of severe pollution",
+        "B. a sharp rise in high-temperature weather",
+        "C. a large amount of carbon dioxide emissions"
+      ],
+      "correctAnswer": "B",
+      "acceptedAnswers": [
+        "B",
+        "b"
+      ]
+    },
+    {
+      "id": "eng10-lqd-qt-2026-ck2-q08",
+      "subjectId": "english",
+      "topicId": "eng10-t9",
+      "questionTypeId": "eng10-skill-qt-u9-reading",
+      "content": "Question 18. The word **reverse** in paragraph 2 is closest in meaning to ________.",
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "Quảng Trị",
+      "year": 2026,
+      "responseType": "single_choice",
+      "points": 0.25,
+      "outcomeIds": [],
+      "competency": "english_reading",
+      "cognitiveLevel": "understanding",
+      "stimulus": {
+        "id": "eng10-lqd-qt-2026-ck2-stim-r1",
+        "title": "READING – PART 2: Read the following passage and choose the letter A, B, or C to indicate the correct answer to each of the questions from 16–20. (1.25 pts)",
+        "content": "Climate change is one of the most intuitive changes in global warming. As a result of a large amount of carbon dioxide emissions, there is a sharp rise in high-temperature weather, **which** has an irreversible impact on our environment and ecology. Scientists say, “Changing weather patterns linked to rising global temperatures have resulted in a dearth of wind across northern China, according to several recent studies, exacerbating a wave of severe pollution that has been blamed for millions of premature deaths”. However, when I returned home last Christmas, there was no snow on the street, instead, it was a warm winter with sunshine. The continuation of global warming may not only bring about changes in climate. The world may undergo more unpredictable changes due to global warming in the future.\n\nGlobal climate change has seriously affected the living environment of animals, the change of climate, the quality of human life, and the threat to human security. Global warming has become a very difficult trend to **reverse**. It and rising temperatures have caused very serious consequences for human beings, brought great impact on the Earth’s organisms and seriously affected people’s lives, but people didn’t realize the seriousness of the problem. It is urgent to protect the environment and people should take active measures to deal with it.\n\n*(Source: https://www.ukessays.com/essays/geography)*"
+      },
+      "options": [
+        "A. turn right",
+        "B. reduce more",
+        "C. change to opposite"
+      ],
+      "correctAnswer": "C",
+      "acceptedAnswers": [
+        "C",
+        "c"
+      ]
+    },
+    {
+      "id": "eng10-lqd-qt-2026-ck2-q09",
+      "subjectId": "english",
+      "topicId": "eng10-t9",
+      "questionTypeId": "eng10-skill-qt-u9-reading",
+      "content": "Question 19. According to the passage, all of the following are the impacts of climate change and global warming EXCEPT ________.",
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "Quảng Trị",
+      "year": 2026,
+      "responseType": "single_choice",
+      "points": 0.25,
+      "outcomeIds": [],
+      "competency": "english_reading",
+      "cognitiveLevel": "understanding",
+      "stimulus": {
+        "id": "eng10-lqd-qt-2026-ck2-stim-r1",
+        "title": "READING – PART 2: Read the following passage and choose the letter A, B, or C to indicate the correct answer to each of the questions from 16–20. (1.25 pts)",
+        "content": "Climate change is one of the most intuitive changes in global warming. As a result of a large amount of carbon dioxide emissions, there is a sharp rise in high-temperature weather, **which** has an irreversible impact on our environment and ecology. Scientists say, “Changing weather patterns linked to rising global temperatures have resulted in a dearth of wind across northern China, according to several recent studies, exacerbating a wave of severe pollution that has been blamed for millions of premature deaths”. However, when I returned home last Christmas, there was no snow on the street, instead, it was a warm winter with sunshine. The continuation of global warming may not only bring about changes in climate. The world may undergo more unpredictable changes due to global warming in the future.\n\nGlobal climate change has seriously affected the living environment of animals, the change of climate, the quality of human life, and the threat to human security. Global warming has become a very difficult trend to **reverse**. It and rising temperatures have caused very serious consequences for human beings, brought great impact on the Earth’s organisms and seriously affected people’s lives, but people didn’t realize the seriousness of the problem. It is urgent to protect the environment and people should take active measures to deal with it.\n\n*(Source: https://www.ukessays.com/essays/geography)*"
+      },
+      "options": [
+        "A. exacerbating a wave of severe pollution",
+        "B. improving the quality of human life",
+        "C. threatening human security"
+      ],
+      "correctAnswer": "B",
+      "acceptedAnswers": [
+        "B",
+        "b"
+      ]
+    },
+    {
+      "id": "eng10-lqd-qt-2026-ck2-q10",
+      "subjectId": "english",
+      "topicId": "eng10-t9",
+      "questionTypeId": "eng10-skill-qt-u9-reading",
+      "content": "Question 20. According to recent studies, millions of premature deaths are caused by ________.",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Quảng Trị",
+      "year": 2026,
+      "responseType": "single_choice",
+      "points": 0.25,
+      "outcomeIds": [],
+      "competency": "english_reading",
+      "cognitiveLevel": "recognition",
+      "stimulus": {
+        "id": "eng10-lqd-qt-2026-ck2-stim-r1",
+        "title": "READING – PART 2: Read the following passage and choose the letter A, B, or C to indicate the correct answer to each of the questions from 16–20. (1.25 pts)",
+        "content": "Climate change is one of the most intuitive changes in global warming. As a result of a large amount of carbon dioxide emissions, there is a sharp rise in high-temperature weather, **which** has an irreversible impact on our environment and ecology. Scientists say, “Changing weather patterns linked to rising global temperatures have resulted in a dearth of wind across northern China, according to several recent studies, exacerbating a wave of severe pollution that has been blamed for millions of premature deaths”. However, when I returned home last Christmas, there was no snow on the street, instead, it was a warm winter with sunshine. The continuation of global warming may not only bring about changes in climate. The world may undergo more unpredictable changes due to global warming in the future.\n\nGlobal climate change has seriously affected the living environment of animals, the change of climate, the quality of human life, and the threat to human security. Global warming has become a very difficult trend to **reverse**. It and rising temperatures have caused very serious consequences for human beings, brought great impact on the Earth’s organisms and seriously affected people’s lives, but people didn’t realize the seriousness of the problem. It is urgent to protect the environment and people should take active measures to deal with it.\n\n*(Source: https://www.ukessays.com/essays/geography)*"
+      },
+      "options": [
+        "A. living environment",
+        "B. rising temperature",
+        "C. severe pollution"
+      ],
+      "correctAnswer": "C",
+      "acceptedAnswers": [
+        "C",
+        "c"
+      ]
+    },
+    {
+      "id": "eng10-lqd-qt-2026-ck2-q11",
+      "subjectId": "english",
+      "topicId": "eng10-t9",
+      "questionTypeId": "eng10-qt29",
+      "content": "Question 21. Choose the letter A, B, C or D to indicate the underlined part that needs correction:\n**Endangered animals** should be **kept** **in** their **nature** habitats.",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Quảng Trị",
+      "year": 2026,
+      "responseType": "single_choice",
+      "points": 0.25,
+      "outcomeIds": [],
+      "competency": "english_writing",
+      "cognitiveLevel": "recognition",
+      "options": [
+        "A. nature",
+        "B. in",
+        "C. kept",
+        "D. Endangered animals"
+      ],
+      "correctAnswer": "A",
+      "acceptedAnswers": [
+        "A",
+        "a"
+      ]
+    },
+    {
+      "id": "eng10-lqd-qt-2026-ck2-q12",
+      "subjectId": "english",
+      "topicId": "eng10-t9",
+      "questionTypeId": "eng10-qt28",
+      "content": "Question 22. Choose the letter A, B, C or D to indicate the underlined part that needs correction:\nShe **asked** her boyfriend **what** **he** **liked** pop music.",
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "Quảng Trị",
+      "year": 2026,
+      "responseType": "single_choice",
+      "points": 0.25,
+      "outcomeIds": [],
+      "competency": "english_writing",
+      "cognitiveLevel": "understanding",
+      "options": [
+        "A. what",
+        "B. asked",
+        "C. liked",
+        "D. he"
+      ],
+      "correctAnswer": "A",
+      "acceptedAnswers": [
+        "A",
+        "a"
+      ]
+    },
+    {
+      "id": "eng10-lqd-qt-2026-ck2-q13",
+      "subjectId": "english",
+      "topicId": "eng10-t7",
+      "questionTypeId": "eng10-qt22",
+      "content": "Question 23. Choose the letter A, B, C or D to indicate the underlined part that needs correction:\n**No** international organisation is **more larger** **than** the United **Nations**.",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Quảng Trị",
+      "year": 2026,
+      "responseType": "single_choice",
+      "points": 0.25,
+      "outcomeIds": [],
+      "competency": "english_writing",
+      "cognitiveLevel": "recognition",
+      "options": [
+        "A. more large",
+        "B. No",
+        "C. than",
+        "D. Nations"
+      ],
+      "correctAnswer": "A",
+      "acceptedAnswers": [
+        "A",
+        "a"
+      ]
+    },
+    {
+      "id": "eng10-lqd-qt-2026-ck2-q14",
+      "subjectId": "english",
+      "topicId": "eng10-t9",
+      "questionTypeId": "eng10-qt28",
+      "content": "Question 24. Rewrite the sentence beginning with the given words so that its meaning stays the same as the original one (write the complete sentence):\n\"I will clean this room tomorrow.\" Nam said.\n→ Nam said ________",
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "Quảng Trị",
+      "year": 2026,
+      "responseType": "short_answer",
+      "validatorType": "exact",
+      "points": 0.25,
+      "outcomeIds": [],
+      "competency": "english_writing",
+      "cognitiveLevel": "application",
+      "estimatedSeconds": 60,
+      "correctAnswer": "Nam said that he would clean that room the next day.",
+      "acceptedAnswers": [
+        "Nam said that he would clean that room the next day.",
+        "Nam said that he would clean that room the next day",
+        "Nam said he would clean that room the next day.",
+        "Nam said he would clean that room the next day",
+        "Nam said that he would clean that room the following day.",
+        "Nam said that he would clean that room the following day",
+        "Nam said he would clean that room the following day.",
+        "Nam said he would clean that room the following day",
+        "Nam said that he would clean that room the day after.",
+        "Nam said that he would clean that room the day after",
+        "Nam said he would clean that room the day after.",
+        "Nam said he would clean that room the day after"
+      ]
+    },
+    {
+      "id": "eng10-lqd-qt-2026-ck2-q15",
+      "subjectId": "english",
+      "topicId": "eng10-t10",
+      "questionTypeId": "eng10-qt31",
+      "content": "Question 25. Rewrite the sentence beginning with the given words so that its meaning stays the same as the original one (write the complete sentence):\nFarmers use a lot of pesticides for their crops. The soil is polluted.\n→ If ________",
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "Quảng Trị",
+      "year": 2026,
+      "responseType": "short_answer",
+      "validatorType": "exact",
+      "points": 0.25,
+      "outcomeIds": [],
+      "competency": "english_writing",
+      "cognitiveLevel": "application",
+      "estimatedSeconds": 65,
+      "correctAnswer": "If farmers didn't use a lot of pesticides for their crops, the soil wouldn't be polluted.",
+      "acceptedAnswers": [
+        "If farmers didn't use a lot of pesticides for their crops, the soil wouldn't be polluted.",
+        "If farmers didn't use a lot of pesticides for their crops, the soil wouldn't be polluted",
+        "If farmers did not use a lot of pesticides for their crops, the soil would not be polluted.",
+        "If farmers did not use a lot of pesticides for their crops, the soil would not be polluted",
+        "If farmers didn't use a lot of pesticides for their crops, the soil would not be polluted.",
+        "If farmers didn't use a lot of pesticides for their crops, the soil would not be polluted",
+        "If farmers did not use a lot of pesticides for their crops, the soil wouldn't be polluted.",
+        "If farmers did not use a lot of pesticides for their crops, the soil wouldn't be polluted",
+        "If farmers didn't use a lot of pesticides for their crops the soil wouldn't be polluted.",
+        "If farmers didn't use a lot of pesticides for their crops the soil wouldn't be polluted"
+      ]
+    },
+    {
+      "id": "eng10-lqd-qt-2026-ck2-q16",
+      "subjectId": "english",
+      "topicId": "eng10-t10",
+      "questionTypeId": "eng10-qt31",
+      "content": "Question 26. Rewrite the sentence beginning with the given words so that its meaning stays the same as the original one (write the complete sentence):\nIf he doesn't come to school on time, he'll be punished.\n→ Unless ________",
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "Quảng Trị",
+      "year": 2026,
+      "responseType": "short_answer",
+      "validatorType": "exact",
+      "points": 0.25,
+      "outcomeIds": [],
+      "competency": "english_writing",
+      "cognitiveLevel": "application",
+      "estimatedSeconds": 60,
+      "correctAnswer": "Unless he comes to school on time, he'll be punished.",
+      "acceptedAnswers": [
+        "Unless he comes to school on time, he'll be punished.",
+        "Unless he comes to school on time, he'll be punished",
+        "Unless he comes to school on time, he will be punished.",
+        "Unless he comes to school on time, he will be punished",
+        "Unless he comes to school on time he'll be punished.",
+        "Unless he comes to school on time he'll be punished",
+        "Unless he comes to school on time he will be punished.",
+        "Unless he comes to school on time he will be punished"
+      ]
+    },
+    {
+      "id": "eng10-lqd-qt-2026-ck2-q17",
+      "subjectId": "english",
+      "topicId": "eng10-t9",
+      "questionTypeId": "eng10-skill-qt-u9-writing",
+      "content": "WRITING – PART 3: Write a short paragraph (100–120 words) about some solutions of one of the most serious environmental problems nowadays. (1.0 pt)\n\nYou can use the following questions as cues:\n- What is that environmental problem?\n- What solutions do you want to mention?",
+      "difficulty": "hard",
+      "sourceType": "official_exam",
+      "province": "Quảng Trị",
+      "year": 2026,
+      "responseType": "constructed_response",
+      "validatorType": "manual",
+      "points": 1,
+      "outcomeIds": [],
+      "competency": "english_writing",
+      "cognitiveLevel": "application",
+      "estimatedSeconds": 900,
+      "correctAnswer": "Air pollution is one of the most serious environmental problems nowadays, especially in big cities. To solve this issue, both governments and individuals should take practical actions. First, people should use public transport, bicycles, or electric vehicles instead of private motorbikes and cars to reduce exhaust fumes. Second, governments need to introduce stricter laws to control emissions from factories and encourage the use of clean, renewable energy such as solar and wind power. Finally, planting more trees in urban areas can help absorb harmful gases and improve air quality. If everyone works together, we can reduce air pollution and create a healthier environment for future generations.",
+      "acceptedAnswers": []
+    }
+  ],
+  "solutions": [
+    {
+      "id": "sol-eng10-lqd-qt-2026-ck2-q01",
+      "questionId": "eng10-lqd-qt-2026-ck2-q01",
+      "recognition": "Chọn liên từ phù hợp trước cụm danh động từ (V-ing) diễn tả hai hành động xảy ra đồng thời.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Phân tích và đối chiếu đáp án",
+          "explanation": "Trong câu \"It allows tourists to explore natural areas (11) ________ learning about conservation.\", cần liên từ nối chỉ hai hoạt động diễn ra song song: khám phá thiên nhiên đồng thời học về bảo tồn → chọn \"while\" (+ V-ing). Loại \"but\" (tương phản) và \"because\" (cần mệnh đề chỉ nguyên nhân).",
+          "result": "Chọn B."
+        }
+      ],
+      "finalAnswer": "B. while",
+      "commonMistakes": [],
+      "reviewSuggestions": []
+    },
+    {
+      "id": "sol-eng10-lqd-qt-2026-ck2-q02",
+      "questionId": "eng10-lqd-qt-2026-ck2-q02",
+      "recognition": "Chọn đại từ quan hệ đứng sau dấu phẩy thay thế cho cả mệnh đề phía trước.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Phân tích và đối chiếu đáp án",
+          "explanation": "Câu gốc: \"It also raises awareness of environmental problems, (12) ________ encourages people to protect wildlife and natural habitats.\" Cần đại từ quan hệ thay thế cho cả ý \"việc nâng cao nhận thức về các vấn đề môi trường\" đứng sau dấu phẩy và làm chủ ngữ cho \"encourages\" → chọn \"which\". Loại \"who\" (chỉ người) và \"where\" (trạng từ chỉ nơi chốn).",
+          "result": "Chọn B."
+        }
+      ],
+      "finalAnswer": "B. which",
+      "commonMistakes": [],
+      "reviewSuggestions": []
+    },
+    {
+      "id": "sol-eng10-lqd-qt-2026-ck2-q03",
+      "questionId": "eng10-lqd-qt-2026-ck2-q03",
+      "recognition": "Xác định trạng từ liên kết chỉ sự tương phản giữa hai đoạn văn.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Phân tích và đối chiếu đáp án",
+          "explanation": "Đoạn 2 nêu lợi ích của du lịch sinh thái (giúp người dân kiếm tiền, nâng cao nhận thức). Đoạn 3 chuyển sang mặt trái (\"ecotourism can cause negative effects if it is not carefully managed\"). Do đó cần trạng từ nối mang nghĩa tương phản \"However\" (Tuy nhiên). Loại \"Therefore\" (hệ quả) và \"Moreover\" (bổ sung cùng chiều).",
+          "result": "Chọn C."
+        }
+      ],
+      "finalAnswer": "C. However",
+      "commonMistakes": [],
+      "reviewSuggestions": []
+    },
+    {
+      "id": "sol-eng10-lqd-qt-2026-ck2-q04",
+      "questionId": "eng10-lqd-qt-2026-ck2-q04",
+      "recognition": "Chọn tính từ đúng nghĩa trong ngữ cảnh phát triển du lịch sinh thái lâu dài.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Phân tích và đối chiếu đáp án",
+          "explanation": "Cụm \"to ensure long-term benefits\" (nhằm bảo đảm lợi ích lâu dài) gợi ý trực tiếp tính từ mang nghĩa tích cực \"sustainable\" (bền vững). Loại \"careless\" (bất cẩn) và \"harmful\" (có hại).",
+          "result": "Chọn C."
+        }
+      ],
+      "finalAnswer": "C. sustainable",
+      "commonMistakes": [],
+      "reviewSuggestions": []
+    },
+    {
+      "id": "sol-eng10-lqd-qt-2026-ck2-q05",
+      "questionId": "eng10-lqd-qt-2026-ck2-q05",
+      "recognition": "Chọn động từ mang nghĩa tích cực phù hợp câu kết của bài đọc về du lịch sinh thái.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Phân tích và đối chiếu đáp án",
+          "explanation": "Câu kết: \"Only by doing this can ecotourism (15) ________ both nature and human communities.\" (Chỉ bằng cách đó, du lịch sinh thái mới có thể mang lại lợi ích cho cả thiên nhiên lẫn cộng đồng con người) → chọn \"benefit\". Loại \"destroy\" (phá hủy) và \"replace\" (thay thế).",
+          "result": "Chọn A."
+        }
+      ],
+      "finalAnswer": "A. benefit",
+      "commonMistakes": [],
+      "reviewSuggestions": []
+    },
+    {
+      "id": "sol-eng10-lqd-qt-2026-ck2-q06",
+      "questionId": "eng10-lqd-qt-2026-ck2-q06",
+      "recognition": "Khái quát tiêu đề bao quát toàn bộ nội dung hai đoạn văn.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Phân tích và đối chiếu đáp án",
+          "explanation": "Cả hai đoạn tập trung nói về biến đổi khí hậu (climate change) và sự nóng lên toàn cầu (global warming), nguyên nhân, hệ quả và tính cấp bách phải bảo vệ môi trường → tiêu đề phù hợp nhất là \"Climate Change and Global Warming\" (A). Bài không bàn về lịch sử tầng ozone (B) và chỉ nhắc thoáng môi trường sống của động vật (C).",
+          "result": "Chọn A."
+        }
+      ],
+      "finalAnswer": "A. Climate Change and Global Warming",
+      "commonMistakes": [],
+      "reviewSuggestions": []
+    },
+    {
+      "id": "sol-eng10-lqd-qt-2026-ck2-q07",
+      "questionId": "eng10-lqd-qt-2026-ck2-q07",
+      "recognition": "Xác định cụm danh từ tiền ngữ của đại từ quan hệ \"which\" trong đoạn 1.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Phân tích và đối chiếu đáp án",
+          "explanation": "Câu gốc: \"As a result of a large amount of carbon dioxide emissions, there is a sharp rise in high-temperature weather, which has an irreversible impact on our environment and ecology.\" Đại từ \"which\" thay thế trực tiếp cho cụm danh từ đứng ngay trước dấu phẩy: \"a sharp rise in high-temperature weather\" → chọn B.",
+          "result": "Chọn B."
+        }
+      ],
+      "finalAnswer": "B. a sharp rise in high-temperature weather",
+      "commonMistakes": [],
+      "reviewSuggestions": []
+    },
+    {
+      "id": "sol-eng10-lqd-qt-2026-ck2-q08",
+      "questionId": "eng10-lqd-qt-2026-ck2-q08",
+      "recognition": "Đoán nghĩa của động từ \"reverse\" trong ngữ cảnh biến đổi khí hậu.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Phân tích và đối chiếu đáp án",
+          "explanation": "\"Global warming has become a very difficult trend to reverse.\" — \"reverse\" nghĩa là đảo ngược, thay đổi sang chiều ngược lại → đồng nghĩa với \"change to opposite\" (C). Loại \"turn right\" (rẽ phải) và \"reduce more\" (giảm thêm).",
+          "result": "Chọn C."
+        }
+      ],
+      "finalAnswer": "C. change to opposite",
+      "commonMistakes": [],
+      "reviewSuggestions": []
+    },
+    {
+      "id": "sol-eng10-lqd-qt-2026-ck2-q09",
+      "questionId": "eng10-lqd-qt-2026-ck2-q09",
+      "recognition": "Tìm thông tin KHÔNG phải tác động của biến đổi khí hậu (dạng EXCEPT).",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Phân tích và đối chiếu đáp án",
+          "explanation": "Đoạn 1 nhắc đến \"exacerbating a wave of severe pollution\" (A). Đoạn 2 nêu \"seriously affected... the quality of human life, and the threat to human security\" (ảnh hưởng nghiêm trọng đến chất lượng sống và đe dọa an ninh con người — C). Không có chỗ nào nói biến đổi khí hậu cải thiện chất lượng cuộc sống (\"improving the quality of human life\") → chọn B.",
+          "result": "Chọn B."
+        }
+      ],
+      "finalAnswer": "B. improving the quality of human life",
+      "commonMistakes": [],
+      "reviewSuggestions": []
+    },
+    {
+      "id": "sol-eng10-lqd-qt-2026-ck2-q10",
+      "questionId": "eng10-lqd-qt-2026-ck2-q10",
+      "recognition": "Đọc quét chi tiết về nguyên nhân gây ra hàng triệu ca tử vong sớm.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Phân tích và đối chiếu đáp án",
+          "explanation": "Đoạn 1 nêu rõ: \"...exacerbating a wave of severe pollution that has been blamed for millions of premature deaths\". Do đó nguyên nhân trực tiếp được đề cập là \"severe pollution\" → chọn C.",
+          "result": "Chọn C."
+        }
+      ],
+      "finalAnswer": "C. severe pollution",
+      "commonMistakes": [],
+      "reviewSuggestions": []
+    },
+    {
+      "id": "sol-eng10-lqd-qt-2026-ck2-q11",
+      "questionId": "eng10-lqd-qt-2026-ck2-q11",
+      "recognition": "Nhận diện lỗi sai về từ loại (danh từ vs. tính từ) trước danh từ \"habitats\".",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Phân tích lỗi sai và cách sửa",
+          "explanation": "Trước danh từ \"habitats\" cần một tính từ bổ nghĩa trong cụm từ cố định \"natural habitats\" (môi trường sống tự nhiên), không dùng danh từ \"nature\". Sửa \"nature\" → \"natural\".",
+          "result": "Chọn A."
+        }
+      ],
+      "finalAnswer": "A. nature",
+      "commonMistakes": [],
+      "reviewSuggestions": []
+    },
+    {
+      "id": "sol-eng10-lqd-qt-2026-ck2-q12",
+      "questionId": "eng10-lqd-qt-2026-ck2-q12",
+      "recognition": "Nhận diện lỗi sai liên từ trong câu tường thuật câu hỏi Yes/No.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Phân tích lỗi sai và cách sửa",
+          "explanation": "Mệnh đề \"he liked pop music\" đã đủ chủ ngữ, động từ và tân ngữ nên câu gốc là câu hỏi Yes/No (\"Do you like pop music?\"). Trong câu tường thuật Yes/No, phải dùng \"if\" hoặc \"whether\" thay vì \"what\". Sửa \"what\" → \"if / whether\".",
+          "result": "Chọn A."
+        }
+      ],
+      "finalAnswer": "A. what",
+      "commonMistakes": [],
+      "reviewSuggestions": []
+    },
+    {
+      "id": "sol-eng10-lqd-qt-2026-ck2-q13",
+      "questionId": "eng10-lqd-qt-2026-ck2-q13",
+      "recognition": "Nhận diện lỗi lặp cấu trúc so sánh hơn (\"more larger\").",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Phân tích lỗi sai và cách sửa",
+          "explanation": "\"large\" là tính từ ngắn nên dạng so sánh hơn là \"larger\", không dùng đồng thời cả \"more\" lẫn đuôi \"-er\". Sửa \"more larger\" → \"larger\". (Ghi chú: đề gốc in nhầm phương án A thiếu chữ \"r\" thành \"more large\", phần gạch chân trong câu gốc là \"more larger\".)",
+          "result": "Chọn A."
+        }
+      ],
+      "finalAnswer": "A. more large",
+      "commonMistakes": [],
+      "reviewSuggestions": []
+    },
+    {
+      "id": "sol-eng10-lqd-qt-2026-ck2-q14",
+      "questionId": "eng10-lqd-qt-2026-ck2-q14",
+      "recognition": "Chuyển câu trần thuật sang lời nói gián tiếp (lùi thì, đổi đại từ, chỉ định từ và trạng từ thời gian).",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Chuyển đổi từng thành phần",
+          "explanation": "- Giữ \"Nam said (that)\"\n- Đại từ \"I\" → \"he\"\n- Lùi thì \"will clean\" → \"would clean\"\n- \"this room\" → \"that room\"\n- \"tomorrow\" → \"the next day\" / \"the following day\" (hoặc \"the day after\").",
+          "result": "Nam said (that) he would clean that room the next day / the following day."
+        }
+      ],
+      "finalAnswer": "Nam said that he would clean that room the next day.",
+      "commonMistakes": [
+        "Quên đổi \"this\" → \"that\" hoặc \"tomorrow\" → \"the next day / the following day\"."
+      ],
+      "reviewSuggestions": []
+    },
+    {
+      "id": "sol-eng10-lqd-qt-2026-ck2-q15",
+      "questionId": "eng10-lqd-qt-2026-ck2-q15",
+      "recognition": "Viết lại hai câu thực tế ở hiện tại thành câu điều kiện loại 2 (giả định trái ngược hiện tại).",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Áp dụng cấu trúc câu điều kiện loại 2",
+          "explanation": "Cả hai mệnh đề gốc đều ở hiện tại đơn và mang nghĩa khẳng định. Khi giả định ngược lại với thực tế hiện tại, dùng câu điều kiện loại 2: If + S + V2/ed (didn't + V), S + wouldn't/would not + V.\n(Ghi chú: Đáp án gốc của trường có lỗi đánh máy \"pseticides\", hệ thống đã chuẩn hóa đúng chính tả thành \"pesticides\" khớp đề bài.)",
+          "result": "If farmers didn't use a lot of pesticides for their crops, the soil wouldn't be polluted."
+        }
+      ],
+      "finalAnswer": "If farmers didn't use a lot of pesticides for their crops, the soil wouldn't be polluted.",
+      "commonMistakes": [
+        "Dùng sai câu điều kiện loại 1 (don't use ... won't be) thay vì loại 2."
+      ],
+      "reviewSuggestions": []
+    },
+    {
+      "id": "sol-eng10-lqd-qt-2026-ck2-q16",
+      "questionId": "eng10-lqd-qt-2026-ck2-q16",
+      "recognition": "Biến đổi câu điều kiện phủ định \"If ... not\" sang \"Unless\".",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Áp dụng quy tắc Unless = If ... not",
+          "explanation": "Thay \"If he doesn't come\" bằng \"Unless he comes\" (bỏ phủ định \"doesn't\" và chia động từ \"come\" thêm \"-s\" theo chủ ngữ ngôi thứ 3 số ít \"he\"). Mệnh đề chính giữ nguyên \"he'll be punished\" (hoặc \"he will be punished\").",
+          "result": "Unless he comes to school on time, he'll be punished."
+        }
+      ],
+      "finalAnswer": "Unless he comes to school on time, he'll be punished.",
+      "commonMistakes": [
+        "Quên chia \"-s\" cho động từ \"comes\" hoặc giữ lại phủ định \"doesn't\" sau \"Unless\"."
+      ],
+      "reviewSuggestions": []
+    },
+    {
+      "id": "sol-eng10-lqd-qt-2026-ck2-q17",
+      "questionId": "eng10-lqd-qt-2026-ck2-q17",
+      "recognition": "Viết đoạn văn 100–120 từ nêu một vấn đề môi trường nghiêm trọng và đề xuất các giải pháp thực tế.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Lập dàn ý theo câu hỏi gợi ý",
+          "explanation": "- **Mở đoạn (Topic sentence):** Nêu rõ một vấn đề môi trường nghiêm trọng hiện nay (ví dụ: air pollution / plastic pollution / deforestation).\n- **Thân đoạn (Solutions):** Trình bày tối thiểu 2–3 giải pháp cụ thể kèm giải thích ngắn gọn (sử dụng giao thông công cộng/xe điện, siết quy định khí thải nhà máy, dùng năng lượng tái tạo, trồng thêm cây xanh...).\n- **Kết đoạn (Concluding sentence):** Nhấn mạnh tác động tích cực khi mọi người cùng hành động.\n*(Ghi chú: Tệp rubric trang 8 của trường giữ nguyên trọng số 0,4 – 0,2 – 0,4 nhưng phần mô tả Task Achievement bị dán nhầm nội dung đề khác \"80–100 từ; mô tả chương trình cộng đồng\". Hệ thống giữ đúng tỷ trọng 0,4 – 0,2 – 0,4 và căn chỉnh mô tả theo đúng yêu cầu Part 3 trên trang 3.)*",
+          "points": 0.4
+        },
+        {
+          "order": 2,
+          "title": "Đoạn văn mẫu tham khảo (106 từ)",
+          "explanation": "Air pollution is one of the most serious environmental problems nowadays, especially in big cities. To solve this issue, both governments and individuals should take practical actions. First, people should use public transport, bicycles, or electric vehicles instead of private motorbikes and cars to reduce exhaust fumes. Second, governments need to introduce stricter laws to control emissions from factories and encourage the use of clean, renewable energy such as solar and wind power. Finally, planting more trees in urban areas can help absorb harmful gases and improve air quality. If everyone works together, we can reduce air pollution and create a healthier environment for future generations.",
+          "points": 0.6,
+          "result": "106 words (nằm đúng trong khoảng 100–120 từ)"
+        }
+      ],
+      "finalAnswer": "Air pollution is one of the most serious environmental problems nowadays, especially in big cities. To solve this issue, both governments and individuals should take practical actions. First, people should use public transport, bicycles, or electric vehicles instead of private motorbikes and cars to reduce exhaust fumes. Second, governments need to introduce stricter laws to control emissions from factories and encourage the use of clean, renewable energy such as solar and wind power. Finally, planting more trees in urban areas can help absorb harmful gases and improve air quality. If everyone works together, we can reduce air pollution and create a healthier environment for future generations.",
+      "commonMistakes": [
+        "Chỉ kể tác hại mà quên trọng tâm đề bài là các giải pháp (solutions).",
+        "Viết quá ngắn (< 85 từ) hoặc vượt quá giới hạn từ, thiếu từ nối First / Second / Finally."
+      ],
+      "reviewSuggestions": [
+        "Ôn lại từ vựng Unit 9 (Protecting the Environment) và cấu trúc đề xuất giải pháp với should / need to / can."
+      ],
+      "rubric": [
+        {
+          "id": "lqd-qt-2026-q17-r1",
+          "description": "Task Achievement (Hoàn thành yêu cầu đề): Đoạn văn 100–120 từ; nêu rõ một vấn đề môi trường nghiêm trọng và đề xuất ≥2 giải pháp cụ thể, hợp lý.",
+          "points": 0.4,
+          "evidence": [
+            "Trả lời đúng 2 câu hỏi gợi ý: xác định rõ vấn đề môi trường và nêu từ 2 giải pháp khả thi trở lên."
+          ]
+        },
+        {
+          "id": "lqd-qt-2026-q17-r2",
+          "description": "Organization & Coherence (Bố cục & Mạch lạc): Có câu chủ đề, trình bày ý rõ ràng, logic, sử dụng liên kết/câu nối hợp lý, có câu kết luận.",
+          "points": 0.2,
+          "evidence": [
+            "Trình bày 1 đoạn văn mạch lạc, dùng từ nối tự nhiên (First, Second, Finally, If/Therefore...)."
+          ]
+        },
+        {
+          "id": "lqd-qt-2026-q17-r3",
+          "description": "Language Use (Ngôn ngữ): Từ vựng đa dạng, ngữ pháp chính xác (có thể mắc vài lỗi nhỏ nhưng không ảnh hưởng ý nghĩa), diễn đạt tự nhiên.",
+          "points": 0.4,
+          "evidence": [
+            "Sử dụng chính xác từ vựng chủ đề môi trường và cấu trúc câu gợi ý/nguyên nhân–kết quả."
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -17,6 +17,7 @@ import { Button } from '@/components/ui/button';
 import { Card, CardHeader, CardTitle, CardContent } from '@/components/ui/card';
 import { cn } from '@/utils/cn';
 import { buildCoursePath } from '@/utils/courseRoutes';
+import { inferAssessmentSemester } from '@/features/roadmap/examScopeModel';
 import {
   formatTime,
   formatCompletedDate,
@@ -50,8 +51,58 @@ import {
   Image as ImageIcon
 } from 'lucide-react';
 
-export type ExamTab = 'all' | 'diagnostic' | 'theory' | 'checkpoint' | 'midterm' | 'final';
-export type ExamOriginFilter = 'all' | 'system' | 'official_reference';
+export type ExamTab =
+  | 'all'
+  | 'diagnostic'
+  | 'theory'
+  | 'checkpoint'
+  | 'midterm1'
+  | 'final1'
+  | 'midterm2'
+  | 'final2'
+  | 'midterm'
+  | 'final';
+
+const EXAM_TAB_ORDER: readonly ExamTab[] = [
+  'all',
+  'diagnostic',
+  'theory',
+  'checkpoint',
+  'midterm1',
+  'final1',
+  'midterm2',
+  'final2',
+  'midterm',
+  'final',
+];
+
+const EXAM_TAB_LABELS: Record<ExamTab, string> = {
+  all: 'Tất cả',
+  diagnostic: 'Chẩn đoán',
+  theory: 'Lý thuyết',
+  checkpoint: 'Chuyên đề',
+  midterm1: 'Giữa kỳ I',
+  final1: 'Cuối kỳ I',
+  midterm2: 'Giữa kỳ II',
+  final2: 'Cuối kỳ II',
+  midterm: 'Giữa kỳ',
+  final: 'Cuối kỳ',
+};
+
+function matchesExamTab(exam: MockExam, tab: ExamTab): boolean {
+  if (tab === 'all') return true;
+  if (tab === 'diagnostic') return exam.kind === 'diagnostic';
+  if (tab === 'theory') return exam.focus === 'theory';
+  if (exam.focus === 'theory') return false;
+  if (tab === 'checkpoint') return exam.kind === 'module_checkpoint';
+  if (tab === 'midterm1') return exam.kind === 'midterm' && inferAssessmentSemester(exam) === 1;
+  if (tab === 'midterm2') return exam.kind === 'midterm' && inferAssessmentSemester(exam) === 2;
+  if (tab === 'midterm') return exam.kind === 'midterm' && inferAssessmentSemester(exam) === null;
+  if (tab === 'final1') return exam.kind === 'final' && inferAssessmentSemester(exam) === 1;
+  if (tab === 'final2') return exam.kind === 'final' && inferAssessmentSemester(exam) === 2;
+  if (tab === 'final') return exam.kind === 'final' && inferAssessmentSemester(exam) === null;
+  return true;
+}
 
 export interface ExamIntroViewProps {
   subjectLabel: string;
@@ -108,14 +159,12 @@ export const ExamIntroView: React.FC<ExamIntroViewProps> = ({
 }) => {
   const navigate = useNavigate();
   const [activeTab, setActiveTab] = useState<ExamTab>('all');
-  const [originFilter, setOriginFilter] = useState<ExamOriginFilter>('all');
   const [isPreviewModalOpen, setIsPreviewModalOpen] = useState(false);
   const [isSourceModalOpen, setIsSourceModalOpen] = useState(false);
 
   useEffect(() => {
     setIsPreviewModalOpen(false);
     setIsSourceModalOpen(false);
-    setOriginFilter('all');
   }, [selectedGrade, selectedSubject]);
 
   useEffect(() => {
@@ -126,50 +175,18 @@ export const ExamIntroView: React.FC<ExamIntroViewProps> = ({
     return mockExamsList.filter(exam => exam.subjectId === selectedSubject);
   }, [selectedSubject, mockExamsList]);
 
-  const hasProvincialExams = useMemo(() => {
-    return subjectExams.some(exam => exam.examOrigin === 'official_reference');
-  }, [subjectExams]);
-
-  const hasSystemExams = useMemo(() => {
-    return subjectExams.some(exam => exam.examOrigin !== 'official_reference');
-  }, [subjectExams]);
-
-  const hasBothExamOrigins = hasProvincialExams && hasSystemExams;
-
-  useEffect(() => {
-    if (!hasBothExamOrigins && originFilter !== 'all') {
-      setOriginFilter('all');
-    }
-  }, [hasBothExamOrigins, originFilter]);
-
   const availableTabs = useMemo<ExamTab[]>(() => {
-    const tabs: ExamTab[] = ['all'];
-    if (subjectExams.some(exam => exam.kind === 'diagnostic')) tabs.push('diagnostic');
-    if (subjectExams.some(exam => exam.focus === 'theory')) tabs.push('theory');
-    if (subjectExams.some(exam => exam.kind === 'module_checkpoint' && exam.focus !== 'theory')) tabs.push('checkpoint');
-    if (subjectExams.some(exam => exam.kind === 'midterm' && exam.focus !== 'theory')) tabs.push('midterm');
-    if (subjectExams.some(exam => exam.kind === 'final' && exam.focus !== 'theory')) tabs.push('final');
-    return tabs;
+    return EXAM_TAB_ORDER.filter(tab => tab === 'all' || subjectExams.some(exam => matchesExamTab(exam, tab)));
   }, [subjectExams]);
 
   useEffect(() => {
     if (!availableTabs.includes(activeTab)) setActiveTab('all');
   }, [activeTab, availableTabs]);
 
-  // Lọc đề thi theo tab đang chọn và nguồn đề
+  // Lọc đề thi theo tab kỳ kiểm tra đang chọn
   const filteredExams = useMemo(() => {
-    return subjectExams.filter(exam => {
-      if (originFilter === 'official_reference' && exam.examOrigin !== 'official_reference') return false;
-      if (originFilter === 'system' && exam.examOrigin === 'official_reference') return false;
-      if (activeTab === 'all') return true;
-      if (activeTab === 'diagnostic') return exam.kind === 'diagnostic';
-      if (activeTab === 'theory') return exam.focus === 'theory';
-      if (activeTab === 'checkpoint') return exam.kind === 'module_checkpoint' && exam.focus !== 'theory';
-      if (activeTab === 'midterm') return exam.kind === 'midterm' && exam.focus !== 'theory';
-      if (activeTab === 'final') return exam.kind === 'final' && exam.focus !== 'theory';
-      return true;
-    });
-  }, [subjectExams, activeTab, originFilter]);
+    return subjectExams.filter(exam => matchesExamTab(exam, activeTab));
+  }, [subjectExams, activeTab]);
 
   // Gộp các đề thi song song (cùng parallelFormGroup hoặc cùng bộ đề mã A/B) mà không cần nhồi tên trường vào title
   const groupedExams = useMemo(() => {
@@ -384,25 +401,7 @@ export const ExamIntroView: React.FC<ExamIntroViewProps> = ({
         {/* Lọc đề thi theo Tab với Count badge */}
         <div role="tablist" aria-label="Lọc loại bài kiểm tra" className="flex items-center gap-2 overflow-x-auto no-scrollbar whitespace-nowrap pb-1 justify-start scroll-smooth pt-1">
           {availableTabs.map(tab => {
-            const tabLabels: Record<ExamTab, string> = {
-              all: 'Tất cả',
-              diagnostic: 'Chẩn đoán',
-              theory: 'Lý thuyết',
-              checkpoint: 'Chuyên đề',
-              midterm: 'Giữa kỳ',
-              final: 'Cuối kỳ'
-            };
-            const count = tab === 'all'
-              ? subjectExams.length
-              : tab === 'diagnostic'
-                ? subjectExams.filter(e => e.kind === 'diagnostic').length
-                : tab === 'theory'
-                  ? subjectExams.filter(e => e.focus === 'theory').length
-                  : tab === 'checkpoint'
-                    ? subjectExams.filter(e => e.kind === 'module_checkpoint' && e.focus !== 'theory').length
-                    : tab === 'midterm'
-                      ? subjectExams.filter(e => e.kind === 'midterm' && e.focus !== 'theory').length
-                      : subjectExams.filter(e => e.kind === 'final' && e.focus !== 'theory').length;
+            const count = subjectExams.filter(e => matchesExamTab(e, tab)).length;
             const isActive = activeTab === tab;
             return (
               <button
@@ -418,7 +417,7 @@ export const ExamIntroView: React.FC<ExamIntroViewProps> = ({
                     : 'bg-secondary/60 text-muted-foreground hover:text-foreground hover:bg-secondary border border-border/50'
                 )}
               >
-                <span>{tabLabels[tab]}</span>
+                <span>{EXAM_TAB_LABELS[tab]}</span>
                 <span className={cn(
                   'text-[10px] px-1.5 py-0.2 rounded-full font-bold',
                   isActive ? 'bg-primary-foreground/20 text-primary-foreground' : 'bg-background/80 text-muted-foreground'
@@ -429,49 +428,6 @@ export const ExamIntroView: React.FC<ExamIntroViewProps> = ({
             );
           })}
         </div>
-
-        {hasBothExamOrigins && (
-          <div className="flex flex-wrap items-center gap-2 pt-0.5">
-            <span className="text-[11px] font-bold text-muted-foreground uppercase tracking-wider mr-1">Nguồn đề:</span>
-            {([
-              { id: 'all', label: 'Tất cả nguồn', count: subjectExams.length },
-              {
-                id: 'official_reference',
-                label: 'Đề Sở GD&ĐT / Trường',
-                count: subjectExams.filter(e => e.examOrigin === 'official_reference').length
-              },
-              {
-                id: 'system',
-                label: 'Đề chuẩn luyện tập',
-                count: subjectExams.filter(e => e.examOrigin !== 'official_reference').length
-              }
-            ] as const).map(item => {
-              const active = originFilter === item.id;
-              return (
-                <button
-                  key={item.id}
-                  type="button"
-                  onClick={() => setOriginFilter(item.id)}
-                  className={cn(
-                    'px-3 py-1.5 rounded-lg text-xs font-bold transition-all cursor-pointer inline-flex items-center gap-1.5 border',
-                    active
-                      ? 'bg-emerald-600 text-white border-emerald-600 shadow-2xs'
-                      : 'bg-card text-muted-foreground hover:text-foreground border-border/70'
-                  )}
-                >
-                  {item.id === 'official_reference' && <MapPin size={12} />}
-                  <span>{item.label}</span>
-                  <span className={cn(
-                    'text-[10px] px-1.5 rounded-full font-extrabold',
-                    active ? 'bg-white/20 text-white' : 'bg-secondary text-muted-foreground'
-                  )}>
-                    {item.count}
-                  </span>
-                </button>
-              );
-            })}
-          </div>
-        )}
       </div>
 
       {/* Main Layout 2-Column */}
