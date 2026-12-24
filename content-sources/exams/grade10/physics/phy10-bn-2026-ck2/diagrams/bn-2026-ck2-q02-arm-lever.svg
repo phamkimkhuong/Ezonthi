@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 220" width="460" height="220" font-family="Arial, Helvetica, sans-serif">
+  <defs>
+    <marker id="arrowRed" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M0,1 L9,5 L0,9 Z" fill="#dc2626"/>
+    </marker>
+    <marker id="arrowDark" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M0,1 L9,5 L0,9 Z" fill="#0f172a"/>
+    </marker>
+    <marker id="arrowSmall" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse">
+      <path d="M0,1.5 L8,5 L0,8.5 Z" fill="#475569"/>
+    </marker>
+  </defs>
+
+  <rect width="460" height="220" fill="#ffffff" rx="8" stroke="#cbd5e1" stroke-width="1"/>
+
+  <!-- Upper arm (stylized) -->
+  <path d="M62,22 L62,102 C62,118 72,126 88,126 L124,126 L124,84 L106,84 C102,84 100,80 100,74 L100,22 Z" fill="#f3d3bd" stroke="#8b5e3c" stroke-width="1.5"/>
+
+  <!-- Biceps muscle contour -->
+  <path d="M100,32 C118,38 126,64 122,92 C114,96 104,96 100,86 Z" fill="#e07a6f" fill-opacity="0.72" stroke="#991b1b" stroke-width="1.3"/>
+  <!-- Tendon to forearm -->
+  <path d="M114,88 L124,108" stroke="#f8fafc" stroke-width="4" stroke-linecap="round"/>
+
+  <!-- Forearm -->
+  <path d="M88,92 L316,96 L316,122 L88,126 C70,126 62,118 62,109 C62,99 72,92 88,92 Z" fill="#f3d3bd" stroke="#8b5e3c" stroke-width="1.5"/>
+
+  <!-- Radius/Ulna subtle bone axis -->
+  <line x1="88" y1="110" x2="310" y2="109" stroke="#cbd5e1" stroke-width="2" stroke-dasharray="4 3"/>
+
+  <!-- Hand cradling ball -->
+  <path d="M312,96 C324,96 336,104 352,112 C372,119 384,112 390,104 C394,100 398,104 394,112 C384,126 364,132 340,128 C328,126 318,122 312,122 Z" fill="#f3d3bd" stroke="#8b5e3c" stroke-width="1.5"/>
+
+  <!-- Ball held in hand -->
+  <circle cx="358" cy="88" r="24" fill="#dbeafe" stroke="#1e40af" stroke-width="1.8"/>
+  <path d="M342,76 C348,68 360,68 366,72" fill="none" stroke="#93c5fd" stroke-width="2" stroke-linecap="round"/>
+
+  <!-- Elbow pivot marker -->
+  <circle cx="88" cy="110" r="5" fill="#0f172a"/>
+  <circle cx="88" cy="110" r="9" fill="none" stroke="#0f172a" stroke-width="1.2" stroke-dasharray="2.5 2"/>
+  <line x1="80" y1="117" x2="54" y2="148" stroke="#475569" stroke-width="1.2"/>
+  <text x="50" y="164" font-size="12" font-weight="700" fill="#0f172a" text-anchor="middle">Khớp</text>
+  <text x="50" y="180" font-size="12" font-weight="700" fill="#0f172a" text-anchor="middle">khuỷu tay</text>
+
+  <!-- Force F_M (upward at biceps insertion) -->
+  <line x1="128" y1="108" x2="128" y2="26" stroke="#dc2626" stroke-width="2.6" marker-end="url(#arrowRed)"/>
+  <circle cx="128" cy="108" r="3" fill="#dc2626"/>
+  <!-- Label F_M with vector arrow -->
+  <text x="144" y="42" font-size="13" font-style="italic" font-weight="700" fill="#dc2626">F</text>
+  <text x="153" y="46" font-size="11" font-weight="700" fill="#dc2626">M</text>
+  <line x1="143" y1="29" x2="155" y2="29" stroke="#dc2626" stroke-width="1.2" marker-end="url(#arrowRed)"/>
+  <text x="166" y="42" font-size="12" fill="#1e293b">(Lực giữ của</text>
+  <text x="166" y="57" font-size="12" fill="#1e293b">búi cơ tay)</text>
+
+  <!-- Force P (downward at forearm center of mass) -->
+  <line x1="214" y1="110" x2="214" y2="162" stroke="#0f172a" stroke-width="2.4" marker-end="url(#arrowDark)"/>
+  <circle cx="214" cy="110" r="3" fill="#0f172a"/>
+  <!-- Label P with vector arrow -->
+  <text x="114" y="156" font-size="13" font-style="italic" font-weight="700" fill="#0f172a">P</text>
+  <line x1="113" y1="142" x2="124" y2="142" stroke="#0f172a" stroke-width="1.1" marker-end="url(#arrowDark)"/>
+  <text x="128" y="156" font-size="11.5" fill="#1e293b">(Trọng lực tác</text>
+  <text x="110" y="172" font-size="11.5" fill="#1e293b">dụng lên bàn tay</text>
+  <text x="122" y="187" font-size="11.5" fill="#1e293b">và cẳng tay)</text>
+
+  <!-- Force N (downward at palm from ball) -->
+  <line x1="358" y1="112" x2="358" y2="164" stroke="#0f172a" stroke-width="2.4" marker-end="url(#arrowDark)"/>
+  <circle cx="358" cy="112" r="3" fill="#0f172a"/>
+  <!-- Label N with vector arrow -->
+  <text x="256" y="156" font-size="13" font-style="italic" font-weight="700" fill="#0f172a">N</text>
+  <line x1="255" y1="142" x2="267" y2="142" stroke="#0f172a" stroke-width="1.1" marker-end="url(#arrowDark)"/>
+  <text x="272" y="156" font-size="11.5" fill="#1e293b">(Áp lực do vật</text>
+  <text x="266" y="172" font-size="11.5" fill="#1e293b">tác dụng lên</text>
+  <text x="274" y="187" font-size="11.5" fill="#1e293b">bàn tay)</text>
+
+  <!-- Moment arm subtle ticks below elbow? Keep clean matching original -->
+  <text x="230" y="210" font-size="11" fill="#475569" text-anchor="middle">Sơ đồ lực tác dụng lên cẳng tay và bàn tay</text>
+</svg>

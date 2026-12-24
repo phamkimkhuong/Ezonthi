@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 265" width="400" height="265" font-family="Arial, Helvetica, sans-serif">
+  <defs>
+    <marker id="arrBlk" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M0,1 L9,5 L0,9 Z" fill="#0f172a"/>
+    </marker>
+    <marker id="arrBlue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M0,1 L9,5 L0,9 Z" fill="#1d4ed8"/>
+    </marker>
+    <marker id="arrRed" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M0,1 L9,5 L0,9 Z" fill="#dc2626"/>
+    </marker>
+  </defs>
+
+  <rect width="400" height="265" fill="#ffffff" rx="8" stroke="#cbd5e1" stroke-width="1"/>
+
+  <!-- Ground / horizontal reference -->
+  <line x1="36" y1="210" x2="352" y2="210" stroke="#64748b" stroke-width="1.3" stroke-dasharray="5 3"/>
+
+  <!-- Banked road wedge (slope angle ~16 deg) -->
+  <polygon points="48,210 342,126 342,210" fill="#e2e8f0" stroke="#475569" stroke-width="1.5"/>
+  <line x1="48" y1="210" x2="342" y2="126" stroke="#0f172a" stroke-width="2.6"/>
+  <text x="276" y="168" font-size="12" font-weight="600" fill="#334155" transform="rotate(-16 276 168)">Mặt đường</text>
+
+  <!-- Stylized car rear view rotated -16 deg on road -->
+  <g transform="translate(206, 134) rotate(-16)">
+    <!-- Wheels -->
+    <rect x="-38" y="14" width="16" height="19" rx="3" fill="#1e293b"/>
+    <rect x="22" y="14" width="16" height="19" rx="3" fill="#1e293b"/>
+    <!-- Car body -->
+    <rect x="-44" y="-8" width="88" height="28" rx="6" fill="#cbd5e1" stroke="#334155" stroke-width="1.6"/>
+    <!-- Cabin -->
+    <path d="M-32,-8 L-22,-28 L22,-28 L32,-8 Z" fill="#e2e8f0" stroke="#334155" stroke-width="1.6"/>
+    <!-- Rear window -->
+    <path d="M-24,-10 L-17,-23 L17,-23 L24,-10 Z" fill="#93c5fd" stroke="#334155" stroke-width="1.1"/>
+    <!-- Taillights -->
+    <rect x="-40" y="-1" width="14" height="7" rx="2" fill="#ef4444"/>
+    <rect x="26" y="-1" width="14" height="7" rx="2" fill="#ef4444"/>
+    <!-- License plate -->
+    <rect x="-12" y="6" width="24" height="9" rx="1.5" fill="#f8fafc" stroke="#475569" stroke-width="1"/>
+  </g>
+
+  <!-- Center of mass dot -->
+  <circle cx="206" cy="134" r="3.5" fill="#0f172a"/>
+
+  <!-- Normal force N: perpendicular to 16-deg slope => direction (-sin16, -cos16) = (-0.276, -0.961) -->
+  <line x1="206" y1="134" x2="181" y2="48" stroke="#1d4ed8" stroke-width="2.5" marker-end="url(#arrBlue)"/>
+  <!-- Label N -->
+  <text x="200" y="34" font-size="13" font-style="italic" font-weight="700" fill="#1d4ed8">N</text>
+  <line x1="199" y1="21" x2="211" y2="21" stroke="#1d4ed8" stroke-width="1.2" marker-end="url(#arrBlue)"/>
+  <text x="215" y="34" font-size="12" fill="#1e293b">(Phản lực do mặt</text>
+  <text x="200" y="50" font-size="12" fill="#1e293b">đường tác dụng lên xe)</text>
+
+  <!-- Weight P: straight down -->
+  <line x1="206" y1="134" x2="206" y2="244" stroke="#0f172a" stroke-width="2.5" marker-end="url(#arrBlk)"/>
+  <!-- Label P -->
+  <text x="218" y="226" font-size="13" font-style="italic" font-weight="700" fill="#0f172a">P</text>
+  <line x1="217" y1="213" x2="229" y2="213" stroke="#0f172a" stroke-width="1.2" marker-end="url(#arrBlk)"/>
+  <text x="233" y="226" font-size="12" fill="#1e293b">(Trọng lực tác</text>
+  <text x="218" y="242" font-size="12" fill="#1e293b">dụng lên xe)</text>
+
+  <!-- Friction F_mst: down along the banked slope (-cos16, +sin16) = (-0.961, +0.276) -->
+  <line x1="176" y1="173" x2="110" y2="192" stroke="#dc2626" stroke-width="2.5" marker-end="url(#arrRed)"/>
+  <!-- Label F_mst -->
+  <text x="32" y="128" font-size="13" font-style="italic" font-weight="700" fill="#dc2626">F</text>
+  <text x="41" y="132" font-size="10.5" font-weight="700" fill="#dc2626">mst</text>
+  <line x1="31" y1="115" x2="46" y2="115" stroke="#dc2626" stroke-width="1.2" marker-end="url(#arrRed)"/>
+  <text x="64" y="128" font-size="12" fill="#1e293b">(Lực ma sát</text>
+  <text x="32" y="144" font-size="12" fill="#1e293b">tác dụng lên xe)</text>
+  <line x1="94" y1="149" x2="128" y2="180" stroke="#94a3b8" stroke-width="1" stroke-dasharray="2.5 2"/>
+</svg>

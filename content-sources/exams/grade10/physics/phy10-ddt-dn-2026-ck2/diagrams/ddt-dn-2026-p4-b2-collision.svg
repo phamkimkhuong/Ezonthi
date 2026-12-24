@@ -1,0 +1,104 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 215" width="640" height="215" role="img" aria-label="Hình 19.4. Ô tô con khối lượng 1500 kg chạy tốc độ 20 m/s va chạm mềm vào đuôi xe tải khối lượng 6000 kg chạy cùng chiều tốc độ 15 m/s">
+  <defs>
+    <marker id="arr-blue" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 0 1.2 L 9 5 L 0 8.8 z" fill="#2563eb"/>
+    </marker>
+    <marker id="arr-emerald" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 0 1.2 L 9 5 L 0 8.8 z" fill="#059669"/>
+    </marker>
+    <marker id="arr-slate" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto">
+      <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="#334155"/>
+    </marker>
+  </defs>
+  <rect width="640" height="215" rx="10" fill="#ffffff"/>
+  <rect x="10" y="10" width="620" height="195" rx="8" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+
+  <!-- Positive direction axis -->
+  <line x1="255" y1="30" x2="385" y2="30" stroke="#334155" stroke-width="1.8" marker-end="url(#arr-slate)"/>
+  <text x="394" y="34" font-family="Arial,sans-serif" font-size="12" font-weight="700" fill="#334155">Chiều dương (+)</text>
+
+  <!-- Vertical separator -->
+  <line x1="320" y1="46" x2="320" y2="178" stroke="#cbd5e1" stroke-width="1.2" stroke-dasharray="4 4"/>
+
+  <!-- === LEFT PANEL: TRƯỚC VA CHẠM === -->
+  <!-- Road -->
+  <line x1="28" y1="142" x2="302" y2="142" stroke="#475569" stroke-width="2.5"/>
+
+  <!-- Car (left) -->
+  <g transform="translate(46, 98)">
+    <!-- Body -->
+    <path d="M 4 32 L 4 22 Q 5 18 10 18 L 22 18 L 32 6 Q 35 3 40 3 L 62 3 Q 67 3 70 6 L 78 18 L 90 18 Q 95 19 95 24 L 95 32 Z" fill="#e0f2fe" stroke="#0f172a" stroke-width="1.8" stroke-linejoin="round"/>
+    <!-- Windows -->
+    <path d="M 35 8 L 26 18 L 49 18 L 49 8 Z" fill="#bae6fd" stroke="#334155" stroke-width="1"/>
+    <path d="M 53 8 L 53 18 L 73 18 L 66 8 Z" fill="#bae6fd" stroke="#334155" stroke-width="1"/>
+    <!-- Wheels -->
+    <circle cx="24" cy="34" r="8" fill="#334155" stroke="#0f172a" stroke-width="1.5"/>
+    <circle cx="24" cy="34" r="3" fill="#e2e8f0"/>
+    <circle cx="74" cy="34" r="8" fill="#334155" stroke="#0f172a" stroke-width="1.5"/>
+    <circle cx="74" cy="34" r="3" fill="#e2e8f0"/>
+  </g>
+  <!-- Car velocity arrow -->
+  <line x1="62" y1="78" x2="128" y2="78" stroke="#2563eb" stroke-width="2.4" marker-end="url(#arr-blue)"/>
+  <text x="95" y="70" text-anchor="middle" font-family="Arial,sans-serif" font-size="11.5" font-weight="700" fill="#2563eb">v<tspan dy="2" font-size="9.5">1</tspan><tspan dy="-2"> = 20 m/s</tspan></text>
+  <text x="95" y="92" text-anchor="middle" font-family="Arial,sans-serif" font-size="11" fill="#334155">m<tspan dy="2" font-size="9">1</tspan><tspan dy="-2"> = 1500 kg</tspan></text>
+
+  <!-- Truck (right) -->
+  <g transform="translate(178, 76)">
+    <!-- Cargo box -->
+    <rect x="0" y="6" width="76" height="46" rx="3" fill="#e2e8f0" stroke="#0f172a" stroke-width="1.8"/>
+    <line x1="0" y1="36" x2="76" y2="36" stroke="#94a3b8" stroke-width="1.2"/>
+    <!-- Cab -->
+    <path d="M 76 18 L 96 18 Q 101 18 104 23 L 109 35 L 109 52 L 76 52 Z" fill="#cbd5e1" stroke="#0f172a" stroke-width="1.8" stroke-linejoin="round"/>
+    <!-- Windshield -->
+    <path d="M 81 22 L 95 22 Q 98 22 99 25 L 103 34 L 81 34 Z" fill="#bae6fd" stroke="#334155" stroke-width="1"/>
+    <!-- Chassis -->
+    <rect x="0" y="52" width="110" height="5" fill="#475569"/>
+    <!-- Wheels -->
+    <circle cx="24" cy="56" r="8.5" fill="#334155" stroke="#0f172a" stroke-width="1.5"/>
+    <circle cx="24" cy="56" r="3" fill="#e2e8f0"/>
+    <circle cx="92" cy="56" r="8.5" fill="#334155" stroke="#0f172a" stroke-width="1.5"/>
+    <circle cx="92" cy="56" r="3" fill="#e2e8f0"/>
+  </g>
+  <!-- Truck velocity arrow -->
+  <line x1="204" y1="62" x2="256" y2="62" stroke="#2563eb" stroke-width="2.4" marker-end="url(#arr-blue)"/>
+  <text x="230" y="55" text-anchor="middle" font-family="Arial,sans-serif" font-size="11.5" font-weight="700" fill="#2563eb">v<tspan dy="2" font-size="9.5">2</tspan><tspan dy="-2"> = 15 m/s</tspan></text>
+  <text x="216" y="102" text-anchor="middle" font-family="Arial,sans-serif" font-size="11" font-weight="600" fill="#334155">m<tspan dy="2" font-size="9">2</tspan><tspan dy="-2"> = 6000 kg</tspan></text>
+
+  <text x="165" y="164" text-anchor="middle" font-family="Arial,sans-serif" font-size="12.5" font-style="italic" font-weight="600" fill="#0f172a">Trước va chạm</text>
+
+  <!-- === RIGHT PANEL: SAU VA CHẠM === -->
+  <!-- Road -->
+  <line x1="338" y1="142" x2="612" y2="142" stroke="#475569" stroke-width="2.5"/>
+
+  <!-- Car attached to truck rear -->
+  <g transform="translate(366, 98)">
+    <path d="M 4 32 L 4 22 Q 5 18 10 18 L 22 18 L 32 6 Q 35 3 40 3 L 62 3 Q 67 3 70 6 L 78 18 L 90 18 Q 95 19 95 24 L 95 32 Z" fill="#e0f2fe" stroke="#0f172a" stroke-width="1.8" stroke-linejoin="round"/>
+    <path d="M 35 8 L 26 18 L 49 18 L 49 8 Z" fill="#bae6fd" stroke="#334155" stroke-width="1"/>
+    <path d="M 53 8 L 53 18 L 73 18 L 66 8 Z" fill="#bae6fd" stroke="#334155" stroke-width="1"/>
+    <circle cx="24" cy="34" r="8" fill="#334155" stroke="#0f172a" stroke-width="1.5"/>
+    <circle cx="24" cy="34" r="3" fill="#e2e8f0"/>
+    <circle cx="74" cy="34" r="8" fill="#334155" stroke="#0f172a" stroke-width="1.5"/>
+    <circle cx="74" cy="34" r="3" fill="#e2e8f0"/>
+  </g>
+  <!-- Truck touching car front (366 + 95 = 461) -->
+  <g transform="translate(461, 76)">
+    <rect x="0" y="6" width="76" height="46" rx="3" fill="#e2e8f0" stroke="#0f172a" stroke-width="1.8"/>
+    <line x1="0" y1="36" x2="76" y2="36" stroke="#94a3b8" stroke-width="1.2"/>
+    <path d="M 76 18 L 96 18 Q 101 18 104 23 L 109 35 L 109 52 L 76 52 Z" fill="#cbd5e1" stroke="#0f172a" stroke-width="1.8" stroke-linejoin="round"/>
+    <path d="M 81 22 L 95 22 Q 98 22 99 25 L 103 34 L 81 34 Z" fill="#bae6fd" stroke="#334155" stroke-width="1"/>
+    <rect x="0" y="52" width="110" height="5" fill="#475569"/>
+    <circle cx="24" cy="56" r="8.5" fill="#334155" stroke="#0f172a" stroke-width="1.5"/>
+    <circle cx="24" cy="56" r="3" fill="#e2e8f0"/>
+    <circle cx="92" cy="56" r="8.5" fill="#334155" stroke="#0f172a" stroke-width="1.5"/>
+    <circle cx="92" cy="56" r="3" fill="#e2e8f0"/>
+  </g>
+  <!-- Combined velocity arrow -->
+  <line x1="432" y1="62" x2="508" y2="62" stroke="#059669" stroke-width="2.5" marker-end="url(#arr-emerald)"/>
+  <text x="470" y="55" text-anchor="middle" font-family="Arial,sans-serif" font-size="12" font-weight="700" fill="#059669">v = ?</text>
+  <text x="499" y="102" text-anchor="middle" font-family="Arial,sans-serif" font-size="11" font-weight="600" fill="#334155">m<tspan dy="2" font-size="9">1</tspan><tspan dy="-2"> + m</tspan><tspan dy="2" font-size="9">2</tspan></text>
+
+  <text x="475" y="164" text-anchor="middle" font-family="Arial,sans-serif" font-size="12.5" font-style="italic" font-weight="600" fill="#0f172a">Sau va chạm</text>
+
+  <!-- Figure caption -->
+  <text x="320" y="192" text-anchor="middle" font-family="Arial,sans-serif" font-size="12" font-weight="700" fill="#0f172a">Hình 19.4. <tspan font-weight="400" font-style="italic">Ô tô con va chạm vào xe tải</tspan></text>
+</svg>

@@ -1,0 +1,1333 @@
+{
+  "schemaVersion": "1.0.0",
+  "exam": {
+    "id": "phy10-hn-dn-2025-ck2",
+    "subjectId": "physics",
+    "title": "Kiểm tra Cuối học kỳ II",
+    "duration": 45,
+    "kind": "final",
+    "focus": "mixed",
+    "semester": 2,
+    "province": "Đà Nẵng",
+    "sourceOrganization": "Trường THPT Hồ Nghinh",
+    "academicYear": "2024–2025",
+    "examOrigin": "official_reference",
+    "scopeTopicIds": [
+      "phy10-t2",
+      "phy10-t3",
+      "phy10-t4",
+      "phy10-t5"
+    ],
+    "totalPoints": 10,
+    "formCode": "101",
+    "blueprintId": "phy10-blueprint-hn-dn-2025-ck2",
+    "assessmentVersion": "1.0.0",
+    "resultReleasePolicy": "after_submit",
+    "sourceDocuments": [
+      {
+        "id": "page-1",
+        "label": "Trang 1",
+        "path": "exams/grade10/physics/phy10-hn-dn-2025-ck2/page-1.webp",
+        "kind": "exam_page",
+        "pageNumber": 1
+      },
+      {
+        "id": "page-2",
+        "label": "Trang 2",
+        "path": "exams/grade10/physics/phy10-hn-dn-2025-ck2/page-2.webp",
+        "kind": "exam_page",
+        "pageNumber": 2
+      }
+    ],
+    "instructions": [
+      "Thời gian làm bài: 45 phút (Đề chính thức — Mã đề 101).",
+      "Phần I (3,0 điểm): 12 câu trắc nghiệm nhiều phương án lựa chọn (0,25 điểm/câu).",
+      "Phần II (2,0 điểm): 2 câu trắc nghiệm Đúng/Sai (1,0 điểm/câu; chọn Đúng/Sai độc lập từng ý).",
+      "Phần III (2,0 điểm): 4 câu trắc nghiệm trả lời ngắn (0,5 điểm/câu).",
+      "Phần IV (3,0 điểm): 2 câu Tự luận (Câu 1: 1,0 điểm; Câu 2: 2,0 điểm — trình bày ra giấy rồi đối chiếu hướng dẫn chấm sau khi nộp bài)."
+    ],
+    "questionIds": [
+      "phy10-hn-dn-2025-ck2-q01",
+      "phy10-hn-dn-2025-ck2-q02",
+      "phy10-hn-dn-2025-ck2-q03",
+      "phy10-hn-dn-2025-ck2-q04",
+      "phy10-hn-dn-2025-ck2-q05",
+      "phy10-hn-dn-2025-ck2-q06",
+      "phy10-hn-dn-2025-ck2-q07",
+      "phy10-hn-dn-2025-ck2-q08",
+      "phy10-hn-dn-2025-ck2-q09",
+      "phy10-hn-dn-2025-ck2-q10",
+      "phy10-hn-dn-2025-ck2-q11",
+      "phy10-hn-dn-2025-ck2-q12",
+      "phy10-hn-dn-2025-ck2-q13",
+      "phy10-hn-dn-2025-ck2-q14",
+      "phy10-hn-dn-2025-ck2-q15",
+      "phy10-hn-dn-2025-ck2-q16",
+      "phy10-hn-dn-2025-ck2-q17",
+      "phy10-hn-dn-2025-ck2-q18",
+      "phy10-hn-dn-2025-ck2-q19",
+      "phy10-hn-dn-2025-ck2-q20"
+    ],
+    "createdAt": "2026-12-24T00:00:00.000Z",
+    "dataSource": "r2",
+    "externalDataPath": "exams/grade10/physics/phy10-hn-dn-2025-ck2/exam.json"
+  },
+  "blueprint": {
+    "id": "phy10-blueprint-hn-dn-2025-ck2",
+    "subjectId": "physics",
+    "title": "Đề kiểm tra Cuối học kỳ II – THPT Hồ Nghinh, Đà Nẵng (2024–2025)",
+    "kind": "final",
+    "focus": "mixed",
+    "semester": 2,
+    "duration": 45,
+    "totalPoints": 10,
+    "scopeTopicIds": [
+      "phy10-t2",
+      "phy10-t3",
+      "phy10-t4",
+      "phy10-t5"
+    ],
+    "topicWeights": {
+      "phy10-t2": 0.15,
+      "phy10-t3": 0.475,
+      "phy10-t4": 0.275,
+      "phy10-t5": 0.1
+    },
+    "outcomeIds": [
+      "PHY10-M2-O01",
+      "PHY10-M2-O12",
+      "PHY10-M2-O13",
+      "PHY10-M3-O02",
+      "PHY10-M3-O03",
+      "PHY10-M3-O04",
+      "PHY10-M3-O05",
+      "PHY10-M3-O06",
+      "PHY10-M3-O07",
+      "PHY10-M4-O01",
+      "PHY10-M4-O03",
+      "PHY10-M4-O04",
+      "PHY10-M4-O06",
+      "PHY10-M5-O02",
+      "PHY10-M5-O04"
+    ],
+    "competencyWeights": {
+      "physical_cognition": 0.3,
+      "physical_application": 0.7
+    },
+    "difficultyWeights": {
+      "easy": 0.45,
+      "medium": 0.35,
+      "hard": 0.2
+    },
+    "sections": [
+      {
+        "id": "mcq",
+        "title": "Phần I. Trắc nghiệm nhiều phương án lựa chọn",
+        "itemCount": 12,
+        "points": 3,
+        "responseType": "multiple_choice"
+      },
+      {
+        "id": "tf",
+        "title": "Phần II. Trắc nghiệm Đúng/Sai",
+        "itemCount": 2,
+        "points": 2,
+        "responseType": "true_false_cluster"
+      },
+      {
+        "id": "short",
+        "title": "Phần III. Trắc nghiệm trả lời ngắn",
+        "itemCount": 4,
+        "points": 2,
+        "responseType": "short_answer"
+      },
+      {
+        "id": "essay",
+        "title": "Phần IV. Tự luận",
+        "itemCount": 2,
+        "points": 3,
+        "responseType": "constructed_response"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "phy10-hn-dn-2025-ck2-q01",
+      "subjectId": "physics",
+      "topicId": "phy10-t4",
+      "questionTypeId": "phy10-qt46",
+      "content": "Dụng cụ thí nghiệm nào sau đây sử dụng để xác định động lượng của vật trước và sau va chạm?",
+      "options": [
+        "A. Ampe kế.",
+        "B. Đồng hồ đo thời gian hiện số.",
+        "C. Vôn kế.",
+        "D. Lực kế."
+      ],
+      "responseType": "single_choice",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Đà Nẵng",
+      "year": 2025,
+      "correctAnswer": "B",
+      "acceptedAnswers": [
+        "B",
+        "b"
+      ],
+      "validatorType": "choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "PHY10-M4-O06"
+      ],
+      "competency": "physical_cognition",
+      "cognitiveLevel": "recognition",
+      "estimatedSeconds": 40
+    },
+    {
+      "id": "phy10-hn-dn-2025-ck2-q02",
+      "subjectId": "physics",
+      "topicId": "phy10-t3",
+      "questionTypeId": "phy10-qt37",
+      "content": "Một vật được thả rơi tự do, trong quá trình rơi",
+      "options": [
+        "A. động năng của vật không đổi.",
+        "B. tổng động năng và thế năng của vật không thay đổi.",
+        "C. tổng động năng và thế năng của vật luôn thay đổi.",
+        "D. thế năng của vật không đổi."
+      ],
+      "responseType": "single_choice",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Đà Nẵng",
+      "year": 2025,
+      "correctAnswer": "B",
+      "acceptedAnswers": [
+        "B",
+        "b"
+      ],
+      "validatorType": "choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "PHY10-M3-O07"
+      ],
+      "competency": "physical_cognition",
+      "cognitiveLevel": "recognition",
+      "estimatedSeconds": 40
+    },
+    {
+      "id": "phy10-hn-dn-2025-ck2-q03",
+      "subjectId": "physics",
+      "topicId": "phy10-t3",
+      "questionTypeId": "phy10-qt32",
+      "content": "Một lực tác dụng vào một vật nhưng vật đó không chuyển động. Điều này có nghĩa là",
+      "options": [
+        "A. lực không sinh công.",
+        "B. lực đã sinh công dương.",
+        "C. lực đã sinh công.",
+        "D. lực đã sinh công âm."
+      ],
+      "responseType": "single_choice",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Đà Nẵng",
+      "year": 2025,
+      "correctAnswer": "A",
+      "acceptedAnswers": [
+        "A",
+        "a"
+      ],
+      "validatorType": "choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "PHY10-M3-O02"
+      ],
+      "competency": "physical_cognition",
+      "cognitiveLevel": "recognition",
+      "estimatedSeconds": 40
+    },
+    {
+      "id": "phy10-hn-dn-2025-ck2-q04",
+      "subjectId": "physics",
+      "topicId": "phy10-t4",
+      "questionTypeId": "phy10-qt42",
+      "content": "Động lượng của hệ vật nào sau đây được bảo toàn?",
+      "options": [
+        "A. Hệ vật chịu thêm tác dụng của ngoại lực.",
+        "B. Bất cứ khi nào.",
+        "C. Hệ vật vừa có ngoại lực và nội lực tác dụng.",
+        "D. Hệ kín."
+      ],
+      "responseType": "single_choice",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Đà Nẵng",
+      "year": 2025,
+      "correctAnswer": "D",
+      "acceptedAnswers": [
+        "D",
+        "d"
+      ],
+      "validatorType": "choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "PHY10-M4-O03"
+      ],
+      "competency": "physical_cognition",
+      "cognitiveLevel": "recognition",
+      "estimatedSeconds": 40
+    },
+    {
+      "id": "phy10-hn-dn-2025-ck2-q05",
+      "subjectId": "physics",
+      "topicId": "phy10-t5",
+      "questionTypeId": "phy10-qt51",
+      "content": "Vectơ lực hướng tâm trong chuyển động tròn đều",
+      "options": [
+        "A. luôn hướng vào tâm của quỹ đạo tròn.",
+        "B. có độ lớn thay đổi.",
+        "C. có phương trùng với tiếp tuyến quỹ đạo tròn.",
+        "D. có phương và chiều không đổi."
+      ],
+      "responseType": "single_choice",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Đà Nẵng",
+      "year": 2025,
+      "correctAnswer": "A",
+      "acceptedAnswers": [
+        "A",
+        "a"
+      ],
+      "validatorType": "choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "PHY10-M5-O04"
+      ],
+      "competency": "physical_cognition",
+      "cognitiveLevel": "recognition",
+      "estimatedSeconds": 40
+    },
+    {
+      "id": "phy10-hn-dn-2025-ck2-q06",
+      "subjectId": "physics",
+      "topicId": "phy10-t3",
+      "questionTypeId": "phy10-qt36",
+      "content": "Một vật có khối lượng $m$, đang ở độ cao $h$ so với mặt đất. Gọi $g$ là gia tốc trọng trường và gốc thế năng được chọn ở mặt đất. Công thức tính thế năng $W_t$ là",
+      "options": [
+        "A. $W_t = mgh$.",
+        "B. $W_t = 2mgh$.",
+        "C. $W_t = \\frac{mgh}{2}$.",
+        "D. $W_t = \\frac{mgh^2}{2}$."
+      ],
+      "responseType": "single_choice",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Đà Nẵng",
+      "year": 2025,
+      "correctAnswer": "A",
+      "acceptedAnswers": [
+        "A",
+        "a"
+      ],
+      "validatorType": "choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "PHY10-M3-O06"
+      ],
+      "competency": "physical_cognition",
+      "cognitiveLevel": "recognition",
+      "estimatedSeconds": 40
+    },
+    {
+      "id": "phy10-hn-dn-2025-ck2-q07",
+      "subjectId": "physics",
+      "topicId": "phy10-t3",
+      "questionTypeId": "phy10-qt33",
+      "content": "Đại lượng đặc trưng cho khả năng sinh công nhanh hay chậm là",
+      "options": [
+        "A. năng lượng.",
+        "B. công.",
+        "C. động lượng.",
+        "D. công suất."
+      ],
+      "responseType": "single_choice",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Đà Nẵng",
+      "year": 2025,
+      "correctAnswer": "D",
+      "acceptedAnswers": [
+        "D",
+        "d"
+      ],
+      "validatorType": "choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "PHY10-M3-O03"
+      ],
+      "competency": "physical_cognition",
+      "cognitiveLevel": "recognition",
+      "estimatedSeconds": 40
+    },
+    {
+      "id": "phy10-hn-dn-2025-ck2-q08",
+      "subjectId": "physics",
+      "topicId": "phy10-t4",
+      "questionTypeId": "phy10-qt39",
+      "content": "Động lượng có đơn vị là",
+      "options": [
+        "A. N.m.",
+        "B. N/s.",
+        "C. kg.m/s.",
+        "D. N.m/s."
+      ],
+      "responseType": "single_choice",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Đà Nẵng",
+      "year": 2025,
+      "correctAnswer": "C",
+      "acceptedAnswers": [
+        "C",
+        "c"
+      ],
+      "validatorType": "choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "PHY10-M4-O01"
+      ],
+      "competency": "physical_cognition",
+      "cognitiveLevel": "recognition",
+      "estimatedSeconds": 40
+    },
+    {
+      "id": "phy10-hn-dn-2025-ck2-q09",
+      "subjectId": "physics",
+      "topicId": "phy10-t5",
+      "questionTypeId": "phy10-qt49",
+      "content": "Chuyển động tròn đều là chuyển động theo quỹ đạo tròn có",
+      "options": [
+        "A. vectơ gia tốc không đổi.",
+        "B. vận tốc không thay đổi.",
+        "C. tốc độ không thay đổi.",
+        "D. vectơ vận tốc không thay đổi."
+      ],
+      "responseType": "single_choice",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Đà Nẵng",
+      "year": 2025,
+      "correctAnswer": "C",
+      "acceptedAnswers": [
+        "C",
+        "c"
+      ],
+      "validatorType": "choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "PHY10-M5-O02"
+      ],
+      "competency": "physical_cognition",
+      "cognitiveLevel": "recognition",
+      "estimatedSeconds": 40
+    },
+    {
+      "id": "phy10-hn-dn-2025-ck2-q10",
+      "subjectId": "physics",
+      "topicId": "phy10-t3",
+      "questionTypeId": "phy10-qt34",
+      "content": "Hiệu suất là tỉ số giữa",
+      "options": [
+        "A. năng lượng có ích và năng lượng hao phí.",
+        "B. năng lượng hao phí và năng lượng toàn phần.",
+        "C. năng lượng có ích và năng lượng toàn phần.",
+        "D. năng lượng hao phí và năng lượng có ích."
+      ],
+      "responseType": "single_choice",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Đà Nẵng",
+      "year": 2025,
+      "correctAnswer": "C",
+      "acceptedAnswers": [
+        "C",
+        "c"
+      ],
+      "validatorType": "choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "PHY10-M3-O04"
+      ],
+      "competency": "physical_cognition",
+      "cognitiveLevel": "recognition",
+      "estimatedSeconds": 40
+    },
+    {
+      "id": "phy10-hn-dn-2025-ck2-q11",
+      "subjectId": "physics",
+      "topicId": "phy10-t2",
+      "questionTypeId": "phy10-qt19",
+      "content": "Cho hai lực đồng quy có độ lớn $F_1, F_2$. Độ lớn của hợp lực khi chúng hợp nhau một góc $0^\\circ$ là",
+      "options": [
+        "A. $F = F_1 + F_2$.",
+        "B. $F = F_1 - F_2$.",
+        "C. $F = F_2 - F_1$.",
+        "D. $F^2 = F_1^2 + F_2^2$."
+      ],
+      "responseType": "single_choice",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Đà Nẵng",
+      "year": 2025,
+      "correctAnswer": "A",
+      "acceptedAnswers": [
+        "A",
+        "a"
+      ],
+      "validatorType": "choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "PHY10-M2-O01"
+      ],
+      "competency": "physical_cognition",
+      "cognitiveLevel": "recognition",
+      "estimatedSeconds": 40
+    },
+    {
+      "id": "phy10-hn-dn-2025-ck2-q12",
+      "subjectId": "physics",
+      "topicId": "phy10-t2",
+      "questionTypeId": "phy10-qt29",
+      "content": "Moment lực tác dụng lên vật là đại lượng",
+      "options": [
+        "A. đặc trưng cho tác dụng làm quay vật của lực.",
+        "B. luôn có giá trị dương.",
+        "C. để xác định độ lớn của lực tác dụng.",
+        "D. vectơ."
+      ],
+      "responseType": "single_choice",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Đà Nẵng",
+      "year": 2025,
+      "correctAnswer": "A",
+      "acceptedAnswers": [
+        "A",
+        "a"
+      ],
+      "validatorType": "choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "PHY10-M2-O12"
+      ],
+      "competency": "physical_cognition",
+      "cognitiveLevel": "recognition",
+      "estimatedSeconds": 40
+    },
+    {
+      "id": "phy10-hn-dn-2025-ck2-q13",
+      "subjectId": "physics",
+      "topicId": "phy10-t2",
+      "questionTypeId": "phy10-qt29",
+      "content": "Một người nâng tấm ván $AB$ đồng chất tiết diện đều có khối lượng $m$ dài $1{,}5\\text{ m}$ với lực $\\vec{F}$ có hướng vuông góc với tấm ván và độ lớn bằng $4\\text{ N}$ khi đó ván nằm yên và hợp với mặt đường một góc $30^\\circ$ như hình vẽ.",
+      "media": [
+        {
+          "id": "phy10-hn-dn-2025-ck2-q13-img",
+          "type": "diagram",
+          "src": "exams/grade10/physics/phy10-hn-dn-2025-ck2/diagrams/hn-dn-2025-ck2-p2-q1-plank.svg",
+          "alt": "Tấm ván AB hợp với mặt đường ngang góc 30 độ, lực F vuông góc với AB hướng lên bên trái tại B và trọng lực P thẳng đứng hướng xuống tại trung điểm của AB với cánh tay đòn dP",
+          "caption": "Sơ đồ lực tác dụng lên tấm ván AB nằm yên nghiêng 30° so với mặt đường.",
+          "width": 320,
+          "height": 245
+        }
+      ],
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "Đà Nẵng",
+      "year": 2025,
+      "responseType": "true_false_cluster",
+      "points": 1,
+      "outcomeIds": [
+        "PHY10-M2-O12",
+        "PHY10-M2-O13"
+      ],
+      "competency": "physical_application",
+      "cognitiveLevel": "application",
+      "estimatedSeconds": 180,
+      "correctAnswer": "a:S|b:Đ|c:S|d:Đ",
+      "acceptedAnswers": [
+        "a:S|b:Đ|c:S|d:Đ",
+        "SĐSĐ",
+        "SDSD"
+      ],
+      "validatorType": "exact",
+      "answerSchema": {
+        "type": "true-false-cluster",
+        "proofImageRequired": false,
+        "autoCheckMode": "exact",
+        "scoringMode": "per_field",
+        "fieldWeights": {
+          "a": 1,
+          "b": 1,
+          "c": 1,
+          "d": 1
+        },
+        "fields": [
+          {
+            "key": "a",
+            "label": "a) Lực $\\vec{F}$ có tác dụng làm cho thanh $AB$ quay quanh đầu $A$ theo chiều kim đồng hồ.",
+            "valueType": "choice",
+            "required": true
+          },
+          {
+            "key": "b",
+            "label": "b) Thanh $AB$ cân bằng vì moment lực $\\vec{F}$ bằng moment trọng lực $\\vec{P}$.",
+            "valueType": "choice",
+            "required": true
+          },
+          {
+            "key": "c",
+            "label": "c) Cánh tay đòn của trọng lực $\\vec{P}$ đối với trục quay $A$ là $1{,}5\\text{ m}$.",
+            "valueType": "choice",
+            "required": true
+          },
+          {
+            "key": "d",
+            "label": "d) Moment lực $\\vec{F}$ làm cho thanh quay quanh đầu $A$ bằng $6\\text{ N.m}$.",
+            "valueType": "choice",
+            "required": true
+          }
+        ]
+      },
+      "correctFinalAnswer": {
+        "a": "S",
+        "b": "Đ",
+        "c": "S",
+        "d": "Đ"
+      },
+      "acceptedFinalAnswers": [
+        {
+          "a": "S",
+          "b": "Đ",
+          "c": "S",
+          "d": "Đ"
+        },
+        {
+          "a": "S",
+          "b": "D",
+          "c": "S",
+          "d": "D"
+        }
+      ]
+    },
+    {
+      "id": "phy10-hn-dn-2025-ck2-q14",
+      "subjectId": "physics",
+      "topicId": "phy10-t4",
+      "questionTypeId": "phy10-qt43",
+      "content": "Vật $A$ có khối lượng $4\\text{ kg}$ chuyển động đều trên một đường thẳng với tốc độ $3\\text{ m/s}$ đến va chạm vào vật $B$ có khối lượng $1\\text{ kg}$ đang nằm yên. Sau va chạm hai vật dính lại với nhau và tiếp tục chuyển động thẳng.",
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "Đà Nẵng",
+      "year": 2025,
+      "responseType": "true_false_cluster",
+      "points": 1,
+      "outcomeIds": [
+        "PHY10-M4-O01",
+        "PHY10-M4-O04"
+      ],
+      "competency": "physical_application",
+      "cognitiveLevel": "understanding",
+      "estimatedSeconds": 180,
+      "correctAnswer": "a:Đ|b:S|c:Đ|d:S",
+      "acceptedAnswers": [
+        "a:Đ|b:S|c:Đ|d:S",
+        "ĐSĐS",
+        "DSDS"
+      ],
+      "validatorType": "exact",
+      "answerSchema": {
+        "type": "true-false-cluster",
+        "proofImageRequired": false,
+        "autoCheckMode": "exact",
+        "scoringMode": "per_field",
+        "fieldWeights": {
+          "a": 1,
+          "b": 1,
+          "c": 1,
+          "d": 1
+        },
+        "fields": [
+          {
+            "key": "a",
+            "label": "a) Va chạm trên là va chạm mềm.",
+            "valueType": "choice",
+            "required": true
+          },
+          {
+            "key": "b",
+            "label": "b) Trước va chạm động lượng vật $A$ có độ lớn nhỏ hơn động lượng vật $B$.",
+            "valueType": "choice",
+            "required": true
+          },
+          {
+            "key": "c",
+            "label": "c) Động lượng của hệ hai vật trên bằng $12\\text{ kg.m/s}$.",
+            "valueType": "choice",
+            "required": true
+          },
+          {
+            "key": "d",
+            "label": "d) Sau va chạm tốc độ hai vật bằng $2\\text{ m/s}$.",
+            "valueType": "choice",
+            "required": true
+          }
+        ]
+      },
+      "correctFinalAnswer": {
+        "a": "Đ",
+        "b": "S",
+        "c": "Đ",
+        "d": "S"
+      },
+      "acceptedFinalAnswers": [
+        {
+          "a": "Đ",
+          "b": "S",
+          "c": "Đ",
+          "d": "S"
+        },
+        {
+          "a": "D",
+          "b": "S",
+          "c": "D",
+          "d": "S"
+        }
+      ]
+    },
+    {
+      "id": "phy10-hn-dn-2025-ck2-q15",
+      "subjectId": "physics",
+      "topicId": "phy10-t5",
+      "questionTypeId": "phy10-qt49",
+      "content": "Một chất điểm chuyển động tròn đều có bán kính quỹ đạo bằng $12\\text{ cm}$ với tốc độ $3\\text{ m/s}$. Tốc độ góc của chất điểm bằng bao nhiêu $\\text{rad/s}$?",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Đà Nẵng",
+      "year": 2025,
+      "responseType": "short_answer",
+      "points": 0.5,
+      "outcomeIds": [
+        "PHY10-M5-O02"
+      ],
+      "competency": "physical_application",
+      "cognitiveLevel": "application",
+      "estimatedSeconds": 100,
+      "correctAnswer": "25",
+      "acceptedAnswers": [
+        "25"
+      ],
+      "validatorType": "number"
+    },
+    {
+      "id": "phy10-hn-dn-2025-ck2-q16",
+      "subjectId": "physics",
+      "topicId": "phy10-t3",
+      "questionTypeId": "phy10-qt35",
+      "content": "Một chất điểm nặng $100\\text{ g}$ chuyển động thẳng đều với tốc độ $2\\text{ m/s}$. Động năng của vật bằng bao nhiêu Jun?",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Đà Nẵng",
+      "year": 2025,
+      "responseType": "short_answer",
+      "points": 0.5,
+      "outcomeIds": [
+        "PHY10-M3-O05"
+      ],
+      "competency": "physical_application",
+      "cognitiveLevel": "application",
+      "estimatedSeconds": 100,
+      "correctAnswer": "0,2",
+      "acceptedAnswers": [
+        "0,2",
+        "0.2"
+      ],
+      "validatorType": "number"
+    },
+    {
+      "id": "phy10-hn-dn-2025-ck2-q17",
+      "subjectId": "physics",
+      "topicId": "phy10-t3",
+      "questionTypeId": "phy10-qt33",
+      "content": "Một ô tô chuyển động đều trên đường nằm ngang với tốc độ $20\\text{ m/s}$. Công suất của động cơ là $40000\\text{ W}$. Lực phát động của động cơ bằng $X \\cdot 10^3\\text{ N}$. Giá trị $X$ là bao nhiêu?",
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "Đà Nẵng",
+      "year": 2025,
+      "responseType": "short_answer",
+      "points": 0.5,
+      "outcomeIds": [
+        "PHY10-M3-O03"
+      ],
+      "competency": "physical_application",
+      "cognitiveLevel": "application",
+      "estimatedSeconds": 100,
+      "correctAnswer": "2",
+      "acceptedAnswers": [
+        "2"
+      ],
+      "validatorType": "number"
+    },
+    {
+      "id": "phy10-hn-dn-2025-ck2-q18",
+      "subjectId": "physics",
+      "topicId": "phy10-t3",
+      "questionTypeId": "phy10-qt32",
+      "content": "Một vật $2\\text{ kg}$ rơi tự do từ độ cao $2\\text{ m}$ xuống đất. Lấy $g = 10\\text{ m/s}^2$. Công của trọng lực trong quá trình trên bằng bao nhiêu Jun?",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Đà Nẵng",
+      "year": 2025,
+      "responseType": "short_answer",
+      "points": 0.5,
+      "outcomeIds": [
+        "PHY10-M3-O02"
+      ],
+      "competency": "physical_application",
+      "cognitiveLevel": "application",
+      "estimatedSeconds": 100,
+      "correctAnswer": "40",
+      "acceptedAnswers": [
+        "40"
+      ],
+      "validatorType": "number"
+    },
+    {
+      "id": "phy10-hn-dn-2025-ck2-q19",
+      "subjectId": "physics",
+      "topicId": "phy10-t4",
+      "questionTypeId": "phy10-qt43",
+      "content": "Vật 1 có khối lượng $2\\text{ kg}$ chuyển động thẳng đều với tốc độ $5\\text{ m/s}$ đến va chạm vào vật 2 đang đứng yên có khối lượng $4\\text{ kg}$, làm cho vật 2 chuyển động với tốc độ $3\\text{ m/s}$. Sau va chạm vật 1 chuyển động như thế nào?",
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "Đà Nẵng",
+      "year": 2025,
+      "responseType": "constructed_response",
+      "points": 1,
+      "outcomeIds": [
+        "PHY10-M4-O03",
+        "PHY10-M4-O04"
+      ],
+      "competency": "physical_application",
+      "cognitiveLevel": "application",
+      "estimatedSeconds": 240,
+      "correctAnswer": "$v_1' = -1\\text{ m/s}$; vật 1 bị bật ngược trở lại với tốc độ $1\\text{ m/s}$.",
+      "acceptedAnswers": [
+        "$v_1' = -1\\text{ m/s}$; vật 1 bị bật ngược trở lại với tốc độ $1\\text{ m/s}$."
+      ],
+      "validatorType": "manual"
+    },
+    {
+      "id": "phy10-hn-dn-2025-ck2-q20",
+      "subjectId": "physics",
+      "topicId": "phy10-t3",
+      "questionTypeId": "phy10-qt37",
+      "content": "Từ độ cao $7\\text{ m}$ so với mặt đất, một vật nặng $1\\text{ kg}$ được ném lên cao theo phương thẳng đứng với tốc độ $10\\text{ m/s}$. Bỏ qua sức cản của không khí và lấy $g = 10\\text{ m/s}^2$, chọn mốc thế năng tại mặt đất.\n\na) Tính cơ năng tại vị trí ném.\nb) Sau khi vật đi được quãng đường $11\\text{ m}$ kể từ lúc ném thì tại đó tỉ số động năng và thế năng của vật bằng bao nhiêu?",
+      "difficulty": "hard",
+      "sourceType": "official_exam",
+      "province": "Đà Nẵng",
+      "year": 2025,
+      "responseType": "constructed_response",
+      "points": 2,
+      "outcomeIds": [
+        "PHY10-M3-O06",
+        "PHY10-M3-O07"
+      ],
+      "competency": "physical_application",
+      "cognitiveLevel": "application",
+      "estimatedSeconds": 360,
+      "correctAnswer": "a) $W = 120\\text{ J}$; b) $\\frac{W_đ}{W_t} = 1$.",
+      "acceptedAnswers": [
+        "a) $W = 120\\text{ J}$; b) $\\frac{W_đ}{W_t} = 1$."
+      ],
+      "validatorType": "manual"
+    }
+  ],
+  "solutions": [
+    {
+      "id": "sol-phy10-hn-dn-2025-ck2-q01",
+      "questionId": "phy10-hn-dn-2025-ck2-q01",
+      "recognition": "Nhận biết dụng cụ đo thời gian chuyển động qua cổng quang điện trong thí nghiệm va chạm.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Xác định dụng cụ thí nghiệm",
+          "explanation": "Để xác định động lượng $p = mv$ trước và sau va chạm, ngoài cân đo khối lượng cần dùng cổng quang điện kết nối với đồng hồ đo thời gian hiện số để đo tốc độ vật. Ampe kế đo dòng điện, vôn kế đo hiệu điện thế, lực kế đo lực. Chọn B."
+        }
+      ],
+      "finalAnswer": "B",
+      "reviewSuggestions": [
+        "Thực hành và dữ liệu va chạm"
+      ]
+    },
+    {
+      "id": "sol-phy10-hn-dn-2025-ck2-q02",
+      "questionId": "phy10-hn-dn-2025-ck2-q02",
+      "recognition": "Vận dụng định luật bảo toàn cơ năng khi vật rơi tự do.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Xét sự chuyển hóa năng lượng",
+          "explanation": "Khi rơi tự do (bỏ qua sức cản không khí), vật chỉ chịu tác dụng của trọng lực (lực thế). Thế năng giảm dần và chuyển hóa thành động năng tăng dần, nên tổng động năng và thế năng (cơ năng) của vật không thay đổi. Chọn B."
+        }
+      ],
+      "finalAnswer": "B",
+      "reviewSuggestions": [
+        "Bảo toàn cơ năng"
+      ]
+    },
+    {
+      "id": "sol-phy10-hn-dn-2025-ck2-q03",
+      "questionId": "phy10-hn-dn-2025-ck2-q03",
+      "recognition": "Nhận biết điều kiện để lực sinh công cơ học ($A = Fs\\cos\\alpha$).",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Áp dụng công thức công cơ học",
+          "explanation": "Vì vật không chuyển động nên quãng đường/độ dịch chuyển $s = 0$, suy ra $A = F\\cdot 0\\cdot \\cos\\alpha = 0$: lực không sinh công. Chọn A."
+        }
+      ],
+      "finalAnswer": "A",
+      "reviewSuggestions": [
+        "Công của lực"
+      ]
+    },
+    {
+      "id": "sol-phy10-hn-dn-2025-ck2-q04",
+      "questionId": "phy10-hn-dn-2025-ck2-q04",
+      "recognition": "Nhận biết điều kiện áp dụng định luật bảo toàn động lượng.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Phát biểu định luật",
+          "explanation": "Tổng động lượng của một hệ kín (hệ cô lập, không có ngoại lực hoặc tổng ngoại lực bằng $0$) luôn được bảo toàn. Chọn D."
+        }
+      ],
+      "finalAnswer": "D",
+      "reviewSuggestions": [
+        "Hệ kín và bảo toàn động lượng"
+      ]
+    },
+    {
+      "id": "sol-phy10-hn-dn-2025-ck2-q05",
+      "questionId": "phy10-hn-dn-2025-ck2-q05",
+      "recognition": "Nhận biết đặc điểm hướng và độ lớn của lực hướng tâm trong chuyển động tròn đều.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Xác định tính chất vectơ lực hướng tâm",
+          "explanation": "Trong chuyển động tròn đều, lực hướng tâm luôn hướng vào tâm quỹ đạo tròn, có độ lớn không đổi ($F_{\\text{ht}} = \\frac{mv^2}{r}$) nhưng phương và chiều thay đổi liên tục. Chọn A."
+        }
+      ],
+      "finalAnswer": "A",
+      "reviewSuggestions": [
+        "Hợp lực hướng tâm"
+      ]
+    },
+    {
+      "id": "sol-phy10-hn-dn-2025-ck2-q06",
+      "questionId": "phy10-hn-dn-2025-ck2-q06",
+      "recognition": "Nhớ công thức tính thế năng trọng trường khi mốc thế năng ở mặt đất.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Đối chiếu công thức",
+          "explanation": "Thế năng trọng trường của vật khối lượng $m$ ở độ cao $h$ so với gốc thế năng (mặt đất) là $W_t = mgh$. Chọn A."
+        }
+      ],
+      "finalAnswer": "A",
+      "reviewSuggestions": [
+        "Thế năng trọng trường và đàn hồi"
+      ]
+    },
+    {
+      "id": "sol-phy10-hn-dn-2025-ck2-q07",
+      "questionId": "phy10-hn-dn-2025-ck2-q07",
+      "recognition": "Nhận biết ý nghĩa vật lí của công suất.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Nhắc lại định nghĩa",
+          "explanation": "Công suất ($P = \\frac{A}{t}$) là đại lượng đặc trưng cho tốc độ thực hiện công, tức khả năng sinh công nhanh hay chậm của vật hoặc thiết bị. Chọn D."
+        }
+      ],
+      "finalAnswer": "D",
+      "reviewSuggestions": [
+        "Công suất"
+      ]
+    },
+    {
+      "id": "sol-phy10-hn-dn-2025-ck2-q08",
+      "questionId": "phy10-hn-dn-2025-ck2-q08",
+      "recognition": "Suy ra đơn vị chuẩn SI của động lượng từ $p = mv$.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Kiểm tra thứ nguyên",
+          "explanation": "Từ $p = mv$, đơn vị chuẩn SI của động lượng là $\\text{kg}\\cdot\\text{m/s}$ (tương đương $\\text{N}\\cdot\\text{s}$). Chọn C."
+        }
+      ],
+      "finalAnswer": "C",
+      "reviewSuggestions": [
+        "Động lượng của một vật"
+      ]
+    },
+    {
+      "id": "sol-phy10-hn-dn-2025-ck2-q09",
+      "questionId": "phy10-hn-dn-2025-ck2-q09",
+      "recognition": "Phân biệt tốc độ (vô hướng) và vectơ vận tốc/gia tốc trong chuyển động tròn đều.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Xét định nghĩa chuyển động tròn đều",
+          "explanation": "Chuyển động tròn đều có quỹ đạo là đường tròn và tốc độ (độ lớn vận tốc) không thay đổi theo thời gian. Vectơ vận tốc và vectơ gia tốc hướng tâm luôn đổi hướng. Chọn C."
+        }
+      ],
+      "finalAnswer": "C",
+      "reviewSuggestions": [
+        "Tốc độ dài và tốc độ góc"
+      ]
+    },
+    {
+      "id": "sol-phy10-hn-dn-2025-ck2-q10",
+      "questionId": "phy10-hn-dn-2025-ck2-q10",
+      "recognition": "Nhớ định nghĩa hiệu suất chuyển hóa năng lượng.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Áp dụng công thức hiệu suất",
+          "explanation": "Hiệu suất được định nghĩa là tỉ số giữa năng lượng có ích và năng lượng toàn phần: $H = \\frac{W_{\\text{ích}}}{W_{\\text{tp}}}$. Chọn C."
+        }
+      ],
+      "finalAnswer": "C",
+      "reviewSuggestions": [
+        "Hiệu suất"
+      ]
+    },
+    {
+      "id": "sol-phy10-hn-dn-2025-ck2-q11",
+      "questionId": "phy10-hn-dn-2025-ck2-q11",
+      "recognition": "Tính độ lớn hợp lực của hai lực đồng quy cùng hướng ($\\alpha = 0^\\circ$).",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Áp dụng quy tắc tổng hợp lực",
+          "explanation": "Ta có $F = \\sqrt{F_1^2 + F_2^2 + 2F_1F_2\\cos\\alpha}$. Khi $\\alpha = 0^\\circ$ thì $\\cos 0^\\circ = 1$, nên $F = F_1 + F_2$. Chọn A."
+        }
+      ],
+      "finalAnswer": "A",
+      "reviewSuggestions": [
+        "Tổng hợp và phân tích lực"
+      ]
+    },
+    {
+      "id": "sol-phy10-hn-dn-2025-ck2-q12",
+      "questionId": "phy10-hn-dn-2025-ck2-q12",
+      "recognition": "Nhận biết định nghĩa moment lực trong chương trình Vật lí 10.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Nhắc lại ý nghĩa moment lực",
+          "explanation": "Moment lực đối với một trục quay ($M = Fd$) là đại lượng đặc trưng cho tác dụng làm quay của lực quanh trục quay đó. Chọn A."
+        }
+      ],
+      "finalAnswer": "A",
+      "reviewSuggestions": [
+        "Moment lực và cân bằng vật rắn"
+      ]
+    },
+    {
+      "id": "sol-phy10-hn-dn-2025-ck2-q13",
+      "questionId": "phy10-hn-dn-2025-ck2-q13",
+      "recognition": "Phân tích chiều quay, điều kiện cân bằng quay, cánh tay đòn và moment lực trên tấm ván nghiêng.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Ý a) — Sai",
+          "explanation": "Lực $\\vec{F}$ đặt tại $B$, vuông góc với thanh $AB$ hướng lên phía trên bên trái, nên làm thanh $AB$ quay quanh $A$ **ngược** chiều kim đồng hồ (không phải theo chiều kim đồng hồ)."
+        },
+        {
+          "order": 2,
+          "title": "Ý b) — Đúng",
+          "explanation": "Thanh $AB$ nằm yên cân bằng quanh trục quay $A$ khi moment của lực nâng $\\vec{F}$ (làm quay ngược chiều kim đồng hồ) bằng moment của trọng lực $\\vec{P}$ (làm quay theo chiều kim đồng hồ): $M_F = M_P$."
+        },
+        {
+          "order": 3,
+          "title": "Ý c) — Sai",
+          "explanation": "Vì thanh đồng chất nên trọng lực $\\vec{P}$ đặt tại trung điểm $G$ cách $A$ một đoạn $AG = \\frac{AB}{2} = 0{,}75\\text{ m}$. Cánh tay đòn của $\\vec{P}$ đối với trục $A$ là $d_P = AG\\cos 30^\\circ = 0{,}75\\cdot \\frac{\\sqrt{3}}{2} \\approx 0{,}65\\text{ m} \\neq 1{,}5\\text{ m}$."
+        },
+        {
+          "order": 4,
+          "title": "Ý d) — Đúng",
+          "explanation": "Vì $\\vec{F} \\perp AB$ nên cánh tay đòn của $\\vec{F}$ đối với trục $A$ chính là $d_F = AB = 1{,}5\\text{ m}$. Suy ra $M_F = F\\cdot d_F = 4 \\times 1{,}5 = 6\\text{ N.m}$."
+        }
+      ],
+      "finalAnswer": "S – Đ – S – Đ",
+      "commonMistakes": [
+        "Lấy nhầm chiều dài cả thanh $1{,}5\\text{ m}$ làm cánh tay đòn của trọng lực $\\vec{P}$."
+      ],
+      "reviewSuggestions": [
+        "Moment lực và cân bằng vật rắn"
+      ]
+    },
+    {
+      "id": "sol-phy10-hn-dn-2025-ck2-q14",
+      "questionId": "phy10-hn-dn-2025-ck2-q14",
+      "recognition": "Vận dụng khái niệm va chạm mềm và định luật bảo toàn động lượng cho hai vật dính nhau.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Ý a) — Đúng",
+          "explanation": "Sau va chạm hai vật dính lại với nhau và chuyển động cùng một vận tốc nên đây là va chạm mềm."
+        },
+        {
+          "order": 2,
+          "title": "Ý b) — Sai",
+          "explanation": "Trước va chạm: $p_A = m_A v_A = 4 \\times 3 = 12\\text{ kg.m/s}$, còn vật $B$ đứng yên nên $p_B = 0$. Vậy $p_A > p_B$."
+        },
+        {
+          "order": 3,
+          "title": "Ý c) — Đúng",
+          "explanation": "Tổng động lượng của hệ hai vật là $p = p_A + p_B = 12 + 0 = 12\\text{ kg.m/s}$ (và được bảo toàn qua va chạm)."
+        },
+        {
+          "order": 4,
+          "title": "Ý d) — Sai",
+          "explanation": "Áp dụng bảo toàn động lượng theo chiều chuyển động của $A$: $p = (m_A + m_B)v \\Rightarrow v = \\frac{12}{4 + 1} = 2{,}4\\text{ m/s} \\neq 2\\text{ m/s}$."
+        }
+      ],
+      "finalAnswer": "Đ – S – Đ – S",
+      "reviewSuggestions": [
+        "Động lượng của một vật",
+        "Va chạm một chiều và va chạm mềm"
+      ]
+    },
+    {
+      "id": "sol-phy10-hn-dn-2025-ck2-q15",
+      "questionId": "phy10-hn-dn-2025-ck2-q15",
+      "recognition": "Đổi bán kính sang mét và áp dụng hệ thức $\\omega = \\frac{v}{r}$.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Tính tốc độ góc",
+          "explanation": "Đổi $r = 12\\text{ cm} = 0{,}12\\text{ m}$. Tốc độ góc là $\\omega = \\frac{v}{r} = \\frac{3}{0{,}12} = 25\\text{ rad/s}$."
+        }
+      ],
+      "finalAnswer": "25",
+      "reviewSuggestions": [
+        "Tốc độ dài và tốc độ góc"
+      ]
+    },
+    {
+      "id": "sol-phy10-hn-dn-2025-ck2-q16",
+      "questionId": "phy10-hn-dn-2025-ck2-q16",
+      "recognition": "Đổi khối lượng sang $\\text{kg}$ và áp dụng công thức động năng $W_đ = \\frac{1}{2}mv^2$.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Tính động năng",
+          "explanation": "Đổi $m = 100\\text{ g} = 0{,}1\\text{ kg}$. Ta có $W_đ = \\frac{1}{2}mv^2 = \\frac{1}{2}\\cdot 0{,}1 \\cdot 2^2 = 0{,}2\\text{ J}$."
+        }
+      ],
+      "finalAnswer": "0,2",
+      "reviewSuggestions": [
+        "Động năng và định lí động năng"
+      ]
+    },
+    {
+      "id": "sol-phy10-hn-dn-2025-ck2-q17",
+      "questionId": "phy10-hn-dn-2025-ck2-q17",
+      "recognition": "Áp dụng hệ thức công suất $P = Fv$ cho chuyển động thẳng đều.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Tính lực phát động và giá trị $X$",
+          "explanation": "Ta có $F = \\frac{P}{v} = \\frac{40000}{20} = 2000\\text{ N} = 2\\cdot 10^3\\text{ N}$. Suy ra $X = 2$."
+        }
+      ],
+      "finalAnswer": "2",
+      "reviewSuggestions": [
+        "Công suất"
+      ]
+    },
+    {
+      "id": "sol-phy10-hn-dn-2025-ck2-q18",
+      "questionId": "phy10-hn-dn-2025-ck2-q18",
+      "recognition": "Tính công của trọng lực khi vật rơi thẳng đứng: $A_P = mgh$.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Tính công trọng lực",
+          "explanation": "Trọng lực cùng chiều chuyển dời thẳng đứng nên $A_P = P\\cdot h = mgh = 2 \\times 10 \\times 2 = 40\\text{ J}$."
+        }
+      ],
+      "finalAnswer": "40",
+      "reviewSuggestions": [
+        "Công của lực"
+      ]
+    },
+    {
+      "id": "sol-phy10-hn-dn-2025-ck2-q19",
+      "questionId": "phy10-hn-dn-2025-ck2-q19",
+      "recognition": "Áp dụng định luật bảo toàn động lượng cho hệ kín trong va chạm một chiều.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Viết phương trình bảo toàn động lượng (0,25 điểm)",
+          "explanation": "Xét va chạm một chiều theo phương chuyển động ban đầu của vật 1 và coi hệ hai vật là hệ kín trong thời gian va chạm: $m_1\\vec{v}_1 + m_2\\vec{v}_2 = m_1\\vec{v}_1' + m_2\\vec{v}_2'$."
+        },
+        {
+          "order": 2,
+          "title": "Chiếu lên chiều dương và thay số (0,25 điểm)",
+          "explanation": "Chọn chiều dương là chiều chuyển động ban đầu của vật 1 ($v_1 = 5\\text{ m/s}$, $v_2 = 0$, $v_2' = 3\\text{ m/s}$):\n$2 \\times 5 + 4 \\times 0 = 2\\cdot v_1' + 4 \\times 3$."
+        },
+        {
+          "order": 3,
+          "title": "Tính vận tốc của vật 1 sau va chạm (0,25 điểm)",
+          "explanation": "$10 = 2v_1' + 12 \\Rightarrow v_1' = -1\\text{ m/s}$."
+        },
+        {
+          "order": 4,
+          "title": "Kết luận trạng thái chuyển động (0,25 điểm)",
+          "explanation": "Vì $v_1' < 0$ nên sau va chạm, vật 1 bị bật ngược trở lại với tốc độ $1\\text{ m/s}$."
+        }
+      ],
+      "finalAnswer": "$v_1' = -1\\text{ m/s}$; vật 1 bị bật ngược trở lại với tốc độ $1\\text{ m/s}$.",
+      "rubric": [
+        {
+          "id": "hn-dn-tl1-1",
+          "description": "Viết đúng công thức bảo toàn động lượng $m_1\\vec{v}_1 + m_2\\vec{v}_2 = m_1\\vec{v}_1' + m_2\\vec{v}_2'$",
+          "points": 0.25,
+          "evidence": [
+            "m1*v1 + m2*v2 = m1*v1' + m2*v2'"
+          ]
+        },
+        {
+          "id": "hn-dn-tl1-2",
+          "description": "Thay số đúng: $2 \\times 5 + 4 \\times 0 = 2\\cdot v_1' + 4 \\times 3$",
+          "points": 0.25,
+          "evidence": [
+            "2*5 + 4*0 = 2*v1' + 4*3"
+          ]
+        },
+        {
+          "id": "hn-dn-tl1-3",
+          "description": "Tính đúng $v_1' = -1\\text{ m/s}$",
+          "points": 0.25,
+          "evidence": [
+            "v1' = -1 m/s"
+          ]
+        },
+        {
+          "id": "hn-dn-tl1-4",
+          "description": "Kết luận: vì $v_1' < 0$ nên vật 1 bị bật ngược trở lại (tốc độ $1\\text{ m/s}$)",
+          "points": 0.25,
+          "evidence": [
+            "vật 1 bật ngược trở lại"
+          ]
+        }
+      ],
+      "reviewSuggestions": [
+        "Hệ kín và bảo toàn động lượng",
+        "Va chạm một chiều và va chạm mềm"
+      ]
+    },
+    {
+      "id": "sol-phy10-hn-dn-2025-ck2-q20",
+      "questionId": "phy10-hn-dn-2025-ck2-q20",
+      "recognition": "Vận dụng công thức cơ năng và định luật bảo toàn cơ năng khi vật ném thẳng đứng lên cao.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "a) Tính cơ năng tại vị trí ném (1,0 điểm)",
+          "explanation": "Viết đúng công thức cơ năng: $W = mgh + \\frac{1}{2}mv^2$ (0,5 điểm).\nThay số: $W = 1 \\times 10 \\times 7 + \\frac{1}{2} \\times 1 \\times 10^2 = 70 + 50$ (0,25 điểm).\nTính đúng: $W = 120\\text{ J}$ (0,25 điểm)."
+        },
+        {
+          "order": 2,
+          "title": "b) Tìm độ cao cực đại và độ cao sau khi đi quãng đường $11\\text{ m}$ (0,5 điểm)",
+          "explanation": "Bỏ qua sức cản không khí nên cơ năng bảo toàn. Tại độ cao cực đại ($v = 0$): $W = mgh_{\\max} \\Rightarrow h_{\\max} = \\frac{120}{1 \\times 10} = 12\\text{ m}$ (0,25 điểm).\nTừ vị trí ném ($7\\text{ m}$) lên đến $h_{\\max}$ ($12\\text{ m}$), vật đi được quãng đường $12 - 7 = 5\\text{ m}$. Vật còn rơi xuống thêm $11 - 5 = 6\\text{ m}$, nên độ cao khi đó là $h = 12 - 6 = 6\\text{ m}$ (0,25 điểm)."
+        },
+        {
+          "order": 3,
+          "title": "b) Tính thế năng, động năng và tỉ số $\\frac{W_đ}{W_t}$ (0,5 điểm)",
+          "explanation": "Tại $h = 6\\text{ m}$: $W_t = mgh = 1 \\times 10 \\times 6 = 60\\text{ J}$ và $W_đ = W - W_t = 120 - 60 = 60\\text{ J}$ (0,25 điểm).\nSuy ra tỉ số $\\frac{W_đ}{W_t} = \\frac{60}{60} = 1$ (0,25 điểm)."
+        }
+      ],
+      "finalAnswer": "a) $W = 120\\text{ J}$; b) $\\frac{W_đ}{W_t} = 1$.",
+      "rubric": [
+        {
+          "id": "hn-dn-tl2-a1",
+          "description": "Viết đúng công thức cơ năng $W = mgh + \\frac{1}{2}mv^2$",
+          "points": 0.5,
+          "evidence": [
+            "W = mgh + 1/2 mv^2"
+          ]
+        },
+        {
+          "id": "hn-dn-tl2-a2",
+          "description": "Thay số đúng: $W = 1 \\times 10 \\times 7 + \\frac{1}{2} \\times 1 \\times 10^2$",
+          "points": 0.25,
+          "evidence": [
+            "1*10*7 + 0.5*1*10^2"
+          ]
+        },
+        {
+          "id": "hn-dn-tl2-a3",
+          "description": "Tính đúng $W = 120\\text{ J}$",
+          "points": 0.25,
+          "evidence": [
+            "W = 120 J"
+          ]
+        },
+        {
+          "id": "hn-dn-tl2-b1",
+          "description": "Tính đúng độ cao cực đại $h_{\\max} = 12\\text{ m}$",
+          "points": 0.25,
+          "evidence": [
+            "h_max = 12 m"
+          ]
+        },
+        {
+          "id": "hn-dn-tl2-b2",
+          "description": "Tính đúng độ cao sau khi đi được quãng đường $11\\text{ m}$ kể từ lúc ném: $h = 6\\text{ m}$",
+          "points": 0.25,
+          "evidence": [
+            "h = 6 m"
+          ]
+        },
+        {
+          "id": "hn-dn-tl2-b3",
+          "description": "Tính đúng $W_t = 60\\text{ J}$ và $W_đ = 60\\text{ J}$",
+          "points": 0.25,
+          "evidence": [
+            "Wt = 60 J, Wd = 60 J"
+          ]
+        },
+        {
+          "id": "hn-dn-tl2-b4",
+          "description": "Suy ra tỉ số $\\frac{W_đ}{W_t} = 1$",
+          "points": 0.25,
+          "evidence": [
+            "Wd / Wt = 1"
+          ]
+        }
+      ],
+      "commonMistakes": [
+        "Hiểu nhầm quãng đường $11\\text{ m}$ là độ cao $h = 7 + 11 = 18\\text{ m}$ thay vì nhận ra vật đạt đỉnh $h_{\\max} = 12\\text{ m}$ (đi $5\\text{ m}$) rồi quay xuống $6\\text{ m}$."
+      ],
+      "reviewSuggestions": [
+        "Thế năng trọng trường và đàn hồi",
+        "Bảo toàn cơ năng"
+      ]
+    }
+  ]
+}

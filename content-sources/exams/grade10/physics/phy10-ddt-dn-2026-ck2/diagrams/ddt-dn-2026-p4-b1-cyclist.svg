@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 260" width="420" height="260" role="img" aria-label="Sơ đồ chuyển động tròn đều trên vòng đua bán kính R = 100 m với vận tốc tiếp tuyến v = 30 m/s và gia tốc hướng tâm hướng vào tâm O">
+  <defs>
+    <marker id="arrow-v" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.2 L 9 5 L 0 8.8 z" fill="#2563eb"/>
+    </marker>
+    <marker id="arrow-a" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.2 L 9 5 L 0 8.8 z" fill="#dc2626"/>
+    </marker>
+    <marker id="arrow-dir" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto">
+      <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="#64748b"/>
+    </marker>
+  </defs>
+  <rect width="420" height="260" rx="10" fill="#ffffff"/>
+  <rect x="14" y="14" width="392" height="232" rx="8" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+
+  <!-- Circular track band -->
+  <circle cx="190" cy="138" r="90" fill="none" stroke="#e2e8f0" stroke-width="14"/>
+  <circle cx="190" cy="138" r="97" fill="none" stroke="#94a3b8" stroke-width="1.2"/>
+  <circle cx="190" cy="138" r="83" fill="none" stroke="#94a3b8" stroke-width="1.2"/>
+  <!-- Centerline trajectory -->
+  <circle cx="190" cy="138" r="90" fill="none" stroke="#0f172a" stroke-width="1.8" stroke-dasharray="6 4"/>
+
+  <!-- Direction indicator along lower-left arc (counter-clockwise) -->
+  <path d="M 118 192 A 90 90 0 0 0 144 215" fill="none" stroke="#64748b" stroke-width="1.6" marker-end="url(#arrow-dir)"/>
+
+  <!-- Center O -->
+  <circle cx="190" cy="138" r="3.5" fill="#0f172a"/>
+  <text x="176" y="152" font-family="Arial,sans-serif" font-size="13" font-weight="700" fill="#0f172a">O</text>
+
+  <!-- Radius line to lower-right -->
+  <line x1="190" y1="138" x2="254" y2="202" stroke="#475569" stroke-width="1.6" stroke-dasharray="4 3"/>
+  <text x="203" y="182" font-family="Arial,sans-serif" font-size="12" font-weight="600" fill="#334155">R = 100 m</text>
+
+  <!-- Position M on right side of circle: (280, 138) -->
+  <!-- Centripetal acceleration vector pointing left toward O -->
+  <line x1="280" y1="138" x2="225" y2="138" stroke="#dc2626" stroke-width="2.4" marker-end="url(#arrow-a)"/>
+  <text x="249" y="128" text-anchor="middle" font-family="Arial,sans-serif" font-size="12" font-weight="700" fill="#dc2626">a<tspan dy="3" font-size="10">ht</tspan></text>
+
+  <!-- Right-angle marker between radius and tangent -->
+  <polyline points="270,138 270,128 280,128" fill="none" stroke="#64748b" stroke-width="1.3"/>
+
+  <!-- Tangential velocity vector pointing upward -->
+  <line x1="280" y1="138" x2="280" y2="60" stroke="#2563eb" stroke-width="2.6" marker-end="url(#arrow-v)"/>
+  <text x="292" y="88" font-family="Arial,sans-serif" font-size="12" font-weight="700" fill="#2563eb">v = 30 m/s</text>
+
+  <!-- Cyclist point marker -->
+  <circle cx="280" cy="138" r="6" fill="#0f172a" stroke="#ffffff" stroke-width="2"/>
+  <text x="294" y="143" font-family="Arial,sans-serif" font-size="12" font-weight="700" fill="#0f172a">Xe đạp</text>
+
+  <!-- Title caption inside top-left -->
+  <text x="28" y="36" font-family="Arial,sans-serif" font-size="12" font-weight="700" fill="#334155">Mô hình quỹ đạo tròn đều</text>
+  <text x="28" y="53" font-family="Arial,sans-serif" font-size="11" fill="#64748b">v = const, ω = v / R, a<tspan dy="2" font-size="9">ht</tspan><tspan dy="-2"> = v² / R</tspan></text>
+</svg>

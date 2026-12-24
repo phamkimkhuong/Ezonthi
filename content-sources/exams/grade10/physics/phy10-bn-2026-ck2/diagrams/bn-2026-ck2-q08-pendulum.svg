@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 230" width="320" height="230" font-family="Arial, Helvetica, sans-serif">
+  <defs>
+    <pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <line x1="0" y1="0" x2="0" y2="8" stroke="#64748b" stroke-width="1.6"/>
+    </pattern>
+  </defs>
+
+  <rect width="320" height="230" fill="#ffffff" rx="8" stroke="#cbd5e1" stroke-width="1"/>
+
+  <!-- Ceiling support -->
+  <rect x="115" y="14" width="90" height="10" fill="url(#hatch)" stroke="#475569" stroke-width="1"/>
+  <line x1="115" y1="24" x2="205" y2="24" stroke="#0f172a" stroke-width="2"/>
+
+  <!-- Pivot at (160, 24), length L = 148 -->
+  <!-- Angles from vertical: A = -38 deg, O = 0 deg, D = +20 deg, B = +38 deg -->
+  <!-- A: (160 - 148*sin38, 24 + 148*cos38) = (68.9, 140.6) -->
+  <!-- O: (160, 172) -->
+  <!-- D: (160 + 148*sin20, 24 + 148*cos20) = (210.6, 163.1) -->
+  <!-- B: (160 + 148*sin38, 24 + 148*cos38) = (251.1, 140.6) -->
+
+  <!-- Red circular arc trajectory -->
+  <path d="M 68.9 140.6 A 148 148 0 0 0 251.1 140.6" fill="none" stroke="#dc2626" stroke-width="2.4"/>
+
+  <!-- Vertical reference line to O -->
+  <line x1="160" y1="24" x2="160" y2="172" stroke="#0f172a" stroke-width="1.8"/>
+
+  <!-- Dashed rods to A, D, B -->
+  <line x1="160" y1="24" x2="68.9" y2="140.6" stroke="#334155" stroke-width="1.4" stroke-dasharray="5 3"/>
+  <line x1="160" y1="24" x2="210.6" y2="163.1" stroke="#334155" stroke-width="1.4" stroke-dasharray="5 3"/>
+  <line x1="160" y1="24" x2="251.1" y2="140.6" stroke="#334155" stroke-width="1.4" stroke-dasharray="5 3"/>
+
+  <!-- Horizontal height guide between A and B -->
+  <line x1="68.9" y1="140.6" x2="251.1" y2="140.6" stroke="#94a3b8" stroke-width="1" stroke-dasharray="3 3"/>
+
+  <!-- Pivot dot -->
+  <circle cx="160" cy="24" r="4" fill="#0f172a"/>
+
+  <!-- Pendulum bobs -->
+  <circle cx="68.9" cy="140.6" r="13" fill="#fb923c" stroke="#c2410c" stroke-width="1.8"/>
+  <circle cx="160" cy="172" r="13" fill="#ef4444" stroke="#991b1b" stroke-width="1.8"/>
+  <circle cx="210.6" cy="163.1" r="13" fill="#fb923c" stroke="#c2410c" stroke-width="1.8"/>
+  <circle cx="251.1" cy="140.6" r="13" fill="#fb923c" stroke="#c2410c" stroke-width="1.8"/>
+
+  <!-- Position labels -->
+  <text x="48" y="136" font-size="14" font-weight="700" fill="#0f172a" text-anchor="middle">A</text>
+  <text x="160" y="201" font-size="14" font-weight="700" fill="#0f172a" text-anchor="middle">O</text>
+  <text x="219" y="191" font-size="14" font-weight="700" fill="#0f172a" text-anchor="middle">D</text>
+  <text x="272" y="136" font-size="14" font-weight="700" fill="#0f172a" text-anchor="middle">B</text>
+
+  <!-- Bottom caption note -->
+  <text x="160" y="219" font-size="11" fill="#475569" text-anchor="middle">Con lắc dao động giữa hai vị trí biên A và B</text>
+</svg>

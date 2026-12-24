@@ -1,0 +1,99 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 215" width="540" height="215" font-family="Arial, Helvetica, sans-serif">
+  <rect width="540" height="215" fill="#ffffff" rx="8" stroke="#cbd5e1" stroke-width="1"/>
+
+  <!-- Lab bench surface -->
+  <line x1="20" y1="184" x2="520" y2="184" stroke="#64748b" stroke-width="2"/>
+
+  <!-- Support stands under air track -->
+  <rect x="78" y="156" width="18" height="28" fill="#475569" rx="2"/>
+  <rect x="66" y="179" width="42" height="5" fill="#334155" rx="1"/>
+  <rect x="444" y="156" width="18" height="28" fill="#475569" rx="2"/>
+  <rect x="432" y="179" width="42" height="5" fill="#334155" rx="1"/>
+
+  <!-- Air track (3) -->
+  <rect x="44" y="138" width="452" height="18" fill="#cbd5e1" stroke="#334155" stroke-width="1.6" rx="2"/>
+  <!-- Small air holes along track -->
+  <g fill="#64748b">
+    <circle cx="70" cy="147" r="1.2"/>
+    <circle cx="95" cy="147" r="1.2"/>
+    <circle cx="120" cy="147" r="1.2"/>
+    <circle cx="145" cy="147" r="1.2"/>
+    <circle cx="170" cy="147" r="1.2"/>
+    <circle cx="370" cy="147" r="1.2"/>
+    <circle cx="395" cy="147" r="1.2"/>
+    <circle cx="420" cy="147" r="1.2"/>
+    <circle cx="445" cy="147" r="1.2"/>
+    <circle cx="470" cy="147" r="1.2"/>
+  </g>
+  <!-- End bumpers -->
+  <rect x="38" y="124" width="6" height="32" fill="#334155" rx="1"/>
+  <rect x="496" y="124" width="6" height="32" fill="#334155" rx="1"/>
+
+  <!-- Photogate Left (4) -->
+  <rect x="116" y="64" width="10" height="74" fill="#1e293b" rx="2"/>
+  <rect x="108" y="62" width="26" height="10" fill="#334155" rx="2"/>
+  <rect x="116" y="92" width="10" height="8" fill="#ef4444"/>
+
+  <!-- Photogate Right (4) -->
+  <rect x="414" y="64" width="10" height="74" fill="#1e293b" rx="2"/>
+  <rect x="406" y="62" width="26" height="10" fill="#334155" rx="2"/>
+  <rect x="414" y="92" width="10" height="8" fill="#ef4444"/>
+
+  <!-- Cart Xe (1) -->
+  <rect x="176" y="110" width="82" height="27" fill="#1e3a8a" stroke="#0f172a" stroke-width="1.5" rx="3"/>
+  <text x="217" y="128" font-size="12" font-weight="700" fill="#ffffff" text-anchor="middle">Xe (1)</text>
+  <!-- Flag (5) on Xe (1) -->
+  <rect x="200" y="78" width="34" height="32" fill="#0f172a" stroke="#334155" stroke-width="1.2" rx="1"/>
+  <!-- Width indicator d on flag (5) left -->
+  <line x1="200" y1="73" x2="234" y2="73" stroke="#475569" stroke-width="1.1"/>
+  <line x1="200" y1="70" x2="200" y2="76" stroke="#475569" stroke-width="1.1"/>
+  <line x1="234" y1="70" x2="234" y2="76" stroke="#475569" stroke-width="1.1"/>
+  <text x="217" y="68" font-size="12" font-style="italic" font-weight="700" fill="#0f172a" text-anchor="middle">d</text>
+
+  <!-- Cart Xe (2) -->
+  <rect x="282" y="110" width="82" height="27" fill="#1e3a8a" stroke="#0f172a" stroke-width="1.5" rx="3"/>
+  <text x="323" y="128" font-size="12" font-weight="700" fill="#ffffff" text-anchor="middle">Xe (2)</text>
+  <!-- Flag (5) on Xe (2) -->
+  <rect x="306" y="78" width="34" height="32" fill="#0f172a" stroke="#334155" stroke-width="1.2" rx="1"/>
+  <!-- Width indicator d on flag (5) right -->
+  <line x1="306" y1="73" x2="340" y2="73" stroke="#475569" stroke-width="1.1"/>
+  <line x1="306" y1="70" x2="306" y2="76" stroke="#475569" stroke-width="1.1"/>
+  <line x1="340" y1="70" x2="340" y2="76" stroke="#475569" stroke-width="1.1"/>
+  <text x="323" y="68" font-size="12" font-style="italic" font-weight="700" fill="#0f172a" text-anchor="middle">d</text>
+
+  <!-- Compressed spring (6) between Xe (1) and Xe (2) -->
+  <path d="M258,123 L262,116 L265,130 L268,116 L271,130 L274,116 L277,130 L282,123" fill="none" stroke="#dc2626" stroke-width="2" stroke-linejoin="round"/>
+
+  <!-- Thin thread / string (7) tying both carts together -->
+  <path d="M242,110 Q270,101 298,110" fill="none" stroke="#d97706" stroke-width="2"/>
+  <circle cx="242" cy="110" r="2.2" fill="#d97706"/>
+  <circle cx="298" cy="110" r="2.2" fill="#d97706"/>
+
+  <!-- Callout labels -->
+  <!-- (3) Air track -->
+  <text x="26" y="151" font-size="12" font-weight="700" fill="#0f172a" text-anchor="middle">(3)</text>
+  <line x1="36" y1="147" x2="44" y2="147" stroke="#475569" stroke-width="1.1"/>
+
+  <!-- (4) Photogates -->
+  <text x="121" y="42" font-size="12" font-weight="700" fill="#0f172a" text-anchor="middle">(4)</text>
+  <line x1="121" y1="47" x2="121" y2="62" stroke="#475569" stroke-width="1.1"/>
+  <text x="419" y="42" font-size="12" font-weight="700" fill="#0f172a" text-anchor="middle">(4)</text>
+  <line x1="419" y1="47" x2="419" y2="62" stroke="#475569" stroke-width="1.1"/>
+
+  <!-- (5) Light-blocking flags -->
+  <text x="176" y="88" font-size="12" font-weight="700" fill="#0f172a" text-anchor="end">(5)</text>
+  <line x1="179" y1="84" x2="200" y2="88" stroke="#475569" stroke-width="1.1"/>
+  <text x="364" y="88" font-size="12" font-weight="700" fill="#0f172a" text-anchor="start">(5)</text>
+  <line x1="361" y1="84" x2="340" y2="88" stroke="#475569" stroke-width="1.1"/>
+
+  <!-- (6) Spring -->
+  <text x="270" y="172" font-size="12" font-weight="700" fill="#dc2626" text-anchor="middle">(6)</text>
+  <line x1="270" y1="158" x2="270" y2="131" stroke="#dc2626" stroke-width="1.1"/>
+
+  <!-- (7) Thin string -->
+  <text x="270" y="38" font-size="12" font-weight="700" fill="#b45309" text-anchor="middle">(7)</text>
+  <line x1="270" y1="43" x2="270" y2="104" stroke="#b45309" stroke-width="1.1"/>
+
+  <!-- Legend row at bottom -->
+  <text x="270" y="205" font-size="11" fill="#475569" text-anchor="middle">(3) Băng đệm khí  ·  (4) Cổng quang  ·  (5) Tấm cản quang  ·  (6) Lò xo  ·  (7) Sợi dây nhỏ</text>
+</svg>

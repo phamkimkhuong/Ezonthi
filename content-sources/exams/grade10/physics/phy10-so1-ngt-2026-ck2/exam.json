@@ -1,0 +1,1287 @@
+{
+  "schemaVersion": "1.0.0",
+  "exam": {
+    "id": "phy10-so1-ngt-2026-ck2",
+    "subjectId": "physics",
+    "title": "Kiểm tra Cuối học kỳ II",
+    "duration": 45,
+    "kind": "final",
+    "focus": "mixed",
+    "semester": 2,
+    "province": "Đắk Lắk",
+    "sourceOrganization": "Trường THPT Số 1 Ngô Gia Tự",
+    "academicYear": "2025–2026",
+    "examOrigin": "official_reference",
+    "scopeTopicIds": [
+      "phy10-t4",
+      "phy10-t5",
+      "phy10-t6"
+    ],
+    "totalPoints": 10,
+    "formCode": "0101",
+    "blueprintId": "phy10-blueprint-so1-ngt-2026-ck2",
+    "assessmentVersion": "1.0.0",
+    "resultReleasePolicy": "after_submit",
+    "sourceDocuments": [
+      {
+        "id": "page-1",
+        "label": "Trang 1",
+        "path": "exams/grade10/physics/phy10-so1-ngt-2026-ck2/page-1.webp",
+        "kind": "exam_page",
+        "pageNumber": 1
+      },
+      {
+        "id": "page-2",
+        "label": "Trang 2",
+        "path": "exams/grade10/physics/phy10-so1-ngt-2026-ck2/page-2.webp",
+        "kind": "exam_page",
+        "pageNumber": 2
+      }
+    ],
+    "instructions": [
+      "Thời gian làm bài: 45 phút (không kể thời gian phát đề) — Mã đề 0101.",
+      "Đề gốc không in thang điểm từng phần; thang điểm được chuẩn hóa theo tỉ lệ 10 điểm (3,0 – 2,0 – 2,0 – 3,0).",
+      "Phần I (3,0 điểm): 10 câu trắc nghiệm nhiều lựa chọn (0,3 điểm/câu).",
+      "Phần II (2,0 điểm): 2 câu Đúng/Sai (1,0 điểm/câu; chọn Đúng/Sai độc lập từng ý).",
+      "Phần III (2,0 điểm): 4 câu trả lời ngắn (0,5 điểm/câu).",
+      "Phần IV (3,0 điểm): 3 câu Tự luận (1,0 điểm/câu; trình bày ra giấy rồi đối chiếu hướng dẫn chấm sau khi nộp bài)."
+    ],
+    "questionIds": [
+      "phy10-so1-ngt-2026-ck2-q01",
+      "phy10-so1-ngt-2026-ck2-q02",
+      "phy10-so1-ngt-2026-ck2-q03",
+      "phy10-so1-ngt-2026-ck2-q04",
+      "phy10-so1-ngt-2026-ck2-q05",
+      "phy10-so1-ngt-2026-ck2-q06",
+      "phy10-so1-ngt-2026-ck2-q07",
+      "phy10-so1-ngt-2026-ck2-q08",
+      "phy10-so1-ngt-2026-ck2-q09",
+      "phy10-so1-ngt-2026-ck2-q10",
+      "phy10-so1-ngt-2026-ck2-q11",
+      "phy10-so1-ngt-2026-ck2-q12",
+      "phy10-so1-ngt-2026-ck2-q13",
+      "phy10-so1-ngt-2026-ck2-q14",
+      "phy10-so1-ngt-2026-ck2-q15",
+      "phy10-so1-ngt-2026-ck2-q16",
+      "phy10-so1-ngt-2026-ck2-q17",
+      "phy10-so1-ngt-2026-ck2-q18",
+      "phy10-so1-ngt-2026-ck2-q19"
+    ],
+    "createdAt": "2026-12-24T00:00:00.000Z",
+    "dataSource": "r2",
+    "externalDataPath": "exams/grade10/physics/phy10-so1-ngt-2026-ck2/exam.json"
+  },
+  "blueprint": {
+    "id": "phy10-blueprint-so1-ngt-2026-ck2",
+    "subjectId": "physics",
+    "title": "Đề kiểm tra Cuối học kỳ II – THPT Số 1 Ngô Gia Tự, Đắk Lắk (2025–2026)",
+    "kind": "final",
+    "focus": "mixed",
+    "semester": 2,
+    "duration": 45,
+    "totalPoints": 10,
+    "scopeTopicIds": [
+      "phy10-t4",
+      "phy10-t5",
+      "phy10-t6"
+    ],
+    "topicWeights": {
+      "phy10-t4": 0.37,
+      "phy10-t5": 0.34,
+      "phy10-t6": 0.29
+    },
+    "outcomeIds": [
+      "PHY10-M4-O01",
+      "PHY10-M4-O02",
+      "PHY10-M4-O03",
+      "PHY10-M4-O04",
+      "PHY10-M5-O02",
+      "PHY10-M5-O03",
+      "PHY10-M5-O04",
+      "PHY10-M6-O01",
+      "PHY10-M6-O03",
+      "PHY10-M6-O04"
+    ],
+    "competencyWeights": {
+      "physical_cognition": 0.27,
+      "physical_application": 0.73
+    },
+    "difficultyWeights": {
+      "easy": 0.55,
+      "medium": 0.45,
+      "hard": 0
+    },
+    "sections": [
+      {
+        "id": "mcq",
+        "title": "Phần I. Trắc nghiệm nhiều lựa chọn",
+        "itemCount": 10,
+        "points": 3,
+        "responseType": "multiple_choice"
+      },
+      {
+        "id": "tf",
+        "title": "Phần II. Trắc nghiệm Đúng/Sai",
+        "itemCount": 2,
+        "points": 2,
+        "responseType": "true_false_cluster"
+      },
+      {
+        "id": "short",
+        "title": "Phần III. Trắc nghiệm trả lời ngắn",
+        "itemCount": 4,
+        "points": 2,
+        "responseType": "short_answer"
+      },
+      {
+        "id": "essay",
+        "title": "Phần IV. Tự luận",
+        "itemCount": 3,
+        "points": 3,
+        "responseType": "constructed_response"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "phy10-so1-ngt-2026-ck2-q01",
+      "subjectId": "physics",
+      "topicId": "phy10-t6",
+      "questionTypeId": "phy10-qt56",
+      "content": "Đơn vị của hệ số đàn hồi của lò xo là",
+      "options": [
+        "A. $\\text{N/m}^2$",
+        "B. $\\text{m/N}$",
+        "C. $\\text{N/s}$",
+        "D. $\\text{N/m}$"
+      ],
+      "responseType": "single_choice",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Đắk Lắk",
+      "year": 2026,
+      "correctAnswer": "D",
+      "acceptedAnswers": [
+        "D",
+        "d"
+      ],
+      "validatorType": "choice",
+      "points": 0.3,
+      "outcomeIds": [
+        "PHY10-M6-O03"
+      ],
+      "competency": "physical_cognition",
+      "cognitiveLevel": "recognition",
+      "estimatedSeconds": 30
+    },
+    {
+      "id": "phy10-so1-ngt-2026-ck2-q02",
+      "subjectId": "physics",
+      "topicId": "phy10-t4",
+      "questionTypeId": "phy10-qt40",
+      "content": "Hai vật có khối lượng $m_1 = 2\\text{ kg}$ và $m_2 = 3\\text{ kg}$ chuyển động ngược chiều nhau với tốc độ lần lượt bằng $8\\text{ m/s}$ và $4\\text{ m/s}$. Độ lớn động lượng của hệ bằng",
+      "options": [
+        "A. $12\\text{ kg}\\cdot\\text{m/s}$.",
+        "B. $4\\text{ kg}\\cdot\\text{m/s}$.",
+        "C. $28\\text{ kg}\\cdot\\text{m/s}$.",
+        "D. $16\\text{ kg}\\cdot\\text{m/s}$."
+      ],
+      "responseType": "single_choice",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Đắk Lắk",
+      "year": 2026,
+      "correctAnswer": "B",
+      "acceptedAnswers": [
+        "B",
+        "b"
+      ],
+      "validatorType": "choice",
+      "points": 0.3,
+      "outcomeIds": [
+        "PHY10-M4-O01"
+      ],
+      "competency": "physical_application",
+      "cognitiveLevel": "understanding",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "phy10-so1-ngt-2026-ck2-q03",
+      "subjectId": "physics",
+      "topicId": "phy10-t5",
+      "questionTypeId": "phy10-qt50",
+      "content": "Một vật khối lượng $m$ đang chuyển động tròn đều trên một quỹ đạo bán kính $r$ với tốc độ góc $\\omega$. Gia tốc hướng tâm của vật là",
+      "options": [
+        "A. $a_{ht} = \\frac{\\omega^2}{r}$.",
+        "B. $a_{ht} = \\omega \\cdot r$.",
+        "C. $a_{ht} = \\omega^2 \\cdot r$.",
+        "D. $a_{ht} = \\omega \\cdot r^2$."
+      ],
+      "responseType": "single_choice",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Đắk Lắk",
+      "year": 2026,
+      "correctAnswer": "C",
+      "acceptedAnswers": [
+        "C",
+        "c"
+      ],
+      "validatorType": "choice",
+      "points": 0.3,
+      "outcomeIds": [
+        "PHY10-M5-O03"
+      ],
+      "competency": "physical_cognition",
+      "cognitiveLevel": "recognition",
+      "estimatedSeconds": 30
+    },
+    {
+      "id": "phy10-so1-ngt-2026-ck2-q04",
+      "subjectId": "physics",
+      "topicId": "phy10-t6",
+      "questionTypeId": "phy10-qt54",
+      "content": "Biến dạng nào sau đây gọi là biến dạng nén?",
+      "options": [
+        "A. Kéo hai đầu lò xo theo trục của nó.",
+        "B. Dây treo đèn trên trần nhà.",
+        "C. Cánh cung khi kéo dây cung.",
+        "D. Cột chịu lực trong tòa nhà."
+      ],
+      "responseType": "single_choice",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Đắk Lắk",
+      "year": 2026,
+      "correctAnswer": "D",
+      "acceptedAnswers": [
+        "D",
+        "d"
+      ],
+      "validatorType": "choice",
+      "points": 0.3,
+      "outcomeIds": [
+        "PHY10-M6-O01"
+      ],
+      "competency": "physical_cognition",
+      "cognitiveLevel": "recognition",
+      "estimatedSeconds": 30
+    },
+    {
+      "id": "phy10-so1-ngt-2026-ck2-q05",
+      "subjectId": "physics",
+      "topicId": "phy10-t4",
+      "questionTypeId": "phy10-qt41",
+      "content": "Biểu thức dạng tổng quát của định luật II Newton có thể viết dưới dạng",
+      "options": [
+        "A. $\\frac{\\vec{F}\\cdot\\Delta p}{\\Delta t} = m\\vec{a}$.",
+        "B. $\\vec{F}\\cdot\\Delta p = \\Delta t$.",
+        "C. $\\vec{F}\\cdot\\Delta p = m\\vec{a}$.",
+        "D. $\\vec{F} = \\frac{\\Delta \\vec{p}}{\\Delta t}$."
+      ],
+      "responseType": "single_choice",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Đắk Lắk",
+      "year": 2026,
+      "correctAnswer": "D",
+      "acceptedAnswers": [
+        "D",
+        "d"
+      ],
+      "validatorType": "choice",
+      "points": 0.3,
+      "outcomeIds": [
+        "PHY10-M4-O02"
+      ],
+      "competency": "physical_cognition",
+      "cognitiveLevel": "recognition",
+      "estimatedSeconds": 35
+    },
+    {
+      "id": "phy10-so1-ngt-2026-ck2-q06",
+      "subjectId": "physics",
+      "topicId": "phy10-t6",
+      "questionTypeId": "phy10-qt56",
+      "content": "Lực đàn hồi xuất hiện tỉ lệ với độ biến dạng khi",
+      "options": [
+        "A. một vật biến dạng đàn hồi.",
+        "B. một vật bị biến dạng dẻo.",
+        "C. ta ấn ngón tay vào một viên đất nặn.",
+        "D. một vật bị biến dạng."
+      ],
+      "responseType": "single_choice",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Đắk Lắk",
+      "year": 2026,
+      "correctAnswer": "A",
+      "acceptedAnswers": [
+        "A",
+        "a"
+      ],
+      "validatorType": "choice",
+      "points": 0.3,
+      "outcomeIds": [
+        "PHY10-M6-O03"
+      ],
+      "competency": "physical_cognition",
+      "cognitiveLevel": "recognition",
+      "estimatedSeconds": 30
+    },
+    {
+      "id": "phy10-so1-ngt-2026-ck2-q07",
+      "subjectId": "physics",
+      "topicId": "phy10-t5",
+      "questionTypeId": "phy10-qt48",
+      "content": "Đơn vị đo tốc độ góc là",
+      "options": [
+        "A. $\\text{m}$",
+        "B. $\\text{Rad}$",
+        "C. $\\frac{\\text{m}}{\\text{s}}$",
+        "D. $\\frac{\\text{Rad}}{\\text{s}}$"
+      ],
+      "responseType": "single_choice",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Đắk Lắk",
+      "year": 2026,
+      "correctAnswer": "D",
+      "acceptedAnswers": [
+        "D",
+        "d"
+      ],
+      "validatorType": "choice",
+      "points": 0.3,
+      "outcomeIds": [
+        "PHY10-M5-O02"
+      ],
+      "competency": "physical_cognition",
+      "cognitiveLevel": "recognition",
+      "estimatedSeconds": 25
+    },
+    {
+      "id": "phy10-so1-ngt-2026-ck2-q08",
+      "subjectId": "physics",
+      "topicId": "phy10-t5",
+      "questionTypeId": "phy10-qt51",
+      "content": "Chọn phát biểu sai.",
+      "options": [
+        "A. lực hướng tâm có thể là hợp lực của nhiều lực.",
+        "B. lực hướng tâm có tác dụng làm thay đổi độ lớn của vecto vận tốc.",
+        "C. lực hướng tâm có tác dụng làm thay đổi hướng của vecto vận tốc.",
+        "D. lực hướng tâm có phương vuông góc với vecto vận tốc."
+      ],
+      "responseType": "single_choice",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Đắk Lắk",
+      "year": 2026,
+      "correctAnswer": "B",
+      "acceptedAnswers": [
+        "B",
+        "b"
+      ],
+      "validatorType": "choice",
+      "points": 0.3,
+      "outcomeIds": [
+        "PHY10-M5-O04"
+      ],
+      "competency": "physical_cognition",
+      "cognitiveLevel": "understanding",
+      "estimatedSeconds": 40
+    },
+    {
+      "id": "phy10-so1-ngt-2026-ck2-q09",
+      "subjectId": "physics",
+      "topicId": "phy10-t4",
+      "questionTypeId": "phy10-qt39",
+      "content": "Điều nào sau đây sai khi nói về động lượng?",
+      "options": [
+        "A. Động lượng của một vật là một đại lượng véc tơ.",
+        "B. Trong hệ kín, động lượng của hệ được bảo toàn.",
+        "C. Động lượng của một vật có độ lớn bằng tích khối lượng và bình phương vận tốc.",
+        "D. Động lượng của một vật có độ lớn bằng tích khối lượng và tốc độ của vật."
+      ],
+      "responseType": "single_choice",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Đắk Lắk",
+      "year": 2026,
+      "correctAnswer": "C",
+      "acceptedAnswers": [
+        "C",
+        "c"
+      ],
+      "validatorType": "choice",
+      "points": 0.3,
+      "outcomeIds": [
+        "PHY10-M4-O01"
+      ],
+      "competency": "physical_cognition",
+      "cognitiveLevel": "recognition",
+      "estimatedSeconds": 35
+    },
+    {
+      "id": "phy10-so1-ngt-2026-ck2-q10",
+      "subjectId": "physics",
+      "topicId": "phy10-t4",
+      "questionTypeId": "phy10-qt39",
+      "content": "Đại lượng đặc trưng cho khả năng truyền chuyển động của vật này lên vật khác thông qua tương tác giữa chúng được gọi là",
+      "options": [
+        "A. xung lượng của lực.",
+        "B. thế năng.",
+        "C. động lượng.",
+        "D. động năng."
+      ],
+      "responseType": "single_choice",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Đắk Lắk",
+      "year": 2026,
+      "correctAnswer": "C",
+      "acceptedAnswers": [
+        "C",
+        "c"
+      ],
+      "validatorType": "choice",
+      "points": 0.3,
+      "outcomeIds": [
+        "PHY10-M4-O01"
+      ],
+      "competency": "physical_cognition",
+      "cognitiveLevel": "recognition",
+      "estimatedSeconds": 30
+    },
+    {
+      "id": "phy10-so1-ngt-2026-ck2-q11",
+      "subjectId": "physics",
+      "topicId": "phy10-t5",
+      "questionTypeId": "phy10-qt49",
+      "content": "Một vật có khối lượng $m = 1\\text{ kg}$ chuyển động tròn đều với quỹ đạo có bán kính là $2\\text{ m}$, tần số $f = 1\\text{ Hz}$, chu kì $T$, tần số góc $\\omega$. Trong mỗi ý a), b), c), d), chọn đúng hoặc sai.",
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "Đắk Lắk",
+      "year": 2026,
+      "responseType": "true_false_cluster",
+      "points": 1,
+      "outcomeIds": [
+        "PHY10-M5-O02",
+        "PHY10-M5-O03"
+      ],
+      "competency": "physical_application",
+      "cognitiveLevel": "understanding",
+      "estimatedSeconds": 150,
+      "correctAnswer": "a:Đ|b:Đ|c:S|d:S",
+      "acceptedAnswers": [
+        "a:Đ|b:Đ|c:S|d:S",
+        "ĐĐSS",
+        "DDSS"
+      ],
+      "validatorType": "exact",
+      "answerSchema": {
+        "type": "true-false-cluster",
+        "proofImageRequired": false,
+        "autoCheckMode": "exact",
+        "scoringMode": "per_field",
+        "fieldWeights": {
+          "a": 1,
+          "b": 1,
+          "c": 1,
+          "d": 1
+        },
+        "fields": [
+          {
+            "key": "a",
+            "label": "a) Tốc độ góc $\\omega$ của chuyển động tròn đều có giá trị không thay đổi.",
+            "valueType": "choice",
+            "required": true
+          },
+          {
+            "key": "b",
+            "label": "b) Chu kì là thời gian vật đi được một vòng trên đường tròn.",
+            "valueType": "choice",
+            "required": true
+          },
+          {
+            "key": "c",
+            "label": "c) Vectơ gia tốc hướng tâm đặc trưng cho sự biến thiên về độ lớn của vectơ vận tốc.",
+            "valueType": "choice",
+            "required": true
+          },
+          {
+            "key": "d",
+            "label": "d) Tốc độ chuyển động của vật là $2\\pi\\text{ m/s}$.",
+            "valueType": "choice",
+            "required": true
+          }
+        ]
+      },
+      "correctFinalAnswer": {
+        "a": "Đ",
+        "b": "Đ",
+        "c": "S",
+        "d": "S"
+      },
+      "acceptedFinalAnswers": [
+        {
+          "a": "Đ",
+          "b": "Đ",
+          "c": "S",
+          "d": "S"
+        },
+        {
+          "a": "D",
+          "b": "D",
+          "c": "S",
+          "d": "S"
+        }
+      ]
+    },
+    {
+      "id": "phy10-so1-ngt-2026-ck2-q12",
+      "subjectId": "physics",
+      "topicId": "phy10-t4",
+      "questionTypeId": "phy10-qt43",
+      "content": "Vật 1 có khối lượng $1{,}8\\text{ kg}$ chuyển động với tốc độ $18\\text{ m/s}$ đến va chạm với vật 2 có khối lượng $0{,}65\\text{ kg}$ đang chuyển động ngược chiều với tốc độ $7\\text{ m/s}$. Va chạm giữa 2 vật là va chạm mềm. Bỏ qua mọi ma sát. Trong mỗi ý a), b), c), d), chọn đúng hoặc sai.",
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "Đắk Lắk",
+      "year": 2026,
+      "responseType": "true_false_cluster",
+      "points": 1,
+      "outcomeIds": [
+        "PHY10-M4-O01",
+        "PHY10-M4-O03",
+        "PHY10-M4-O04"
+      ],
+      "competency": "physical_application",
+      "cognitiveLevel": "application",
+      "estimatedSeconds": 180,
+      "correctAnswer": "a:Đ|b:Đ|c:S|d:S",
+      "acceptedAnswers": [
+        "a:Đ|b:Đ|c:S|d:S",
+        "ĐĐSS",
+        "DDSS"
+      ],
+      "validatorType": "exact",
+      "answerSchema": {
+        "type": "true-false-cluster",
+        "proofImageRequired": false,
+        "autoCheckMode": "exact",
+        "scoringMode": "per_field",
+        "fieldWeights": {
+          "a": 1,
+          "b": 1,
+          "c": 1,
+          "d": 1
+        },
+        "fields": [
+          {
+            "key": "a",
+            "label": "a) Động lượng của vật 1 trước va chạm có độ lớn bằng $32{,}4\\text{ kg}\\cdot\\text{m/s}$.",
+            "valueType": "choice",
+            "required": true
+          },
+          {
+            "key": "b",
+            "label": "b) Va chạm đàn hồi và va chạm mềm động lượng được bảo toàn.",
+            "valueType": "choice",
+            "required": true
+          },
+          {
+            "key": "c",
+            "label": "c) Động lượng của vật là đại lượng vô hướng.",
+            "valueType": "choice",
+            "required": true
+          },
+          {
+            "key": "d",
+            "label": "d) Vận tốc của 2 vật sau va chạm có độ lớn bằng $12{,}4\\text{ m/s}$.",
+            "valueType": "choice",
+            "required": true
+          }
+        ]
+      },
+      "correctFinalAnswer": {
+        "a": "Đ",
+        "b": "Đ",
+        "c": "S",
+        "d": "S"
+      },
+      "acceptedFinalAnswers": [
+        {
+          "a": "Đ",
+          "b": "Đ",
+          "c": "S",
+          "d": "S"
+        },
+        {
+          "a": "D",
+          "b": "D",
+          "c": "S",
+          "d": "S"
+        }
+      ]
+    },
+    {
+      "id": "phy10-so1-ngt-2026-ck2-q13",
+      "subjectId": "physics",
+      "topicId": "phy10-t4",
+      "questionTypeId": "phy10-qt41",
+      "content": "Một vật $2\\text{ kg}$ rơi tự do xuống đất trong khoảng thời gian $2\\text{ s}$ (lấy $g = 10\\text{ m/s}^2$). Độ biến thiên động lượng của vật trong khoảng thời gian đó là bao nhiêu $\\text{kg}\\cdot\\text{m/s}$?",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Đắk Lắk",
+      "year": 2026,
+      "responseType": "short_answer",
+      "points": 0.5,
+      "outcomeIds": [
+        "PHY10-M4-O02"
+      ],
+      "competency": "physical_application",
+      "cognitiveLevel": "application",
+      "estimatedSeconds": 90,
+      "correctAnswer": "40",
+      "acceptedAnswers": [
+        "40"
+      ],
+      "validatorType": "number"
+    },
+    {
+      "id": "phy10-so1-ngt-2026-ck2-q14",
+      "subjectId": "physics",
+      "topicId": "phy10-t6",
+      "questionTypeId": "phy10-qt56",
+      "content": "Một lò xo có chiều dài tự nhiên $l_0 = 30\\text{ cm}$, độ cứng $k = 10\\text{ N/m}$, đầu trên được treo vào điểm cố định. Đầu dưới của lò xo được gắn với vật nặng có khối lượng $m = 150\\text{ g}$. Lấy $g = 10\\text{ m/s}^2$. Chiều dài lò xo khi vật ở trạng thái cân bằng là bao nhiêu $\\text{cm}$?",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Đắk Lắk",
+      "year": 2026,
+      "responseType": "short_answer",
+      "points": 0.5,
+      "outcomeIds": [
+        "PHY10-M6-O03"
+      ],
+      "competency": "physical_application",
+      "cognitiveLevel": "application",
+      "estimatedSeconds": 100,
+      "correctAnswer": "45",
+      "acceptedAnswers": [
+        "45"
+      ],
+      "validatorType": "number"
+    },
+    {
+      "id": "phy10-so1-ngt-2026-ck2-q15",
+      "subjectId": "physics",
+      "topicId": "phy10-t5",
+      "questionTypeId": "phy10-qt51",
+      "content": "Một vật nhỏ khối lượng $1{,}5\\text{ kg}$ chuyển động tròn đều trên quỹ đạo bán kính $1{,}5\\text{ m}$ với tốc độ dài $3\\text{ m/s}$. Độ lớn lực hướng tâm gây ra chuyển động tròn cho vật là bao nhiêu $\\text{N}$?",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Đắk Lắk",
+      "year": 2026,
+      "responseType": "short_answer",
+      "points": 0.5,
+      "outcomeIds": [
+        "PHY10-M5-O04"
+      ],
+      "competency": "physical_application",
+      "cognitiveLevel": "application",
+      "estimatedSeconds": 90,
+      "correctAnswer": "9",
+      "acceptedAnswers": [
+        "9"
+      ],
+      "validatorType": "number"
+    },
+    {
+      "id": "phy10-so1-ngt-2026-ck2-q16",
+      "subjectId": "physics",
+      "topicId": "phy10-t6",
+      "questionTypeId": "phy10-qt57",
+      "content": "Cho đồ thị biểu diễn sự phụ thuộc lực đàn hồi vào độ giãn của lò xo như hình vẽ. Độ cứng của lò xo là bao nhiêu $\\text{N/m}$ (Newton/mét)?",
+      "media": [
+        {
+          "id": "phy10-so1-ngt-2026-ck2-q16-img",
+          "type": "diagram",
+          "src": "exams/grade10/physics/phy10-so1-ngt-2026-ck2/diagrams/so1-ngt-2026-p3-q4-hooke-graph.svg",
+          "alt": "Đồ thị tuyến tính của lực đàn hồi F (N) theo độ dãn Δl (cm) đi qua gốc O và các điểm (1; 2), (3; 6)",
+          "caption": "Đồ thị phụ thuộc lực đàn hồi vào độ dãn của lò xo.",
+          "width": 400,
+          "height": 265
+        }
+      ],
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "Đắk Lắk",
+      "year": 2026,
+      "responseType": "short_answer",
+      "points": 0.5,
+      "outcomeIds": [
+        "PHY10-M6-O04"
+      ],
+      "competency": "physical_application",
+      "cognitiveLevel": "application",
+      "estimatedSeconds": 100,
+      "correctAnswer": "200",
+      "acceptedAnswers": [
+        "200"
+      ],
+      "validatorType": "number"
+    },
+    {
+      "id": "phy10-so1-ngt-2026-ck2-q17",
+      "subjectId": "physics",
+      "topicId": "phy10-t6",
+      "questionTypeId": "phy10-qt56",
+      "content": "Treo vật có khối lượng $500\\text{ g}$ vào lò xo thì lò xo dãn ra $0{,}025\\text{ m}$, lấy $g = 10\\text{ m/s}^2$. Tính độ lớn của lực đàn hồi khi vật cân bằng và độ cứng của lò xo.",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Đắk Lắk",
+      "year": 2026,
+      "responseType": "constructed_response",
+      "points": 1,
+      "outcomeIds": [
+        "PHY10-M6-O03"
+      ],
+      "competency": "physical_application",
+      "cognitiveLevel": "application",
+      "estimatedSeconds": 240,
+      "correctAnswer": "$F_{đh} = 5\\text{ N}$; $k = 200\\text{ N/m}$.",
+      "acceptedAnswers": [
+        "$F_{đh} = 5\\text{ N}$; $k = 200\\text{ N/m}$."
+      ],
+      "validatorType": "manual"
+    },
+    {
+      "id": "phy10-so1-ngt-2026-ck2-q18",
+      "subjectId": "physics",
+      "topicId": "phy10-t5",
+      "questionTypeId": "phy10-qt50",
+      "content": "Kim giây của một chiếc đồng hồ dài $8\\text{ cm}$. Tính gia tốc hướng tâm của đầu kim.",
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "Đắk Lắk",
+      "year": 2026,
+      "responseType": "constructed_response",
+      "points": 1,
+      "outcomeIds": [
+        "PHY10-M5-O02",
+        "PHY10-M5-O03"
+      ],
+      "competency": "physical_application",
+      "cognitiveLevel": "application",
+      "estimatedSeconds": 240,
+      "correctAnswer": "$a_{ht} \\approx 8{,}77 \\cdot 10^{-4}\\text{ m/s}^2$.",
+      "acceptedAnswers": [
+        "$a_{ht} \\approx 8{,}77 \\cdot 10^{-4}\\text{ m/s}^2$."
+      ],
+      "validatorType": "manual"
+    },
+    {
+      "id": "phy10-so1-ngt-2026-ck2-q19",
+      "subjectId": "physics",
+      "topicId": "phy10-t4",
+      "questionTypeId": "phy10-qt43",
+      "content": "Vật 1 có khối lượng $m_1 = 3\\text{ kg}$ chuyển động thẳng đều với tốc độ $4\\text{ m/s}$ va chạm vào vật 2 đang đứng yên có khối lượng $m_2 = 5\\text{ kg}$. Sau va chạm, vật 2 chuyển động với tốc độ $3\\text{ m/s}$. (Bỏ qua mọi ma sát.)\n\na) Tính độ lớn động lượng mỗi vật trước va chạm.\nb) Xác định vận tốc của vật 1 sau va chạm.",
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "Đắk Lắk",
+      "year": 2026,
+      "responseType": "constructed_response",
+      "points": 1,
+      "outcomeIds": [
+        "PHY10-M4-O01",
+        "PHY10-M4-O03",
+        "PHY10-M4-O04"
+      ],
+      "competency": "physical_application",
+      "cognitiveLevel": "application",
+      "estimatedSeconds": 300,
+      "correctAnswer": "a) $p_1 = 12\\text{ kg}\\cdot\\text{m/s}$, $p_2 = 0$; b) $v_1' = -1\\text{ m/s}$ (ngược chiều ban đầu, tốc độ $1\\text{ m/s}$).",
+      "acceptedAnswers": [
+        "a) $p_1 = 12\\text{ kg}\\cdot\\text{m/s}$, $p_2 = 0$; b) $v_1' = -1\\text{ m/s}$."
+      ],
+      "validatorType": "manual"
+    }
+  ],
+  "solutions": [
+    {
+      "id": "sol-phy10-so1-ngt-2026-ck2-q01",
+      "questionId": "phy10-so1-ngt-2026-ck2-q01",
+      "recognition": "Nhận biết đơn vị SI của độ cứng (hệ số đàn hồi) lò xo từ định luật Hooke.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Suy ra đơn vị từ định luật Hooke",
+          "explanation": "Ta có $F_{đh} = k|\\Delta l| \\Rightarrow k = \\frac{F_{đh}}{|\\Delta l|}$. Với $F_{đh}$ đo bằng $\\text{N}$ và $|\\Delta l|$ đo bằng $\\text{m}$, đơn vị của $k$ là $\\text{N/m}$. Chọn D."
+        }
+      ],
+      "finalAnswer": "D",
+      "reviewSuggestions": [
+        "Định luật Hooke và độ cứng lò xo"
+      ]
+    },
+    {
+      "id": "sol-phy10-so1-ngt-2026-ck2-q02",
+      "questionId": "phy10-so1-ngt-2026-ck2-q02",
+      "recognition": "Cộng vectơ động lượng của hai vật chuyển động ngược chiều trên cùng phương.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Tính độ lớn động lượng từng vật",
+          "explanation": "$p_1 = m_1 v_1 = 2 \\cdot 8 = 16\\text{ kg}\\cdot\\text{m/s}$; $p_2 = m_2 v_2 = 3 \\cdot 4 = 12\\text{ kg}\\cdot\\text{m/s}$."
+        },
+        {
+          "order": 2,
+          "title": "Tính độ lớn động lượng hệ",
+          "explanation": "Do hai vật chuyển động ngược chiều nên $p = |p_1 - p_2| = |16 - 12| = 4\\text{ kg}\\cdot\\text{m/s}$. Chọn B."
+        }
+      ],
+      "finalAnswer": "B",
+      "reviewSuggestions": [
+        "Động lượng của hệ vật"
+      ]
+    },
+    {
+      "id": "sol-phy10-so1-ngt-2026-ck2-q03",
+      "questionId": "phy10-so1-ngt-2026-ck2-q03",
+      "recognition": "Nhớ công thức gia tốc hướng tâm theo tốc độ góc và bán kính quỹ đạo.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Áp dụng công thức gia tốc hướng tâm",
+          "explanation": "Trong chuyển động tròn đều, $a_{ht} = \\frac{v^2}{r} = \\omega^2 \\cdot r$. Chọn C."
+        }
+      ],
+      "finalAnswer": "C",
+      "reviewSuggestions": [
+        "Gia tốc hướng tâm"
+      ]
+    },
+    {
+      "id": "sol-phy10-so1-ngt-2026-ck2-q04",
+      "questionId": "phy10-so1-ngt-2026-ck2-q04",
+      "recognition": "Phân biệt biến dạng kéo, nén và uốn trong thực tiễn.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Phân loại các trường hợp",
+          "explanation": "Kéo hai đầu lò xo và dây treo đèn chịu biến dạng kéo; cánh cung khi kéo dây chịu biến dạng uốn; cột chịu lực trong tòa nhà bị ép ngắn lại theo trục nên là biến dạng nén. Chọn D."
+        }
+      ],
+      "finalAnswer": "D",
+      "reviewSuggestions": [
+        "Nhận diện biến dạng kéo, nén và đàn hồi"
+      ]
+    },
+    {
+      "id": "sol-phy10-so1-ngt-2026-ck2-q05",
+      "questionId": "phy10-so1-ngt-2026-ck2-q05",
+      "recognition": "Nhận diện dạng tổng quát của định luật II Newton liên hệ lực và độ biến thiên động lượng.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Biểu diễn định luật II Newton theo động lượng",
+          "explanation": "Từ $\\vec{F} = m\\vec{a} = m\\frac{\\Delta \\vec{v}}{\\Delta t} = \\frac{\\Delta (m\\vec{v})}{\\Delta t}$ ta có $\\vec{F} = \\frac{\\Delta \\vec{p}}{\\Delta t}$. Chọn D."
+        }
+      ],
+      "finalAnswer": "D",
+      "reviewSuggestions": [
+        "Xung lượng và độ biến thiên động lượng"
+      ]
+    },
+    {
+      "id": "sol-phy10-so1-ngt-2026-ck2-q06",
+      "questionId": "phy10-so1-ngt-2026-ck2-q06",
+      "recognition": "Nhận biết điều kiện áp dụng định luật Hooke.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Áp dụng định luật Hooke",
+          "explanation": "Theo định luật Hooke, lực đàn hồi xuất hiện tỉ lệ với độ biến dạng khi vật bị biến dạng đàn hồi (trong giới hạn đàn hồi). Biến dạng dẻo như đất nặn không tuân theo quy luật này. Chọn A."
+        }
+      ],
+      "finalAnswer": "A",
+      "reviewSuggestions": [
+        "Định luật Hooke và độ cứng lò xo"
+      ]
+    },
+    {
+      "id": "sol-phy10-so1-ngt-2026-ck2-q07",
+      "questionId": "phy10-so1-ngt-2026-ck2-q07",
+      "recognition": "Nhận biết đơn vị SI của tốc độ góc.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Xác định đơn vị tốc độ góc",
+          "explanation": "Tốc độ góc $\\omega = \\frac{\\theta}{t}$ có đơn vị chuẩn SI là radian trên giây ($\\text{rad/s}$; đề in là $\\frac{\\text{Rad}}{\\text{s}}$). Chọn D."
+        }
+      ],
+      "finalAnswer": "D",
+      "reviewSuggestions": [
+        "Chu kì, tần số và tốc độ góc"
+      ]
+    },
+    {
+      "id": "sol-phy10-so1-ngt-2026-ck2-q08",
+      "questionId": "phy10-so1-ngt-2026-ck2-q08",
+      "recognition": "Nhận diện vai trò của lực hướng tâm trong chuyển động tròn đều.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Kiểm tra từng phát biểu",
+          "explanation": "Lực hướng tâm có thể là hợp lực của nhiều lực, luôn vuông góc với vectơ vận tốc nên chỉ làm thay đổi hướng của vectơ vận tốc, không làm thay đổi độ lớn (tốc độ) của vận tốc. Do đó phát biểu sai là B."
+        }
+      ],
+      "finalAnswer": "B",
+      "reviewSuggestions": [
+        "Hợp lực hướng tâm"
+      ]
+    },
+    {
+      "id": "sol-phy10-so1-ngt-2026-ck2-q09",
+      "questionId": "phy10-so1-ngt-2026-ck2-q09",
+      "recognition": "Phân biệt công thức động lượng với động năng.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Đối chiếu khái niệm động lượng",
+          "explanation": "Động lượng $\\vec{p} = m\\vec{v}$ là đại lượng vectơ, được bảo toàn trong hệ kín, có độ lớn $p = mv$ (tích khối lượng và tốc độ), không phải tích khối lượng và bình phương vận tốc. Phát biểu sai là C."
+        }
+      ],
+      "finalAnswer": "C",
+      "reviewSuggestions": [
+        "Động lượng của một vật"
+      ]
+    },
+    {
+      "id": "sol-phy10-so1-ngt-2026-ck2-q10",
+      "questionId": "phy10-so1-ngt-2026-ck2-q10",
+      "recognition": "Nhớ ý nghĩa vật lí của động lượng.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Nhận diện đại lượng",
+          "explanation": "Động lượng là đại lượng đặc trưng cho khả năng truyền chuyển động của vật này lên vật khác thông qua tương tác giữa chúng. Chọn C."
+        }
+      ],
+      "finalAnswer": "C",
+      "reviewSuggestions": [
+        "Động lượng của một vật"
+      ]
+    },
+    {
+      "id": "sol-phy10-so1-ngt-2026-ck2-q11",
+      "questionId": "phy10-so1-ngt-2026-ck2-q11",
+      "recognition": "Vận dụng các khái niệm tốc độ góc, chu kì, gia tốc hướng tâm và hệ thức $v = \\omega r$ trong chuyển động tròn đều.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Ý a) — Đúng",
+          "explanation": "Trong chuyển động tròn đều, tốc độ góc $\\omega = \\frac{\\Delta \\theta}{\\Delta t}$ không thay đổi theo thời gian."
+        },
+        {
+          "order": 2,
+          "title": "Ý b) — Đúng",
+          "explanation": "Theo định nghĩa, chu kì $T$ là thời gian vật chuyển động tròn đều đi hết một vòng quỹ đạo."
+        },
+        {
+          "order": 3,
+          "title": "Ý c) — Sai",
+          "explanation": "Gia tốc hướng tâm luôn vuông góc với vectơ vận tốc nên đặc trưng cho sự biến thiên về hướng (không phải độ lớn) của vectơ vận tốc."
+        },
+        {
+          "order": 4,
+          "title": "Ý d) — Sai",
+          "explanation": "Ta có $\\omega = 2\\pi f = 2\\pi \\cdot 1 = 2\\pi\\text{ rad/s}$. Tốc độ dài của vật là $v = \\omega r = 2\\pi \\cdot 2 = 4\\pi\\text{ m/s} \\neq 2\\pi\\text{ m/s}$."
+        }
+      ],
+      "finalAnswer": "Đ – Đ – S – S",
+      "reviewSuggestions": [
+        "Tốc độ dài và tốc độ góc",
+        "Gia tốc hướng tâm"
+      ]
+    },
+    {
+      "id": "sol-phy10-so1-ngt-2026-ck2-q12",
+      "questionId": "phy10-so1-ngt-2026-ck2-q12",
+      "recognition": "Vận dụng công thức động lượng và định luật bảo toàn động lượng cho bài toán va chạm mềm một chiều.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Ý a) — Đúng",
+          "explanation": "Độ lớn động lượng của vật 1 trước va chạm là $p_1 = m_1 v_1 = 1{,}8 \\cdot 18 = 32{,}4\\text{ kg}\\cdot\\text{m/s}$."
+        },
+        {
+          "order": 2,
+          "title": "Ý b) — Đúng",
+          "explanation": "Khi bỏ qua ma sát (hệ kín), tổng động lượng được bảo toàn trong cả va chạm đàn hồi và va chạm mềm."
+        },
+        {
+          "order": 3,
+          "title": "Ý c) — Sai",
+          "explanation": "Động lượng $\\vec{p} = m\\vec{v}$ là đại lượng vectơ, không phải đại lượng vô hướng."
+        },
+        {
+          "order": 4,
+          "title": "Ý d) — Sai",
+          "explanation": "Chọn chiều dương là chiều chuyển động ban đầu của vật 1. Bảo toàn động lượng: $m_1 v_1 - m_2 v_2 = (m_1 + m_2)v \\Rightarrow v = \\frac{1{,}8 \\cdot 18 - 0{,}65 \\cdot 7}{1{,}8 + 0{,}65} = \\frac{32{,}4 - 4{,}55}{2{,}45} = \\frac{27{,}85}{2{,}45} \\approx 11{,}37\\text{ m/s} \\neq 12{,}4\\text{ m/s}$."
+        }
+      ],
+      "finalAnswer": "Đ – Đ – S – S",
+      "reviewSuggestions": [
+        "Va chạm một chiều và va chạm mềm",
+        "Hệ kín và bảo toàn động lượng"
+      ]
+    },
+    {
+      "id": "sol-phy10-so1-ngt-2026-ck2-q13",
+      "questionId": "phy10-so1-ngt-2026-ck2-q13",
+      "recognition": "Tính độ biến thiên động lượng của vật rơi tự do bằng $\\Delta p = P\\Delta t$ hoặc $\\Delta p = mv$.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Tính tốc độ sau $2\\text{ s}$",
+          "explanation": "Rơi tự do từ trạng thái nghỉ: $v = gt = 10 \\cdot 2 = 20\\text{ m/s}$."
+        },
+        {
+          "order": 2,
+          "title": "Tính độ biến thiên động lượng",
+          "explanation": "$\\Delta p = m(v - v_0) = 2 \\cdot (20 - 0) = 40\\text{ kg}\\cdot\\text{m/s}$."
+        }
+      ],
+      "finalAnswer": "40",
+      "reviewSuggestions": [
+        "Xung lượng và độ biến thiên động lượng"
+      ]
+    },
+    {
+      "id": "sol-phy10-so1-ngt-2026-ck2-q14",
+      "questionId": "phy10-so1-ngt-2026-ck2-q14",
+      "recognition": "Dùng điều kiện cân bằng $F_{đh} = P$ và định luật Hooke để tìm chiều dài lò xo treo thẳng đứng.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Đổi đơn vị và tính độ dãn",
+          "explanation": "$m = 150\\text{ g} = 0{,}15\\text{ kg}$. Khi vật cân bằng: $k\\Delta l = mg \\Rightarrow \\Delta l = \\frac{mg}{k} = \\frac{0{,}15 \\cdot 10}{10} = 0{,}15\\text{ m} = 15\\text{ cm}$."
+        },
+        {
+          "order": 2,
+          "title": "Tính chiều dài cân bằng",
+          "explanation": "$l = l_0 + \\Delta l = 30 + 15 = 45\\text{ cm}$."
+        }
+      ],
+      "finalAnswer": "45",
+      "reviewSuggestions": [
+        "Định luật Hooke và độ cứng lò xo"
+      ]
+    },
+    {
+      "id": "sol-phy10-so1-ngt-2026-ck2-q15",
+      "questionId": "phy10-so1-ngt-2026-ck2-q15",
+      "recognition": "Áp dụng trực tiếp công thức độ lớn lực hướng tâm $F_{ht} = \\frac{mv^2}{r}$.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Tính lực hướng tâm",
+          "explanation": "$F_{ht} = \\frac{mv^2}{r} = \\frac{1{,}5 \\cdot 3^2}{1{,}5} = 9\\text{ N}$."
+        }
+      ],
+      "finalAnswer": "9",
+      "reviewSuggestions": [
+        "Hợp lực hướng tâm"
+      ]
+    },
+    {
+      "id": "sol-phy10-so1-ngt-2026-ck2-q16",
+      "questionId": "phy10-so1-ngt-2026-ck2-q16",
+      "recognition": "Đọc hệ số góc đồ thị $F - \\Delta l$ và đổi đơn vị $\\Delta l$ từ $\\text{cm}$ sang $\\text{m}$.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Đọc điểm trên đồ thị",
+          "explanation": "Đồ thị đi qua gốc $O$ và các điểm $(\\Delta l = 1\\text{ cm}; F = 2\\text{ N})$ và $(\\Delta l = 3\\text{ cm}; F = 6\\text{ N})$."
+        },
+        {
+          "order": 2,
+          "title": "Đổi đơn vị và tính độ cứng",
+          "explanation": "Với $\\Delta l = 1\\text{ cm} = 0{,}01\\text{ m}$ và $F = 2\\text{ N}$: $k = \\frac{F}{\\Delta l} = \\frac{2}{0{,}01} = 200\\text{ N/m}$ (kiểm tra với điểm $(3\\text{ cm}; 6\\text{ N})$: $\\frac{6}{0{,}03} = 200\\text{ N/m}$)."
+        }
+      ],
+      "finalAnswer": "200",
+      "reviewSuggestions": [
+        "Đồ thị lực–độ biến dạng"
+      ]
+    },
+    {
+      "id": "sol-phy10-so1-ngt-2026-ck2-q17",
+      "questionId": "phy10-so1-ngt-2026-ck2-q17",
+      "recognition": "Áp dụng điều kiện cân bằng lực và định luật Hooke cho lò xo treo vật.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Độ lớn lực đàn hồi khi cân bằng",
+          "explanation": "Đổi $m = 500\\text{ g} = 0{,}5\\text{ kg}$. Khi vật cân bằng: $F_{đh} = P = mg = 0{,}5 \\cdot 10 = 5\\text{ N}$."
+        },
+        {
+          "order": 2,
+          "title": "Độ cứng của lò xo",
+          "explanation": "Từ $F_{đh} = k|\\Delta l| \\Rightarrow k = \\frac{F_{đh}}{|\\Delta l|} = \\frac{5}{0{,}025} = 200\\text{ N/m}$."
+        }
+      ],
+      "finalAnswer": "$F_{đh} = 5\\text{ N}$; $k = 200\\text{ N/m}$.",
+      "rubric": [
+        {
+          "id": "ngt-tl1-1",
+          "description": "Đổi đúng $m = 0{,}5\\text{ kg}$ và nêu điều kiện cân bằng $F_{đh} = P = mg$",
+          "points": 0.25,
+          "evidence": [
+            "m = 0,5 kg; F_dh = P = mg"
+          ]
+        },
+        {
+          "id": "ngt-tl1-2",
+          "description": "Tính đúng độ lớn lực đàn hồi $F_{đh} = 5\\text{ N}$",
+          "points": 0.25,
+          "evidence": [
+            "F_dh = 5 N"
+          ]
+        },
+        {
+          "id": "ngt-tl1-3",
+          "description": "Viết đúng công thức $F_{đh} = k|\\Delta l| \\Rightarrow k = \\frac{F_{đh}}{|\\Delta l|}$",
+          "points": 0.25,
+          "evidence": [
+            "k = F_dh / |delta_l|"
+          ]
+        },
+        {
+          "id": "ngt-tl1-4",
+          "description": "Thay số và tính đúng độ cứng $k = 200\\text{ N/m}$",
+          "points": 0.25,
+          "evidence": [
+            "k = 200 N/m"
+          ]
+        }
+      ],
+      "reviewSuggestions": [
+        "Định luật Hooke và độ cứng lò xo"
+      ]
+    },
+    {
+      "id": "sol-phy10-so1-ngt-2026-ck2-q18",
+      "questionId": "phy10-so1-ngt-2026-ck2-q18",
+      "recognition": "Liên hệ chu kì quay của kim giây với gia tốc hướng tâm $a_{ht} = \\left(\\frac{2\\pi}{T}\\right)^2 r$.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Đổi đơn vị và xác định chu kì",
+          "explanation": "Đổi chiều dài kim (bán kính quỹ đạo đầu kim): $r = 8\\text{ cm} = 0{,}08\\text{ m}$. Chu kì quay của kim giây là $T = 1\\text{ phút} = 60\\text{ s}$."
+        },
+        {
+          "order": 2,
+          "title": "Tính gia tốc hướng tâm",
+          "explanation": "$a_{ht} = \\omega^2 r = \\left(\\frac{2\\pi}{T}\\right)^2 r = \\left(\\frac{2\\pi}{60}\\right)^2 \\cdot 0{,}08 \\approx 8{,}77 \\cdot 10^{-4}\\text{ m/s}^2$."
+        }
+      ],
+      "finalAnswer": "$a_{ht} \\approx 8{,}77 \\cdot 10^{-4}\\text{ m/s}^2$.",
+      "rubric": [
+        {
+          "id": "ngt-tl2-1",
+          "description": "Đổi đúng bán kính quỹ đạo $r = 8\\text{ cm} = 0{,}08\\text{ m}$",
+          "points": 0.25,
+          "evidence": [
+            "r = 0,08 m"
+          ]
+        },
+        {
+          "id": "ngt-tl2-2",
+          "description": "Xác định đúng chu kì quay của kim giây $T = 1\\text{ phút} = 60\\text{ s}$",
+          "points": 0.25,
+          "evidence": [
+            "T = 60 s"
+          ]
+        },
+        {
+          "id": "ngt-tl2-3",
+          "description": "Viết đúng công thức $a_{ht} = \\omega^2 r = \\left(\\frac{2\\pi}{T}\\right)^2 r$",
+          "points": 0.25,
+          "evidence": [
+            "a_ht = (2*pi/T)^2 * r"
+          ]
+        },
+        {
+          "id": "ngt-tl2-4",
+          "description": "Thay số tính đúng $a_{ht} \\approx 8{,}77 \\cdot 10^{-4}\\text{ m/s}^2$",
+          "points": 0.25,
+          "evidence": [
+            "8,77.10^-4 m/s^2"
+          ]
+        }
+      ],
+      "reviewSuggestions": [
+        "Chu kì, tần số và tốc độ góc",
+        "Gia tốc hướng tâm"
+      ]
+    },
+    {
+      "id": "sol-phy10-so1-ngt-2026-ck2-q19",
+      "questionId": "phy10-so1-ngt-2026-ck2-q19",
+      "recognition": "Tính động lượng từng vật và vận dụng định luật bảo toàn động lượng trong va chạm một chiều.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "a) Động lượng mỗi vật trước va chạm",
+          "explanation": "Gọi vận tốc của vật 1 và vật 2 trước va chạm lần lượt là $v_1, v_2$; sau va chạm lần lượt là $v_1', v_2'$. Ta có $p_1 = m_1 v_1 = 3 \\cdot 4 = 12\\text{ kg}\\cdot\\text{m/s}$ và $p_2 = m_2 v_2 = 5 \\cdot 0 = 0\\text{ kg}\\cdot\\text{m/s}$."
+        },
+        {
+          "order": 2,
+          "title": "b) Vận tốc của vật 1 sau va chạm",
+          "explanation": "Chọn chiều dương (+) là chiều chuyển động ban đầu của vật 1. Bỏ qua ma sát, hệ kín, áp dụng định luật bảo toàn động lượng: $m_1 \\vec{v}_1 + m_2 \\vec{v}_2 = m_1 \\vec{v}_1' + m_2 \\vec{v}_2'$. Chiếu lên chiều (+): $v_1' = \\frac{m_1 v_1 + m_2 v_2 - m_2 v_2'}{m_1} = \\frac{3 \\cdot 4 + 0 - 5 \\cdot 3}{3} = -1\\text{ m/s}$. Vậy sau va chạm, vật 1 chuyển động ngược chiều ban đầu với tốc độ $1\\text{ m/s}$."
+        }
+      ],
+      "finalAnswer": "a) $p_1 = 12\\text{ kg}\\cdot\\text{m/s}$, $p_2 = 0$; b) $v_1' = -1\\text{ m/s}$ (ngược chiều ban đầu, tốc độ $1\\text{ m/s}$).",
+      "rubric": [
+        {
+          "id": "ngt-tl3-a1",
+          "description": "Tính đúng độ lớn động lượng trước va chạm: $p_1 = 12\\text{ kg}\\cdot\\text{m/s}$ và $p_2 = 0$",
+          "points": 0.25,
+          "evidence": [
+            "p1 = 12 kg.m/s; p2 = 0"
+          ]
+        },
+        {
+          "id": "ngt-tl3-b1",
+          "description": "Chọn chiều dương và viết đúng định luật bảo toàn động lượng $m_1 \\vec{v}_1 + m_2 \\vec{v}_2 = m_1 \\vec{v}_1' + m_2 \\vec{v}_2'$",
+          "points": 0.25,
+          "evidence": [
+            "m1*v1 + m2*v2 = m1*v1' + m2*v2'"
+          ]
+        },
+        {
+          "id": "ngt-tl3-b2",
+          "description": "Chiếu đúng lên chiều dương và tính đúng $v_1' = -1\\text{ m/s}$",
+          "points": 0.25,
+          "evidence": [
+            "v1' = -1 m/s"
+          ]
+        },
+        {
+          "id": "ngt-tl3-b3",
+          "description": "Kết luận đúng chiều và tốc độ: vật 1 chuyển động ngược chiều ban đầu với tốc độ $1\\text{ m/s}$",
+          "points": 0.25,
+          "evidence": [
+            "nguoc chieu ban dau, toc do 1 m/s"
+          ]
+        }
+      ],
+      "reviewSuggestions": [
+        "Va chạm một chiều và va chạm mềm",
+        "Hệ kín và bảo toàn động lượng"
+      ]
+    }
+  ]
+}

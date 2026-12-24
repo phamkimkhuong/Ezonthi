@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 245" width="320" height="245" role="img" aria-label="Tấm ván AB nghiêng góc 30 độ, lực F vuông góc với AB tại B và trọng lực P thẳng đứng hướng xuống tại trung điểm">
+  <defs>
+    <marker id="arrow-blue" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.2 L 9.5 5 L 0 8.8 L 2.2 5 z" fill="#1d4ed8"/>
+    </marker>
+    <marker id="arrow-muted" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#475569"/>
+    </marker>
+  </defs>
+
+  <rect width="320" height="245" fill="#ffffff"/>
+
+  <!-- Subtle ground line -->
+  <line x1="40" y1="200" x2="290" y2="200" stroke="#0f172a" stroke-width="3" stroke-linecap="round"/>
+
+  <!-- Angle arc 30° at A -->
+  <path d="M 94 200 A 38 38 0 0 0 88.91 181" fill="none" stroke="#ea580c" stroke-width="2"/>
+  <text x="98" y="193" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="600" fill="#0f172a">30°</text>
+
+  <!-- Plank AB (length 200 px, 30° above horizontal) -->
+  <!-- A = (56, 200), B = (229.2, 100), G = (142.6, 150) -->
+  <line x1="56" y1="200" x2="229.2" y2="100" stroke="#1e3a8a" stroke-width="3.5" stroke-linecap="round"/>
+
+  <!-- Right-angle symbol between plank AB and force F at B -->
+  <polyline points="220.54,105 215.54,96.34 224.20,91.34" fill="none" stroke="#475569" stroke-width="1.3"/>
+
+  <!-- Vertical extension lines for lever arm d_P -->
+  <line x1="56" y1="200" x2="56" y2="228" stroke="#64748b" stroke-width="1" stroke-dasharray="3,3"/>
+  <line x1="142.6" y1="194" x2="142.6" y2="228" stroke="#64748b" stroke-width="1" stroke-dasharray="3,3"/>
+
+  <!-- Horizontal dimension arrow for d_P -->
+  <line x1="59" y1="220" x2="139.6" y2="220" stroke="#475569" stroke-width="1.2" marker-start="url(#arrow-muted)" marker-end="url(#arrow-muted)"/>
+  <text x="99.3" y="238" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="13.5" font-style="italic" fill="#0f172a">d<tspan dy="3" font-size="11" font-style="normal">P</tspan></text>
+
+  <!-- Force F perpendicular to AB at B: dir = (-0.5, -0.866), len = 62 -->
+  <!-- Tip = (229.2 - 31, 100 - 53.69) = (198.2, 46.31) -->
+  <line x1="229.2" y1="100" x2="198.2" y2="46.31" stroke="#1d4ed8" stroke-width="2.4" marker-end="url(#arrow-blue)"/>
+
+  <!-- Force P vertically downward from midpoint G = (142.6, 150) -->
+  <line x1="142.6" y1="150" x2="142.6" y2="194" stroke="#1d4ed8" stroke-width="2.4" marker-end="url(#arrow-blue)"/>
+
+  <!-- Key points -->
+  <circle cx="56" cy="200" r="3.4" fill="#0f172a"/>
+  <circle cx="142.6" cy="150" r="3.2" fill="#1e3a8a"/>
+  <circle cx="229.2" cy="100" r="3.4" fill="#0f172a"/>
+
+  <!-- Labels A, B -->
+  <text x="38" y="218" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" fill="#0f172a">A</text>
+  <text x="239" y="106" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" fill="#0f172a">B</text>
+
+  <!-- Label F with crisp vector arrow -->
+  <text x="193" y="38" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="15" font-style="italic" font-weight="700" fill="#1d4ed8">F</text>
+  <line x1="186" y1="23" x2="199" y2="23" stroke="#1d4ed8" stroke-width="1.3"/>
+  <polyline points="196.2,20.6 199.4,23 196.2,25.4" fill="none" stroke="#1d4ed8" stroke-width="1.2"/>
+
+  <!-- Label P with crisp vector arrow -->
+  <text x="159" y="178" font-family="Arial, Helvetica, sans-serif" font-size="15" font-style="italic" font-weight="700" fill="#1d4ed8">P</text>
+  <line x1="158" y1="163" x2="171" y2="163" stroke="#1d4ed8" stroke-width="1.3"/>
+  <polyline points="168.2,160.6 171.4,163 168.2,165.4" fill="none" stroke="#1d4ed8" stroke-width="1.2"/>
+</svg>

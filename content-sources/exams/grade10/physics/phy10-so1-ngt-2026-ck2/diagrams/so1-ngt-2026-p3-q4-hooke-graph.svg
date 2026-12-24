@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 265" width="400" height="265" role="img" aria-label="Đồ thị biểu diễn sự phụ thuộc lực đàn hồi F (N) vào độ dãn Δl (cm) của lò xo">
+  <defs>
+    <marker id="axisArrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#1e293b"/>
+    </marker>
+  </defs>
+
+  <rect x="0" y="0" width="400" height="265" fill="#ffffff"/>
+
+  <!-- Axes -->
+  <line x1="40" y1="216" x2="346" y2="216" stroke="#1e293b" stroke-width="1.8" marker-end="url(#axisArrow)"/>
+  <line x1="56" y1="234" x2="56" y2="24" stroke="#1e293b" stroke-width="1.8" marker-end="url(#axisArrow)"/>
+
+  <!-- Axis labels -->
+  <text x="68" y="34" font-family="Arial, sans-serif" font-size="13.5" font-style="italic" font-weight="600" fill="#0f172a">F<tspan font-style="normal" font-weight="400"> (N)</tspan></text>
+  <text x="342" y="242" text-anchor="middle" font-family="Arial, sans-serif" font-size="13.5" font-style="italic" font-weight="600" fill="#0f172a">Δl<tspan font-style="normal" font-weight="400"> (cm)</tspan></text>
+  <text x="41" y="233" text-anchor="end" font-family="Arial, sans-serif" font-size="13" font-weight="600" fill="#0f172a">O</text>
+
+  <!-- Y-axis ticks & labels -->
+  <line x1="51" y1="164" x2="61" y2="164" stroke="#1e293b" stroke-width="1.5"/>
+  <text x="44" y="169" text-anchor="end" font-family="Arial, sans-serif" font-size="13" fill="#0f172a">2</text>
+
+  <line x1="51" y1="112" x2="61" y2="112" stroke="#1e293b" stroke-width="1.5"/>
+  <text x="44" y="117" text-anchor="end" font-family="Arial, sans-serif" font-size="13" fill="#0f172a">4</text>
+
+  <line x1="51" y1="60" x2="61" y2="60" stroke="#1e293b" stroke-width="1.5"/>
+  <text x="44" y="65" text-anchor="end" font-family="Arial, sans-serif" font-size="13" fill="#0f172a">6</text>
+
+  <!-- X-axis ticks & labels -->
+  <line x1="120" y1="211" x2="120" y2="221" stroke="#1e293b" stroke-width="1.5"/>
+  <text x="120" y="237" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" fill="#0f172a">1</text>
+
+  <line x1="184" y1="211" x2="184" y2="221" stroke="#1e293b" stroke-width="1.5"/>
+  <text x="184" y="237" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" fill="#0f172a">2</text>
+
+  <line x1="248" y1="211" x2="248" y2="221" stroke="#1e293b" stroke-width="1.5"/>
+  <text x="248" y="237" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" fill="#0f172a">3</text>
+
+  <line x1="312" y1="211" x2="312" y2="221" stroke="#1e293b" stroke-width="1.5"/>
+  <text x="312" y="237" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" fill="#0f172a">4</text>
+
+  <!-- Dashed projection lines -->
+  <line x1="56" y1="164" x2="120" y2="164" stroke="#475569" stroke-width="1.2" stroke-dasharray="4 3"/>
+  <line x1="120" y1="164" x2="120" y2="216" stroke="#475569" stroke-width="1.2" stroke-dasharray="4 3"/>
+
+  <line x1="56" y1="60" x2="248" y2="60" stroke="#475569" stroke-width="1.2" stroke-dasharray="4 3"/>
+  <line x1="248" y1="60" x2="248" y2="216" stroke="#475569" stroke-width="1.2" stroke-dasharray="4 3"/>
+
+  <!-- Graph line F = 200 * delta_l (N/m) -> (1 cm, 2 N) to (3 cm, 6 N) -->
+  <line x1="56" y1="216" x2="264" y2="47" stroke="#1d4ed8" stroke-width="2.6" stroke-linecap="round"/>
+
+  <!-- Highlighted data points -->
+  <circle cx="120" cy="164" r="3.6" fill="#1d4ed8"/>
+  <circle cx="248" cy="60" r="3.6" fill="#1d4ed8"/>
+</svg>
