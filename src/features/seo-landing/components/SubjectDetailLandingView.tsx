@@ -1,5 +1,5 @@
 import React, { useEffect, useMemo, useState } from 'react';
-import { ArrowRight, BookOpen, FileCheck2, MapPin, Timer } from 'lucide-react';
+import { ArrowRight, BookOpen, FileCheck2, ListOrdered, MapPin, Timer } from 'lucide-react';
 import { Link } from 'react-router-dom';
 import type { MockExam } from '@/types';
 import type { SeoLandingPageConfig } from '@/seo/landingPages';
@@ -11,6 +11,21 @@ import {
 import type { GradeCatalogEntry, GradeSubjectMeta } from '../data/catalogData';
 import { SubjectIcon } from './SubjectIcon';
 import { AcademicSeoSections } from './AcademicSeoSections';
+
+interface CurriculumQuestionTypeRef {
+  id?: string;
+  name: string;
+}
+
+interface CurriculumTopicSummary {
+  id: string;
+  name: string;
+  tier?: number;
+  questionTypeCount: number;
+  questionTypes: CurriculumQuestionTypeRef[];
+}
+
+type CurriculumSummaryMap = Record<string, CurriculumTopicSummary[]>;
 
 interface SubjectDetailLandingViewProps {
   page: SeoLandingPageConfig;
@@ -24,6 +39,7 @@ export const SubjectDetailLandingView: React.FC<SubjectDetailLandingViewProps> =
   subjectMeta,
 }) => {
   const [revision, setRevision] = useState(() => examDataService.getRevision());
+  const [topics, setTopics] = useState<CurriculumTopicSummary[] | null>(null);
 
   useEffect(() => {
     return examDataService.subscribe(() => setRevision(examDataService.getRevision()));
@@ -35,11 +51,33 @@ export const SubjectDetailLandingView: React.FC<SubjectDetailLandingViewProps> =
     }
   }, [gradeEntry.grade, subjectMeta.code, subjectMeta.realExamCount]);
 
+  useEffect(() => {
+    let cancelled = false;
+    setTopics(null);
+    void import('@/seo/generatedCurriculumSummary.json')
+      .then(mod => {
+        if (cancelled) return;
+        const map = mod.default as CurriculumSummaryMap;
+        setTopics(map[page.route] ?? []);
+      })
+      .catch(() => {
+        if (!cancelled) setTopics([]);
+      });
+    return () => {
+      cancelled = true;
+    };
+  }, [page.route]);
+
   const previewExams = useMemo<MockExam[]>(() => {
     if (subjectMeta.realExamCount <= 0) return [];
     return examDataService.getExternalExams(gradeEntry.grade, subjectMeta.code).slice(0, 6);
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [gradeEntry.grade, subjectMeta.code, subjectMeta.realExamCount, revision]);
+
+  const totalQuestionTypes = useMemo(
+    () => (topics ?? []).reduce((sum, topic) => sum + topic.questionTypeCount, 0),
+    [topics]
+  );
 
   return (
     <div className="w-full min-h-screen bg-background">
@@ -113,7 +151,7 @@ export const SubjectDetailLandingView: React.FC<SubjectDetailLandingViewProps> =
               {previewExams.map(exam => (
                 <Link
                   key={exam.id}
-                  to={subjectMeta.examHref || `/app/${gradeEntry.grade}/${subjectMeta.code}/exam`}
+                  to={subjectMeta.examHref || `/app/${gradeEntry.grade}/${subjectMeta.code}/exam/`}
                   className="bento-card p-5 flex flex-col justify-between group hover:border-primary/50 transition-all"
                 >
                   <div className="space-y-2">
@@ -147,6 +185,86 @@ export const SubjectDetailLandingView: React.FC<SubjectDetailLandingViewProps> =
             </div>
           </section>
         )}
+
+        {/* Real Chapter & Question-Type Curriculum Outline */}
+        <section className="space-y-5" aria-labelledby="curriculum-outline-heading">
+          <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-3">
+            <div className="space-y-1.5">
+              <div className="badge-capsule">
+                <ListOrdered size={14} className="text-primary" />
+                <span>Mục Lục Chương Trình</span>
+              </div>
+              <h2 id="curriculum-outline-heading" className="text-xl sm:text-2xl font-black text-foreground">
+                {topics && topics.length > 0
+                  ? `${topics.length} chương & chuyên đề (${totalQuestionTypes} dạng bài)`
+                  : 'Các chương và dạng bài trong lộ trình'}
+              </h2>
+            </div>
+            <Link
+              to={subjectMeta.roadmapHref}
+              className="inline-flex items-center gap-1 text-xs font-extrabold text-primary hover:underline shrink-0"
+            >
+              Mở lộ trình tương tác <ArrowRight size={13} />
+            </Link>
+          </div>
+
+          {topics === null ? (
+            <div className="grid grid-cols-1 md:grid-cols-2 gap-4" aria-hidden="true">
+              {Array.from({ length: 4 }).map((_, i) => (
+                <div key={i} className="bento-card p-5 space-y-3 animate-pulse">
+                  <div className="h-5 w-3/4 rounded bg-secondary" />
+                  <div className="h-3.5 w-full rounded bg-secondary" />
+                  <div className="h-3.5 w-5/6 rounded bg-secondary" />
+                </div>
+              ))}
+            </div>
+          ) : topics.length > 0 ? (
+            <ol className="grid grid-cols-1 md:grid-cols-2 gap-4">
+              {topics.map((topic, index) => (
+                <li key={topic.id} className="bento-card p-5 flex flex-col gap-3">
+                  <div className="flex items-start justify-between gap-3">
+                    <div className="flex items-start gap-3 min-w-0">
+                      <span className="flex h-7 w-7 shrink-0 items-center justify-center rounded-lg bg-primary/10 text-primary text-xs font-black tabular-nums">
+                        {String(index + 1).padStart(2, '0')}
+                      </span>
+                      <h3 className="text-sm sm:text-base font-black text-foreground leading-snug">
+                        {topic.name}
+                      </h3>
+                    </div>
+                    {topic.questionTypeCount > 0 && (
+                      <span className="shrink-0 rounded-full bg-secondary border border-border/80 px-2.5 py-0.5 text-[11px] font-bold text-muted-foreground whitespace-nowrap">
+                        {topic.questionTypeCount} dạng
+                      </span>
+                    )}
+                  </div>
+
+                  {topic.questionTypes.length > 0 && (
+                    <ul className="space-y-1.5 pl-10 text-xs sm:text-sm text-muted-foreground font-medium">
+                      {topic.questionTypes.map((qt, qtIdx) => (
+                        <li key={qt.id || `${topic.id}-qt-${qtIdx}`} className="leading-snug">
+                          {qt.id ? (
+                            <Link
+                              to={`/question-types/${qt.id}/`}
+                              className="hover:text-primary hover:underline transition-colors"
+                            >
+                              {qt.name}
+                            </Link>
+                          ) : (
+                            <span>{qt.name}</span>
+                          )}
+                        </li>
+                      ))}
+                    </ul>
+                  )}
+                </li>
+              ))}
+            </ol>
+          ) : (
+            <div className="rounded-2xl border border-dashed border-border bg-card p-6 text-sm text-muted-foreground font-medium">
+              Mở lộ trình tương tác để xem đầy đủ danh sách chương và dạng bài mới nhất.
+            </div>
+          )}
+        </section>
 
         <AcademicSeoSections page={page} showLinks={true} />
       </main>

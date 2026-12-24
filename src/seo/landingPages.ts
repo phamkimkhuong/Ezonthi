@@ -79,7 +79,7 @@ export const seoLandingPages: SeoLandingPageConfig[] = [
     links: [
       { label: 'Ôn thi vào 10 môn Toán', href: '/on-thi-vao-10/toan/', description: 'Các nhóm kiến thức và dạng bài Toán tuyển sinh lớp 10.' },
       { label: 'Ôn thi vào 10 môn Tiếng Anh', href: '/on-thi-vao-10/tieng-anh/', description: 'Ngữ pháp, từ vựng, đọc hiểu và dạng bài thi vào 10.' },
-      { label: 'Vào lộ trình học', href: '/roadmap/', description: 'Chọn môn và bắt đầu học theo tiến độ cá nhân.' }
+      { label: 'Vào lộ trình học', href: '/app/grade9/math/roadmap/', description: 'Bắt đầu học theo tiến độ cá nhân.' }
     ]
   },
   {
@@ -101,9 +101,9 @@ export const seoLandingPages: SeoLandingPageConfig[] = [
       }
     ],
     links: [
-      { label: 'Mở lộ trình Toán', href: '/roadmap/', description: 'Chọn lớp 9 và môn Toán để xem toàn bộ dạng bài.' },
-      { label: 'Luyện tập Toán', href: '/practice/', description: 'Luyện các dạng đã mở khóa trong lộ trình.' },
-      { label: 'Thi thử và kiểm tra', href: '/exam/', description: 'Làm bài có giới hạn thời gian khi đã sẵn sàng.' }
+      { label: 'Mở lộ trình Toán', href: '/app/grade9/math/roadmap/', description: 'Xem toàn bộ chương và dạng bài Toán thi vào 10.' },
+      { label: 'Luyện tập Toán', href: '/app/grade9/math/practice/', description: 'Luyện các dạng đã mở khóa trong lộ trình.' },
+      { label: 'Thi thử và kiểm tra', href: '/app/grade9/math/exam/', description: 'Làm bài có giới hạn thời gian khi đã sẵn sàng.' }
     ]
   },
   {
@@ -125,9 +125,9 @@ export const seoLandingPages: SeoLandingPageConfig[] = [
       }
     ],
     links: [
-      { label: 'Mở lộ trình Tiếng Anh', href: '/roadmap/', description: 'Chọn lớp 9 và môn Tiếng Anh để bắt đầu.' },
-      { label: 'Cẩm nang ngữ pháp', href: '/grammar/', description: 'Ôn nhanh những chủ điểm ngữ pháp quan trọng.' },
-      { label: 'Luyện từ vựng', href: '/vocabulary/', description: 'Củng cố vốn từ dùng trong bài thi.' }
+      { label: 'Mở lộ trình Tiếng Anh', href: '/app/grade9/english/roadmap/', description: 'Xem toàn bộ dạng bài Tiếng Anh thi vào 10.' },
+      { label: 'Cẩm nang ngữ pháp', href: '/app/grade9/english/grammar/', description: 'Ôn nhanh những chủ điểm ngữ pháp quan trọng.' },
+      { label: 'Thi thử Tiếng Anh', href: '/app/grade9/english/exam/', description: 'Làm đề tổng hợp có giới hạn thời gian.' }
     ]
   },
   {
@@ -157,13 +157,13 @@ export const seoLandingPages: SeoLandingPageConfig[] = [
     ]
   },
   ...[
-    ['toan', 'Toán', 'công thức, định nghĩa, dạng toán và bài tập từ cơ bản đến nâng cao'],
-    ['tieng-anh', 'Tiếng Anh', 'từ vựng, ngữ pháp, đọc hiểu và các dạng viết gián tiếp'],
-    ['vat-ly', 'Vật lý', 'khái niệm, công thức, đơn vị và bài tập vận dụng'],
-    ['hoa-hoc', 'Hóa học', 'lý thuyết trọng tâm, nhận biết dạng và bài tập tính toán'],
-    ['sinh-hoc', 'Sinh học', 'khái niệm, quá trình sinh học và câu hỏi theo ngữ liệu'],
-    ['lich-su', 'Lịch sử', 'mốc sự kiện, khái niệm, ý nghĩa và câu hỏi đa dạng theo sách giáo khoa']
-  ].map(([slug, subject, focus]) => ({
+    ['toan', 'math', 'Toán', 'công thức, định nghĩa, dạng toán và bài tập từ cơ bản đến nâng cao'],
+    ['tieng-anh', 'english', 'Tiếng Anh', 'từ vựng, ngữ pháp, đọc hiểu và các dạng viết gián tiếp'],
+    ['vat-ly', 'physics', 'Vật lý', 'khái niệm, công thức, đơn vị và bài tập vận dụng'],
+    ['hoa-hoc', 'chemistry', 'Hóa học', 'lý thuyết trọng tâm, nhận biết dạng và bài tập tính toán'],
+    ['sinh-hoc', 'biology', 'Sinh học', 'khái niệm, quá trình sinh học và câu hỏi theo ngữ liệu'],
+    ['lich-su', 'history', 'Lịch sử', 'mốc sự kiện, khái niệm, ý nghĩa và câu hỏi đa dạng theo sách giáo khoa']
+  ].map(([slug, code, subject, focus]) => ({
     route: `/lop-10/${slug}/`,
     title: `Ôn tập ${subject} lớp 10 theo chương và dạng bài | ezonthi`,
     description: `Học và ôn tập ${subject} lớp 10 với ${focus}; có lộ trình, luyện tập và lời giải ngay trên ezonthi.`,
@@ -182,9 +182,9 @@ export const seoLandingPages: SeoLandingPageConfig[] = [
       }
     ],
     links: [
-      { label: `Mở lộ trình ${subject}`, href: '/roadmap/', description: `Chọn lớp 10 và môn ${subject} để xem các chương.` },
-      { label: `Luyện tập ${subject}`, href: '/practice/', description: 'Luyện những dạng bài đã học và kiểm tra mức độ làm chủ.' },
-      { label: 'Thi thử và kiểm tra', href: '/exam/', description: 'Làm bài kiểm tra theo thời gian khi đã ôn đủ kiến thức.' }
+      { label: `Mở lộ trình ${subject}`, href: `/app/grade10/${code}/roadmap/`, description: `Xem toàn bộ chương và dạng bài ${subject} 10.` },
+      { label: `Luyện tập ${subject}`, href: `/app/grade10/${code}/practice/`, description: 'Luyện những dạng bài đã học và kiểm tra mức độ làm chủ.' },
+      { label: 'Thi thử và kiểm tra', href: `/app/grade10/${code}/exam/`, description: 'Làm bài kiểm tra theo thời gian khi đã ôn đủ kiến thức.' }
     ]
   } satisfies SeoLandingPageConfig)),
   {
@@ -254,11 +254,11 @@ export const seoLandingPages: SeoLandingPageConfig[] = [
       }
     ],
     links: [
-      { label: 'Luyện đề thật Toán 11 (4 đề)', href: '/app/grade11/math/exam', description: 'Vào phòng thi trực tuyến môn Toán 11.' },
-      { label: 'Luyện đề thật Vật lí 11 (4 đề)', href: '/app/grade11/physics/exam', description: 'Vào phòng thi trực tuyến môn Vật lí 11.' },
-      { label: 'Luyện đề thật Hóa học 11 (4 đề)', href: '/app/grade11/chemistry/exam', description: 'Vào phòng thi trực tuyến môn Hóa học 11.' },
-      { label: 'Luyện đề thật Tiếng Anh 11 (4 đề)', href: '/app/grade11/english/exam', description: 'Vào phòng thi trực tuyến môn Tiếng Anh 11.' },
-      { label: 'Luyện đề thật Sinh học 11 (4 đề)', href: '/app/grade11/biology/exam', description: 'Vào phòng thi trực tuyến môn Sinh học 11.' },
+      { label: 'Luyện đề thật Toán 11 (4 đề)', href: '/app/grade11/math/exam/', description: 'Vào phòng thi trực tuyến môn Toán 11.' },
+      { label: 'Luyện đề thật Vật lí 11 (4 đề)', href: '/app/grade11/physics/exam/', description: 'Vào phòng thi trực tuyến môn Vật lí 11.' },
+      { label: 'Luyện đề thật Hóa học 11 (4 đề)', href: '/app/grade11/chemistry/exam/', description: 'Vào phòng thi trực tuyến môn Hóa học 11.' },
+      { label: 'Luyện đề thật Tiếng Anh 11 (4 đề)', href: '/app/grade11/english/exam/', description: 'Vào phòng thi trực tuyến môn Tiếng Anh 11.' },
+      { label: 'Luyện đề thật Sinh học 11 (4 đề)', href: '/app/grade11/biology/exam/', description: 'Vào phòng thi trực tuyến môn Sinh học 11.' },
       { label: 'Tổng quan chương trình Lớp 11', href: '/lop-11/', description: 'Ôn theo từng dạng bài trước khi vào làm đề tổng hợp.' }
     ]
   },
@@ -332,8 +332,8 @@ export const seoLandingPages: SeoLandingPageConfig[] = [
       }
     ],
     links: [
-      { label: `Lộ trình ${item.subject} 11`, href: `/app/grade11/${item.code}/roadmap`, description: 'Vào học ngay theo từng chương Học kỳ I & II.' },
-      { label: `Đề thi thật ${item.subject} 11`, href: `/app/grade11/${item.code}/exam`, description: 'Làm đề chính thức Sở/trường có bấm giờ.' },
+      { label: `Lộ trình ${item.subject} 11`, href: `/app/grade11/${item.code}/roadmap/`, description: 'Vào học ngay theo từng chương Học kỳ I & II.' },
+      { label: `Đề thi thật ${item.subject} 11`, href: `/app/grade11/${item.code}/exam/`, description: 'Làm đề chính thức Sở/trường có bấm giờ.' },
       { label: 'Kho 20 đề thi thật Lớp 11', href: '/de-thi-that-lop-11/', description: 'Xem toàn bộ đề thi thật của cả 5 môn Lớp 11.' },
       { label: 'Tổng quan Lớp 11', href: '/lop-11/', description: 'Quay lại trang tổng hợp 5 môn học Lớp 11.' }
     ]
@@ -416,11 +416,11 @@ export const seoLandingPages: SeoLandingPageConfig[] = [
       }
     ],
     links: [
-      { label: 'Luyện đề thật Toán 12 (7 đề)', href: '/app/grade12/math/exam', description: 'Vào phòng thi trực tuyến môn Toán 12.' },
-      { label: 'Luyện đề thật Vật lí 12 (4 đề)', href: '/app/grade12/physics/exam', description: 'Vào phòng thi trực tuyến môn Vật lí 12.' },
-      { label: 'Luyện đề thật Hóa học 12 (4 đề)', href: '/app/grade12/chemistry/exam', description: 'Vào phòng thi trực tuyến môn Hóa học 12.' },
-      { label: 'Luyện đề thật Tiếng Anh 12 (4 đề)', href: '/app/grade12/english/exam', description: 'Vào phòng thi trực tuyến môn Tiếng Anh 12.' },
-      { label: 'Luyện đề thật Sinh học 12 (4 đề)', href: '/app/grade12/biology/exam', description: 'Vào phòng thi trực tuyến môn Sinh học 12.' },
+      { label: 'Luyện đề thật Toán 12 (7 đề)', href: '/app/grade12/math/exam/', description: 'Vào phòng thi trực tuyến môn Toán 12.' },
+      { label: 'Luyện đề thật Vật lí 12 (4 đề)', href: '/app/grade12/physics/exam/', description: 'Vào phòng thi trực tuyến môn Vật lí 12.' },
+      { label: 'Luyện đề thật Hóa học 12 (4 đề)', href: '/app/grade12/chemistry/exam/', description: 'Vào phòng thi trực tuyến môn Hóa học 12.' },
+      { label: 'Luyện đề thật Tiếng Anh 12 (4 đề)', href: '/app/grade12/english/exam/', description: 'Vào phòng thi trực tuyến môn Tiếng Anh 12.' },
+      { label: 'Luyện đề thật Sinh học 12 (4 đề)', href: '/app/grade12/biology/exam/', description: 'Vào phòng thi trực tuyến môn Sinh học 12.' },
       { label: 'Lộ trình luyện thi THPT 2026/2027', href: '/luyen-thi-thpt-2026-2027/', description: 'Ôn theo dạng bài trước khi vào làm đề tổng hợp.' }
     ]
   },
@@ -524,8 +524,8 @@ export const seoLandingPages: SeoLandingPageConfig[] = [
       }
     ],
     links: [
-      { label: `Lộ trình ${item.subject} 12`, href: `/app/grade12/${item.code}/roadmap`, description: 'Vào học ngay theo từng chương Học kỳ I & II.' },
-      { label: `Đề thi thật ${item.subject} 12`, href: `/app/grade12/${item.code}/exam`, description: 'Làm đề chính thức Bộ/Sở/trường có bấm giờ.' },
+      { label: `Lộ trình ${item.subject} 12`, href: `/app/grade12/${item.code}/roadmap/`, description: 'Vào học ngay theo từng chương Học kỳ I & II.' },
+      { label: `Đề thi thật ${item.subject} 12`, href: `/app/grade12/${item.code}/exam/`, description: 'Làm đề chính thức Bộ/Sở/trường có bấm giờ.' },
       { label: 'Kho 23 đề thi thật Lớp 12', href: '/de-thi-that-lop-12/', description: 'Xem toàn bộ đề thi thật của cả 5 môn Lớp 12.' },
       { label: 'Luyện thi TN THPT 2026/2027', href: '/luyen-thi-thpt-2026-2027/', description: 'Quay lại trang tổng hợp 5 môn ôn thi tốt nghiệp.' }
     ]

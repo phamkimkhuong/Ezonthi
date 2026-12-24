@@ -12,7 +12,7 @@ interface GradeHubViewProps {
 }
 
 export const GradeHubView: React.FC<GradeHubViewProps> = ({ page, gradeEntry }) => {
-  const defaultRoadmapHref = `/app/${gradeEntry.grade}/${gradeEntry.defaultSubject}/roadmap`;
+  const defaultRoadmapHref = `/app/${gradeEntry.grade}/${gradeEntry.defaultSubject}/roadmap/`;
 
   return (
     <div className="w-full min-h-screen bg-background">

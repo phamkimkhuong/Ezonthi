@@ -223,7 +223,7 @@ export const ExamCatalogView: React.FC<ExamCatalogViewProps> = ({ page, defaultG
               {filteredExams.map(({ exam, grade, subject }) => (
                 <Link
                   key={exam.id}
-                  to={`/app/${grade}/${subject}/exam`}
+                  to={`/app/${grade}/${subject}/exam/`}
                   className="bento-card p-5 flex flex-col justify-between group hover:border-primary/50 hover:shadow-lg transition-all"
                 >
                   <div className="space-y-2.5">
@@ -272,7 +272,7 @@ export const ExamCatalogView: React.FC<ExamCatalogViewProps> = ({ page, defaultG
                 Không tải được danh sách đề thi (có thể do mất kết nối mạng).
               </p>
               <Link
-                to={`/app/${activeGrade}/${activeSubject === 'all' ? currentGradeEntry.defaultSubject : activeSubject}/exam`}
+                to={`/app/${activeGrade}/${activeSubject === 'all' ? currentGradeEntry.defaultSubject : activeSubject}/exam/`}
                 className="inline-flex items-center gap-1.5 rounded-full bg-primary px-5 py-2.5 text-xs font-black text-primary-foreground"
               >
                 Mở phòng thi trực tuyến <ArrowRight size={13} />

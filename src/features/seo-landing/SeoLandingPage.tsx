@@ -10,11 +10,14 @@ import {
 } from 'lucide-react';
 import { Link, Navigate, useLocation } from 'react-router-dom';
 import { SeoHead } from '@/components/common/SeoHead';
-import { createBreadcrumbSchema } from '@/utils/seoSchemas';
+import { createBreadcrumbSchema, createCourseSchema } from '@/utils/seoSchemas';
 import { getSeoLandingPage } from '@/seo/landingPages';
 import { GRADE_CATALOG, parseLandingRoute, REAL_PLATFORM_STATS } from './data/catalogData';
 import { InteractiveQuizHero } from './components/InteractiveQuizHero';
 import { AcademicSeoSections } from './components/AcademicSeoSections';
+import { GradeHubView } from './components/GradeHubView';
+import { ExamCatalogView } from './components/ExamCatalogView';
+import { SubjectDetailLandingView } from './components/SubjectDetailLandingView';
 
 const GuidedLearningJourney = React.lazy(() =>
   import('./components/GuidedLearningJourney').then(m => ({ default: m.GuidedLearningJourney }))
@@ -24,15 +27,6 @@ const GradeSubjectTabs = React.lazy(() =>
 );
 const TargetScoreCalculator = React.lazy(() =>
   import('./components/TargetScoreCalculator').then(m => ({ default: m.TargetScoreCalculator }))
-);
-const GradeHubView = React.lazy(() =>
-  import('./components/GradeHubView').then(m => ({ default: m.GradeHubView }))
-);
-const ExamCatalogView = React.lazy(() =>
-  import('./components/ExamCatalogView').then(m => ({ default: m.ExamCatalogView }))
-);
-const SubjectDetailLandingView = React.lazy(() =>
-  import('./components/SubjectDetailLandingView').then(m => ({ default: m.SubjectDetailLandingView }))
 );
 
 const SeoLandingPage: React.FC = () => {
@@ -53,9 +47,7 @@ const SeoLandingPage: React.FC = () => {
     return (
       <>
         <SeoHead title={page.title} description={page.description} canonicalUrl={page.route} jsonLd={breadcrumb} />
-        <React.Suspense fallback={<div className="min-h-[60vh]" aria-hidden="true" />}>
-          <ExamCatalogView page={page} defaultGrade={parsed.grade} />
-        </React.Suspense>
+        <ExamCatalogView page={page} defaultGrade={parsed.grade} />
       </>
     );
   }
@@ -64,20 +56,32 @@ const SeoLandingPage: React.FC = () => {
     return (
       <>
         <SeoHead title={page.title} description={page.description} canonicalUrl={page.route} jsonLd={breadcrumb} />
-        <React.Suspense fallback={<div className="min-h-[60vh]" aria-hidden="true" />}>
-          <GradeHubView page={page} gradeEntry={parsed.gradeEntry} />
-        </React.Suspense>
+        <GradeHubView page={page} gradeEntry={parsed.gradeEntry} />
       </>
     );
   }
 
   if (parsed.kind === 'subject_detail' && parsed.gradeEntry && parsed.subjectMeta) {
+    const subjectBreadcrumb = createBreadcrumbSchema([
+      { name: 'Trang chủ', item: '/' },
+      { name: parsed.gradeEntry.shortLabel, item: parsed.gradeEntry.hubHref },
+      { name: parsed.subjectMeta.name, item: page.route },
+    ]);
+    const courseSchema = createCourseSchema({
+      name: parsed.subjectMeta.name,
+      description: page.description,
+      url: page.route,
+      courseCode: `${parsed.gradeEntry.grade}-${parsed.subjectMeta.code}`,
+    });
     return (
       <>
-        <SeoHead title={page.title} description={page.description} canonicalUrl={page.route} jsonLd={breadcrumb} />
-        <React.Suspense fallback={<div className="min-h-[60vh]" aria-hidden="true" />}>
-          <SubjectDetailLandingView page={page} gradeEntry={parsed.gradeEntry} subjectMeta={parsed.subjectMeta} />
-        </React.Suspense>
+        <SeoHead
+          title={page.title}
+          description={page.description}
+          canonicalUrl={page.route}
+          jsonLd={[subjectBreadcrumb, courseSchema]}
+        />
+        <SubjectDetailLandingView page={page} gradeEntry={parsed.gradeEntry} subjectMeta={parsed.subjectMeta} />
       </>
     );
   }

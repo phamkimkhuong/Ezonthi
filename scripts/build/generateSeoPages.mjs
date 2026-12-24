@@ -13,6 +13,10 @@ if (!fs.existsSync(TEMPLATE_PATH)) {
 
 const htmlTemplate = fs.readFileSync(TEMPLATE_PATH, 'utf8');
 const { questionTypes, landingPages } = await loadSeoCatalog();
+const curriculumSummaryPath = path.join(process.cwd(), 'src', 'seo', 'generatedCurriculumSummary.json');
+const curriculumSummary = fs.existsSync(curriculumSummaryPath)
+  ? JSON.parse(fs.readFileSync(curriculumSummaryPath, 'utf8'))
+  : {};
 const monetizationEnabled = /export\s+const\s+MONETIZATION_ENABLED\s*=\s*true\b/.test(
   fs.readFileSync(path.join(process.cwd(), 'src', 'utils', 'premium.ts'), 'utf8')
 );
@@ -35,7 +39,50 @@ function canonical(route) {
   return `${DOMAIN}${normalizeRoute(route)}`;
 }
 
-function staticShell({ h1, intro, sections = [], links = [] }) {
+function renderCurriculumHtml(topics) {
+  if (!Array.isArray(topics) || topics.length === 0) return '';
+  const totalQts = topics.reduce((sum, topic) => sum + (topic.questionTypeCount || 0), 0);
+  const items = topics.map((topic, index) => {
+    const num = String(index + 1).padStart(2, '0');
+    const qts = Array.isArray(topic.questionTypes) ? topic.questionTypes : [];
+    const qtList = qts.length
+      ? `<ul>${qts.map(qt => (qt.id
+          ? `<li><a href="/question-types/${escapeHtml(qt.id)}/">${escapeHtml(qt.name)}</a></li>`
+          : `<li>${escapeHtml(qt.name)}</li>`)).join('')}</ul>`
+      : '';
+    return `<li><h3>${num}. ${escapeHtml(topic.name)}</h3>${qtList}</li>`;
+  }).join('');
+  return `
+      <section>
+        <h2>Mục lục chương trình (${topics.length} chương &amp; chuyên đề, ${totalQts} dạng bài)</h2>
+        <ol>${items}</ol>
+      </section>`;
+}
+
+function getSubjectPageMeta(route) {
+  const match = route.match(/^\/(lop-12|lop-11|lop-10|on-thi-vao-10)\/([^/]+)\/$/);
+  if (!match) return null;
+  const hubMap = {
+    'lop-12': { hubRoute: '/lop-12/', gradeLabel: 'Lớp 12', gradeCode: 'grade12' },
+    'lop-11': { hubRoute: '/lop-11/', gradeLabel: 'Lớp 11', gradeCode: 'grade11' },
+    'lop-10': { hubRoute: '/lop-10/', gradeLabel: 'Lớp 10', gradeCode: 'grade10' },
+    'on-thi-vao-10': { hubRoute: '/on-thi-vao-10/', gradeLabel: 'Lớp 9', gradeCode: 'grade9' },
+  };
+  const codeMap = {
+    toan: 'math',
+    'tieng-anh': 'english',
+    'vat-ly': 'physics',
+    'hoa-hoc': 'chemistry',
+    'sinh-hoc': 'biology',
+    'lich-su': 'history',
+  };
+  const hub = hubMap[match[1]];
+  const subjectCode = codeMap[match[2]];
+  if (!hub || !subjectCode) return null;
+  return { ...hub, subjectCode };
+}
+
+function staticShell({ h1, intro, sections = [], links = [], extraHtml = '' }) {
   const sectionHtml = sections.map(section => `
       <section>
         <h2>${escapeHtml(section.heading)}</h2>
@@ -52,6 +99,7 @@ function staticShell({ h1, intro, sections = [], links = [] }) {
       <p class="seo-eyebrow">ezonthi · Học đúng trọng tâm</p>
       <h1>${escapeHtml(h1)}</h1>
       <p class="seo-intro">${escapeHtml(intro)}</p>
+      ${extraHtml}
       ${sectionHtml}
       ${linksHtml}
     </main>`;
@@ -370,7 +418,10 @@ const publicPages = [
 
 for (const page of publicPages) {
   const route = normalizeRoute(page.route);
-  const body = staticShell({ h1: page.h1, intro: page.intro, sections: page.sections, links: page.links });
+  const topics = curriculumSummary[route];
+  const extraHtml = renderCurriculumHtml(topics);
+  const subjectMeta = getSubjectPageMeta(route);
+  const body = staticShell({ h1: page.h1, intro: page.intro, sections: page.sections, links: page.links, extraHtml });
   const shellHtml = renderLandingShell({
     route,
     eyebrow: page.eyebrow || 'ezonthi · Học đúng trọng tâm',
@@ -378,16 +429,40 @@ for (const page of publicPages) {
     intro: page.intro,
     primaryHref: page.links?.[0]?.href || '/dashboard/',
   });
+  const cleanSubjectName = (page.eyebrow || page.h1).split('·')[0].trim();
+  const jsonLd = subjectMeta
+    ? [
+        breadcrumb([
+          { name: 'Trang chủ', route: '/' },
+          { name: subjectMeta.gradeLabel, route: subjectMeta.hubRoute },
+          { name: cleanSubjectName, route },
+        ]),
+        {
+          '@context': 'https://schema.org',
+          '@type': 'Course',
+          name: cleanSubjectName,
+          description: page.description,
+          courseCode: `${subjectMeta.gradeCode}-${subjectMeta.subjectCode}`,
+          url: canonical(route),
+          provider: {
+            '@type': 'EducationalOrganization',
+            name: 'ezonthi',
+            sameAs: DOMAIN,
+            url: DOMAIN,
+          },
+        },
+      ]
+    : breadcrumb([
+        { name: 'Trang chủ', route: '/' },
+        ...(route === '/' ? [] : [{ name: page.h1, route }]),
+      ]);
   writePage(route, injectSeo(htmlTemplate, {
     title: page.title,
     description: page.description,
     canonicalUrl: canonical(route),
     body,
     shellHtml,
-    jsonLd: breadcrumb([
-      { name: 'Trang chủ', route: '/' },
-      ...(route === '/' ? [] : [{ name: page.h1, route }])
-    ])
+    jsonLd,
   }));
 }
 
