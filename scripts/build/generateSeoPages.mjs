@@ -144,7 +144,13 @@ const landingShellStyle = `<style id="ez-boot-style">
   html.ez-dark .ez-boot-timeout{background:#111827;border-color:#1e293b}
   html.ez-dark .ez-boot-timeout p{color:#e2e8f0}
   html.ez-dark .ez-boot-actions .ez-btn-ghost{background:#1f2937;color:#f8fafc;border-color:#334155}
-  @media (min-width:640px){.ez-pill{display:inline-flex}.ez-nav{height:62px;padding:0 22px}.ez-hero{padding:52px 24px 64px}}
+  .ez-compact-head{max-width:1280px;margin:0 auto;padding:32px 16px 18px;box-sizing:border-box}
+  .ez-compact-h1{margin:0 0 10px;font-size:clamp(1.75rem,3.6vw,2.6rem);line-height:1.15;font-weight:900;letter-spacing:-0.03em;color:#0f172a;max-width:820px}
+  .ez-compact-grid{max-width:1280px;margin:0 auto;padding:8px 16px 56px;display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:16px;box-sizing:border-box}
+  .ez-compact-card{background:#fff;border:1px solid #e2e8f0;border-radius:18px;padding:20px;display:grid;gap:12px}
+  html.ez-dark .ez-compact-h1{color:#f8fafc}
+  html.ez-dark .ez-compact-card{background:#111827;border-color:#1e293b}
+  @media (min-width:640px){.ez-pill{display:inline-flex}.ez-nav{height:62px;padding:0 22px}.ez-hero{padding:52px 24px 64px}.ez-compact-head{padding:40px 24px 20px}.ez-compact-grid{padding:8px 24px 64px}}
   @media (min-width:768px){.ez-links{display:flex}}
   @media (min-width:1024px){.ez-hero{grid-template-columns:1.15fr 1.05fr;gap:56px;padding:64px 32px 72px}.ez-stage{min-height:360px}}
   @keyframes ez-bar{0%{background-position:200% 0}100%{background-position:-200% 0}}
@@ -152,43 +158,42 @@ const landingShellStyle = `<style id="ez-boot-style">
   @media (prefers-reduced-motion: reduce){.ez-boot-bar,.ez-sk{animation:none}}
 </style>`;
 
-function renderLandingShell({ eyebrow, h1, intro, isHomePage, primaryHref = '/dashboard/' }) {
-  const safeEyebrow = escapeHtml(eyebrow || 'ezonthi · GDPT 2018');
-  const safeIntro = escapeHtml(intro || '');
-  const safePrimaryHref = escapeHtml(normalizeRoute(primaryHref));
-  const headingHtml = isHomePage
-    ? `Làm chủ từng dạng bài, <span class="ez-grad">bứt phá điểm thi</span> cùng ezonthi`
-    : escapeHtml(h1);
-
-  return `<div id="app-initial-loader" class="ez-landing-shell">
-  <div class="ez-boot-bar" aria-hidden="true"></div>
-  <div class="ez-nav-wrap">
+function renderStaticNav() {
+  return `<div class="ez-nav-wrap">
     <header class="ez-nav">
       <div class="ez-brand">
         <a href="/"><img src="/logo.webp" alt="ezonthi" width="120" height="66" fetchpriority="high" /></a>
         <span class="ez-pill">GDPT 2018</span>
       </div>
       <nav class="ez-links" aria-label="Điều hướng chính">
-        <a href="/lop-12/">Lớp 12</a>
-        <a href="/de-thi-that-lop-12/">Đề thi 12</a>
-        <a href="/lop-11/">Lớp 11</a>
-        <a href="/lop-10/">Lớp 10</a>
-        <a href="/on-thi-vao-10/">Vào 10</a>
+        <a href="/lop-12/">Chương trình</a>
+        <a href="/de-thi-that-lop-12/">Kho đề thi thật</a>
         <a href="/about/">Giới thiệu</a>
       </nav>
       <a class="ez-cta" href="/dashboard/">Vào lớp học →</a>
     </header>
-  </div>
+  </div>`;
+}
+
+function renderLandingShell({ route, eyebrow, h1, intro, primaryHref = '/dashboard/' }) {
+  const safeEyebrow = escapeHtml(eyebrow || 'ezonthi · Học đúng trọng tâm');
+  const safeIntro = escapeHtml(intro || '');
+  const safePrimaryHref = escapeHtml(normalizeRoute(primaryHref));
+
+  if (route === '/') {
+    return `<div id="app-initial-loader" class="ez-landing-shell">
+  <div class="ez-boot-bar" aria-hidden="true"></div>
+  ${renderStaticNav()}
   <main class="ez-hero">
     <div>
       <div class="ez-eyebrow">✦ ${safeEyebrow}</div>
-      <h1 class="ez-h1">${headingHtml}</h1>
+      <h1 class="ez-h1">Làm chủ từng dạng bài, <span class="ez-grad">bứt phá điểm thi</span> cùng ezonthi</h1>
       <p class="ez-intro">${safeIntro}</p>
       <div class="ez-hero-actions">
-        <a class="ez-btn-lg ez-btn-primary" href="${safePrimaryHref}">Bắt đầu học ngay →</a>
-        <a class="ez-btn-lg ez-btn-secondary" href="/about/">Cách ezonthi hoạt động</a>
+        <a class="ez-btn-lg ez-btn-primary" href="/dashboard/">Bắt đầu học ngay →</a>
+        <a class="ez-btn-lg ez-btn-secondary" href="/de-thi-that-lop-12/">Duyệt 127 đề thi thật</a>
       </div>
-      <div class="ez-proof"><span class="ez-stars">★★★★★</span><span>4.9/5 · Hơn 15,200+ học sinh &amp; phụ huynh tin dùng</span></div>
+      <div class="ez-proof"><span>127 đề Sở &amp; trường thật · 3.289 câu hỏi kèm ảnh đề gốc · Chuẩn GDPT 2018</span></div>
     </div>
     <div class="ez-stage" aria-hidden="true">
       <div class="ez-stage-head">
@@ -204,6 +209,34 @@ function renderLandingShell({ eyebrow, h1, intro, isHomePage, primaryHref = '/da
         <div class="ez-sk" style="height:44px;width:100%"></div>
       </div>
     </div>
+  </main>
+  ${bootTimeoutBanner}
+  ${landingShellStyle}
+  ${bootCommonScript}
+</div>`;
+  }
+
+  const cardCount = route.startsWith('/de-thi-that-') ? 6 : route.match(/^\/(lop-12|lop-11|lop-10|on-thi-vao-10)\/[^/]+\/$/) ? 3 : 5;
+  const skeletonCards = Array.from({ length: cardCount }).map(() => `<div class="ez-compact-card" aria-hidden="true">
+      <div class="ez-sk" style="height:16px;width:45%"></div>
+      <div class="ez-sk" style="height:22px;width:82%"></div>
+      <div class="ez-sk" style="height:14px;width:94%"></div>
+      <div class="ez-sk" style="height:36px;width:100%;margin-top:6px"></div>
+    </div>`).join('');
+
+  return `<div id="app-initial-loader" class="ez-landing-shell">
+  <div class="ez-boot-bar" aria-hidden="true"></div>
+  ${renderStaticNav()}
+  <main>
+    <div class="ez-compact-head">
+      <div class="ez-eyebrow">✦ ${safeEyebrow}</div>
+      <h1 class="ez-compact-h1">${escapeHtml(h1)}</h1>
+      <p class="ez-intro" style="margin-bottom:16px">${safeIntro}</p>
+      <div class="ez-hero-actions" style="margin-bottom:0">
+        <a class="ez-btn-lg ez-btn-primary" href="${safePrimaryHref}">Vào học ngay →</a>
+      </div>
+    </div>
+    <div class="ez-compact-grid">${skeletonCards}</div>
   </main>
   ${bootTimeoutBanner}
   ${landingShellStyle}
@@ -339,10 +372,10 @@ for (const page of publicPages) {
   const route = normalizeRoute(page.route);
   const body = staticShell({ h1: page.h1, intro: page.intro, sections: page.sections, links: page.links });
   const shellHtml = renderLandingShell({
+    route,
     eyebrow: page.eyebrow || 'ezonthi · Học đúng trọng tâm',
     h1: page.h1,
     intro: page.intro,
-    isHomePage: route === '/',
     primaryHref: page.links?.[0]?.href || '/dashboard/',
   });
   writePage(route, injectSeo(htmlTemplate, {

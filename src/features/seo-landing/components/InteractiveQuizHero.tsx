@@ -1,6 +1,7 @@
 import React, { useState } from 'react';
-import { CheckCircle2, XCircle, Sparkles, ArrowRight, RotateCcw, Award, Trophy, Bot } from 'lucide-react';
+import { CheckCircle2, XCircle, Sparkles, ArrowRight, RotateCcw, Award, FileCheck2, Bot } from 'lucide-react';
 import { Link } from 'react-router-dom';
+import { REAL_PLATFORM_STATS } from '../data/catalogData';
 
 interface QuizSample {
   id: string;
@@ -15,24 +16,39 @@ interface QuizSample {
 
 const QUIZ_SAMPLES: QuizSample[] = [
   {
-    id: 'math',
-    subject: 'Toán vào 10',
-    gradeBadge: 'Hàm số bậc nhất',
-    question: 'Cho hàm số bậc nhất y = (m - 2)x + 5. Giá trị của tham số m để hàm số luôn đồng biến trên ℝ là:',
+    id: 'math12',
+    subject: 'Toán 12',
+    gradeBadge: 'Đơn điệu hàm số',
+    question: 'Hàm số y = x³ − 3x + 2 đồng biến trên khoảng nào dưới đây?',
     options: [
-      { id: 'A', text: 'm > 2' },
-      { id: 'B', text: 'm < 2' },
-      { id: 'C', text: 'm ≥ 2' },
-      { id: 'D', text: 'm ≠ 2' }
+      { id: 'A', text: '(−1; 1)' },
+      { id: 'B', text: '(−∞; −1)' },
+      { id: 'C', text: '(−∞; 1)' },
+      { id: 'D', text: '(−1; +∞)' }
     ],
-    correctId: 'A',
-    explanation: 'Hàm số bậc nhất y = ax + b luôn đồng biến trên ℝ khi và chỉ khi hệ số a > 0. Ở đây a = m - 2 > 0 ⇔ m > 2.',
-    tip: 'Lỗi thường gặp: Học sinh hay nhầm lẫn giữa đồng biến (a > 0) và xác định (a ≠ 0).'
+    correctId: 'B',
+    explanation: 'Ta có y′ = 3x² − 3 = 3(x² − 1) > 0 ⇔ x < −1 hoặc x > 1. Trong các đáp án, (−∞; −1) là khoảng đồng biến.',
+    tip: 'Lưu ý: Đạo hàm dương trên (−∞; −1) ∪ (1; +∞) thì phải tách từng khoảng, không kết luận đồng biến trên cả hợp hai khoảng.'
   },
   {
-    id: 'english',
-    subject: 'Tiếng Anh vào 10',
-    gradeBadge: 'Câu điều kiện loại 1',
+    id: 'phy12',
+    subject: 'Vật lí 12',
+    gradeBadge: 'Nhiệt học · Nguyên lí I',
+    question: 'Một lượng khí nhận nhiệt lượng Q = 120 J và thực hiện công A′ = 40 J. Độ biến thiên nội năng ΔU của khí bằng:',
+    options: [
+      { id: 'A', text: '160 J' },
+      { id: 'B', text: '−80 J' },
+      { id: 'C', text: '80 J' },
+      { id: 'D', text: '−160 J' }
+    ],
+    correctId: 'C',
+    explanation: 'Theo quy ước dấu (ΔU = A + Q): khí nhận nhiệt nên Q = +120 J; khí sinh công nên A = −40 J. Suy ra ΔU = 120 − 40 = 80 J.',
+    tip: 'Mẹo nhớ nhanh: Vật nhận năng lượng mang dấu (+), vật truyền/sinh năng lượng ra ngoài mang dấu (−).'
+  },
+  {
+    id: 'eng10',
+    subject: 'Tiếng Anh 10',
+    gradeBadge: 'Conditional Type 1',
     question: 'Complete the sentence: "If we _______ polluting the water, many marine creatures will survive."',
     options: [
       { id: 'A', text: 'stopped' },
@@ -81,14 +97,14 @@ export const InteractiveQuizHero: React.FC = () => {
   return (
     <div className="w-full relative py-6 sm:py-8">
       
-      {/* FLOATING SATELLITE 1 (TOP-RIGHT): Đặt cân đối trên mép trên, không bị nhô ra ngoài lề */}
-      <aside aria-label="Thành tích học sinh nổi bật" className="absolute top-1 sm:top-2 right-4 sm:right-8 z-20 satellite-pill bg-card/95 border border-emerald-500/30 px-3.5 sm:px-4 py-2 rounded-2xl flex items-center gap-2.5 animate-float shadow-xl -translate-y-1/2">
+      {/* FLOATING SATELLITE 1 (TOP-RIGHT): Số liệu kho đề thật kiểm chứng */}
+      <aside aria-label="Quy mô ngân hàng đề thi thật" className="absolute top-1 sm:top-2 right-4 sm:right-8 z-20 satellite-pill bg-card/95 border border-emerald-500/30 px-3.5 sm:px-4 py-2 rounded-2xl flex items-center gap-2.5 animate-float shadow-xl -translate-y-1/2">
         <span className="flex h-8 w-8 items-center justify-center rounded-xl bg-emerald-500/10 text-emerald-600 dark:text-emerald-400 shrink-0">
-          <Trophy size={16} />
+          <FileCheck2 size={16} />
         </span>
         <div className="text-left whitespace-nowrap">
-          <p className="text-[10px] uppercase font-black tracking-wider text-emerald-600 dark:text-emerald-400">Đỗ NV1 Tuyển Sinh</p>
-          <p className="text-xs font-black text-foreground">98.4% Học sinh đỗ NV1</p>
+          <p className="text-[10px] uppercase font-black tracking-wider text-emerald-600 dark:text-emerald-400">Ngân hàng đề thật</p>
+          <p className="text-xs font-black text-foreground">{REAL_PLATFORM_STATS.totalOfficialExams} đề Sở &amp; trường</p>
         </div>
       </aside>
 
@@ -241,7 +257,7 @@ export const InteractiveQuizHero: React.FC = () => {
           <div className="pt-3 border-t border-border/70 flex flex-wrap items-center justify-between gap-3">
             <p className="text-[11px] text-muted-foreground font-medium flex items-center gap-1">
               <Sparkles size={13} className="text-amber-500" />
-              Hơn 13,000+ câu hỏi kèm phân tích tương tự
+              {REAL_PLATFORM_STATS.totalOfficialQuestions.toLocaleString('vi-VN')} câu thi thật kèm ảnh đề gốc
             </p>
             <Link
               to="/dashboard/"

@@ -41,7 +41,7 @@ export const seoLandingPages: SeoLandingPageConfig[] = [
         heading: 'Đầy đủ lộ trình Lớp 9, 10, 11 và 12',
         paragraphs: [
           'Lộ trình lớp 11 đủ 5 môn Toán, Vật lí, Hóa học, Tiếng Anh và Sinh học (35 chương/Units, 265 dạng bài, 5.287 câu luyện tập) kèm 20 đề thi thật HK1 & HK2 (544 câu) từ các Sở GD&ĐT và trường THPT.',
-          'Lộ trình lớp 10 đủ 6 môn kèm 50 đề kiểm tra thực tế và lộ trình ôn thi vào 10 dành cho học sinh lớp 9 môn Toán và Tiếng Anh.'
+          'Lộ trình lớp 10 đủ 6 môn kèm 84 đề thi thật (2.085 câu hỏi: 21 Vật lí, 17 Hóa học, 16 Toán, 15 Sinh học, 15 Tiếng Anh) và lộ trình ôn thi vào 10 dành cho học sinh lớp 9 môn Toán và Tiếng Anh.'
         ]
       },
       {
@@ -54,7 +54,7 @@ export const seoLandingPages: SeoLandingPageConfig[] = [
       { label: 'Kho 23 đề thi thật Lớp 12', href: '/de-thi-that-lop-12/', description: 'Đề chính thức Bộ GD&ĐT, đề khảo sát Sở và trường THPT.' },
       { label: 'Học tốt lớp 11', href: '/lop-11/', description: 'Đủ 5 môn GDPT 2018 với 265 dạng bài và 5.287 câu luyện.' },
       { label: 'Kho 20 đề thi thật Lớp 11', href: '/de-thi-that-lop-11/', description: '10 đề HK1 & 10 đề HK2 từ các Sở GD&ĐT và trường THPT.' },
-      { label: 'Học tốt lớp 10', href: '/lop-10/', description: 'Đủ 6 môn kèm 50 đề kiểm tra thật giữa/cuối kỳ.' },
+      { label: 'Học tốt lớp 10', href: '/lop-10/', description: 'Đủ 6 môn kèm 84 đề thi thật GK1, CK1 và CK2.' },
       { label: 'Ôn thi vào 10', href: '/on-thi-vao-10/', description: 'Lộ trình tuyển sinh lớp 10 môn Toán và Tiếng Anh.' }
     ]
   },
@@ -133,10 +133,10 @@ export const seoLandingPages: SeoLandingPageConfig[] = [
   {
     route: '/lop-10/',
     title: 'Ôn thi lớp 10 và học tốt các môn lớp 10 | ezonthi',
-    description: 'Ôn tập lớp 10 theo chương và dạng bài các môn Toán, Tiếng Anh, Vật lý, Hóa học, Sinh học, Lịch sử với lý thuyết và bài tập.',
+    description: 'Ôn tập lớp 10 theo chương và dạng bài các môn Toán, Tiếng Anh, Vật lý, Hóa học, Sinh học, Lịch sử kèm 84 đề thi thật (2.085 câu hỏi) từ các Sở GD&ĐT và trường THPT.',
     eyebrow: 'Dành cho học sinh đang học lớp 10',
     h1: 'Ôn thi lớp 10 và học tốt từng môn',
-    intro: 'Đây là lộ trình ôn kiểm tra trong năm học lớp 10, khác với lộ trình thi tuyển sinh vào lớp 10 dành cho học sinh lớp 9.',
+    intro: 'Trọn bộ 6 môn học chuẩn GDPT 2018 kèm 84 đề thi thật (2.085 câu hỏi: 21 Vật lí, 17 Hóa học, 16 Toán, 15 Sinh học, 15 Tiếng Anh), khác với lộ trình tuyển sinh vào lớp 10 của lớp 9.',
     sections: [
       {
         heading: 'Ôn theo chương, không học dàn trải',

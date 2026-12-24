@@ -1,5 +1,5 @@
-import React, { Suspense, useEffect, useState } from 'react';
-import { ArrowRight, Moon, Sun, Menu, X, Sparkles, ShieldCheck, BookOpen, Compass, MessageCircle, ExternalLink } from 'lucide-react';
+import React, { Suspense, useEffect, useRef, useState } from 'react';
+import { ArrowRight, ChevronDown, Moon, Sun, Menu, X, Sparkles, ShieldCheck, BookOpen, Compass, MessageCircle, ExternalLink } from 'lucide-react';
 import { Link, Outlet, useLocation } from 'react-router-dom';
 import { ZALO_COMMUNITY_URL } from '@/utils/community';
 import { useSpotlightCards } from '@/hooks/useSpotlightCards';
@@ -16,6 +16,8 @@ const getInitialTheme = () => {
 const PublicLayout: React.FC = () => {
   const [darkMode, setDarkMode] = useState(getInitialTheme);
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
+  const [programsOpen, setProgramsOpen] = useState(false);
+  const dropdownRef = useRef<HTMLDivElement | null>(null);
   const location = useLocation();
 
   // Linear-Style Magnetic Spotlight Border Beam tracking
@@ -29,19 +31,47 @@ const PublicLayout: React.FC = () => {
     window.localStorage.setItem('otv10_theme', darkMode ? 'dark' : 'light');
   }, [darkMode]);
 
-  // Close mobile menu on route change
+  // Close menus on route change
   useEffect(() => {
     setMobileMenuOpen(false);
+    setProgramsOpen(false);
   }, [location.pathname]);
 
-  const navLinks = [
-    { label: 'Lớp 12', href: '/lop-12/' },
-    { label: 'Đề thi 12', href: '/de-thi-that-lop-12/' },
-    { label: 'Lớp 11', href: '/lop-11/' },
-    { label: 'Lớp 10', href: '/lop-10/' },
-    { label: 'Vào 10', href: '/on-thi-vao-10/' },
-    { label: 'Giới thiệu', href: '/about/' },
+  useEffect(() => {
+    if (!programsOpen) return;
+    const handleClickOutside = (event: MouseEvent) => {
+      if (dropdownRef.current && !dropdownRef.current.contains(event.target as Node)) {
+        setProgramsOpen(false);
+      }
+    };
+    const handleEscape = (event: KeyboardEvent) => {
+      if (event.key === 'Escape') setProgramsOpen(false);
+    };
+    document.addEventListener('mousedown', handleClickOutside);
+    document.addEventListener('keydown', handleEscape);
+    return () => {
+      document.removeEventListener('mousedown', handleClickOutside);
+      document.removeEventListener('keydown', handleEscape);
+    };
+  }, [programsOpen]);
+
+  const gradeLinks = [
+    { label: 'Lớp 12 – TN THPT', meta: '5 môn · 23 đề thật', href: '/lop-12/' },
+    { label: 'Lớp 11 – GDPT 2018', meta: '5 môn · 20 đề thật', href: '/lop-11/' },
+    { label: 'Lớp 10 – GDPT 2018', meta: '6 môn · 84 đề thật', href: '/lop-10/' },
+    { label: 'Lớp 9 – Ôn thi vào 10', meta: 'Toán & Tiếng Anh', href: '/on-thi-vao-10/' },
   ];
+
+  const isProgramActive =
+    location.pathname.startsWith('/lop-12')
+    || location.pathname.startsWith('/lop-11')
+    || location.pathname.startsWith('/lop-10')
+    || location.pathname.startsWith('/on-thi-vao-10')
+    || location.pathname.startsWith('/luyen-thi-thpt');
+
+  const isExamCatalogActive =
+    location.pathname.startsWith('/de-thi-that-lop-12')
+    || location.pathname.startsWith('/de-thi-that-lop-11');
 
   return (
     <div className="min-h-screen bg-background text-foreground flex flex-col selection:bg-primary/20 selection:text-primary relative">
@@ -66,24 +96,66 @@ const PublicLayout: React.FC = () => {
             </span>
           </div>
 
-          {/* Desktop Navigation Pills */}
+          {/* Desktop Navigation — Gọn 3 mục thực chất (không trùng trang clone) */}
           <nav className="hidden items-center gap-1 text-xs sm:text-sm font-bold md:flex" aria-label="Điều hướng chính">
-            {navLinks.map(link => {
-              const isActive = location.pathname === link.href;
-              return (
-                <Link
-                  key={link.href}
-                  to={link.href}
-                  className={`px-3.5 py-1.5 rounded-full transition-all ${
-                    isActive
-                      ? 'text-primary bg-primary/10 font-black shadow-2xs'
-                      : 'text-muted-foreground hover:text-foreground hover:bg-secondary/70'
-                  }`}
+            <div ref={dropdownRef} className="relative">
+              <button
+                type="button"
+                aria-expanded={programsOpen}
+                aria-haspopup="menu"
+                onClick={() => setProgramsOpen(prev => !prev)}
+                className={`inline-flex items-center gap-1 px-3.5 py-1.5 rounded-full transition-all cursor-pointer ${
+                  isProgramActive
+                    ? 'text-primary bg-primary/10 font-black shadow-2xs'
+                    : 'text-muted-foreground hover:text-foreground hover:bg-secondary/70'
+                }`}
+              >
+                <span>Chương trình</span>
+                <ChevronDown size={14} className={`transition-transform ${programsOpen ? 'rotate-180' : ''}`} />
+              </button>
+
+              {programsOpen && (
+                <div
+                  role="menu"
+                  aria-label="Chọn khối lớp"
+                  className="absolute left-0 top-full mt-2 w-64 rounded-2xl border border-border bg-card p-2 shadow-xl z-50 space-y-0.5"
                 >
-                  {link.label}
-                </Link>
-              );
-            })}
+                  {gradeLinks.map(item => (
+                    <Link
+                      key={item.href}
+                      role="menuitem"
+                      to={item.href}
+                      className="flex flex-col rounded-xl px-3.5 py-2.5 hover:bg-secondary transition-colors"
+                    >
+                      <span className="text-xs font-extrabold text-foreground">{item.label}</span>
+                      <span className="text-[11px] font-medium text-muted-foreground">{item.meta}</span>
+                    </Link>
+                  ))}
+                </div>
+              )}
+            </div>
+
+            <Link
+              to="/de-thi-that-lop-12/"
+              className={`px-3.5 py-1.5 rounded-full transition-all ${
+                isExamCatalogActive
+                  ? 'text-primary bg-primary/10 font-black shadow-2xs'
+                  : 'text-muted-foreground hover:text-foreground hover:bg-secondary/70'
+              }`}
+            >
+              Kho đề thi thật
+            </Link>
+
+            <Link
+              to="/about/"
+              className={`px-3.5 py-1.5 rounded-full transition-all ${
+                location.pathname === '/about/'
+                  ? 'text-primary bg-primary/10 font-black shadow-2xs'
+                  : 'text-muted-foreground hover:text-foreground hover:bg-secondary/70'
+              }`}
+            >
+              Giới thiệu
+            </Link>
           </nav>
 
           {/* Action Buttons */}
@@ -122,16 +194,33 @@ const PublicLayout: React.FC = () => {
         {/* Mobile Dropdown Menu Capsule */}
         {mobileMenuOpen && (
           <div className="mx-auto max-w-md mt-2 p-3 rounded-2xl island-nav pointer-events-auto space-y-1 shadow-2xl animate-in slide-in-from-top-2 duration-200 md:hidden">
-            {navLinks.map(link => (
+            <p className="px-4 pt-1 pb-0.5 text-[10px] font-black uppercase tracking-wider text-muted-foreground">Chương trình học</p>
+            {gradeLinks.map(link => (
               <Link
                 key={link.href}
                 to={link.href}
                 className="flex items-center justify-between px-4 py-2 rounded-xl text-sm font-bold text-foreground hover:bg-secondary transition-colors"
               >
                 <span>{link.label}</span>
-                <ArrowRight size={14} className="text-muted-foreground" />
+                <span className="text-[11px] font-semibold text-muted-foreground">{link.meta}</span>
               </Link>
             ))}
+            <div className="pt-2 border-t border-border mt-1 space-y-1">
+              <Link
+                to="/de-thi-that-lop-12/"
+                className="flex items-center justify-between px-4 py-2 rounded-xl text-sm font-bold text-foreground hover:bg-secondary transition-colors"
+              >
+                <span>Kho đề thi thật (127 đề)</span>
+                <ArrowRight size={14} className="text-muted-foreground" />
+              </Link>
+              <Link
+                to="/about/"
+                className="flex items-center justify-between px-4 py-2 rounded-xl text-sm font-bold text-foreground hover:bg-secondary transition-colors"
+              >
+                <span>Giới thiệu</span>
+                <ArrowRight size={14} className="text-muted-foreground" />
+              </Link>
+            </div>
             <div className="pt-2 border-t border-border mt-1">
               <Link
                 to="/dashboard/"
@@ -232,6 +321,9 @@ const PublicLayout: React.FC = () => {
                 </li>
                 <li>
                   <Link to="/lop-11/" className="hover:text-primary transition-colors">Chương trình Lớp 11 (5 môn)</Link>
+                </li>
+                <li>
+                  <Link to="/de-thi-that-lop-12/?grade=grade10" className="hover:text-primary transition-colors">Đề thi thật Lớp 10 (84 đề)</Link>
                 </li>
                 <li>
                   <Link to="/lop-10/" className="hover:text-primary transition-colors">Chương trình Lớp 10 (6 môn)</Link>
