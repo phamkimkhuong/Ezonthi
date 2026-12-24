@@ -112,7 +112,7 @@ export default defineConfig({
             },
             {
               name: 'ui-vendor',
-              test: /node_modules[\\/](?:lucide-react|clsx|tailwind-merge|class-variance-authority|zustand|canvas-confetti)[\\/]/,
+              test: /node_modules[\\/](?:clsx|tailwind-merge|class-variance-authority)[\\/]/,
               priority: 25,
             },
             {

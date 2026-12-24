@@ -70,19 +70,58 @@
 
 <body class="antialiased selection:bg-brand-action/20">
   <div id="root">
-    <div id="app-initial-loader" style="min-height:100vh;display:flex;flex-direction:column;align-items:center;justify-content:center;background:#fafaf9;color:#0f172a;font-family:'Be Vietnam Pro',sans-serif;">
-      <div style="display:flex;align-items:center;gap:12px;margin-bottom:16px;">
-        <img src="/favicon.svg" alt="ezonthi" width="40" height="40" style="border-radius:12px;" />
-        <span style="font-size:24px;font-weight:900;letter-spacing:-0.03em;color:#0f172a;">ezonthi</span>
+    <div id="app-initial-loader" class="ez-boot-shell" role="status" aria-live="polite" aria-label="Đang mở ezonthi">
+      <div class="ez-boot-bar" aria-hidden="true"></div>
+      <div class="ez-boot-center">
+        <div class="ez-boot-brand">
+          <img src="/logo.webp" alt="ezonthi" width="120" height="66" class="ez-boot-logo" fetchpriority="high" />
+        </div>
+        <div class="ez-boot-spinner" aria-hidden="true"></div>
+        <p class="ez-boot-hint">Đang chuẩn bị nội dung học tập…</p>
       </div>
-      <div style="width:36px;height:36px;border:3px solid rgba(37,99,235,0.15);border-top-color:#2563EB;border-radius:50%;animation:ez-spin 0.8s linear infinite;"></div>
+      <div id="ez-boot-timeout" class="ez-boot-timeout" hidden>
+        <p>Trang đang tải lâu hơn dự kiến (có thể do mạng chậm hoặc bộ nhớ đệm cũ).</p>
+        <div class="ez-boot-actions">
+          <button type="button" onclick="window.location.reload()">Tải lại trang</button>
+          <button type="button" class="ez-btn-ghost" onclick="window.location.replace(window.location.pathname+'?_r='+Date.now())">Tải mới bỏ cache</button>
+        </div>
+      </div>
       <style>
+        .ez-boot-shell{min-height:100vh;display:flex;flex-direction:column;align-items:center;justify-content:center;background:#f8fafc;color:#0f172a;font-family:'Be Vietnam Pro',system-ui,-apple-system,sans-serif;padding:24px;box-sizing:border-box;position:relative}
+        .ez-boot-bar{position:fixed;top:0;left:0;right:0;height:3px;background:linear-gradient(90deg,transparent,#2563eb,#6366f1,transparent);background-size:200% 100%;animation:ez-bar 1.3s linear infinite;z-index:50}
+        .ez-boot-center{display:flex;flex-direction:column;align-items:center;gap:14px;text-align:center}
+        .ez-boot-logo{height:40px;width:auto;display:block}
+        .ez-boot-spinner{width:30px;height:30px;border:2.5px solid rgba(37,99,235,0.16);border-top-color:#2563eb;border-radius:50%;animation:ez-spin 0.8s linear infinite}
+        .ez-boot-hint{margin:0;font-size:13px;font-weight:600;color:#64748b}
+        .ez-boot-timeout{position:fixed;bottom:20px;left:50%;transform:translateX(-50%);width:min(92vw,460px);background:#fff;border:1px solid #e2e8f0;border-radius:16px;padding:14px 16px;box-shadow:0 16px 36px -10px rgba(15,23,42,0.18);text-align:center;z-index:60}
+        .ez-boot-timeout p{margin:0 0 10px;font-size:13px;line-height:1.5;color:#334155;font-weight:500}
+        .ez-boot-actions{display:flex;gap:8px;justify-content:center;flex-wrap:wrap}
+        .ez-boot-actions button{border:none;border-radius:999px;padding:8px 16px;font-size:12px;font-weight:700;cursor:pointer;background:#2563eb;color:#fff;font-family:inherit}
+        .ez-boot-actions .ez-btn-ghost{background:#f1f5f9;color:#0f172a;border:1px solid #cbd5e1}
+        html.ez-dark .ez-boot-shell{background:#0b0f19;color:#f8fafc}
+        html.ez-dark .ez-boot-hint{color:#94a3b8}
+        html.ez-dark .ez-boot-timeout{background:#111827;border-color:#1e293b}
+        html.ez-dark .ez-boot-timeout p{color:#e2e8f0}
+        html.ez-dark .ez-boot-actions .ez-btn-ghost{background:#1f2937;color:#f8fafc;border-color:#334155}
         @keyframes ez-spin{to{transform:rotate(360deg)}}
-        @media (prefers-color-scheme: dark){
-          #app-initial-loader{background:#0b0f17!important;color:#f8fafc!important}
-          #app-initial-loader span{color:#f8fafc!important}
-        }
+        @keyframes ez-bar{0%{background-position:200% 0}100%{background-position:-200% 0}}
+        @media (prefers-reduced-motion: reduce){.ez-boot-spinner,.ez-boot-bar{animation:none}}
       </style>
+      <script>
+        (function(){
+          try{
+            var t=localStorage.getItem('otv10_theme');
+            if(t==='dark'||(!t&&window.matchMedia&&window.matchMedia('(prefers-color-scheme: dark)').matches)){
+              document.documentElement.classList.add('ez-dark');
+            }
+          }catch(e){}
+          window.setTimeout(function(){
+            var root=document.getElementById('app-initial-loader');
+            var box=document.getElementById('ez-boot-timeout');
+            if(root&&box){box.hidden=false;}
+          },7000);
+        })();
+      </script>
     </div>
   </div>
   <script type="module" src="/src/main.tsx"></script>

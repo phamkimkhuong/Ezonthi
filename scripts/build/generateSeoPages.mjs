@@ -71,7 +71,180 @@ const staticStyle = `<style id="seo-static-style">
   [data-seo-static] nav span{color:#5e6662}
 </style>`;
 
-function injectSeo(html, { title, description, canonicalUrl, robots = 'index, follow', jsonLd, body }) {
+const bootCommonScript = `<script>
+  (function(){
+    try{
+      var t=localStorage.getItem('otv10_theme');
+      if(t==='dark'||(!t&&window.matchMedia&&window.matchMedia('(prefers-color-scheme: dark)').matches)){
+        document.documentElement.classList.add('ez-dark');
+      }
+    }catch(e){}
+    window.setTimeout(function(){
+      var root=document.getElementById('app-initial-loader');
+      var box=document.getElementById('ez-boot-timeout');
+      if(root&&box){box.hidden=false;}
+    },7000);
+  })();
+</script>`;
+
+const bootTimeoutBanner = `<div id="ez-boot-timeout" class="ez-boot-timeout" hidden>
+  <button type="button" class="ez-boot-close" aria-label="Đóng thông báo" onclick="this.parentElement.hidden=true">×</button>
+  <p>Trang đang tải lâu hơn dự kiến (có thể do mạng chậm hoặc bộ nhớ đệm cũ).</p>
+  <div class="ez-boot-actions">
+    <button type="button" onclick="window.location.reload()">Tải lại trang</button>
+    <button type="button" class="ez-btn-ghost" onclick="window.location.replace(window.location.pathname+'?_r='+Date.now())">Tải mới bỏ cache</button>
+  </div>
+</div>`;
+
+const landingShellStyle = `<style id="ez-boot-style">
+  #app-initial-loader.ez-landing-shell{min-height:100vh;background:#f8fafc;background-image:radial-gradient(circle at 12% 15%,rgba(37,99,235,0.11) 0%,transparent 45%),radial-gradient(circle at 88% 18%,rgba(147,51,234,0.09) 0%,transparent 50%),radial-gradient(circle at 50% 55%,rgba(245,158,11,0.05) 0%,transparent 60%);color:#0f172a;font-family:"Be Vietnam Pro",system-ui,-apple-system,sans-serif;overflow-x:clip}
+  .ez-boot-bar{position:fixed;top:0;left:0;right:0;height:3px;background:linear-gradient(90deg,transparent,#2563eb,#6366f1,transparent);background-size:200% 100%;animation:ez-bar 1.3s linear infinite;z-index:60}
+  .ez-nav-wrap{position:sticky;top:12px;z-index:50;padding:0 12px}
+  .ez-nav{max-width:1024px;margin:0 auto;height:56px;padding:0 16px;border-radius:999px;background:rgba(255,255,255,0.9);border:1px solid rgba(226,232,240,0.95);box-shadow:0 10px 30px -10px rgba(15,23,42,0.08);display:flex;align-items:center;justify-content:space-between;gap:12px;box-sizing:border-box}
+  .ez-brand{display:flex;align-items:center;gap:10px;text-decoration:none}
+  .ez-brand img{height:32px;width:auto;display:block}
+  .ez-pill{display:none;align-items:center;padding:2px 8px;border-radius:999px;font-size:10px;font-weight:800;letter-spacing:.04em;text-transform:uppercase;background:rgba(37,99,235,0.1);color:#2563eb;border:1px solid rgba(37,99,235,0.2)}
+  .ez-links{display:none;align-items:center;gap:4px}
+  .ez-links a{padding:6px 12px;border-radius:999px;font-size:13px;font-weight:700;color:#475569;text-decoration:none;white-space:nowrap}
+  .ez-links a:hover{background:#f1f5f9;color:#0f172a}
+  .ez-cta{display:inline-flex;align-items:center;gap:6px;border-radius:999px;background:#2563eb;color:#fff;padding:8px 18px;font-size:12px;font-weight:800;text-decoration:none;white-space:nowrap;box-shadow:0 6px 18px -4px rgba(37,99,235,0.45)}
+  .ez-hero{max-width:1280px;margin:0 auto;padding:36px 16px 48px;display:grid;grid-template-columns:1fr;gap:36px;align-items:center;box-sizing:border-box}
+  .ez-eyebrow{display:inline-flex;align-items:center;gap:6px;padding:6px 14px;border-radius:999px;font-size:12px;font-weight:700;background:rgba(37,99,235,0.08);color:#2563eb;border:1px solid rgba(37,99,235,0.2);margin-bottom:20px}
+  .ez-h1{margin:0 0 18px;font-size:clamp(1.9rem,4.6vw,3.55rem);line-height:1.12;font-weight:900;letter-spacing:-0.04em;color:#0f172a;max-width:640px}
+  .ez-grad{background:linear-gradient(135deg,#0f172a 0%,#1d4ed8 45%,#2563eb 100%);-webkit-background-clip:text;-webkit-text-fill-color:transparent}
+  .ez-intro{margin:0 0 24px;font-size:15.5px;line-height:1.65;color:#475569;font-weight:500;max-width:620px}
+  .ez-hero-actions{display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin-bottom:20px}
+  .ez-btn-lg{display:inline-flex;align-items:center;gap:8px;border-radius:999px;padding:13px 26px;font-size:14.5px;font-weight:800;text-decoration:none;white-space:nowrap}
+  .ez-btn-primary{background:#2563eb;color:#fff;box-shadow:0 8px 24px -4px rgba(37,99,235,0.42)}
+  .ez-btn-secondary{background:rgba(255,255,255,0.9);color:#0f172a;border:1px solid #e2e8f0}
+  .ez-proof{display:flex;align-items:center;gap:10px;font-size:12px;color:#475569;font-weight:600}
+  .ez-stars{color:#f59e0b;font-weight:900}
+  .ez-stage{background:#fff;border:1px solid rgba(226,232,240,0.95);border-radius:24px;padding:20px;box-shadow:0 25px 60px -15px rgba(15,23,42,0.1);min-height:300px;display:flex;flex-direction:column;justify-content:space-between;gap:14px;box-sizing:border-box}
+  .ez-stage-head{display:flex;align-items:center;gap:8px;padding-bottom:12px;border-bottom:1px solid #f1f5f9}
+  .ez-dot{width:10px;height:10px;border-radius:50%;background:#e2e8f0}
+  .ez-sk{border-radius:10px;background:linear-gradient(90deg,#f1f5f9 25%,#e2e8f0 50%,#f1f5f9 75%);background-size:200% 100%;animation:ez-shimmer 1.5s linear infinite}
+  .ez-boot-timeout{position:fixed;bottom:18px;left:50%;transform:translateX(-50%);width:min(92vw,470px);background:#fff;border:1px solid #e2e8f0;border-radius:16px;padding:14px 36px 14px 16px;box-shadow:0 16px 36px -10px rgba(15,23,42,0.2);text-align:center;z-index:70;box-sizing:border-box}
+  .ez-boot-close{position:absolute;top:8px;right:10px;border:none;background:transparent;color:#64748b;font-size:20px;line-height:1;cursor:pointer;padding:2px 6px}
+  .ez-boot-timeout p{margin:0 0 10px;font-size:13px;line-height:1.5;color:#334155;font-weight:500}
+  .ez-boot-actions{display:flex;gap:8px;justify-content:center;flex-wrap:wrap}
+  .ez-boot-actions button{border:none;border-radius:999px;padding:8px 16px;font-size:12px;font-weight:700;cursor:pointer;background:#2563eb;color:#fff;font-family:inherit}
+  .ez-boot-actions .ez-btn-ghost{background:#f1f5f9;color:#0f172a;border:1px solid #cbd5e1}
+  html.ez-dark #app-initial-loader.ez-landing-shell{background:#0b0f19;background-image:radial-gradient(circle at 12% 15%,rgba(59,130,246,0.16) 0%,transparent 45%),radial-gradient(circle at 88% 18%,rgba(168,85,247,0.13) 0%,transparent 50%);color:#f8fafc}
+  html.ez-dark .ez-nav{background:rgba(11,15,25,0.9);border-color:rgba(255,255,255,0.12)}
+  html.ez-dark .ez-links a{color:#cbd5e1}
+  html.ez-dark .ez-links a:hover{background:#1f2937;color:#fff}
+  html.ez-dark .ez-h1{color:#f8fafc}
+  html.ez-dark .ez-grad{background:linear-gradient(135deg,#fff 0%,#93c5fd 45%,#60a5fa 100%);-webkit-background-clip:text;-webkit-text-fill-color:transparent}
+  html.ez-dark .ez-intro,html.ez-dark .ez-proof{color:#94a3b8}
+  html.ez-dark .ez-btn-secondary{background:#111827;color:#f8fafc;border-color:#1e293b}
+  html.ez-dark .ez-stage{background:#111827;border-color:rgba(255,255,255,0.12)}
+  html.ez-dark .ez-stage-head{border-bottom-color:#1e293b}
+  html.ez-dark .ez-dot{background:#1e293b}
+  html.ez-dark .ez-sk{background:linear-gradient(90deg,#1f2937 25%,#334155 50%,#1f2937 75%);background-size:200% 100%}
+  html.ez-dark .ez-boot-timeout{background:#111827;border-color:#1e293b}
+  html.ez-dark .ez-boot-timeout p{color:#e2e8f0}
+  html.ez-dark .ez-boot-actions .ez-btn-ghost{background:#1f2937;color:#f8fafc;border-color:#334155}
+  @media (min-width:640px){.ez-pill{display:inline-flex}.ez-nav{height:62px;padding:0 22px}.ez-hero{padding:52px 24px 64px}}
+  @media (min-width:768px){.ez-links{display:flex}}
+  @media (min-width:1024px){.ez-hero{grid-template-columns:1.15fr 1.05fr;gap:56px;padding:64px 32px 72px}.ez-stage{min-height:360px}}
+  @keyframes ez-bar{0%{background-position:200% 0}100%{background-position:-200% 0}}
+  @keyframes ez-shimmer{0%{background-position:200% 0}100%{background-position:-200% 0}}
+  @media (prefers-reduced-motion: reduce){.ez-boot-bar,.ez-sk{animation:none}}
+</style>`;
+
+function renderLandingShell({ eyebrow, h1, intro, isHomePage, primaryHref = '/dashboard/' }) {
+  const safeEyebrow = escapeHtml(eyebrow || 'ezonthi · GDPT 2018');
+  const safeIntro = escapeHtml(intro || '');
+  const safePrimaryHref = escapeHtml(normalizeRoute(primaryHref));
+  const headingHtml = isHomePage
+    ? `Làm chủ từng dạng bài, <span class="ez-grad">bứt phá điểm thi</span> cùng ezonthi`
+    : escapeHtml(h1);
+
+  return `<div id="app-initial-loader" class="ez-landing-shell">
+  <div class="ez-boot-bar" aria-hidden="true"></div>
+  <div class="ez-nav-wrap">
+    <header class="ez-nav">
+      <div class="ez-brand">
+        <a href="/"><img src="/logo.webp" alt="ezonthi" width="120" height="66" fetchpriority="high" /></a>
+        <span class="ez-pill">GDPT 2018</span>
+      </div>
+      <nav class="ez-links" aria-label="Điều hướng chính">
+        <a href="/lop-12/">Lớp 12</a>
+        <a href="/de-thi-that-lop-12/">Đề thi 12</a>
+        <a href="/lop-11/">Lớp 11</a>
+        <a href="/lop-10/">Lớp 10</a>
+        <a href="/on-thi-vao-10/">Vào 10</a>
+        <a href="/about/">Giới thiệu</a>
+      </nav>
+      <a class="ez-cta" href="/dashboard/">Vào lớp học →</a>
+    </header>
+  </div>
+  <main class="ez-hero">
+    <div>
+      <div class="ez-eyebrow">✦ ${safeEyebrow}</div>
+      <h1 class="ez-h1">${headingHtml}</h1>
+      <p class="ez-intro">${safeIntro}</p>
+      <div class="ez-hero-actions">
+        <a class="ez-btn-lg ez-btn-primary" href="${safePrimaryHref}">Bắt đầu học ngay →</a>
+        <a class="ez-btn-lg ez-btn-secondary" href="/about/">Cách ezonthi hoạt động</a>
+      </div>
+      <div class="ez-proof"><span class="ez-stars">★★★★★</span><span>4.9/5 · Hơn 15,200+ học sinh &amp; phụ huynh tin dùng</span></div>
+    </div>
+    <div class="ez-stage" aria-hidden="true">
+      <div class="ez-stage-head">
+        <span class="ez-dot"></span><span class="ez-dot"></span><span class="ez-dot"></span>
+        <div class="ez-sk" style="height:14px;width:44%;margin-left:8px"></div>
+      </div>
+      <div class="ez-sk" style="height:22px;width:78%"></div>
+      <div class="ez-sk" style="height:14px;width:92%"></div>
+      <div style="display:grid;gap:10px;margin-top:6px">
+        <div class="ez-sk" style="height:44px;width:100%"></div>
+        <div class="ez-sk" style="height:44px;width:100%"></div>
+        <div class="ez-sk" style="height:44px;width:100%"></div>
+        <div class="ez-sk" style="height:44px;width:100%"></div>
+      </div>
+    </div>
+  </main>
+  ${bootTimeoutBanner}
+  ${landingShellStyle}
+  ${bootCommonScript}
+</div>`;
+}
+
+const compactBootShell = `<div id="app-initial-loader" class="ez-boot-shell" role="status" aria-live="polite" aria-label="Đang mở ezonthi">
+  <div class="ez-boot-bar" aria-hidden="true"></div>
+  <div class="ez-boot-center">
+    <img src="/logo.webp" alt="ezonthi" width="120" height="66" class="ez-boot-logo" fetchpriority="high" />
+    <div class="ez-boot-spinner" aria-hidden="true"></div>
+    <p class="ez-boot-hint">Đang chuẩn bị nội dung học tập…</p>
+  </div>
+  ${bootTimeoutBanner}
+  <style>
+    .ez-boot-shell{min-height:100vh;display:flex;flex-direction:column;align-items:center;justify-content:center;background:#f8fafc;color:#0f172a;font-family:"Be Vietnam Pro",system-ui,-apple-system,sans-serif;padding:24px;box-sizing:border-box;position:relative}
+    .ez-boot-bar{position:fixed;top:0;left:0;right:0;height:3px;background:linear-gradient(90deg,transparent,#2563eb,#6366f1,transparent);background-size:200% 100%;animation:ez-bar 1.3s linear infinite;z-index:60}
+    .ez-boot-center{display:flex;flex-direction:column;align-items:center;gap:14px;text-align:center}
+    .ez-boot-logo{height:40px;width:auto;display:block}
+    .ez-boot-spinner{width:30px;height:30px;border:2.5px solid rgba(37,99,235,0.16);border-top-color:#2563eb;border-radius:50%;animation:ez-spin 0.8s linear infinite}
+    .ez-boot-hint{margin:0;font-size:13px;font-weight:600;color:#64748b}
+    .ez-boot-timeout{position:fixed;bottom:18px;left:50%;transform:translateX(-50%);width:min(92vw,470px);background:#fff;border:1px solid #e2e8f0;border-radius:16px;padding:14px 36px 14px 16px;box-shadow:0 16px 36px -10px rgba(15,23,42,0.2);text-align:center;z-index:70;box-sizing:border-box}
+    .ez-boot-close{position:absolute;top:8px;right:10px;border:none;background:transparent;color:#64748b;font-size:20px;line-height:1;cursor:pointer;padding:2px 6px}
+    .ez-boot-timeout p{margin:0 0 10px;font-size:13px;line-height:1.5;color:#334155;font-weight:500}
+    .ez-boot-actions{display:flex;gap:8px;justify-content:center;flex-wrap:wrap}
+    .ez-boot-actions button{border:none;border-radius:999px;padding:8px 16px;font-size:12px;font-weight:700;cursor:pointer;background:#2563eb;color:#fff;font-family:inherit}
+    .ez-boot-actions .ez-btn-ghost{background:#f1f5f9;color:#0f172a;border:1px solid #cbd5e1}
+    html.ez-dark .ez-boot-shell{background:#0b0f19;color:#f8fafc}
+    html.ez-dark .ez-boot-hint{color:#94a3b8}
+    html.ez-dark .ez-boot-timeout{background:#111827;border-color:#1e293b}
+    html.ez-dark .ez-boot-timeout p{color:#e2e8f0}
+    html.ez-dark .ez-boot-actions .ez-btn-ghost{background:#1f2937;color:#f8fafc;border-color:#334155}
+    @keyframes ez-spin{to{transform:rotate(360deg)}}
+    @keyframes ez-bar{0%{background-position:200% 0}100%{background-position:-200% 0}}
+    @media (prefers-reduced-motion: reduce){.ez-boot-spinner,.ez-boot-bar{animation:none}}
+  </style>
+  ${bootCommonScript}
+</div>`;
+
+function injectSeo(html, { title, description, canonicalUrl, robots = 'index, follow', jsonLd, body, shellHtml, staticOnly = false }) {
   const escapedTitle = escapeHtml(title);
   const escapedDescription = escapeHtml(description);
   const escapedCanonical = escapeHtml(canonicalUrl);
@@ -94,21 +267,11 @@ function injectSeo(html, { title, description, canonicalUrl, robots = 'index, fo
     result = result.replace('</head>', `${staticStyle}\n</head>`);
   }
 
-  const initialLoader = `<div id="app-initial-loader" style="min-height:100vh;display:flex;flex-direction:column;align-items:center;justify-content:center;background:#fafaf9;color:#0f172a;font-family:'Be Vietnam Pro',sans-serif;">
-    <div style="display:flex;align-items:center;gap:12px;margin-bottom:16px;">
-      <img src="/favicon.svg" alt="ezonthi" width="40" height="40" style="border-radius:12px;" />
-      <span style="font-size:24px;font-weight:900;letter-spacing:-0.03em;color:#0f172a;">ezonthi</span>
-    </div>
-    <div style="width:36px;height:36px;border:3px solid rgba(37,99,235,0.15);border-top-color:#2563EB;border-radius:50%;animation:ez-spin 0.8s linear infinite;"></div>
-    <style>
-      @keyframes ez-spin{to{transform:rotate(360deg)}}
-      @media (prefers-color-scheme: dark){
-        #app-initial-loader{background:#0b0f17!important;color:#f8fafc!important}
-        #app-initial-loader span{color:#f8fafc!important}
-      }
-    </style>
-  </div>`;
+  if (staticOnly) {
+    return result.replace(/<div id="root">[\s\S]*?<\/div>(?=\s*<\/body>)/i, `<div id="root">${body}</div>`);
+  }
 
+  const initialLoader = shellHtml || compactBootShell;
   return result.replace(/<div id="root">[\s\S]*?<\/div>(?=\s*<\/body>)/i, `<div id="root"><noscript><style>#app-initial-loader{display:none!important}</style>${body}</noscript>${initialLoader}</div>`);
 }
 
@@ -175,11 +338,19 @@ const publicPages = [
 for (const page of publicPages) {
   const route = normalizeRoute(page.route);
   const body = staticShell({ h1: page.h1, intro: page.intro, sections: page.sections, links: page.links });
+  const shellHtml = renderLandingShell({
+    eyebrow: page.eyebrow || 'ezonthi · Học đúng trọng tâm',
+    h1: page.h1,
+    intro: page.intro,
+    isHomePage: route === '/',
+    primaryHref: page.links?.[0]?.href || '/dashboard/',
+  });
   writePage(route, injectSeo(htmlTemplate, {
     title: page.title,
     description: page.description,
     canonicalUrl: canonical(route),
     body,
+    shellHtml,
     jsonLd: breadcrumb([
       { name: 'Trang chủ', route: '/' },
       ...(route === '/' ? [] : [{ name: page.h1, route }])
@@ -294,6 +465,7 @@ const notFound = injectSeo(htmlTemplate, {
   description: 'Địa chỉ này không tồn tại trên ezonthi.',
   canonicalUrl: `${DOMAIN}/404/`,
   robots: 'noindex, nofollow',
+  staticOnly: true,
   body: staticShell({ h1: 'Không tìm thấy trang', intro: 'Đường dẫn có thể đã thay đổi hoặc không tồn tại.', links: [{ label: 'Về trang chủ', href: '/', description: 'Chọn lại nội dung cần học.' }] })
 }).replace(/<script type="module"[\s\S]*?<\/script>/, '');
 fs.writeFileSync(path.join(DIST_DIR, '404.html'), notFound, 'utf8');

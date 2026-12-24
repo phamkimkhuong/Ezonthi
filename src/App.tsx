@@ -7,9 +7,11 @@ import { MONETIZATION_ENABLED } from './utils/premium';
 import { seoLandingPages } from './seo/landingPages';
 import PublicLayout from './components/layout/PublicLayout';
 import SeoLandingPage from './features/seo-landing/SeoLandingPage';
-import CourseContextRoute from './components/routing/CourseContextRoute';
-import AdvancedCourseRoute from './components/routing/AdvancedCourseRoute';
-import LegacyCourseRedirect, { DefaultCourseRedirect } from './components/routing/LegacyCourseRedirect';
+const CourseContextRoute = lazyWithRetry(() => import('./components/routing/CourseContextRoute'));
+const LegacyCourseRedirect = lazyWithRetry(() => import('./components/routing/LegacyCourseRedirect'));
+const DefaultCourseRedirect = lazyWithRetry(() =>
+  import('./components/routing/LegacyCourseRedirect').then(m => ({ default: m.DefaultCourseRedirect }))
+);
 
 function lazyWithRetry<T extends React.ComponentType<any>>(
   factory: () => Promise<{ default: T }>
@@ -46,6 +48,7 @@ const PremiumPricing = lazyWithRetry(() => import('./features/premium/PremiumPri
 const GeneralAiTutor = lazyWithRetry(() => import('./features/ai-tutor/GeneralAiTutor').then(m => ({ default: m.GeneralAiTutor })));
 const SupportPage = lazyWithRetry(() => import('./features/support/SupportPage').then(m => ({ default: m.SupportPage })));
 const AffiliateDashboard = lazyWithRetry(() => import('./features/affiliate/AffiliateDashboard').then(m => ({ default: m.AffiliateDashboard })));
+const AdvancedCourseRoute = lazyWithRetry(() => import('./components/routing/AdvancedCourseRoute'));
 const AboutPage = lazyWithRetry(() => import('./features/about/AboutPage'));
 const VocabularyPage = lazyWithRetry(() => import('./features/vocabulary/VocabularyPage'));
 const GrammarPage = lazyWithRetry(() => import('./features/grammar/GrammarPage'));
@@ -133,7 +136,11 @@ const router = createBrowserRouter([
 
   {
     path: '*',
-    element: <DefaultCourseRedirect />
+    element: (
+      <React.Suspense fallback={<div className="min-h-screen bg-background" />}>
+        <DefaultCourseRedirect />
+      </React.Suspense>
+    )
   }
 ]);
 

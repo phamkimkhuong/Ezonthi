@@ -5,12 +5,23 @@ import { SeoHead } from '@/components/common/SeoHead';
 import { createBreadcrumbSchema } from '@/utils/seoSchemas';
 import { getSeoLandingPage } from '@/seo/landingPages';
 import { InteractiveQuizHero } from './components/InteractiveQuizHero';
-import { GuidedLearningJourney } from './components/GuidedLearningJourney';
-import { GradeSubjectTabs } from './components/GradeSubjectTabs';
-import { LiveActivityTicker } from './components/LiveActivityTicker';
-import { TargetScoreCalculator } from './components/TargetScoreCalculator';
-import { HallOfFameWall } from './components/HallOfFameWall';
 import { cn } from '@/utils/cn';
+
+const GuidedLearningJourney = React.lazy(() =>
+  import('./components/GuidedLearningJourney').then(m => ({ default: m.GuidedLearningJourney }))
+);
+const GradeSubjectTabs = React.lazy(() =>
+  import('./components/GradeSubjectTabs').then(m => ({ default: m.GradeSubjectTabs }))
+);
+const LiveActivityTicker = React.lazy(() =>
+  import('./components/LiveActivityTicker').then(m => ({ default: m.LiveActivityTicker }))
+);
+const TargetScoreCalculator = React.lazy(() =>
+  import('./components/TargetScoreCalculator').then(m => ({ default: m.TargetScoreCalculator }))
+);
+const HallOfFameWall = React.lazy(() =>
+  import('./components/HallOfFameWall').then(m => ({ default: m.HallOfFameWall }))
+);
 
 const SeoLandingPage: React.FC = () => {
   const location = useLocation();
@@ -145,27 +156,35 @@ const SeoLandingPage: React.FC = () => {
             </div>
           </div>
           {/* Live Activity Community Pulse */}
-          <LiveActivityTicker />
+          <React.Suspense fallback={<div className="mt-4 h-10" aria-hidden="true" />}>
+            <LiveActivityTicker />
+          </React.Suspense>
         </section>
 
       {/* THE GUIDED LEARNING JOURNEY (Thay thế hoàn toàn Bento Grid cũ) */}
-      <GuidedLearningJourney />
+      <React.Suspense fallback={<div className="min-h-[420px]" aria-hidden="true" />}>
+        <GuidedLearningJourney />
+      </React.Suspense>
 
       {/* GRADE & SUBJECT EXPLORER */}
-      <GradeSubjectTabs
-        defaultGradeId={
-          page.route.startsWith('/lop-12') || page.route.startsWith('/luyen-thi-thpt') || page.route.startsWith('/de-thi-that-lop-12')
-            ? 'grade-12'
-            : page.route.startsWith('/lop-11') || page.route.startsWith('/de-thi-that-lop-11')
-              ? 'grade-11'
-              : page.route.startsWith('/on-thi-vao-10')
-                ? 'grade-9'
-                : 'grade-12'
-        }
-      />
+      <React.Suspense fallback={<div className="min-h-[460px]" aria-hidden="true" />}>
+        <GradeSubjectTabs
+          defaultGradeId={
+            page.route.startsWith('/lop-12') || page.route.startsWith('/luyen-thi-thpt') || page.route.startsWith('/de-thi-that-lop-12')
+              ? 'grade-12'
+              : page.route.startsWith('/lop-11') || page.route.startsWith('/de-thi-that-lop-11')
+                ? 'grade-11'
+                : page.route.startsWith('/on-thi-vao-10')
+                  ? 'grade-9'
+                  : 'grade-12'
+          }
+        />
+      </React.Suspense>
 
       {/* INTERACTIVE TARGET SCORE CALCULATOR */}
-      <TargetScoreCalculator />
+      <React.Suspense fallback={<div className="min-h-[380px]" aria-hidden="true" />}>
+        <TargetScoreCalculator />
+      </React.Suspense>
 
       {/* THE 3-STEP MASTERY METHOD */}
       <section className="w-full py-10 md:py-14" aria-labelledby="workflow-heading">
@@ -216,7 +235,9 @@ const SeoLandingPage: React.FC = () => {
       </section>
 
       {/* WALL OF TRUST & HALL OF FAME */}
-      <HallOfFameWall />
+      <React.Suspense fallback={<div className="min-h-[320px]" aria-hidden="true" />}>
+        <HallOfFameWall />
+      </React.Suspense>
 
       {/* SEO SECTIONS: HỌC THUẬT & MA TRẬN KIẾN THỨC (Bảo toàn 100% nội dung SEO) */}
       <section className="w-full space-y-6" aria-labelledby="academic-details-heading">
