@@ -1,0 +1,1235 @@
+{
+  "schemaVersion": "1.0.0",
+  "exam": {
+    "id": "phy11-hcm-xm-2026-gk2",
+    "subjectId": "physics",
+    "title": "Kiểm tra Giữa học kỳ II",
+    "duration": 45,
+    "kind": "midterm",
+    "semester": 2,
+    "focus": "mixed",
+    "province": "TP.HCM",
+    "sourceOrganization": "THPT Xuyên Mộc",
+    "academicYear": "2025–2026",
+    "examOrigin": "official_reference",
+    "seriesOrder": 11,
+    "scopeTopicIds": [
+      "phy11-t03"
+    ],
+    "totalPoints": 10,
+    "formCode": "201",
+    "blueprintId": "phy11-blueprint-hcm-xm-2026-gk2",
+    "assessmentVersion": "1.0.0",
+    "resultReleasePolicy": "after_submit",
+    "sourceDocuments": [
+      {
+        "id": "page-1",
+        "label": "Trang 1",
+        "path": "exams/grade11/physics/phy11-hcm-xm-2026-gk2/page-1.webp",
+        "kind": "exam_page",
+        "pageNumber": 1
+      },
+      {
+        "id": "page-2",
+        "label": "Trang 2",
+        "path": "exams/grade11/physics/phy11-hcm-xm-2026-gk2/page-2.webp",
+        "kind": "exam_page",
+        "pageNumber": 2
+      }
+    ],
+    "instructions": [
+      "Đề kiểm tra Giữa học kì II năm học 2025–2026 của Trường THPT Xuyên Mộc (Sở GD&ĐT TP. Hồ Chí Minh) – Mã đề 201. Đầu trang in trực tiếp Sở GD&ĐT Thành phố Hồ Chí Minh, không ghi tên tỉnh BR-VT.",
+      "Cấu trúc gồm 4 phần: Phần I (12 câu nhiều lựa chọn, 3,0đ); Phần II (2 câu Đúng/Sai, 2,0đ); Phần III (4 câu trả lời ngắn, 2,0đ); B. Phần Tự luận (3 câu, 3,0đ).",
+      "Thời gian làm bài 45 phút, không kể thời gian phát đề. Lưu ý bản gốc: tiêu đề trang đáp án in nhầm 'ĐÁP ÁN CK I VẬT LÝ 11' (nội dung thực tế khớp GK II); Câu 2 Phần I đề gốc ghi nhầm cụm từ 'không có đặc điểm nào' nhưng đáp án chính thức là C; Câu 7 Phần I phương án B đề gốc in thô '$q$'."
+    ],
+    "questionIds": [
+      "phy11-hcm-xm-2026-gk2-q01",
+      "phy11-hcm-xm-2026-gk2-q02",
+      "phy11-hcm-xm-2026-gk2-q03",
+      "phy11-hcm-xm-2026-gk2-q04",
+      "phy11-hcm-xm-2026-gk2-q05",
+      "phy11-hcm-xm-2026-gk2-q06",
+      "phy11-hcm-xm-2026-gk2-q07",
+      "phy11-hcm-xm-2026-gk2-q08",
+      "phy11-hcm-xm-2026-gk2-q09",
+      "phy11-hcm-xm-2026-gk2-q10",
+      "phy11-hcm-xm-2026-gk2-q11",
+      "phy11-hcm-xm-2026-gk2-q12",
+      "phy11-hcm-xm-2026-gk2-q13",
+      "phy11-hcm-xm-2026-gk2-q14",
+      "phy11-hcm-xm-2026-gk2-q15",
+      "phy11-hcm-xm-2026-gk2-q16",
+      "phy11-hcm-xm-2026-gk2-q17",
+      "phy11-hcm-xm-2026-gk2-q18",
+      "phy11-hcm-xm-2026-gk2-q19",
+      "phy11-hcm-xm-2026-gk2-q20",
+      "phy11-hcm-xm-2026-gk2-q21"
+    ],
+    "createdAt": "2026-12-25T12:45:00.000Z",
+    "dataSource": "r2",
+    "externalDataPath": "exams/grade11/physics/phy11-hcm-xm-2026-gk2/exam.json"
+  },
+  "blueprint": {
+    "id": "phy11-blueprint-hcm-xm-2026-gk2",
+    "subjectId": "physics",
+    "title": "Kiểm tra Giữa học kỳ II – THPT Xuyên Mộc (TP.HCM, 2025–2026)",
+    "kind": "midterm",
+    "focus": "mixed",
+    "duration": 45,
+    "totalPoints": 10,
+    "scopeTopicIds": [
+      "phy11-t03"
+    ],
+    "topicWeights": {
+      "phy11-t03": 1
+    },
+    "outcomeIds": [
+      "out-phy11-m3-01",
+      "out-phy11-m3-02",
+      "out-phy11-m3-03",
+      "out-phy11-m3-05",
+      "out-phy11-m3-06",
+      "out-phy11-m3-07",
+      "out-phy11-m3-08",
+      "out-phy11-m3-09"
+    ],
+    "competencyWeights": {
+      "physical_cognition": 0.4,
+      "physical_application": 0.6
+    },
+    "difficultyWeights": {
+      "easy": 0.6,
+      "medium": 0.4
+    },
+    "sections": [
+      {
+        "id": "mcq",
+        "title": "Phần I. Trắc nghiệm nhiều lựa chọn",
+        "itemCount": 12,
+        "points": 3,
+        "responseType": "multiple_choice"
+      },
+      {
+        "id": "tf",
+        "title": "Phần II. Trắc nghiệm Đúng/Sai",
+        "itemCount": 2,
+        "points": 2,
+        "responseType": "true_false_cluster"
+      },
+      {
+        "id": "short",
+        "title": "Phần III. Trả lời ngắn",
+        "itemCount": 4,
+        "points": 2,
+        "responseType": "short_answer"
+      },
+      {
+        "id": "essay",
+        "title": "B. Phần Tự luận",
+        "itemCount": 3,
+        "points": 3,
+        "responseType": "constructed_response"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "phy11-hcm-xm-2026-gk2-q01",
+      "subjectId": "physics",
+      "topicId": "phy11-t03",
+      "questionTypeId": "phy11-qt15",
+      "content": "Đơn vị đo điện tích trong hệ SI là:",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "TP.HCM",
+      "year": 2026,
+      "responseType": "single_choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "out-phy11-m3-01"
+      ],
+      "competency": "physical_cognition",
+      "cognitiveLevel": "recognition",
+      "estimatedSeconds": 35,
+      "options": [
+        "A. Newton (N).",
+        "B. Coulomb (C).",
+        "C. Volt (V).",
+        "D. Ampere (A)."
+      ],
+      "correctAnswer": "B",
+      "acceptedAnswers": [
+        "B"
+      ],
+      "validatorType": "exact"
+    },
+    {
+      "id": "phy11-hcm-xm-2026-gk2-q02",
+      "subjectId": "physics",
+      "topicId": "phy11-t03",
+      "questionTypeId": "phy11-qt15",
+      "content": "Theo định luật Coulomb, lực tương tác giữa hai điện tích điểm đứng yên trong chân không không có đặc điểm nào sau đây?",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "TP.HCM",
+      "year": 2026,
+      "responseType": "single_choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "out-phy11-m3-01"
+      ],
+      "competency": "physical_cognition",
+      "cognitiveLevel": "recognition",
+      "estimatedSeconds": 45,
+      "options": [
+        "A. Tỉ lệ nghịch với tích độ lớn của hai điện tích.",
+        "B. Tỉ lệ thuận với khoảng cách giữa hai điện tích.",
+        "C. Tỉ lệ thuận với tích độ lớn của hai điện tích.",
+        "D. Tỉ lệ nghịch với bình phương tích độ lớn của hai điện tích."
+      ],
+      "correctAnswer": "C",
+      "acceptedAnswers": [
+        "C"
+      ],
+      "validatorType": "exact"
+    },
+    {
+      "id": "phy11-hcm-xm-2026-gk2-q03",
+      "subjectId": "physics",
+      "topicId": "phy11-t03",
+      "questionTypeId": "phy11-qt15",
+      "content": "Công thức của định luật Culông là.",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "TP.HCM",
+      "year": 2026,
+      "responseType": "single_choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "out-phy11-m3-01"
+      ],
+      "competency": "physical_cognition",
+      "cognitiveLevel": "recognition",
+      "estimatedSeconds": 35,
+      "options": [
+        "A. $F = k\\frac{q_1 q_2}{r^2}$.",
+        "B. $F = k\\frac{|q_1 q_2|}{r^2}$.",
+        "C. $F = \\frac{|q_1 q_2|}{r^2}$.",
+        "D. $F = \\frac{|q_1 q_2|}{kr^2}$."
+      ],
+      "correctAnswer": "B",
+      "acceptedAnswers": [
+        "B"
+      ],
+      "validatorType": "exact"
+    },
+    {
+      "id": "phy11-hcm-xm-2026-gk2-q04",
+      "subjectId": "physics",
+      "topicId": "phy11-t03",
+      "questionTypeId": "phy11-qt16",
+      "content": "Điện trường là",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "TP.HCM",
+      "year": 2026,
+      "responseType": "single_choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "out-phy11-m3-02"
+      ],
+      "competency": "physical_cognition",
+      "cognitiveLevel": "recognition",
+      "estimatedSeconds": 40,
+      "options": [
+        "A. một dạng vật chất bao quanh các vật không nhiễm điện.",
+        "B. trường lực được tạo ra bởi điện tích, tồn tại xung quanh điện tích và truyền tương tác giữa các điện tích.",
+        "C. một môi trường chất lỏng truyền tương tác giữa các vật có khối lượng.",
+        "D. không gian trống rỗng xung quanh một vật đứng yên."
+      ],
+      "correctAnswer": "B",
+      "acceptedAnswers": [
+        "B"
+      ],
+      "validatorType": "exact"
+    },
+    {
+      "id": "phy11-hcm-xm-2026-gk2-q05",
+      "subjectId": "physics",
+      "topicId": "phy11-t03",
+      "questionTypeId": "phy11-qt16",
+      "content": "Cường độ điện trường tại một điểm là đại lượng đặc trưng cho điện trường về",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "TP.HCM",
+      "year": 2026,
+      "responseType": "single_choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "out-phy11-m3-02"
+      ],
+      "competency": "physical_cognition",
+      "cognitiveLevel": "recognition",
+      "estimatedSeconds": 35,
+      "options": [
+        "A. phương diện tác dụng lực.",
+        "B. khả năng dự trữ năng lượng.",
+        "C. tốc độ di chuyển của điện tích.",
+        "D. độ lớn của điện tích gây ra nó."
+      ],
+      "correctAnswer": "A",
+      "acceptedAnswers": [
+        "A"
+      ],
+      "validatorType": "exact"
+    },
+    {
+      "id": "phy11-hcm-xm-2026-gk2-q06",
+      "subjectId": "physics",
+      "topicId": "phy11-t03",
+      "questionTypeId": "phy11-qt16",
+      "content": "Một điện tích dương $q$ đặt tại điểm $M$ trong một điện trường thì chịu tác dụng một lực điện có độ lớn $F$. Cường độ điện trường tại $M$ được xác định bởi biểu thức nào sau đây:",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "TP.HCM",
+      "year": 2026,
+      "responseType": "single_choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "out-phy11-m3-02"
+      ],
+      "competency": "physical_cognition",
+      "cognitiveLevel": "recognition",
+      "estimatedSeconds": 40,
+      "options": [
+        "A. $E = F \\cdot q$.",
+        "B. $E = \\frac{F}{q}$.",
+        "C. $E = \\frac{q}{F}$.",
+        "D. $E = \\frac{F}{q^2}$."
+      ],
+      "correctAnswer": "B",
+      "acceptedAnswers": [
+        "B"
+      ],
+      "validatorType": "exact"
+    },
+    {
+      "id": "phy11-hcm-xm-2026-gk2-q07",
+      "subjectId": "physics",
+      "topicId": "phy11-t03",
+      "questionTypeId": "phy11-qt21",
+      "content": "Thế năng của một điện tích $q$ trong điện trường đặc trưng cho điều gì sau đây?",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "TP.HCM",
+      "year": 2026,
+      "responseType": "single_choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "out-phy11-m3-07"
+      ],
+      "competency": "physical_cognition",
+      "cognitiveLevel": "recognition",
+      "estimatedSeconds": 40,
+      "options": [
+        "A. Độ mạnh yếu của điện trường tại điểm đó.",
+        "B. Khả năng sinh công của điện trường khi đặt điện tích $q$ tại điểm đang xét.",
+        "C. Tốc độ di chuyển của điện tích $q$ trong điện trường.",
+        "D. Hình dạng các đường sức của điện trường."
+      ],
+      "correctAnswer": "B",
+      "acceptedAnswers": [
+        "B"
+      ],
+      "validatorType": "exact"
+    },
+    {
+      "id": "phy11-hcm-xm-2026-gk2-q08",
+      "subjectId": "physics",
+      "topicId": "phy11-t03",
+      "questionTypeId": "phy11-qt22",
+      "content": "Điện thế tại một điểm trong điện trường là đại lượng đặc trưng cho điện trường tại điểm đó về:",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "TP.HCM",
+      "year": 2026,
+      "responseType": "single_choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "out-phy11-m3-08"
+      ],
+      "competency": "physical_cognition",
+      "cognitiveLevel": "recognition",
+      "estimatedSeconds": 35,
+      "options": [
+        "A. Phương diện tác dụng lực.",
+        "B. Phương diện năng lượng (thế năng).",
+        "C. Phương diện tốc độ.",
+        "D. Phương diện từ tính."
+      ],
+      "correctAnswer": "B",
+      "acceptedAnswers": [
+        "B"
+      ],
+      "validatorType": "exact"
+    },
+    {
+      "id": "phy11-hcm-xm-2026-gk2-q09",
+      "subjectId": "physics",
+      "topicId": "phy11-t03",
+      "questionTypeId": "phy11-qt22",
+      "content": "Trong hệ SI, đơn vị của điện thế là:",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "TP.HCM",
+      "year": 2026,
+      "responseType": "single_choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "out-phy11-m3-08"
+      ],
+      "competency": "physical_cognition",
+      "cognitiveLevel": "recognition",
+      "estimatedSeconds": 30,
+      "options": [
+        "A. Jun (J).",
+        "B. Cu-lông (C).",
+        "C. Vôn (V).",
+        "D. Am-pe (A)."
+      ],
+      "correctAnswer": "C",
+      "acceptedAnswers": [
+        "C"
+      ],
+      "validatorType": "exact"
+    },
+    {
+      "id": "phy11-hcm-xm-2026-gk2-q10",
+      "subjectId": "physics",
+      "topicId": "phy11-t03",
+      "questionTypeId": "phy11-qt23",
+      "content": "Một tụ điện có điện dung $C$, được tích điện ở hiệu điện thế $U$, tụ điện đã tích trữ một năng lượng tương ứng là:",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "TP.HCM",
+      "year": 2026,
+      "responseType": "single_choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "out-phy11-m3-09"
+      ],
+      "competency": "physical_cognition",
+      "cognitiveLevel": "recognition",
+      "estimatedSeconds": 35,
+      "options": [
+        "A. $\\frac{1}{2}C^2U$.",
+        "B. $\\frac{1}{2}CU$.",
+        "C. $\\frac{1}{2}C^2U^2$.",
+        "D. $\\frac{1}{2}CU^2$."
+      ],
+      "correctAnswer": "D",
+      "acceptedAnswers": [
+        "D"
+      ],
+      "validatorType": "exact"
+    },
+    {
+      "id": "phy11-hcm-xm-2026-gk2-q11",
+      "subjectId": "physics",
+      "topicId": "phy11-t03",
+      "questionTypeId": "phy11-qt23",
+      "content": "Chọn công thức sai về năng lượng tụ điện",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "TP.HCM",
+      "year": 2026,
+      "responseType": "single_choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "out-phy11-m3-09"
+      ],
+      "competency": "physical_cognition",
+      "cognitiveLevel": "understanding",
+      "estimatedSeconds": 45,
+      "options": [
+        "A. $W = Q^2/2C$",
+        "B. $W = CU^2/2$",
+        "C. $W = U/2C$",
+        "D. $W = QU/2$"
+      ],
+      "correctAnswer": "C",
+      "acceptedAnswers": [
+        "C"
+      ],
+      "validatorType": "exact"
+    },
+    {
+      "id": "phy11-hcm-xm-2026-gk2-q12",
+      "subjectId": "physics",
+      "topicId": "phy11-t03",
+      "questionTypeId": "phy11-qt23",
+      "content": "Công thức tính điện dung của bộ tụ điện ghép song song là:",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "TP.HCM",
+      "year": 2026,
+      "responseType": "single_choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "out-phy11-m3-09"
+      ],
+      "competency": "physical_cognition",
+      "cognitiveLevel": "recognition",
+      "estimatedSeconds": 35,
+      "options": [
+        "A. $1/C = C_1 + C_2 + \\dots + C_n$.",
+        "B. $C = 1/C_1 + 1/C_2 + \\dots + 1/C_n$",
+        "C. $C = C_1 + C_2 + \\dots + C_n$.",
+        "D. $1/C = 1/C_1 + 1/C_2 + \\dots + 1/C_n$."
+      ],
+      "correctAnswer": "C",
+      "acceptedAnswers": [
+        "C"
+      ],
+      "validatorType": "exact"
+    },
+    {
+      "id": "phy11-hcm-xm-2026-gk2-q13",
+      "subjectId": "physics",
+      "topicId": "phy11-t03",
+      "questionTypeId": "phy11-qt15",
+      "content": "Xét hai điện tích điểm $q_1$ và $q_2$ đặt trong chân không, cách nhau một khoảng $r$.",
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "TP.HCM",
+      "year": 2026,
+      "responseType": "true_false_cluster",
+      "points": 1,
+      "outcomeIds": [
+        "out-phy11-m3-01",
+        "out-phy11-m3-02",
+        "out-phy11-m3-03"
+      ],
+      "competency": "physical_application",
+      "cognitiveLevel": "understanding",
+      "estimatedSeconds": 180,
+      "correctAnswer": "a: Đ; b: Đ; c: Đ; d: Đ",
+      "acceptedAnswers": [
+        "a: Đ; b: Đ; c: Đ; d: Đ",
+        "ĐĐĐĐ",
+        "DDDD"
+      ],
+      "validatorType": "exact",
+      "answerSchema": {
+        "type": "true-false-cluster",
+        "proofImageRequired": false,
+        "autoCheckMode": "exact",
+        "scoringMode": "per_field",
+        "fieldWeights": {
+          "a": 1,
+          "b": 1,
+          "c": 1,
+          "d": 1
+        },
+        "fields": [
+          {
+            "key": "a",
+            "label": "a) Lực tương tác giữa hai điện tích điểm có phương nằm trên đường thẳng nối hai điện tích đó.",
+            "valueType": "choice",
+            "required": true
+          },
+          {
+            "key": "b",
+            "label": "b) Điện trường là một dạng vật chất tồn tại xung quanh điện tích và truyền tương tác giữa các điện tích.",
+            "valueType": "choice",
+            "required": true
+          },
+          {
+            "key": "c",
+            "label": "c) Nếu khoảng cách giữa hai điện tích tăng lên 3 lần thì độ lớn lực Coulomb giữa chúng sẽ giảm đi 9 lần.",
+            "valueType": "choice",
+            "required": true
+          },
+          {
+            "key": "d",
+            "label": "d) Tại một điểm cách điện tích điểm $Q = 2 \\cdot 10^{-9}\\text{ C}$ một khoảng $3\\text{ cm}$ trong chân không, cường độ điện trường có độ lớn là $2 \\cdot 10^4\\text{ V/m}$.",
+            "valueType": "choice",
+            "required": true
+          }
+        ]
+      },
+      "correctFinalAnswer": {
+        "a": "Đ",
+        "b": "Đ",
+        "c": "Đ",
+        "d": "Đ"
+      },
+      "acceptedFinalAnswers": [
+        {
+          "a": "Đ",
+          "b": "Đ",
+          "c": "Đ",
+          "d": "Đ"
+        },
+        {
+          "a": "D",
+          "b": "D",
+          "c": "D",
+          "d": "D"
+        }
+      ]
+    },
+    {
+      "id": "phy11-hcm-xm-2026-gk2-q14",
+      "subjectId": "physics",
+      "topicId": "phy11-t03",
+      "questionTypeId": "phy11-qt23",
+      "content": "Xét các đặc điểm của điện trường đều, điện thế và các thông số của tụ điện.",
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "TP.HCM",
+      "year": 2026,
+      "responseType": "true_false_cluster",
+      "points": 1,
+      "outcomeIds": [
+        "out-phy11-m3-06",
+        "out-phy11-m3-08",
+        "out-phy11-m3-09"
+      ],
+      "competency": "physical_application",
+      "cognitiveLevel": "understanding",
+      "estimatedSeconds": 180,
+      "correctAnswer": "a: Đ; b: Đ; c: Đ; d: S",
+      "acceptedAnswers": [
+        "a: Đ; b: Đ; c: Đ; d: S",
+        "ĐĐĐS",
+        "DDDS"
+      ],
+      "validatorType": "exact",
+      "answerSchema": {
+        "type": "true-false-cluster",
+        "proofImageRequired": false,
+        "autoCheckMode": "exact",
+        "scoringMode": "per_field",
+        "fieldWeights": {
+          "a": 1,
+          "b": 1,
+          "c": 1,
+          "d": 1
+        },
+        "fields": [
+          {
+            "key": "a",
+            "label": "a) Điện thế tại một điểm trong điện trường là đại lượng đặc trưng cho điện trường tại điểm đó về phương diện năng lượng.",
+            "valueType": "choice",
+            "required": true
+          },
+          {
+            "key": "b",
+            "label": "b) Khi một điện tích bay vào điện trường đều theo phương vuông góc với các đường sức, lực điện trường sẽ làm thay đổi cả phương và độ lớn vận tốc của điện tích, tương tự như chuyển động của vật ném ngang trong trọng trường.",
+            "valueType": "choice",
+            "required": true
+          },
+          {
+            "key": "c",
+            "label": "c) Đối với bộ tụ điện gồm các tụ điện ghép song song, điện dung tương đương của bộ tụ được tính bằng tổng các điện dung của các tụ điện thành phần: $C_b = C_1 + C_2 + \\dots + C_n$.",
+            "valueType": "choice",
+            "required": true
+          },
+          {
+            "key": "d",
+            "label": "d) Một tụ điện có điện dung $20 \\cdot 10^{-6}\\text{ F}$ được tích điện dưới hiệu điện thế $100\\text{ V}$. Năng lượng điện trường dự trữ trong tụ điện này có giá trị là $0,2\\text{ J}$.",
+            "valueType": "choice",
+            "required": true
+          }
+        ]
+      },
+      "correctFinalAnswer": {
+        "a": "Đ",
+        "b": "Đ",
+        "c": "Đ",
+        "d": "S"
+      },
+      "acceptedFinalAnswers": [
+        {
+          "a": "Đ",
+          "b": "Đ",
+          "c": "Đ",
+          "d": "S"
+        },
+        {
+          "a": "D",
+          "b": "D",
+          "c": "D",
+          "d": "S"
+        }
+      ]
+    },
+    {
+      "id": "phy11-hcm-xm-2026-gk2-q15",
+      "subjectId": "physics",
+      "topicId": "phy11-t03",
+      "questionTypeId": "phy11-qt15",
+      "content": "Nếu khoảng cách giữa hai điện tích điểm trong chân không tăng lên gấp 3 lần, đồng thời giữ nguyên độ lớn của các điện tích thì lực tương tác giữa chúng giảm đi mấy lần?",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "TP.HCM",
+      "year": 2026,
+      "responseType": "short_answer",
+      "points": 0.5,
+      "outcomeIds": [
+        "out-phy11-m3-01"
+      ],
+      "competency": "physical_application",
+      "cognitiveLevel": "understanding",
+      "estimatedSeconds": 75,
+      "correctAnswer": "9",
+      "acceptedAnswers": [
+        "9"
+      ],
+      "validatorType": "number"
+    },
+    {
+      "id": "phy11-hcm-xm-2026-gk2-q16",
+      "subjectId": "physics",
+      "topicId": "phy11-t03",
+      "questionTypeId": "phy11-qt17",
+      "content": "Một điện tích điểm $Q = 2 \\cdot 10^{-8}\\text{ C}$ đặt trong chân không. Độ lớn cường độ điện trường tại một điểm cách điện tích một khoảng $r = 0,2\\text{ m}$ là bao nhiêu V/m? (Lấy $k = 9 \\cdot 10^9\\text{ N}\\cdot\\text{m}^2/\\text{C}^2$)",
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "TP.HCM",
+      "year": 2026,
+      "responseType": "short_answer",
+      "points": 0.5,
+      "outcomeIds": [
+        "out-phy11-m3-03"
+      ],
+      "competency": "physical_application",
+      "cognitiveLevel": "application",
+      "estimatedSeconds": 100,
+      "correctAnswer": "4500",
+      "acceptedAnswers": [
+        "4500"
+      ],
+      "validatorType": "number"
+    },
+    {
+      "id": "phy11-hcm-xm-2026-gk2-q17",
+      "subjectId": "physics",
+      "topicId": "phy11-t03",
+      "questionTypeId": "phy11-qt22",
+      "content": "Tại điểm $M$ trong điện trường, một điện tích $q = 5 \\cdot 10^{-6}\\text{ C}$ có thế năng điện là $0,02\\text{ J}$. Điện thế tại điểm $M$ bao nhiêu Vôn.",
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "TP.HCM",
+      "year": 2026,
+      "responseType": "short_answer",
+      "points": 0.5,
+      "outcomeIds": [
+        "out-phy11-m3-08"
+      ],
+      "competency": "physical_application",
+      "cognitiveLevel": "application",
+      "estimatedSeconds": 100,
+      "correctAnswer": "4000",
+      "acceptedAnswers": [
+        "4000"
+      ],
+      "validatorType": "number"
+    },
+    {
+      "id": "phy11-hcm-xm-2026-gk2-q18",
+      "subjectId": "physics",
+      "topicId": "phy11-t03",
+      "questionTypeId": "phy11-qt23",
+      "content": "Có hai tụ điện với điện dung lần lượt là $C_1 = 20\\text{ }\\mu\\text{F}$ và $C_2 = 30\\text{ }\\mu\\text{F}$ được mắc song song với nhau thành một bộ tụ điện. Tính điện dung tương đương của bộ tụ điện này theo đơn vị $\\mu\\text{F}$.",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "TP.HCM",
+      "year": 2026,
+      "responseType": "short_answer",
+      "points": 0.5,
+      "outcomeIds": [
+        "out-phy11-m3-09"
+      ],
+      "competency": "physical_application",
+      "cognitiveLevel": "application",
+      "estimatedSeconds": 60,
+      "correctAnswer": "50",
+      "acceptedAnswers": [
+        "50"
+      ],
+      "validatorType": "number"
+    },
+    {
+      "id": "phy11-hcm-xm-2026-gk2-q19",
+      "subjectId": "physics",
+      "topicId": "phy11-t03",
+      "questionTypeId": "phy11-qt19",
+      "content": "**Câu 1 (1,0 điểm).** Một bộ tụ điện gồm hai bản kim loại phẳng đặt song song, cách nhau một khoảng $d = 2\\text{ cm}$. Hiệu điện thế giữa hai bản tụ là $U = 400\\text{ V}$. Tính cường độ điện trường đều $E$ giữa hai bản tụ điện.",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "TP.HCM",
+      "year": 2026,
+      "responseType": "constructed_response",
+      "points": 1,
+      "outcomeIds": [
+        "out-phy11-m3-05"
+      ],
+      "competency": "physical_application",
+      "cognitiveLevel": "application",
+      "estimatedSeconds": 150,
+      "correctAnswer": "$E = 20\\,000\\text{ V/m}$.",
+      "acceptedAnswers": [
+        "$E = 20\\,000\\text{ V/m}$."
+      ],
+      "validatorType": "manual"
+    },
+    {
+      "id": "phy11-hcm-xm-2026-gk2-q20",
+      "subjectId": "physics",
+      "topicId": "phy11-t03",
+      "questionTypeId": "phy11-qt15",
+      "content": "**Câu 2 (1,0 điểm).** Hãy nêu đặc điểm của lực tương tác giữa hai điện tích điểm cùng dấu và hai điện tích điểm trái dấu (về chiều của lực). Nếu khoảng cách giữa hai điện tích điểm tăng lên 2 lần thì độ lớn lực tương tác thay đổi như thế nào?",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "TP.HCM",
+      "year": 2026,
+      "responseType": "constructed_response",
+      "points": 1,
+      "outcomeIds": [
+        "out-phy11-m3-01"
+      ],
+      "competency": "physical_cognition",
+      "cognitiveLevel": "understanding",
+      "estimatedSeconds": 150,
+      "correctAnswer": "Cùng dấu: đẩy nhau; trái dấu: hút nhau. Khi khoảng cách tăng 2 lần thì độ lớn lực giảm 4 lần.",
+      "acceptedAnswers": [
+        "Cùng dấu: đẩy nhau; trái dấu: hút nhau. Khi khoảng cách tăng 2 lần thì độ lớn lực giảm 4 lần."
+      ],
+      "validatorType": "manual"
+    },
+    {
+      "id": "phy11-hcm-xm-2026-gk2-q21",
+      "subjectId": "physics",
+      "topicId": "phy11-t03",
+      "questionTypeId": "phy11-qt17",
+      "content": "**Câu 3 (1,0 điểm).** Cho một điện tích điểm $Q = 4 \\cdot 10^{-8}\\text{ C}$ đặt tại một điểm trong chân không.\na) Tính độ lớn cường độ điện trường $E$ do điện tích $Q$ gây ra tại một điểm $M$ cách nó một khoảng $r = 3\\text{ cm}$.\nb) Nếu đặt tại $M$ một điện tích thử $q = 10^{-9}\\text{ C}$ thì lực điện tác dụng lên $q$ có độ lớn bằng bao nhiêu?",
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "TP.HCM",
+      "year": 2026,
+      "responseType": "constructed_response",
+      "points": 1,
+      "outcomeIds": [
+        "out-phy11-m3-02",
+        "out-phy11-m3-03"
+      ],
+      "competency": "physical_application",
+      "cognitiveLevel": "application",
+      "estimatedSeconds": 210,
+      "correctAnswer": "a) $E = 400\\,000\\text{ V/m}$ ($4 \\cdot 10^5\\text{ V/m}$). b) $F = 4 \\cdot 10^{-4}\\text{ N}$.",
+      "acceptedAnswers": [
+        "a) $E = 400\\,000\\text{ V/m}$ ($4 \\cdot 10^5\\text{ V/m}$). b) $F = 4 \\cdot 10^{-4}\\text{ N}$."
+      ],
+      "validatorType": "manual"
+    }
+  ],
+  "solutions": [
+    {
+      "id": "sol-phy11-hcm-xm-2026-gk2-q01",
+      "questionId": "phy11-hcm-xm-2026-gk2-q01",
+      "recognition": "Đơn vị chuẩn SI của điện tích.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Lời giải",
+          "explanation": "Trong hệ SI, đơn vị đo điện tích là Coulomb (kí hiệu C). Newton là đơn vị lực, Volt là đơn vị điện thế/hiệu điện thế, Ampere là đơn vị cường độ dòng điện."
+        }
+      ],
+      "finalAnswer": "B"
+    },
+    {
+      "id": "sol-phy11-hcm-xm-2026-gk2-q02",
+      "questionId": "phy11-hcm-xm-2026-gk2-q02",
+      "recognition": "Đề gốc in nhầm cụm 'không có đặc điểm nào' — đối chiếu HDC chính thức đáp án là C.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Lời giải",
+          "explanation": "Theo định luật Coulomb $F = k\\frac{|q_1 q_2|}{r^2}$, lực tương tác giữa hai điện tích điểm đứng yên trong chân không tỉ lệ thuận với tích độ lớn hai điện tích và tỉ lệ nghịch với bình phương khoảng cách giữa chúng. Lưu ý: câu hỏi gốc in nhầm chữ 'không' (ý tác giả là hỏi đặc điểm đúng của lực Coulomb); trong bốn phương án chỉ có C là phát biểu đúng và khớp đáp án chính thức của trường."
+        }
+      ],
+      "finalAnswer": "C"
+    },
+    {
+      "id": "sol-phy11-hcm-xm-2026-gk2-q03",
+      "questionId": "phy11-hcm-xm-2026-gk2-q03",
+      "recognition": "Biểu thức độ lớn lực Coulomb trong chân không.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Lời giải",
+          "explanation": "Độ lớn lực tương tác giữa hai điện tích điểm đứng yên trong chân không là $F = k\\frac{|q_1 q_2|}{r^2}$."
+        }
+      ],
+      "finalAnswer": "B"
+    },
+    {
+      "id": "sol-phy11-hcm-xm-2026-gk2-q04",
+      "questionId": "phy11-hcm-xm-2026-gk2-q04",
+      "recognition": "Khái niệm điện trường theo SGK Vật lí 11.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Lời giải",
+          "explanation": "Điện trường là trường lực được tạo ra bởi điện tích, tồn tại xung quanh điện tích và truyền tương tác giữa các điện tích."
+        }
+      ],
+      "finalAnswer": "B"
+    },
+    {
+      "id": "sol-phy11-hcm-xm-2026-gk2-q05",
+      "questionId": "phy11-hcm-xm-2026-gk2-q05",
+      "recognition": "Ý nghĩa vật lí của cường độ điện trường.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Lời giải",
+          "explanation": "Cường độ điện trường tại một điểm đặc trưng cho điện trường về phương diện tác dụng lực (độ mạnh yếu của điện trường)."
+        }
+      ],
+      "finalAnswer": "A"
+    },
+    {
+      "id": "sol-phy11-hcm-xm-2026-gk2-q06",
+      "questionId": "phy11-hcm-xm-2026-gk2-q06",
+      "recognition": "Định nghĩa độ lớn cường độ điện trường với điện tích thử dương $q$.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Lời giải",
+          "explanation": "Với điện tích thử $q > 0$, độ lớn cường độ điện trường tại điểm $M$ là $E = \\frac{F}{q}$."
+        }
+      ],
+      "finalAnswer": "B"
+    },
+    {
+      "id": "sol-phy11-hcm-xm-2026-gk2-q07",
+      "questionId": "phy11-hcm-xm-2026-gk2-q07",
+      "recognition": "Ý nghĩa vật lí của thế năng điện.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Lời giải",
+          "explanation": "Thế năng của một điện tích $q$ đặt tại một điểm trong điện trường đặc trưng cho khả năng sinh công của điện trường khi đặt điện tích $q$ tại điểm đang xét."
+        }
+      ],
+      "finalAnswer": "B"
+    },
+    {
+      "id": "sol-phy11-hcm-xm-2026-gk2-q08",
+      "questionId": "phy11-hcm-xm-2026-gk2-q08",
+      "recognition": "Ý nghĩa vật lí của điện thế.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Lời giải",
+          "explanation": "Điện thế tại một điểm đặc trưng cho điện trường tại điểm đó về phương diện năng lượng (thế năng của một đơn vị điện tích dương)."
+        }
+      ],
+      "finalAnswer": "B"
+    },
+    {
+      "id": "sol-phy11-hcm-xm-2026-gk2-q09",
+      "questionId": "phy11-hcm-xm-2026-gk2-q09",
+      "recognition": "Đơn vị chuẩn SI của điện thế.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Lời giải",
+          "explanation": "Trong hệ SI, đơn vị đo điện thế là Vôn (kí hiệu V)."
+        }
+      ],
+      "finalAnswer": "C"
+    },
+    {
+      "id": "sol-phy11-hcm-xm-2026-gk2-q10",
+      "questionId": "phy11-hcm-xm-2026-gk2-q10",
+      "recognition": "Công thức năng lượng điện trường dự trữ trong tụ điện.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Lời giải",
+          "explanation": "Năng lượng của tụ điện tích điện ở hiệu điện thế $U$ là $W = \\frac{1}{2}CU^2$."
+        }
+      ],
+      "finalAnswer": "D"
+    },
+    {
+      "id": "sol-phy11-hcm-xm-2026-gk2-q11",
+      "questionId": "phy11-hcm-xm-2026-gk2-q11",
+      "recognition": "Ba công thức tương đương của năng lượng tụ điện: $W = \\frac{QU}{2} = \\frac{CU^2}{2} = \\frac{Q^2}{2C}$.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Lời giải",
+          "explanation": "Từ $Q = CU$ và $W = \\frac{1}{2}CU^2$, ta có $W = \\frac{QU}{2} = \\frac{CU^2}{2} = \\frac{Q^2}{2C}$. Do đó công thức $W = U/2C$ là sai."
+        }
+      ],
+      "finalAnswer": "C"
+    },
+    {
+      "id": "sol-phy11-hcm-xm-2026-gk2-q12",
+      "questionId": "phy11-hcm-xm-2026-gk2-q12",
+      "recognition": "Điện dung tương đương của bộ tụ ghép song song.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Lời giải",
+          "explanation": "Khi ghép song song các tụ điện, điện dung tương đương bằng tổng điện dung các tụ thành phần: $C = C_1 + C_2 + \\dots + C_n$."
+        }
+      ],
+      "finalAnswer": "C"
+    },
+    {
+      "id": "sol-phy11-hcm-xm-2026-gk2-q13",
+      "questionId": "phy11-hcm-xm-2026-gk2-q13",
+      "recognition": "Định luật Coulomb, khái niệm điện trường và công thức cường độ điện trường của điện tích điểm.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Ý a) — Đúng",
+          "explanation": "Lực Coulomb giữa hai điện tích điểm luôn có phương trùng với đường thẳng nối hai điện tích đó."
+        },
+        {
+          "order": 2,
+          "title": "Ý b) — Đúng",
+          "explanation": "Điện trường là dạng vật chất tồn tại xung quanh điện tích và truyền tương tác giữa các điện tích."
+        },
+        {
+          "order": 3,
+          "title": "Ý c) — Đúng",
+          "explanation": "Vì $F = k\\frac{|q_1 q_2|}{r^2}$ tỉ lệ nghịch với bình phương khoảng cách, khi $r$ tăng 3 lần thì $F$ giảm $3^2 = 9$ lần."
+        },
+        {
+          "order": 4,
+          "title": "Ý d) — Đúng",
+          "explanation": "Đổi $r = 3\\text{ cm} = 0,03\\text{ m}$. Ta có $E = k\\frac{|Q|}{r^2} = \\frac{9 \\cdot 10^9 \\cdot 2 \\cdot 10^{-9}}{0,03^2} = \\frac{18}{9 \\cdot 10^{-4}} = 2 \\cdot 10^4\\text{ V/m}$."
+        }
+      ],
+      "finalAnswer": "a: Đ; b: Đ; c: Đ; d: Đ"
+    },
+    {
+      "id": "sol-phy11-hcm-xm-2026-gk2-q14",
+      "questionId": "phy11-hcm-xm-2026-gk2-q14",
+      "recognition": "Đặc điểm điện thế, chuyển động của điện tích trong điện trường đều, ghép tụ song song và năng lượng tụ điện.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Ý a) — Đúng",
+          "explanation": "Điện thế tại một điểm đặc trưng cho điện trường tại điểm đó về phương diện năng lượng."
+        },
+        {
+          "order": 2,
+          "title": "Ý b) — Đúng",
+          "explanation": "Khi bay vuông góc với các đường sức điện trường đều, thành phần vận tốc dọc đường sức tăng dần độ lớn trong khi thành phần vuông góc giữ nguyên, nên cả phương và độ lớn vận tốc đều thay đổi, tương tự chuyển động ném ngang."
+        },
+        {
+          "order": 3,
+          "title": "Ý c) — Đúng",
+          "explanation": "Với bộ tụ ghép song song, $C_b = C_1 + C_2 + \\dots + C_n$."
+        },
+        {
+          "order": 4,
+          "title": "Ý d) — Sai",
+          "explanation": "Năng lượng điện trường dự trữ trong tụ là $W = \\frac{1}{2}CU^2 = \\frac{1}{2} \\cdot 20 \\cdot 10^{-6} \\cdot 100^2 = 0,1\\text{ J}$, không phải $0,2\\text{ J}$."
+        }
+      ],
+      "finalAnswer": "a: Đ; b: Đ; c: Đ; d: S"
+    },
+    {
+      "id": "sol-phy11-hcm-xm-2026-gk2-q15",
+      "questionId": "phy11-hcm-xm-2026-gk2-q15",
+      "recognition": "Lực Coulomb tỉ lệ nghịch với bình phương khoảng cách.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Lời giải",
+          "explanation": "Ta có $F = k\\frac{|q_1 q_2|}{r^2}$. Khi $r' = 3r$ và giữ nguyên $|q_1|, |q_2|$ thì $F' = k\\frac{|q_1 q_2|}{(3r)^2} = \\frac{F}{9}$. Vậy lực tương tác giảm đi $9$ lần."
+        }
+      ],
+      "finalAnswer": "9"
+    },
+    {
+      "id": "sol-phy11-hcm-xm-2026-gk2-q16",
+      "questionId": "phy11-hcm-xm-2026-gk2-q16",
+      "recognition": "Áp dụng công thức $E = k\\frac{|Q|}{r^2}$ trong chân không.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Lời giải",
+          "explanation": "Độ lớn cường độ điện trường là $E = k\\frac{|Q|}{r^2} = \\frac{9 \\cdot 10^9 \\cdot 2 \\cdot 10^{-8}}{0,2^2} = \\frac{180}{0,04} = 4500\\text{ V/m}$."
+        }
+      ],
+      "finalAnswer": "4500"
+    },
+    {
+      "id": "sol-phy11-hcm-xm-2026-gk2-q17",
+      "questionId": "phy11-hcm-xm-2026-gk2-q17",
+      "recognition": "Liên hệ giữa điện thế và thế năng điện: $V_M = \\frac{W_M}{q}$.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Lời giải",
+          "explanation": "Điện thế tại điểm $M$ là $V_M = \\frac{W_M}{q} = \\frac{0,02}{5 \\cdot 10^{-6}} = 4000\\text{ V}$."
+        }
+      ],
+      "finalAnswer": "4000"
+    },
+    {
+      "id": "sol-phy11-hcm-xm-2026-gk2-q18",
+      "questionId": "phy11-hcm-xm-2026-gk2-q18",
+      "recognition": "Công thức bộ tụ ghép song song $C_b = C_1 + C_2$.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Lời giải",
+          "explanation": "Vì hai tụ mắc song song nên điện dung tương đương của bộ tụ là $C_b = C_1 + C_2 = 20 + 30 = 50\\text{ }\\mu\\text{F}$."
+        }
+      ],
+      "finalAnswer": "50"
+    },
+    {
+      "id": "sol-phy11-hcm-xm-2026-gk2-q19",
+      "questionId": "phy11-hcm-xm-2026-gk2-q19",
+      "recognition": "Áp dụng công thức điện trường đều giữa hai bản phẳng song song $E = \\frac{U}{d}$.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Công thức và đổi đơn vị",
+          "explanation": "Đổi $d = 2\\text{ cm} = 0,02\\text{ m}$. Cường độ điện trường đều giữa hai bản tụ là $E = \\frac{U}{d}$."
+        },
+        {
+          "order": 2,
+          "title": "Thay số và kết quả",
+          "explanation": "Thay số: $E = \\frac{400}{0,02} = 20\\,000\\text{ V/m}$."
+        }
+      ],
+      "finalAnswer": "$E = 20\\,000\\text{ V/m}$.",
+      "rubric": [
+        {
+          "id": "xm26-tl1-ct",
+          "description": "Viết đúng công thức $E = \\frac{U}{d}$",
+          "points": 0.25,
+          "evidence": [
+            "U/d"
+          ]
+        },
+        {
+          "id": "xm26-tl1-ts",
+          "description": "Đổi đơn vị $d = 0,02\\text{ m}$ và thay số đúng $\\frac{400}{0,02}$",
+          "points": 0.25,
+          "evidence": [
+            "0,02",
+            "400"
+          ]
+        },
+        {
+          "id": "xm26-tl1-td",
+          "description": "Tính đúng kết quả $E = 20\\,000\\text{ V/m}$",
+          "points": 0.5,
+          "evidence": [
+            "20000",
+            "20.000",
+            "V/m"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sol-phy11-hcm-xm-2026-gk2-q20",
+      "questionId": "phy11-hcm-xm-2026-gk2-q20",
+      "recognition": "Chiều và quy luật phụ thuộc khoảng cách của lực Coulomb.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Chiều lực tương tác",
+          "explanation": "Hai điện tích điểm cùng dấu đẩy nhau (hướng ra xa nhau dọc theo đường nối hai điện tích); hai điện tích điểm trái dấu hút nhau (hướng lại gần nhau dọc theo đường nối hai điện tích)."
+        },
+        {
+          "order": 2,
+          "title": "Thay đổi độ lớn khi tăng khoảng cách",
+          "explanation": "Theo định luật Coulomb, độ lớn lực tỉ lệ nghịch với bình phương khoảng cách ($F \\propto \\frac{1}{r^2}$). Khi khoảng cách tăng lên $2$ lần thì độ lớn lực tương tác giảm đi $2^2 = 4$ lần."
+        }
+      ],
+      "finalAnswer": "Cùng dấu: đẩy nhau; trái dấu: hút nhau. Khi khoảng cách tăng 2 lần thì độ lớn lực giảm 4 lần.",
+      "rubric": [
+        {
+          "id": "xm26-tl2-cd",
+          "description": "Nêu đúng hai điện tích cùng dấu đẩy nhau",
+          "points": 0.25,
+          "evidence": [
+            "đẩy"
+          ]
+        },
+        {
+          "id": "xm26-tl2-td",
+          "description": "Nêu đúng hai điện tích trái dấu hút nhau",
+          "points": 0.25,
+          "evidence": [
+            "hút"
+          ]
+        },
+        {
+          "id": "xm26-tl2-kl",
+          "description": "Kết luận đúng khoảng cách tăng 2 lần thì lực giảm 4 lần",
+          "points": 0.5,
+          "evidence": [
+            "giảm 4 lần"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sol-phy11-hcm-xm-2026-gk2-q21",
+      "questionId": "phy11-hcm-xm-2026-gk2-q21",
+      "recognition": "Áp dụng $E = k\\frac{|Q|}{r^2}$ và $F = |q|E$ với $k = 9 \\cdot 10^9\\text{ N}\\cdot\\text{m}^2/\\text{C}^2$.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Ý a) (0,5 điểm)",
+          "explanation": "Đổi $r = 3\\text{ cm} = 0,03\\text{ m}$. Độ lớn cường độ điện trường tại $M$ là $E = k\\frac{|Q|}{r^2} = \\frac{9 \\cdot 10^9 \\cdot 4 \\cdot 10^{-8}}{0,03^2} = 400\\,000\\text{ V/m}$ ($4 \\cdot 10^5\\text{ V/m}$)."
+        },
+        {
+          "order": 2,
+          "title": "Ý b) (0,5 điểm)",
+          "explanation": "Độ lớn lực điện tác dụng lên điện tích thử $q$ là $F = |q|E = 10^{-9} \\cdot 400\\,000 = 4 \\cdot 10^{-4}\\text{ N}$."
+        }
+      ],
+      "finalAnswer": "a) $E = 400\\,000\\text{ V/m}$ ($4 \\cdot 10^5\\text{ V/m}$). b) $F = 4 \\cdot 10^{-4}\\text{ N}$.",
+      "rubric": [
+        {
+          "id": "xm26-tl3-a",
+          "description": "Đổi $r = 0,03\\text{ m}$ và tính đúng $E = 400\\,000\\text{ V/m}$ ($4 \\cdot 10^5\\text{ V/m}$)",
+          "points": 0.5,
+          "evidence": [
+            "400000",
+            "400.000",
+            "V/m"
+          ]
+        },
+        {
+          "id": "xm26-tl3-b",
+          "description": "Tính đúng độ lớn lực điện $F = 4 \\cdot 10^{-4}\\text{ N}$",
+          "points": 0.5,
+          "evidence": [
+            "0,0004 N",
+            "4e-4 N",
+            "4.10^-4 N"
+          ]
+        }
+      ]
+    }
+  ]
+}

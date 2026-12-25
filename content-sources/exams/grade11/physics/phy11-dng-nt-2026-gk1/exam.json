@@ -1,0 +1,1349 @@
+{
+  "schemaVersion": "1.0.0",
+  "exam": {
+    "id": "phy11-dng-nt-2026-gk1",
+    "subjectId": "physics",
+    "title": "Kiểm tra Giữa học kỳ I",
+    "duration": 45,
+    "kind": "midterm",
+    "semester": 1,
+    "focus": "mixed",
+    "province": "Đà Nẵng",
+    "sourceOrganization": "THPT Nguyễn Trãi",
+    "academicYear": "2025–2026",
+    "examOrigin": "official_reference",
+    "seriesOrder": 7,
+    "scopeTopicIds": [
+      "phy11-t01"
+    ],
+    "totalPoints": 10,
+    "formCode": "101",
+    "blueprintId": "phy11-blueprint-dng-nt-2026-gk1",
+    "assessmentVersion": "1.0.0",
+    "resultReleasePolicy": "after_submit",
+    "sourceDocuments": [
+      {
+        "id": "page-1",
+        "label": "Trang 1",
+        "path": "exams/grade11/physics/phy11-dng-nt-2026-gk1/page-1.webp",
+        "kind": "exam_page",
+        "pageNumber": 1
+      },
+      {
+        "id": "page-2",
+        "label": "Trang 2",
+        "path": "exams/grade11/physics/phy11-dng-nt-2026-gk1/page-2.webp",
+        "kind": "exam_page",
+        "pageNumber": 2
+      },
+      {
+        "id": "page-3",
+        "label": "Trang 3",
+        "path": "exams/grade11/physics/phy11-dng-nt-2026-gk1/page-3.webp",
+        "kind": "exam_page",
+        "pageNumber": 3
+      },
+      {
+        "id": "page-4",
+        "label": "Trang 4",
+        "path": "exams/grade11/physics/phy11-dng-nt-2026-gk1/page-4.webp",
+        "kind": "exam_page",
+        "pageNumber": 4
+      }
+    ],
+    "instructions": [
+      "Đề kiểm tra Giữa học kỳ I năm học 2025–2026 của Trường THPT Nguyễn Trãi – Hội An (Sở GD&ĐT Đà Nẵng) – Mã đề 101.",
+      "Cấu trúc gồm 2 phần: A. Trắc nghiệm (7,0 điểm): Phần I (12 câu nhiều lựa chọn, 3,0đ), Phần II (2 câu Đúng/Sai, 2,0đ), Phần III (4 câu trả lời ngắn, 2,0đ); B. Tự luận (3 câu, 3,0đ).",
+      "Thời gian làm bài 45 phút (đề gồm 4 trang)."
+    ],
+    "questionIds": [
+      "phy11-dng-nt-2026-gk1-q01",
+      "phy11-dng-nt-2026-gk1-q02",
+      "phy11-dng-nt-2026-gk1-q03",
+      "phy11-dng-nt-2026-gk1-q04",
+      "phy11-dng-nt-2026-gk1-q05",
+      "phy11-dng-nt-2026-gk1-q06",
+      "phy11-dng-nt-2026-gk1-q07",
+      "phy11-dng-nt-2026-gk1-q08",
+      "phy11-dng-nt-2026-gk1-q09",
+      "phy11-dng-nt-2026-gk1-q10",
+      "phy11-dng-nt-2026-gk1-q11",
+      "phy11-dng-nt-2026-gk1-q12",
+      "phy11-dng-nt-2026-gk1-q13",
+      "phy11-dng-nt-2026-gk1-q14",
+      "phy11-dng-nt-2026-gk1-q15",
+      "phy11-dng-nt-2026-gk1-q16",
+      "phy11-dng-nt-2026-gk1-q17",
+      "phy11-dng-nt-2026-gk1-q18",
+      "phy11-dng-nt-2026-gk1-q19",
+      "phy11-dng-nt-2026-gk1-q20",
+      "phy11-dng-nt-2026-gk1-q21"
+    ],
+    "createdAt": "2026-12-25T12:35:00.000Z",
+    "dataSource": "r2",
+    "externalDataPath": "exams/grade11/physics/phy11-dng-nt-2026-gk1/exam.json"
+  },
+  "blueprint": {
+    "id": "phy11-blueprint-dng-nt-2026-gk1",
+    "subjectId": "physics",
+    "title": "Kiểm tra Giữa học kỳ I – THPT Nguyễn Trãi (2025–2026)",
+    "kind": "midterm",
+    "focus": "mixed",
+    "duration": 45,
+    "totalPoints": 10,
+    "scopeTopicIds": [
+      "phy11-t01"
+    ],
+    "topicWeights": {
+      "phy11-t01": 1
+    },
+    "outcomeIds": [
+      "out-phy11-m1-01",
+      "out-phy11-m1-02",
+      "out-phy11-m1-03",
+      "out-phy11-m1-04",
+      "out-phy11-m1-05"
+    ],
+    "competencyWeights": {
+      "physical_cognition": 0.55,
+      "physical_application": 0.45
+    },
+    "difficultyWeights": {
+      "easy": 0.4,
+      "medium": 0.5,
+      "hard": 0.1
+    },
+    "sections": [
+      {
+        "id": "mcq",
+        "title": "Phần I. Trắc nghiệm nhiều lựa chọn",
+        "itemCount": 12,
+        "points": 3,
+        "responseType": "multiple_choice"
+      },
+      {
+        "id": "tf",
+        "title": "Phần II. Trắc nghiệm Đúng/Sai",
+        "itemCount": 2,
+        "points": 2,
+        "responseType": "true_false_cluster"
+      },
+      {
+        "id": "short",
+        "title": "Phần III. Trả lời ngắn",
+        "itemCount": 4,
+        "points": 2,
+        "responseType": "short_answer"
+      },
+      {
+        "id": "essay",
+        "title": "B. Phần Tự luận",
+        "itemCount": 3,
+        "points": 3,
+        "responseType": "constructed_response"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "phy11-dng-nt-2026-gk1-q01",
+      "subjectId": "physics",
+      "topicId": "phy11-t01",
+      "questionTypeId": "phy11-qt04",
+      "content": "Một vật dao động điều hòa với biên độ $A_0$ và tần số $f_0$. Vật chịu tác dụng của ngoại lực có biên độ $A$ và tần số $f$. Bỏ qua sức cản của môi trường, khi dao động cưỡng bức đến giai đoạn dao động ổn định, vật sẽ dao động với",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Đà Nẵng",
+      "year": 2026,
+      "responseType": "single_choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "out-phy11-m1-04"
+      ],
+      "competency": "physical_cognition",
+      "cognitiveLevel": "recognition",
+      "estimatedSeconds": 45,
+      "options": [
+        "A. biên độ $A_0$.",
+        "B. tần số $f$.",
+        "C. tần số $f_0$.",
+        "D. biên độ $A$."
+      ],
+      "correctAnswer": "B",
+      "acceptedAnswers": [
+        "B"
+      ],
+      "validatorType": "exact"
+    },
+    {
+      "id": "phy11-dng-nt-2026-gk1-q02",
+      "subjectId": "physics",
+      "topicId": "phy11-t01",
+      "questionTypeId": "phy11-qt03",
+      "content": "Một vật dao động điều hoà như đồ thị hình vẽ bên dưới, khi vật dao động từ vị trí có li độ $0$ đến li độ $-2\\text{ cm}$ thì",
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "Đà Nẵng",
+      "year": 2026,
+      "responseType": "single_choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "out-phy11-m1-03"
+      ],
+      "competency": "physical_cognition",
+      "cognitiveLevel": "understanding",
+      "estimatedSeconds": 60,
+      "options": [
+        "A. thế năng giảm dần.",
+        "B. vận tốc không đổi.",
+        "C. động năng tăng dần.",
+        "D. động năng giảm dần."
+      ],
+      "correctAnswer": "D",
+      "acceptedAnswers": [
+        "D"
+      ],
+      "validatorType": "exact",
+      "media": [
+        {
+          "id": "phy11-dng-nt-2026-gk1-q02-xt",
+          "type": "diagram",
+          "src": "exams/grade11/physics/phy11-dng-nt-2026-gk1/diagrams/q02-xt.webp",
+          "alt": "Đồ thị li độ x(cm) theo thời gian t(s) của vật dao động điều hòa với biên độ 2 cm và chu kì 0,4 s",
+          "caption": "Hình minh họa Phần I Câu 2",
+          "width": 306,
+          "height": 178
+        }
+      ]
+    },
+    {
+      "id": "phy11-dng-nt-2026-gk1-q03",
+      "subjectId": "physics",
+      "topicId": "phy11-t01",
+      "questionTypeId": "phy11-qt05",
+      "content": "Hiện tượng cộng hưởng cơ học gây hại trong trường hợp nào dưới đây?",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Đà Nẵng",
+      "year": 2026,
+      "responseType": "single_choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "out-phy11-m1-05"
+      ],
+      "competency": "physical_cognition",
+      "cognitiveLevel": "recognition",
+      "estimatedSeconds": 40,
+      "options": [
+        "A. Máy ra-đi-ô thu sóng điện từ.",
+        "B. Trong đàn vi-ô-lông.",
+        "C. Trong đàn ghi-ta.",
+        "D. Trong dao động của các cây cầu."
+      ],
+      "correctAnswer": "D",
+      "acceptedAnswers": [
+        "D"
+      ],
+      "validatorType": "exact"
+    },
+    {
+      "id": "phy11-dng-nt-2026-gk1-q04",
+      "subjectId": "physics",
+      "topicId": "phy11-t01",
+      "questionTypeId": "phy11-qt02",
+      "content": "Trong dao động điều hòa vận tốc biến đổi",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Đà Nẵng",
+      "year": 2026,
+      "responseType": "single_choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "out-phy11-m1-02"
+      ],
+      "competency": "physical_cognition",
+      "cognitiveLevel": "recognition",
+      "estimatedSeconds": 40,
+      "options": [
+        "A. cùng pha với li độ.",
+        "B. sớm pha $\\frac{\\pi}{2}$ so với li độ.",
+        "C. ngược pha với li độ.",
+        "D. trễ pha $\\frac{\\pi}{2}$ so với li độ."
+      ],
+      "correctAnswer": "B",
+      "acceptedAnswers": [
+        "B"
+      ],
+      "validatorType": "exact"
+    },
+    {
+      "id": "phy11-dng-nt-2026-gk1-q05",
+      "subjectId": "physics",
+      "topicId": "phy11-t01",
+      "questionTypeId": "phy11-qt01",
+      "content": "Đối với dao động tuần hoàn, khoảng thời gian ngắn nhất sau đó trạng thái dao động lặp lại như cũ gọi là",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Đà Nẵng",
+      "year": 2026,
+      "responseType": "single_choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "out-phy11-m1-01"
+      ],
+      "competency": "physical_cognition",
+      "cognitiveLevel": "recognition",
+      "estimatedSeconds": 40,
+      "options": [
+        "A. chu kì dao động.",
+        "B. tần số góc.",
+        "C. pha ban đầu.",
+        "D. tần số dao động."
+      ],
+      "correctAnswer": "A",
+      "acceptedAnswers": [
+        "A"
+      ],
+      "validatorType": "exact"
+    },
+    {
+      "id": "phy11-dng-nt-2026-gk1-q06",
+      "subjectId": "physics",
+      "topicId": "phy11-t01",
+      "questionTypeId": "phy11-qt01",
+      "content": "Hình vẽ là đồ thị dao động điều hòa $x(t)$ của một vật. Biểu thị bằng chữ \"B\" trong hình là chỉ đại lượng đặc trưng nào của dao động điều hòa?",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Đà Nẵng",
+      "year": 2026,
+      "responseType": "single_choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "out-phy11-m1-01"
+      ],
+      "competency": "physical_cognition",
+      "cognitiveLevel": "recognition",
+      "estimatedSeconds": 45,
+      "options": [
+        "A. Chu kỳ.",
+        "B. Tần số.",
+        "C. Tần số góc.",
+        "D. Biên độ."
+      ],
+      "correctAnswer": "D",
+      "acceptedAnswers": [
+        "D"
+      ],
+      "validatorType": "exact",
+      "media": [
+        {
+          "id": "phy11-dng-nt-2026-gk1-q06-xt",
+          "type": "diagram",
+          "src": "exams/grade11/physics/phy11-dng-nt-2026-gk1/diagrams/q06-xt.webp",
+          "alt": "Đồ thị dao động điều hòa x(t) có mũi tên ngang kí hiệu A và mũi tên đứng từ trục thời gian đến đỉnh kí hiệu B",
+          "caption": "Hình minh họa Phần I Câu 6",
+          "width": 358,
+          "height": 128
+        }
+      ]
+    },
+    {
+      "id": "phy11-dng-nt-2026-gk1-q07",
+      "subjectId": "physics",
+      "topicId": "phy11-t01",
+      "questionTypeId": "phy11-qt02",
+      "content": "Phương trình li độ của một vật dao động điều hoà có dạng $x = A\\cos(\\omega t + \\varphi_0)$. Phương trình gia tốc của vật là",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Đà Nẵng",
+      "year": 2026,
+      "responseType": "single_choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "out-phy11-m1-02"
+      ],
+      "competency": "physical_cognition",
+      "cognitiveLevel": "recognition",
+      "estimatedSeconds": 45,
+      "options": [
+        "A. $a = -A\\omega^2\\sin(\\omega t + \\varphi_0)$.",
+        "B. $a = -A\\omega^2\\cos(\\omega t + \\varphi_0)$.",
+        "C. $a = A\\omega^2\\cos(\\omega t + \\varphi_0)$.",
+        "D. $a = A\\omega^2\\sin(\\omega t + \\varphi_0)$."
+      ],
+      "correctAnswer": "B",
+      "acceptedAnswers": [
+        "B"
+      ],
+      "validatorType": "exact"
+    },
+    {
+      "id": "phy11-dng-nt-2026-gk1-q08",
+      "subjectId": "physics",
+      "topicId": "phy11-t01",
+      "questionTypeId": "phy11-qt01",
+      "content": "Dao động điều hòa là dao động trong đó li độ của vật là một hàm",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Đà Nẵng",
+      "year": 2026,
+      "responseType": "single_choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "out-phy11-m1-01"
+      ],
+      "competency": "physical_cognition",
+      "cognitiveLevel": "recognition",
+      "estimatedSeconds": 40,
+      "options": [
+        "A. bậc hai của thời gian.",
+        "B. bậc nhất của thời gian.",
+        "C. cosin (hay sin) của thời gian.",
+        "D. tan của thời gian."
+      ],
+      "correctAnswer": "C",
+      "acceptedAnswers": [
+        "C"
+      ],
+      "validatorType": "exact"
+    },
+    {
+      "id": "phy11-dng-nt-2026-gk1-q09",
+      "subjectId": "physics",
+      "topicId": "phy11-t01",
+      "questionTypeId": "phy11-qt04",
+      "content": "Dao động cưỡng bức có",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Đà Nẵng",
+      "year": 2026,
+      "responseType": "single_choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "out-phy11-m1-04"
+      ],
+      "competency": "physical_cognition",
+      "cognitiveLevel": "recognition",
+      "estimatedSeconds": 45,
+      "options": [
+        "A. tần số lớn hơn tần số của lực cưỡng bức.",
+        "B. tần số nhỏ hơn tần số của lực cưỡng bức.",
+        "C. biên độ không đổi theo thời gian.",
+        "D. biên độ giảm dần theo thời gian."
+      ],
+      "correctAnswer": "C",
+      "acceptedAnswers": [
+        "C"
+      ],
+      "validatorType": "exact"
+    },
+    {
+      "id": "phy11-dng-nt-2026-gk1-q10",
+      "subjectId": "physics",
+      "topicId": "phy11-t01",
+      "questionTypeId": "phy11-qt01",
+      "content": "Một con lắc đơn có chiều dài $\\ell$ dao động điều hòa tại nơi có gia tốc trọng trường $g$. Chu kì dao động riêng của con lắc này là",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Đà Nẵng",
+      "year": 2026,
+      "responseType": "single_choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "out-phy11-m1-01"
+      ],
+      "competency": "physical_cognition",
+      "cognitiveLevel": "recognition",
+      "estimatedSeconds": 45,
+      "options": [
+        "A. $\\frac{1}{2\\pi}\\sqrt{\\frac{g}{\\ell}}$.",
+        "B. $2\\pi\\sqrt{\\frac{g}{\\ell}}$.",
+        "C. $2\\pi\\sqrt{\\frac{\\ell}{g}}$.",
+        "D. $\\frac{1}{2\\pi}\\sqrt{\\frac{\\ell}{g}}$."
+      ],
+      "correctAnswer": "C",
+      "acceptedAnswers": [
+        "C"
+      ],
+      "validatorType": "exact"
+    },
+    {
+      "id": "phy11-dng-nt-2026-gk1-q11",
+      "subjectId": "physics",
+      "topicId": "phy11-t01",
+      "questionTypeId": "phy11-qt02",
+      "content": "Một vật dao động điều hòa có phương trình $x = A\\cos(\\omega t + \\varphi_0)$. Gọi $v$ là vận tốc của vật khi vật ở li độ $x$. Biên độ dao động của vật là",
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "Đà Nẵng",
+      "year": 2026,
+      "responseType": "single_choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "out-phy11-m1-02"
+      ],
+      "competency": "physical_cognition",
+      "cognitiveLevel": "understanding",
+      "estimatedSeconds": 60,
+      "options": [
+        "A. $\\sqrt{x^2 + \\frac{v^4}{\\omega^2}}$.",
+        "B. $\\sqrt{x^2 + \\frac{v^2}{\\omega^2}}$.",
+        "C. $\\sqrt{x + \\frac{v^2}{\\omega^2}}$.",
+        "D. $\\sqrt{x^2 + \\frac{v^2}{\\omega^4}}$."
+      ],
+      "correctAnswer": "B",
+      "acceptedAnswers": [
+        "B"
+      ],
+      "validatorType": "exact"
+    },
+    {
+      "id": "phy11-dng-nt-2026-gk1-q12",
+      "subjectId": "physics",
+      "topicId": "phy11-t01",
+      "questionTypeId": "phy11-qt01",
+      "content": "Khi hai dao động điều hòa cùng tần số có độ lệch pha bằng $0$, hai dao động đó",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Đà Nẵng",
+      "year": 2026,
+      "responseType": "single_choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "out-phy11-m1-01"
+      ],
+      "competency": "physical_cognition",
+      "cognitiveLevel": "recognition",
+      "estimatedSeconds": 40,
+      "options": [
+        "A. cùng pha nhau.",
+        "B. ngược pha nhau.",
+        "C. lệch pha nhau $\\pi/2$.",
+        "D. vuông pha nhau."
+      ],
+      "correctAnswer": "A",
+      "acceptedAnswers": [
+        "A"
+      ],
+      "validatorType": "exact"
+    },
+    {
+      "id": "phy11-dng-nt-2026-gk1-q13",
+      "subjectId": "physics",
+      "topicId": "phy11-t01",
+      "questionTypeId": "phy11-qt02",
+      "content": "Phương trình dao động của một vật dao động điều hoà có dạng $x = -4\\cos(4\\pi t)\\text{ (cm)}$.",
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "Đà Nẵng",
+      "year": 2026,
+      "responseType": "true_false_cluster",
+      "points": 1,
+      "outcomeIds": [
+        "out-phy11-m1-02"
+      ],
+      "competency": "physical_cognition",
+      "cognitiveLevel": "understanding",
+      "estimatedSeconds": 180,
+      "correctAnswer": "a: S; b: Đ; c: Đ; d: S",
+      "acceptedAnswers": [
+        "a: S; b: Đ; c: Đ; d: S",
+        "SĐĐS",
+        "SDDS"
+      ],
+      "validatorType": "exact",
+      "answerSchema": {
+        "type": "true-false-cluster",
+        "proofImageRequired": false,
+        "autoCheckMode": "exact",
+        "scoringMode": "per_field",
+        "fieldWeights": {
+          "a": 1,
+          "b": 1,
+          "c": 1,
+          "d": 1
+        },
+        "fields": [
+          {
+            "key": "a",
+            "label": "a) Pha ban đầu vật là $0$.",
+            "valueType": "choice",
+            "required": true
+          },
+          {
+            "key": "b",
+            "label": "b) Ở thời điểm ban đầu vật có li độ $x = -4\\text{ cm}$.",
+            "valueType": "choice",
+            "required": true
+          },
+          {
+            "key": "c",
+            "label": "c) Biên độ dao động của vật là $4\\text{ cm}$.",
+            "valueType": "choice",
+            "required": true
+          },
+          {
+            "key": "d",
+            "label": "d) Phương trình vận tốc của vật dao động $v = -16\\pi\\cos(4\\pi t)\\text{ (cm)}$.",
+            "valueType": "choice",
+            "required": true
+          }
+        ]
+      },
+      "correctFinalAnswer": {
+        "a": "S",
+        "b": "Đ",
+        "c": "Đ",
+        "d": "S"
+      },
+      "acceptedFinalAnswers": [
+        {
+          "a": "S",
+          "b": "Đ",
+          "c": "Đ",
+          "d": "S"
+        },
+        {
+          "a": "S",
+          "b": "D",
+          "c": "D",
+          "d": "S"
+        }
+      ]
+    },
+    {
+      "id": "phy11-dng-nt-2026-gk1-q14",
+      "subjectId": "physics",
+      "topicId": "phy11-t01",
+      "questionTypeId": "phy11-qt03",
+      "content": "Đồ thị ở hình bên dưới mô tả sự thay đổi động năng theo li độ của quả cầu có khối lượng $400\\text{ g}$ trong một con lắc lò xo treo thẳng đứng.",
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "Đà Nẵng",
+      "year": 2026,
+      "responseType": "true_false_cluster",
+      "points": 1,
+      "outcomeIds": [
+        "out-phy11-m1-03"
+      ],
+      "competency": "physical_application",
+      "cognitiveLevel": "application",
+      "estimatedSeconds": 210,
+      "correctAnswer": "a: S; b: Đ; c: Đ; d: Đ",
+      "acceptedAnswers": [
+        "a: S; b: Đ; c: Đ; d: Đ",
+        "SĐĐĐ",
+        "SDDD"
+      ],
+      "validatorType": "exact",
+      "answerSchema": {
+        "type": "true-false-cluster",
+        "proofImageRequired": false,
+        "autoCheckMode": "exact",
+        "scoringMode": "per_field",
+        "fieldWeights": {
+          "a": 1,
+          "b": 1,
+          "c": 1,
+          "d": 1
+        },
+        "fields": [
+          {
+            "key": "a",
+            "label": "a) Khi vật dao động từ li độ $2\\text{ cm}$ đến $4\\text{ cm}$ động năng của vật tăng.",
+            "valueType": "choice",
+            "required": true
+          },
+          {
+            "key": "b",
+            "label": "b) Tại vị trí cân bằng vật có động năng cực đại $80\\text{ mJ}$, thế năng bằng không.",
+            "valueType": "choice",
+            "required": true
+          },
+          {
+            "key": "c",
+            "label": "c) Tốc độ cực đại của vật trong quá trình dao động là $\\frac{\\sqrt{10}}{5}\\text{ m/s}$.",
+            "valueType": "choice",
+            "required": true
+          },
+          {
+            "key": "d",
+            "label": "d) Tại li độ $x = 2\\text{ cm}$, thế năng của vật bằng $20\\text{ mJ}$.",
+            "valueType": "choice",
+            "required": true
+          }
+        ]
+      },
+      "correctFinalAnswer": {
+        "a": "S",
+        "b": "Đ",
+        "c": "Đ",
+        "d": "Đ"
+      },
+      "acceptedFinalAnswers": [
+        {
+          "a": "S",
+          "b": "Đ",
+          "c": "Đ",
+          "d": "Đ"
+        },
+        {
+          "a": "S",
+          "b": "D",
+          "c": "D",
+          "d": "D"
+        }
+      ],
+      "media": [
+        {
+          "id": "phy11-dng-nt-2026-gk1-q14-wd-x",
+          "type": "diagram",
+          "src": "exams/grade11/physics/phy11-dng-nt-2026-gk1/diagrams/q14-wd-x.webp",
+          "alt": "Đồ thị parabol động năng Wđ (mJ) theo li độ x (cm) có đỉnh 80 mJ tại x = 0 và bằng 0 tại x = -4 cm, x = 4 cm",
+          "caption": "Hình minh họa Phần II Câu 2",
+          "width": 385,
+          "height": 270
+        }
+      ]
+    },
+    {
+      "id": "phy11-dng-nt-2026-gk1-q15",
+      "subjectId": "physics",
+      "topicId": "phy11-t01",
+      "questionTypeId": "phy11-qt01",
+      "content": "Một con lắc lò xo dao động điều hòa với đồ thị như hình: Độ dịch chuyển vật đi từ vị trí 1 đến vị trí 5 là bao nhiêu cm?",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Đà Nẵng",
+      "year": 2026,
+      "responseType": "short_answer",
+      "points": 0.5,
+      "outcomeIds": [
+        "out-phy11-m1-01"
+      ],
+      "competency": "physical_cognition",
+      "cognitiveLevel": "understanding",
+      "estimatedSeconds": 75,
+      "correctAnswer": "0",
+      "acceptedAnswers": [
+        "0"
+      ],
+      "validatorType": "number",
+      "media": [
+        {
+          "id": "phy11-dng-nt-2026-gk1-q15-xt",
+          "type": "diagram",
+          "src": "exams/grade11/physics/phy11-dng-nt-2026-gk1/diagrams/q15-xt.webp",
+          "alt": "Đồ thị li độ x(cm) theo thời gian t(s) đánh dấu các vị trí 1 (tại x = A), 2 (tại x = 0), 3 (tại x = -A), 4 (tại x = 0) và 5 (tại x = A)",
+          "caption": "Hình minh họa Phần III Câu 1",
+          "width": 428,
+          "height": 244
+        }
+      ]
+    },
+    {
+      "id": "phy11-dng-nt-2026-gk1-q16",
+      "subjectId": "physics",
+      "topicId": "phy11-t01",
+      "questionTypeId": "phy11-qt02",
+      "content": "Một vật dao động điều hòa với phương trình gia tốc là $a = 80\\cos(4t + \\pi)\\text{ (cm/s}^2)$. Độ lớn gia tốc cực đại vật dao động là bao nhiêu $\\text{cm/s}^2$?",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Đà Nẵng",
+      "year": 2026,
+      "responseType": "short_answer",
+      "points": 0.5,
+      "outcomeIds": [
+        "out-phy11-m1-02"
+      ],
+      "competency": "physical_cognition",
+      "cognitiveLevel": "recognition",
+      "estimatedSeconds": 60,
+      "correctAnswer": "80",
+      "acceptedAnswers": [
+        "80"
+      ],
+      "validatorType": "number"
+    },
+    {
+      "id": "phy11-dng-nt-2026-gk1-q17",
+      "subjectId": "physics",
+      "topicId": "phy11-t01",
+      "questionTypeId": "phy11-qt02",
+      "content": "Một dao động điều hoà với biên độ dao động $5\\text{ cm}$ và chu kỳ $1,57\\text{ s}$. Gia tốc của vật là bao nhiêu $\\text{cm/s}^2$ khi đi qua vị trí có li độ $x = -3\\text{ cm}$ theo chiều hướng về vị trí cân bằng?",
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "Đà Nẵng",
+      "year": 2026,
+      "responseType": "short_answer",
+      "points": 0.5,
+      "outcomeIds": [
+        "out-phy11-m1-02"
+      ],
+      "competency": "physical_application",
+      "cognitiveLevel": "application",
+      "estimatedSeconds": 120,
+      "correctAnswer": "48",
+      "acceptedAnswers": [
+        "48"
+      ],
+      "validatorType": "number"
+    },
+    {
+      "id": "phy11-dng-nt-2026-gk1-q18",
+      "subjectId": "physics",
+      "topicId": "phy11-t01",
+      "questionTypeId": "phy11-qt01",
+      "content": "Cho đồ thị li độ theo thời gian của một vật dao động điều hoà như hình vẽ. Thời gian vật thực hiện một dao động toàn phần là bao nhiêu giây? Lấy $\\pi = 3,14$",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Đà Nẵng",
+      "year": 2026,
+      "responseType": "short_answer",
+      "points": 0.5,
+      "outcomeIds": [
+        "out-phy11-m1-01"
+      ],
+      "competency": "physical_cognition",
+      "cognitiveLevel": "understanding",
+      "estimatedSeconds": 75,
+      "correctAnswer": "2",
+      "acceptedAnswers": [
+        "2"
+      ],
+      "validatorType": "number",
+      "media": [
+        {
+          "id": "phy11-dng-nt-2026-gk1-q18-xt",
+          "type": "diagram",
+          "src": "exams/grade11/physics/phy11-dng-nt-2026-gk1/diagrams/q18-xt.webp",
+          "alt": "Đồ thị li độ x(cm) theo thời gian t(s) bắt đầu từ gốc tọa độ, đạt cực đại +10 cm tại t = 0,5 s và qua vị trí cân bằng tại t = 1 s",
+          "caption": "Hình minh họa Phần III Câu 4",
+          "width": 374,
+          "height": 328
+        }
+      ]
+    },
+    {
+      "id": "phy11-dng-nt-2026-gk1-q19",
+      "subjectId": "physics",
+      "topicId": "phy11-t01",
+      "questionTypeId": "phy11-qt01",
+      "content": "**Câu 1 (1,0 điểm).** Dựa vào đồ thị li độ – thời gian của hai dao động điều hoà ở hình sau:\na) Tính tần số dao động của vật?\nb) Tính độ lệch pha của hai dao động?",
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "Đà Nẵng",
+      "year": 2026,
+      "responseType": "constructed_response",
+      "points": 1,
+      "outcomeIds": [
+        "out-phy11-m1-01"
+      ],
+      "competency": "physical_application",
+      "cognitiveLevel": "understanding",
+      "estimatedSeconds": 240,
+      "correctAnswer": "a) $f = 0,25\\text{ Hz}$. b) $\\Delta\\varphi = \\pi\\text{ rad}$ (hai dao động ngược pha).",
+      "acceptedAnswers": [
+        "a) $f = 0,25\\text{ Hz}$. b) $\\Delta\\varphi = \\pi\\text{ rad}$ (hai dao động ngược pha)."
+      ],
+      "validatorType": "manual",
+      "media": [
+        {
+          "id": "phy11-dng-nt-2026-gk1-q19-x1-x2",
+          "type": "diagram",
+          "src": "exams/grade11/physics/phy11-dng-nt-2026-gk1/diagrams/q19-x1-x2.webp",
+          "alt": "Đồ thị li độ x(cm) theo thời gian t(s) của hai dao động x1 (biên độ 3 cm) và x2 (biên độ 2 cm) cùng chu kì 4 s, ngược pha nhau",
+          "caption": "Hình minh họa Phần Tự luận Câu 1",
+          "width": 356,
+          "height": 244
+        }
+      ]
+    },
+    {
+      "id": "phy11-dng-nt-2026-gk1-q20",
+      "subjectId": "physics",
+      "topicId": "phy11-t01",
+      "questionTypeId": "phy11-qt03",
+      "content": "**Câu 2 (1,0 điểm).** Một con lắc lò xo gồm lò xo có độ cứng $k = 100\\text{ N/m}$, vật nặng có khối lượng $m = 250\\text{ g}$, dao động điều hoà với biên độ $A = 5\\text{ cm}$.\na) Tính tần số góc của con lắc lò xo.\nb) Xác định li độ của vật tại thời điểm động năng của vật bằng $3$ lần thế năng của con lắc.",
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "Đà Nẵng",
+      "year": 2026,
+      "responseType": "constructed_response",
+      "points": 1,
+      "outcomeIds": [
+        "out-phy11-m1-03"
+      ],
+      "competency": "physical_application",
+      "cognitiveLevel": "application",
+      "estimatedSeconds": 240,
+      "correctAnswer": "a) $\\omega = 20\\text{ rad/s}$. b) $x = \\pm 2,5\\text{ cm}$.",
+      "acceptedAnswers": [
+        "a) $\\omega = 20\\text{ rad/s}$. b) $x = \\pm 2,5\\text{ cm}$.",
+        "a) $\\omega = 20\\text{ rad/s}$. b) $x = 2,5\\text{ cm}$."
+      ],
+      "validatorType": "manual",
+      "media": [
+        {
+          "id": "phy11-dng-nt-2026-gk1-q20-spring",
+          "type": "diagram",
+          "src": "exams/grade11/physics/phy11-dng-nt-2026-gk1/diagrams/q20-spring.webp",
+          "alt": "Hình minh họa con lắc lò xo gồm lò xo gắn tường và vật nặng khối lượng m đặt trên mặt ngang",
+          "caption": "Hình minh họa Phần Tự luận Câu 2",
+          "width": 224,
+          "height": 110
+        }
+      ]
+    },
+    {
+      "id": "phy11-dng-nt-2026-gk1-q21",
+      "subjectId": "physics",
+      "topicId": "phy11-t01",
+      "questionTypeId": "phy11-qt01",
+      "content": "**Câu 3 (1,0 điểm).** Vật dao động với phương trình $x = 5\\cos\\left(4\\pi t + \\frac{\\pi}{6}\\right)\\text{ cm}$. Thời điểm vật đi qua vị trí biên lần thứ $4$ kể từ thời điểm ban đầu là bao nhiêu ms? Làm tròn kết quả đến hàng đơn vị.",
+      "difficulty": "hard",
+      "sourceType": "official_exam",
+      "province": "Đà Nẵng",
+      "year": 2026,
+      "responseType": "constructed_response",
+      "points": 1,
+      "outcomeIds": [
+        "out-phy11-m1-01"
+      ],
+      "competency": "physical_application",
+      "cognitiveLevel": "application",
+      "estimatedSeconds": 300,
+      "correctAnswer": "$t \\approx 958\\text{ ms}$.",
+      "acceptedAnswers": [
+        "$t \\approx 958\\text{ ms}$.",
+        "958 ms",
+        "958"
+      ],
+      "validatorType": "manual"
+    }
+  ],
+  "solutions": [
+    {
+      "id": "sol-phy11-dng-nt-2026-gk1-q01",
+      "questionId": "phy11-dng-nt-2026-gk1-q01",
+      "recognition": "Tần số của dao động cưỡng bức ổn định bằng tần số của ngoại lực cưỡng bức.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Lời giải",
+          "explanation": "Khi dao động cưỡng bức đạt trạng thái ổn định, vật dao động với tần số bằng tần số $f$ của ngoại lực cưỡng bức (không phụ thuộc vào tần số riêng $f_0$)."
+        }
+      ],
+      "finalAnswer": "B"
+    },
+    {
+      "id": "sol-phy11-dng-nt-2026-gk1-q02",
+      "questionId": "phy11-dng-nt-2026-gk1-q02",
+      "recognition": "Vật đi từ vị trí cân bằng $x = 0$ ra biên âm $x = -A = -2\\text{ cm}$.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Lời giải",
+          "explanation": "Khi vật đi từ $x = 0$ đến $x = -2\\text{ cm}$ (vị trí biên âm), độ lớn li độ $|x|$ tăng dần nên thế năng tăng dần, tốc độ giảm dần về $0$ nên động năng giảm dần."
+        }
+      ],
+      "finalAnswer": "D"
+    },
+    {
+      "id": "sol-phy11-dng-nt-2026-gk1-q03",
+      "questionId": "phy11-dng-nt-2026-gk1-q03",
+      "recognition": "Phân biệt cộng hưởng cơ có lợi (hộp đàn) và có hại (cây cầu).",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Lời giải",
+          "explanation": "Hiện tượng cộng hưởng cơ có thể làm biên độ dao động của cây cầu tăng mạnh gây nứt gãy hoặc sập cầu. Cộng hưởng trong hộp đàn ghi-ta, vi-ô-lông và mạch thu sóng vô tuyến là có lợi."
+        }
+      ],
+      "finalAnswer": "D"
+    },
+    {
+      "id": "sol-phy11-dng-nt-2026-gk1-q04",
+      "questionId": "phy11-dng-nt-2026-gk1-q04",
+      "recognition": "Lấy đạo hàm của $x(t)$ để so sánh pha giữa $v$ và $x$.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Lời giải",
+          "explanation": "Từ $x = A\\cos(\\omega t + \\varphi_0)$ suy ra $v = x'(t) = -\\omega A\\sin(\\omega t + \\varphi_0) = \\omega A\\cos\\left(\\omega t + \\varphi_0 + \\frac{\\pi}{2}\\right)$. Vậy vận tốc sớm pha $\\frac{\\pi}{2}$ so với li độ."
+        }
+      ],
+      "finalAnswer": "B"
+    },
+    {
+      "id": "sol-phy11-dng-nt-2026-gk1-q05",
+      "questionId": "phy11-dng-nt-2026-gk1-q05",
+      "recognition": "Định nghĩa chu kì của dao động tuần hoàn.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Lời giải",
+          "explanation": "Khoảng thời gian ngắn nhất để trạng thái dao động lặp lại như cũ gọi là chu kì dao động $T$."
+        }
+      ],
+      "finalAnswer": "A"
+    },
+    {
+      "id": "sol-phy11-dng-nt-2026-gk1-q06",
+      "questionId": "phy11-dng-nt-2026-gk1-q06",
+      "recognition": "Đoạn thẳng đứng từ vị trí cân bằng lên đỉnh đồ thị $x(t)$ là biên độ.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Lời giải",
+          "explanation": "Chữ \"B\" biểu thị độ lệch cực đại của vật so với vị trí cân bằng, tức là biên độ dao động $A$. (Chữ \"A\" biểu thị chu kì $T$.)"
+        }
+      ],
+      "finalAnswer": "D"
+    },
+    {
+      "id": "sol-phy11-dng-nt-2026-gk1-q07",
+      "questionId": "phy11-dng-nt-2026-gk1-q07",
+      "recognition": "Gia tốc là đạo hàm bậc hai của li độ: $a = -\\omega^2 x$.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Lời giải",
+          "explanation": "Ta có $a = -\\omega^2 x = -A\\omega^2\\cos(\\omega t + \\varphi_0)$."
+        }
+      ],
+      "finalAnswer": "B"
+    },
+    {
+      "id": "sol-phy11-dng-nt-2026-gk1-q08",
+      "questionId": "phy11-dng-nt-2026-gk1-q08",
+      "recognition": "Định nghĩa dao động điều hòa.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Lời giải",
+          "explanation": "Dao động điều hòa là dao động trong đó li độ của vật là một hàm cosin (hay sin) của thời gian."
+        }
+      ],
+      "finalAnswer": "C"
+    },
+    {
+      "id": "sol-phy11-dng-nt-2026-gk1-q09",
+      "questionId": "phy11-dng-nt-2026-gk1-q09",
+      "recognition": "Đặc điểm của dao động cưỡng bức ở giai đoạn ổn định.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Lời giải",
+          "explanation": "Dao động cưỡng bức khi ổn định có tần số bằng tần số ngoại lực cưỡng bức và có biên độ không đổi theo thời gian."
+        }
+      ],
+      "finalAnswer": "C"
+    },
+    {
+      "id": "sol-phy11-dng-nt-2026-gk1-q10",
+      "questionId": "phy11-dng-nt-2026-gk1-q10",
+      "recognition": "Công thức chu kì dao động riêng của con lắc đơn.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Lời giải",
+          "explanation": "Chu kì dao động riêng của con lắc đơn dài $\\ell$ tại nơi có gia tốc trọng trường $g$ là $T = 2\\pi\\sqrt{\\frac{\\ell}{g}}$."
+        }
+      ],
+      "finalAnswer": "C"
+    },
+    {
+      "id": "sol-phy11-dng-nt-2026-gk1-q11",
+      "questionId": "phy11-dng-nt-2026-gk1-q11",
+      "recognition": "Hệ thức độc lập với thời gian giữa $x$ và $v$.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Lời giải",
+          "explanation": "Từ $\\frac{x^2}{A^2} + \\frac{v^2}{\\omega^2 A^2} = 1 \\Rightarrow A^2 = x^2 + \\frac{v^2}{\\omega^2} \\Rightarrow A = \\sqrt{x^2 + \\frac{v^2}{\\omega^2}}$."
+        }
+      ],
+      "finalAnswer": "B"
+    },
+    {
+      "id": "sol-phy11-dng-nt-2026-gk1-q12",
+      "questionId": "phy11-dng-nt-2026-gk1-q12",
+      "recognition": "Ý nghĩa độ lệch pha $\\Delta\\varphi = 0$.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Lời giải",
+          "explanation": "Hai dao động điều hòa cùng tần số có độ lệch pha bằng $0$ (tổng quát là $2k\\pi$) thì dao động cùng pha nhau."
+        }
+      ],
+      "finalAnswer": "A"
+    },
+    {
+      "id": "sol-phy11-dng-nt-2026-gk1-q13",
+      "questionId": "phy11-dng-nt-2026-gk1-q13",
+      "recognition": "Đưa phương trình về dạng chuẩn $x = A\\cos(\\omega t + \\varphi_0)$ với $A > 0$.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Ý a) — Sai",
+          "explanation": "Đổi về dạng chuẩn: $x = -4\\cos(4\\pi t) = 4\\cos(4\\pi t + \\pi)\\text{ (cm)}$, nên pha ban đầu là $\\varphi_0 = \\pi$ (không phải $0$)."
+        },
+        {
+          "order": 2,
+          "title": "Ý b) — Đúng",
+          "explanation": "Thay $t = 0$ vào phương trình: $x = -4\\cos(0) = -4\\text{ cm}$."
+        },
+        {
+          "order": 3,
+          "title": "Ý c) — Đúng",
+          "explanation": "Biên độ dao động luôn dương: $A = |-4| = 4\\text{ cm}$."
+        },
+        {
+          "order": 4,
+          "title": "Ý d) — Sai",
+          "explanation": "Lấy đạo hàm theo thời gian: $v = x'(t) = 16\\pi\\sin(4\\pi t) = 16\\pi\\cos\\left(4\\pi t - \\frac{\\pi}{2}\\right)\\text{ (cm/s)}$, khác với $-16\\pi\\cos(4\\pi t)$ (đề gốc cũng ghi nhầm đơn vị `(cm)` thay vì `(cm/s)`)."
+        }
+      ],
+      "finalAnswer": "a: S; b: Đ; c: Đ; d: S"
+    },
+    {
+      "id": "sol-phy11-dng-nt-2026-gk1-q14",
+      "questionId": "phy11-dng-nt-2026-gk1-q14",
+      "recognition": "Đọc $W_{đ\\max} = 80\\text{ mJ}$ tại $x = 0$, $A = 4\\text{ cm}$, và dùng $W = W_đ + W_t$.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Ý a) — Sai",
+          "explanation": "Từ đồ thị, khi $x$ tăng từ $2\\text{ cm}$ đến $4\\text{ cm}$ thì động năng $W_đ$ giảm từ $60\\text{ mJ}$ xuống $0$."
+        },
+        {
+          "order": 2,
+          "title": "Ý b) — Đúng",
+          "explanation": "Tại vị trí cân bằng $x = 0$, đồ thị đạt đỉnh $W_{đ\\max} = 80\\text{ mJ}$, còn thế năng $W_t = \\frac{1}{2}kx^2 = 0$."
+        },
+        {
+          "order": 3,
+          "title": "Ý c) — Đúng",
+          "explanation": "Đổi $m = 400\\text{ g} = 0,4\\text{ kg}$, $W_{đ\\max} = 80\\text{ mJ} = 0,08\\text{ J}$. Ta có $v_{\\max} = \\sqrt{\\frac{2W_{đ\\max}}{m}} = \\sqrt{\\frac{2 \\cdot 0,08}{0,4}} = \\sqrt{0,4} = \\frac{\\sqrt{10}}{5}\\text{ m/s}$."
+        },
+        {
+          "order": 4,
+          "title": "Ý d) — Đúng",
+          "explanation": "Cơ năng $W = W_{đ\\max} = 80\\text{ mJ}$. Tại $x = 2\\text{ cm}$, đọc trên đồ thị được $W_đ = 60\\text{ mJ}$ (mỗi ô lưới đứng ứng với $10\\text{ mJ}$), nên thế năng $W_t = W - W_đ = 80 - 60 = 20\\text{ mJ}$ (cũng bằng $W\\frac{x^2}{A^2} = 80 \\cdot \\frac{2^2}{4^2} = 20\\text{ mJ}$)."
+        }
+      ],
+      "finalAnswer": "a: S; b: Đ; c: Đ; d: Đ"
+    },
+    {
+      "id": "sol-phy11-dng-nt-2026-gk1-q15",
+      "questionId": "phy11-dng-nt-2026-gk1-q15",
+      "recognition": "Độ dịch chuyển bằng hiệu li độ vị trí cuối trừ vị trí đầu: $\\Delta x = x_5 - x_1$.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Lời giải",
+          "explanation": "Trên đồ thị, cả vị trí 1 và vị trí 5 đều có cùng li độ $x_1 = x_5 = +A$. Do đó độ dịch chuyển của vật từ vị trí 1 đến vị trí 5 là $\\Delta x = x_5 - x_1 = A - A = 0\\text{ cm}$."
+        }
+      ],
+      "finalAnswer": "0"
+    },
+    {
+      "id": "sol-phy11-dng-nt-2026-gk1-q16",
+      "questionId": "phy11-dng-nt-2026-gk1-q16",
+      "recognition": "Trong phương trình $a = a_{\\max}\\cos(\\omega t + \\varphi_a)$, độ lớn gia tốc cực đại là hệ số dương trước hàm cos.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Lời giải",
+          "explanation": "So sánh với $a = a_{\\max}\\cos(\\omega t + \\varphi_a)$, ta có $a_{\\max} = 80\\text{ cm/s}^2$."
+        }
+      ],
+      "finalAnswer": "80"
+    },
+    {
+      "id": "sol-phy11-dng-nt-2026-gk1-q17",
+      "questionId": "phy11-dng-nt-2026-gk1-q17",
+      "recognition": "Dùng $a = -\\omega^2 x$ với $\\omega = \\frac{2\\pi}{T}$ (lấy $\\pi = 3,14$ vì $T = 1,57\\text{ s} = \\frac{3,14}{2}\\text{ s}$).",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Bước 1: Tính tần số góc",
+          "explanation": "Lấy $\\pi = 3,14$, ta có $\\omega = \\frac{2\\pi}{T} = \\frac{2 \\cdot 3,14}{1,57} = 4\\text{ rad/s}$."
+        },
+        {
+          "order": 2,
+          "title": "Bước 2: Tính gia tốc",
+          "explanation": "Gia tốc chỉ phụ thuộc li độ: $a = -\\omega^2 x = -4^2 \\cdot (-3) = 48\\text{ cm/s}^2$."
+        }
+      ],
+      "finalAnswer": "48"
+    },
+    {
+      "id": "sol-phy11-dng-nt-2026-gk1-q18",
+      "questionId": "phy11-dng-nt-2026-gk1-q18",
+      "recognition": "Thời gian thực hiện một dao động toàn phần là chu kì $T$.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Lời giải",
+          "explanation": "Từ đồ thị, vật đi từ $x = 0$ (theo chiều dương) đến vị trí biên dương $+10\\text{ cm}$ mất $\\frac{T}{4} = 0,5\\text{ s}$ (và qua $x = 0$ theo chiều âm tại $\\frac{T}{2} = 1\\text{ s}$). Suy ra chu kì $T = 2\\text{ s}$. (Ghi chú: dữ kiện $\\pi = 3,14$ trên đề không cần dùng cho câu này.)"
+        }
+      ],
+      "finalAnswer": "2"
+    },
+    {
+      "id": "sol-phy11-dng-nt-2026-gk1-q19",
+      "questionId": "phy11-dng-nt-2026-gk1-q19",
+      "recognition": "Đọc chu kì $T$ và trạng thái tại $t = 0$ của hai đồ thị $x_1(t), x_2(t)$.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Ý a) (0,5 điểm)",
+          "explanation": "Từ đồ thị, cả hai dao động đều có chu kì $T = 4\\text{ s}$. Tần số dao động là $f = \\frac{1}{T} = \\frac{1}{4} = 0,25\\text{ Hz}$."
+        },
+        {
+          "order": 2,
+          "title": "Ý b) (0,5 điểm)",
+          "explanation": "Tại $t = 0$, $x_1 = 0$ và đang đi theo chiều dương nên $\\varphi_{01} = -\\frac{\\pi}{2}$; còn $x_2 = 0$ và đang đi theo chiều âm nên $\\varphi_{02} = \\frac{\\pi}{2}$. Độ lệch pha của hai dao động là $\\Delta\\varphi = |\\varphi_{02} - \\varphi_{01}| = \\left|\\frac{\\pi}{2} - \\left(-\\frac{\\pi}{2}\\right)\\right| = \\pi\\text{ rad}$ (hai dao động ngược pha nhau)."
+        }
+      ],
+      "finalAnswer": "a) $f = 0,25\\text{ Hz}$. b) $\\Delta\\varphi = \\pi\\text{ rad}$ (hai dao động ngược pha).",
+      "rubric": [
+        {
+          "id": "dng-nt26-tl1a1",
+          "description": "Viết đúng công thức tần số $f = \\frac{1}{T}$",
+          "points": 0.25,
+          "evidence": [
+            "f = 1/T"
+          ]
+        },
+        {
+          "id": "dng-nt26-tl1a2",
+          "description": "Thay số $T = 4\\text{ s}$ tính đúng $f = 0,25\\text{ Hz}$",
+          "points": 0.25,
+          "evidence": [
+            "0,25 Hz"
+          ]
+        },
+        {
+          "id": "dng-nt26-tl1b1",
+          "description": "Viết đúng công thức độ lệch pha $\\Delta\\varphi = |\\varphi_{02} - \\varphi_{01}|$",
+          "points": 0.25,
+          "evidence": [
+            "độ lệch pha"
+          ]
+        },
+        {
+          "id": "dng-nt26-tl1b2",
+          "description": "Tính đúng độ lệch pha bằng $\\pi$ (hai dao động ngược pha)",
+          "points": 0.25,
+          "evidence": [
+            "ngược pha"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sol-phy11-dng-nt-2026-gk1-q20",
+      "questionId": "phy11-dng-nt-2026-gk1-q20",
+      "recognition": "Dùng $\\omega = \\sqrt{\\frac{k}{m}}$ và bảo toàn cơ năng $W = W_đ + W_t$.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Ý a) (0,25 điểm)",
+          "explanation": "Đổi $m = 250\\text{ g} = 0,25\\text{ kg}$. Tần số góc của con lắc lò xo là $\\omega = \\sqrt{\\frac{k}{m}} = \\sqrt{\\frac{100}{0,25}} = 20\\text{ rad/s}$."
+        },
+        {
+          "order": 2,
+          "title": "Ý b) (0,75 điểm)",
+          "explanation": "Khi $W_đ = 3W_t$, cơ năng của con lắc là $W = W_đ + W_t = 3W_t + W_t = 4W_t$. Thay $W = \\frac{1}{2}kA^2$ và $W_t = \\frac{1}{2}kx^2$, ta được $A^2 = 4x^2 \\Rightarrow x = \\pm\\frac{A}{2} = \\pm 2,5\\text{ cm}$. (Lưu ý: hướng dẫn chấm gốc chỉ ghi $x = 2,5\\text{ cm}$, thiếu dấu $\\pm$.)"
+        }
+      ],
+      "finalAnswer": "a) $\\omega = 20\\text{ rad/s}$. b) $x = \\pm 2,5\\text{ cm}$.",
+      "rubric": [
+        {
+          "id": "dng-nt26-tl2a1",
+          "description": "Viết đúng công thức $\\omega = \\sqrt{\\frac{k}{m}}$ và tính đúng $\\omega = 20\\text{ rad/s}$",
+          "points": 0.25,
+          "evidence": [
+            "20 rad/s"
+          ]
+        },
+        {
+          "id": "dng-nt26-tl2b1",
+          "description": "Nêu đúng điều kiện $W_đ = 3W_t$ và $W = W_đ + W_t$",
+          "points": 0.25,
+          "evidence": [
+            "W_đ = 3W_t"
+          ]
+        },
+        {
+          "id": "dng-nt26-tl2b2",
+          "description": "Biến đổi đúng $W = 3W_t + W_t = 4W_t$",
+          "points": 0.25,
+          "evidence": [
+            "4W_t"
+          ]
+        },
+        {
+          "id": "dng-nt26-tl2b3",
+          "description": "Tính đúng li độ $x = \\pm 2,5\\text{ cm}$",
+          "points": 0.25,
+          "evidence": [
+            "2,5 cm"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sol-phy11-dng-nt-2026-gk1-q21",
+      "questionId": "phy11-dng-nt-2026-gk1-q21",
+      "recognition": "Vị trí biên gồm cả biên dương ($+A$) và biên âm ($-A$), cách nhau mỗi nửa chu kì $\\frac{T}{2}$.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Bước 1: Thời gian từ lần 1 đến lần 4 qua vị trí biên",
+          "explanation": "Cứ mỗi nửa chu kì $\\frac{T}{2}$, vật lại đi qua vị trí biên một lần (luân phiên biên âm và biên dương). Do đó từ lần thứ 1 đến lần thứ 4 cần $3$ lần nửa chu kì: $\\Delta t_1 = \\frac{3T}{2}$."
+        },
+        {
+          "order": 2,
+          "title": "Bước 2: Thời gian từ $t = 0$ đến lần đầu tiên qua vị trí biên",
+          "explanation": "Tại $t = 0$, pha ban đầu $\\varphi_0 = \\frac{\\pi}{6}$ (vật đang ở $x = \\frac{5\\sqrt{3}}{2}\\text{ cm}$ và chuyển động theo chiều âm). Lần đầu tiên vật qua vị trí biên là khi đến biên âm ($\\varphi = \\pi$), ứng với góc quét $\\pi - \\frac{\\pi}{6}$, nên $\\Delta t_2 = \\frac{\\pi - \\frac{\\pi}{6}}{\\omega}$."
+        },
+        {
+          "order": 3,
+          "title": "Bước 3: Tổng thời gian",
+          "explanation": "Với $\\omega = 4\\pi\\text{ rad/s}$ và $T = \\frac{2\\pi}{\\omega} = 0,5\\text{ s}$, ta có: $\\Delta t = \\Delta t_1 + \\Delta t_2 = \\frac{3}{2} \\cdot \\frac{2\\pi}{4\\pi} + \\frac{\\pi - \\frac{\\pi}{6}}{4\\pi} = \\frac{3}{4} + \\frac{5}{24} = \\frac{23}{24}\\text{ s} \\approx 958,33\\text{ ms}$. Làm tròn đến hàng đơn vị: $958\\text{ ms}$."
+        }
+      ],
+      "finalAnswer": "$t \\approx 958\\text{ ms}$.",
+      "rubric": [
+        {
+          "id": "dng-nt26-tl3-1",
+          "description": "Xác định đúng thời gian từ lần đầu tiên đến lần thứ 4 qua vị trí biên là $\\Delta t_1 = \\frac{3T}{2}$",
+          "points": 0.25,
+          "evidence": [
+            "3T/2"
+          ]
+        },
+        {
+          "id": "dng-nt26-tl3-2",
+          "description": "Xác định đúng thời gian từ $t = 0$ đến lần đầu qua biên âm: $\\Delta t_2 = \\frac{\\pi - \\frac{\\pi}{6}}{\\omega}$",
+          "points": 0.25,
+          "evidence": [
+            "pi/6"
+          ]
+        },
+        {
+          "id": "dng-nt26-tl3-3",
+          "description": "Tính tổng thời gian $\\Delta t = \\Delta t_1 + \\Delta t_2 = \\frac{23}{24}\\text{ s} \\approx 958\\text{ ms}$",
+          "points": 0.5,
+          "evidence": [
+            "958"
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1587 @@
+{
+  "schemaVersion": "1.0.0",
+  "exam": {
+    "id": "phy11-dl-lhp1-2027-gk1",
+    "subjectId": "physics",
+    "title": "Kiểm tra Giữa học kỳ I",
+    "duration": 45,
+    "kind": "midterm",
+    "semester": 1,
+    "focus": "mixed",
+    "province": "Đắk Lắk",
+    "sourceOrganization": "THPT số 1 Lê Hồng Phong",
+    "academicYear": "2026–2027",
+    "examOrigin": "official_reference",
+    "seriesOrder": 6,
+    "scopeTopicIds": [
+      "phy11-t01"
+    ],
+    "totalPoints": 10,
+    "formCode": "0211",
+    "blueprintId": "phy11-blueprint-dl-lhp1-2027-gk1",
+    "assessmentVersion": "1.0.0",
+    "resultReleasePolicy": "after_submit",
+    "sourceDocuments": [
+      {
+        "id": "page-1",
+        "label": "Trang 1",
+        "path": "exams/grade11/physics/phy11-dl-lhp1-2027-gk1/page-1.webp",
+        "kind": "exam_page",
+        "pageNumber": 1
+      },
+      {
+        "id": "page-2",
+        "label": "Trang 2",
+        "path": "exams/grade11/physics/phy11-dl-lhp1-2027-gk1/page-2.webp",
+        "kind": "exam_page",
+        "pageNumber": 2
+      },
+      {
+        "id": "page-3",
+        "label": "Trang 3",
+        "path": "exams/grade11/physics/phy11-dl-lhp1-2027-gk1/page-3.webp",
+        "kind": "exam_page",
+        "pageNumber": 3
+      },
+      {
+        "id": "page-4",
+        "label": "Trang 4",
+        "path": "exams/grade11/physics/phy11-dl-lhp1-2027-gk1/page-4.webp",
+        "kind": "exam_page",
+        "pageNumber": 4
+      }
+    ],
+    "instructions": [
+      "Đề kiểm tra, đánh giá Giữa học kỳ I năm học 2026–2027 của trường THPT số 1 Lê Hồng Phong (Đắk Lắk) – Mã đề thi 0211.",
+      "Cấu trúc gồm 3 phần: Phần I (15 câu nhiều lựa chọn, 3,0đ); Phần II (4 câu Đúng/Sai, 4,0đ); Phần III (6 câu trả lời ngắn, 3,0đ). Thang điểm chuẩn 3,0–4,0–3,0 do tệp đáp án gốc không ghi trực tiếp điểm từng phần.",
+      "Thời gian làm bài 45 phút, không kể thời gian phát đề."
+    ],
+    "questionIds": [
+      "phy11-dl-lhp1-2027-gk1-q01",
+      "phy11-dl-lhp1-2027-gk1-q02",
+      "phy11-dl-lhp1-2027-gk1-q03",
+      "phy11-dl-lhp1-2027-gk1-q04",
+      "phy11-dl-lhp1-2027-gk1-q05",
+      "phy11-dl-lhp1-2027-gk1-q06",
+      "phy11-dl-lhp1-2027-gk1-q07",
+      "phy11-dl-lhp1-2027-gk1-q08",
+      "phy11-dl-lhp1-2027-gk1-q09",
+      "phy11-dl-lhp1-2027-gk1-q10",
+      "phy11-dl-lhp1-2027-gk1-q11",
+      "phy11-dl-lhp1-2027-gk1-q12",
+      "phy11-dl-lhp1-2027-gk1-q13",
+      "phy11-dl-lhp1-2027-gk1-q14",
+      "phy11-dl-lhp1-2027-gk1-q15",
+      "phy11-dl-lhp1-2027-gk1-q16",
+      "phy11-dl-lhp1-2027-gk1-q17",
+      "phy11-dl-lhp1-2027-gk1-q18",
+      "phy11-dl-lhp1-2027-gk1-q19",
+      "phy11-dl-lhp1-2027-gk1-q20",
+      "phy11-dl-lhp1-2027-gk1-q21",
+      "phy11-dl-lhp1-2027-gk1-q22",
+      "phy11-dl-lhp1-2027-gk1-q23",
+      "phy11-dl-lhp1-2027-gk1-q24",
+      "phy11-dl-lhp1-2027-gk1-q25"
+    ],
+    "createdAt": "2026-12-25T12:35:00.000Z",
+    "dataSource": "r2",
+    "externalDataPath": "exams/grade11/physics/phy11-dl-lhp1-2027-gk1/exam.json"
+  },
+  "blueprint": {
+    "id": "phy11-blueprint-dl-lhp1-2027-gk1",
+    "subjectId": "physics",
+    "title": "Kiểm tra Giữa học kỳ I – THPT số 1 Lê Hồng Phong (Đắk Lắk, 2026–2027)",
+    "kind": "midterm",
+    "focus": "mixed",
+    "duration": 45,
+    "totalPoints": 10,
+    "scopeTopicIds": [
+      "phy11-t01"
+    ],
+    "topicWeights": {
+      "phy11-t01": 1
+    },
+    "outcomeIds": [
+      "out-phy11-m1-01",
+      "out-phy11-m1-02",
+      "out-phy11-m1-03",
+      "out-phy11-m1-04",
+      "out-phy11-m1-06"
+    ],
+    "competencyWeights": {
+      "physical_cognition": 0.36,
+      "physical_inquiry": 0.12,
+      "physical_application": 0.52
+    },
+    "difficultyWeights": {
+      "easy": 0.5,
+      "medium": 0.35,
+      "hard": 0.15
+    },
+    "sections": [
+      {
+        "id": "mcq",
+        "title": "Phần I. Trắc nghiệm nhiều lựa chọn",
+        "itemCount": 15,
+        "points": 3,
+        "responseType": "multiple_choice"
+      },
+      {
+        "id": "tf",
+        "title": "Phần II. Trắc nghiệm Đúng/Sai",
+        "itemCount": 4,
+        "points": 4,
+        "responseType": "true_false_cluster"
+      },
+      {
+        "id": "short",
+        "title": "Phần III. Trả lời ngắn",
+        "itemCount": 6,
+        "points": 3,
+        "responseType": "short_answer"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "phy11-dl-lhp1-2027-gk1-q01",
+      "subjectId": "physics",
+      "topicId": "phy11-t01",
+      "questionTypeId": "phy11-qt03",
+      "content": "Cho một chất điểm dao động điều hòa quanh vị trí cân bằng $O$. Li độ biến thiên theo thời gian như mô tả trong đồ thị (1) sau. Tại thời điểm $t_3$",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Đắk Lắk",
+      "year": 2026,
+      "responseType": "single_choice",
+      "points": 0.2,
+      "outcomeIds": [
+        "out-phy11-m1-03"
+      ],
+      "competency": "physical_cognition",
+      "cognitiveLevel": "understanding",
+      "estimatedSeconds": 50,
+      "options": [
+        "A. Cơ năng bằng động năng",
+        "B. Cơ năng bằng thế năng",
+        "C. Động năng cực tiểu",
+        "D. Thế năng cực đại"
+      ],
+      "correctAnswer": "A",
+      "acceptedAnswers": [
+        "A"
+      ],
+      "validatorType": "exact",
+      "media": [
+        {
+          "id": "phy11-dl-lhp1-2027-gk1-p1-q1-graph",
+          "type": "diagram",
+          "src": "exams/grade11/physics/phy11-dl-lhp1-2027-gk1/diagrams/p1-q1-graph.webp",
+          "alt": "Đồ thị li độ x (cm) theo thời gian t (s) với biên độ 5 cm, đánh dấu các thời điểm t1, t2, t3, t4",
+          "caption": "Đồ thị (1) Câu 1",
+          "width": 235,
+          "height": 147
+        }
+      ]
+    },
+    {
+      "id": "phy11-dl-lhp1-2027-gk1-q02",
+      "subjectId": "physics",
+      "topicId": "phy11-t01",
+      "questionTypeId": "phy11-qt04",
+      "content": "Trong dao động tắt dần, một phần cơ năng đã biến đổi thành",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Đắk Lắk",
+      "year": 2026,
+      "responseType": "single_choice",
+      "points": 0.2,
+      "outcomeIds": [
+        "out-phy11-m1-04"
+      ],
+      "competency": "physical_cognition",
+      "cognitiveLevel": "recognition",
+      "estimatedSeconds": 40,
+      "options": [
+        "A. điện năng.",
+        "B. hoá năng.",
+        "C. nhiệt năng.",
+        "D. quang năng."
+      ],
+      "correctAnswer": "C",
+      "acceptedAnswers": [
+        "C"
+      ],
+      "validatorType": "exact"
+    },
+    {
+      "id": "phy11-dl-lhp1-2027-gk1-q03",
+      "subjectId": "physics",
+      "topicId": "phy11-t01",
+      "questionTypeId": "phy11-qt02",
+      "content": "Một vật dao động điều hòa trên trục $Ox$ quanh vị trí cân bằng $O$. Khi nói về gia tốc của vật, phát biểu nào sau đây *sai*?",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Đắk Lắk",
+      "year": 2026,
+      "responseType": "single_choice",
+      "points": 0.2,
+      "outcomeIds": [
+        "out-phy11-m1-02"
+      ],
+      "competency": "physical_cognition",
+      "cognitiveLevel": "recognition",
+      "estimatedSeconds": 45,
+      "options": [
+        "A. Vectơ gia tốc luôn cùng hướng với vectơ vận tốc.",
+        "B. Gia tốc có độ lớn tỉ lệ với độ lớn li độ của vật.",
+        "C. Gia tốc luôn ngược dấu với li độ của vật.",
+        "D. Vectơ gia tốc luôn hướng về vị trí cân bằng."
+      ],
+      "correctAnswer": "A",
+      "acceptedAnswers": [
+        "A"
+      ],
+      "validatorType": "exact"
+    },
+    {
+      "id": "phy11-dl-lhp1-2027-gk1-q04",
+      "subjectId": "physics",
+      "topicId": "phy11-t01",
+      "questionTypeId": "phy11-qt01",
+      "content": "Trong dao động điều hòa của một vật. Độ lệch cực đại của vật so với vị trí cân bằng gọi là",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Đắk Lắk",
+      "year": 2026,
+      "responseType": "single_choice",
+      "points": 0.2,
+      "outcomeIds": [
+        "out-phy11-m1-01"
+      ],
+      "competency": "physical_cognition",
+      "cognitiveLevel": "recognition",
+      "estimatedSeconds": 35,
+      "options": [
+        "A. Li độ.",
+        "B. Tần số.",
+        "C. Biên độ.",
+        "D. Pha ban đầu."
+      ],
+      "correctAnswer": "C",
+      "acceptedAnswers": [
+        "C"
+      ],
+      "validatorType": "exact"
+    },
+    {
+      "id": "phy11-dl-lhp1-2027-gk1-q05",
+      "subjectId": "physics",
+      "topicId": "phy11-t01",
+      "questionTypeId": "phy11-qt03",
+      "content": "Một chất điểm có khối lượng $m$, dao động điều hòa quanh vị trí cân bằng $O$ với tần số góc $\\omega$, biên độ $A$. Lấy gốc thế năng tại $O$. Khi li độ là $x$ thì vận tốc là $v$. Động năng $W_{\\text{đ}}$ tính bằng biểu thức.",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Đắk Lắk",
+      "year": 2026,
+      "responseType": "single_choice",
+      "points": 0.2,
+      "outcomeIds": [
+        "out-phy11-m1-03"
+      ],
+      "competency": "physical_cognition",
+      "cognitiveLevel": "recognition",
+      "estimatedSeconds": 45,
+      "options": [
+        "A. $W_{\\text{đ}} = \\frac{1}{2}m\\omega^2(A^2 - x^2)$",
+        "B. $W_{\\text{đ}} = \\frac{1}{2}m(\\omega^2 A^2 + x^2)$",
+        "C. $W_{\\text{đ}} = \\frac{1}{2}m(\\omega^2 A^2 - x^2)$",
+        "D. $W_{\\text{đ}} = \\frac{1}{2}m\\omega^2(A^2 + x^2)$"
+      ],
+      "correctAnswer": "A",
+      "acceptedAnswers": [
+        "A"
+      ],
+      "validatorType": "exact"
+    },
+    {
+      "id": "phy11-dl-lhp1-2027-gk1-q06",
+      "subjectId": "physics",
+      "topicId": "phy11-t01",
+      "questionTypeId": "phy11-qt02",
+      "content": "Một vật dao động điều hòa theo phương trình $x = A\\cos(\\omega t + \\varphi)$. Vận tốc của vật được tính bằng công thức",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Đắk Lắk",
+      "year": 2026,
+      "responseType": "single_choice",
+      "points": 0.2,
+      "outcomeIds": [
+        "out-phy11-m1-02"
+      ],
+      "competency": "physical_cognition",
+      "cognitiveLevel": "recognition",
+      "estimatedSeconds": 40,
+      "options": [
+        "A. $v = -\\omega A\\sin(\\omega t + \\varphi)$.",
+        "B. $v = \\omega A\\sin(\\omega t + \\varphi)$.",
+        "C. $v = \\omega A\\cos(\\omega t + \\varphi)$.",
+        "D. $v = -\\omega A\\cos(\\omega t + \\varphi)$."
+      ],
+      "correctAnswer": "A",
+      "acceptedAnswers": [
+        "A"
+      ],
+      "validatorType": "exact"
+    },
+    {
+      "id": "phy11-dl-lhp1-2027-gk1-q07",
+      "subjectId": "physics",
+      "topicId": "phy11-t01",
+      "questionTypeId": "phy11-qt01",
+      "content": "Một vật dao động điều hòa trên trục $Ox$. Hình bên là đồ thị biểu diễn sự phụ thuộc của li độ $x$ vào thời gian $t$. Quỹ đạo của vật dao động bằng",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Đắk Lắk",
+      "year": 2026,
+      "responseType": "single_choice",
+      "points": 0.2,
+      "outcomeIds": [
+        "out-phy11-m1-01"
+      ],
+      "competency": "physical_application",
+      "cognitiveLevel": "understanding",
+      "estimatedSeconds": 50,
+      "options": [
+        "A. $3,0\\text{ cm}$",
+        "B. $2,0\\text{ cm}$",
+        "C. $4,0\\text{ cm}$",
+        "D. $6,0\\text{ cm}$"
+      ],
+      "correctAnswer": "C",
+      "acceptedAnswers": [
+        "C"
+      ],
+      "validatorType": "exact",
+      "media": [
+        {
+          "id": "phy11-dl-lhp1-2027-gk1-p1-q7-graph",
+          "type": "diagram",
+          "src": "exams/grade11/physics/phy11-dl-lhp1-2027-gk1/diagrams/p1-q7-graph.webp",
+          "alt": "Đồ thị li độ x (cm) theo thời gian t có đỉnh ở +2,0 cm và đáy ở -2,0 cm",
+          "caption": "Đồ thị li độ – thời gian Câu 7",
+          "width": 305,
+          "height": 171
+        }
+      ]
+    },
+    {
+      "id": "phy11-dl-lhp1-2027-gk1-q08",
+      "subjectId": "physics",
+      "topicId": "phy11-t01",
+      "questionTypeId": "phy11-qt01",
+      "content": "Bố trí thí nghiệm như sau: Một con lắc lò xo treo thẳng đứng, lò xo nhẹ, vật nặng được gắn với một cây bút theo phương vuông góc với trục lò xo. Cho một băng giấy đi ngang qua từ từ ở bên được gắn đầu bút của con lắc và vuông góc với đầu bút. Khi con lắc lò xo chuyển động thì bút vẽ ra trên băng giấy một đường sin. Điều này chứng tỏ chuyển động của con lắc lò xo là:",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Đắk Lắk",
+      "year": 2026,
+      "responseType": "single_choice",
+      "points": 0.2,
+      "outcomeIds": [
+        "out-phy11-m1-01"
+      ],
+      "competency": "physical_inquiry",
+      "cognitiveLevel": "understanding",
+      "estimatedSeconds": 50,
+      "options": [
+        "A. Chuyển động thẳng đều.",
+        "B. Chuyển động tròn.",
+        "C. Dao động điều hoà.",
+        "D. Chuyển động rơi tự do."
+      ],
+      "correctAnswer": "C",
+      "acceptedAnswers": [
+        "C"
+      ],
+      "validatorType": "exact",
+      "media": [
+        {
+          "id": "phy11-dl-lhp1-2027-gk1-p1-q8-spring-paper",
+          "type": "diagram",
+          "src": "exams/grade11/physics/phy11-dl-lhp1-2027-gk1/diagrams/p1-q8-spring-paper.webp",
+          "alt": "Thí nghiệm con lắc lò xo treo thẳng đứng gắn bút vẽ đường hình sin trên băng giấy chuyển động",
+          "caption": "Thí nghiệm ghi đồ thị dao động Câu 8",
+          "width": 410,
+          "height": 215
+        }
+      ]
+    },
+    {
+      "id": "phy11-dl-lhp1-2027-gk1-q09",
+      "subjectId": "physics",
+      "topicId": "phy11-t01",
+      "questionTypeId": "phy11-qt04",
+      "content": "Khi xe chạy qua các đoạn đường có gờ giảm tốc như hình bên thì xe sẽ",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Đắk Lắk",
+      "year": 2026,
+      "responseType": "single_choice",
+      "points": 0.2,
+      "outcomeIds": [
+        "out-phy11-m1-04"
+      ],
+      "competency": "physical_cognition",
+      "cognitiveLevel": "understanding",
+      "estimatedSeconds": 40,
+      "options": [
+        "A. dao động tắt dần.",
+        "B. cộng hưởng.",
+        "C. dao động tự do.",
+        "D. dao động cưỡng bức."
+      ],
+      "correctAnswer": "D",
+      "acceptedAnswers": [
+        "D"
+      ],
+      "validatorType": "exact",
+      "media": [
+        {
+          "id": "phy11-dl-lhp1-2027-gk1-p1-q9-speedbumps",
+          "type": "diagram",
+          "src": "exams/grade11/physics/phy11-dl-lhp1-2027-gk1/diagrams/p1-q9-speedbumps.webp",
+          "alt": "Ảnh chụp các gờ giảm tốc vàng đen đặt cách đều trên mặt đường",
+          "caption": "Hình minh họa Câu 9",
+          "width": 252,
+          "height": 148
+        }
+      ]
+    },
+    {
+      "id": "phy11-dl-lhp1-2027-gk1-q10",
+      "subjectId": "physics",
+      "topicId": "phy11-t01",
+      "questionTypeId": "phy11-qt02",
+      "content": "Phát biểu nào sau đây về vận tốc trong dao động điều hòa là **sai**?",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Đắk Lắk",
+      "year": 2026,
+      "responseType": "single_choice",
+      "points": 0.2,
+      "outcomeIds": [
+        "out-phy11-m1-02"
+      ],
+      "competency": "physical_cognition",
+      "cognitiveLevel": "recognition",
+      "estimatedSeconds": 45,
+      "options": [
+        "A. Giá trị vận tốc âm hay dương tùy thuộc vào chiều chuyển động.",
+        "B. Ở vị trí cân bằng thì tốc độ bằng 0.",
+        "C. Ở vị trí cân bằng thì vận tốc có độ lớn cực đại.",
+        "D. Ở biên âm hoặc biên dương vận tốc có giá trị bằng 0."
+      ],
+      "correctAnswer": "B",
+      "acceptedAnswers": [
+        "B"
+      ],
+      "validatorType": "exact"
+    },
+    {
+      "id": "phy11-dl-lhp1-2027-gk1-q11",
+      "subjectId": "physics",
+      "topicId": "phy11-t01",
+      "questionTypeId": "phy11-qt01",
+      "content": "Một vật dao động điều hòa theo phương trình $x = A\\cos(\\omega t + \\varphi)$. Đại lượng $A$ được gọi là",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Đắk Lắk",
+      "year": 2026,
+      "responseType": "single_choice",
+      "points": 0.2,
+      "outcomeIds": [
+        "out-phy11-m1-01"
+      ],
+      "competency": "physical_cognition",
+      "cognitiveLevel": "recognition",
+      "estimatedSeconds": 35,
+      "options": [
+        "A. tần số dao động.",
+        "B. chu kì dao động.",
+        "C. pha dao động.",
+        "D. biên độ dao động."
+      ],
+      "correctAnswer": "D",
+      "acceptedAnswers": [
+        "D"
+      ],
+      "validatorType": "exact"
+    },
+    {
+      "id": "phy11-dl-lhp1-2027-gk1-q12",
+      "subjectId": "physics",
+      "topicId": "phy11-t01",
+      "questionTypeId": "phy11-qt03",
+      "content": "Cơ năng của một chất điểm dao động điều hoà tỉ lệ thuận với",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Đắk Lắk",
+      "year": 2026,
+      "responseType": "single_choice",
+      "points": 0.2,
+      "outcomeIds": [
+        "out-phy11-m1-03"
+      ],
+      "competency": "physical_cognition",
+      "cognitiveLevel": "recognition",
+      "estimatedSeconds": 40,
+      "options": [
+        "A. biên độ dao động.",
+        "B. chu kì dao động.",
+        "C. bình phương chu kì dao động.",
+        "D. bình phương biên độ dao động."
+      ],
+      "correctAnswer": "D",
+      "acceptedAnswers": [
+        "D"
+      ],
+      "validatorType": "exact"
+    },
+    {
+      "id": "phy11-dl-lhp1-2027-gk1-q13",
+      "subjectId": "physics",
+      "topicId": "phy11-t01",
+      "questionTypeId": "phy11-qt01",
+      "content": "Trong dao động điều hòa của một vật. Khoảng thời gian để vật thực hiện được một dao động toàn phần gọi là",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Đắk Lắk",
+      "year": 2026,
+      "responseType": "single_choice",
+      "points": 0.2,
+      "outcomeIds": [
+        "out-phy11-m1-01"
+      ],
+      "competency": "physical_cognition",
+      "cognitiveLevel": "recognition",
+      "estimatedSeconds": 35,
+      "options": [
+        "A. chu kì.",
+        "B. biên độ.",
+        "C. tần số.",
+        "D. tần số góc."
+      ],
+      "correctAnswer": "A",
+      "acceptedAnswers": [
+        "A"
+      ],
+      "validatorType": "exact"
+    },
+    {
+      "id": "phy11-dl-lhp1-2027-gk1-q14",
+      "subjectId": "physics",
+      "topicId": "phy11-t01",
+      "questionTypeId": "phy11-qt03",
+      "content": "Một con lắc lò xo nằm ngang, đang thực hiện dao động điều hoà. Tìm phát biểu **sai**.",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Đắk Lắk",
+      "year": 2026,
+      "responseType": "single_choice",
+      "points": 0.2,
+      "outcomeIds": [
+        "out-phy11-m1-03"
+      ],
+      "competency": "physical_cognition",
+      "cognitiveLevel": "understanding",
+      "estimatedSeconds": 50,
+      "options": [
+        "A. Động năng và thế năng của con lắc biến thiên tuần hoàn với cùng chu kì như chu kì của dao động.",
+        "B. Động năng của vật nặng và thế năng đàn hồi của lò xo là hai thành phần tạo thành cơ năng của con lắc.",
+        "C. Khi vật ở một trong hai vị trí biên thì thế năng của con lắc đạt giá trị cực đại.",
+        "D. Động năng và thế năng của con lắc biến thiên tuần hoàn với cùng một tần số như nhau."
+      ],
+      "correctAnswer": "A",
+      "acceptedAnswers": [
+        "A"
+      ],
+      "validatorType": "exact"
+    },
+    {
+      "id": "phy11-dl-lhp1-2027-gk1-q15",
+      "subjectId": "physics",
+      "topicId": "phy11-t01",
+      "questionTypeId": "phy11-qt01",
+      "content": "Chu kỳ dao động điều hòa của con lắc lò xo được tính bằng biểu thức",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Đắk Lắk",
+      "year": 2026,
+      "responseType": "single_choice",
+      "points": 0.2,
+      "outcomeIds": [
+        "out-phy11-m1-01"
+      ],
+      "competency": "physical_cognition",
+      "cognitiveLevel": "recognition",
+      "estimatedSeconds": 35,
+      "options": [
+        "A. $T = 2\\pi\\sqrt{\\frac{l}{g}}$.",
+        "B. $T = 2\\pi\\sqrt{\\frac{m}{k}}$.",
+        "C. $T = 2\\pi\\sqrt{\\frac{k}{m}}$.",
+        "D. $T = \\frac{1}{2\\pi}\\sqrt{\\frac{m}{k}}$."
+      ],
+      "correctAnswer": "B",
+      "acceptedAnswers": [
+        "B"
+      ],
+      "validatorType": "exact"
+    },
+    {
+      "id": "phy11-dl-lhp1-2027-gk1-q16",
+      "subjectId": "physics",
+      "topicId": "phy11-t01",
+      "questionTypeId": "phy11-qt06",
+      "content": "Thực hiện thí nghiệm với thiết bị ghi đồ thị dao động điều hoà của một con lắc đơn, thu được kết quả như hình vẽ bên. Biết quả nặng có khối lượng $100\\text{ g}$, dây treo có chiều dài $1\\text{ m}$, lấy $g = \\pi^2\\text{ (m/s}^2)$.",
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "Đắk Lắk",
+      "year": 2026,
+      "responseType": "true_false_cluster",
+      "points": 1,
+      "outcomeIds": [
+        "out-phy11-m1-06"
+      ],
+      "competency": "physical_inquiry",
+      "cognitiveLevel": "application",
+      "estimatedSeconds": 180,
+      "correctAnswer": "a: Đ; b: Đ; c: S; d: Đ",
+      "acceptedAnswers": [
+        "a: Đ; b: Đ; c: S; d: Đ",
+        "ĐĐSĐ",
+        "DDSD"
+      ],
+      "validatorType": "exact",
+      "answerSchema": {
+        "type": "true-false-cluster",
+        "proofImageRequired": false,
+        "autoCheckMode": "exact",
+        "scoringMode": "per_field",
+        "fieldWeights": {
+          "a": 1,
+          "b": 1,
+          "c": 1,
+          "d": 1
+        },
+        "fields": [
+          {
+            "key": "a",
+            "label": "a) Biên độ của dao động là $8\\text{ cm}$.",
+            "valueType": "choice",
+            "required": true
+          },
+          {
+            "key": "b",
+            "label": "b) Đồ thị cho thấy dao động của con lắc đơn là dao động điều hòa.",
+            "valueType": "choice",
+            "required": true
+          },
+          {
+            "key": "c",
+            "label": "c) Phương trình dao động của vật là $x = 8\\cos\\left(\\pi t + \\frac{\\pi}{3}\\right)\\text{ (cm)}$.",
+            "valueType": "choice",
+            "required": true
+          },
+          {
+            "key": "d",
+            "label": "d) Thời gian ngắn nhất kể từ thời điểm ban đầu đến khi vật qua vị trí cân bằng là $\\frac{5}{6}\\text{ s}$.",
+            "valueType": "choice",
+            "required": true
+          }
+        ]
+      },
+      "correctFinalAnswer": {
+        "a": "Đ",
+        "b": "Đ",
+        "c": "S",
+        "d": "Đ"
+      },
+      "acceptedFinalAnswers": [
+        {
+          "a": "Đ",
+          "b": "Đ",
+          "c": "S",
+          "d": "Đ"
+        },
+        {
+          "a": "D",
+          "b": "D",
+          "c": "S",
+          "d": "D"
+        }
+      ],
+      "media": [
+        {
+          "id": "phy11-dl-lhp1-2027-gk1-p2-q1-pendulum",
+          "type": "diagram",
+          "src": "exams/grade11/physics/phy11-dl-lhp1-2027-gk1/diagrams/p2-q1-pendulum.webp",
+          "alt": "Thiết bị thí nghiệm con lắc đơn và đồ thị li độ x (cm) theo thời gian t (s) xuất phát tại +4 cm đi lên +8 cm",
+          "caption": "Thí nghiệm và đồ thị Phần II Câu 1",
+          "width": 475,
+          "height": 230
+        }
+      ]
+    },
+    {
+      "id": "phy11-dl-lhp1-2027-gk1-q17",
+      "subjectId": "physics",
+      "topicId": "phy11-t01",
+      "questionTypeId": "phy11-qt01",
+      "content": "Khi nói về dao động điều hoà của con lắc lò xo.",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Đắk Lắk",
+      "year": 2026,
+      "responseType": "true_false_cluster",
+      "points": 1,
+      "outcomeIds": [
+        "out-phy11-m1-01"
+      ],
+      "competency": "physical_cognition",
+      "cognitiveLevel": "understanding",
+      "estimatedSeconds": 120,
+      "correctAnswer": "a: S; b: Đ; c: Đ; d: S",
+      "acceptedAnswers": [
+        "a: S; b: Đ; c: Đ; d: S",
+        "SĐĐS",
+        "SDDS"
+      ],
+      "validatorType": "exact",
+      "answerSchema": {
+        "type": "true-false-cluster",
+        "proofImageRequired": false,
+        "autoCheckMode": "exact",
+        "scoringMode": "per_field",
+        "fieldWeights": {
+          "a": 1,
+          "b": 1,
+          "c": 1,
+          "d": 1
+        },
+        "fields": [
+          {
+            "key": "a",
+            "label": "a) Quỹ đạo là đường hình sin.",
+            "valueType": "choice",
+            "required": true
+          },
+          {
+            "key": "b",
+            "label": "b) Quỹ đạo là một đoạn thẳng.",
+            "valueType": "choice",
+            "required": true
+          },
+          {
+            "key": "c",
+            "label": "c) Tần số góc của con lắc được xác định $\\omega = \\sqrt{\\frac{k}{m}}$.",
+            "valueType": "choice",
+            "required": true
+          },
+          {
+            "key": "d",
+            "label": "d) Gia tốc tỉ lệ thuận với thời gian.",
+            "valueType": "choice",
+            "required": true
+          }
+        ]
+      },
+      "correctFinalAnswer": {
+        "a": "S",
+        "b": "Đ",
+        "c": "Đ",
+        "d": "S"
+      },
+      "acceptedFinalAnswers": [
+        {
+          "a": "S",
+          "b": "Đ",
+          "c": "Đ",
+          "d": "S"
+        },
+        {
+          "a": "S",
+          "b": "D",
+          "c": "D",
+          "d": "S"
+        }
+      ]
+    },
+    {
+      "id": "phy11-dl-lhp1-2027-gk1-q18",
+      "subjectId": "physics",
+      "topicId": "phy11-t01",
+      "questionTypeId": "phy11-qt04",
+      "content": "Máy đo địa chấn được sử dụng để phát hiện và đo đạc những rung động địa chấn được tạo ra bởi sự dịch chuyển của lớp vỏ Trái Đất. Năng lượng từ các cơn địa chấn có khả năng kích thích con lắc lò xo bên trong máy đo làm đầu bút di chuyển để vẽ lên băng giấy chuyển động (hình bên). Dao động của con lắc lò xo trong máy đo địa chấn",
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "Đắk Lắk",
+      "year": 2026,
+      "responseType": "true_false_cluster",
+      "points": 1,
+      "outcomeIds": [
+        "out-phy11-m1-04"
+      ],
+      "competency": "physical_application",
+      "cognitiveLevel": "understanding",
+      "estimatedSeconds": 150,
+      "correctAnswer": "a: Đ; b: Đ; c: Đ; d: S",
+      "acceptedAnswers": [
+        "a: Đ; b: Đ; c: Đ; d: S",
+        "ĐĐĐS",
+        "DDDS"
+      ],
+      "validatorType": "exact",
+      "answerSchema": {
+        "type": "true-false-cluster",
+        "proofImageRequired": false,
+        "autoCheckMode": "exact",
+        "scoringMode": "per_field",
+        "fieldWeights": {
+          "a": 1,
+          "b": 1,
+          "c": 1,
+          "d": 1
+        },
+        "fields": [
+          {
+            "key": "a",
+            "label": "a) là dao động cưỡng bức.",
+            "valueType": "choice",
+            "required": true
+          },
+          {
+            "key": "b",
+            "label": "b) có biên độ càng lớn khi địa chấn càng mạnh.",
+            "valueType": "choice",
+            "required": true
+          },
+          {
+            "key": "c",
+            "label": "c) có chu kỳ bằng chu kỳ của địa chấn.",
+            "valueType": "choice",
+            "required": true
+          },
+          {
+            "key": "d",
+            "label": "d) là dao động riêng (dao động tự do).",
+            "valueType": "choice",
+            "required": true
+          }
+        ]
+      },
+      "correctFinalAnswer": {
+        "a": "Đ",
+        "b": "Đ",
+        "c": "Đ",
+        "d": "S"
+      },
+      "acceptedFinalAnswers": [
+        {
+          "a": "Đ",
+          "b": "Đ",
+          "c": "Đ",
+          "d": "S"
+        },
+        {
+          "a": "D",
+          "b": "D",
+          "c": "D",
+          "d": "S"
+        }
+      ],
+      "media": [
+        {
+          "id": "phy11-dl-lhp1-2027-gk1-p2-q3-seismograph",
+          "type": "diagram",
+          "src": "exams/grade11/physics/phy11-dl-lhp1-2027-gk1/diagrams/p2-q3-seismograph.webp",
+          "alt": "Minh họa máy đo địa chấn gồm con lắc lò xo gắn đầu bút vẽ lên trống giấy quay",
+          "caption": "Máy đo địa chấn Phần II Câu 3",
+          "width": 418,
+          "height": 175
+        }
+      ]
+    },
+    {
+      "id": "phy11-dl-lhp1-2027-gk1-q19",
+      "subjectId": "physics",
+      "topicId": "phy11-t01",
+      "questionTypeId": "phy11-qt03",
+      "content": "Hình bên là đồ thị của động năng theo thời gian của một vật khối lượng $0,4\\text{ kg}$ dao động điều hòa. Tại thời điểm ban đầu vật đang chuyển động theo chiều âm, lấy $\\pi^2 = 10$.",
+      "difficulty": "hard",
+      "sourceType": "official_exam",
+      "province": "Đắk Lắk",
+      "year": 2026,
+      "responseType": "true_false_cluster",
+      "points": 1,
+      "outcomeIds": [
+        "out-phy11-m1-03"
+      ],
+      "competency": "physical_application",
+      "cognitiveLevel": "application",
+      "estimatedSeconds": 240,
+      "correctAnswer": "a: S; b: Đ; c: S; d: Đ",
+      "acceptedAnswers": [
+        "a: S; b: Đ; c: S; d: Đ",
+        "SĐSĐ",
+        "SDSD"
+      ],
+      "validatorType": "exact",
+      "answerSchema": {
+        "type": "true-false-cluster",
+        "proofImageRequired": false,
+        "autoCheckMode": "exact",
+        "scoringMode": "per_field",
+        "fieldWeights": {
+          "a": 1,
+          "b": 1,
+          "c": 1,
+          "d": 1
+        },
+        "fields": [
+          {
+            "key": "a",
+            "label": "a) Đồ thị cho thấy động năng cũng biến thiên điều hòa theo thời gian.",
+            "valueType": "choice",
+            "required": true
+          },
+          {
+            "key": "b",
+            "label": "b) Tại vị trí động năng bằng $0,015\\text{ J}$ thì có thế năng bằng $1/3$ động năng.",
+            "valueType": "choice",
+            "required": true
+          },
+          {
+            "key": "c",
+            "label": "c) Chu kì dao động của vật là $\\frac{1}{3}\\text{ s}$.",
+            "valueType": "choice",
+            "required": true
+          },
+          {
+            "key": "d",
+            "label": "d) Phương trình dao động của vật là $x = 5\\cos\\left(2\\pi t + \\frac{2\\pi}{3}\\right)\\text{ (cm)}$.",
+            "valueType": "choice",
+            "required": true
+          }
+        ]
+      },
+      "correctFinalAnswer": {
+        "a": "S",
+        "b": "Đ",
+        "c": "S",
+        "d": "Đ"
+      },
+      "acceptedFinalAnswers": [
+        {
+          "a": "S",
+          "b": "Đ",
+          "c": "S",
+          "d": "Đ"
+        },
+        {
+          "a": "S",
+          "b": "D",
+          "c": "S",
+          "d": "D"
+        }
+      ],
+      "media": [
+        {
+          "id": "phy11-dl-lhp1-2027-gk1-p2-q4-wd-graph",
+          "type": "diagram",
+          "src": "exams/grade11/physics/phy11-dl-lhp1-2027-gk1/diagrams/p2-q4-wd-graph.webp",
+          "alt": "Đồ thị động năng Wđ (J) theo thời gian t (s) xuất phát tại 0,015 J, giảm về 0 tại t = 1/6 s, đạt cực đại 0,02 J",
+          "caption": "Đồ thị động năng Phần II Câu 4",
+          "width": 288,
+          "height": 184
+        }
+      ]
+    },
+    {
+      "id": "phy11-dl-lhp1-2027-gk1-q20",
+      "subjectId": "physics",
+      "topicId": "phy11-t01",
+      "questionTypeId": "phy11-qt01",
+      "content": "Một vật dao động điều hòa có đồ thị li độ - thời gian như hình vẽ. Biên độ dao động của vật bằng bao nhiêu cm?",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Đắk Lắk",
+      "year": 2026,
+      "responseType": "short_answer",
+      "points": 0.5,
+      "outcomeIds": [
+        "out-phy11-m1-01"
+      ],
+      "competency": "physical_application",
+      "cognitiveLevel": "understanding",
+      "estimatedSeconds": 60,
+      "correctAnswer": "20",
+      "acceptedAnswers": [
+        "20"
+      ],
+      "validatorType": "number",
+      "media": [
+        {
+          "id": "phy11-dl-lhp1-2027-gk1-p3-q1-graph",
+          "type": "diagram",
+          "src": "exams/grade11/physics/phy11-dl-lhp1-2027-gk1/diagrams/p3-q1-graph.webp",
+          "alt": "Đồ thị li độ x (cm) theo thời gian t (s) dao động giữa +20 cm và -20 cm",
+          "caption": "Đồ thị Phần III Câu 1",
+          "width": 320,
+          "height": 178
+        }
+      ]
+    },
+    {
+      "id": "phy11-dl-lhp1-2027-gk1-q21",
+      "subjectId": "physics",
+      "topicId": "phy11-t01",
+      "questionTypeId": "phy11-qt01",
+      "content": "Hình bên là đồ thị li độ theo thời gian của một vật dao động điều hòa. Tần số dao động của vật bằng bao nhiêu Hz? Làm tròn kết quả đến chữ số hàng phần trăm.",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Đắk Lắk",
+      "year": 2026,
+      "responseType": "short_answer",
+      "points": 0.5,
+      "outcomeIds": [
+        "out-phy11-m1-01"
+      ],
+      "competency": "physical_application",
+      "cognitiveLevel": "understanding",
+      "estimatedSeconds": 90,
+      "correctAnswer": "0,25",
+      "acceptedAnswers": [
+        "0,25",
+        "0.25"
+      ],
+      "validatorType": "number",
+      "media": [
+        {
+          "id": "phy11-dl-lhp1-2027-gk1-p3-q2-graph",
+          "type": "diagram",
+          "src": "exams/grade11/physics/phy11-dl-lhp1-2027-gk1/diagrams/p3-q2-graph.webp",
+          "alt": "Đồ thị li độ x (cm) theo thời gian t (s) từ t = 0 tại +40 cm đến đỉnh kế tiếp tại t = 4,0 s",
+          "caption": "Đồ thị Phần III Câu 2",
+          "width": 295,
+          "height": 185
+        }
+      ]
+    },
+    {
+      "id": "phy11-dl-lhp1-2027-gk1-q22",
+      "subjectId": "physics",
+      "topicId": "phy11-t01",
+      "questionTypeId": "phy11-qt01",
+      "content": "Đồ thị li độ theo thời gian $x_1, x_2$ của hai chất điểm dao động điều hoà được mô tả như Hình 2.2. Hai dao động này lệch nhau một khoảng thời gian bằng bao nhiêu lần chu kỳ? Làm tròn kết quả đến chữ số hàng phần trăm.",
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "Đắk Lắk",
+      "year": 2026,
+      "responseType": "short_answer",
+      "points": 0.5,
+      "outcomeIds": [
+        "out-phy11-m1-01"
+      ],
+      "competency": "physical_application",
+      "cognitiveLevel": "application",
+      "estimatedSeconds": 120,
+      "correctAnswer": "0,25",
+      "acceptedAnswers": [
+        "0,25",
+        "0.25"
+      ],
+      "validatorType": "number",
+      "media": [
+        {
+          "id": "phy11-dl-lhp1-2027-gk1-p3-q3-graph",
+          "type": "diagram",
+          "src": "exams/grade11/physics/phy11-dl-lhp1-2027-gk1/diagrams/p3-q3-graph.webp",
+          "alt": "Hình 2.2 đồ thị hai dao động điều hòa x1 (biên độ 20 cm) và x2 (biên độ 10 cm) lệch nhau một phần tư chu kỳ",
+          "caption": "Hình 2.2 Phần III Câu 3",
+          "width": 605,
+          "height": 274
+        }
+      ]
+    },
+    {
+      "id": "phy11-dl-lhp1-2027-gk1-q23",
+      "subjectId": "physics",
+      "topicId": "phy11-t01",
+      "questionTypeId": "phy11-qt02",
+      "content": "Một vật dao động điều hòa trên trục $Ox$. Khi vật qua vị trí cân bằng thì tốc độ của nó là $20\\text{ cm/s}$. Khi vật có tốc độ là $10\\text{ cm/s}$ thì gia tốc của nó có độ lớn là $40\\sqrt{3}\\text{ cm/s}^2$. Tần số góc của vật dao động bằng bao nhiêu rad/s?",
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "Đắk Lắk",
+      "year": 2026,
+      "responseType": "short_answer",
+      "points": 0.5,
+      "outcomeIds": [
+        "out-phy11-m1-02"
+      ],
+      "competency": "physical_application",
+      "cognitiveLevel": "application",
+      "estimatedSeconds": 120,
+      "correctAnswer": "4",
+      "acceptedAnswers": [
+        "4"
+      ],
+      "validatorType": "number"
+    },
+    {
+      "id": "phy11-dl-lhp1-2027-gk1-q24",
+      "subjectId": "physics",
+      "topicId": "phy11-t01",
+      "questionTypeId": "phy11-qt03",
+      "content": "Một con lắc lò xo gồm quả cầu nhỏ khối lượng $1\\text{ kg}$ và lò xo có độ cứng $50\\text{ N/m}$. Cho con lắc dao động điều hòa trên phương nằm ngang. Tại thời điểm vận tốc của quả cầu là $0,2\\text{ m/s}$ thì gia tốc của nó là $-\\sqrt{3}\\text{ m/s}^2$. Cơ năng của con lắc là bao nhiêu Jun? Làm tròn kết quả đến chữ số hàng phần trăm.",
+      "difficulty": "hard",
+      "sourceType": "official_exam",
+      "province": "Đắk Lắk",
+      "year": 2026,
+      "responseType": "short_answer",
+      "points": 0.5,
+      "outcomeIds": [
+        "out-phy11-m1-03"
+      ],
+      "competency": "physical_application",
+      "cognitiveLevel": "application",
+      "estimatedSeconds": 150,
+      "correctAnswer": "0,05",
+      "acceptedAnswers": [
+        "0,05",
+        "0.05"
+      ],
+      "validatorType": "number"
+    },
+    {
+      "id": "phy11-dl-lhp1-2027-gk1-q25",
+      "subjectId": "physics",
+      "topicId": "phy11-t01",
+      "questionTypeId": "phy11-qt04",
+      "content": "Một con lắc lò xo đang dao động tắt dần, sau ba chu kì đầu tiên, biên độ của nó giảm đi $10\\%$. Phần trăm cơ năng mất đi sau khoảng thời gian đó là bao nhiêu phần trăm?",
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "Đắk Lắk",
+      "year": 2026,
+      "responseType": "short_answer",
+      "points": 0.5,
+      "outcomeIds": [
+        "out-phy11-m1-04"
+      ],
+      "competency": "physical_application",
+      "cognitiveLevel": "application",
+      "estimatedSeconds": 100,
+      "correctAnswer": "19",
+      "acceptedAnswers": [
+        "19"
+      ],
+      "validatorType": "number"
+    }
+  ],
+  "solutions": [
+    {
+      "id": "sol-phy11-dl-lhp1-2027-gk1-q01",
+      "questionId": "phy11-dl-lhp1-2027-gk1-q01",
+      "recognition": "Đọc li độ tại thời điểm $t_3$ trên đồ thị $x$–$t$ rồi suy ra năng lượng.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Lời giải",
+          "explanation": "Từ đồ thị (1), tại thời điểm $t_3$ chất điểm có li độ $x = 0$ (đang qua vị trí cân bằng). Khi đó thế năng $W_{\\text{t}} = 0$ nên cơ năng bằng động năng ($W = W_{\\text{đ}}$)."
+        }
+      ],
+      "finalAnswer": "A"
+    },
+    {
+      "id": "sol-phy11-dl-lhp1-2027-gk1-q02",
+      "questionId": "phy11-dl-lhp1-2027-gk1-q02",
+      "recognition": "Bản chất năng lượng của dao động tắt dần do lực cản/ma sát.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Lời giải",
+          "explanation": "Trong dao động tắt dần, do lực ma sát và lực cản của môi trường, một phần cơ năng của vật đã chuyển hóa thành nhiệt năng làm nóng môi trường và vật."
+        }
+      ],
+      "finalAnswer": "C"
+    },
+    {
+      "id": "sol-phy11-dl-lhp1-2027-gk1-q03",
+      "questionId": "phy11-dl-lhp1-2027-gk1-q03",
+      "recognition": "Đặc điểm vectơ gia tốc $a = -\\omega^2 x$ trong dao động điều hòa.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Lời giải",
+          "explanation": "Gia tốc luôn ngược dấu với li độ ($a = -\\omega^2 x$), có độ lớn tỉ lệ với $|x|$ và vectơ luôn hướng về vị trí cân bằng. Vectơ gia tốc chỉ cùng hướng vectơ vận tốc khi vật đi từ biên về vị trí cân bằng (chuyển động nhanh dần), không phải luôn luôn cùng hướng."
+        }
+      ],
+      "finalAnswer": "A"
+    },
+    {
+      "id": "sol-phy11-dl-lhp1-2027-gk1-q04",
+      "questionId": "phy11-dl-lhp1-2027-gk1-q04",
+      "recognition": "Định nghĩa biên độ dao động.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Lời giải",
+          "explanation": "Độ lệch cực đại của vật so với vị trí cân bằng gọi là biên độ dao động ($A > 0$)."
+        }
+      ],
+      "finalAnswer": "C"
+    },
+    {
+      "id": "sol-phy11-dl-lhp1-2027-gk1-q05",
+      "questionId": "phy11-dl-lhp1-2027-gk1-q05",
+      "recognition": "Tính động năng từ định luật bảo toàn cơ năng $W_{\\text{đ}} = W - W_{\\text{t}}$.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Lời giải",
+          "explanation": "Ta có $W_{\\text{đ}} = W - W_{\\text{t}} = \\frac{1}{2}m\\omega^2 A^2 - \\frac{1}{2}m\\omega^2 x^2 = \\frac{1}{2}m\\omega^2(A^2 - x^2)$. Phương án B và C sai thứ nguyên."
+        }
+      ],
+      "finalAnswer": "A"
+    },
+    {
+      "id": "sol-phy11-dl-lhp1-2027-gk1-q06",
+      "questionId": "phy11-dl-lhp1-2027-gk1-q06",
+      "recognition": "Vận tốc là đạo hàm bậc nhất của li độ theo thời gian.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Lời giải",
+          "explanation": "Lấy đạo hàm $x = A\\cos(\\omega t + \\varphi)$ theo $t$: $v = x' = -\\omega A\\sin(\\omega t + \\varphi)$."
+        }
+      ],
+      "finalAnswer": "A"
+    },
+    {
+      "id": "sol-phy11-dl-lhp1-2027-gk1-q07",
+      "questionId": "phy11-dl-lhp1-2027-gk1-q07",
+      "recognition": "Phân biệt biên độ $A$ và chiều dài quỹ đạo $L = 2A$.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Lời giải",
+          "explanation": "Từ đồ thị, li độ cực đại là $A = 2,0\\text{ cm}$ (vật dao động giữa $-2,0\\text{ cm}$ và $+2,0\\text{ cm}$). Chiều dài quỹ đạo là $L = 2A = 4,0\\text{ cm}$."
+        }
+      ],
+      "finalAnswer": "C"
+    },
+    {
+      "id": "sol-phy11-dl-lhp1-2027-gk1-q08",
+      "questionId": "phy11-dl-lhp1-2027-gk1-q08",
+      "recognition": "Đồ thị li độ theo thời gian là đường hình sin đặc trưng cho dao động điều hòa.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Lời giải",
+          "explanation": "Khi băng giấy chuyển động đều, tọa độ dọc băng giấy tỉ lệ với thời gian $t$. Đường nét vẽ trên băng giấy là đồ thị hình sin biểu diễn $x(t)$, chứng tỏ chuyển động của con lắc lò xo là dao động điều hòa."
+        }
+      ],
+      "finalAnswer": "C"
+    },
+    {
+      "id": "sol-phy11-dl-lhp1-2027-gk1-q09",
+      "questionId": "phy11-dl-lhp1-2027-gk1-q09",
+      "recognition": "Gờ giảm tốc tác dụng ngoại lực tuần hoàn lên hệ giảm xóc của xe.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Lời giải",
+          "explanation": "Khi xe chạy qua các gờ giảm tốc đặt cách đều nhau, xe chịu tác dụng của ngoại lực tuần hoàn nên thực hiện dao động cưỡng bức."
+        }
+      ],
+      "finalAnswer": "D"
+    },
+    {
+      "id": "sol-phy11-dl-lhp1-2027-gk1-q10",
+      "questionId": "phy11-dl-lhp1-2027-gk1-q10",
+      "recognition": "Ở vị trí cân bằng tốc độ cực đại, ở biên vận tốc bằng 0.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Lời giải",
+          "explanation": "Ở vị trí cân bằng tốc độ đạt cực đại $v_{\\max} = \\omega A$, không phải bằng $0$. Vậy phát biểu B sai."
+        }
+      ],
+      "finalAnswer": "B"
+    },
+    {
+      "id": "sol-phy11-dl-lhp1-2027-gk1-q11",
+      "questionId": "phy11-dl-lhp1-2027-gk1-q11",
+      "recognition": "Ý nghĩa các đại lượng trong phương trình $x = A\\cos(\\omega t + \\varphi)$.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Lời giải",
+          "explanation": "Trong phương trình $x = A\\cos(\\omega t + \\varphi)$, $A$ là biên độ dao động."
+        }
+      ],
+      "finalAnswer": "D"
+    },
+    {
+      "id": "sol-phy11-dl-lhp1-2027-gk1-q12",
+      "questionId": "phy11-dl-lhp1-2027-gk1-q12",
+      "recognition": "Công thức cơ năng $W = \\frac{1}{2}m\\omega^2 A^2$.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Lời giải",
+          "explanation": "Vì $W = \\frac{1}{2}m\\omega^2 A^2$ nên cơ năng tỉ lệ thuận với bình phương biên độ dao động ($A^2$)."
+        }
+      ],
+      "finalAnswer": "D"
+    },
+    {
+      "id": "sol-phy11-dl-lhp1-2027-gk1-q13",
+      "questionId": "phy11-dl-lhp1-2027-gk1-q13",
+      "recognition": "Định nghĩa chu kì dao động.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Lời giải",
+          "explanation": "Khoảng thời gian để vật thực hiện được một dao động toàn phần gọi là chu kì ($T$)."
+        }
+      ],
+      "finalAnswer": "A"
+    },
+    {
+      "id": "sol-phy11-dl-lhp1-2027-gk1-q14",
+      "questionId": "phy11-dl-lhp1-2027-gk1-q14",
+      "recognition": "Động năng và thế năng biến thiên tuần hoàn với chu kì $T' = \\frac{T}{2}$.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Lời giải",
+          "explanation": "Động năng và thế năng của con lắc lò xo biến thiên tuần hoàn với cùng tần số $f' = 2f$ và cùng chu kì $T' = \\frac{T}{2}$ (bằng nửa chu kì dao động). Do đó phát biểu A sai."
+        }
+      ],
+      "finalAnswer": "A"
+    },
+    {
+      "id": "sol-phy11-dl-lhp1-2027-gk1-q15",
+      "questionId": "phy11-dl-lhp1-2027-gk1-q15",
+      "recognition": "Công thức chu kì riêng của con lắc lò xo.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Lời giải",
+          "explanation": "Chu kì dao động điều hòa của con lắc lò xo là $T = 2\\pi\\sqrt{\\frac{m}{k}}$."
+        }
+      ],
+      "finalAnswer": "B"
+    },
+    {
+      "id": "sol-phy11-dl-lhp1-2027-gk1-q16",
+      "questionId": "phy11-dl-lhp1-2027-gk1-q16",
+      "recognition": "Xác định $A, \\omega, \\varphi$ từ thông số con lắc đơn và đồ thị $x(t)$.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Ý a) — Đúng",
+          "explanation": "Từ đồ thị, li độ cực đại của vật là $A = 8\\text{ cm}$."
+        },
+        {
+          "order": 2,
+          "title": "Ý b) — Đúng",
+          "explanation": "Đồ thị $x(t)$ có dạng đường hình sin cho thấy dao động của con lắc đơn (với biên độ nhỏ) là dao động điều hòa."
+        },
+        {
+          "order": 3,
+          "title": "Ý c) — Sai",
+          "explanation": "Tần số góc $\\omega = \\sqrt{\\frac{g}{l}} = \\sqrt{\\frac{\\pi^2}{1}} = \\pi\\text{ rad/s}$. Tại $t = 0$, $x_0 = +4\\text{ cm} = \\frac{A}{2}$ và đồ thị đang đi lên ($v_0 > 0$) nên $\\varphi = -\\frac{\\pi}{3}\\text{ rad}$. Phương trình đúng là $x = 8\\cos\\left(\\pi t - \\frac{\\pi}{3}\\right)\\text{ (cm)}$, không phải $+\\frac{\\pi}{3}$."
+        },
+        {
+          "order": 4,
+          "title": "Ý d) — Đúng",
+          "explanation": "Kể từ pha ban đầu $-\\frac{\\pi}{3}$ (tại $x = +\\frac{A}{2}, v > 0$), vật đi lên biên $+A$ (pha $0$) rồi quay về vị trí cân bằng $x = 0$ lần đầu (pha $+\\frac{\\pi}{2}$). Góc quét pha là $\\Delta\\varphi = \\frac{\\pi}{2} - \\left(-\\frac{\\pi}{3}\\right) = \\frac{5\\pi}{6}\\text{ rad}$, thời gian $\\Delta t = \\frac{\\Delta\\varphi}{\\omega} = \\frac{5}{6}\\text{ s}$."
+        }
+      ],
+      "finalAnswer": "a: Đ; b: Đ; c: S; d: Đ"
+    },
+    {
+      "id": "sol-phy11-dl-lhp1-2027-gk1-q17",
+      "questionId": "phy11-dl-lhp1-2027-gk1-q17",
+      "recognition": "Phân biệt quỹ đạo chuyển động với đồ thị li độ – thời gian.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Ý a) — Sai",
+          "explanation": "Đường hình sin là dạng đồ thị $x$–$t$, không phải quỹ đạo chuyển động của vật."
+        },
+        {
+          "order": 2,
+          "title": "Ý b) — Đúng",
+          "explanation": "Vật nặng của con lắc lò xo chuyển động qua lại trên một đoạn thẳng dài $2A$."
+        },
+        {
+          "order": 3,
+          "title": "Ý c) — Đúng",
+          "explanation": "Tần số góc riêng của con lắc lò xo là $\\omega = \\sqrt{\\frac{k}{m}}$."
+        },
+        {
+          "order": 4,
+          "title": "Ý d) — Sai",
+          "explanation": "Gia tốc $a = -\\omega^2 x$ biến thiên điều hòa theo thời gian và tỉ lệ với li độ $x$, không tỉ lệ thuận với thời gian $t$."
+        }
+      ],
+      "finalAnswer": "a: S; b: Đ; c: Đ; d: S"
+    },
+    {
+      "id": "sol-phy11-dl-lhp1-2027-gk1-q18",
+      "questionId": "phy11-dl-lhp1-2027-gk1-q18",
+      "recognition": "Dao động của máy đo địa chấn do rung động vỏ Trái Đất kích thích là dao động cưỡng bức.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Ý a) — Đúng",
+          "explanation": "Con lắc lò xo dao động dưới tác dụng của ngoại lực tuần hoàn từ sóng địa chấn nên là dao động cưỡng bức."
+        },
+        {
+          "order": 2,
+          "title": "Ý b) — Đúng",
+          "explanation": "Biên độ dao động cưỡng bức tăng khi biên độ ngoại lực (cường độ địa chấn) tăng."
+        },
+        {
+          "order": 3,
+          "title": "Ý c) — Đúng",
+          "explanation": "Dao động cưỡng bức ổn định có chu kì (và tần số) bằng chu kì (và tần số) của ngoại lực địa chấn."
+        },
+        {
+          "order": 4,
+          "title": "Ý d) — Sai",
+          "explanation": "Đây là dao động cưỡng bức chịu ngoại lực, không phải dao động riêng (dao động tự do)."
+        }
+      ],
+      "finalAnswer": "a: Đ; b: Đ; c: Đ; d: S"
+    },
+    {
+      "id": "sol-phy11-dl-lhp1-2027-gk1-q19",
+      "questionId": "phy11-dl-lhp1-2027-gk1-q19",
+      "recognition": "Đọc cơ năng $W$, chu kì $T$, biên độ $A$ và pha ban đầu $\\varphi$ từ đồ thị $W_{\\text{đ}}(t)$.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Ý a) — Sai",
+          "explanation": "Động năng $W_{\\text{đ}} = \\frac{W}{2}\\left[1 - \\cos(2\\omega t + 2\\varphi)\\right]$ luôn không âm và biến thiên tuần hoàn (quanh giá trị trung bình $W/2$) với tần số góc $2\\omega$. Theo SGK Vật lí 11 và đáp án gốc, khẳng định động năng \"biến thiên điều hòa\" (dao động quanh $0$) là Sai."
+        },
+        {
+          "order": 2,
+          "title": "Ý b) — Đúng",
+          "explanation": "Từ đồ thị, cơ năng $W = W_{\\text{đ}\\max} = 0,02\\text{ J}$. Khi $W_{\\text{đ}} = 0,015\\text{ J}$ thì $W_{\\text{t}} = W - W_{\\text{đ}} = 0,005\\text{ J} = \\frac{1}{3}W_{\\text{đ}}$."
+        },
+        {
+          "order": 3,
+          "title": "Ý c) — Sai",
+          "explanation": "Tại $t = 0$, $W_{\\text{đ}} = 0,015\\text{ J} = \\frac{3}{4}W$ (ứng với $W_{\\text{t}} = \\frac{1}{4}W$, $|x_0| = \\frac{A}{2}$) và đang giảm về $0$ tại $t = \\frac{1}{6}\\text{ s}$ (vật đi ra biên $|x| = A$). Khoảng thời gian này là $\\Delta t = \\frac{T}{6} = \\frac{1}{6}\\text{ s} \\Rightarrow T = 1\\text{ s}$ (không phải $\\frac{1}{3}\\text{ s}$)."
+        },
+        {
+          "order": 4,
+          "title": "Ý d) — Đúng",
+          "explanation": "Từ $T = 1\\text{ s} \\Rightarrow \\omega = 2\\pi\\text{ rad/s}$. Biên độ từ $W = \\frac{1}{2}m\\omega^2 A^2 \\Rightarrow 0,02 = \\frac{1}{2} \\cdot 0,4 \\cdot 4\\pi^2 A^2 = 8A^2$ (với $\\pi^2 = 10$), suy ra $A = 0,05\\text{ m} = 5\\text{ cm}$. Tại $t = 0$, vật ở $|x_0| = \\frac{A}{2}$, đi ra biên và chuyển động theo chiều âm ($v_0 < 0$), nên $x_0 = -\\frac{A}{2}$ và $\\varphi = +\\frac{2\\pi}{3}\\text{ rad}$. Phương trình dao động là $x = 5\\cos\\left(2\\pi t + \\frac{2\\pi}{3}\\right)\\text{ (cm)}$."
+        }
+      ],
+      "finalAnswer": "a: S; b: Đ; c: S; d: Đ"
+    },
+    {
+      "id": "sol-phy11-dl-lhp1-2027-gk1-q20",
+      "questionId": "phy11-dl-lhp1-2027-gk1-q20",
+      "recognition": "Đọc biên độ cực đại từ trục li độ trên đồ thị $x$–$t$.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Lời giải",
+          "explanation": "Từ đồ thị, li độ dao động trong đoạn $[-20\\text{ cm}; +20\\text{ cm}]$ nên biên độ dao động là $A = 20\\text{ cm}$."
+        }
+      ],
+      "finalAnswer": "20"
+    },
+    {
+      "id": "sol-phy11-dl-lhp1-2027-gk1-q21",
+      "questionId": "phy11-dl-lhp1-2027-gk1-q21",
+      "recognition": "Xác định chu kì $T$ giữa hai đỉnh liên tiếp trên đồ thị rồi tính $f = \\frac{1}{T}$.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Lời giải",
+          "explanation": "Vật ở biên dương $+40\\text{ cm}$ tại $t = 0$ và trở lại biên dương $+40\\text{ cm}$ lần kế tiếp tại $t = 4,0\\text{ s}$ nên chu kì $T = 4,0\\text{ s}$. Tần số dao động là $f = \\frac{1}{T} = \\frac{1}{4,0} = 0,25\\text{ Hz}$."
+        }
+      ],
+      "finalAnswer": "0,25"
+    },
+    {
+      "id": "sol-phy11-dl-lhp1-2027-gk1-q22",
+      "questionId": "phy11-dl-lhp1-2027-gk1-q22",
+      "recognition": "So sánh hai đỉnh/lần qua VTCB tương ứng trên Hình 2.2 để tìm $\\frac{\\Delta t}{T}$.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Lời giải",
+          "explanation": "Từ Hình 2.2, hai dao động có cùng chu kì $T$: khi $x_1$ đi qua vị trí cân bằng theo chiều dương ($t = 0$) thì $x_2$ ở biên âm ($-10\\text{ cm}$); khi $x_1$ đạt biên dương ($+20\\text{ cm}$, tại khoảng $t = 0,2\\text{ s}$) thì $x_2$ mới qua vị trí cân bằng theo chiều dương; khi $x_1$ qua vị trí cân bằng theo chiều âm ($t = 0,4\\text{ s}$) thì $x_2$ đạt biên dương ($+10\\text{ cm}$). Như vậy $x_2$ trễ pha $\\frac{\\pi}{2}$ so với $x_1$ (hai dao động vuông pha), lệch nhau một khoảng thời gian bằng $\\frac{T}{4} = 0,25$ chu kì (ứng với $\\Delta t \\approx 0,2\\text{ s}, T \\approx 0,8\\text{ s}$)."
+        }
+      ],
+      "finalAnswer": "0,25"
+    },
+    {
+      "id": "sol-phy11-dl-lhp1-2027-gk1-q23",
+      "questionId": "phy11-dl-lhp1-2027-gk1-q23",
+      "recognition": "Dùng hệ thức độc lập giữa vận tốc và gia tốc $\\left(\\frac{v}{v_{\\max}}\\right)^2 + \\left(\\frac{a}{a_{\\max}}\\right)^2 = 1$.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Bước 1: Tìm gia tốc cực đại",
+          "explanation": "Tại vị trí cân bằng, tốc độ cực đại là $v_{\\max} = 20\\text{ cm/s}$. Áp dụng hệ thức vuông pha giữa $v$ và $a$: $\\left(\\frac{10}{20}\\right)^2 + \\left(\\frac{40\\sqrt{3}}{a_{\\max}}\\right)^2 = 1 \\Rightarrow \\left(\\frac{40\\sqrt{3}}{a_{\\max}}\\right)^2 = \\frac{3}{4} \\Rightarrow a_{\\max} = 80\\text{ cm/s}^2$."
+        },
+        {
+          "order": 2,
+          "title": "Bước 2: Tính tần số góc",
+          "explanation": "Vì $a_{\\max} = \\omega v_{\\max}$ nên $\\omega = \\frac{a_{\\max}}{v_{\\max}} = \\frac{80}{20} = 4\\text{ rad/s}$."
+        }
+      ],
+      "finalAnswer": "4"
+    },
+    {
+      "id": "sol-phy11-dl-lhp1-2027-gk1-q24",
+      "questionId": "phy11-dl-lhp1-2027-gk1-q24",
+      "recognition": "Tìm $\\omega^2 = \\frac{k}{m}$, suy ra $A^2 = \\frac{a^2}{\\omega^4} + \\frac{v^2}{\\omega^2}$ và cơ năng $W = \\frac{1}{2}kA^2$.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Bước 1: Tính tần số góc và biên độ bình phương",
+          "explanation": "Ta có $\\omega^2 = \\frac{k}{m} = \\frac{50}{1} = 50\\text{ (rad/s)}^2$. Theo hệ thức độc lập thời gian: $A^2 = x^2 + \\frac{v^2}{\\omega^2} = \\frac{a^2}{\\omega^4} + \\frac{v^2}{\\omega^2} = \\frac{(-\\sqrt{3})^2}{50^2} + \\frac{0,2^2}{50} = \\frac{3}{2500} + \\frac{2}{2500} = 0,002\\text{ m}^2$."
+        },
+        {
+          "order": 2,
+          "title": "Bước 2: Tính cơ năng",
+          "explanation": "Cơ năng của con lắc là $W = \\frac{1}{2}kA^2 = \\frac{1}{2} \\cdot 50 \\cdot 0,002 = 0,05\\text{ J}$."
+        }
+      ],
+      "finalAnswer": "0,05"
+    },
+    {
+      "id": "sol-phy11-dl-lhp1-2027-gk1-q25",
+      "questionId": "phy11-dl-lhp1-2027-gk1-q25",
+      "recognition": "Cơ năng tỉ lệ thuận với bình phương biên độ: $\\frac{W'}{W} = \\left(\\frac{A'}{A}\\right)^2$.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Lời giải",
+          "explanation": "Sau ba chu kì, biên độ còn lại là $A' = 0,9A$. Tỉ lệ cơ năng còn lại là $\\frac{W'}{W} = \\left(\\frac{A'}{A}\\right)^2 = 0,9^2 = 0,81 = 81\\%$. Vậy phần trăm cơ năng mất đi là $100\\% - 81\\% = 19\\%$."
+        }
+      ],
+      "finalAnswer": "19"
+    }
+  ]
+}

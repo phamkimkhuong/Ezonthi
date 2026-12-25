@@ -1,0 +1,1197 @@
+{
+  "schemaVersion": "1.0.0",
+  "exam": {
+    "id": "phy11-dl-ngt1-2026-ck1",
+    "subjectId": "physics",
+    "title": "Kiểm tra Cuối học kỳ I",
+    "duration": 45,
+    "kind": "final",
+    "semester": 1,
+    "focus": "mixed",
+    "province": "Đắk Lắk",
+    "sourceOrganization": "THPT số 1 Ngô Gia Tự",
+    "academicYear": "2025–2026",
+    "examOrigin": "official_reference",
+    "seriesOrder": 10,
+    "scopeTopicIds": [
+      "phy11-t01",
+      "phy11-t02"
+    ],
+    "totalPoints": 10,
+    "formCode": "001",
+    "blueprintId": "phy11-blueprint-dl-ngt1-2026-ck1",
+    "assessmentVersion": "1.0.0",
+    "resultReleasePolicy": "after_submit",
+    "sourceDocuments": [
+      {
+        "id": "page-1",
+        "label": "Trang 1",
+        "path": "exams/grade11/physics/phy11-dl-ngt1-2026-ck1/page-1.webp",
+        "kind": "exam_page",
+        "pageNumber": 1
+      },
+      {
+        "id": "page-2",
+        "label": "Trang 2",
+        "path": "exams/grade11/physics/phy11-dl-ngt1-2026-ck1/page-2.webp",
+        "kind": "exam_page",
+        "pageNumber": 2
+      },
+      {
+        "id": "page-3",
+        "label": "Trang 3",
+        "path": "exams/grade11/physics/phy11-dl-ngt1-2026-ck1/page-3.webp",
+        "kind": "exam_page",
+        "pageNumber": 3
+      }
+    ],
+    "instructions": [
+      "Đề kiểm tra Cuối học kỳ I năm học 2025–2026 của trường THPT số 1 Ngô Gia Tự (Đắk Lắk) – Mã đề 001.",
+      "Cấu trúc gồm 4 phần: Phần I (10 câu nhiều lựa chọn, 3,0đ); Phần II (2 câu Đúng/Sai, 2,0đ); Phần III (4 câu trả lời ngắn, 2,0đ); Phần IV (3 câu Tự luận, 3,0đ).",
+      "Thời gian làm bài 45 phút, không kể thời gian phát đề."
+    ],
+    "questionIds": [
+      "phy11-dl-ngt1-2026-ck1-q01",
+      "phy11-dl-ngt1-2026-ck1-q02",
+      "phy11-dl-ngt1-2026-ck1-q03",
+      "phy11-dl-ngt1-2026-ck1-q04",
+      "phy11-dl-ngt1-2026-ck1-q05",
+      "phy11-dl-ngt1-2026-ck1-q06",
+      "phy11-dl-ngt1-2026-ck1-q07",
+      "phy11-dl-ngt1-2026-ck1-q08",
+      "phy11-dl-ngt1-2026-ck1-q09",
+      "phy11-dl-ngt1-2026-ck1-q10",
+      "phy11-dl-ngt1-2026-ck1-q11",
+      "phy11-dl-ngt1-2026-ck1-q12",
+      "phy11-dl-ngt1-2026-ck1-q13",
+      "phy11-dl-ngt1-2026-ck1-q14",
+      "phy11-dl-ngt1-2026-ck1-q15",
+      "phy11-dl-ngt1-2026-ck1-q16",
+      "phy11-dl-ngt1-2026-ck1-q17",
+      "phy11-dl-ngt1-2026-ck1-q18",
+      "phy11-dl-ngt1-2026-ck1-q19"
+    ],
+    "createdAt": "2026-12-25T12:35:00.000Z",
+    "dataSource": "r2",
+    "externalDataPath": "exams/grade11/physics/phy11-dl-ngt1-2026-ck1/exam.json"
+  },
+  "blueprint": {
+    "id": "phy11-blueprint-dl-ngt1-2026-ck1",
+    "subjectId": "physics",
+    "title": "Kiểm tra Cuối học kỳ I – THPT số 1 Ngô Gia Tự (Đắk Lắk, 2025–2026)",
+    "kind": "final",
+    "focus": "mixed",
+    "duration": 45,
+    "totalPoints": 10,
+    "scopeTopicIds": [
+      "phy11-t01",
+      "phy11-t02"
+    ],
+    "topicWeights": {
+      "phy11-t01": 0.34,
+      "phy11-t02": 0.66
+    },
+    "outcomeIds": [
+      "out-phy11-m1-01",
+      "out-phy11-m1-02",
+      "out-phy11-m1-03",
+      "out-phy11-m2-01",
+      "out-phy11-m2-02",
+      "out-phy11-m2-03",
+      "out-phy11-m2-05",
+      "out-phy11-m2-06",
+      "out-phy11-m2-07"
+    ],
+    "competencyWeights": {
+      "physical_cognition": 0.27,
+      "physical_application": 0.73
+    },
+    "difficultyWeights": {
+      "easy": 0.62,
+      "medium": 0.33,
+      "hard": 0.05
+    },
+    "sections": [
+      {
+        "id": "mcq",
+        "title": "Phần I. Trắc nghiệm nhiều lựa chọn",
+        "itemCount": 10,
+        "points": 3,
+        "responseType": "multiple_choice"
+      },
+      {
+        "id": "tf",
+        "title": "Phần II. Trắc nghiệm Đúng/Sai",
+        "itemCount": 2,
+        "points": 2,
+        "responseType": "true_false_cluster"
+      },
+      {
+        "id": "short",
+        "title": "Phần III. Trả lời ngắn",
+        "itemCount": 4,
+        "points": 2,
+        "responseType": "short_answer"
+      },
+      {
+        "id": "essay",
+        "title": "Phần IV. Tự luận",
+        "itemCount": 3,
+        "points": 3,
+        "responseType": "constructed_response"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "phy11-dl-ngt1-2026-ck1-q01",
+      "subjectId": "physics",
+      "topicId": "phy11-t02",
+      "questionTypeId": "phy11-qt11",
+      "content": "Phát biểu nào sau đây **SAI** khi nói về sóng điện từ",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Đắk Lắk",
+      "year": 2025,
+      "responseType": "single_choice",
+      "points": 0.3,
+      "outcomeIds": [
+        "out-phy11-m2-05"
+      ],
+      "competency": "physical_cognition",
+      "cognitiveLevel": "recognition",
+      "estimatedSeconds": 45,
+      "options": [
+        "A. Sóng điện từ là sóng ngang.",
+        "B. Sóng điện từ là điện từ trường lan truyền trong không gian.",
+        "C. Sóng Viba là sóng điện từ.",
+        "D. Sóng điện từ không lan truyền được trong chân không."
+      ],
+      "correctAnswer": "D",
+      "acceptedAnswers": [
+        "D"
+      ],
+      "validatorType": "exact"
+    },
+    {
+      "id": "phy11-dl-ngt1-2026-ck1-q02",
+      "subjectId": "physics",
+      "topicId": "phy11-t02",
+      "questionTypeId": "phy11-qt13",
+      "content": "Quan sát hình ảnh sóng dừng, hãy cho biết điểm nào là nút sóng?",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Đắk Lắk",
+      "year": 2025,
+      "responseType": "single_choice",
+      "points": 0.3,
+      "outcomeIds": [
+        "out-phy11-m2-07"
+      ],
+      "competency": "physical_cognition",
+      "cognitiveLevel": "recognition",
+      "estimatedSeconds": 45,
+      "options": [
+        "A. Điểm A.",
+        "B. Điểm B.",
+        "C. Điểm C.",
+        "D. Điểm D."
+      ],
+      "correctAnswer": "A",
+      "acceptedAnswers": [
+        "A"
+      ],
+      "validatorType": "exact",
+      "media": [
+        {
+          "id": "phy11-dl-ngt1-2026-ck1-q02-standing-wave",
+          "type": "diagram",
+          "src": "exams/grade11/physics/phy11-dl-ngt1-2026-ck1/diagrams/q02-standing-wave.webp",
+          "alt": "Hình ảnh sóng dừng gồm 3 bó sóng với 4 điểm đánh dấu A, B, C, D; điểm A nằm tại nút sóng giữa bó 1 và bó 2",
+          "caption": "Hình minh họa Câu 2",
+          "width": 406,
+          "height": 86
+        }
+      ]
+    },
+    {
+      "id": "phy11-dl-ngt1-2026-ck1-q03",
+      "subjectId": "physics",
+      "topicId": "phy11-t02",
+      "questionTypeId": "phy11-qt09",
+      "content": "Sóng ngang là loại sóng cơ trong đó các phần tử vật chất của môi trường dao động theo phương",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Đắk Lắk",
+      "year": 2025,
+      "responseType": "single_choice",
+      "points": 0.3,
+      "outcomeIds": [
+        "out-phy11-m2-03"
+      ],
+      "competency": "physical_cognition",
+      "cognitiveLevel": "recognition",
+      "estimatedSeconds": 45,
+      "options": [
+        "A. song song với phương truyền sóng.",
+        "B. nằm ngang.",
+        "C. vuông góc với phương truyền sóng.",
+        "D. nằm ngang và vuông góc với phương truyền sóng."
+      ],
+      "correctAnswer": "C",
+      "acceptedAnswers": [
+        "C"
+      ],
+      "validatorType": "exact"
+    },
+    {
+      "id": "phy11-dl-ngt1-2026-ck1-q04",
+      "subjectId": "physics",
+      "topicId": "phy11-t02",
+      "questionTypeId": "phy11-qt08",
+      "content": "Quãng đường sóng truyền đi được trong một chu kì gọi là",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Đắk Lắk",
+      "year": 2025,
+      "responseType": "single_choice",
+      "points": 0.3,
+      "outcomeIds": [
+        "out-phy11-m2-02"
+      ],
+      "competency": "physical_cognition",
+      "cognitiveLevel": "recognition",
+      "estimatedSeconds": 45,
+      "options": [
+        "A. biên độ sóng.",
+        "B. cường độ sóng.",
+        "C. bước sóng.",
+        "D. tốc độ truyền sóng."
+      ],
+      "correctAnswer": "C",
+      "acceptedAnswers": [
+        "C"
+      ],
+      "validatorType": "exact"
+    },
+    {
+      "id": "phy11-dl-ngt1-2026-ck1-q05",
+      "subjectId": "physics",
+      "topicId": "phy11-t01",
+      "questionTypeId": "phy11-qt01",
+      "content": "Một vật dao động điều hoà với tần số $2,5\\text{ Hz}$. Chu kỳ dao động của vật bằng",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Đắk Lắk",
+      "year": 2025,
+      "responseType": "single_choice",
+      "points": 0.3,
+      "outcomeIds": [
+        "out-phy11-m1-01"
+      ],
+      "competency": "physical_application",
+      "cognitiveLevel": "understanding",
+      "estimatedSeconds": 45,
+      "options": [
+        "A. $0,2\\text{ s}$.",
+        "B. $0,1\\text{ s}$.",
+        "C. $0,3\\text{ s}$.",
+        "D. $0,4\\text{ s}$."
+      ],
+      "correctAnswer": "D",
+      "acceptedAnswers": [
+        "D"
+      ],
+      "validatorType": "exact"
+    },
+    {
+      "id": "phy11-dl-ngt1-2026-ck1-q06",
+      "subjectId": "physics",
+      "topicId": "phy11-t01",
+      "questionTypeId": "phy11-qt02",
+      "content": "Trong dao động điều hoà, vận tốc biến đổi",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Đắk Lắk",
+      "year": 2025,
+      "responseType": "single_choice",
+      "points": 0.3,
+      "outcomeIds": [
+        "out-phy11-m1-02"
+      ],
+      "competency": "physical_cognition",
+      "cognitiveLevel": "recognition",
+      "estimatedSeconds": 45,
+      "options": [
+        "A. sớm pha $\\frac{\\pi}{2}$ với li độ.",
+        "B. ngược pha với li độ.",
+        "C. sớm pha $\\frac{\\pi}{2}$ với gia tốc.",
+        "D. ngược pha với gia tốc."
+      ],
+      "correctAnswer": "A",
+      "acceptedAnswers": [
+        "A"
+      ],
+      "validatorType": "exact"
+    },
+    {
+      "id": "phy11-dl-ngt1-2026-ck1-q07",
+      "subjectId": "physics",
+      "topicId": "phy11-t01",
+      "questionTypeId": "phy11-qt03",
+      "content": "Một vật nhỏ khối lượng $m$, dao động điều hòa với phương trình li độ $x = A\\cos(\\omega t + \\varphi)$. Cơ năng của vật dao động là",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Đắk Lắk",
+      "year": 2025,
+      "responseType": "single_choice",
+      "points": 0.3,
+      "outcomeIds": [
+        "out-phy11-m1-03"
+      ],
+      "competency": "physical_cognition",
+      "cognitiveLevel": "recognition",
+      "estimatedSeconds": 45,
+      "options": [
+        "A. $\\frac{1}{2}m\\omega^2 A$.",
+        "B. $\\frac{1}{2}mA^2$.",
+        "C. $m\\omega^2 A^2$.",
+        "D. $\\frac{1}{2}m\\omega^2 A^2$."
+      ],
+      "correctAnswer": "D",
+      "acceptedAnswers": [
+        "D"
+      ],
+      "validatorType": "exact"
+    },
+    {
+      "id": "phy11-dl-ngt1-2026-ck1-q08",
+      "subjectId": "physics",
+      "topicId": "phy11-t02",
+      "questionTypeId": "phy11-qt12",
+      "content": "Trong thí nghiệm Y-âng về giao thoa ánh sáng, nếu thay ánh sáng đơn sắc màu lam bằng ánh sáng đơn sắc màu vàng và giữ nguyên các điều kiện khác thì trên màn quan sát",
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "Đắk Lắk",
+      "year": 2025,
+      "responseType": "single_choice",
+      "points": 0.3,
+      "outcomeIds": [
+        "out-phy11-m2-06"
+      ],
+      "competency": "physical_cognition",
+      "cognitiveLevel": "understanding",
+      "estimatedSeconds": 60,
+      "options": [
+        "A. khoảng vân tăng lên",
+        "B. vị trí vân trung tâm thay đổi.",
+        "C. khoảng vân không thay đổi.",
+        "D. khoảng vân giảm xuống."
+      ],
+      "correctAnswer": "A",
+      "acceptedAnswers": [
+        "A"
+      ],
+      "validatorType": "exact"
+    },
+    {
+      "id": "phy11-dl-ngt1-2026-ck1-q09",
+      "subjectId": "physics",
+      "topicId": "phy11-t02",
+      "questionTypeId": "phy11-qt08",
+      "content": "Một sóng cơ có tần số $f$, truyền trên dây đàn hồi với tốc độ truyền sóng $v$ và bước sóng $\\lambda$. Hệ thức **đúng** là",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Đắk Lắk",
+      "year": 2025,
+      "responseType": "single_choice",
+      "points": 0.3,
+      "outcomeIds": [
+        "out-phy11-m2-02"
+      ],
+      "competency": "physical_cognition",
+      "cognitiveLevel": "recognition",
+      "estimatedSeconds": 45,
+      "options": [
+        "A. $v = 2\\pi f\\lambda$.",
+        "B. $v = \\frac{f}{\\lambda}$.",
+        "C. $v = \\lambda f$.",
+        "D. $v = \\frac{\\lambda}{f}$."
+      ],
+      "correctAnswer": "C",
+      "acceptedAnswers": [
+        "C"
+      ],
+      "validatorType": "exact"
+    },
+    {
+      "id": "phy11-dl-ngt1-2026-ck1-q10",
+      "subjectId": "physics",
+      "topicId": "phy11-t02",
+      "questionTypeId": "phy11-qt11",
+      "content": "Trong chân không, các bức xạ được sắp xếp theo thứ tự bước sóng giảm dần là",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Đắk Lắk",
+      "year": 2025,
+      "responseType": "single_choice",
+      "points": 0.3,
+      "outcomeIds": [
+        "out-phy11-m2-05"
+      ],
+      "competency": "physical_cognition",
+      "cognitiveLevel": "understanding",
+      "estimatedSeconds": 60,
+      "options": [
+        "A. tia hồng ngoại, ánh sáng tím, tia tử ngoại, tia X.",
+        "B. tia X, tia tử ngoại, ánh sáng tím, tia hồng ngoại.",
+        "C. tia hồng ngoại, ánh sáng tím, tia X, tia tử ngoại.",
+        "D. ánh sáng tím, tia hồng ngoại, tia tử ngoại, tia X."
+      ],
+      "correctAnswer": "A",
+      "acceptedAnswers": [
+        "A"
+      ],
+      "validatorType": "exact"
+    },
+    {
+      "id": "phy11-dl-ngt1-2026-ck1-q11",
+      "subjectId": "physics",
+      "topicId": "phy11-t01",
+      "questionTypeId": "phy11-qt01",
+      "content": "Cho vật dao động điều hoà có đồ thị li độ - thời gian như hình vẽ",
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "Đắk Lắk",
+      "year": 2025,
+      "responseType": "true_false_cluster",
+      "points": 1,
+      "outcomeIds": [
+        "out-phy11-m1-01"
+      ],
+      "competency": "physical_application",
+      "cognitiveLevel": "understanding",
+      "estimatedSeconds": 180,
+      "correctAnswer": "a: S; b: Đ; c: S; d: Đ",
+      "acceptedAnswers": [
+        "a: S; b: Đ; c: S; d: Đ",
+        "SĐSĐ",
+        "SDSD"
+      ],
+      "validatorType": "exact",
+      "answerSchema": {
+        "type": "true-false-cluster",
+        "proofImageRequired": false,
+        "autoCheckMode": "exact",
+        "scoringMode": "per_field",
+        "fieldWeights": {
+          "a": 1,
+          "b": 1,
+          "c": 1,
+          "d": 1
+        },
+        "fields": [
+          {
+            "key": "a",
+            "label": "a) Biên độ dao động $A = -6\\text{ cm}$.",
+            "valueType": "choice",
+            "required": true
+          },
+          {
+            "key": "b",
+            "label": "b) Tần số $f = 2,5\\text{ Hz}$.",
+            "valueType": "choice",
+            "required": true
+          },
+          {
+            "key": "c",
+            "label": "c) Tại $t = 0$, vật đang ở vị trí cân bằng theo chiều âm.",
+            "valueType": "choice",
+            "required": true
+          },
+          {
+            "key": "d",
+            "label": "d) Chiều dài quỹ đạo dao động là $12\\text{ cm}$.",
+            "valueType": "choice",
+            "required": true
+          }
+        ]
+      },
+      "correctFinalAnswer": {
+        "a": "S",
+        "b": "Đ",
+        "c": "S",
+        "d": "Đ"
+      },
+      "acceptedFinalAnswers": [
+        {
+          "a": "S",
+          "b": "Đ",
+          "c": "S",
+          "d": "Đ"
+        },
+        {
+          "a": "S",
+          "b": "D",
+          "c": "S",
+          "d": "D"
+        }
+      ],
+      "media": [
+        {
+          "id": "phy11-dl-ngt1-2026-ck1-q11-xt-graph",
+          "type": "diagram",
+          "src": "exams/grade11/physics/phy11-dl-ngt1-2026-ck1/diagrams/q11-xt-graph.webp",
+          "alt": "Đồ thị li độ x (cm) theo thời gian t (s) có biên độ 6 cm, tại t = 0 ở +6 cm và tại t = 0,2 s ở -6 cm",
+          "caption": "Đồ thị li độ – thời gian Phần II Câu 1",
+          "width": 399,
+          "height": 189
+        }
+      ]
+    },
+    {
+      "id": "phy11-dl-ngt1-2026-ck1-q12",
+      "subjectId": "physics",
+      "topicId": "phy11-t02",
+      "questionTypeId": "phy11-qt07",
+      "content": "Một sóng cơ truyền trên mặt nước có đồ thị biểu diễn sự phụ thuộc của li độ $u$ theo phương truyền sóng $Ox$ như hình vẽ. Tần số sóng bằng $10\\text{ Hz}$.",
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "Đắk Lắk",
+      "year": 2025,
+      "responseType": "true_false_cluster",
+      "points": 1,
+      "outcomeIds": [
+        "out-phy11-m2-01"
+      ],
+      "competency": "physical_application",
+      "cognitiveLevel": "understanding",
+      "estimatedSeconds": 180,
+      "correctAnswer": "a: Đ; b: S; c: Đ; d: S",
+      "acceptedAnswers": [
+        "a: Đ; b: S; c: Đ; d: S",
+        "ĐSĐS",
+        "DSDS"
+      ],
+      "validatorType": "exact",
+      "answerSchema": {
+        "type": "true-false-cluster",
+        "proofImageRequired": false,
+        "autoCheckMode": "exact",
+        "scoringMode": "per_field",
+        "fieldWeights": {
+          "a": 1,
+          "b": 1,
+          "c": 1,
+          "d": 1
+        },
+        "fields": [
+          {
+            "key": "a",
+            "label": "a) Sóng cơ truyền trên mặt nước là sóng ngang.",
+            "valueType": "choice",
+            "required": true
+          },
+          {
+            "key": "b",
+            "label": "b) Khoảng cách giữa 5 ngọn sóng liên tiếp $120\\text{ cm}$.",
+            "valueType": "choice",
+            "required": true
+          },
+          {
+            "key": "c",
+            "label": "c) Bước sóng của sóng này bằng $24\\text{ cm}$.",
+            "valueType": "choice",
+            "required": true
+          },
+          {
+            "key": "d",
+            "label": "d) Tốc độ dao động lớn nhất của các phần tử sóng là $240\\text{ cm/s}$.",
+            "valueType": "choice",
+            "required": true
+          }
+        ]
+      },
+      "correctFinalAnswer": {
+        "a": "Đ",
+        "b": "S",
+        "c": "Đ",
+        "d": "S"
+      },
+      "acceptedFinalAnswers": [
+        {
+          "a": "Đ",
+          "b": "S",
+          "c": "Đ",
+          "d": "S"
+        },
+        {
+          "a": "D",
+          "b": "S",
+          "c": "D",
+          "d": "S"
+        }
+      ],
+      "media": [
+        {
+          "id": "phy11-dl-ngt1-2026-ck1-q12-ux-graph",
+          "type": "diagram",
+          "src": "exams/grade11/physics/phy11-dl-ngt1-2026-ck1/diagrams/q12-ux-graph.webp",
+          "alt": "Đồ thị li độ u (cm) theo vị trí x (cm) có đỉnh sóng tại x = 8 cm (u = 4 cm) và đáy sóng kế tiếp tại x = 20 cm (u = -4 cm)",
+          "caption": "Đồ thị li độ – vị trí Phần II Câu 2",
+          "width": 342,
+          "height": 218
+        }
+      ]
+    },
+    {
+      "id": "phy11-dl-ngt1-2026-ck1-q13",
+      "subjectId": "physics",
+      "topicId": "phy11-t01",
+      "questionTypeId": "phy11-qt02",
+      "content": "Một vật dao động điều hòa với phương trình $x = 8\\cos(5t)$ (cm) ($t$ tính bằng s). Tốc độ của vật khi đi qua vị trí cân bằng là bao nhiêu cm/s? *(làm tròn kết quả đến chữ số hàng đơn vị)*.",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Đắk Lắk",
+      "year": 2025,
+      "responseType": "short_answer",
+      "points": 0.5,
+      "outcomeIds": [
+        "out-phy11-m1-02"
+      ],
+      "competency": "physical_application",
+      "cognitiveLevel": "application",
+      "estimatedSeconds": 90,
+      "correctAnswer": "40",
+      "acceptedAnswers": [
+        "40"
+      ],
+      "validatorType": "number"
+    },
+    {
+      "id": "phy11-dl-ngt1-2026-ck1-q14",
+      "subjectId": "physics",
+      "topicId": "phy11-t02",
+      "questionTypeId": "phy11-qt07",
+      "content": "Một sóng hình sin được mô tả (như hình vẽ). Bước sóng của sóng là bao nhiêu cm? *(làm tròn kết quả đến chữ số hàng đơn vị)*.",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Đắk Lắk",
+      "year": 2025,
+      "responseType": "short_answer",
+      "points": 0.5,
+      "outcomeIds": [
+        "out-phy11-m2-01"
+      ],
+      "competency": "physical_application",
+      "cognitiveLevel": "understanding",
+      "estimatedSeconds": 90,
+      "correctAnswer": "50",
+      "acceptedAnswers": [
+        "50"
+      ],
+      "validatorType": "number",
+      "media": [
+        {
+          "id": "phy11-dl-ngt1-2026-ck1-q14-wave-graph",
+          "type": "diagram",
+          "src": "exams/grade11/physics/phy11-dl-ngt1-2026-ck1/diagrams/q14-wave-graph.webp",
+          "alt": "Đồ thị sóng hình sin u (cm) theo x (cm) có các đỉnh tại x = 0, 50, 100 cm và các đáy tại x = 25, 75 cm, biên độ 6 cm",
+          "caption": "Đồ thị sóng hình sin Phần III Câu 2",
+          "width": 478,
+          "height": 212
+        }
+      ]
+    },
+    {
+      "id": "phy11-dl-ngt1-2026-ck1-q15",
+      "subjectId": "physics",
+      "topicId": "phy11-t02",
+      "questionTypeId": "phy11-qt12",
+      "content": "Trong thí nghiệm Y-âng về giao thoa ánh sáng, khoảng cách giữa 5 vân sáng liên tiếp là $3,6\\text{ mm}$. Hỏi khoảng vân $i$ bằng bao nhiêu mm? *(làm tròn kết quả đến chữ số hàng phần chục)*.",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Đắk Lắk",
+      "year": 2025,
+      "responseType": "short_answer",
+      "points": 0.5,
+      "outcomeIds": [
+        "out-phy11-m2-06"
+      ],
+      "competency": "physical_application",
+      "cognitiveLevel": "understanding",
+      "estimatedSeconds": 90,
+      "correctAnswer": "0.9",
+      "acceptedAnswers": [
+        "0.9",
+        "0,9"
+      ],
+      "validatorType": "number"
+    },
+    {
+      "id": "phy11-dl-ngt1-2026-ck1-q16",
+      "subjectId": "physics",
+      "topicId": "phy11-t02",
+      "questionTypeId": "phy11-qt12",
+      "content": "Trong thí nghiệm Y-âng về giao thoa ánh sáng, nguồn S phát ánh sáng đơn sắc có bước sóng $\\lambda$, người ta đặt màn quan sát cách mặt phẳng 2 khe 1 khoảng $D$ thì khoảng vân là $1,8\\text{ mm}$. Khi khoảng cách từ màn quan sát đến mặt phẳng hai khe lần lượt là $D - \\Delta D$ và $D + \\Delta D$ thì khoảng vân thu được trên màn tương ứng là $i$ và $2i$. Khi khoảng cách từ màn quan sát đến mặt phẳng hai khe là $D + 2\\Delta D$ thì khoảng vân trên màn là bao nhiêu mm?",
+      "difficulty": "hard",
+      "sourceType": "official_exam",
+      "province": "Đắk Lắk",
+      "year": 2025,
+      "responseType": "short_answer",
+      "points": 0.5,
+      "outcomeIds": [
+        "out-phy11-m2-06"
+      ],
+      "competency": "physical_application",
+      "cognitiveLevel": "application",
+      "estimatedSeconds": 180,
+      "correctAnswer": "3",
+      "acceptedAnswers": [
+        "3"
+      ],
+      "validatorType": "number"
+    },
+    {
+      "id": "phy11-dl-ngt1-2026-ck1-q17",
+      "subjectId": "physics",
+      "topicId": "phy11-t02",
+      "questionTypeId": "phy11-qt08",
+      "content": "**Câu 1 (1,0 điểm).** Một sóng âm có tần số $200\\text{ Hz}$ lan truyền trong môi trường nước với vận tốc $400\\text{ m/s}$. Hỏi bước sóng của sóng này lan truyền trong nước bằng bao nhiêu mét?",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Đắk Lắk",
+      "year": 2025,
+      "responseType": "constructed_response",
+      "points": 1,
+      "outcomeIds": [
+        "out-phy11-m2-02"
+      ],
+      "competency": "physical_application",
+      "cognitiveLevel": "understanding",
+      "estimatedSeconds": 180,
+      "correctAnswer": "$\\lambda = 2\\text{ m}$.",
+      "acceptedAnswers": [
+        "$\\lambda = 2\\text{ m}$."
+      ],
+      "validatorType": "manual"
+    },
+    {
+      "id": "phy11-dl-ngt1-2026-ck1-q18",
+      "subjectId": "physics",
+      "topicId": "phy11-t01",
+      "questionTypeId": "phy11-qt02",
+      "content": "**Câu 2 (1,0 điểm).** Một vật dao động điều hòa có phương trình dao động $x = 5\\cos(10t)\\text{ cm}$. Xác định độ lớn gia tốc cực đại của vật theo đơn vị $\\text{cm/s}^2$?",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Đắk Lắk",
+      "year": 2025,
+      "responseType": "constructed_response",
+      "points": 1,
+      "outcomeIds": [
+        "out-phy11-m1-02"
+      ],
+      "competency": "physical_application",
+      "cognitiveLevel": "understanding",
+      "estimatedSeconds": 180,
+      "correctAnswer": "$|a_{\\max}| = 500\\text{ cm/s}^2$.",
+      "acceptedAnswers": [
+        "$|a_{\\max}| = 500\\text{ cm/s}^2$."
+      ],
+      "validatorType": "manual"
+    },
+    {
+      "id": "phy11-dl-ngt1-2026-ck1-q19",
+      "subjectId": "physics",
+      "topicId": "phy11-t02",
+      "questionTypeId": "phy11-qt13",
+      "content": "**Câu 3 (1,0 điểm).** Một sợi dây dài với hai đầu A và B cách nhau $0,9\\text{ m}$ được giữ cố định. Khi có sóng dừng trên dây ta thu được hình ảnh như hình.\n\nHỏi bước sóng trên dây bằng bao nhiêu m?",
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "Đắk Lắk",
+      "year": 2025,
+      "responseType": "constructed_response",
+      "points": 1,
+      "outcomeIds": [
+        "out-phy11-m2-07"
+      ],
+      "competency": "physical_application",
+      "cognitiveLevel": "application",
+      "estimatedSeconds": 240,
+      "correctAnswer": "$\\lambda = 0,6\\text{ m}$.",
+      "acceptedAnswers": [
+        "$\\lambda = 0,6\\text{ m}$."
+      ],
+      "validatorType": "manual",
+      "media": [
+        {
+          "id": "phy11-dl-ngt1-2026-ck1-q19-standing-wave",
+          "type": "diagram",
+          "src": "exams/grade11/physics/phy11-dl-ngt1-2026-ck1/diagrams/q19-standing-wave.webp",
+          "alt": "Hình ảnh sóng dừng trên sợi dây hai đầu A và B cố định có 3 bó sóng",
+          "caption": "Hình minh họa Phần IV Câu 3",
+          "width": 396,
+          "height": 151
+        }
+      ]
+    }
+  ],
+  "solutions": [
+    {
+      "id": "sol-phy11-dl-ngt1-2026-ck1-q01",
+      "questionId": "phy11-dl-ngt1-2026-ck1-q01",
+      "recognition": "Tính chất cơ bản của sóng điện từ.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Lời giải",
+          "explanation": "Sóng điện từ là điện từ trường lan truyền trong không gian, là sóng ngang và truyền được cả trong chân không (với tốc độ $c \\approx 3 \\cdot 10^8\\text{ m/s}$). Sóng vi ba thuộc thang sóng điện từ. Do đó phát biểu D sai."
+        }
+      ],
+      "finalAnswer": "D"
+    },
+    {
+      "id": "sol-phy11-dl-ngt1-2026-ck1-q02",
+      "questionId": "phy11-dl-ngt1-2026-ck1-q02",
+      "recognition": "Nút sóng là điểm đứng yên (biên độ dao động bằng $0$) trên dây có sóng dừng.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Lời giải",
+          "explanation": "Quan sát hình vẽ sóng dừng gồm 3 bó sóng, điểm A nằm đúng tại vị trí nút sóng giữa bó thứ nhất và bó thứ hai. Các điểm B, C, D đều nằm trên nhánh biên dao động của các bó sóng nên không phải nút sóng."
+        }
+      ],
+      "finalAnswer": "A"
+    },
+    {
+      "id": "sol-phy11-dl-ngt1-2026-ck1-q03",
+      "questionId": "phy11-dl-ngt1-2026-ck1-q03",
+      "recognition": "Định nghĩa sóng ngang.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Lời giải",
+          "explanation": "Sóng ngang là sóng cơ trong đó các phần tử của môi trường dao động theo phương vuông góc với phương truyền sóng."
+        }
+      ],
+      "finalAnswer": "C"
+    },
+    {
+      "id": "sol-phy11-dl-ngt1-2026-ck1-q04",
+      "questionId": "phy11-dl-ngt1-2026-ck1-q04",
+      "recognition": "Định nghĩa bước sóng $\\lambda = vT$.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Lời giải",
+          "explanation": "Bước sóng là quãng đường sóng truyền đi được trong một chu kì."
+        }
+      ],
+      "finalAnswer": "C"
+    },
+    {
+      "id": "sol-phy11-dl-ngt1-2026-ck1-q05",
+      "questionId": "phy11-dl-ngt1-2026-ck1-q05",
+      "recognition": "Liên hệ giữa chu kì và tần số: $T = \\frac{1}{f}$.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Lời giải",
+          "explanation": "Chu kì dao động của vật là $T = \\frac{1}{f} = \\frac{1}{2,5} = 0,4\\text{ s}$."
+        }
+      ],
+      "finalAnswer": "D"
+    },
+    {
+      "id": "sol-phy11-dl-ngt1-2026-ck1-q06",
+      "questionId": "phy11-dl-ngt1-2026-ck1-q06",
+      "recognition": "Độ lệch pha giữa li độ $x$, vận tốc $v$ và gia tốc $a$ trong dao động điều hòa.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Lời giải",
+          "explanation": "Với $x = A\\cos(\\omega t + \\varphi)$ thì $v = x' = \\omega A\\cos\\left(\\omega t + \\varphi + \\frac{\\pi}{2}\\right)$ và $a = v' = \\omega^2 A\\cos(\\omega t + \\varphi + \\pi)$. Vậy vận tốc sớm pha $\\frac{\\pi}{2}$ so với li độ (và trễ pha $\\frac{\\pi}{2}$ so với gia tốc)."
+        }
+      ],
+      "finalAnswer": "A"
+    },
+    {
+      "id": "sol-phy11-dl-ngt1-2026-ck1-q07",
+      "questionId": "phy11-dl-ngt1-2026-ck1-q07",
+      "recognition": "Công thức tính cơ năng của vật dao động điều hòa.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Lời giải",
+          "explanation": "Cơ năng của vật dao động điều hòa là $W = \\frac{1}{2}mv_{\\max}^2 = \\frac{1}{2}m\\omega^2 A^2$."
+        }
+      ],
+      "finalAnswer": "D"
+    },
+    {
+      "id": "sol-phy11-dl-ngt1-2026-ck1-q08",
+      "questionId": "phy11-dl-ngt1-2026-ck1-q08",
+      "recognition": "Công thức khoảng vân $i = \\frac{\\lambda D}{a}$ và so sánh bước sóng ánh sáng màu lam với màu vàng.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Lời giải",
+          "explanation": "Trong ánh sáng nhìn thấy, bước sóng màu vàng lớn hơn bước sóng màu lam ($\\lambda_{\\text{vàng}} > \\lambda_{\\text{lam}}$). Vì $i = \\frac{\\lambda D}{a}$ tỉ lệ thuận với $\\lambda$ nên khi giữ nguyên $D$ và $a$, khoảng vân tăng lên. Vị trí vân trung tâm luôn không đổi."
+        }
+      ],
+      "finalAnswer": "A"
+    },
+    {
+      "id": "sol-phy11-dl-ngt1-2026-ck1-q09",
+      "questionId": "phy11-dl-ngt1-2026-ck1-q09",
+      "recognition": "Hệ thức cơ bản giữa tốc độ truyền sóng, bước sóng và tần số.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Lời giải",
+          "explanation": "Ta có $\\lambda = vT = \\frac{v}{f} \\Rightarrow v = \\lambda f$."
+        }
+      ],
+      "finalAnswer": "C"
+    },
+    {
+      "id": "sol-phy11-dl-ngt1-2026-ck1-q10",
+      "questionId": "phy11-dl-ngt1-2026-ck1-q10",
+      "recognition": "Thứ tự các bức xạ trong thang sóng điện từ.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Lời giải",
+          "explanation": "Theo thứ tự bước sóng giảm dần (tần số tăng dần) trong chân không: tia hồng ngoại $>$ ánh sáng tím $>$ tia tử ngoại $>$ tia X."
+        }
+      ],
+      "finalAnswer": "A"
+    },
+    {
+      "id": "sol-phy11-dl-ngt1-2026-ck1-q11",
+      "questionId": "phy11-dl-ngt1-2026-ck1-q11",
+      "recognition": "Đọc các đại lượng đặc trưng từ đồ thị li độ – thời gian $x$–$t$.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Ý a) — Sai",
+          "explanation": "Biên độ dao động luôn là đại lượng dương. Từ đồ thị ta có $A = 6\\text{ cm}$, không phải $-6\\text{ cm}$."
+        },
+        {
+          "order": 2,
+          "title": "Ý b) — Đúng",
+          "explanation": "Từ $t = 0$ ($x = +6\\text{ cm}$) đến $t = 0,2\\text{ s}$ ($x = -6\\text{ cm}$) là nửa chu kì: $\\frac{T}{2} = 0,2\\text{ s} \\Rightarrow T = 0,4\\text{ s}$. Suy ra tần số $f = \\frac{1}{T} = \\frac{1}{0,4} = 2,5\\text{ Hz}$."
+        },
+        {
+          "order": 3,
+          "title": "Ý c) — Sai",
+          "explanation": "Tại $t = 0$, đồ thị có $x = +6\\text{ cm} = +A$, nên vật đang ở vị trí biên dương (không phải vị trí cân bằng)."
+        },
+        {
+          "order": 4,
+          "title": "Ý d) — Đúng",
+          "explanation": "Chiều dài quỹ đạo dao động là $L = 2A = 2 \\cdot 6 = 12\\text{ cm}$."
+        }
+      ],
+      "finalAnswer": "a: S; b: Đ; c: S; d: Đ"
+    },
+    {
+      "id": "sol-phy11-dl-ngt1-2026-ck1-q12",
+      "questionId": "phy11-dl-ngt1-2026-ck1-q12",
+      "recognition": "Đọc biên độ $A$ và bước sóng $\\lambda$ từ đồ thị $u$–$x$, phân biệt tốc độ truyền sóng $v$ và tốc độ dao động cực đại $v_{\\max}$.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Ý a) — Đúng",
+          "explanation": "Theo chương trình Vật lí 11, sóng cơ truyền trên mặt nước được xem là sóng ngang (các phần tử nước dao động theo phương thẳng đứng, vuông góc với phương truyền sóng nằm ngang)."
+        },
+        {
+          "order": 2,
+          "title": "Ý b) — Sai",
+          "explanation": "Khoảng cách giữa $5$ ngọn sóng liên tiếp là $4\\lambda = 4 \\cdot 24 = 96\\text{ cm}$, không phải $120\\text{ cm}$."
+        },
+        {
+          "order": 3,
+          "title": "Ý c) — Đúng",
+          "explanation": "Trên đồ thị, từ đỉnh sóng tại $x = 8\\text{ cm}$ đến đáy sóng kế tiếp tại $x = 20\\text{ cm}$ ứng với nửa bước sóng: $\\frac{\\lambda}{2} = 20 - 8 = 12\\text{ cm} \\Rightarrow \\lambda = 24\\text{ cm}$."
+        },
+        {
+          "order": 4,
+          "title": "Ý d) — Sai",
+          "explanation": "Tốc độ dao động cực đại của phần tử môi trường là $v_{\\max} = \\omega A = 2\\pi f A = 2\\pi \\cdot 10 \\cdot 4 = 80\\pi \\approx 251,3\\text{ cm/s}$. Giá trị $240\\text{ cm/s} = \\lambda f$ là tốc độ truyền sóng, không phải tốc độ dao động cực đại."
+        }
+      ],
+      "finalAnswer": "a: Đ; b: S; c: Đ; d: S"
+    },
+    {
+      "id": "sol-phy11-dl-ngt1-2026-ck1-q13",
+      "questionId": "phy11-dl-ngt1-2026-ck1-q13",
+      "recognition": "Khi qua vị trí cân bằng, vật đạt tốc độ cực đại $v_{\\max} = \\omega A$.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Lời giải",
+          "explanation": "Từ phương trình $x = 8\\cos(5t)\\text{ (cm)}$, ta đọc được $A = 8\\text{ cm}$ và $\\omega = 5\\text{ rad/s}$. Tốc độ của vật khi đi qua vị trí cân bằng là $v_{\\max} = \\omega A = 5 \\cdot 8 = 40\\text{ cm/s}$."
+        }
+      ],
+      "finalAnswer": "40"
+    },
+    {
+      "id": "sol-phy11-dl-ngt1-2026-ck1-q14",
+      "questionId": "phy11-dl-ngt1-2026-ck1-q14",
+      "recognition": "Trên đồ thị $u$–$x$, bước sóng là khoảng cách giữa hai đỉnh sóng liên tiếp.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Lời giải",
+          "explanation": "Quan sát đồ thị $u$–$x$, hai đỉnh sóng liên tiếp nằm tại $x = 0\\text{ cm}$ và $x = 50\\text{ cm}$ (cũng như $x = 50\\text{ cm}$ và $x = 100\\text{ cm}$). Vậy bước sóng là $\\lambda = 50 - 0 = 50\\text{ cm}$."
+        }
+      ],
+      "finalAnswer": "50"
+    },
+    {
+      "id": "sol-phy11-dl-ngt1-2026-ck1-q15",
+      "questionId": "phy11-dl-ngt1-2026-ck1-q15",
+      "recognition": "Khoảng cách giữa $n$ vân sáng liên tiếp bằng $(n - 1)i$.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Lời giải",
+          "explanation": "Khoảng cách giữa $5$ vân sáng liên tiếp là $(5 - 1)i = 4i = 3,6\\text{ mm}$. Suy ra khoảng vân $i = \\frac{3,6}{4} = 0,9\\text{ mm}$."
+        }
+      ],
+      "finalAnswer": "0.9"
+    },
+    {
+      "id": "sol-phy11-dl-ngt1-2026-ck1-q16",
+      "questionId": "phy11-dl-ngt1-2026-ck1-q16",
+      "recognition": "Khoảng vân $i = \\frac{\\lambda D}{a}$ tỉ lệ thuận với khoảng cách $D$ từ hai khe đến màn.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Bước 1: Tìm $\\Delta D$ theo $D$",
+          "explanation": "Ta có $i = \\frac{\\lambda(D - \\Delta D)}{a}$ và $2i = \\frac{\\lambda(D + \\Delta D)}{a}$. Chia hai vế thu được $\\frac{D + \\Delta D}{D - \\Delta D} = 2 \\Rightarrow D + \\Delta D = 2D - 2\\Delta D \\Rightarrow \\Delta D = \\frac{D}{3}$."
+        },
+        {
+          "order": 2,
+          "title": "Bước 2: Tính khoảng vân mới",
+          "explanation": "Khi khoảng cách màn là $D + 2\\Delta D = D + \\frac{2D}{3} = \\frac{5}{3}D$, khoảng vân mới là $i' = \\frac{5}{3} \\cdot \\frac{\\lambda D}{a} = \\frac{5}{3} \\cdot 1,8 = 3\\text{ mm}$."
+        }
+      ],
+      "finalAnswer": "3"
+    },
+    {
+      "id": "sol-phy11-dl-ngt1-2026-ck1-q17",
+      "questionId": "phy11-dl-ngt1-2026-ck1-q17",
+      "recognition": "Áp dụng công thức tính bước sóng $\\lambda = \\frac{v}{f}$ theo số liệu đề bài.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Công thức (0,5 điểm)",
+          "explanation": "Ta có công thức tính bước sóng: $\\lambda = \\frac{v}{f}$."
+        },
+        {
+          "order": 2,
+          "title": "Thay số (0,5 điểm)",
+          "explanation": "Áp dụng với $v = 400\\text{ m/s}$ và $f = 200\\text{ Hz}$: $\\lambda = \\frac{400}{200} = 2\\text{ m}$."
+        }
+      ],
+      "finalAnswer": "$\\lambda = 2\\text{ m}$.",
+      "rubric": [
+        {
+          "id": "dlngt1-26-tl1a",
+          "description": "Nêu đúng công thức tính bước sóng $\\lambda = \\frac{v}{f}$",
+          "points": 0.5,
+          "evidence": [
+            "lambda = v/f",
+            "v/f"
+          ]
+        },
+        {
+          "id": "dlngt1-26-tl1b",
+          "description": "Thay số và tính đúng $\\lambda = \\frac{400}{200} = 2\\text{ m}$",
+          "points": 0.5,
+          "evidence": [
+            "2 m",
+            "2m"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sol-phy11-dl-ngt1-2026-ck1-q18",
+      "questionId": "phy11-dl-ngt1-2026-ck1-q18",
+      "recognition": "Đọc $A, \\omega$ từ phương trình dao động và tính $|a_{\\max}| = \\omega^2 A$.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Công thức (0,5 điểm)",
+          "explanation": "Từ phương trình $x = 5\\cos(10t)\\text{ cm}$, ta có $A = 5\\text{ cm}$, $\\omega = 10\\text{ rad/s}$. Công thức tính độ lớn gia tốc cực đại: $|a_{\\max}| = \\omega^2 A$."
+        },
+        {
+          "order": 2,
+          "title": "Thay số (0,5 điểm)",
+          "explanation": "Áp dụng: $|a_{\\max}| = 10^2 \\cdot 5 = 500\\text{ cm/s}^2$."
+        }
+      ],
+      "finalAnswer": "$|a_{\\max}| = 500\\text{ cm/s}^2$.",
+      "rubric": [
+        {
+          "id": "dlngt1-26-tl2a",
+          "description": "Viết đúng công thức độ lớn gia tốc cực đại $|a_{\\max}| = \\omega^2 A$",
+          "points": 0.5,
+          "evidence": [
+            "omega^2",
+            "a_max"
+          ]
+        },
+        {
+          "id": "dlngt1-26-tl2b",
+          "description": "Thay số và tính đúng $|a_{\\max}| = 10^2 \\cdot 5 = 500\\text{ cm/s}^2$",
+          "points": 0.5,
+          "evidence": [
+            "500"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sol-phy11-dl-ngt1-2026-ck1-q19",
+      "questionId": "phy11-dl-ngt1-2026-ck1-q19",
+      "recognition": "Điều kiện sóng dừng trên dây hai đầu cố định $L = n\\frac{\\lambda}{2}$ với $n$ là số bó sóng.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Xác định số bó sóng và công thức (0,5 điểm)",
+          "explanation": "Quan sát hình vẽ ta thấy trên dây có $3$ bó sóng ($n = 3$). Áp dụng điều kiện sóng dừng hai đầu cố định: $L = n\\frac{\\lambda}{2} = 3\\frac{\\lambda}{2}$."
+        },
+        {
+          "order": 2,
+          "title": "Tính bước sóng (0,5 điểm)",
+          "explanation": "Suy ra bước sóng $\\lambda = \\frac{2L}{3} = \\frac{2 \\cdot 0,9}{3} = 0,6\\text{ m}$."
+        }
+      ],
+      "finalAnswer": "$\\lambda = 0,6\\text{ m}$.",
+      "rubric": [
+        {
+          "id": "dlngt1-26-tl3a",
+          "description": "Xác định đúng trên dây có $3$ bó sóng ($n = 3$) và viết đúng công thức $L = n\\frac{\\lambda}{2}$",
+          "points": 0.5,
+          "evidence": [
+            "3 bó sóng",
+            "n = 3"
+          ]
+        },
+        {
+          "id": "dlngt1-26-tl3b",
+          "description": "Biến đổi và tính đúng $\\lambda = \\frac{2L}{3} = \\frac{2 \\cdot 0,9}{3} = 0,6\\text{ m}$",
+          "points": 0.5,
+          "evidence": [
+            "0,6",
+            "0.6"
+          ]
+        }
+      ]
+    }
+  ]
+}
