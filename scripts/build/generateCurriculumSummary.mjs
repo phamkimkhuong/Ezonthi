@@ -16,8 +16,7 @@ const COURSE_SOURCES = [
   { route: '/lop-10/hoa-hoc/', grade: 'grade10', subject: 'chemistry', modPath: '/src/data/grade10/chemistry/topics.ts', topicExport: 'g10ChemistryTopics' },
   { route: '/lop-10/sinh-hoc/', grade: 'grade10', subject: 'biology', modPath: '/src/data/grade10/biology/topics.ts', topicExport: 'g10BiologyTopics' },
   { route: '/lop-10/lich-su/', grade: 'grade10', subject: 'history', modPath: '/src/data/grade10/history/topics.ts', topicExport: 'g10HistoryTopics' },
-  // Toán 11: đọc từ g11MathCourse.modules để lấy đủ 9/9 chương (topics.ts hiện thiếu module 3–9).
-  { route: '/lop-11/toan/', grade: 'grade11', subject: 'math', modPath: '/src/data/grade11/math/course.ts', courseExport: 'g11MathCourse' },
+  { route: '/lop-11/toan/', grade: 'grade11', subject: 'math', modPath: '/src/data/grade11/math/topics.ts', topicExport: 'g11MathTopics' },
   { route: '/lop-11/vat-ly/', grade: 'grade11', subject: 'physics', modPath: '/src/data/grade11/physics/topics.ts', topicExport: 'g11PhysicsTopics' },
   { route: '/lop-11/hoa-hoc/', grade: 'grade11', subject: 'chemistry', modPath: '/src/data/grade11/chemistry/topics.ts', topicExport: 'g11ChemistryTopics' },
   { route: '/lop-11/tieng-anh/', grade: 'grade11', subject: 'english', modPath: '/src/data/grade11/english/topics.ts', topicExport: 'g11EnglishTopics' },

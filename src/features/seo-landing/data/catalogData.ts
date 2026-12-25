@@ -37,7 +37,7 @@ export const REAL_PLATFORM_STATS = {
   totalOfficialExams: 127,
   totalOfficialQuestions: 3289,
   totalDiagrams: 405,
-  totalQuestionTypes: 632,
+  totalQuestionTypes: 658,
   grade10Exams: 84,
   grade10Questions: 2085,
   grade11Exams: 20,
