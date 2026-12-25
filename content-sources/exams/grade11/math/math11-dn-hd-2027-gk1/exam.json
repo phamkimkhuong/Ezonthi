@@ -1,0 +1,1384 @@
+{
+  "schemaVersion": "1.0.0",
+  "exam": {
+    "id": "math11-dn-hd-2027-gk1",
+    "subjectId": "math",
+    "title": "Kiểm tra Giữa học kỳ I",
+    "duration": 90,
+    "kind": "midterm",
+    "semester": 1,
+    "focus": "mixed",
+    "province": "Đồng Nai",
+    "sourceOrganization": "THPT Hoàng Diệu",
+    "academicYear": "2026–2027",
+    "examOrigin": "official_reference",
+    "seriesOrder": 6,
+    "scopeTopicIds": [
+      "math11-t01",
+      "math11-t02",
+      "math11-t04"
+    ],
+    "totalPoints": 10,
+    "formCode": "2701",
+    "blueprintId": "math11-blueprint-dn-hd-2027-gk1",
+    "assessmentVersion": "1.0.0",
+    "resultReleasePolicy": "after_submit",
+    "sourceDocuments": [
+      {
+        "id": "page-1",
+        "label": "Trang 1",
+        "path": "exams/grade11/math/math11-dn-hd-2027-gk1/page-1.webp",
+        "kind": "exam_page",
+        "pageNumber": 1
+      },
+      {
+        "id": "page-2",
+        "label": "Trang 2",
+        "path": "exams/grade11/math/math11-dn-hd-2027-gk1/page-2.webp",
+        "kind": "exam_page",
+        "pageNumber": 2
+      },
+      {
+        "id": "page-3",
+        "label": "Trang 3",
+        "path": "exams/grade11/math/math11-dn-hd-2027-gk1/page-3.webp",
+        "kind": "exam_page",
+        "pageNumber": 3
+      }
+    ],
+    "instructions": [
+      "Đề kiểm tra Giữa học kỳ I năm học 2026–2027 của trường THPT Hoàng Diệu (Đồng Nai) – Mã đề 2701.",
+      "Cấu trúc gồm 4 phần: Phần I (12 câu nhiều lựa chọn, 3,0đ); Phần II (2 câu Đúng/Sai, 2,0đ); Phần III (4 câu trả lời ngắn, 2,0đ); Phần IV (3 câu tự luận, 3,0đ).",
+      "Thời gian làm bài 90 phút, không kể thời gian phát đề."
+    ],
+    "questionIds": [
+      "math11-dn-hd-2027-gk1-q01",
+      "math11-dn-hd-2027-gk1-q02",
+      "math11-dn-hd-2027-gk1-q03",
+      "math11-dn-hd-2027-gk1-q04",
+      "math11-dn-hd-2027-gk1-q05",
+      "math11-dn-hd-2027-gk1-q06",
+      "math11-dn-hd-2027-gk1-q07",
+      "math11-dn-hd-2027-gk1-q08",
+      "math11-dn-hd-2027-gk1-q09",
+      "math11-dn-hd-2027-gk1-q10",
+      "math11-dn-hd-2027-gk1-q11",
+      "math11-dn-hd-2027-gk1-q12",
+      "math11-dn-hd-2027-gk1-q13",
+      "math11-dn-hd-2027-gk1-q14",
+      "math11-dn-hd-2027-gk1-q15",
+      "math11-dn-hd-2027-gk1-q16",
+      "math11-dn-hd-2027-gk1-q17",
+      "math11-dn-hd-2027-gk1-q18",
+      "math11-dn-hd-2027-gk1-q19",
+      "math11-dn-hd-2027-gk1-q20",
+      "math11-dn-hd-2027-gk1-q21"
+    ],
+    "createdAt": "2026-12-25T12:00:00.000Z",
+    "dataSource": "r2",
+    "externalDataPath": "exams/grade11/math/math11-dn-hd-2027-gk1/exam.json"
+  },
+  "blueprint": {
+    "id": "math11-blueprint-dn-hd-2027-gk1",
+    "subjectId": "math",
+    "title": "Kiểm tra Giữa học kỳ I – THPT Hoàng Diệu (Đồng Nai, 2026–2027)",
+    "kind": "midterm",
+    "focus": "mixed",
+    "duration": 90,
+    "totalPoints": 10,
+    "scopeTopicIds": [
+      "math11-t01",
+      "math11-t02",
+      "math11-t04"
+    ],
+    "topicWeights": {
+      "math11-t01": 0.425,
+      "math11-t02": 0.275,
+      "math11-t04": 0.3
+    },
+    "outcomeIds": [],
+    "competencyWeights": {
+      "mathematical_reasoning": 0.25,
+      "mathematical_problem_solving": 0.5,
+      "mathematical_modeling": 0.25
+    },
+    "difficultyWeights": {
+      "easy": 0.3,
+      "medium": 0.55,
+      "hard": 0.15
+    },
+    "sections": [
+      {
+        "id": "mcq",
+        "title": "Phần I. Trắc nghiệm nhiều lựa chọn",
+        "itemCount": 12,
+        "points": 3,
+        "responseType": "multiple_choice"
+      },
+      {
+        "id": "tf",
+        "title": "Phần II. Trắc nghiệm Đúng/Sai",
+        "itemCount": 2,
+        "points": 2,
+        "responseType": "true_false_cluster"
+      },
+      {
+        "id": "short",
+        "title": "Phần III. Trả lời ngắn",
+        "itemCount": 4,
+        "points": 2,
+        "responseType": "short_answer"
+      },
+      {
+        "id": "essay",
+        "title": "Phần IV. Tự luận",
+        "itemCount": 3,
+        "points": 3,
+        "responseType": "constructed_response"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "math11-dn-hd-2027-gk1-q01",
+      "subjectId": "math",
+      "topicId": "math11-t02",
+      "questionTypeId": "math11-qt05",
+      "content": "Cho dãy số $(u_n)$ thỏa mãn $u_n = 2^{n-1}$. Tìm số hạng thứ $10$ của dãy số đã cho.",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Đồng Nai",
+      "year": 2026,
+      "responseType": "single_choice",
+      "points": 0.25,
+      "outcomeIds": [],
+      "competency": "mathematical_reasoning",
+      "cognitiveLevel": "recognition",
+      "estimatedSeconds": 60,
+      "options": [
+        {
+          "id": "A",
+          "text": "$2^{10}$."
+        },
+        {
+          "id": "B",
+          "text": "$2^8$."
+        },
+        {
+          "id": "C",
+          "text": "$2^{11}$."
+        },
+        {
+          "id": "D",
+          "text": "$2^9$."
+        }
+      ],
+      "correctAnswer": "D",
+      "acceptedAnswers": [
+        "D",
+        "d"
+      ],
+      "validatorType": "choice"
+    },
+    {
+      "id": "math11-dn-hd-2027-gk1-q02",
+      "subjectId": "math",
+      "topicId": "math11-t01",
+      "questionTypeId": "math11-qt01",
+      "content": "Số đo theo đơn vị rađian của góc $270^\\circ$ là",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Đồng Nai",
+      "year": 2026,
+      "responseType": "single_choice",
+      "points": 0.25,
+      "outcomeIds": [],
+      "competency": "mathematical_reasoning",
+      "cognitiveLevel": "recognition",
+      "estimatedSeconds": 60,
+      "options": [
+        {
+          "id": "A",
+          "text": "$\\frac{3\\pi}{2}$."
+        },
+        {
+          "id": "B",
+          "text": "$\\frac{7\\pi}{2}$."
+        },
+        {
+          "id": "C",
+          "text": "$\\frac{2\\pi}{3}$."
+        },
+        {
+          "id": "D",
+          "text": "$\\frac{4\\pi}{3}$."
+        }
+      ],
+      "correctAnswer": "A",
+      "acceptedAnswers": [
+        "A",
+        "a"
+      ],
+      "validatorType": "choice"
+    },
+    {
+      "id": "math11-dn-hd-2027-gk1-q03",
+      "subjectId": "math",
+      "topicId": "math11-t02",
+      "questionTypeId": "math11-qt06",
+      "content": "Trong các dãy số sau, dãy số nào là một cấp số cộng?",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Đồng Nai",
+      "year": 2026,
+      "responseType": "single_choice",
+      "points": 0.25,
+      "outcomeIds": [],
+      "competency": "mathematical_reasoning",
+      "cognitiveLevel": "recognition",
+      "estimatedSeconds": 60,
+      "options": [
+        {
+          "id": "A",
+          "text": "$1; -2; -4; -6; -8$."
+        },
+        {
+          "id": "B",
+          "text": "$1; -3; -6; -9; -12$."
+        },
+        {
+          "id": "C",
+          "text": "$1; -3; -5; -7; -9$."
+        },
+        {
+          "id": "D",
+          "text": "$1; -3; -7; -11; -15$."
+        }
+      ],
+      "correctAnswer": "D",
+      "acceptedAnswers": [
+        "D",
+        "d"
+      ],
+      "validatorType": "choice"
+    },
+    {
+      "id": "math11-dn-hd-2027-gk1-q04",
+      "subjectId": "math",
+      "topicId": "math11-t04",
+      "questionTypeId": "math11-qt10",
+      "content": "Chọn đáp án SAI.",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Đồng Nai",
+      "year": 2026,
+      "responseType": "single_choice",
+      "points": 0.25,
+      "outcomeIds": [],
+      "competency": "mathematical_reasoning",
+      "cognitiveLevel": "recognition",
+      "estimatedSeconds": 60,
+      "options": [
+        {
+          "id": "A",
+          "text": "Đường thẳng $d$ chứa trong mặt phẳng $(\\alpha)$ kí hiệu là: $d \\in (\\alpha)$."
+        },
+        {
+          "id": "B",
+          "text": "Điểm $A$ thuộc mặt phẳng $(\\alpha)$ kí hiệu là: $A \\in (\\alpha)$."
+        },
+        {
+          "id": "C",
+          "text": "Đường thẳng $d$ chứa trong mặt phẳng $(\\alpha)$ kí hiệu là: $d \\subset (\\alpha)$."
+        },
+        {
+          "id": "D",
+          "text": "Điểm $A$ thuộc đường thẳng $d$ kí hiệu là: $A \\in d$."
+        }
+      ],
+      "correctAnswer": "A",
+      "acceptedAnswers": [
+        "A",
+        "a"
+      ],
+      "validatorType": "choice"
+    },
+    {
+      "id": "math11-dn-hd-2027-gk1-q05",
+      "subjectId": "math",
+      "topicId": "math11-t04",
+      "questionTypeId": "math11-qt12",
+      "content": "Hình chóp $S.ABCD$ có đáy là hình bình hành. Gọi $M, N$ lần lượt là trung điểm của cạnh $SC$ và $SD$. Khi đó:",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Đồng Nai",
+      "year": 2026,
+      "responseType": "single_choice",
+      "points": 0.25,
+      "outcomeIds": [],
+      "competency": "mathematical_reasoning",
+      "cognitiveLevel": "understanding",
+      "estimatedSeconds": 60,
+      "options": [
+        {
+          "id": "A",
+          "text": "$MN \\parallel (SAB)$."
+        },
+        {
+          "id": "B",
+          "text": "$MN \\parallel (SAD)$."
+        },
+        {
+          "id": "C",
+          "text": "$MN \\parallel (SCB)$."
+        },
+        {
+          "id": "D",
+          "text": "$MN \\parallel (SCD)$."
+        }
+      ],
+      "correctAnswer": "A",
+      "acceptedAnswers": [
+        "A",
+        "a"
+      ],
+      "validatorType": "choice"
+    },
+    {
+      "id": "math11-dn-hd-2027-gk1-q06",
+      "subjectId": "math",
+      "topicId": "math11-t01",
+      "questionTypeId": "math11-qt04",
+      "content": "Phương trình $\\sin x = 1$ có nghiệm là",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Đồng Nai",
+      "year": 2026,
+      "responseType": "single_choice",
+      "points": 0.25,
+      "outcomeIds": [],
+      "competency": "mathematical_reasoning",
+      "cognitiveLevel": "recognition",
+      "estimatedSeconds": 60,
+      "options": [
+        {
+          "id": "A",
+          "text": "$x = \\frac{\\pi}{2} + k2\\pi\\ (k \\in \\mathbb{Z})$."
+        },
+        {
+          "id": "B",
+          "text": "$x = \\pi + k\\pi\\ (k \\in \\mathbb{Z})$."
+        },
+        {
+          "id": "C",
+          "text": "$x = -\\frac{\\pi}{2} + k2\\pi\\ (k \\in \\mathbb{Z})$."
+        },
+        {
+          "id": "D",
+          "text": "$x = \\pm\\frac{\\pi}{2} + k2\\pi\\ (k \\in \\mathbb{Z})$."
+        }
+      ],
+      "correctAnswer": "A",
+      "acceptedAnswers": [
+        "A",
+        "a"
+      ],
+      "validatorType": "choice"
+    },
+    {
+      "id": "math11-dn-hd-2027-gk1-q07",
+      "subjectId": "math",
+      "topicId": "math11-t04",
+      "questionTypeId": "math11-qt10",
+      "content": "Hình chóp $S.ABCD$ có đáy là đa giác lồi. Khi đó:",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Đồng Nai",
+      "year": 2026,
+      "responseType": "single_choice",
+      "points": 0.25,
+      "outcomeIds": [],
+      "competency": "mathematical_reasoning",
+      "cognitiveLevel": "recognition",
+      "estimatedSeconds": 60,
+      "options": [
+        {
+          "id": "A",
+          "text": "$(SAB) \\cap (SAD) = SA$."
+        },
+        {
+          "id": "B",
+          "text": "$(SAB) \\cap (SBC) = SA$."
+        },
+        {
+          "id": "C",
+          "text": "$(SAD) \\cap (SBC) = SA$."
+        },
+        {
+          "id": "D",
+          "text": "$(SCD) \\cap (SAC) = SA$."
+        }
+      ],
+      "correctAnswer": "A",
+      "acceptedAnswers": [
+        "A",
+        "a"
+      ],
+      "validatorType": "choice"
+    },
+    {
+      "id": "math11-dn-hd-2027-gk1-q08",
+      "subjectId": "math",
+      "topicId": "math11-t02",
+      "questionTypeId": "math11-qt07",
+      "content": "Trong các dãy số sau, dãy số nào là một cấp số nhân?",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Đồng Nai",
+      "year": 2026,
+      "responseType": "single_choice",
+      "points": 0.25,
+      "outcomeIds": [],
+      "competency": "mathematical_reasoning",
+      "cognitiveLevel": "recognition",
+      "estimatedSeconds": 60,
+      "options": [
+        {
+          "id": "A",
+          "text": "$1; -3; -5; -7; -9$."
+        },
+        {
+          "id": "B",
+          "text": "$1; -3; -6; -9; -12$."
+        },
+        {
+          "id": "C",
+          "text": "$1; -2; -4; -6; -8$."
+        },
+        {
+          "id": "D",
+          "text": "$1; 1; 1; 1; 1$."
+        }
+      ],
+      "correctAnswer": "D",
+      "acceptedAnswers": [
+        "D",
+        "d"
+      ],
+      "validatorType": "choice"
+    },
+    {
+      "id": "math11-dn-hd-2027-gk1-q09",
+      "subjectId": "math",
+      "topicId": "math11-t01",
+      "questionTypeId": "math11-qt03",
+      "content": "Tìm tập xác định của hàm số $y = \\frac{1 - 2x}{\\sin 2x}$.",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Đồng Nai",
+      "year": 2026,
+      "responseType": "single_choice",
+      "points": 0.25,
+      "outcomeIds": [],
+      "competency": "mathematical_problem_solving",
+      "cognitiveLevel": "understanding",
+      "estimatedSeconds": 60,
+      "options": [
+        {
+          "id": "A",
+          "text": "$D = \\mathbb{R} \\setminus \\{k\\pi, k \\in \\mathbb{Z}\\}$."
+        },
+        {
+          "id": "B",
+          "text": "$D = \\mathbb{R} \\setminus \\left\\{\\frac{\\pi}{2} + k2\\pi, k2\\pi, k \\in \\mathbb{Z}\\right\\}$."
+        },
+        {
+          "id": "C",
+          "text": "$D = \\mathbb{R} \\setminus \\left\\{\\frac{\\pi}{2} + k\\pi, k \\in \\mathbb{Z}\\right\\}$."
+        },
+        {
+          "id": "D",
+          "text": "$D = \\mathbb{R} \\setminus \\left\\{k\\frac{\\pi}{2}, k \\in \\mathbb{Z}\\right\\}$."
+        }
+      ],
+      "correctAnswer": "D",
+      "acceptedAnswers": [
+        "D",
+        "d"
+      ],
+      "validatorType": "choice"
+    },
+    {
+      "id": "math11-dn-hd-2027-gk1-q10",
+      "subjectId": "math",
+      "topicId": "math11-t01",
+      "questionTypeId": "math11-qt02",
+      "content": "Trong các công thức sau, công thức nào đúng?",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Đồng Nai",
+      "year": 2026,
+      "responseType": "single_choice",
+      "points": 0.25,
+      "outcomeIds": [],
+      "competency": "mathematical_reasoning",
+      "cognitiveLevel": "recognition",
+      "estimatedSeconds": 60,
+      "options": [
+        {
+          "id": "A",
+          "text": "$\\sin(a - b) = \\sin a \\cdot \\cos b - \\cos a \\cdot \\sin b$."
+        },
+        {
+          "id": "B",
+          "text": "$\\sin(a + b) = \\sin a \\cdot \\cos b - \\cos a \\cdot \\sin b$."
+        },
+        {
+          "id": "C",
+          "text": "$\\cos(a - b) = \\cos a \\cdot \\cos b - \\sin a \\cdot \\sin b$."
+        },
+        {
+          "id": "D",
+          "text": "$\\cos(a + b) = \\cos a \\cdot \\cos b + \\sin a \\cdot \\sin b$."
+        }
+      ],
+      "correctAnswer": "A",
+      "acceptedAnswers": [
+        "A",
+        "a"
+      ],
+      "validatorType": "choice"
+    },
+    {
+      "id": "math11-dn-hd-2027-gk1-q11",
+      "subjectId": "math",
+      "topicId": "math11-t04",
+      "questionTypeId": "math11-qt11",
+      "content": "Chọn đáp án ĐÚNG.",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Đồng Nai",
+      "year": 2026,
+      "responseType": "single_choice",
+      "points": 0.25,
+      "outcomeIds": [],
+      "competency": "mathematical_reasoning",
+      "cognitiveLevel": "recognition",
+      "estimatedSeconds": 60,
+      "options": [
+        {
+          "id": "A",
+          "text": "Hai đường thẳng song song là hai đường thẳng có điểm chung."
+        },
+        {
+          "id": "B",
+          "text": "Hai đường thẳng song song là hai đường thẳng đồng phẳng và không có điểm chung."
+        },
+        {
+          "id": "C",
+          "text": "Hai đường thẳng song song là hai đường thẳng không có điểm chung."
+        },
+        {
+          "id": "D",
+          "text": "Hai đường thẳng song song là hai đường thẳng đồng phẳng."
+        }
+      ],
+      "correctAnswer": "B",
+      "acceptedAnswers": [
+        "B",
+        "b"
+      ],
+      "validatorType": "choice"
+    },
+    {
+      "id": "math11-dn-hd-2027-gk1-q12",
+      "subjectId": "math",
+      "topicId": "math11-t01",
+      "questionTypeId": "math11-qt03",
+      "content": "Giá trị nhỏ nhất và giá trị lớn nhất của hàm số $y = \\cos 6x + 5$ lần lượt là",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Đồng Nai",
+      "year": 2026,
+      "responseType": "single_choice",
+      "points": 0.25,
+      "outcomeIds": [],
+      "competency": "mathematical_problem_solving",
+      "cognitiveLevel": "understanding",
+      "estimatedSeconds": 60,
+      "options": [
+        {
+          "id": "A",
+          "text": "$4$ và $6$."
+        },
+        {
+          "id": "B",
+          "text": "$6$ và $4$."
+        },
+        {
+          "id": "C",
+          "text": "$0$ và $4$."
+        },
+        {
+          "id": "D",
+          "text": "$-1$ và $11$."
+        }
+      ],
+      "correctAnswer": "A",
+      "acceptedAnswers": [
+        "A",
+        "a"
+      ],
+      "validatorType": "choice"
+    },
+    {
+      "id": "math11-dn-hd-2027-gk1-q13",
+      "subjectId": "math",
+      "topicId": "math11-t01",
+      "questionTypeId": "math11-qt03",
+      "content": "Cho hàm số $y = \\sin x$ có đồ thị như hình vẽ.",
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "Đồng Nai",
+      "year": 2026,
+      "responseType": "true_false_cluster",
+      "points": 1,
+      "outcomeIds": [],
+      "competency": "mathematical_problem_solving",
+      "cognitiveLevel": "understanding",
+      "estimatedSeconds": 180,
+      "correctAnswer": "a: S; b: S; c: Đ; d: Đ",
+      "acceptedAnswers": [
+        "a: S; b: S; c: Đ; d: Đ",
+        "SSĐĐ",
+        "SSDD"
+      ],
+      "validatorType": "exact",
+      "answerSchema": {
+        "type": "true-false-cluster",
+        "proofImageRequired": false,
+        "autoCheckMode": "exact",
+        "scoringMode": "per_field",
+        "fieldWeights": {
+          "a": 1,
+          "b": 1,
+          "c": 1,
+          "d": 1
+        },
+        "fields": [
+          {
+            "key": "a",
+            "label": "a) Hàm số $y = \\sin x$ có tập giá trị $T = [0; 1]$.",
+            "valueType": "choice",
+            "required": true
+          },
+          {
+            "key": "b",
+            "label": "b) Có $3$ giá trị của $x \\in [-\\pi; 2\\pi]$ thỏa mãn $\\sin x = \\frac{1}{3}$.",
+            "valueType": "choice",
+            "required": true
+          },
+          {
+            "key": "c",
+            "label": "c) Trên khoảng $\\left(-\\frac{3\\pi}{2}; -\\frac{\\pi}{2}\\right)$ hàm số nghịch biến.",
+            "valueType": "choice",
+            "required": true
+          },
+          {
+            "key": "d",
+            "label": "d) Hàm số $y = \\sin x$ là hàm số lẻ, có đồ thị đối xứng qua gốc tọa độ $O$.",
+            "valueType": "choice",
+            "required": true
+          }
+        ]
+      },
+      "correctFinalAnswer": {
+        "a": "S",
+        "b": "S",
+        "c": "Đ",
+        "d": "Đ"
+      },
+      "acceptedFinalAnswers": [
+        {
+          "a": "S",
+          "b": "S",
+          "c": "Đ",
+          "d": "Đ"
+        },
+        {
+          "a": "S",
+          "b": "S",
+          "c": "D",
+          "d": "D"
+        }
+      ],
+      "media": [
+        {
+          "id": "math11-dn-hd-2027-gk1-tf1-sinx",
+          "type": "diagram",
+          "src": "exams/grade11/math/math11-dn-hd-2027-gk1/diagrams/tf1-sinx.webp",
+          "alt": "Đồ thị hàm số y = sin x trên khoảng từ -3π đến 3π với chu kì 2π",
+          "caption": "Đồ thị Phần II Câu 1",
+          "width": 602,
+          "height": 139
+        }
+      ]
+    },
+    {
+      "id": "math11-dn-hd-2027-gk1-q14",
+      "subjectId": "math",
+      "topicId": "math11-t04",
+      "questionTypeId": "math11-qt12",
+      "content": "Cho hình chóp $S.ABCD$ có đáy $ABCD$ là hình bình hành tâm $O$. Gọi $M$ là trung điểm của cạnh $SD$. Khi đó:",
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "Đồng Nai",
+      "year": 2026,
+      "responseType": "true_false_cluster",
+      "points": 1,
+      "outcomeIds": [],
+      "competency": "mathematical_problem_solving",
+      "cognitiveLevel": "understanding",
+      "estimatedSeconds": 180,
+      "correctAnswer": "a: Đ; b: Đ; c: Đ; d: S",
+      "acceptedAnswers": [
+        "a: Đ; b: Đ; c: Đ; d: S",
+        "ĐĐĐS",
+        "DDDS"
+      ],
+      "validatorType": "exact",
+      "answerSchema": {
+        "type": "true-false-cluster",
+        "proofImageRequired": false,
+        "autoCheckMode": "exact",
+        "scoringMode": "per_field",
+        "fieldWeights": {
+          "a": 1,
+          "b": 1,
+          "c": 1,
+          "d": 1
+        },
+        "fields": [
+          {
+            "key": "a",
+            "label": "a) $(SAC) \\cap (SBD) = SO$.",
+            "valueType": "choice",
+            "required": true
+          },
+          {
+            "key": "b",
+            "label": "b) $CD \\cap (SAD) = D$.",
+            "valueType": "choice",
+            "required": true
+          },
+          {
+            "key": "c",
+            "label": "c) $OM \\parallel (SAB)$.",
+            "valueType": "choice",
+            "required": true
+          },
+          {
+            "key": "d",
+            "label": "d) $SO \\parallel (SCD)$.",
+            "valueType": "choice",
+            "required": true
+          }
+        ]
+      },
+      "correctFinalAnswer": {
+        "a": "Đ",
+        "b": "Đ",
+        "c": "Đ",
+        "d": "S"
+      },
+      "acceptedFinalAnswers": [
+        {
+          "a": "Đ",
+          "b": "Đ",
+          "c": "Đ",
+          "d": "S"
+        },
+        {
+          "a": "D",
+          "b": "D",
+          "c": "D",
+          "d": "S"
+        }
+      ]
+    },
+    {
+      "id": "math11-dn-hd-2027-gk1-q15",
+      "subjectId": "math",
+      "topicId": "math11-t01",
+      "questionTypeId": "math11-qt02",
+      "content": "Cho $\\cos \\alpha = \\frac{\\sqrt{2}}{2}$ và $0 < \\alpha < \\frac{\\pi}{2}$. Tính $\\sin\\left(\\alpha - \\frac{\\pi}{12}\\right)$ (kết quả làm tròn đến hàng phần chục).",
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "Đồng Nai",
+      "year": 2026,
+      "responseType": "short_answer",
+      "points": 0.5,
+      "outcomeIds": [],
+      "competency": "mathematical_problem_solving",
+      "cognitiveLevel": "application",
+      "estimatedSeconds": 180,
+      "correctAnswer": "0,5",
+      "acceptedAnswers": [
+        "0,5",
+        "0.5"
+      ],
+      "validatorType": "number"
+    },
+    {
+      "id": "math11-dn-hd-2027-gk1-q16",
+      "subjectId": "math",
+      "topicId": "math11-t02",
+      "questionTypeId": "math11-qt07",
+      "content": "Một công ty tuyển một chuyên gia về công nghệ thông tin với mức lương năm đầu là $210$ triệu đồng và cam kết sẽ tăng thêm $6\\%$ lương mỗi năm so với năm liền kề trước đó. Tính mức lương năm thứ sáu của chuyên gia đó (đơn vị tính triệu đồng, kết quả làm tròn đến hàng đơn vị).",
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "Đồng Nai",
+      "year": 2026,
+      "responseType": "short_answer",
+      "points": 0.5,
+      "outcomeIds": [],
+      "competency": "mathematical_modeling",
+      "cognitiveLevel": "application",
+      "estimatedSeconds": 180,
+      "correctAnswer": "281",
+      "acceptedAnswers": [
+        "281"
+      ],
+      "validatorType": "number"
+    },
+    {
+      "id": "math11-dn-hd-2027-gk1-q17",
+      "subjectId": "math",
+      "topicId": "math11-t02",
+      "questionTypeId": "math11-qt06",
+      "content": "Trong sân vận động có tất cả $30$ dãy ghế, dãy đầu tiên có $15$ ghế, các dãy liền sau nhiều hơn dãy trước $4$ ghế. Hỏi sân vận động đó có tất cả bao nhiêu ghế?",
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "Đồng Nai",
+      "year": 2026,
+      "responseType": "short_answer",
+      "points": 0.5,
+      "outcomeIds": [],
+      "competency": "mathematical_modeling",
+      "cognitiveLevel": "application",
+      "estimatedSeconds": 180,
+      "correctAnswer": "2190",
+      "acceptedAnswers": [
+        "2190"
+      ],
+      "validatorType": "number"
+    },
+    {
+      "id": "math11-dn-hd-2027-gk1-q18",
+      "subjectId": "math",
+      "topicId": "math11-t01",
+      "questionTypeId": "math11-qt04",
+      "content": "Giả sử một vật dao động điều hòa xung quanh vị trí cân bằng theo phương trình $x = 3\\cos\\left(2t - \\frac{\\pi}{3}\\right)$. Ở đây, thời gian $t$ tính bằng giây và quãng đường $x$ tính bằng centimét, tại vị trí cân bằng thì $x = 0$. Hãy cho biết trong thời gian từ $0$ đến $5$ giây ($0 \\le t \\le 5$), vật đi qua vị trí cân bằng bao nhiêu lần?",
+      "difficulty": "hard",
+      "sourceType": "official_exam",
+      "province": "Đồng Nai",
+      "year": 2026,
+      "responseType": "short_answer",
+      "points": 0.5,
+      "outcomeIds": [],
+      "competency": "mathematical_modeling",
+      "cognitiveLevel": "application",
+      "estimatedSeconds": 210,
+      "correctAnswer": "3",
+      "acceptedAnswers": [
+        "3"
+      ],
+      "validatorType": "number"
+    },
+    {
+      "id": "math11-dn-hd-2027-gk1-q19",
+      "subjectId": "math",
+      "topicId": "math11-t01",
+      "questionTypeId": "math11-qt04",
+      "content": "**Câu 1 (1,0 điểm).** Hằng ngày mực nước của con kênh lên xuống theo thủy triều, độ sâu $h\\text{ (m)}$ của mực nước trong kênh tính theo thời gian $t\\text{ (h)}$ trong ngày cho bởi công thức $h = 3\\cos\\left(\\frac{\\pi t}{6} + \\frac{\\pi}{3}\\right) + 12$. Khi nào mực nước của kênh là cao nhất với thời gian ngắn nhất?",
+      "difficulty": "hard",
+      "sourceType": "official_exam",
+      "province": "Đồng Nai",
+      "year": 2026,
+      "responseType": "constructed_response",
+      "points": 1,
+      "outcomeIds": [],
+      "competency": "mathematical_modeling",
+      "cognitiveLevel": "application",
+      "estimatedSeconds": 300,
+      "correctAnswer": "Lúc $10$ giờ ($t = 10$).",
+      "acceptedAnswers": [
+        "Lúc $10$ giờ ($t = 10$)."
+      ],
+      "validatorType": "manual"
+    },
+    {
+      "id": "math11-dn-hd-2027-gk1-q20",
+      "subjectId": "math",
+      "topicId": "math11-t02",
+      "questionTypeId": "math11-qt06",
+      "content": "**Câu 2 (1,0 điểm).** Cho cấp số cộng $(u_n)$ có số hạng đầu $u_1 = 5$ và công sai $d = 2$.\na) Tìm $u_{12}$.\nb) Tính tổng $20$ số hạng đầu tiên của cấp số cộng.",
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "Đồng Nai",
+      "year": 2026,
+      "responseType": "constructed_response",
+      "points": 1,
+      "outcomeIds": [],
+      "competency": "mathematical_problem_solving",
+      "cognitiveLevel": "understanding",
+      "estimatedSeconds": 240,
+      "correctAnswer": "a) $u_{12} = 27$; b) $S_{20} = 480$.",
+      "acceptedAnswers": [
+        "a) $u_{12} = 27$; b) $S_{20} = 480$."
+      ],
+      "validatorType": "manual"
+    },
+    {
+      "id": "math11-dn-hd-2027-gk1-q21",
+      "subjectId": "math",
+      "topicId": "math11-t04",
+      "questionTypeId": "math11-qt10",
+      "content": "**Câu 3 (1,0 điểm).** Cho hình chóp $S.ABCD$ có đáy là hình thang với $AB$ là đáy lớn. Gọi $M$ là điểm thuộc cạnh $SC$.\na) Tìm giao tuyến của hai mặt phẳng $(SAC)$ và $(SBD)$.\nb) Tìm giao điểm của đường thẳng $AM$ với mặt phẳng $(SBD)$.",
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "Đồng Nai",
+      "year": 2026,
+      "responseType": "constructed_response",
+      "points": 1,
+      "outcomeIds": [],
+      "competency": "mathematical_problem_solving",
+      "cognitiveLevel": "understanding",
+      "estimatedSeconds": 300,
+      "correctAnswer": "a) $(SAC) \\cap (SBD) = SO$ (với $O = AC \\cap BD$); b) $AM \\cap (SBD) = I$ (với $I = AM \\cap SO$).",
+      "acceptedAnswers": [
+        "a) $(SAC) \\cap (SBD) = SO$ (với $O = AC \\cap BD$); b) $AM \\cap (SBD) = I$ (với $I = AM \\cap SO$)."
+      ],
+      "validatorType": "manual"
+    }
+  ],
+  "solutions": [
+    {
+      "id": "sol-math11-dn-hd-2027-gk1-q01",
+      "questionId": "math11-dn-hd-2027-gk1-q01",
+      "recognition": "Thay trực tiếp $n = 10$ vào công thức tổng quát của dãy số.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Lời giải",
+          "explanation": "Ta có $u_{10} = 2^{10-1} = 2^9$."
+        }
+      ],
+      "finalAnswer": "D"
+    },
+    {
+      "id": "sol-math11-dn-hd-2027-gk1-q02",
+      "questionId": "math11-dn-hd-2027-gk1-q02",
+      "recognition": "Áp dụng công thức đổi độ sang rađian: $a^\\circ = a \\cdot \\frac{\\pi}{180}\\text{ (rad)}$.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Lời giải",
+          "explanation": "Ta có $270^\\circ = 270 \\cdot \\frac{\\pi}{180} = \\frac{3\\pi}{2}\\text{ (rad)}$."
+        }
+      ],
+      "finalAnswer": "A"
+    },
+    {
+      "id": "sol-math11-dn-hd-2027-gk1-q03",
+      "questionId": "math11-dn-hd-2027-gk1-q03",
+      "recognition": "Kiểm tra hiệu hai số hạng liên tiếp có không đổi hay không.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Lời giải",
+          "explanation": "Ở dãy $1; -3; -7; -11; -15$, ta có $-3 - 1 = -7 - (-3) = -11 - (-7) = -15 - (-11) = -4$, nên đây là cấp số cộng có công sai $d = -4$."
+        }
+      ],
+      "finalAnswer": "D"
+    },
+    {
+      "id": "sol-math11-dn-hd-2027-gk1-q04",
+      "questionId": "math11-dn-hd-2027-gk1-q04",
+      "recognition": "Phân biệt kí hiệu thuộc ($\\in$) giữa điểm với đường/mặt và kí hiệu chứa trong ($\\subset$) giữa đường thẳng với mặt phẳng.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Lời giải",
+          "explanation": "Đường thẳng $d$ chứa trong mặt phẳng $(\\alpha)$ được kí hiệu là $d \\subset (\\alpha)$, không dùng $d \\in (\\alpha)$. Vậy đáp án A sai."
+        }
+      ],
+      "finalAnswer": "A"
+    },
+    {
+      "id": "sol-math11-dn-hd-2027-gk1-q05",
+      "questionId": "math11-dn-hd-2027-gk1-q05",
+      "recognition": "Sử dụng đường trung bình trong tam giác $SCD$ và tính chất hình bình hành.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Lời giải",
+          "explanation": "Vì $M, N$ lần lượt là trung điểm của $SC, SD$ nên $MN$ là đường trung bình của $\\triangle SCD$, suy ra $MN \\parallel CD$. Mặt khác $ABCD$ là hình bình hành nên $CD \\parallel AB$, do đó $MN \\parallel AB$. Vì $AB \\subset (SAB)$ và $MN \\not\\subset (SAB)$ nên $MN \\parallel (SAB)$."
+        }
+      ],
+      "finalAnswer": "A"
+    },
+    {
+      "id": "sol-math11-dn-hd-2027-gk1-q06",
+      "questionId": "math11-dn-hd-2027-gk1-q06",
+      "recognition": "Áp dụng công thức nghiệm đặc biệt của phương trình $\\sin x = 1$.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Lời giải",
+          "explanation": "Ta có $\\sin x = 1 \\Leftrightarrow x = \\frac{\\pi}{2} + k2\\pi\\ (k \\in \\mathbb{Z})$."
+        }
+      ],
+      "finalAnswer": "A"
+    },
+    {
+      "id": "sol-math11-dn-hd-2027-gk1-q07",
+      "questionId": "math11-dn-hd-2027-gk1-q07",
+      "recognition": "Xác định hai điểm chung phân biệt của hai mặt phẳng.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Lời giải",
+          "explanation": "Hai mặt phẳng $(SAB)$ và $(SAD)$ có hai điểm chung phân biệt là $S$ và $A$ nên $(SAB) \\cap (SAD) = SA$."
+        }
+      ],
+      "finalAnswer": "A"
+    },
+    {
+      "id": "sol-math11-dn-hd-2027-gk1-q08",
+      "questionId": "math11-dn-hd-2027-gk1-q08",
+      "recognition": "Kiểm tra tỉ số hai số hạng liên tiếp có không đổi hay không.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Lời giải",
+          "explanation": "Dãy $1; 1; 1; 1; 1$ có mọi số hạng đều bằng $1$, tức tỉ số hai số hạng liên tiếp luôn bằng $1$, nên đây là cấp số nhân với $u_1 = 1$ và công bội $q = 1$."
+        }
+      ],
+      "finalAnswer": "D"
+    },
+    {
+      "id": "sol-math11-dn-hd-2027-gk1-q09",
+      "questionId": "math11-dn-hd-2027-gk1-q09",
+      "recognition": "Điều kiện xác định của phân thức là mẫu số khác $0$.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Lời giải",
+          "explanation": "Hàm số xác định khi $\\sin 2x \\ne 0 \\Leftrightarrow 2x \\ne k\\pi \\Leftrightarrow x \\ne k\\frac{\\pi}{2}\\ (k \\in \\mathbb{Z})$. Vậy tập xác định là $D = \\mathbb{R} \\setminus \\left\\{k\\frac{\\pi}{2}, k \\in \\mathbb{Z}\\right\\}$."
+        }
+      ],
+      "finalAnswer": "D"
+    },
+    {
+      "id": "sol-math11-dn-hd-2027-gk1-q10",
+      "questionId": "math11-dn-hd-2027-gk1-q10",
+      "recognition": "Đối chiếu công thức cộng lượng giác cho $\\sin$ và $\\cos$.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Lời giải",
+          "explanation": "Theo công thức cộng lượng giác, $\\sin(a - b) = \\sin a \\cdot \\cos b - \\cos a \\cdot \\sin b$. Ba phương án còn lại đều sai dấu."
+        }
+      ],
+      "finalAnswer": "A"
+    },
+    {
+      "id": "sol-math11-dn-hd-2027-gk1-q11",
+      "questionId": "math11-dn-hd-2027-gk1-q11",
+      "recognition": "Nhắc lại định nghĩa hai đường thẳng song song trong không gian.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Lời giải",
+          "explanation": "Trong không gian, hai đường thẳng song song là hai đường thẳng đồng phẳng và không có điểm chung. Nếu chỉ không có điểm chung thì chúng có thể chéo nhau."
+        }
+      ],
+      "finalAnswer": "B"
+    },
+    {
+      "id": "sol-math11-dn-hd-2027-gk1-q12",
+      "questionId": "math11-dn-hd-2027-gk1-q12",
+      "recognition": "Chặn khoảng giá trị của hàm cos: $-1 \\le \\cos 6x \\le 1$.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Lời giải",
+          "explanation": "Vì $-1 \\le \\cos 6x \\le 1$ với mọi $x \\in \\mathbb{R}$ nên $4 \\le \\cos 6x + 5 \\le 6$. Vậy giá trị nhỏ nhất và giá trị lớn nhất lần lượt là $4$ và $6$."
+        }
+      ],
+      "finalAnswer": "A"
+    },
+    {
+      "id": "sol-math11-dn-hd-2027-gk1-q13",
+      "questionId": "math11-dn-hd-2027-gk1-q13",
+      "recognition": "Đọc các tính chất cơ bản và số giao điểm của đường thẳng $y = \\frac{1}{3}$ với đồ thị hàm số $y = \\sin x$.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Ý a) — Sai",
+          "explanation": "Quan sát đồ thị, giá trị của hàm số $y = \\sin x$ dao động từ $-1$ đến $1$, nên tập giá trị là $T = [-1; 1]$, không phải $[0; 1]$."
+        },
+        {
+          "order": 2,
+          "title": "Ý b) — Sai",
+          "explanation": "Trên đoạn $[-\\pi; 2\\pi]$, đường thẳng $y = \\frac{1}{3}$ (nằm giữa $0$ và $1$) chỉ cắt đồ thị $y = \\sin x$ tại đúng $2$ điểm thuộc khoảng $(0; \\pi)$, nên chỉ có $2$ nghiệm."
+        },
+        {
+          "order": 3,
+          "title": "Ý c) — Đúng",
+          "explanation": "Trên khoảng $\\left(-\\frac{3\\pi}{2}; -\\frac{\\pi}{2}\\right)$, đồ thị đi xuống từ $1$ về $-1$ nên hàm số nghịch biến."
+        },
+        {
+          "order": 4,
+          "title": "Ý d) — Đúng",
+          "explanation": "Vì $\\sin(-x) = -\\sin x$ với mọi $x \\in \\mathbb{R}$ nên $y = \\sin x$ là hàm số lẻ và đồ thị đối xứng qua gốc tọa độ $O$."
+        }
+      ],
+      "finalAnswer": "a: S; b: S; c: Đ; d: Đ"
+    },
+    {
+      "id": "sol-math11-dn-hd-2027-gk1-q14",
+      "questionId": "math11-dn-hd-2027-gk1-q14",
+      "recognition": "Xét giao tuyến, giao điểm và quan hệ song song trong hình chóp $S.ABCD$.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Ý a) — Đúng",
+          "explanation": "Hai mặt phẳng $(SAC)$ và $(SBD)$ có điểm chung thứ nhất là $S$, và $O = AC \\cap BD$ thuộc cả hai mặt phẳng nên $(SAC) \\cap (SBD) = SO$."
+        },
+        {
+          "order": 2,
+          "title": "Ý b) — Đúng",
+          "explanation": "Đường thẳng $CD$ không nằm trong $(SAD)$ và đi qua điểm $D \\in (SAD)$ nên $CD \\cap (SAD) = D$."
+        },
+        {
+          "order": 3,
+          "title": "Ý c) — Đúng",
+          "explanation": "Trong $\\triangle SBD$, $O$ là trung điểm của $BD$ và $M$ là trung điểm của $SD$ nên $OM$ là đường trung bình, suy ra $OM \\parallel SB$. Lại có $SB \\subset (SAB)$ và $OM \\not\\subset (SAB)$ nên $OM \\parallel (SAB)$."
+        },
+        {
+          "order": 4,
+          "title": "Ý d) — Sai",
+          "explanation": "Đường thẳng $SO$ và mặt phẳng $(SCD)$ có điểm chung $S$ nên $SO$ không song song với $(SCD)$."
+        }
+      ],
+      "finalAnswer": "a: Đ; b: Đ; c: Đ; d: S"
+    },
+    {
+      "id": "sol-math11-dn-hd-2027-gk1-q15",
+      "questionId": "math11-dn-hd-2027-gk1-q15",
+      "recognition": "Xác định góc $\\alpha$ trên khoảng $\\left(0; \\frac{\\pi}{2}\\right)$ rồi tính trực tiếp $\\sin\\left(\\alpha - \\frac{\\pi}{12}\\right)$.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Lời giải",
+          "explanation": "Vì $\\cos \\alpha = \\frac{\\sqrt{2}}{2}$ và $0 < \\alpha < \\frac{\\pi}{2}$ nên $\\alpha = \\frac{\\pi}{4}$. Do đó $\\sin\\left(\\alpha - \\frac{\\pi}{12}\\right) = \\sin\\left(\\frac{\\pi}{4} - \\frac{\\pi}{12}\\right) = \\sin\\frac{\\pi}{6} = \\frac{1}{2} = 0,5$."
+        }
+      ],
+      "finalAnswer": "0,5"
+    },
+    {
+      "id": "sol-math11-dn-hd-2027-gk1-q16",
+      "questionId": "math11-dn-hd-2027-gk1-q16",
+      "recognition": "Mô hình hóa mức lương qua các năm bằng cấp số nhân với $u_1 = 210$ và công bội $q = 1 + 0,06 = 1,06$.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Lời giải",
+          "explanation": "Mức lương mỗi năm lập thành một cấp số nhân với $u_1 = 210$ (triệu đồng) và công bội $q = 1,06$. Mức lương năm thứ sáu là $u_6 = u_1 \\cdot q^5 = 210 \\cdot (1,06)^5 \\approx 281,03$ (triệu đồng). Làm tròn đến hàng đơn vị được $281$."
+        }
+      ],
+      "finalAnswer": "281"
+    },
+    {
+      "id": "sol-math11-dn-hd-2027-gk1-q17",
+      "questionId": "math11-dn-hd-2027-gk1-q17",
+      "recognition": "Số ghế mỗi dãy lập thành cấp số cộng với $u_1 = 15$, $d = 4$, $n = 30$.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Lời giải",
+          "explanation": "Tổng số ghế của sân vận động là $S_{30} = \\frac{30}{2}[2 \\cdot 15 + (30 - 1) \\cdot 4] = 15 \\cdot (30 + 116) = 15 \\cdot 146 = 2190$."
+        }
+      ],
+      "finalAnswer": "2190"
+    },
+    {
+      "id": "sol-math11-dn-hd-2027-gk1-q18",
+      "questionId": "math11-dn-hd-2027-gk1-q18",
+      "recognition": "Giải phương trình $\\cos\\left(2t - \\frac{\\pi}{3}\\right) = 0$ rồi đếm số giá trị nguyên $k$ sao cho $0 \\le t \\le 5$.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Lời giải",
+          "explanation": "Vật ở vị trí cân bằng khi $x = 0 \\Leftrightarrow \\cos\\left(2t - \\frac{\\pi}{3}\\right) = 0 \\Leftrightarrow 2t - \\frac{\\pi}{3} = \\frac{\\pi}{2} + k\\pi \\Leftrightarrow t = \\frac{5\\pi}{12} + \\frac{k\\pi}{2}\\ (k \\in \\mathbb{Z})$. Do $0 \\le t \\le 5$ nên $0 \\le \\frac{5\\pi}{12} + \\frac{k\\pi}{2} \\le 5 \\Leftrightarrow -\\frac{5}{6} \\le k \\le \\frac{10}{\\pi} - \\frac{5}{6} \\approx 2,35$. Vì $k \\in \\mathbb{Z}$ nên $k \\in \\{0; 1; 2\\}$. Vậy vật đi qua vị trí cân bằng $3$ lần."
+        }
+      ],
+      "finalAnswer": "3"
+    },
+    {
+      "id": "sol-math11-dn-hd-2027-gk1-q19",
+      "questionId": "math11-dn-hd-2027-gk1-q19",
+      "recognition": "Mực nước kênh đạt giá trị lớn nhất khi $\\cos\\left(\\frac{\\pi t}{6} + \\frac{\\pi}{3}\\right) = 1$, sau đó lọc nghiệm nguyên $k$ theo điều kiện $0 < t < 24$.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Điều kiện đạt giá trị lớn nhất (0,25 điểm)",
+          "explanation": "Vì $-1 \\le \\cos\\left(\\frac{\\pi t}{6} + \\frac{\\pi}{3}\\right) \\le 1$ nên $h = 3\\cos\\left(\\frac{\\pi t}{6} + \\frac{\\pi}{3}\\right) + 12 \\le 15$. Độ sâu mực nước cao nhất khi $\\cos\\left(\\frac{\\pi t}{6} + \\frac{\\pi}{3}\\right) = 1$."
+        },
+        {
+          "order": 2,
+          "title": "Giải phương trình lượng giác (0,25 điểm)",
+          "explanation": "Ta có $\\frac{\\pi t}{6} + \\frac{\\pi}{3} = k2\\pi \\Leftrightarrow \\frac{t}{6} = -\\frac{1}{3} + 2k \\Leftrightarrow t = -2 + 12k\\ (k \\in \\mathbb{Z})$."
+        },
+        {
+          "order": 3,
+          "title": "Lọc nghiệm trong ngày (0,25 điểm)",
+          "explanation": "Vì thời gian trong ngày thỏa mãn $0 < t < 24$ nên $0 < -2 + 12k < 24 \\Leftrightarrow \\frac{1}{6} < k < \\frac{13}{6}$."
+        },
+        {
+          "order": 4,
+          "title": "Kết luận (0,25 điểm)",
+          "explanation": "Với $k \\in \\mathbb{Z}$, thời gian ngắn nhất ứng với $k = 1$, suy ra $t = -2 + 12 \\cdot 1 = 10$. Vậy mực nước kênh cao nhất lần đầu lúc $10$ giờ."
+        }
+      ],
+      "finalAnswer": "Lúc $10$ giờ ($t = 10$).",
+      "rubric": [
+        {
+          "id": "dn-hd-2701-tl1-1",
+          "description": "Xác định giá trị lớn nhất của $h$ đạt được khi $\\cos\\left(\\frac{\\pi t}{6} + \\frac{\\pi}{3}\\right) = 1$",
+          "points": 0.25,
+          "evidence": [
+            "cos = 1"
+          ]
+        },
+        {
+          "id": "dn-hd-2701-tl1-2",
+          "description": "Giải đúng phương trình $\\frac{\\pi t}{6} + \\frac{\\pi}{3} = k2\\pi \\Leftrightarrow t = -2 + 12k$",
+          "points": 0.25,
+          "evidence": [
+            "t = -2 + 12k"
+          ]
+        },
+        {
+          "id": "dn-hd-2701-tl1-3",
+          "description": "Áp dụng $0 < t < 24$ suy ra $\\frac{1}{6} < k < \\frac{13}{6}$",
+          "points": 0.25,
+          "evidence": [
+            "1/6 < k < 13/6"
+          ]
+        },
+        {
+          "id": "dn-hd-2701-tl1-4",
+          "description": "Chọn thời gian ngắn nhất khi $k = 1$, kết luận lúc $10$ giờ",
+          "points": 0.25,
+          "evidence": [
+            "k = 1",
+            "10 giờ"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sol-math11-dn-hd-2027-gk1-q20",
+      "questionId": "math11-dn-hd-2027-gk1-q20",
+      "recognition": "Áp dụng công thức số hạng tổng quát $u_n = u_1 + (n-1)d$ và công thức tổng $S_n = \\frac{n[2u_1 + (n-1)d]}{2}$.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Ý a) Tìm số hạng $u_{12}$ (0,5 điểm)",
+          "explanation": "Ta có $u_{12} = u_1 + 11d = 5 + 11 \\cdot 2 = 27$."
+        },
+        {
+          "order": 2,
+          "title": "Ý b) Tính tổng $20$ số hạng đầu (0,5 điểm)",
+          "explanation": "Ta có $S_{20} = \\frac{20(2u_1 + 19d)}{2} = \\frac{20(2 \\cdot 5 + 19 \\cdot 2)}{2} = 10 \\cdot 48 = 480$."
+        }
+      ],
+      "finalAnswer": "a) $u_{12} = 27$; b) $S_{20} = 480$.",
+      "rubric": [
+        {
+          "id": "dn-hd-2701-tl2-a",
+          "description": "Áp dụng đúng công thức và tính được $u_{12} = u_1 + 11d = 27$",
+          "points": 0.5,
+          "evidence": [
+            "u_12 = 27"
+          ]
+        },
+        {
+          "id": "dn-hd-2701-tl2-b",
+          "description": "Áp dụng đúng công thức và tính được $S_{20} = \\frac{20(2u_1 + 19d)}{2} = 480$",
+          "points": 0.5,
+          "evidence": [
+            "S_20 = 480"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sol-math11-dn-hd-2027-gk1-q21",
+      "questionId": "math11-dn-hd-2027-gk1-q21",
+      "recognition": "Tìm hai điểm chung của $(SAC)$ và $(SBD)$, sau đó chọn mặt phẳng phụ $(SAC)$ chứa $AM$ để tìm giao điểm của $AM$ với $(SBD)$.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Ý a) Tìm giao tuyến $(SAC) \\cap (SBD)$ (0,5 điểm)",
+          "explanation": "Ta có $S$ là điểm chung thứ nhất của $(SAC)$ và $(SBD)$. Trong mặt phẳng đáy $(ABCD)$, vì $ABCD$ là hình thang với đáy lớn $AB$ nên hai đường chéo $AC$ và $BD$ cắt nhau; gọi $O = AC \\cap BD$. Khi đó $O \\in AC \\subset (SAC)$ và $O \\in BD \\subset (SBD)$ nên $O$ là điểm chung thứ hai. Vậy $(SAC) \\cap (SBD) = SO$."
+        },
+        {
+          "order": 2,
+          "title": "Ý b) Tìm giao điểm $AM \\cap (SBD)$ (0,5 điểm)",
+          "explanation": "Trong mặt phẳng $(SAC)$, gọi $I = AM \\cap SO$. Vì $I \\in SO$ mà $SO \\subset (SBD)$ nên $I \\in (SBD)$. Lại có $I \\in AM$, do đó $AM \\cap (SBD) = I$."
+        }
+      ],
+      "finalAnswer": "a) $(SAC) \\cap (SBD) = SO$ (với $O = AC \\cap BD$); b) $AM \\cap (SBD) = I$ (với $I = AM \\cap SO$).",
+      "rubric": [
+        {
+          "id": "dn-hd-2701-tl3-a1",
+          "description": "Chỉ ra $S$ là điểm chung thứ nhất của hai mặt phẳng $(SAC)$ và $(SBD)$",
+          "points": 0.25,
+          "evidence": [
+            "S là điểm chung"
+          ]
+        },
+        {
+          "id": "dn-hd-2701-tl3-a2",
+          "description": "Gọi $O = AC \\cap BD$, chỉ ra $O \\in (SAC), O \\in (SBD)$ và kết luận $(SAC) \\cap (SBD) = SO$",
+          "points": 0.25,
+          "evidence": [
+            "O = AC giao BD",
+            "SO"
+          ]
+        },
+        {
+          "id": "dn-hd-2701-tl3-b1",
+          "description": "Trong mặt phẳng $(SAC)$, gọi $I = AM \\cap SO$",
+          "points": 0.25,
+          "evidence": [
+            "I = AM giao SO"
+          ]
+        },
+        {
+          "id": "dn-hd-2701-tl3-b2",
+          "description": "Lập luận $I \\in SO \\subset (SBD)$ và kết luận $AM \\cap (SBD) = I$",
+          "points": 0.25,
+          "evidence": [
+            "I thuộc (SBD)",
+            "AM giao (SBD) = I"
+          ]
+        }
+      ]
+    }
+  ]
+}

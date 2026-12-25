@@ -1,0 +1,1413 @@
+{
+  "schemaVersion": "1.0.0",
+  "exam": {
+    "id": "math11-ag-cva-2026-ck2",
+    "subjectId": "math",
+    "title": "Kiểm tra Cuối học kỳ II",
+    "duration": 90,
+    "kind": "final",
+    "semester": 2,
+    "focus": "mixed",
+    "province": "An Giang",
+    "sourceOrganization": "THPT Chu Văn An",
+    "academicYear": "2025–2026",
+    "examOrigin": "official_reference",
+    "seriesOrder": 12,
+    "scopeTopicIds": [
+      "math11-t06",
+      "math11-t07",
+      "math11-t08",
+      "math11-t09"
+    ],
+    "totalPoints": 10,
+    "formCode": "2001",
+    "blueprintId": "math11-blueprint-ag-cva-2026-ck2",
+    "assessmentVersion": "1.0.0",
+    "resultReleasePolicy": "after_submit",
+    "sourceDocuments": [
+      {
+        "id": "page-1",
+        "label": "Trang 1",
+        "path": "exams/grade11/math/math11-ag-cva-2026-ck2/page-1.webp",
+        "kind": "exam_page",
+        "pageNumber": 1
+      },
+      {
+        "id": "page-2",
+        "label": "Trang 2",
+        "path": "exams/grade11/math/math11-ag-cva-2026-ck2/page-2.webp",
+        "kind": "exam_page",
+        "pageNumber": 2
+      }
+    ],
+    "instructions": [
+      "Đề kiểm tra Học kỳ II năm học 2025–2026 của Trường THPT Chu Văn An (Sở GD&ĐT An Giang) – Mã đề 2001.",
+      "Cấu trúc gồm 4 phần: Phần I (12 câu nhiều lựa chọn, 3,0đ); Phần II (3 câu Đúng/Sai, 3,0đ); Phần III (4 câu trả lời ngắn, 2,0đ); Phần IV (2 câu tự luận, 2,0đ — đối chiếu lời giải & tự chấm theo rubric).",
+      "Thời gian làm bài 90 phút, không kể thời gian phát đề.",
+      "Lời giải chi tiết do ezonthi biên soạn và kiểm chứng từ đề gốc."
+    ],
+    "questionIds": [
+      "math11-ag-cva-2026-ck2-q01",
+      "math11-ag-cva-2026-ck2-q02",
+      "math11-ag-cva-2026-ck2-q03",
+      "math11-ag-cva-2026-ck2-q04",
+      "math11-ag-cva-2026-ck2-q05",
+      "math11-ag-cva-2026-ck2-q06",
+      "math11-ag-cva-2026-ck2-q07",
+      "math11-ag-cva-2026-ck2-q08",
+      "math11-ag-cva-2026-ck2-q09",
+      "math11-ag-cva-2026-ck2-q10",
+      "math11-ag-cva-2026-ck2-q11",
+      "math11-ag-cva-2026-ck2-q12",
+      "math11-ag-cva-2026-ck2-q13",
+      "math11-ag-cva-2026-ck2-q14",
+      "math11-ag-cva-2026-ck2-q15",
+      "math11-ag-cva-2026-ck2-q16",
+      "math11-ag-cva-2026-ck2-q17",
+      "math11-ag-cva-2026-ck2-q18",
+      "math11-ag-cva-2026-ck2-q19",
+      "math11-ag-cva-2026-ck2-q20",
+      "math11-ag-cva-2026-ck2-q21"
+    ],
+    "createdAt": "2026-12-25T12:00:00.000Z",
+    "dataSource": "r2",
+    "externalDataPath": "exams/grade11/math/math11-ag-cva-2026-ck2/exam.json"
+  },
+  "blueprint": {
+    "id": "math11-blueprint-ag-cva-2026-ck2",
+    "subjectId": "math",
+    "title": "Kiểm tra Cuối học kỳ II – THPT Chu Văn An (2025–2026)",
+    "kind": "final",
+    "focus": "mixed",
+    "duration": 90,
+    "totalPoints": 10,
+    "scopeTopicIds": [
+      "math11-t06",
+      "math11-t07",
+      "math11-t08",
+      "math11-t09"
+    ],
+    "topicWeights": {
+      "math11-t06": 0.25,
+      "math11-t07": 0.4,
+      "math11-t08": 0.15,
+      "math11-t09": 0.2
+    },
+    "outcomeIds": [],
+    "competencyWeights": {
+      "mathematical_reasoning": 0.3,
+      "mathematical_problem_solving": 0.45,
+      "mathematical_modeling": 0.25
+    },
+    "difficultyWeights": {
+      "easy": 0.35,
+      "medium": 0.5,
+      "hard": 0.15
+    },
+    "sections": [
+      {
+        "id": "mcq",
+        "title": "Phần I. Trắc nghiệm nhiều phương án lựa chọn",
+        "itemCount": 12,
+        "points": 3,
+        "responseType": "multiple_choice"
+      },
+      {
+        "id": "tf",
+        "title": "Phần II. Trắc nghiệm đúng sai",
+        "itemCount": 3,
+        "points": 3,
+        "responseType": "true_false_cluster"
+      },
+      {
+        "id": "short",
+        "title": "Phần III. Trắc nghiệm trả lời ngắn",
+        "itemCount": 4,
+        "points": 2,
+        "responseType": "short_answer"
+      },
+      {
+        "id": "essay",
+        "title": "Phần IV. Tự luận",
+        "itemCount": 2,
+        "points": 2,
+        "responseType": "constructed_response"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "math11-ag-cva-2026-ck2-q01",
+      "subjectId": "math",
+      "topicId": "math11-t07",
+      "questionTypeId": "math11-qt26",
+      "content": "Cho hình lập phương $ABCD.A'B'C'D'$. Đường vuông góc chung của hai đường thẳng $A'B'$ và $CC'$ là",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "An Giang",
+      "year": 2026,
+      "responseType": "single_choice",
+      "points": 0.25,
+      "outcomeIds": [],
+      "competency": "mathematical_reasoning",
+      "cognitiveLevel": "recognition",
+      "estimatedSeconds": 60,
+      "options": [
+        {
+          "id": "A",
+          "text": "$BC$"
+        },
+        {
+          "id": "B",
+          "text": "$B'C'$"
+        },
+        {
+          "id": "C",
+          "text": "$BB'$"
+        },
+        {
+          "id": "D",
+          "text": "$DC$"
+        }
+      ],
+      "correctAnswer": "B",
+      "acceptedAnswers": [
+        "B",
+        "b"
+      ],
+      "validatorType": "choice"
+    },
+    {
+      "id": "math11-ag-cva-2026-ck2-q02",
+      "subjectId": "math",
+      "topicId": "math11-t09",
+      "questionTypeId": "math11-qt32",
+      "content": "Đạo hàm của hàm số $y = \\sqrt{x} + x$ tại điểm $x = 4$ bằng",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "An Giang",
+      "year": 2026,
+      "responseType": "single_choice",
+      "points": 0.25,
+      "outcomeIds": [],
+      "competency": "mathematical_reasoning",
+      "cognitiveLevel": "recognition",
+      "estimatedSeconds": 60,
+      "options": [
+        {
+          "id": "A",
+          "text": "$\\frac{5}{4}$."
+        },
+        {
+          "id": "B",
+          "text": "$\\frac{9}{2}$."
+        },
+        {
+          "id": "C",
+          "text": "$\\frac{3}{2}$."
+        },
+        {
+          "id": "D",
+          "text": "$6$."
+        }
+      ],
+      "correctAnswer": "A",
+      "acceptedAnswers": [
+        "A",
+        "a"
+      ],
+      "validatorType": "choice"
+    },
+    {
+      "id": "math11-ag-cva-2026-ck2-q03",
+      "subjectId": "math",
+      "topicId": "math11-t06",
+      "questionTypeId": "math11-qt18",
+      "content": "Với $a$ là số thực dương tùy ý, biểu thức $a^2 \\cdot a^3$ bằng",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "An Giang",
+      "year": 2026,
+      "responseType": "single_choice",
+      "points": 0.25,
+      "outcomeIds": [],
+      "competency": "mathematical_reasoning",
+      "cognitiveLevel": "recognition",
+      "estimatedSeconds": 60,
+      "options": [
+        {
+          "id": "A",
+          "text": "$a^2$."
+        },
+        {
+          "id": "B",
+          "text": "$a^6$."
+        },
+        {
+          "id": "C",
+          "text": "$a$."
+        },
+        {
+          "id": "D",
+          "text": "$a^5$."
+        }
+      ],
+      "correctAnswer": "D",
+      "acceptedAnswers": [
+        "D",
+        "d"
+      ],
+      "validatorType": "choice"
+    },
+    {
+      "id": "math11-ag-cva-2026-ck2-q04",
+      "subjectId": "math",
+      "topicId": "math11-t06",
+      "questionTypeId": "math11-qt19",
+      "content": "Giá trị của $\\log_2 \\frac{1}{16}$ bằng",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "An Giang",
+      "year": 2026,
+      "responseType": "single_choice",
+      "points": 0.25,
+      "outcomeIds": [],
+      "competency": "mathematical_reasoning",
+      "cognitiveLevel": "recognition",
+      "estimatedSeconds": 60,
+      "options": [
+        {
+          "id": "A",
+          "text": "$-4$."
+        },
+        {
+          "id": "B",
+          "text": "$\\frac{1}{8}$."
+        },
+        {
+          "id": "C",
+          "text": "$4$."
+        },
+        {
+          "id": "D",
+          "text": "$\\frac{1}{4}$."
+        }
+      ],
+      "correctAnswer": "A",
+      "acceptedAnswers": [
+        "A",
+        "a"
+      ],
+      "validatorType": "choice"
+    },
+    {
+      "id": "math11-ag-cva-2026-ck2-q05",
+      "subjectId": "math",
+      "topicId": "math11-t08",
+      "questionTypeId": "math11-qt28",
+      "content": "Gieo một con xúc xắc cân đối và đồng chất. Gọi $A$ là biến cố \"Xuất hiện mặt có số chấm là số chẵn\"; $B$ là biến cố \"Xuất hiện mặt có số chấm lớn hơn $2$\". Số phần tử của biến cố $A \\cap B$ là",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "An Giang",
+      "year": 2026,
+      "responseType": "single_choice",
+      "points": 0.25,
+      "outcomeIds": [],
+      "competency": "mathematical_reasoning",
+      "cognitiveLevel": "recognition",
+      "estimatedSeconds": 60,
+      "options": [
+        {
+          "id": "A",
+          "text": "$3$."
+        },
+        {
+          "id": "B",
+          "text": "$0$."
+        },
+        {
+          "id": "C",
+          "text": "$2$."
+        },
+        {
+          "id": "D",
+          "text": "$1$."
+        }
+      ],
+      "correctAnswer": "C",
+      "acceptedAnswers": [
+        "C",
+        "c"
+      ],
+      "validatorType": "choice"
+    },
+    {
+      "id": "math11-ag-cva-2026-ck2-q06",
+      "subjectId": "math",
+      "topicId": "math11-t07",
+      "questionTypeId": "math11-qt24",
+      "content": "Cho hình chóp $S.ABCD$ có $SA \\perp (ABCD)$, đáy $ABCD$ là hình vuông. Số đo của góc phẳng nhị diện $[B, SA, C]$ bằng",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "An Giang",
+      "year": 2026,
+      "responseType": "single_choice",
+      "points": 0.25,
+      "outcomeIds": [],
+      "competency": "mathematical_reasoning",
+      "cognitiveLevel": "understanding",
+      "estimatedSeconds": 60,
+      "options": [
+        {
+          "id": "A",
+          "text": "$30^\\circ$."
+        },
+        {
+          "id": "B",
+          "text": "$90^\\circ$."
+        },
+        {
+          "id": "C",
+          "text": "$45^\\circ$."
+        },
+        {
+          "id": "D",
+          "text": "$60^\\circ$."
+        }
+      ],
+      "correctAnswer": "C",
+      "acceptedAnswers": [
+        "C",
+        "c"
+      ],
+      "validatorType": "choice"
+    },
+    {
+      "id": "math11-ag-cva-2026-ck2-q07",
+      "subjectId": "math",
+      "topicId": "math11-t07",
+      "questionTypeId": "math11-qt23",
+      "content": "Cho điểm $M$ và đường thẳng $a$. Có bao nhiêu mặt phẳng đi qua điểm $M$ và vuông góc với đường thẳng $a$?",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "An Giang",
+      "year": 2026,
+      "responseType": "single_choice",
+      "points": 0.25,
+      "outcomeIds": [],
+      "competency": "mathematical_reasoning",
+      "cognitiveLevel": "recognition",
+      "estimatedSeconds": 60,
+      "options": [
+        {
+          "id": "A",
+          "text": "$0$."
+        },
+        {
+          "id": "B",
+          "text": "$1$."
+        },
+        {
+          "id": "C",
+          "text": "$2$."
+        },
+        {
+          "id": "D",
+          "text": "Vô số."
+        }
+      ],
+      "correctAnswer": "B",
+      "acceptedAnswers": [
+        "B",
+        "b"
+      ],
+      "validatorType": "choice"
+    },
+    {
+      "id": "math11-ag-cva-2026-ck2-q08",
+      "subjectId": "math",
+      "topicId": "math11-t07",
+      "questionTypeId": "math11-qt25",
+      "content": "Cho hình chóp $S.ABCD$ có đáy $ABCD$ là hình chữ nhật và có cạnh bên $SA$ vuông góc với mặt đáy $(ABCD)$. Mặt phẳng $(ABCD)$ vuông góc mặt phẳng nào sau đây?",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "An Giang",
+      "year": 2026,
+      "responseType": "single_choice",
+      "points": 0.25,
+      "outcomeIds": [],
+      "competency": "mathematical_reasoning",
+      "cognitiveLevel": "recognition",
+      "estimatedSeconds": 60,
+      "options": [
+        {
+          "id": "A",
+          "text": "$(SBD)$"
+        },
+        {
+          "id": "B",
+          "text": "$(SCD)$."
+        },
+        {
+          "id": "C",
+          "text": "$(SBC)$."
+        },
+        {
+          "id": "D",
+          "text": "$(SAC)$."
+        }
+      ],
+      "correctAnswer": "D",
+      "acceptedAnswers": [
+        "D",
+        "d"
+      ],
+      "validatorType": "choice"
+    },
+    {
+      "id": "math11-ag-cva-2026-ck2-q09",
+      "subjectId": "math",
+      "topicId": "math11-t06",
+      "questionTypeId": "math11-qt21",
+      "content": "Tìm tập nghiệm $S$ của phương trình $3^{x+1} = 9$.",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "An Giang",
+      "year": 2026,
+      "responseType": "single_choice",
+      "points": 0.25,
+      "outcomeIds": [],
+      "competency": "mathematical_reasoning",
+      "cognitiveLevel": "recognition",
+      "estimatedSeconds": 60,
+      "options": [
+        {
+          "id": "A",
+          "text": "$S = \\{4\\}$."
+        },
+        {
+          "id": "B",
+          "text": "$S = \\{1\\}$."
+        },
+        {
+          "id": "C",
+          "text": "$S = \\{2\\}$."
+        },
+        {
+          "id": "D",
+          "text": "$S = \\{-1\\}$."
+        }
+      ],
+      "correctAnswer": "B",
+      "acceptedAnswers": [
+        "B",
+        "b"
+      ],
+      "validatorType": "choice"
+    },
+    {
+      "id": "math11-ag-cva-2026-ck2-q10",
+      "subjectId": "math",
+      "topicId": "math11-t08",
+      "questionTypeId": "math11-qt29",
+      "content": "Cho $A, B$ là hai biến cố xung khắc. Biết $P(A) = 0,5$; $P(B) = 0,4$. Giá trị $P(A \\cup B)$ bằng",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "An Giang",
+      "year": 2026,
+      "responseType": "single_choice",
+      "points": 0.25,
+      "outcomeIds": [],
+      "competency": "mathematical_reasoning",
+      "cognitiveLevel": "recognition",
+      "estimatedSeconds": 60,
+      "options": [
+        {
+          "id": "A",
+          "text": "$0,7$"
+        },
+        {
+          "id": "B",
+          "text": "$0,1$."
+        },
+        {
+          "id": "C",
+          "text": "$0,2$"
+        },
+        {
+          "id": "D",
+          "text": "$0,9$."
+        }
+      ],
+      "correctAnswer": "D",
+      "acceptedAnswers": [
+        "D",
+        "d"
+      ],
+      "validatorType": "choice"
+    },
+    {
+      "id": "math11-ag-cva-2026-ck2-q11",
+      "subjectId": "math",
+      "topicId": "math11-t09",
+      "questionTypeId": "math11-qt32",
+      "content": "Đạo hàm của hàm số $y = \\cos x$ là",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "An Giang",
+      "year": 2026,
+      "responseType": "single_choice",
+      "points": 0.25,
+      "outcomeIds": [],
+      "competency": "mathematical_reasoning",
+      "cognitiveLevel": "recognition",
+      "estimatedSeconds": 60,
+      "options": [
+        {
+          "id": "A",
+          "text": "$-\\cos x$."
+        },
+        {
+          "id": "B",
+          "text": "$\\sin x$."
+        },
+        {
+          "id": "C",
+          "text": "$\\cos x$."
+        },
+        {
+          "id": "D",
+          "text": "$-\\sin x$."
+        }
+      ],
+      "correctAnswer": "D",
+      "acceptedAnswers": [
+        "D",
+        "d"
+      ],
+      "validatorType": "choice"
+    },
+    {
+      "id": "math11-ag-cva-2026-ck2-q12",
+      "subjectId": "math",
+      "topicId": "math11-t06",
+      "questionTypeId": "math11-qt20",
+      "content": "Tập xác định của hàm số $\\log_2(x - 5)$ là",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "An Giang",
+      "year": 2026,
+      "responseType": "single_choice",
+      "points": 0.25,
+      "outcomeIds": [],
+      "competency": "mathematical_reasoning",
+      "cognitiveLevel": "recognition",
+      "estimatedSeconds": 60,
+      "options": [
+        {
+          "id": "A",
+          "text": "$(5; +\\infty)$"
+        },
+        {
+          "id": "B",
+          "text": "$(-\\infty; 2)$"
+        },
+        {
+          "id": "C",
+          "text": "$(-\\infty; 5)$"
+        },
+        {
+          "id": "D",
+          "text": "$[5; +\\infty)$"
+        }
+      ],
+      "correctAnswer": "A",
+      "acceptedAnswers": [
+        "A",
+        "a"
+      ],
+      "validatorType": "choice"
+    },
+    {
+      "id": "math11-ag-cva-2026-ck2-q13",
+      "subjectId": "math",
+      "topicId": "math11-t07",
+      "questionTypeId": "math11-qt25",
+      "content": "Cho hình lập phương $ABCD.A'B'C'D'$ cạnh $a$. Gọi $O$ là tâm của hình vuông $ABCD$.",
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "An Giang",
+      "year": 2026,
+      "responseType": "true_false_cluster",
+      "points": 1,
+      "outcomeIds": [],
+      "competency": "mathematical_problem_solving",
+      "cognitiveLevel": "understanding",
+      "estimatedSeconds": 240,
+      "correctAnswer": "a: Đ; b: S; c: Đ; d: S",
+      "acceptedAnswers": [
+        "a: Đ; b: S; c: Đ; d: S",
+        "ĐSĐS",
+        "DSDS"
+      ],
+      "validatorType": "exact",
+      "answerSchema": {
+        "type": "true-false-cluster",
+        "proofImageRequired": false,
+        "autoCheckMode": "exact",
+        "scoringMode": "per_field",
+        "fieldWeights": {
+          "a": 1,
+          "b": 1,
+          "c": 1,
+          "d": 1
+        },
+        "fields": [
+          {
+            "key": "a",
+            "label": "a) $A'O \\perp BD$.",
+            "valueType": "choice",
+            "required": true
+          },
+          {
+            "key": "b",
+            "label": "b) $A'O \\perp (ABCD)$.",
+            "valueType": "choice",
+            "required": true
+          },
+          {
+            "key": "c",
+            "label": "c) $(A'BD) \\perp (AOA')$.",
+            "valueType": "choice",
+            "required": true
+          },
+          {
+            "key": "d",
+            "label": "d) Góc giữa hai mặt phẳng $(A'BD)$ và $(ABCD)$ bằng $57,4^\\circ$ (Kết quả làm tròn đến hàng phần chục).",
+            "valueType": "choice",
+            "required": true
+          }
+        ]
+      },
+      "correctFinalAnswer": {
+        "a": "Đ",
+        "b": "S",
+        "c": "Đ",
+        "d": "S"
+      },
+      "acceptedFinalAnswers": [
+        {
+          "a": "Đ",
+          "b": "S",
+          "c": "Đ",
+          "d": "S"
+        },
+        {
+          "a": "D",
+          "b": "S",
+          "c": "D",
+          "d": "S"
+        }
+      ]
+    },
+    {
+      "id": "math11-ag-cva-2026-ck2-q14",
+      "subjectId": "math",
+      "topicId": "math11-t08",
+      "questionTypeId": "math11-qt30",
+      "content": "Giải bóng đá World Cup 2026 sẽ được tổ chức ở 3 quốc gia Mỹ, Mêxicô và Canada. Ba đội tuyển này được phân chia vào 3 bảng đấu khác nhau. Theo chuyên gia dự đoán: Xác suất vượt qua vòng bảng của Canada là $70\\%$, của Mỹ và Mêxicô đều là $80\\%$. Việc vượt qua vòng bảng của một đội không ảnh hưởng đến kết quả của 2 đội còn lại. Khi đó:",
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "An Giang",
+      "year": 2026,
+      "responseType": "true_false_cluster",
+      "points": 1,
+      "outcomeIds": [],
+      "competency": "mathematical_modeling",
+      "cognitiveLevel": "application",
+      "estimatedSeconds": 240,
+      "correctAnswer": "a: S; b: Đ; c: Đ; d: Đ",
+      "acceptedAnswers": [
+        "a: S; b: Đ; c: Đ; d: Đ",
+        "SĐĐĐ",
+        "SDDD"
+      ],
+      "validatorType": "exact",
+      "answerSchema": {
+        "type": "true-false-cluster",
+        "proofImageRequired": false,
+        "autoCheckMode": "exact",
+        "scoringMode": "per_field",
+        "fieldWeights": {
+          "a": 1,
+          "b": 1,
+          "c": 1,
+          "d": 1
+        },
+        "fields": [
+          {
+            "key": "a",
+            "label": "a) Xác suất bị loại ở vòng bảng của đội tuyển Mỹ là $30\\%$.",
+            "valueType": "choice",
+            "required": true
+          },
+          {
+            "key": "b",
+            "label": "b) Xác suất để cả 3 đội chủ nhà đều vượt qua vòng bảng là $44,8\\%$.",
+            "valueType": "choice",
+            "required": true
+          },
+          {
+            "key": "c",
+            "label": "c) Xác suất để ít nhất có một đội chủ nhà vượt qua vòng bảng là $98,8\\%$.",
+            "valueType": "choice",
+            "required": true
+          },
+          {
+            "key": "d",
+            "label": "d) Xác suất để chỉ có đội tuyển Mỹ vượt qua vòng bảng, còn 2 đội kia bị loại là $4,8\\%$.",
+            "valueType": "choice",
+            "required": true
+          }
+        ]
+      },
+      "correctFinalAnswer": {
+        "a": "S",
+        "b": "Đ",
+        "c": "Đ",
+        "d": "Đ"
+      },
+      "acceptedFinalAnswers": [
+        {
+          "a": "S",
+          "b": "Đ",
+          "c": "Đ",
+          "d": "Đ"
+        },
+        {
+          "a": "S",
+          "b": "D",
+          "c": "D",
+          "d": "D"
+        }
+      ]
+    },
+    {
+      "id": "math11-ag-cva-2026-ck2-q15",
+      "subjectId": "math",
+      "topicId": "math11-t06",
+      "questionTypeId": "math11-qt20",
+      "content": "Khối lượng vi khuẩn của một mẻ nuôi cấy sau $t$ giờ kể từ thời điểm ban đầu được cho bởi công thức $M(t) = 50 \\cdot (1,06)^t$ (gam) (Nguồn: Sinh học 10, NXB Giáo dục Việt Nam năm 2017).",
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "An Giang",
+      "year": 2026,
+      "responseType": "true_false_cluster",
+      "points": 1,
+      "outcomeIds": [],
+      "competency": "mathematical_modeling",
+      "cognitiveLevel": "application",
+      "estimatedSeconds": 240,
+      "correctAnswer": "a: Đ; b: S; c: Đ; d: S",
+      "acceptedAnswers": [
+        "a: Đ; b: S; c: Đ; d: S",
+        "ĐSĐS",
+        "DSDS"
+      ],
+      "validatorType": "exact",
+      "answerSchema": {
+        "type": "true-false-cluster",
+        "proofImageRequired": false,
+        "autoCheckMode": "exact",
+        "scoringMode": "per_field",
+        "fieldWeights": {
+          "a": 1,
+          "b": 1,
+          "c": 1,
+          "d": 1
+        },
+        "fields": [
+          {
+            "key": "a",
+            "label": "a) Khối lượng vi khuẩn tăng dần theo thời gian.",
+            "valueType": "choice",
+            "required": true
+          },
+          {
+            "key": "b",
+            "label": "b) Khối lượng vi khuẩn sau $2$ giờ là $50,18$ (g).",
+            "valueType": "choice",
+            "required": true
+          },
+          {
+            "key": "c",
+            "label": "c) Khối lượng vi khuẩn tại thời điểm bắt đầu nuôi cấy là $50$ (g).",
+            "valueType": "choice",
+            "required": true
+          },
+          {
+            "key": "d",
+            "label": "d) Sau $10$ giờ thì khối lượng vi khuẩn gấp đôi khối lượng ban đầu.",
+            "valueType": "choice",
+            "required": true
+          }
+        ]
+      },
+      "correctFinalAnswer": {
+        "a": "Đ",
+        "b": "S",
+        "c": "Đ",
+        "d": "S"
+      },
+      "acceptedFinalAnswers": [
+        {
+          "a": "Đ",
+          "b": "S",
+          "c": "Đ",
+          "d": "S"
+        },
+        {
+          "a": "D",
+          "b": "S",
+          "c": "D",
+          "d": "S"
+        }
+      ]
+    },
+    {
+      "id": "math11-ag-cva-2026-ck2-q16",
+      "subjectId": "math",
+      "topicId": "math11-t06",
+      "questionTypeId": "math11-qt21",
+      "content": "Sử dụng máy tính cầm tay tìm nghiệm của phương trình: $5^x = 2026$. (Kết quả làm tròn đến hàng phần chục).",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "An Giang",
+      "year": 2026,
+      "responseType": "short_answer",
+      "points": 0.5,
+      "outcomeIds": [],
+      "competency": "mathematical_problem_solving",
+      "cognitiveLevel": "understanding",
+      "estimatedSeconds": 120,
+      "correctAnswer": "4,7",
+      "acceptedAnswers": [
+        "4,7",
+        "4.7"
+      ],
+      "validatorType": "number"
+    },
+    {
+      "id": "math11-ag-cva-2026-ck2-q17",
+      "subjectId": "math",
+      "topicId": "math11-t09",
+      "questionTypeId": "math11-qt33",
+      "content": "Phương trình chuyển động của một chất điểm được biểu thị bởi công thức $S(t) = 4 - 2t + 4t^2 + 2t^3$, trong đó $t > 0$ và $t$ tính bằng giây (s), $S$ tính bằng mét (m). Tìm gia tốc $a$ ($\\text{m/s}^2$) của chất điểm tại thời điểm $t = 5$ (s).",
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "An Giang",
+      "year": 2026,
+      "responseType": "short_answer",
+      "points": 0.5,
+      "outcomeIds": [],
+      "competency": "mathematical_modeling",
+      "cognitiveLevel": "application",
+      "estimatedSeconds": 180,
+      "correctAnswer": "68",
+      "acceptedAnswers": [
+        "68"
+      ],
+      "validatorType": "number"
+    },
+    {
+      "id": "math11-ag-cva-2026-ck2-q18",
+      "subjectId": "math",
+      "topicId": "math11-t07",
+      "questionTypeId": "math11-qt26",
+      "content": "Cho hình chóp $S.ABC$ có đáy là tam giác vuông tại $A$, $AB = 20\\text{ cm}$, $AC = 40\\text{ cm}$, $SA$ vuông góc với mặt phẳng đáy và $SA = 10\\text{ cm}$. Gọi $M$ là trung điểm của $AC$. Khoảng cách giữa hai đường thẳng $SM$ và $BC$ bằng bao nhiêu cm? (Kết quả làm tròn đến hàng phần trăm).",
+      "difficulty": "hard",
+      "sourceType": "official_exam",
+      "province": "An Giang",
+      "year": 2026,
+      "responseType": "short_answer",
+      "points": 0.5,
+      "outcomeIds": [],
+      "competency": "mathematical_problem_solving",
+      "cognitiveLevel": "application",
+      "estimatedSeconds": 300,
+      "correctAnswer": "6,67",
+      "acceptedAnswers": [
+        "6,67",
+        "6.67"
+      ],
+      "validatorType": "number"
+    },
+    {
+      "id": "math11-ag-cva-2026-ck2-q19",
+      "subjectId": "math",
+      "topicId": "math11-t07",
+      "questionTypeId": "math11-qt24",
+      "content": "Cho hình chóp $S.ABCD$ có đáy $ABCD$ là hình thoi cạnh $a$, góc $\\widehat{ABC} = 60^\\circ$. $SA$ vuông góc với mặt phẳng đáy $(ABCD)$ và $SA = a\\sqrt{3}$. Tính góc (đơn vị độ) giữa đường thẳng $SC$ và mặt phẳng $(ABCD)$.",
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "An Giang",
+      "year": 2026,
+      "responseType": "short_answer",
+      "points": 0.5,
+      "outcomeIds": [],
+      "competency": "mathematical_problem_solving",
+      "cognitiveLevel": "understanding",
+      "estimatedSeconds": 180,
+      "correctAnswer": "60",
+      "acceptedAnswers": [
+        "60"
+      ],
+      "validatorType": "number"
+    },
+    {
+      "id": "math11-ag-cva-2026-ck2-q20",
+      "subjectId": "math",
+      "topicId": "math11-t09",
+      "questionTypeId": "math11-qt31",
+      "content": "**Câu 1 (1,0 điểm).** Cho hàm số $y = -2x^2 + x$ có đồ thị $(C)$.\na) Giải phương trình: $y' = 0$.\nb) Viết phương trình tiếp tuyến của $(C)$ tại điểm $M(2; -6)$.",
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "An Giang",
+      "year": 2026,
+      "responseType": "constructed_response",
+      "points": 1,
+      "outcomeIds": [],
+      "competency": "mathematical_problem_solving",
+      "cognitiveLevel": "understanding",
+      "estimatedSeconds": 360,
+      "correctAnswer": "a) $x = \\frac{1}{4}$; b) $y = -7x + 8$.",
+      "acceptedAnswers": [
+        "a) $x = \\frac{1}{4}$; b) $y = -7x + 8$."
+      ],
+      "validatorType": "manual"
+    },
+    {
+      "id": "math11-ag-cva-2026-ck2-q21",
+      "subjectId": "math",
+      "topicId": "math11-t07",
+      "questionTypeId": "math11-qt27",
+      "content": "**Câu 2 (1,0 điểm).** Cho lăng trụ đứng $ABC.A'B'C'$ có đáy là tam giác đều cạnh bằng $a$, cạnh bên bằng $a\\sqrt{2}$.\na) Tính thể tích khối lăng trụ $ABC.A'B'C'$.\nb) Tính góc giữa $AC'$ và mặt bên $(BCC'B')$.",
+      "difficulty": "hard",
+      "sourceType": "official_exam",
+      "province": "An Giang",
+      "year": 2026,
+      "responseType": "constructed_response",
+      "points": 1,
+      "outcomeIds": [],
+      "competency": "mathematical_problem_solving",
+      "cognitiveLevel": "application",
+      "estimatedSeconds": 420,
+      "correctAnswer": "a) $V = \\frac{a^3\\sqrt{6}}{4}$; b) $30^\\circ$.",
+      "acceptedAnswers": [
+        "a) $V = \\frac{a^3\\sqrt{6}}{4}$; b) $30^\\circ$."
+      ],
+      "validatorType": "manual"
+    }
+  ],
+  "solutions": [
+    {
+      "id": "sol-math11-ag-cva-2026-ck2-q01",
+      "questionId": "math11-ag-cva-2026-ck2-q01",
+      "recognition": "Đoạn vuông góc chung của hai đường thẳng chéo nhau phải cắt cả hai đường và vuông góc với cả hai đường đó.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Lời giải",
+          "explanation": "Trong hình lập phương $ABCD.A'B'C'D'$, ta có $B' \\in A'B'$ và $C' \\in CC'$. Vì $A'B'C'D'$ là hình vuông nên $B'C' \\perp A'B'$; vì $BCC'B'$ là hình vuông nên $B'C' \\perp CC'$. Do đó $B'C'$ là đường vuông góc chung của $A'B'$ và $CC'$."
+        }
+      ],
+      "finalAnswer": "B"
+    },
+    {
+      "id": "sol-math11-ag-cva-2026-ck2-q02",
+      "questionId": "math11-ag-cva-2026-ck2-q02",
+      "recognition": "Áp dụng công thức $(\\sqrt{x})' = \\frac{1}{2\\sqrt{x}}$ và $(x)' = 1$ với $x > 0$.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Lời giải",
+          "explanation": "Với $x > 0$, ta có $y' = \\frac{1}{2\\sqrt{x}} + 1$. Thay $x = 4$, ta được $y'(4) = \\frac{1}{2\\sqrt{4}} + 1 = \\frac{1}{4} + 1 = \\frac{5}{4}$."
+        }
+      ],
+      "finalAnswer": "A"
+    },
+    {
+      "id": "sol-math11-ag-cva-2026-ck2-q03",
+      "questionId": "math11-ag-cva-2026-ck2-q03",
+      "recognition": "Áp dụng quy tắc nhân hai lũy thừa cùng cơ số: $a^m \\cdot a^n = a^{m+n}$.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Lời giải",
+          "explanation": "Với $a > 0$, ta có $a^2 \\cdot a^3 = a^{2+3} = a^5$."
+        }
+      ],
+      "finalAnswer": "D"
+    },
+    {
+      "id": "sol-math11-ag-cva-2026-ck2-q04",
+      "questionId": "math11-ag-cva-2026-ck2-q04",
+      "recognition": "Đưa $\\frac{1}{16}$ về lũy thừa cơ số $2$ rồi dùng $\\log_2 2^k = k$.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Lời giải",
+          "explanation": "Ta có $\\frac{1}{16} = \\frac{1}{2^4} = 2^{-4}$, suy ra $\\log_2 \\frac{1}{16} = \\log_2 2^{-4} = -4$."
+        }
+      ],
+      "finalAnswer": "A"
+    },
+    {
+      "id": "sol-math11-ag-cva-2026-ck2-q05",
+      "questionId": "math11-ag-cva-2026-ck2-q05",
+      "recognition": "Liệt kê các phần tử của $A$ và $B$ trên không gian mẫu $\\Omega = \\{1; 2; 3; 4; 5; 6\\}$ rồi lấy giao.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Lời giải",
+          "explanation": "Ta có $A = \\{2; 4; 6\\}$ và $B = \\{3; 4; 5; 6\\}$. Suy ra $A \\cap B = \\{4; 6\\}$, nên số phần tử của biến cố $A \\cap B$ là $2$."
+        }
+      ],
+      "finalAnswer": "C"
+    },
+    {
+      "id": "sol-math11-ag-cva-2026-ck2-q06",
+      "questionId": "math11-ag-cva-2026-ck2-q06",
+      "recognition": "Hai tia lần lượt nằm trong hai nửa mặt phẳng bờ $SA$ và cùng vuông góc với cạnh $SA$ tại $A$ tạo thành góc phẳng nhị diện.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Lời giải",
+          "explanation": "Vì $SA \\perp (ABCD)$ nên $SA \\perp AB$ và $SA \\perp AC$. Do đó góc phẳng nhị diện $[B, SA, C]$ là $\\widehat{BAC}$. Vì $ABCD$ là hình vuông nên đường chéo $AC$ là tia phân giác của $\\widehat{BAD} = 90^\\circ$, suy ra $\\widehat{BAC} = 45^\\circ$."
+        }
+      ],
+      "finalAnswer": "C"
+    },
+    {
+      "id": "sol-math11-ag-cva-2026-ck2-q07",
+      "questionId": "math11-ag-cva-2026-ck2-q07",
+      "recognition": "Áp dụng tính chất duy nhất của mặt phẳng đi qua một điểm và vuông góc với một đường thẳng trong không gian.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Lời giải",
+          "explanation": "Trong không gian, có duy nhất $1$ mặt phẳng đi qua điểm $M$ cho trước và vuông góc với đường thẳng $a$ cho trước."
+        }
+      ],
+      "finalAnswer": "B"
+    },
+    {
+      "id": "sol-math11-ag-cva-2026-ck2-q08",
+      "questionId": "math11-ag-cva-2026-ck2-q08",
+      "recognition": "Một mặt phẳng chứa đường thẳng vuông góc với mặt phẳng kia thì hai mặt phẳng đó vuông góc với nhau.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Lời giải",
+          "explanation": "Ta có $SA \\perp (ABCD)$ và $SA \\subset (SAC)$ nên $(SAC) \\perp (ABCD)$."
+        }
+      ],
+      "finalAnswer": "D"
+    },
+    {
+      "id": "sol-math11-ag-cva-2026-ck2-q09",
+      "questionId": "math11-ag-cva-2026-ck2-q09",
+      "recognition": "Đưa hai vế của phương trình mũ về cùng cơ số $3$.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Lời giải",
+          "explanation": "Ta có $3^{x+1} = 9 \\Leftrightarrow 3^{x+1} = 3^2 \\Leftrightarrow x + 1 = 2 \\Leftrightarrow x = 1$. Vậy tập nghiệm là $S = \\{1\\}$."
+        }
+      ],
+      "finalAnswer": "B"
+    },
+    {
+      "id": "sol-math11-ag-cva-2026-ck2-q10",
+      "questionId": "math11-ag-cva-2026-ck2-q10",
+      "recognition": "Với hai biến cố xung khắc $A$ và $B$, áp dụng $P(A \\cup B) = P(A) + P(B)$.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Lời giải",
+          "explanation": "Do $A, B$ xung khắc nên $P(A \\cup B) = P(A) + P(B) = 0,5 + 0,4 = 0,9$."
+        }
+      ],
+      "finalAnswer": "D"
+    },
+    {
+      "id": "sol-math11-ag-cva-2026-ck2-q11",
+      "questionId": "math11-ag-cva-2026-ck2-q11",
+      "recognition": "Áp dụng bảng đạo hàm các hàm số lượng giác cơ bản.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Lời giải",
+          "explanation": "Theo công thức đạo hàm cơ bản, $(\\cos x)' = -\\sin x$."
+        }
+      ],
+      "finalAnswer": "D"
+    },
+    {
+      "id": "sol-math11-ag-cva-2026-ck2-q12",
+      "questionId": "math11-ag-cva-2026-ck2-q12",
+      "recognition": "Biểu thức $\\log_a f(x)$ (với $a > 0, a \\neq 1$) xác định khi $f(x) > 0$.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Lời giải",
+          "explanation": "Hàm số $\\log_2(x - 5)$ xác định khi và chỉ khi $x - 5 > 0 \\Leftrightarrow x > 5$. Vậy tập xác định là $D = (5; +\\infty)$."
+        }
+      ],
+      "finalAnswer": "A"
+    },
+    {
+      "id": "sol-math11-ag-cva-2026-ck2-q13",
+      "questionId": "math11-ag-cva-2026-ck2-q13",
+      "recognition": "Sử dụng tính chất đường chéo hình vuông, đường vuông góc mặt phẳng và công thức góc giữa hai mặt phẳng.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Ý a) — Đúng",
+          "explanation": "Vì $ABCD$ là hình vuông nên $BD \\perp AC$. Mặt khác $AA' \\perp (ABCD)$ nên $BD \\perp AA'$. Do đó $BD \\perp (ACC'A')$. Vì $A'O \\subset (ACC'A')$ nên $A'O \\perp BD$."
+        },
+        {
+          "order": 2,
+          "title": "Ý b) — Sai",
+          "explanation": "Qua điểm $A'$ chỉ có duy nhất một đường thẳng vuông góc với $(ABCD)$ là $A'A$. Do $O \\neq A$ nên $A'O$ không vuông góc với $(ABCD)$."
+        },
+        {
+          "order": 3,
+          "title": "Ý c) — Đúng",
+          "explanation": "Theo ý a), $BD \\perp (ACC'A')$, tức là $BD \\perp (AOA')$. Vì $BD \\subset (A'BD)$ nên $(A'BD) \\perp (AOA')$."
+        },
+        {
+          "order": 4,
+          "title": "Ý d) — Sai",
+          "explanation": "Hai mặt phẳng $(A'BD)$ và $(ABCD)$ có giao tuyến là $BD$. Ta có $AO \\perp BD$ ($AO \\subset (ABCD)$) và $A'O \\perp BD$ ($A'O \\subset (A'BD)$), do đó góc giữa $(A'BD)$ và $(ABCD)$ là góc nhọn $\\widehat{A'OA}$. Ta có $AA' = a$, $AO = \\frac{AC}{2} = \\frac{a\\sqrt{2}}{2}$, suy ra $\\tan \\widehat{A'OA} = \\frac{AA'}{AO} = \\sqrt{2} \\Rightarrow \\widehat{A'OA} \\approx 54,7^\\circ \\neq 57,4^\\circ$."
+        }
+      ],
+      "finalAnswer": "a: Đ; b: S; c: Đ; d: S"
+    },
+    {
+      "id": "sol-math11-ag-cva-2026-ck2-q14",
+      "questionId": "math11-ag-cva-2026-ck2-q14",
+      "recognition": "Gọi $A, B, C$ lần lượt là biến cố Mỹ, Mêxicô, Canada vượt qua vòng bảng; ba biến cố độc lập với $P(A) = 0,8$, $P(B) = 0,8$, $P(C) = 0,7$.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Ý a) — Sai",
+          "explanation": "Xác suất đội tuyển Mỹ bị loại là $P(\\overline{A}) = 1 - P(A) = 1 - 0,8 = 0,2 = 20\\% \\neq 30\\%$."
+        },
+        {
+          "order": 2,
+          "title": "Ý b) — Đúng",
+          "explanation": "Do $A, B, C$ độc lập nên $P(ABC) = P(A) \\cdot P(B) \\cdot P(C) = 0,8 \\cdot 0,8 \\cdot 0,7 = 0,448 = 44,8\\%$."
+        },
+        {
+          "order": 3,
+          "title": "Ý c) — Đúng",
+          "explanation": "Dùng biến cố đối (cả 3 đội đều bị loại): $P = 1 - P(\\overline{A}\\overline{B}\\overline{C}) = 1 - 0,2 \\cdot 0,2 \\cdot 0,3 = 1 - 0,012 = 0,988 = 98,8\\%$."
+        },
+        {
+          "order": 4,
+          "title": "Ý d) — Đúng",
+          "explanation": "Xác suất chỉ có đội Mỹ vượt qua vòng bảng là $P(A\\overline{B}\\overline{C}) = 0,8 \\cdot 0,2 \\cdot 0,3 = 0,048 = 4,8\\%$."
+        }
+      ],
+      "finalAnswer": "a: S; b: Đ; c: Đ; d: Đ"
+    },
+    {
+      "id": "sol-math11-ag-cva-2026-ck2-q15",
+      "questionId": "math11-ag-cva-2026-ck2-q15",
+      "recognition": "Phân tích hàm mũ $M(t) = 50 \\cdot (1,06)^t$ với cơ số $1,06 > 1$ và $t \\ge 0$.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Ý a) — Đúng",
+          "explanation": "Vì cơ số $1,06 > 1$ và hệ số $50 > 0$ nên hàm số $M(t) = 50 \\cdot (1,06)^t$ đồng biến trên $[0; +\\infty)$, tức là khối lượng vi khuẩn tăng dần theo thời gian."
+        },
+        {
+          "order": 2,
+          "title": "Ý b) — Sai",
+          "explanation": "Sau $2$ giờ, khối lượng vi khuẩn là $M(2) = 50 \\cdot (1,06)^2 = 50 \\cdot 1,1236 = 56,18\\text{ (g)} \\neq 50,18\\text{ (g)}$."
+        },
+        {
+          "order": 3,
+          "title": "Ý c) — Đúng",
+          "explanation": "Tại thời điểm ban đầu $t = 0$, ta có $M(0) = 50 \\cdot (1,06)^0 = 50\\text{ (g)}$."
+        },
+        {
+          "order": 4,
+          "title": "Ý d) — Sai",
+          "explanation": "Sau $10$ giờ, $M(10) = 50 \\cdot (1,06)^{10} \\approx 50 \\cdot 1,7908 \\approx 89,54\\text{ (g)} < 100\\text{ (g)}$ nên chưa gấp đôi khối lượng ban đầu (thời gian gấp đôi là $\\log_{1,06} 2 \\approx 11,9$ giờ)."
+        }
+      ],
+      "finalAnswer": "a: Đ; b: S; c: Đ; d: S"
+    },
+    {
+      "id": "sol-math11-ag-cva-2026-ck2-q16",
+      "questionId": "math11-ag-cva-2026-ck2-q16",
+      "recognition": "Giải phương trình mũ cơ bản bằng định nghĩa lôgarit.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Lời giải",
+          "explanation": "Ta có $5^x = 2026 \\Leftrightarrow x = \\log_5 2026 = \\frac{\\ln 2026}{\\ln 5} \\approx 4,7307$. Làm tròn đến hàng phần chục ta được $x \\approx 4,7$."
+        }
+      ],
+      "finalAnswer": "4,7"
+    },
+    {
+      "id": "sol-math11-ag-cva-2026-ck2-q17",
+      "questionId": "math11-ag-cva-2026-ck2-q17",
+      "recognition": "Gia tốc tức thời là đạo hàm cấp hai của phương trình quãng đường: $a(t) = v'(t) = S''(t)$.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Tính vận tốc và gia tốc",
+          "explanation": "Ta có $v(t) = S'(t) = -2 + 8t + 6t^2$ và $a(t) = v'(t) = S''(t) = 8 + 12t$."
+        },
+        {
+          "order": 2,
+          "title": "Thay $t = 5$",
+          "explanation": "Gia tốc tại thời điểm $t = 5\\text{ (s)}$ là $a(5) = 8 + 12 \\cdot 5 = 68$ ($\\text{m/s}^2$)."
+        }
+      ],
+      "finalAnswer": "68"
+    },
+    {
+      "id": "sol-math11-ag-cva-2026-ck2-q18",
+      "questionId": "math11-ag-cva-2026-ck2-q18",
+      "recognition": "Dựng mặt phẳng phụ chứa $SM$ và song song với $BC$, rồi áp dụng hệ thức tứ diện vuông tại đỉnh $A$.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Quy đổi khoảng cách hai đường chéo nhau",
+          "explanation": "Gọi $N$ là trung điểm của $AB$. Khi đó $MN$ là đường trung bình của tam giác $ABC$ nên $MN \\parallel BC$, $AN = \\frac{AB}{2} = 10\\text{ cm}$ và $AM = \\frac{AC}{2} = 20\\text{ cm}$. Vì $BC \\parallel MN \\subset (SMN)$ nên $d(SM, BC) = d(BC, (SMN)) = d(C, (SMN))$. Lại có $M$ là trung điểm của $AC$ nên $d(C, (SMN)) = d(A, (SMN))$."
+        },
+        {
+          "order": 2,
+          "title": "Tính $d(A, (SMN))$",
+          "explanation": "Vì $SA, AM, AN$ đôi một vuông góc tại $A$ nên gọi $h = d(A, (SMN))$, ta có $\\frac{1}{h^2} = \\frac{1}{SA^2} + \\frac{1}{AM^2} + \\frac{1}{AN^2} = \\frac{1}{10^2} + \\frac{1}{20^2} + \\frac{1}{10^2} = \\frac{9}{400}$. Suy ra $h = \\frac{20}{3} \\approx 6,6667\\text{ cm}$. Làm tròn đến hàng phần trăm ta được $6,67$."
+        }
+      ],
+      "finalAnswer": "6,67"
+    },
+    {
+      "id": "sol-math11-ag-cva-2026-ck2-q19",
+      "questionId": "math11-ag-cva-2026-ck2-q19",
+      "recognition": "Xác định hình chiếu vuông góc của $SC$ lên $(ABCD)$ là $AC$ rồi tính $\\tan \\widehat{SCA}$.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Tính độ dài $AC$",
+          "explanation": "Hình thoi $ABCD$ có $AB = BC = a$ và $\\widehat{ABC} = 60^\\circ$ nên tam giác $ABC$ đều, suy ra $AC = a$."
+        },
+        {
+          "order": 2,
+          "title": "Tính góc giữa $SC$ và $(ABCD)$",
+          "explanation": "Vì $SA \\perp (ABCD)$ nên $AC$ là hình chiếu vuông góc của $SC$ lên mặt phẳng $(ABCD)$, do đó $(SC, (ABCD)) = \\widehat{SCA}$. Xét tam giác vuông $SAC$ tại $A$: $\\tan \\widehat{SCA} = \\frac{SA}{AC} = \\frac{a\\sqrt{3}}{a} = \\sqrt{3}$, suy ra $\\widehat{SCA} = 60^\\circ$."
+        }
+      ],
+      "finalAnswer": "60"
+    },
+    {
+      "id": "sol-math11-ag-cva-2026-ck2-q20",
+      "questionId": "math11-ag-cva-2026-ck2-q20",
+      "recognition": "Tính đạo hàm hàm đa thức rồi áp dụng công thức phương trình tiếp tuyến $y = y'(x_0)(x - x_0) + y_0$.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Ý a) — Giải phương trình $y' = 0$ (0,5 điểm)",
+          "explanation": "Ta có $y' = (-2x^2 + x)' = -4x + 1$. Khi đó $y' = 0 \\Leftrightarrow -4x + 1 = 0 \\Leftrightarrow x = \\frac{1}{4}$."
+        },
+        {
+          "order": 2,
+          "title": "Ý b) — Viết phương trình tiếp tuyến tại $M(2; -6)$ (0,5 điểm)",
+          "explanation": "Kiểm tra điểm $M(2; -6)$ thuộc $(C)$ vì $-2 \\cdot 2^2 + 2 = -6$. Hệ số góc tiếp tuyến tại $M$ là $k = y'(2) = -4 \\cdot 2 + 1 = -7$. Phương trình tiếp tuyến là $y = -7(x - 2) + (-6) \\Leftrightarrow y = -7x + 8$."
+        }
+      ],
+      "finalAnswer": "a) $x = \\frac{1}{4}$; b) $y = -7x + 8$.",
+      "rubric": [
+        {
+          "id": "agcva26-tl1a",
+          "description": "Tính đúng đạo hàm $y' = -4x + 1$ và giải đúng $y' = 0 \\Leftrightarrow x = \\frac{1}{4}$",
+          "points": 0.5,
+          "evidence": [
+            "y' = -4x + 1",
+            "x = 1/4"
+          ]
+        },
+        {
+          "id": "agcva26-tl1b1",
+          "description": "Tính đúng hệ số góc tiếp tuyến tại $M(2; -6)$ là $k = y'(2) = -7$",
+          "points": 0.25,
+          "evidence": [
+            "k = -7"
+          ]
+        },
+        {
+          "id": "agcva26-tl1b2",
+          "description": "Viết đúng phương trình tiếp tuyến $y = -7x + 8$",
+          "points": 0.25,
+          "evidence": [
+            "y = -7x + 8"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sol-math11-ag-cva-2026-ck2-q21",
+      "questionId": "math11-ag-cva-2026-ck2-q21",
+      "recognition": "Áp dụng công thức thể tích lăng trụ $V = S_{\\text{đáy}} \\cdot h$ và dựng hình chiếu vuông góc của $A$ xuống $(BCC'B')$.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Ý a) — Tính thể tích khối lăng trụ (0,5 điểm)",
+          "explanation": "Đáy $ABC$ là tam giác đều cạnh $a$ nên có diện tích $S_{ABC} = \\frac{a^2\\sqrt{3}}{4}$. Vì $ABC.A'B'C'$ là lăng trụ đứng nên chiều cao $h = AA' = a\\sqrt{2}$. Thể tích khối lăng trụ là $V = S_{ABC} \\cdot AA' = \\frac{a^2\\sqrt{3}}{4} \\cdot a\\sqrt{2} = \\frac{a^3\\sqrt{6}}{4}$."
+        },
+        {
+          "order": 2,
+          "title": "Ý b) — Tính góc giữa $AC'$ và $(BCC'B')$ (0,5 điểm)",
+          "explanation": "Gọi $M$ là trung điểm của $BC$. Do $\\triangle ABC$ đều nên $AM \\perp BC$. Lại có $BB' \\perp (ABC)$ nên $BB' \\perp AM$. Suy ra $AM \\perp (BCC'B')$, nên $C'M$ là hình chiếu vuông góc của $AC'$ trên $(BCC'B')$. Do đó $(AC', (BCC'B')) = \\widehat{AC'M}$. Ta có $AM = \\frac{a\\sqrt{3}}{2}$ và $AC' = \\sqrt{AC^2 + CC'^2} = \\sqrt{a^2 + 2a^2} = a\\sqrt{3}$. Trong tam giác vuông $AMC'$ tại $M$: $\\sin \\widehat{AC'M} = \\frac{AM}{AC'} = \\frac{a\\sqrt{3}/2}{a\\sqrt{3}} = \\frac{1}{2}$, suy ra $\\widehat{AC'M} = 30^\\circ$."
+        }
+      ],
+      "finalAnswer": "a) $V = \\frac{a^3\\sqrt{6}}{4}$; b) $30^\\circ$.",
+      "rubric": [
+        {
+          "id": "agcva26-tl2a",
+          "description": "Tính đúng diện tích đáy $S_{ABC} = \\frac{a^2\\sqrt{3}}{4}$ và thể tích $V = \\frac{a^3\\sqrt{6}}{4}$",
+          "points": 0.5,
+          "evidence": [
+            "a^2 sqrt(3)/4",
+            "a^3 sqrt(6)/4"
+          ]
+        },
+        {
+          "id": "agcva26-tl2b1",
+          "description": "Xác định và chứng minh đúng $AM \\perp (BCC'B')$ ($M$ là trung điểm $BC$), từ đó suy ra $(AC', (BCC'B')) = \\widehat{AC'M}$",
+          "points": 0.25,
+          "evidence": [
+            "AM vuông góc (BCC'B')",
+            "AC'M"
+          ]
+        },
+        {
+          "id": "agcva26-tl2b2",
+          "description": "Tính đúng $AM = \\frac{a\\sqrt{3}}{2}$, $AC' = a\\sqrt{3}$ và kết luận góc bằng $30^\\circ$",
+          "points": 0.25,
+          "evidence": [
+            "sin = 1/2",
+            "30"
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -8,7 +8,7 @@ import { QuestionStimulusRenderer } from '@/components/common/QuestionStimulusRe
 import { EssayProofImageDropzone } from '../common/EssayProofImageDropzone';
 import { MockExam, Question, StructuredAnswer } from '@/types';
 import type { User } from 'firebase/auth';
-import { formatTime, formatExamCardTitle, formatExamCategoryLabel } from '../../utils/examFormatters';
+import { formatTime, formatExamCardTitle, formatExamCategoryLabel, parseChoiceOption, type RawChoiceOption } from '../../utils/examFormatters';
 import { ExamSectionView } from '../../utils/examMatrix';
 import { isAnswerComplete, isOpenEndedConstructedQuestion } from '@/utils/answerValidator';
 import { LocalProofImage } from '@/utils/proofImages';
@@ -425,10 +425,9 @@ export const ExamTakingView: React.FC<ExamTakingViewProps> = ({
 
                             {isChoice && q.options ? (
                               <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 pt-1">
-                                {q.options.map((opt: string, i: number) => {
-                                  const optLetter = opt.charAt(0);
+                                {(q.options as unknown as RawChoiceOption[]).map((opt, i: number) => {
+                                  const { letter: optLetter, text: optText } = parseChoiceOption(opt, i);
                                   const isSelected = answers[q.id] === optLetter;
-                                  const optText = opt.replace(/^[A-D]\.\s*/, '');
                                   return (
                                     <button
                                       key={i}
@@ -451,7 +450,7 @@ export const ExamTakingView: React.FC<ExamTakingViewProps> = ({
                                         {optLetter}
                                       </span>
                                       <span className="flex-1 pt-0.5 leading-relaxed font-semibold">
-                                        <LatexRenderer text={optText || opt} />
+                                        <LatexRenderer text={optText} />
                                       </span>
                                     </button>
                                   );

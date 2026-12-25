@@ -1,0 +1,1425 @@
+{
+  "schemaVersion": "1.0.0",
+  "exam": {
+    "id": "math11-hn-ccva-2027-ck1",
+    "subjectId": "math",
+    "title": "Kiểm tra Cuối học kỳ I",
+    "duration": 90,
+    "kind": "final",
+    "semester": 1,
+    "focus": "mixed",
+    "province": "Hà Nội",
+    "sourceOrganization": "THPT Chuyên Chu Văn An",
+    "academicYear": "2026–2027",
+    "examOrigin": "official_reference",
+    "seriesOrder": 7,
+    "scopeTopicIds": [
+      "math11-t03",
+      "math11-t04",
+      "math11-t05"
+    ],
+    "totalPoints": 10,
+    "formCode": "0124",
+    "blueprintId": "math11-blueprint-hn-ccva-2027-ck1",
+    "assessmentVersion": "1.0.0",
+    "resultReleasePolicy": "after_submit",
+    "sourceDocuments": [
+      {
+        "id": "page-1",
+        "label": "Trang 1",
+        "path": "exams/grade11/math/math11-hn-ccva-2027-ck1/page-1.webp",
+        "kind": "exam_page",
+        "pageNumber": 1
+      },
+      {
+        "id": "page-2",
+        "label": "Trang 2",
+        "path": "exams/grade11/math/math11-hn-ccva-2027-ck1/page-2.webp",
+        "kind": "exam_page",
+        "pageNumber": 2
+      },
+      {
+        "id": "page-3",
+        "label": "Trang 3",
+        "path": "exams/grade11/math/math11-hn-ccva-2027-ck1/page-3.webp",
+        "kind": "exam_page",
+        "pageNumber": 3
+      },
+      {
+        "id": "page-4",
+        "label": "Trang 4",
+        "path": "exams/grade11/math/math11-hn-ccva-2027-ck1/page-4.webp",
+        "kind": "exam_page",
+        "pageNumber": 4
+      }
+    ],
+    "instructions": [
+      "Đề kiểm tra Học kỳ I lớp 11 năm học 2026–2027 của Trường THPT Chuyên Chu Văn An (Sở GD&ĐT Hà Nội) – Mã đề 0124, ngày kiểm tra 23/12/2026.",
+      "Cấu trúc gồm 2 phần: A. Trắc nghiệm (7,0 điểm: Phần I gồm 12 câu nhiều lựa chọn 3,0đ; Phần II gồm 2 câu Đúng/Sai 2,0đ; Phần III gồm 4 câu trả lời ngắn 2,0đ); B. Tự luận (3,0 điểm gồm 3 câu).",
+      "Đề gốc không ghi điểm lẻ từng câu tự luận nên hệ thống phân bổ tham khảo: Câu 1 (0,5đ), Câu 2 (1,0đ), Câu 3 (1,5đ). Thời gian làm bài 90 phút."
+    ],
+    "questionIds": [
+      "math11-hn-ccva-2027-ck1-q01",
+      "math11-hn-ccva-2027-ck1-q02",
+      "math11-hn-ccva-2027-ck1-q03",
+      "math11-hn-ccva-2027-ck1-q04",
+      "math11-hn-ccva-2027-ck1-q05",
+      "math11-hn-ccva-2027-ck1-q06",
+      "math11-hn-ccva-2027-ck1-q07",
+      "math11-hn-ccva-2027-ck1-q08",
+      "math11-hn-ccva-2027-ck1-q09",
+      "math11-hn-ccva-2027-ck1-q10",
+      "math11-hn-ccva-2027-ck1-q11",
+      "math11-hn-ccva-2027-ck1-q12",
+      "math11-hn-ccva-2027-ck1-q13",
+      "math11-hn-ccva-2027-ck1-q14",
+      "math11-hn-ccva-2027-ck1-q15",
+      "math11-hn-ccva-2027-ck1-q16",
+      "math11-hn-ccva-2027-ck1-q17",
+      "math11-hn-ccva-2027-ck1-q18",
+      "math11-hn-ccva-2027-ck1-q19",
+      "math11-hn-ccva-2027-ck1-q20",
+      "math11-hn-ccva-2027-ck1-q21"
+    ],
+    "createdAt": "2026-12-23T09:00:00.000Z",
+    "dataSource": "r2",
+    "externalDataPath": "exams/grade11/math/math11-hn-ccva-2027-ck1/exam.json"
+  },
+  "blueprint": {
+    "id": "math11-blueprint-hn-ccva-2027-ck1",
+    "subjectId": "math",
+    "title": "Kiểm tra Cuối học kỳ I – THPT Chuyên Chu Văn An (2026–2027)",
+    "kind": "final",
+    "focus": "mixed",
+    "duration": 90,
+    "totalPoints": 10,
+    "scopeTopicIds": [
+      "math11-t03",
+      "math11-t04",
+      "math11-t05"
+    ],
+    "topicWeights": {
+      "math11-t03": 0.3,
+      "math11-t04": 0.4,
+      "math11-t05": 0.3
+    },
+    "outcomeIds": [],
+    "competencyWeights": {
+      "mathematical_reasoning": 0.225,
+      "mathematical_problem_solving": 0.625,
+      "mathematical_modeling": 0.15
+    },
+    "difficultyWeights": {
+      "easy": 0.325,
+      "medium": 0.425,
+      "hard": 0.25
+    },
+    "sections": [
+      {
+        "id": "mcq",
+        "title": "Phần I. Trắc nghiệm nhiều lựa chọn",
+        "itemCount": 12,
+        "points": 3,
+        "responseType": "multiple_choice"
+      },
+      {
+        "id": "tf",
+        "title": "Phần II. Trắc nghiệm Đúng/Sai",
+        "itemCount": 2,
+        "points": 2,
+        "responseType": "true_false_cluster"
+      },
+      {
+        "id": "short",
+        "title": "Phần III. Trả lời ngắn",
+        "itemCount": 4,
+        "points": 2,
+        "responseType": "short_answer"
+      },
+      {
+        "id": "essay",
+        "title": "B. Phần Tự luận",
+        "itemCount": 3,
+        "points": 3,
+        "responseType": "constructed_response"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "math11-hn-ccva-2027-ck1-q01",
+      "subjectId": "math",
+      "topicId": "math11-t04",
+      "questionTypeId": "math11-qt11",
+      "content": "Cho hình chóp $S.ABCD$ có đáy $ABCD$ là hình bình hành (tham khảo hình vẽ). Khẳng định nào dưới đây là sai?",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Hà Nội",
+      "year": 2026,
+      "responseType": "single_choice",
+      "points": 0.25,
+      "outcomeIds": [],
+      "competency": "mathematical_reasoning",
+      "cognitiveLevel": "recognition",
+      "estimatedSeconds": 60,
+      "options": [
+        {
+          "id": "A",
+          "text": "Hai đường thẳng $AD$ và $BC$ song song với nhau."
+        },
+        {
+          "id": "B",
+          "text": "Hai đường thẳng $AB$ và $SD$ chéo nhau."
+        },
+        {
+          "id": "C",
+          "text": "Hai đường thẳng $BC$ và $SD$ cắt nhau."
+        },
+        {
+          "id": "D",
+          "text": "Hai đường thẳng $AC$ và $BD$ cắt nhau."
+        }
+      ],
+      "correctAnswer": "C",
+      "acceptedAnswers": [
+        "C",
+        "c"
+      ],
+      "validatorType": "choice",
+      "media": [
+        {
+          "id": "math11-hn-ccva-2027-ck1-p1-q1-pyramid",
+          "type": "diagram",
+          "src": "exams/grade11/math/math11-hn-ccva-2027-ck1/diagrams/p1-q1-pyramid.webp",
+          "alt": "Hình chóp S.ABCD có đáy ABCD là hình bình hành",
+          "caption": "Hình minh họa Câu 1",
+          "width": 235,
+          "height": 197
+        }
+      ]
+    },
+    {
+      "id": "math11-hn-ccva-2027-ck1-q02",
+      "subjectId": "math",
+      "topicId": "math11-t03",
+      "questionTypeId": "math11-qt08",
+      "content": "Khảo sát thời gian tự học ở nhà mỗi ngày của một nhóm học sinh lớp $11$ thu được bảng số liệu như sau:\n\n| Thời gian (phút) | $[0; 30)$ | $[30; 60)$ | $[60; 90)$ | $[90; 120)$ | $[120; 150)$ |\n| --- | :---: | :---: | :---: | :---: | :---: |\n| Số học sinh | $6$ | $14$ | $21$ | $17$ | $2$ |\n\nGiá trị đại diện của nhóm $[60; 90)$ bằng",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Hà Nội",
+      "year": 2026,
+      "responseType": "single_choice",
+      "points": 0.25,
+      "outcomeIds": [],
+      "competency": "mathematical_reasoning",
+      "cognitiveLevel": "recognition",
+      "estimatedSeconds": 45,
+      "options": [
+        {
+          "id": "A",
+          "text": "$90$."
+        },
+        {
+          "id": "B",
+          "text": "$75$."
+        },
+        {
+          "id": "C",
+          "text": "$60$."
+        },
+        {
+          "id": "D",
+          "text": "$30$."
+        }
+      ],
+      "correctAnswer": "B",
+      "acceptedAnswers": [
+        "B",
+        "b"
+      ],
+      "validatorType": "choice"
+    },
+    {
+      "id": "math11-hn-ccva-2027-ck1-q03",
+      "subjectId": "math",
+      "topicId": "math11-t05",
+      "questionTypeId": "math11-qt15",
+      "content": "Giới hạn $\\lim_{n \\to +\\infty} \\frac{4n^2 + 3n - 1}{n^2 + 2}$ bằng",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Hà Nội",
+      "year": 2026,
+      "responseType": "single_choice",
+      "points": 0.25,
+      "outcomeIds": [],
+      "competency": "mathematical_problem_solving",
+      "cognitiveLevel": "understanding",
+      "estimatedSeconds": 60,
+      "options": [
+        {
+          "id": "A",
+          "text": "$3$."
+        },
+        {
+          "id": "B",
+          "text": "$0$."
+        },
+        {
+          "id": "C",
+          "text": "$2$."
+        },
+        {
+          "id": "D",
+          "text": "$4$."
+        }
+      ],
+      "correctAnswer": "D",
+      "acceptedAnswers": [
+        "D",
+        "d"
+      ],
+      "validatorType": "choice"
+    },
+    {
+      "id": "math11-hn-ccva-2027-ck1-q04",
+      "subjectId": "math",
+      "topicId": "math11-t05",
+      "questionTypeId": "math11-qt15",
+      "content": "Nếu $\\lim_{n \\to +\\infty} u_n = -5$ và $\\lim_{n \\to +\\infty} v_n = 0$, $v_n > 0$ với mọi $n$ thì $\\lim_{n \\to +\\infty} \\frac{u_n}{v_n}$ bằng",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Hà Nội",
+      "year": 2026,
+      "responseType": "single_choice",
+      "points": 0.25,
+      "outcomeIds": [],
+      "competency": "mathematical_reasoning",
+      "cognitiveLevel": "recognition",
+      "estimatedSeconds": 45,
+      "options": [
+        {
+          "id": "A",
+          "text": "$+\\infty$."
+        },
+        {
+          "id": "B",
+          "text": "$-\\infty$."
+        },
+        {
+          "id": "C",
+          "text": "$-5$."
+        },
+        {
+          "id": "D",
+          "text": "$0$."
+        }
+      ],
+      "correctAnswer": "B",
+      "acceptedAnswers": [
+        "B",
+        "b"
+      ],
+      "validatorType": "choice"
+    },
+    {
+      "id": "math11-hn-ccva-2027-ck1-q05",
+      "subjectId": "math",
+      "topicId": "math11-t04",
+      "questionTypeId": "math11-qt10",
+      "content": "Cho tứ diện $ABCD$. Gọi $M, N$ lần lượt là trung điểm của $AB, BD$ (tham khảo hình vẽ). Giao tuyến của hai mặt phẳng $(MCD)$ và $(ACN)$ là",
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "Hà Nội",
+      "year": 2026,
+      "responseType": "single_choice",
+      "points": 0.25,
+      "outcomeIds": [],
+      "competency": "mathematical_problem_solving",
+      "cognitiveLevel": "understanding",
+      "estimatedSeconds": 90,
+      "options": [
+        {
+          "id": "A",
+          "text": "Đường thẳng $MN$."
+        },
+        {
+          "id": "B",
+          "text": "Đường thẳng $CG$ (với $G$ là trọng tâm tam giác $ABD$)."
+        },
+        {
+          "id": "C",
+          "text": "Đường thẳng $CI$ (với $I$ là trung điểm $MN$)."
+        },
+        {
+          "id": "D",
+          "text": "Đường thẳng $CH$ (với $H$ là trực tâm tam giác $ABD$)."
+        }
+      ],
+      "correctAnswer": "B",
+      "acceptedAnswers": [
+        "B",
+        "b"
+      ],
+      "validatorType": "choice",
+      "media": [
+        {
+          "id": "math11-hn-ccva-2027-ck1-p2-q5-tetra",
+          "type": "diagram",
+          "src": "exams/grade11/math/math11-hn-ccva-2027-ck1/diagrams/p2-q5-tetra.webp",
+          "alt": "Tứ diện ABCD có M là trung điểm AB và N là trung điểm BD",
+          "caption": "Hình minh họa Câu 5",
+          "width": 199,
+          "height": 207
+        }
+      ]
+    },
+    {
+      "id": "math11-hn-ccva-2027-ck1-q06",
+      "subjectId": "math",
+      "topicId": "math11-t05",
+      "questionTypeId": "math11-qt15",
+      "content": "Khẳng định nào sau đây đúng?",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Hà Nội",
+      "year": 2026,
+      "responseType": "single_choice",
+      "points": 0.25,
+      "outcomeIds": [],
+      "competency": "mathematical_reasoning",
+      "cognitiveLevel": "recognition",
+      "estimatedSeconds": 45,
+      "options": [
+        {
+          "id": "A",
+          "text": "$\\lim_{n \\to +\\infty} \\left(-\\frac{2}{3}\\right)^n = 0$."
+        },
+        {
+          "id": "B",
+          "text": "$\\lim_{n \\to +\\infty} \\frac{4}{n^2} = 4$."
+        },
+        {
+          "id": "C",
+          "text": "$\\lim_{n \\to +\\infty} 3^n = 0$."
+        },
+        {
+          "id": "D",
+          "text": "$\\lim_{n \\to +\\infty} q^n = 0, \\ |q| \\le 1$."
+        }
+      ],
+      "correctAnswer": "A",
+      "acceptedAnswers": [
+        "A",
+        "a"
+      ],
+      "validatorType": "choice"
+    },
+    {
+      "id": "math11-hn-ccva-2027-ck1-q07",
+      "subjectId": "math",
+      "topicId": "math11-t03",
+      "questionTypeId": "math11-qt09",
+      "content": "Số tiền thưởng cuối năm của $40$ nhân viên được chọn ngẫu nhiên của một công ty được ghi lại ở bảng sau (đơn vị: triệu đồng):\n\n| Tiền thưởng | $[2; 4)$ | $[4; 6)$ | $[6; 8)$ | $[8; 10)$ | $[10; 12)$ |\n| --- | :---: | :---: | :---: | :---: | :---: |\n| Số nhân viên | $5$ | $12$ | $15$ | $6$ | $2$ |\n\nTrung vị của mẫu số liệu trên thuộc nhóm nào trong các nhóm dưới đây?",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Hà Nội",
+      "year": 2026,
+      "responseType": "single_choice",
+      "points": 0.25,
+      "outcomeIds": [],
+      "competency": "mathematical_problem_solving",
+      "cognitiveLevel": "understanding",
+      "estimatedSeconds": 60,
+      "options": [
+        {
+          "id": "A",
+          "text": "$[2; 4)$."
+        },
+        {
+          "id": "B",
+          "text": "$[8; 10)$."
+        },
+        {
+          "id": "C",
+          "text": "$[6; 8)$."
+        },
+        {
+          "id": "D",
+          "text": "$[4; 6)$."
+        }
+      ],
+      "correctAnswer": "C",
+      "acceptedAnswers": [
+        "C",
+        "c"
+      ],
+      "validatorType": "choice"
+    },
+    {
+      "id": "math11-hn-ccva-2027-ck1-q08",
+      "subjectId": "math",
+      "topicId": "math11-t03",
+      "questionTypeId": "math11-qt08",
+      "content": "Khảo sát quãng đường từ nhà đến nơi làm việc của một số nhân viên văn phòng thu được bảng số liệu như sau:\n\n| Quãng đường (km) | $[0; 3)$ | $[3; 6)$ | $[6; 9)$ | $[9; 12)$ | $[12; 15)$ |\n| --- | :---: | :---: | :---: | :---: | :---: |\n| Số nhân viên | $9$ | $14$ | $10$ | $4$ | $3$ |\n\nĐộ dài của nhóm $[6; 9)$ bằng",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Hà Nội",
+      "year": 2026,
+      "responseType": "single_choice",
+      "points": 0.25,
+      "outcomeIds": [],
+      "competency": "mathematical_reasoning",
+      "cognitiveLevel": "recognition",
+      "estimatedSeconds": 45,
+      "options": [
+        {
+          "id": "A",
+          "text": "$3$."
+        },
+        {
+          "id": "B",
+          "text": "$6$."
+        },
+        {
+          "id": "C",
+          "text": "$9$."
+        },
+        {
+          "id": "D",
+          "text": "$7,5$."
+        }
+      ],
+      "correctAnswer": "A",
+      "acceptedAnswers": [
+        "A",
+        "a"
+      ],
+      "validatorType": "choice"
+    },
+    {
+      "id": "math11-hn-ccva-2027-ck1-q09",
+      "subjectId": "math",
+      "topicId": "math11-t03",
+      "questionTypeId": "math11-qt09",
+      "content": "Cho mẫu số liệu ghép nhóm về thời gian sử dụng liên tục (đơn vị: giờ) của một loại pin điện thoại mới như sau:\n\n| Thời gian sử dụng | $[6; 8)$ | $[8; 10)$ | $[10; 12)$ | $[12; 14)$ |\n| --- | :---: | :---: | :---: | :---: |\n| Số viên pin | $9$ | $15$ | $24$ | $32$ |\n\nNhóm chứa mốt của mẫu số liệu là",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Hà Nội",
+      "year": 2026,
+      "responseType": "single_choice",
+      "points": 0.25,
+      "outcomeIds": [],
+      "competency": "mathematical_reasoning",
+      "cognitiveLevel": "recognition",
+      "estimatedSeconds": 45,
+      "options": [
+        {
+          "id": "A",
+          "text": "$[12; 14)$."
+        },
+        {
+          "id": "B",
+          "text": "$[10; 12)$."
+        },
+        {
+          "id": "C",
+          "text": "$[8; 10)$."
+        },
+        {
+          "id": "D",
+          "text": "$[6; 8)$."
+        }
+      ],
+      "correctAnswer": "A",
+      "acceptedAnswers": [
+        "A",
+        "a"
+      ],
+      "validatorType": "choice"
+    },
+    {
+      "id": "math11-hn-ccva-2027-ck1-q10",
+      "subjectId": "math",
+      "topicId": "math11-t05",
+      "questionTypeId": "math11-qt15",
+      "content": "Cho hai dãy số $(u_n), (v_n)$ có $\\lim_{n \\to +\\infty} u_n = 4$ và $\\lim_{n \\to +\\infty} v_n = -6$. Khi đó $\\lim_{n \\to +\\infty} (u_n v_n)$ bằng",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Hà Nội",
+      "year": 2026,
+      "responseType": "single_choice",
+      "points": 0.25,
+      "outcomeIds": [],
+      "competency": "mathematical_reasoning",
+      "cognitiveLevel": "recognition",
+      "estimatedSeconds": 45,
+      "options": [
+        {
+          "id": "A",
+          "text": "$10$."
+        },
+        {
+          "id": "B",
+          "text": "$-10$."
+        },
+        {
+          "id": "C",
+          "text": "$-24$."
+        },
+        {
+          "id": "D",
+          "text": "$-2$."
+        }
+      ],
+      "correctAnswer": "C",
+      "acceptedAnswers": [
+        "C",
+        "c"
+      ],
+      "validatorType": "choice"
+    },
+    {
+      "id": "math11-hn-ccva-2027-ck1-q11",
+      "subjectId": "math",
+      "topicId": "math11-t04",
+      "questionTypeId": "math11-qt11",
+      "content": "Cho hình chóp $S.ABCD$ có đáy $ABCD$ là hình bình hành. Giao tuyến của hai mặt phẳng $(SAD)$ và $(SBC)$ song song với đường thẳng nào sau đây?",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Hà Nội",
+      "year": 2026,
+      "responseType": "single_choice",
+      "points": 0.25,
+      "outcomeIds": [],
+      "competency": "mathematical_reasoning",
+      "cognitiveLevel": "recognition",
+      "estimatedSeconds": 60,
+      "options": [
+        {
+          "id": "A",
+          "text": "$BD$."
+        },
+        {
+          "id": "B",
+          "text": "$AC$."
+        },
+        {
+          "id": "C",
+          "text": "$AB$."
+        },
+        {
+          "id": "D",
+          "text": "$BC$."
+        }
+      ],
+      "correctAnswer": "D",
+      "acceptedAnswers": [
+        "D",
+        "d"
+      ],
+      "validatorType": "choice"
+    },
+    {
+      "id": "math11-hn-ccva-2027-ck1-q12",
+      "subjectId": "math",
+      "topicId": "math11-t04",
+      "questionTypeId": "math11-qt12",
+      "content": "Cho hai đường thẳng chéo nhau $a$ và $b$. Có bao nhiêu mặt phẳng chứa đường thẳng $a$ và song song với đường thẳng $b$?",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Hà Nội",
+      "year": 2026,
+      "responseType": "single_choice",
+      "points": 0.25,
+      "outcomeIds": [],
+      "competency": "mathematical_reasoning",
+      "cognitiveLevel": "recognition",
+      "estimatedSeconds": 45,
+      "options": [
+        {
+          "id": "A",
+          "text": "Vô số."
+        },
+        {
+          "id": "B",
+          "text": "$2$."
+        },
+        {
+          "id": "C",
+          "text": "$0$."
+        },
+        {
+          "id": "D",
+          "text": "$1$."
+        }
+      ],
+      "correctAnswer": "D",
+      "acceptedAnswers": [
+        "D",
+        "d"
+      ],
+      "validatorType": "choice"
+    },
+    {
+      "id": "math11-hn-ccva-2027-ck1-q13",
+      "subjectId": "math",
+      "topicId": "math11-t03",
+      "questionTypeId": "math11-qt09",
+      "content": "Khảo sát thời gian sử dụng điện thoại mỗi ngày của học sinh khối $11$ ở một trường THPT, thu được bảng số liệu sau:\n\n| Thời gian (giờ) | $[0; 1)$ | $[1; 2)$ | $[2; 3)$ | $[3; 4)$ | $[4; 5)$ |\n| --- | :---: | :---: | :---: | :---: | :---: |\n| Số học sinh | $16$ | $30$ | $24$ | $8$ | $2$ |",
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "Hà Nội",
+      "year": 2026,
+      "responseType": "true_false_cluster",
+      "points": 1,
+      "outcomeIds": [],
+      "competency": "mathematical_problem_solving",
+      "cognitiveLevel": "understanding",
+      "estimatedSeconds": 240,
+      "correctAnswer": "a: Đ; b: Đ; c: S; d: Đ",
+      "acceptedAnswers": [
+        "a: Đ; b: Đ; c: S; d: Đ",
+        "ĐĐSĐ",
+        "DDSD"
+      ],
+      "validatorType": "exact",
+      "answerSchema": {
+        "type": "true-false-cluster",
+        "proofImageRequired": false,
+        "autoCheckMode": "exact",
+        "scoringMode": "per_field",
+        "fieldWeights": {
+          "a": 1,
+          "b": 1,
+          "c": 1,
+          "d": 1
+        },
+        "fields": [
+          {
+            "key": "a",
+            "label": "a) Trung vị của mẫu số liệu trên là $M_e = 1,8$.",
+            "valueType": "choice",
+            "required": true
+          },
+          {
+            "key": "b",
+            "label": "b) Giá trị đại diện của nhóm $[3; 4)$ là $3,5$.",
+            "valueType": "choice",
+            "required": true
+          },
+          {
+            "key": "c",
+            "label": "c) Mốt của mẫu số liệu trên là $M_o = 1,6$.",
+            "valueType": "choice",
+            "required": true
+          },
+          {
+            "key": "d",
+            "label": "d) Nhóm chứa mốt của mẫu số liệu trên là $[1; 2)$.",
+            "valueType": "choice",
+            "required": true
+          }
+        ]
+      },
+      "correctFinalAnswer": {
+        "a": "Đ",
+        "b": "Đ",
+        "c": "S",
+        "d": "Đ"
+      },
+      "acceptedFinalAnswers": [
+        {
+          "a": "Đ",
+          "b": "Đ",
+          "c": "S",
+          "d": "Đ"
+        },
+        {
+          "a": "D",
+          "b": "D",
+          "c": "S",
+          "d": "D"
+        }
+      ]
+    },
+    {
+      "id": "math11-hn-ccva-2027-ck1-q14",
+      "subjectId": "math",
+      "topicId": "math11-t04",
+      "questionTypeId": "math11-qt12",
+      "content": "Cho hình chóp $S.ABCD$ có đáy $ABCD$ là hình bình hành tâm $O$. Gọi $G$ là trọng tâm tam giác $SBC$ (tham khảo hình vẽ).",
+      "difficulty": "hard",
+      "sourceType": "official_exam",
+      "province": "Hà Nội",
+      "year": 2026,
+      "responseType": "true_false_cluster",
+      "points": 1,
+      "outcomeIds": [],
+      "competency": "mathematical_problem_solving",
+      "cognitiveLevel": "application",
+      "estimatedSeconds": 300,
+      "correctAnswer": "a: S; b: Đ; c: S; d: Đ",
+      "acceptedAnswers": [
+        "a: S; b: Đ; c: S; d: Đ",
+        "SĐSĐ",
+        "SDSD"
+      ],
+      "validatorType": "exact",
+      "answerSchema": {
+        "type": "true-false-cluster",
+        "proofImageRequired": false,
+        "autoCheckMode": "exact",
+        "scoringMode": "per_field",
+        "fieldWeights": {
+          "a": 1,
+          "b": 1,
+          "c": 1,
+          "d": 1
+        },
+        "fields": [
+          {
+            "key": "a",
+            "label": "a) Đường thẳng $OG$ song song với mặt phẳng $(SAB)$.",
+            "valueType": "choice",
+            "required": true
+          },
+          {
+            "key": "b",
+            "label": "b) Gọi $K$ là giao điểm của đường thẳng $OG$ với mặt phẳng $(SAD)$ thì $\\frac{KG}{KO} = \\frac{4}{3}$.",
+            "valueType": "choice",
+            "required": true
+          },
+          {
+            "key": "c",
+            "label": "c) Giao tuyến của hai mặt phẳng $(SAD)$ và $(SBC)$ là đường thẳng $SO$.",
+            "valueType": "choice",
+            "required": true
+          },
+          {
+            "key": "d",
+            "label": "d) Giao tuyến của hai mặt phẳng $(SAB)$ và $(SCD)$ là đường thẳng đi qua $S$ và song song với $AB$.",
+            "valueType": "choice",
+            "required": true
+          }
+        ]
+      },
+      "correctFinalAnswer": {
+        "a": "S",
+        "b": "Đ",
+        "c": "S",
+        "d": "Đ"
+      },
+      "acceptedFinalAnswers": [
+        {
+          "a": "S",
+          "b": "Đ",
+          "c": "S",
+          "d": "Đ"
+        },
+        {
+          "a": "S",
+          "b": "D",
+          "c": "S",
+          "d": "D"
+        }
+      ],
+      "media": [
+        {
+          "id": "math11-hn-ccva-2027-ck1-p3-tf2-pyramid",
+          "type": "diagram",
+          "src": "exams/grade11/math/math11-hn-ccva-2027-ck1/diagrams/p3-tf2-pyramid.webp",
+          "alt": "Hình chóp S.ABCD có đáy hình bình hành tâm O và G là trọng tâm tam giác SBC",
+          "caption": "Hình minh họa Phần II Câu 2",
+          "width": 233,
+          "height": 194
+        }
+      ]
+    },
+    {
+      "id": "math11-hn-ccva-2027-ck1-q15",
+      "subjectId": "math",
+      "topicId": "math11-t03",
+      "questionTypeId": "math11-qt09",
+      "content": "Một phòng tập thể hình thống kê độ tuổi của các hội viên đăng kí tập như sau:\n\n| Độ tuổi | $[15; 25)$ | $[25; 35)$ | $[35; 45)$ | $[45; 55)$ | $[55; 65)$ |\n| --- | :---: | :---: | :---: | :---: | :---: |\n| Số hội viên | $20$ | $60$ | $45$ | $30$ | $5$ |\n\nDựa vào bảng số liệu, hãy xác định độ tuổi đăng kí tập nhiều nhất của hội viên (tính theo mốt của mẫu số liệu ghép nhóm, làm tròn kết quả đến hàng đơn vị).",
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "Hà Nội",
+      "year": 2026,
+      "responseType": "short_answer",
+      "points": 0.5,
+      "outcomeIds": [],
+      "competency": "mathematical_modeling",
+      "cognitiveLevel": "application",
+      "estimatedSeconds": 180,
+      "correctAnswer": "32",
+      "acceptedAnswers": [
+        "32"
+      ],
+      "validatorType": "number"
+    },
+    {
+      "id": "math11-hn-ccva-2027-ck1-q16",
+      "subjectId": "math",
+      "topicId": "math11-t05",
+      "questionTypeId": "math11-qt15",
+      "content": "Từ độ cao $100\\text{ m}$, người ta thả một quả bóng cao su xuống đất. Giả sử cứ sau mỗi lần chạm đất, quả bóng nảy lên độ cao bằng $\\frac{3}{4}$ độ cao trước đó. Giả sử quá trình này diễn ra vô hạn lần. Tính tổng quãng đường quả bóng di chuyển được từ lúc bắt đầu thả đến khi coi như dừng hẳn. (Đơn vị đo bằng $\\text{m}$ và làm tròn đến hàng đơn vị nếu kết quả không nguyên).",
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "Hà Nội",
+      "year": 2026,
+      "responseType": "short_answer",
+      "points": 0.5,
+      "outcomeIds": [],
+      "competency": "mathematical_modeling",
+      "cognitiveLevel": "application",
+      "estimatedSeconds": 180,
+      "correctAnswer": "700",
+      "acceptedAnswers": [
+        "700"
+      ],
+      "validatorType": "number"
+    },
+    {
+      "id": "math11-hn-ccva-2027-ck1-q17",
+      "subjectId": "math",
+      "topicId": "math11-t04",
+      "questionTypeId": "math11-qt10",
+      "content": "Cho hình chóp $S.ABCD$ có đáy $ABCD$ là hình bình hành tâm $O$. Gọi $E$ là trung điểm của cạnh $SB$, gọi $F$ là giao điểm của $DE$ và mặt phẳng $(SAC)$. Tỉ số $\\frac{DE}{DF}$ bằng bao nhiêu?",
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "Hà Nội",
+      "year": 2026,
+      "responseType": "short_answer",
+      "points": 0.5,
+      "outcomeIds": [],
+      "competency": "mathematical_problem_solving",
+      "cognitiveLevel": "application",
+      "estimatedSeconds": 180,
+      "correctAnswer": "1,5",
+      "acceptedAnswers": [
+        "1,5",
+        "1.5"
+      ],
+      "validatorType": "number"
+    },
+    {
+      "id": "math11-hn-ccva-2027-ck1-q18",
+      "subjectId": "math",
+      "topicId": "math11-t05",
+      "questionTypeId": "math11-qt15",
+      "content": "Giới hạn $\\lim_{n \\to +\\infty} \\frac{3^n - 3 \\cdot 5^{n+1}}{2 \\cdot 5^n + 2^n}$ bằng bao nhiêu?",
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "Hà Nội",
+      "year": 2026,
+      "responseType": "short_answer",
+      "points": 0.5,
+      "outcomeIds": [],
+      "competency": "mathematical_problem_solving",
+      "cognitiveLevel": "understanding",
+      "estimatedSeconds": 120,
+      "correctAnswer": "-7,5",
+      "acceptedAnswers": [
+        "-7,5",
+        "-7.5"
+      ],
+      "validatorType": "number"
+    },
+    {
+      "id": "math11-hn-ccva-2027-ck1-q19",
+      "subjectId": "math",
+      "topicId": "math11-t03",
+      "questionTypeId": "math11-qt09",
+      "content": "Số đơn hàng giao thành công mỗi ngày của một cửa hàng trực tuyến trong $40$ ngày được chọn ngẫu nhiên được ghi lại ở bảng sau:\n\n| Số đơn hàng | $[10; 20)$ | $[20; 30)$ | $[30; 40)$ | $[40; 50)$ | $[50; 60)$ |\n| --- | :---: | :---: | :---: | :---: | :---: |\n| Số ngày | $8$ | $10$ | $14$ | $6$ | $2$ |\n\nHỏi trung bình mỗi ngày cửa hàng đó giao thành công bao nhiêu đơn hàng?",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Hà Nội",
+      "year": 2026,
+      "responseType": "constructed_response",
+      "points": 0.5,
+      "outcomeIds": [],
+      "competency": "mathematical_modeling",
+      "cognitiveLevel": "understanding",
+      "estimatedSeconds": 180,
+      "correctAnswer": "$31$ đơn hàng.",
+      "acceptedAnswers": [
+        "$31$ đơn hàng."
+      ],
+      "validatorType": "manual"
+    },
+    {
+      "id": "math11-hn-ccva-2027-ck1-q20",
+      "subjectId": "math",
+      "topicId": "math11-t05",
+      "questionTypeId": "math11-qt15",
+      "content": "Tính các giới hạn sau:\na) $\\lim_{n \\to +\\infty} \\left(1 + 2n - \\sqrt{4n^2 + n + 1}\\right)$;\nb) $\\lim_{n \\to +\\infty} \\frac{2 + 4 + 8 + \\dots + 2^n}{5 \\cdot 2^n + (\\sqrt{3})^n}$.",
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "Hà Nội",
+      "year": 2026,
+      "responseType": "constructed_response",
+      "points": 1,
+      "outcomeIds": [],
+      "competency": "mathematical_problem_solving",
+      "cognitiveLevel": "application",
+      "estimatedSeconds": 360,
+      "correctAnswer": "a) $\\frac{3}{4}$; b) $\\frac{2}{5}$.",
+      "acceptedAnswers": [
+        "a) $\\frac{3}{4}$; b) $\\frac{2}{5}$."
+      ],
+      "validatorType": "manual"
+    },
+    {
+      "id": "math11-hn-ccva-2027-ck1-q21",
+      "subjectId": "math",
+      "topicId": "math11-t04",
+      "questionTypeId": "math11-qt11",
+      "content": "Cho hình chóp $S.ABCD$ có đáy $ABCD$ là hình thang đáy lớn $AB$, đáy nhỏ $CD$ với $AB = 2CD$. Gọi $M$ là trung điểm của cạnh $SA$.\na) Tìm giao tuyến của hai mặt phẳng $(SAB)$ và $(SCD)$. Tìm giao điểm $N$ của đường thẳng $SD$ với mặt phẳng $(MBC)$.\nb) Gọi $G$ là trọng tâm tam giác $SAB$. Tính tỉ số $\\frac{GN}{BC}$.",
+      "difficulty": "hard",
+      "sourceType": "official_exam",
+      "province": "Hà Nội",
+      "year": 2026,
+      "responseType": "constructed_response",
+      "points": 1.5,
+      "outcomeIds": [],
+      "competency": "mathematical_problem_solving",
+      "cognitiveLevel": "application",
+      "estimatedSeconds": 480,
+      "correctAnswer": "a) $(SAB) \\cap (SCD) = d$ (đi qua $S$, $d \\parallel AB \\parallel CD$); $N = MI \\cap SD$ với $I = AD \\cap BC$; b) $\\frac{GN}{BC} = \\frac{2}{3}$.",
+      "acceptedAnswers": [
+        "a) $(SAB) \\cap (SCD) = d$ (đi qua $S$, $d \\parallel AB \\parallel CD$); $N = MI \\cap SD$ với $I = AD \\cap BC$; b) $\\frac{GN}{BC} = \\frac{2}{3}$."
+      ],
+      "validatorType": "manual"
+    }
+  ],
+  "solutions": [
+    {
+      "id": "sol-math11-hn-ccva-2027-ck1-q01",
+      "questionId": "math11-hn-ccva-2027-ck1-q01",
+      "recognition": "Xét vị trí tương đối giữa các cặp đường thẳng trong hình chóp có đáy là hình bình hành.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Lời giải",
+          "explanation": "Vì $ABCD$ là hình bình hành nên $AD \\parallel BC$ và $AC$ cắt $BD$. Đường thẳng $SD$ cắt mặt phẳng $(ABCD)$ tại $D$; do $D$ không thuộc đường thẳng $AB$ và không thuộc đường thẳng $BC$ nên $SD$ chéo nhau với cả $AB$ và $BC$. Vậy khẳng định \"Hai đường thẳng $BC$ và $SD$ cắt nhau.\" là sai."
+        }
+      ],
+      "finalAnswer": "C"
+    },
+    {
+      "id": "sol-math11-hn-ccva-2027-ck1-q02",
+      "questionId": "math11-hn-ccva-2027-ck1-q02",
+      "recognition": "Giá trị đại diện của nhóm $[a; b)$ là trung bình cộng $\\frac{a + b}{2}$.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Lời giải",
+          "explanation": "Giá trị đại diện của nhóm $[60; 90)$ là $\\frac{60 + 90}{2} = 75$."
+        }
+      ],
+      "finalAnswer": "B"
+    },
+    {
+      "id": "sol-math11-hn-ccva-2027-ck1-q03",
+      "questionId": "math11-hn-ccva-2027-ck1-q03",
+      "recognition": "Chia cả tử và mẫu cho luỹ thừa bậc cao nhất của $n$ là $n^2$.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Lời giải",
+          "explanation": "Ta có $\\lim_{n \\to +\\infty} \\frac{4n^2 + 3n - 1}{n^2 + 2} = \\lim_{n \\to +\\infty} \\frac{4 + \\frac{3}{n} - \\frac{1}{n^2}}{1 + \\frac{2}{n^2}} = \\frac{4}{1} = 4$."
+        }
+      ],
+      "finalAnswer": "D"
+    },
+    {
+      "id": "sol-math11-hn-ccva-2027-ck1-q04",
+      "questionId": "math11-hn-ccva-2027-ck1-q04",
+      "recognition": "Áp dụng quy tắc tìm giới hạn vô cực của thương hai dãy số.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Lời giải",
+          "explanation": "Vì $\\lim_{n \\to +\\infty} u_n = -5 < 0$, $\\lim_{n \\to +\\infty} v_n = 0$ và $v_n > 0$ với mọi $n$ nên $\\lim_{n \\to +\\infty} \\frac{u_n}{v_n} = -\\infty$."
+        }
+      ],
+      "finalAnswer": "B"
+    },
+    {
+      "id": "sol-math11-hn-ccva-2027-ck1-q05",
+      "questionId": "math11-hn-ccva-2027-ck1-q05",
+      "recognition": "Tìm hai điểm chung của $(MCD)$ và $(ACN)$ bằng cách xét hai đường trung tuyến của $\\triangle ABD$.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Lời giải",
+          "explanation": "Trong tam giác $ABD$, hai đường trung tuyến $DM$ và $AN$ cắt nhau tại trọng tâm $G$ của tam giác $ABD$. Do $G \\in DM \\subset (MCD)$ và $G \\in AN \\subset (ACN)$ nên $G$ là điểm chung của hai mặt phẳng $(MCD)$ và $(ACN)$. Mặt khác, $C$ cũng là điểm chung của hai mặt phẳng này. Vậy $(MCD) \\cap (ACN) = CG$."
+        }
+      ],
+      "finalAnswer": "B"
+    },
+    {
+      "id": "sol-math11-hn-ccva-2027-ck1-q06",
+      "questionId": "math11-hn-ccva-2027-ck1-q06",
+      "recognition": "Nhớ giới hạn cơ bản $\\lim_{n \\to +\\infty} q^n = 0$ khi $|q| < 1$.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Lời giải",
+          "explanation": "Vì $\\left|-\\frac{2}{3}\\right| < 1$ nên $\\lim_{n \\to +\\infty} \\left(-\\frac{2}{3}\\right)^n = 0$, do đó A đúng. B sai vì $\\lim_{n \\to +\\infty} \\frac{4}{n^2} = 0$; C sai vì $\\lim_{n \\to +\\infty} 3^n = +\\infty$; D sai vì khi $q = 1$ thì $\\lim_{n \\to +\\infty} q^n = 1$."
+        }
+      ],
+      "finalAnswer": "A"
+    },
+    {
+      "id": "sol-math11-hn-ccva-2027-ck1-q07",
+      "questionId": "math11-hn-ccva-2027-ck1-q07",
+      "recognition": "Tìm nhóm đầu tiên có tần số tích lũy lớn hơn hoặc bằng $\\frac{n}{2}$.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Lời giải",
+          "explanation": "Cỡ mẫu là $n = 40$. Gọi $x_1, x_2, \\dots, x_{40}$ là số tiền thưởng xếp theo thứ tự không giảm thì trung vị của mẫu số liệu gốc là $\\frac{x_{20} + x_{21}}{2}$. Vì $5 + 12 = 17 < 20$ và $5 + 12 + 15 = 32 > 21$ nên $x_{20}, x_{21}$ cùng thuộc nhóm $[6; 8)$. Vậy trung vị thuộc nhóm $[6; 8)$."
+        }
+      ],
+      "finalAnswer": "C"
+    },
+    {
+      "id": "sol-math11-hn-ccva-2027-ck1-q08",
+      "questionId": "math11-hn-ccva-2027-ck1-q08",
+      "recognition": "Độ dài của nhóm $[a; b)$ bằng $b - a$.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Lời giải",
+          "explanation": "Độ dài của nhóm $[6; 9)$ là $9 - 6 = 3$."
+        }
+      ],
+      "finalAnswer": "A"
+    },
+    {
+      "id": "sol-math11-hn-ccva-2027-ck1-q09",
+      "questionId": "math11-hn-ccva-2027-ck1-q09",
+      "recognition": "Nhóm chứa mốt là nhóm có tần số lớn nhất.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Lời giải",
+          "explanation": "Nhóm $[12; 14)$ có tần số lớn nhất (bằng $32$) nên là nhóm chứa mốt của mẫu số liệu."
+        }
+      ],
+      "finalAnswer": "A"
+    },
+    {
+      "id": "sol-math11-hn-ccva-2027-ck1-q10",
+      "questionId": "math11-hn-ccva-2027-ck1-q10",
+      "recognition": "Dùng quy tắc giới hạn của tích: $\\lim(u_n v_n) = \\lim u_n \\cdot \\lim v_n$.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Lời giải",
+          "explanation": "Ta có $\\lim_{n \\to +\\infty} (u_n v_n) = \\lim_{n \\to +\\infty} u_n \\cdot \\lim_{n \\to +\\infty} v_n = 4 \\cdot (-6) = -24$."
+        }
+      ],
+      "finalAnswer": "C"
+    },
+    {
+      "id": "sol-math11-hn-ccva-2027-ck1-q11",
+      "questionId": "math11-hn-ccva-2027-ck1-q11",
+      "recognition": "Hai mặt phẳng có điểm chung và lần lượt chứa hai đường thẳng song song thì giao tuyến đi qua điểm chung và song song với hai đường thẳng đó.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Lời giải",
+          "explanation": "Hai mặt phẳng $(SAD)$ và $(SBC)$ có điểm chung $S$ và lần lượt chứa hai đường thẳng song song $AD \\subset (SAD)$, $BC \\subset (SBC)$ (do $ABCD$ là hình bình hành). Vì vậy giao tuyến của chúng là đường thẳng đi qua $S$ và song song với $AD, BC$."
+        }
+      ],
+      "finalAnswer": "D"
+    },
+    {
+      "id": "sol-math11-hn-ccva-2027-ck1-q12",
+      "questionId": "math11-hn-ccva-2027-ck1-q12",
+      "recognition": "Nhớ định lí về mặt phẳng chứa một trong hai đường thẳng chéo nhau và song song với đường thẳng còn lại.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Lời giải",
+          "explanation": "Cho hai đường thẳng chéo nhau $a$ và $b$, có duy nhất một mặt phẳng chứa $a$ và song song với $b$."
+        }
+      ],
+      "finalAnswer": "D"
+    },
+    {
+      "id": "sol-math11-hn-ccva-2027-ck1-q13",
+      "questionId": "math11-hn-ccva-2027-ck1-q13",
+      "recognition": "Tính cỡ mẫu, giá trị đại diện, trung vị $M_e$, nhóm chứa mốt và mốt $M_o$ của mẫu số liệu ghép nhóm.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Ý a) — Đúng",
+          "explanation": "Cỡ mẫu là $n = 16 + 30 + 24 + 8 + 2 = 80$. Vì $16 < 40$ và $16 + 30 = 46 > 41$ nên $x_{40}, x_{41}$ cùng thuộc nhóm $[1; 2)$, do đó nhóm chứa trung vị là $[1; 2)$. Ta có $M_e = 1 + \\frac{\\frac{80}{2} - 16}{30} \\cdot (2 - 1) = 1 + \\frac{24}{30} = 1,8$."
+        },
+        {
+          "order": 2,
+          "title": "Ý b) — Đúng",
+          "explanation": "Giá trị đại diện của nhóm $[3; 4)$ là $\\frac{3 + 4}{2} = 3,5$."
+        },
+        {
+          "order": 3,
+          "title": "Ý c) — Sai",
+          "explanation": "Nhóm $[1; 2)$ có tần số lớn nhất ($30$) nên là nhóm chứa mốt. Áp dụng công thức mốt: $M_o = 1 + \\frac{30 - 16}{(30 - 16) + (30 - 24)} \\cdot (2 - 1) = 1 + \\frac{14}{20} = 1,7 \\ne 1,6$."
+        },
+        {
+          "order": 4,
+          "title": "Ý d) — Đúng",
+          "explanation": "Nhóm có tần số lớn nhất là nhóm $[1; 2)$ (tần số $30$), nên nhóm chứa mốt là $[1; 2)$."
+        }
+      ],
+      "finalAnswer": "a: Đ; b: Đ; c: S; d: Đ"
+    },
+    {
+      "id": "sol-math11-hn-ccva-2027-ck1-q14",
+      "questionId": "math11-hn-ccva-2027-ck1-q14",
+      "recognition": "Xét vị trí tương đối giữa đường thẳng và mặt phẳng, định lí Thalès và giao tuyến của hai mặt phẳng chứa hai đường thẳng song song.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Ý a) — Sai",
+          "explanation": "Gọi $I$ là trung điểm của $SB$. Vì $G$ là trọng tâm tam giác $SBC$ nên $G \\in CI$ và $\\frac{CG}{CI} = \\frac{2}{3}$. Mặt khác $O$ là trung điểm của $AC$ nên $\\frac{CO}{CA} = \\frac{1}{2}$. Trong tam giác $ACI$ có $\\frac{CO}{CA} \\ne \\frac{CG}{CI}$ nên $OG$ không song song với $AI$, suy ra $OG$ cắt $AI$. Vì $AI \\subset (SAB)$ nên $OG$ cắt mặt phẳng $(SAB)$, không song song với $(SAB)$."
+        },
+        {
+          "order": 2,
+          "title": "Ý b) — Đúng",
+          "explanation": "Gọi $P, Q$ lần lượt là trung điểm của $BC, AD$. Vì $ABCD$ là hình bình hành tâm $O$ nên $O$ là trung điểm của $PQ$. Vì $G$ là trọng tâm $\\triangle SBC$ nên $G \\in SP$ và $\\frac{SG}{SP} = \\frac{2}{3}$. Trong mặt phẳng $(SPQ)$, đường thẳng $OG$ cắt $SQ$ tại $K$; do $SQ \\subset (SAD)$ nên $K = OG \\cap (SAD)$. Kẻ $GE \\parallel PQ$ ($E \\in SQ$), theo định lí Thalès ta có $\\frac{GE}{PQ} = \\frac{SG}{SP} = \\frac{2}{3}$, suy ra $GE = \\frac{2}{3}PQ$. Mà $OQ = \\frac{1}{2}PQ$ và $OQ \\parallel GE$ (với $O \\in KG$, $Q \\in KE$ trong $\\triangle KGE$) nên $\\frac{KG}{KO} = \\frac{GE}{OQ} = \\frac{2}{3} : \\frac{1}{2} = \\frac{4}{3}$."
+        },
+        {
+          "order": 3,
+          "title": "Ý c) — Sai",
+          "explanation": "Hai mặt phẳng $(SAD)$ và $(SBC)$ có điểm chung $S$ và lần lượt chứa hai đường thẳng song song $AD, BC$ nên giao tuyến của chúng là đường thẳng đi qua $S$ và song song với $AD, BC$, không phải là $SO$."
+        },
+        {
+          "order": 4,
+          "title": "Ý d) — Đúng",
+          "explanation": "Hai mặt phẳng $(SAB)$ và $(SCD)$ có điểm chung $S$ và lần lượt chứa hai đường thẳng song song $AB, CD$ nên giao tuyến của chúng là đường thẳng đi qua $S$ và song song với $AB$."
+        }
+      ],
+      "finalAnswer": "a: S; b: Đ; c: S; d: Đ"
+    },
+    {
+      "id": "sol-math11-hn-ccva-2027-ck1-q15",
+      "questionId": "math11-hn-ccva-2027-ck1-q15",
+      "recognition": "Xác định nhóm chứa mốt rồi áp dụng công thức tính mốt của mẫu số liệu ghép nhóm.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Bước 1",
+          "explanation": "Nhóm $[25; 35)$ có tần số lớn nhất ($60$) nên là nhóm chứa mốt."
+        },
+        {
+          "order": 2,
+          "title": "Bước 2",
+          "explanation": "Áp dụng công thức mốt: $M_o = 25 + \\frac{60 - 20}{(60 - 20) + (60 - 45)} \\cdot (35 - 25) = 25 + \\frac{400}{55} = \\frac{355}{11} \\approx 32$."
+        }
+      ],
+      "finalAnswer": "32"
+    },
+    {
+      "id": "sol-math11-hn-ccva-2027-ck1-q16",
+      "questionId": "math11-hn-ccva-2027-ck1-q16",
+      "recognition": "Mô hình hóa tổng các lần nảy lên bằng tổng cấp số nhân lùi vô hạn có công bội $q = \\frac{3}{4}$.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Bước 1",
+          "explanation": "Lần đầu quả bóng rơi xuống quãng đường $100\\text{ m}$. Sau lần chạm đất thứ nhất, quả bóng nảy lên độ cao $u_1 = 100 \\cdot \\frac{3}{4} = 75\\text{ m}$."
+        },
+        {
+          "order": 2,
+          "title": "Bước 2",
+          "explanation": "Độ cao các lần nảy lên lập thành cấp số nhân lùi vô hạn với $u_1 = 75$ và $q = \\frac{3}{4}$, có tổng $S = \\frac{75}{1 - \\frac{3}{4}} = 300\\text{ m}$."
+        },
+        {
+          "order": 3,
+          "title": "Bước 3",
+          "explanation": "Sau mỗi lần nảy lên, quả bóng lại rơi xuống một quãng đường bằng đúng độ cao vừa nảy lên. Vậy tổng quãng đường là $100 + 2 \\cdot 300 = 700\\text{ m}$."
+        }
+      ],
+      "finalAnswer": "700"
+    },
+    {
+      "id": "sol-math11-hn-ccva-2027-ck1-q17",
+      "questionId": "math11-hn-ccva-2027-ck1-q17",
+      "recognition": "Tìm giao điểm $F = DE \\cap (SAC)$ trong mặt phẳng phụ $(SBD)$ và nhận ra $F$ là trọng tâm tam giác $SBD$.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Bước 1",
+          "explanation": "Trong mặt phẳng $(SBD)$, gọi $F$ là giao điểm của $DE$ và $SO$. Vì $SO \\subset (SAC)$ nên $F$ là giao điểm của $DE$ và mặt phẳng $(SAC)$."
+        },
+        {
+          "order": 2,
+          "title": "Bước 2",
+          "explanation": "Tam giác $SBD$ có hai đường trung tuyến $SO$ (vì $O$ là trung điểm $BD$) và $DE$ (vì $E$ là trung điểm $SB$) cắt nhau tại $F$, nên $F$ là trọng tâm tam giác $SBD$. Suy ra $DF = \\frac{2}{3}DE$, do đó $\\frac{DE}{DF} = \\frac{3}{2} = 1,5$."
+        }
+      ],
+      "finalAnswer": "1,5"
+    },
+    {
+      "id": "sol-math11-hn-ccva-2027-ck1-q18",
+      "questionId": "math11-hn-ccva-2027-ck1-q18",
+      "recognition": "Viết $3 \\cdot 5^{n+1} = 15 \\cdot 5^n$ rồi chia cả tử và mẫu cho $5^n$.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Bước 1",
+          "explanation": "Ta có $\\lim_{n \\to +\\infty} \\frac{3^n - 3 \\cdot 5^{n+1}}{2 \\cdot 5^n + 2^n} = \\lim_{n \\to +\\infty} \\frac{3^n - 15 \\cdot 5^n}{2 \\cdot 5^n + 2^n}$."
+        },
+        {
+          "order": 2,
+          "title": "Bước 2",
+          "explanation": "Chia cả tử và mẫu cho $5^n$: $\\lim_{n \\to +\\infty} \\frac{\\left(\\frac{3}{5}\\right)^n - 15}{2 + \\left(\\frac{2}{5}\\right)^n} = \\frac{0 - 15}{2 + 0} = -7,5$."
+        }
+      ],
+      "finalAnswer": "-7,5"
+    },
+    {
+      "id": "sol-math11-hn-ccva-2027-ck1-q19",
+      "questionId": "math11-hn-ccva-2027-ck1-q19",
+      "recognition": "Xác định giá trị đại diện của từng nhóm rồi áp dụng công thức số trung bình cộng của mẫu số liệu ghép nhóm.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Giá trị đại diện",
+          "explanation": "Giá trị đại diện của các nhóm $[10; 20)$, $[20; 30)$, $[30; 40)$, $[40; 50)$, $[50; 60)$ lần lượt là $15; 25; 35; 45; 55$."
+        },
+        {
+          "order": 2,
+          "title": "Tính số trung bình",
+          "explanation": "Số đơn hàng giao thành công trung bình mỗi ngày là $\\bar{x} = \\frac{8 \\cdot 15 + 10 \\cdot 25 + 14 \\cdot 35 + 6 \\cdot 45 + 2 \\cdot 55}{40} = \\frac{1240}{40} = 31$ (đơn hàng)."
+        }
+      ],
+      "finalAnswer": "$31$ đơn hàng.",
+      "rubric": [
+        {
+          "id": "ccva-tl1-rep",
+          "description": "Xác định đúng giá trị đại diện của 5 nhóm: $15; 25; 35; 45; 55$.",
+          "points": 0.25,
+          "evidence": [
+            "15, 25, 35, 45, 55"
+          ]
+        },
+        {
+          "id": "ccva-tl1-mean",
+          "description": "Lập biểu thức và tính đúng số trung bình $\\bar{x} = \\frac{1240}{40} = 31$ đơn hàng.",
+          "points": 0.25,
+          "evidence": [
+            "31"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sol-math11-hn-ccva-2027-ck1-q20",
+      "questionId": "math11-hn-ccva-2027-ck1-q20",
+      "recognition": "Nhân liên hợp khử dạng vô định $\\infty - \\infty$ ở ý a) và tính tổng cấp số nhân ở tử trước khi chia cho $2^n$ ở ý b).",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Ý a)",
+          "explanation": "Nhân và chia với biểu thức liên hợp $1 + 2n + \\sqrt{4n^2 + n + 1}$: $\\lim_{n \\to +\\infty} \\left(1 + 2n - \\sqrt{4n^2 + n + 1}\\right) = \\lim_{n \\to +\\infty} \\frac{(1 + 2n)^2 - (4n^2 + n + 1)}{1 + 2n + \\sqrt{4n^2 + n + 1}} = \\lim_{n \\to +\\infty} \\frac{3n}{1 + 2n + \\sqrt{4n^2 + n + 1}} = \\lim_{n \\to +\\infty} \\frac{3}{\\frac{1}{n} + 2 + \\sqrt{4 + \\frac{1}{n} + \\frac{1}{n^2}}} = \\frac{3}{0 + 2 + \\sqrt{4}} = \\frac{3}{4}$."
+        },
+        {
+          "order": 2,
+          "title": "Ý b)",
+          "explanation": "Tổng $2 + 4 + 8 + \\dots + 2^n$ là tổng $n$ số hạng đầu của cấp số nhân có $u_1 = 2$ và công bội $q = 2$, nên $2 + 4 + 8 + \\dots + 2^n = \\frac{2(2^n - 1)}{2 - 1} = 2 \\cdot 2^n - 2$. Do đó $\\lim_{n \\to +\\infty} \\frac{2 + 4 + 8 + \\dots + 2^n}{5 \\cdot 2^n + (\\sqrt{3})^n} = \\lim_{n \\to +\\infty} \\frac{2 \\cdot 2^n - 2}{5 \\cdot 2^n + (\\sqrt{3})^n} = \\lim_{n \\to +\\infty} \\frac{2 - 2 \\cdot \\left(\\frac{1}{2}\\right)^n}{5 + \\left(\\frac{\\sqrt{3}}{2}\\right)^n} = \\frac{2 - 0}{5 + 0} = \\frac{2}{5}$."
+        }
+      ],
+      "finalAnswer": "a) $\\frac{3}{4}$; b) $\\frac{2}{5}$.",
+      "rubric": [
+        {
+          "id": "ccva-tl2a-conj",
+          "description": "Nhân liên hợp đúng và rút gọn được phân thức $\\frac{3n}{1 + 2n + \\sqrt{4n^2 + n + 1}}$.",
+          "points": 0.25,
+          "evidence": [
+            "3n / (1 + 2n + sqrt(4n^2 + n + 1))"
+          ]
+        },
+        {
+          "id": "ccva-tl2a-ans",
+          "description": "Chia cả tử và mẫu cho $n$ và tính đúng kết quả $\\frac{3}{4}$.",
+          "points": 0.25,
+          "evidence": [
+            "3/4"
+          ]
+        },
+        {
+          "id": "ccva-tl2b-sum",
+          "description": "Rút gọn đúng tổng cấp số nhân $2 + 4 + 8 + \\dots + 2^n = 2 \\cdot 2^n - 2$.",
+          "points": 0.25,
+          "evidence": [
+            "2*2^n - 2"
+          ]
+        },
+        {
+          "id": "ccva-tl2b-ans",
+          "description": "Chia cả tử và mẫu cho $2^n$ và tính đúng kết quả $\\frac{2}{5}$.",
+          "points": 0.25,
+          "evidence": [
+            "2/5"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sol-math11-hn-ccva-2027-ck1-q21",
+      "questionId": "math11-hn-ccva-2027-ck1-q21",
+      "recognition": "Áp dụng định lí giao tuyến hai mặt phẳng chứa hai đường thẳng song song, dựng giao điểm qua mặt phẳng phụ $(SAD)$, và dùng trọng tâm kết hợp định lí Thalès.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Ý a) — Tìm giao tuyến $(SAB) \\cap (SCD)$",
+          "explanation": "Ta có $S$ là điểm chung của hai mặt phẳng $(SAB)$ và $(SCD)$. Mặt khác $AB \\subset (SAB)$, $CD \\subset (SCD)$ và $AB \\parallel CD$ (vì $ABCD$ là hình thang hai đáy $AB, CD$). Vậy giao tuyến của $(SAB)$ và $(SCD)$ là đường thẳng $d$ đi qua $S$ và song song với $AB, CD$."
+        },
+        {
+          "order": 2,
+          "title": "Ý a) — Tìm giao điểm $N = SD \\cap (MBC)$",
+          "explanation": "Do $ABCD$ là hình thang có hai đáy $AB = 2CD$ nên hai cạnh bên $AD$ và $BC$ không song song; trong mặt phẳng $(ABCD)$, gọi $I$ là giao điểm của $AD$ và $BC$. Trong mặt phẳng $(SAD)$, gọi $N$ là giao điểm của $MI$ và $SD$. Vì $I \\in BC \\subset (MBC)$ và $M \\in (MBC)$ nên $MI \\subset (MBC)$, suy ra $N \\in (MBC)$. Mà $N \\in SD$ nên $N$ là giao điểm của đường thẳng $SD$ với mặt phẳng $(MBC)$."
+        },
+        {
+          "order": 3,
+          "title": "Ý b) — Tính tỉ số $\\frac{GN}{BC}$",
+          "explanation": "Trong tam giác $IAB$ có $CD \\parallel AB$ nên $\\frac{ID}{IA} = \\frac{IC}{IB} = \\frac{CD}{AB} = \\frac{1}{2}$, suy ra $D$ là trung điểm của $IA$ và $C$ là trung điểm của $IB$ (nên $BI = 2BC$). Tam giác $SAI$ có hai đường trung tuyến $SD$ và $IM$ cắt nhau tại $N$ nên $N$ là trọng tâm tam giác $SAI$, suy ra $\\frac{MN}{MI} = \\frac{1}{3}$. Mặt khác $G$ là trọng tâm tam giác $SAB$ và $BM$ là đường trung tuyến nên $G \\in BM$ và $\\frac{MG}{MB} = \\frac{1}{3}$. Trong tam giác $MBI$ có $\\frac{MG}{MB} = \\frac{MN}{MI} = \\frac{1}{3}$ nên theo định lí Thalès đảo ta có $GN \\parallel BI$ và $\\frac{GN}{BI} = \\frac{1}{3}$. Vì $BI = 2BC$ nên $GN = \\frac{1}{3} \\cdot 2BC = \\frac{2}{3}BC$, vậy $\\frac{GN}{BC} = \\frac{2}{3}$."
+        }
+      ],
+      "finalAnswer": "a) $(SAB) \\cap (SCD) = d$ (đi qua $S$, $d \\parallel AB \\parallel CD$); $N = MI \\cap SD$ với $I = AD \\cap BC$; b) $\\frac{GN}{BC} = \\frac{2}{3}$.",
+      "rubric": [
+        {
+          "id": "ccva-tl3a-line",
+          "description": "Chứng minh và kết luận đúng giao tuyến của $(SAB)$ và $(SCD)$ là đường thẳng $d$ đi qua $S$ và song song với $AB, CD$.",
+          "points": 0.5,
+          "evidence": [
+            "d qua S",
+            "d // AB // CD"
+          ]
+        },
+        {
+          "id": "ccva-tl3a-point",
+          "description": "Gọi $I = AD \\cap BC$ trong $(ABCD)$, $N = MI \\cap SD$ trong $(SAD)$ và chứng minh chặt chẽ $N = SD \\cap (MBC)$.",
+          "points": 0.5,
+          "evidence": [
+            "I = AD ∩ BC",
+            "N = MI ∩ SD"
+          ]
+        },
+        {
+          "id": "ccva-tl3b-ratio",
+          "description": "Chứng minh $N$ là trọng tâm $\\triangle SAI$ ($\\frac{MN}{MI} = \\frac{1}{3}$), kết hợp $\\frac{MG}{MB} = \\frac{1}{3}$ suy ra $GN \\parallel BI$, $\\frac{GN}{BI} = \\frac{1}{3}$ và tính đúng $\\frac{GN}{BC} = \\frac{2}{3}$.",
+          "points": 0.5,
+          "evidence": [
+            "GN/BC = 2/3"
+          ]
+        }
+      ]
+    }
+  ]
+}

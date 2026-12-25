@@ -1,0 +1,1475 @@
+{
+  "schemaVersion": "1.0.0",
+  "exam": {
+    "id": "math11-hn-kd-2027-gk1",
+    "subjectId": "math",
+    "title": "Kiểm tra Giữa học kỳ I",
+    "duration": 90,
+    "kind": "midterm",
+    "semester": 1,
+    "focus": "mixed",
+    "province": "Hà Nội",
+    "sourceOrganization": "THPT Khương Đình",
+    "academicYear": "2026–2027",
+    "examOrigin": "official_reference",
+    "seriesOrder": 5,
+    "scopeTopicIds": [
+      "math11-t01",
+      "math11-t02",
+      "math11-t04"
+    ],
+    "totalPoints": 10,
+    "formCode": "3101",
+    "blueprintId": "math11-blueprint-hn-kd-2027-gk1",
+    "assessmentVersion": "1.0.0",
+    "resultReleasePolicy": "after_submit",
+    "sourceDocuments": [
+      {
+        "id": "page-1",
+        "label": "Trang 1",
+        "path": "exams/grade11/math/math11-hn-kd-2027-gk1/page-1.webp",
+        "kind": "exam_page",
+        "pageNumber": 1
+      },
+      {
+        "id": "page-2",
+        "label": "Trang 2",
+        "path": "exams/grade11/math/math11-hn-kd-2027-gk1/page-2.webp",
+        "kind": "exam_page",
+        "pageNumber": 2
+      },
+      {
+        "id": "page-3",
+        "label": "Trang 3",
+        "path": "exams/grade11/math/math11-hn-kd-2027-gk1/page-3.webp",
+        "kind": "exam_page",
+        "pageNumber": 3
+      },
+      {
+        "id": "page-4",
+        "label": "Trang 4",
+        "path": "exams/grade11/math/math11-hn-kd-2027-gk1/page-4.webp",
+        "kind": "exam_page",
+        "pageNumber": 4
+      }
+    ],
+    "instructions": [
+      "Đề kiểm tra Giữa học kỳ I năm học 2026–2027 của trường THPT Khương Đình (Hà Nội) – Mã đề 3101.",
+      "Cấu trúc gồm 4 phần: Phần I (12 câu nhiều lựa chọn, 3,0đ); Phần II (2 câu Đúng/Sai, 2,0đ); Phần III (4 câu trả lời ngắn, 2,0đ); Phần IV (3 câu tự luận, 3,0đ — đối chiếu đáp án và tự chấm theo rubric chính thức).",
+      "Thời gian làm bài 90 phút, không kể thời gian phát đề."
+    ],
+    "questionIds": [
+      "math11-hn-kd-2027-gk1-q01",
+      "math11-hn-kd-2027-gk1-q02",
+      "math11-hn-kd-2027-gk1-q03",
+      "math11-hn-kd-2027-gk1-q04",
+      "math11-hn-kd-2027-gk1-q05",
+      "math11-hn-kd-2027-gk1-q06",
+      "math11-hn-kd-2027-gk1-q07",
+      "math11-hn-kd-2027-gk1-q08",
+      "math11-hn-kd-2027-gk1-q09",
+      "math11-hn-kd-2027-gk1-q10",
+      "math11-hn-kd-2027-gk1-q11",
+      "math11-hn-kd-2027-gk1-q12",
+      "math11-hn-kd-2027-gk1-q13",
+      "math11-hn-kd-2027-gk1-q14",
+      "math11-hn-kd-2027-gk1-q15",
+      "math11-hn-kd-2027-gk1-q16",
+      "math11-hn-kd-2027-gk1-q17",
+      "math11-hn-kd-2027-gk1-q18",
+      "math11-hn-kd-2027-gk1-q19",
+      "math11-hn-kd-2027-gk1-q20",
+      "math11-hn-kd-2027-gk1-q21"
+    ],
+    "createdAt": "2026-12-25T12:00:00.000Z",
+    "dataSource": "r2",
+    "externalDataPath": "exams/grade11/math/math11-hn-kd-2027-gk1/exam.json"
+  },
+  "blueprint": {
+    "id": "math11-blueprint-hn-kd-2027-gk1",
+    "subjectId": "math",
+    "title": "Kiểm tra Giữa học kỳ I – THPT Khương Đình (Hà Nội, 2026–2027)",
+    "kind": "midterm",
+    "focus": "mixed",
+    "duration": 90,
+    "totalPoints": 10,
+    "scopeTopicIds": [
+      "math11-t01",
+      "math11-t02",
+      "math11-t04"
+    ],
+    "topicWeights": {
+      "math11-t01": 0.475,
+      "math11-t02": 0.2,
+      "math11-t04": 0.325
+    },
+    "outcomeIds": [],
+    "competencyWeights": {
+      "mathematical_reasoning": 0.45,
+      "mathematical_problem_solving": 0.35,
+      "mathematical_modeling": 0.2
+    },
+    "difficultyWeights": {
+      "easy": 0.325,
+      "medium": 0.525,
+      "hard": 0.15
+    },
+    "sections": [
+      {
+        "id": "mcq",
+        "title": "Phần I. Trắc nghiệm nhiều lựa chọn",
+        "itemCount": 12,
+        "points": 3,
+        "responseType": "multiple_choice"
+      },
+      {
+        "id": "tf",
+        "title": "Phần II. Trắc nghiệm Đúng/Sai",
+        "itemCount": 2,
+        "points": 2,
+        "responseType": "true_false_cluster"
+      },
+      {
+        "id": "short",
+        "title": "Phần III. Trả lời ngắn",
+        "itemCount": 4,
+        "points": 2,
+        "responseType": "short_answer"
+      },
+      {
+        "id": "essay",
+        "title": "Phần IV. Tự luận",
+        "itemCount": 3,
+        "points": 3,
+        "responseType": "constructed_response"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "math11-hn-kd-2027-gk1-q01",
+      "subjectId": "math",
+      "topicId": "math11-t02",
+      "questionTypeId": "math11-qt06",
+      "content": "Cho cấp số cộng $(u_n)$ có $u_4 = 3$ và $u_5 = 7$. Công sai của cấp số cộng là",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Hà Nội",
+      "year": 2026,
+      "responseType": "single_choice",
+      "points": 0.25,
+      "outcomeIds": [],
+      "competency": "mathematical_problem_solving",
+      "cognitiveLevel": "recognition",
+      "estimatedSeconds": 45,
+      "options": [
+        "$d = -4$.",
+        "$d = 4$.",
+        "$d = \\frac{3}{7}$.",
+        "$d = \\frac{7}{3}$."
+      ],
+      "correctAnswer": "B",
+      "acceptedAnswers": [
+        "B",
+        "b"
+      ],
+      "validatorType": "choice"
+    },
+    {
+      "id": "math11-hn-kd-2027-gk1-q02",
+      "subjectId": "math",
+      "topicId": "math11-t01",
+      "questionTypeId": "math11-qt01",
+      "content": "Trong mặt phẳng tọa độ $Oxy$, trên đường tròn lượng giác như hình vẽ, cho góc lượng giác có tia đầu là $OA$ và số đo là $135^\\circ$. Hỏi tia cuối của góc lượng giác đã cho là tia nào trong bốn đáp án A, B, C, D bên dưới?",
+      "media": [
+        {
+          "id": "math11-hn-kd-2027-gk1-p1-q2-circle",
+          "type": "diagram",
+          "src": "exams/grade11/math/math11-hn-kd-2027-gk1/diagrams/kd-2027-p1-q2-circle.webp",
+          "alt": "Đường tròn lượng giác trong hệ trục Oxy với điểm đầu A trên tia Ox và bốn điểm M, N, P, Q lần lượt nằm giữa các góc phần tư I, II, III, IV",
+          "caption": "Hình minh họa Câu 2",
+          "width": 283,
+          "height": 220
+        }
+      ],
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Hà Nội",
+      "year": 2026,
+      "responseType": "single_choice",
+      "points": 0.25,
+      "outcomeIds": [],
+      "competency": "mathematical_reasoning",
+      "cognitiveLevel": "recognition",
+      "estimatedSeconds": 60,
+      "options": [
+        "$OP$.",
+        "$OM$.",
+        "$OQ$.",
+        "$ON$."
+      ],
+      "correctAnswer": "D",
+      "acceptedAnswers": [
+        "D",
+        "d"
+      ],
+      "validatorType": "choice"
+    },
+    {
+      "id": "math11-hn-kd-2027-gk1-q03",
+      "subjectId": "math",
+      "topicId": "math11-t04",
+      "questionTypeId": "math11-qt10",
+      "content": "Trong các mệnh đề sau đây, mệnh đề nào **sai**?",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Hà Nội",
+      "year": 2026,
+      "responseType": "single_choice",
+      "points": 0.25,
+      "outcomeIds": [],
+      "competency": "mathematical_reasoning",
+      "cognitiveLevel": "recognition",
+      "estimatedSeconds": 60,
+      "options": [
+        "Hai mặt phẳng phân biệt có một điểm chung thì chúng có một đường thẳng chung duy nhất.",
+        "Hai mặt phẳng có một điểm chung thì chúng có một đường thẳng chung duy nhất.",
+        "Hai mặt phẳng có một điểm chung thì chúng có vô số điểm chung khác nữa.",
+        "Hai mặt phẳng đi qua $3$ điểm $A, B, C$ không thẳng hàng thì hai mặt phẳng đó trùng nhau."
+      ],
+      "correctAnswer": "B",
+      "acceptedAnswers": [
+        "B",
+        "b"
+      ],
+      "validatorType": "choice"
+    },
+    {
+      "id": "math11-hn-kd-2027-gk1-q04",
+      "subjectId": "math",
+      "topicId": "math11-t04",
+      "questionTypeId": "math11-qt10",
+      "content": "Một mặt phẳng hoàn toàn được xác định nếu biết điều nào sau đây?",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Hà Nội",
+      "year": 2026,
+      "responseType": "single_choice",
+      "points": 0.25,
+      "outcomeIds": [],
+      "competency": "mathematical_reasoning",
+      "cognitiveLevel": "recognition",
+      "estimatedSeconds": 45,
+      "options": [
+        "Hai đường thẳng thuộc mặt phẳng.",
+        "Ba điểm không thẳng hàng.",
+        "Ba điểm mà nó đi qua.",
+        "Một đường thẳng và một điểm thuộc nó."
+      ],
+      "correctAnswer": "B",
+      "acceptedAnswers": [
+        "B",
+        "b"
+      ],
+      "validatorType": "choice"
+    },
+    {
+      "id": "math11-hn-kd-2027-gk1-q05",
+      "subjectId": "math",
+      "topicId": "math11-t02",
+      "questionTypeId": "math11-qt07",
+      "content": "Trong các dãy số sau, dãy số nào không phải là một cấp số nhân?",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Hà Nội",
+      "year": 2026,
+      "responseType": "single_choice",
+      "points": 0.25,
+      "outcomeIds": [],
+      "competency": "mathematical_reasoning",
+      "cognitiveLevel": "recognition",
+      "estimatedSeconds": 60,
+      "options": [
+        "$-2; 10; -50; 250; \\ldots$.",
+        "$1; -1; 1; -1; \\ldots$.",
+        "$1^2; 2^2; 3^2; 4^2; \\ldots$.",
+        "$2; 4; 8; 16; \\ldots$."
+      ],
+      "correctAnswer": "C",
+      "acceptedAnswers": [
+        "C",
+        "c"
+      ],
+      "validatorType": "choice"
+    },
+    {
+      "id": "math11-hn-kd-2027-gk1-q06",
+      "subjectId": "math",
+      "topicId": "math11-t02",
+      "questionTypeId": "math11-qt05",
+      "content": "Cho dãy số $(u_n)$, biết $u_n = \\frac{n(n - 1)}{2}$. Ba số hạng đầu tiên của dãy số là",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Hà Nội",
+      "year": 2026,
+      "responseType": "single_choice",
+      "points": 0.25,
+      "outcomeIds": [],
+      "competency": "mathematical_problem_solving",
+      "cognitiveLevel": "recognition",
+      "estimatedSeconds": 60,
+      "options": [
+        "$0; 1; 3$.",
+        "$\\frac{1}{2}; 1; \\frac{3}{2}$.",
+        "$1; \\frac{3}{2}; \\frac{5}{2}$.",
+        "$-1; -1; 0$."
+      ],
+      "correctAnswer": "A",
+      "acceptedAnswers": [
+        "A",
+        "a"
+      ],
+      "validatorType": "choice"
+    },
+    {
+      "id": "math11-hn-kd-2027-gk1-q07",
+      "subjectId": "math",
+      "topicId": "math11-t01",
+      "questionTypeId": "math11-qt01",
+      "content": "Cho góc $\\alpha$ với $-\\frac{3\\pi}{2} < \\alpha < -\\pi$. Mệnh đề nào dưới đây **đúng**?",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Hà Nội",
+      "year": 2026,
+      "responseType": "single_choice",
+      "points": 0.25,
+      "outcomeIds": [],
+      "competency": "mathematical_reasoning",
+      "cognitiveLevel": "understanding",
+      "estimatedSeconds": 60,
+      "options": [
+        "$\\cot \\alpha > 0$.",
+        "$\\cos \\alpha > 0$.",
+        "$\\sin \\alpha > 0$.",
+        "$\\tan \\alpha > 0$."
+      ],
+      "correctAnswer": "C",
+      "acceptedAnswers": [
+        "C",
+        "c"
+      ],
+      "validatorType": "choice"
+    },
+    {
+      "id": "math11-hn-kd-2027-gk1-q08",
+      "subjectId": "math",
+      "topicId": "math11-t02",
+      "questionTypeId": "math11-qt05",
+      "content": "Cho dãy số $(u_n)$, biết $u_n = \\frac{n - 1}{2n + 3}$. Khẳng định nào sau đây đúng?",
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "Hà Nội",
+      "year": 2026,
+      "responseType": "single_choice",
+      "points": 0.25,
+      "outcomeIds": [],
+      "competency": "mathematical_problem_solving",
+      "cognitiveLevel": "understanding",
+      "estimatedSeconds": 90,
+      "options": [
+        "Dãy số $(u_n)$ là dãy số tăng.",
+        "Dãy số $(u_n)$ không bị chặn.",
+        "Dãy số $(u_n)$ là dãy số giảm.",
+        "Dãy số $(u_n)$ là dãy không tăng, không giảm."
+      ],
+      "correctAnswer": "A",
+      "acceptedAnswers": [
+        "A",
+        "a"
+      ],
+      "validatorType": "choice"
+    },
+    {
+      "id": "math11-hn-kd-2027-gk1-q09",
+      "subjectId": "math",
+      "topicId": "math11-t01",
+      "questionTypeId": "math11-qt04",
+      "content": "Trong các phương trình sau, phương trình nào vô nghiệm?",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Hà Nội",
+      "year": 2026,
+      "responseType": "single_choice",
+      "points": 0.25,
+      "outcomeIds": [],
+      "competency": "mathematical_reasoning",
+      "cognitiveLevel": "recognition",
+      "estimatedSeconds": 60,
+      "options": [
+        "$\\cos 3x = -\\frac{2}{3}$.",
+        "$\\sin 2x = \\frac{\\sqrt{5}}{2}$.",
+        "$\\sin 2x = \\frac{\\sqrt{3}}{4}$.",
+        "$\\cos 3x = \\frac{1}{\\sqrt{2}}$."
+      ],
+      "correctAnswer": "B",
+      "acceptedAnswers": [
+        "B",
+        "b"
+      ],
+      "validatorType": "choice"
+    },
+    {
+      "id": "math11-hn-kd-2027-gk1-q10",
+      "subjectId": "math",
+      "topicId": "math11-t04",
+      "questionTypeId": "math11-qt11",
+      "content": "Trong không gian cho hai đường thẳng $a, b$ cùng thuộc một mặt phẳng và không có điểm chung. Khẳng định nào dưới đây đúng?",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Hà Nội",
+      "year": 2026,
+      "responseType": "single_choice",
+      "points": 0.25,
+      "outcomeIds": [],
+      "competency": "mathematical_reasoning",
+      "cognitiveLevel": "recognition",
+      "estimatedSeconds": 45,
+      "options": [
+        "$a$ và $b$ trùng nhau.",
+        "$a$ và $b$ chéo nhau.",
+        "$a$ và $b$ cắt nhau.",
+        "$a$ và $b$ song song."
+      ],
+      "correctAnswer": "D",
+      "acceptedAnswers": [
+        "D",
+        "d"
+      ],
+      "validatorType": "choice"
+    },
+    {
+      "id": "math11-hn-kd-2027-gk1-q11",
+      "subjectId": "math",
+      "topicId": "math11-t01",
+      "questionTypeId": "math11-qt02",
+      "content": "Khẳng định nào dưới đây **sai**?",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Hà Nội",
+      "year": 2026,
+      "responseType": "single_choice",
+      "points": 0.25,
+      "outcomeIds": [],
+      "competency": "mathematical_reasoning",
+      "cognitiveLevel": "recognition",
+      "estimatedSeconds": 60,
+      "options": [
+        "$\\sin(a + b) = \\sin a \\cos b + \\sin b \\cos a$.",
+        "$\\cos(a + b) = \\cos a \\sin b + \\sin a \\cos b$.",
+        "$1 + \\cos 2a = 2\\cos^2 a$.",
+        "$2\\sin^2 a = 1 - \\cos 2a$."
+      ],
+      "correctAnswer": "B",
+      "acceptedAnswers": [
+        "B",
+        "b"
+      ],
+      "validatorType": "choice"
+    },
+    {
+      "id": "math11-hn-kd-2027-gk1-q12",
+      "subjectId": "math",
+      "topicId": "math11-t01",
+      "questionTypeId": "math11-qt01",
+      "content": "Góc $315^\\circ$ có số đo theo radian bằng",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Hà Nội",
+      "year": 2026,
+      "responseType": "single_choice",
+      "points": 0.25,
+      "outcomeIds": [],
+      "competency": "mathematical_problem_solving",
+      "cognitiveLevel": "recognition",
+      "estimatedSeconds": 45,
+      "options": [
+        "$\\frac{2\\pi}{7}$.",
+        "$\\frac{7\\pi}{4}$.",
+        "$\\frac{7\\pi}{2}$.",
+        "$\\frac{4\\pi}{7}$."
+      ],
+      "correctAnswer": "B",
+      "acceptedAnswers": [
+        "B",
+        "b"
+      ],
+      "validatorType": "choice"
+    },
+    {
+      "id": "math11-hn-kd-2027-gk1-q13",
+      "subjectId": "math",
+      "topicId": "math11-t01",
+      "questionTypeId": "math11-qt03",
+      "content": "Cho hàm số $f(x) = 2\\sin\\left(2x + \\frac{\\pi}{3}\\right)$. Xét tính đúng sai của các mệnh đề sau:",
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "Hà Nội",
+      "year": 2026,
+      "responseType": "true_false_cluster",
+      "points": 1,
+      "outcomeIds": [],
+      "competency": "mathematical_problem_solving",
+      "cognitiveLevel": "understanding",
+      "estimatedSeconds": 240,
+      "validatorType": "exact",
+      "answerSchema": {
+        "type": "true-false-cluster",
+        "proofImageRequired": false,
+        "autoCheckMode": "exact",
+        "scoringMode": "per_field",
+        "fieldWeights": {
+          "a": 1,
+          "b": 1,
+          "c": 1,
+          "d": 1
+        },
+        "fields": [
+          {
+            "key": "a",
+            "label": "a) Tập giá trị của hàm số là $T = [-1; 1]$.",
+            "valueType": "choice",
+            "placeholder": "Đ hoặc S",
+            "hint": "Chọn Đúng hoặc Sai",
+            "required": true
+          },
+          {
+            "key": "b",
+            "label": "b) Hàm số tuần hoàn theo chu kì $T = \\pi$.",
+            "valueType": "choice",
+            "placeholder": "Đ hoặc S",
+            "hint": "Chọn Đúng hoặc Sai",
+            "required": true
+          },
+          {
+            "key": "c",
+            "label": "c) Đồ thị hàm số đi qua điểm $M(0; 2\\sqrt{2})$.",
+            "valueType": "choice",
+            "placeholder": "Đ hoặc S",
+            "hint": "Chọn Đúng hoặc Sai",
+            "required": true
+          },
+          {
+            "key": "d",
+            "label": "d) Nghiệm lớn nhất của phương trình $f(x) = \\sqrt{3}$ trên $\\left[0; \\frac{5\\pi}{2}\\right]$ bằng $\\frac{13\\pi}{6}$.",
+            "valueType": "choice",
+            "placeholder": "Đ hoặc S",
+            "hint": "Chọn Đúng hoặc Sai",
+            "required": true
+          }
+        ]
+      },
+      "correctFinalAnswer": {
+        "a": "S",
+        "b": "Đ",
+        "c": "S",
+        "d": "Đ"
+      },
+      "acceptedFinalAnswers": [
+        {
+          "a": "S",
+          "b": "Đ",
+          "c": "S",
+          "d": "Đ"
+        },
+        {
+          "a": "S",
+          "b": "D",
+          "c": "S",
+          "d": "D"
+        }
+      ]
+    },
+    {
+      "id": "math11-hn-kd-2027-gk1-q14",
+      "subjectId": "math",
+      "topicId": "math11-t04",
+      "questionTypeId": "math11-qt10",
+      "content": "Cho hình chóp $S.ABCD$ có đáy $ABCD$ là hình bình hành tâm $O$ (tham khảo hình vẽ bên dưới). Gọi $M$ là trung điểm của $SD$ và $N$ thuộc cạnh $SC$ sao cho $SN = 2NC$.",
+      "media": [
+        {
+          "id": "math11-hn-kd-2027-gk1-p2-q2-pyramid",
+          "type": "diagram",
+          "src": "exams/grade11/math/math11-hn-kd-2027-gk1/diagrams/kd-2027-p2-q2-pyramid.webp",
+          "alt": "Hình chóp S.ABCD có đáy ABCD là hình bình hành tâm O giao điểm hai đường chéo AC và BD",
+          "caption": "Hình minh họa Phần II – Câu 2",
+          "width": 305,
+          "height": 260
+        }
+      ],
+      "difficulty": "hard",
+      "sourceType": "official_exam",
+      "province": "Hà Nội",
+      "year": 2026,
+      "responseType": "true_false_cluster",
+      "points": 1,
+      "outcomeIds": [],
+      "competency": "mathematical_reasoning",
+      "cognitiveLevel": "application",
+      "estimatedSeconds": 300,
+      "validatorType": "exact",
+      "answerSchema": {
+        "type": "true-false-cluster",
+        "proofImageRequired": false,
+        "autoCheckMode": "exact",
+        "scoringMode": "per_field",
+        "fieldWeights": {
+          "a": 1,
+          "b": 1,
+          "c": 1,
+          "d": 1
+        },
+        "fields": [
+          {
+            "key": "a",
+            "label": "a) Giao tuyến của mặt phẳng $(SAD)$ và mặt phẳng $(SBC)$ là đường thẳng đi qua $S$ và song song với $AD$.",
+            "valueType": "choice",
+            "placeholder": "Đ hoặc S",
+            "hint": "Chọn Đúng hoặc Sai",
+            "required": true
+          },
+          {
+            "key": "b",
+            "label": "b) Giao điểm của đường thẳng $MN$ với mặt phẳng $(ABCD)$ là điểm nằm trên đường thẳng $CD$.",
+            "valueType": "choice",
+            "placeholder": "Đ hoặc S",
+            "hint": "Chọn Đúng hoặc Sai",
+            "required": true
+          },
+          {
+            "key": "c",
+            "label": "c) Gọi $E$ là trung điểm của $SA$ khi đó $ME \\parallel AD$.",
+            "valueType": "choice",
+            "placeholder": "Đ hoặc S",
+            "hint": "Chọn Đúng hoặc Sai",
+            "required": true
+          },
+          {
+            "key": "d",
+            "label": "d) Gọi $K$ là giao điểm của đường thẳng $AN$ và mặt phẳng $(SBD)$. Khi đó: $\\frac{AK}{AN} = \\frac{1}{2}$.",
+            "valueType": "choice",
+            "placeholder": "Đ hoặc S",
+            "hint": "Chọn Đúng hoặc Sai",
+            "required": true
+          }
+        ]
+      },
+      "correctFinalAnswer": {
+        "a": "Đ",
+        "b": "Đ",
+        "c": "Đ",
+        "d": "S"
+      },
+      "acceptedFinalAnswers": [
+        {
+          "a": "Đ",
+          "b": "Đ",
+          "c": "Đ",
+          "d": "S"
+        },
+        {
+          "a": "D",
+          "b": "D",
+          "c": "D",
+          "d": "S"
+        }
+      ]
+    },
+    {
+      "id": "math11-hn-kd-2027-gk1-q15",
+      "subjectId": "math",
+      "topicId": "math11-t01",
+      "questionTypeId": "math11-qt01",
+      "content": "Đu quay khổng lồ Singapore Flyer có $28$ cabin chở khách (xem hình vẽ), biết khoảng cách từ tâm đu quay đến cabin bằng $75$ mét. Các cabin được thiết kế cân đối, đều nhau trên đường tròn. Giả sử đu quay chuyển động đều theo chiều ngược chiều kim đồng hồ. Xác định quãng đường dịch chuyển của cabin khi di chuyển từ vị trí số $1$ đến vị trí số $9$ (đơn vị: m)? *(Làm tròn kết quả đến hàng đơn vị)*.",
+      "media": [
+        {
+          "id": "math11-hn-kd-2027-gk1-p3-q1-ferris",
+          "type": "diagram",
+          "src": "exams/grade11/math/math11-hn-kd-2027-gk1/diagrams/kd-2027-p3-q1-ferris.webp",
+          "alt": "Mô hình đu quay Singapore Flyer gồm 28 cabin đánh số từ 1 đến 28, bán kính 75 m, mũi tên chiều ngược kim đồng hồ từ cabin 1 đến cabin 9",
+          "caption": "Hình minh họa Phần III – Câu 1",
+          "width": 382,
+          "height": 392
+        }
+      ],
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "Hà Nội",
+      "year": 2026,
+      "responseType": "short_answer",
+      "points": 0.5,
+      "outcomeIds": [],
+      "competency": "mathematical_modeling",
+      "cognitiveLevel": "application",
+      "estimatedSeconds": 180,
+      "correctAnswer": "135",
+      "acceptedAnswers": [
+        "135"
+      ],
+      "validatorType": "number"
+    },
+    {
+      "id": "math11-hn-kd-2027-gk1-q16",
+      "subjectId": "math",
+      "topicId": "math11-t02",
+      "questionTypeId": "math11-qt07",
+      "content": "Trong buổi tập đồng diễn thể dục của trường THPT, học sinh khối $11$ của trường được xếp thành nhiều hàng ngang lập thành một sơ đồ. Biết rằng hàng thứ nhất có $3$ học sinh. Kể từ hàng thứ hai trở đi, số học sinh ở mỗi hàng đều bằng $2$ lần số học sinh của hàng ngay trước nó. Tính số học sinh ở hàng thứ $8$.",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Hà Nội",
+      "year": 2026,
+      "responseType": "short_answer",
+      "points": 0.5,
+      "outcomeIds": [],
+      "competency": "mathematical_modeling",
+      "cognitiveLevel": "understanding",
+      "estimatedSeconds": 120,
+      "correctAnswer": "384",
+      "acceptedAnswers": [
+        "384"
+      ],
+      "validatorType": "number"
+    },
+    {
+      "id": "math11-hn-kd-2027-gk1-q17",
+      "subjectId": "math",
+      "topicId": "math11-t01",
+      "questionTypeId": "math11-qt04",
+      "content": "Huyết áp là áp lực cần thiết tác động lên thành của động mạch để đưa máu từ tim đến nuôi dưỡng các mô trong cơ thể. Mỗi lần tim đập, huyết áp của chúng ta tăng rồi giảm giữa các nhịp. Huyết áp tối đa và huyết áp tối thiểu được gọi tương ứng là *huyết áp tâm thu* và *huyết áp tâm trương*. Chỉ số huyết áp của chúng ta được viết là *huyết áp tâm thu / huyết áp tâm trương*, tương ứng. Giả sử chỉ số huyết áp của một người là $\\frac{120}{80}\\text{ mmHg}$, được coi là bình thường. Biết rằng huyết áp của người này biến thiên tuần hoàn theo một mô hình đơn giản: $P(t) = a\\sin\\left(\\frac{5\\pi}{2}t\\right) + b$. Trong đó $a > 0, t \\ge 0$, $P(t)$ là huyết áp tính theo đơn vị $\\text{mmHg}$ và thời gian $t$ tính theo giây. Một thiết bị theo dõi được lập trình để ghi nhận những thời điểm huyết áp đạt đúng $110\\text{ mmHg}$. Hỏi trong $5$ giây đầu tiên *(kể từ khi thiết bị bắt đầu theo dõi)* thiết bị ghi nhận được bao nhiêu lần huyết áp đạt đúng $110\\text{ mmHg}$?",
+      "media": [
+        {
+          "id": "math11-hn-kd-2027-gk1-p3-q3-bp",
+          "type": "diagram",
+          "src": "exams/grade11/math/math11-hn-kd-2027-gk1/diagrams/kd-2027-p3-q3-bp.webp",
+          "alt": "Hình minh họa tim, động mạch và đồng hồ đo huyết áp chỉ 120 trên 80 mmHg",
+          "caption": "Hình minh họa Phần III – Câu 3",
+          "width": 229,
+          "height": 229
+        }
+      ],
+      "difficulty": "hard",
+      "sourceType": "official_exam",
+      "province": "Hà Nội",
+      "year": 2026,
+      "responseType": "short_answer",
+      "points": 0.5,
+      "outcomeIds": [],
+      "competency": "mathematical_modeling",
+      "cognitiveLevel": "application",
+      "estimatedSeconds": 240,
+      "correctAnswer": "13",
+      "acceptedAnswers": [
+        "13"
+      ],
+      "validatorType": "number"
+    },
+    {
+      "id": "math11-hn-kd-2027-gk1-q18",
+      "subjectId": "math",
+      "topicId": "math11-t02",
+      "questionTypeId": "math11-qt06",
+      "content": "Mặt cắt của một tổ ong có hình lưới tạo bởi các ô hình lục giác đều như hình vẽ. Từ một ô đầu tiên, bước thứ nhất, các ong thợ tạo ra vòng $1$ gồm $6$ ô lục giác; bước thứ hai, các ong thợ sẽ tạo ra vòng $2$ có $12$ ô bao quanh vòng $1$; bước thứ ba, các ong thợ sẽ tạo ra $18$ ô bao quanh vòng $2$; cứ thế tiếp tục như hình vẽ bên dưới. Tính tổng số ô trên $8$ vòng mà ong thợ tạo ra *(không tính ô trung tâm)*?",
+      "media": [
+        {
+          "id": "math11-hn-kd-2027-gk1-p3-q4-honeycomb",
+          "type": "diagram",
+          "src": "exams/grade11/math/math11-hn-kd-2027-gk1/diagrams/kd-2027-p3-q4-honeycomb.webp",
+          "alt": "Mặt cắt tổ ong gồm một ô trung tâm màu cam đậm được bao quanh bởi vòng 1 gồm 6 ô nhạt và vòng 2 gồm 12 ô cam",
+          "caption": "Hình minh họa Phần III – Câu 4",
+          "width": 187,
+          "height": 201
+        }
+      ],
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "Hà Nội",
+      "year": 2026,
+      "responseType": "short_answer",
+      "points": 0.5,
+      "outcomeIds": [],
+      "competency": "mathematical_modeling",
+      "cognitiveLevel": "application",
+      "estimatedSeconds": 180,
+      "correctAnswer": "216",
+      "acceptedAnswers": [
+        "216"
+      ],
+      "validatorType": "number"
+    },
+    {
+      "id": "math11-hn-kd-2027-gk1-q19",
+      "subjectId": "math",
+      "topicId": "math11-t01",
+      "questionTypeId": "math11-qt04",
+      "content": "**Câu 1 (0,5 điểm).** Giải phương trình $\\cos\\left(2x - \\frac{\\pi}{6}\\right) = \\frac{1}{2}$.",
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "Hà Nội",
+      "year": 2026,
+      "responseType": "constructed_response",
+      "points": 0.5,
+      "outcomeIds": [],
+      "competency": "mathematical_problem_solving",
+      "cognitiveLevel": "understanding",
+      "estimatedSeconds": 240,
+      "correctAnswer": "$x = \\frac{\\pi}{4} + k\\pi$ hoặc $x = -\\frac{\\pi}{12} + k\\pi$ ($k \\in \\mathbb{Z}$).",
+      "acceptedAnswers": [
+        "$x = \\frac{\\pi}{4} + k\\pi$ hoặc $x = -\\frac{\\pi}{12} + k\\pi$ ($k \\in \\mathbb{Z}$)."
+      ],
+      "validatorType": "manual"
+    },
+    {
+      "id": "math11-hn-kd-2027-gk1-q20",
+      "subjectId": "math",
+      "topicId": "math11-t01",
+      "questionTypeId": "math11-qt02",
+      "content": "**Câu 2 (1,0 điểm).** Cho $\\cos \\alpha = -\\frac{1}{4}$ với $\\frac{\\pi}{2} < \\alpha < \\pi$.\na) Tính $\\tan \\alpha$.\nb) Tính $\\sin\\left(\\alpha - \\frac{\\pi}{3}\\right)$.",
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "Hà Nội",
+      "year": 2026,
+      "responseType": "constructed_response",
+      "points": 1,
+      "outcomeIds": [],
+      "competency": "mathematical_problem_solving",
+      "cognitiveLevel": "application",
+      "estimatedSeconds": 360,
+      "correctAnswer": "a) $\\tan \\alpha = -\\sqrt{15}$; b) $\\sin\\left(\\alpha - \\frac{\\pi}{3}\\right) = \\frac{\\sqrt{15} + \\sqrt{3}}{8}$.",
+      "acceptedAnswers": [
+        "a) $\\tan \\alpha = -\\sqrt{15}$; b) $\\sin\\left(\\alpha - \\frac{\\pi}{3}\\right) = \\frac{\\sqrt{15} + \\sqrt{3}}{8}$."
+      ],
+      "validatorType": "manual"
+    },
+    {
+      "id": "math11-hn-kd-2027-gk1-q21",
+      "subjectId": "math",
+      "topicId": "math11-t04",
+      "questionTypeId": "math11-qt10",
+      "content": "**Câu 3 (1,5 điểm).** Cho hình chóp $S.ABCD$ có đáy là hình thang $ABCD$, đáy lớn $AB$ ($AB \\parallel CD$). Gọi $E$ và $F$ là hai điểm lần lượt nằm trên hai cạnh $SC$ và $SD$ sao cho $EF$ không song song với $CD$.\na) Xác định giao tuyến của hai mặt phẳng $(SAC)$ và $(SBD)$.\nb) Tìm giao điểm của $EF$ với mặt phẳng $(ABCD)$.",
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "Hà Nội",
+      "year": 2026,
+      "responseType": "constructed_response",
+      "points": 1.5,
+      "outcomeIds": [],
+      "competency": "mathematical_reasoning",
+      "cognitiveLevel": "application",
+      "estimatedSeconds": 480,
+      "correctAnswer": "a) $(SAC) \\cap (SBD) = SO$ với $O = AC \\cap BD$; b) $EF \\cap (ABCD) = K$ với $K = EF \\cap CD$ trong $(SCD)$.",
+      "acceptedAnswers": [
+        "a) $(SAC) \\cap (SBD) = SO$ với $O = AC \\cap BD$; b) $EF \\cap (ABCD) = K$ với $K = EF \\cap CD$ trong $(SCD)$."
+      ],
+      "validatorType": "manual"
+    }
+  ],
+  "solutions": [
+    {
+      "id": "sol-math11-hn-kd-2027-gk1-q01",
+      "questionId": "math11-hn-kd-2027-gk1-q01",
+      "recognition": "Sử dụng công thức công sai của cấp số cộng $d = u_{n+1} - u_n$.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Tính công sai",
+          "explanation": "Ta có $d = u_5 - u_4 = 7 - 3 = 4$."
+        }
+      ],
+      "finalAnswer": "B. $d = 4$.",
+      "commonMistakes": [
+        "Nhầm công sai cấp số cộng với công bội cấp số nhân rồi lấy tỉ số $u_5/u_4$ hoặc lấy sai thứ tự $u_4 - u_5$."
+      ],
+      "reviewSuggestions": [
+        "Ôn lại định nghĩa và tính chất cấp số cộng."
+      ]
+    },
+    {
+      "id": "sol-math11-hn-kd-2027-gk1-q02",
+      "questionId": "math11-hn-kd-2027-gk1-q02",
+      "recognition": "Xác định vị trí tia cuối của góc lượng giác dương trên đường tròn lượng giác theo chiều ngược chiều kim đồng hồ.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Xác định góc phần tư",
+          "explanation": "Vì $90^\\circ < 135^\\circ < 180^\\circ$ nên tia cuối của góc lượng giác có tia đầu $OA$ và số đo $135^\\circ$ nằm ở góc phần tư thứ II."
+        },
+        {
+          "order": 2,
+          "title": "Đối chiếu hình vẽ",
+          "explanation": "Quan sát hình vẽ, điểm $N$ nằm ở góc phần tư thứ II nên tia cuối là tia $ON$."
+        }
+      ],
+      "finalAnswer": "D. $ON$.",
+      "commonMistakes": [
+        "Quay theo chiều âm (chiều kim đồng hồ) dẫn đến chọn nhầm tia $OP$."
+      ],
+      "reviewSuggestions": [
+        "Ôn lại quy ước chiều dương trên đường tròn lượng giác."
+      ]
+    },
+    {
+      "id": "sol-math11-hn-kd-2027-gk1-q03",
+      "questionId": "math11-hn-kd-2027-gk1-q03",
+      "recognition": "Kiểm tra điều kiện áp dụng tính chất thừa nhận về giao tuyến của hai mặt phẳng.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Phân tích từng mệnh đề",
+          "explanation": "Hai mặt phẳng *phân biệt* có một điểm chung thì có một đường thẳng chung duy nhất. Mệnh đề B thiếu từ \"phân biệt\": nếu hai mặt phẳng trùng nhau thì chúng có vô số đường thẳng chung."
+        }
+      ],
+      "finalAnswer": "B. Hai mặt phẳng có một điểm chung thì chúng có một đường thẳng chung duy nhất.",
+      "commonMistakes": [
+        "Bỏ sót trường hợp hai mặt phẳng trùng nhau."
+      ],
+      "reviewSuggestions": [
+        "Ôn lại các tính chất thừa nhận của hình học không gian."
+      ]
+    },
+    {
+      "id": "sol-math11-hn-kd-2027-gk1-q04",
+      "questionId": "math11-hn-kd-2027-gk1-q04",
+      "recognition": "Nhớ các cách xác định duy nhất một mặt phẳng trong không gian.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Áp dụng tính chất xác định mặt phẳng",
+          "explanation": "Một mặt phẳng được xác định hoàn toàn khi biết ba điểm không thẳng hàng (hoặc một đường thẳng và một điểm không thuộc nó, hoặc hai đường thẳng cắt nhau/song song). Do đó chọn B."
+        }
+      ],
+      "finalAnswer": "B. Ba điểm không thẳng hàng.",
+      "commonMistakes": [
+        "Chọn nhầm \"Ba điểm mà nó đi qua\" mà quên điều kiện không thẳng hàng."
+      ],
+      "reviewSuggestions": [
+        "Ôn lại các cách xác định mặt phẳng."
+      ]
+    },
+    {
+      "id": "sol-math11-hn-kd-2027-gk1-q05",
+      "questionId": "math11-hn-kd-2027-gk1-q05",
+      "recognition": "Kiểm tra tỉ số hai số hạng liên tiếp của mỗi dãy số.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Kiểm tra từng dãy",
+          "explanation": "Các dãy A ($q = -5$), B ($q = -1$), D ($q = 2$) đều là cấp số nhân. Dãy C là $1; 4; 9; 16; \\ldots$ có $\\frac{4}{1} = 4 \\ne \\frac{9}{4}$ nên không phải cấp số nhân."
+        }
+      ],
+      "finalAnswer": "C. $1^2; 2^2; 3^2; 4^2; \\ldots$.",
+      "commonMistakes": [
+        "Bị đánh lừa bởi quy luật bình phương tự nhiên đều đặn của dãy $n^2$."
+      ],
+      "reviewSuggestions": [
+        "Ôn lại dấu hiệu nhận biết cấp số nhân."
+      ]
+    },
+    {
+      "id": "sol-math11-hn-kd-2027-gk1-q06",
+      "questionId": "math11-hn-kd-2027-gk1-q06",
+      "recognition": "Thay lần lượt $n = 1, 2, 3$ vào công thức số hạng tổng quát $u_n$.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Tính ba số hạng đầu",
+          "explanation": "Ta có $u_1 = \\frac{1(1-1)}{2} = 0$, $u_2 = \\frac{2(2-1)}{2} = 1$, $u_3 = \\frac{3(3-1)}{2} = 3$."
+        }
+      ],
+      "finalAnswer": "A. $0; 1; 3$.",
+      "commonMistakes": [
+        "Thay nhầm bắt đầu từ $n = 2$ hoặc cộng nhầm tử số $n(n-1)$."
+      ],
+      "reviewSuggestions": [
+        "Ôn lại cách cho dãy số bằng công thức số hạng tổng quát."
+      ]
+    },
+    {
+      "id": "sol-math11-hn-kd-2027-gk1-q07",
+      "questionId": "math11-hn-kd-2027-gk1-q07",
+      "recognition": "Xác định góc phần tư chứa điểm biểu diễn góc $\\alpha$ trên đường tròn lượng giác.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Xác định dấu các giá trị lượng giác",
+          "explanation": "Với $-\\frac{3\\pi}{2} < \\alpha < -\\pi$, cộng thêm $2\\pi$ ta được $\\frac{\\pi}{2} < \\alpha + 2\\pi < \\pi$, tức điểm biểu diễn của $\\alpha$ thuộc góc phần tư thứ II. Do đó $\\sin \\alpha > 0$, còn $\\cos \\alpha < 0, \\tan \\alpha < 0, \\cot \\alpha < 0$."
+        }
+      ],
+      "finalAnswer": "C. $\\sin \\alpha > 0$.",
+      "commonMistakes": [
+        "Nhầm khoảng $(-\\frac{3\\pi}{2}; -\\pi)$ sang góc phần tư thứ III."
+      ],
+      "reviewSuggestions": [
+        "Ôn lại dấu của các giá trị lượng giác theo góc phần tư."
+      ]
+    },
+    {
+      "id": "sol-math11-hn-kd-2027-gk1-q08",
+      "questionId": "math11-hn-kd-2027-gk1-q08",
+      "recognition": "Biến đổi $u_n$ hoặc xét hiệu $u_{n+1} - u_n$ để kiểm tra tính đơn điệu.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Tách phần nguyên và xét hiệu",
+          "explanation": "Ta có $u_n = \\frac{n - 1}{2n + 3} = \\frac{1}{2} - \\frac{5}{2(2n + 3)}$. Với mọi $n \\ge 1$, $u_{n+1} - u_n = \\frac{5}{2}\\left(\\frac{1}{2n + 3} - \\frac{1}{2n + 5}\\right) = \\frac{5}{(2n + 3)(2n + 5)} > 0$. Vậy $(u_n)$ là dãy số tăng (và bị chặn vì $0 \\le u_n < \\frac{1}{2}$)."
+        }
+      ],
+      "finalAnswer": "A. Dãy số $(u_n)$ là dãy số tăng.",
+      "commonMistakes": [
+        "Thấy dấu trừ ở $-\\frac{5}{2(2n+3)}$ rồi vội kết luận dãy giảm."
+      ],
+      "reviewSuggestions": [
+        "Ôn lại cách xét tính tăng, giảm và bị chặn của dãy số."
+      ]
+    },
+    {
+      "id": "sol-math11-hn-kd-2027-gk1-q09",
+      "questionId": "math11-hn-kd-2027-gk1-q09",
+      "recognition": "Phương trình $\\sin u = m$ hoặc $\\cos u = m$ vô nghiệm khi $|m| > 1$.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "So sánh vế phải với $1$",
+          "explanation": "Vì $\\frac{\\sqrt{5}}{2} > \\frac{\\sqrt{4}}{2} = 1$ nên phương trình $\\sin 2x = \\frac{\\sqrt{5}}{2}$ vô nghiệm. Các phương trình còn lại đều có $|m| \\le 1$ nên có nghiệm."
+        }
+      ],
+      "finalAnswer": "B. $\\sin 2x = \\frac{\\sqrt{5}}{2}$.",
+      "commonMistakes": [
+        "Ước lượng sai $\\frac{\\sqrt{5}}{2} < 1$ hoặc nhầm điều kiện nghiệm của $\\sin 2x$."
+      ],
+      "reviewSuggestions": [
+        "Ôn lại điều kiện có nghiệm của phương trình lượng giác cơ bản."
+      ]
+    },
+    {
+      "id": "sol-math11-hn-kd-2027-gk1-q10",
+      "questionId": "math11-hn-kd-2027-gk1-q10",
+      "recognition": "Nhớ định nghĩa hai đường thẳng song song trong không gian.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Áp dụng định nghĩa",
+          "explanation": "Hai đường thẳng cùng nằm trong một mặt phẳng và không có điểm chung thì song song với nhau."
+        }
+      ],
+      "finalAnswer": "D. $a$ và $b$ song song.",
+      "commonMistakes": [
+        "Nhầm với hai đường thẳng chéo nhau (không cùng thuộc một mặt phẳng)."
+      ],
+      "reviewSuggestions": [
+        "Ôn lại vị trí tương đối của hai đường thẳng trong không gian."
+      ]
+    },
+    {
+      "id": "sol-math11-hn-kd-2027-gk1-q11",
+      "questionId": "math11-hn-kd-2027-gk1-q11",
+      "recognition": "Đối chiếu công thức cộng và công thức hạ bậc lượng giác.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Kiểm tra từng công thức",
+          "explanation": "Công thức cộng đúng phải là $\\cos(a + b) = \\cos a \\cos b - \\sin a \\sin b$. Do đó khẳng định B sai. Các khẳng định A, C, D đều đúng."
+        }
+      ],
+      "finalAnswer": "B. $\\cos(a + b) = \\cos a \\sin b + \\sin a \\cos b$.",
+      "commonMistakes": [
+        "Nhầm công thức cộng của $\\cos$ với công thức cộng của $\\sin$."
+      ],
+      "reviewSuggestions": [
+        "Ôn lại các công thức cộng và công thức nhân đôi."
+      ]
+    },
+    {
+      "id": "sol-math11-hn-kd-2027-gk1-q12",
+      "questionId": "math11-hn-kd-2027-gk1-q12",
+      "recognition": "Đổi số đo góc từ độ sang radian bằng cách nhân với $\\frac{\\pi}{180}$.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Quy đổi đơn vị",
+          "explanation": "Ta có $315^\\circ = 315 \\cdot \\frac{\\pi}{180} = \\frac{7\\pi}{4}$."
+        }
+      ],
+      "finalAnswer": "B. $\\frac{7\\pi}{4}$.",
+      "commonMistakes": [
+        "Rút gọn sai phân số $\\frac{315}{180}$ hoặc nghịch đảo thành $\\frac{4\\pi}{7}$."
+      ],
+      "reviewSuggestions": [
+        "Ôn lại quy tắc đổi giữa độ và radian."
+      ]
+    },
+    {
+      "id": "sol-math11-hn-kd-2027-gk1-q13",
+      "questionId": "math11-hn-kd-2027-gk1-q13",
+      "recognition": "Khảo sát tập giá trị, chu kì, điểm thuộc đồ thị và nghiệm trên đoạn của hàm số $f(x) = 2\\sin\\left(2x + \\frac{\\pi}{3}\\right)$.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Ý a) — Sai",
+          "explanation": "Vì $-1 \\le \\sin\\left(2x + \\frac{\\pi}{3}\\right) \\le 1$ nên $-2 \\le f(x) \\le 2$. Tập giá trị của hàm số là $T = [-2; 2]$, không phải $[-1; 1]$."
+        },
+        {
+          "order": 2,
+          "title": "Ý b) — Đúng",
+          "explanation": "Hàm số $y = 2\\sin\\left(2x + \\frac{\\pi}{3}\\right)$ tuần hoàn với chu kì $T = \\frac{2\\pi}{2} = \\pi$."
+        },
+        {
+          "order": 3,
+          "title": "Ý c) — Sai",
+          "explanation": "Thay $x = 0$: $f(0) = 2\\sin\\frac{\\pi}{3} = 2 \\cdot \\frac{\\sqrt{3}}{2} = \\sqrt{3} \\ne 2\\sqrt{2}$. Đồ thị không đi qua $M(0; 2\\sqrt{2})$."
+        },
+        {
+          "order": 4,
+          "title": "Ý d) — Đúng",
+          "explanation": "Giải $f(x) = \\sqrt{3} \\Leftrightarrow \\sin\\left(2x + \\frac{\\pi}{3}\\right) = \\frac{\\sqrt{3}}{2} = \\sin\\frac{\\pi}{3} \\Leftrightarrow x = k\\pi$ hoặc $x = \\frac{\\pi}{6} + k\\pi$ ($k \\in \\mathbb{Z}$). Trên $\\left[0; \\frac{5\\pi}{2}\\right]$, các nghiệm là $0; \\frac{\\pi}{6}; \\pi; \\frac{7\\pi}{6}; 2\\pi; \\frac{13\\pi}{6}$. Vậy nghiệm lớn nhất bằng $\\frac{13\\pi}{6}$."
+        }
+      ],
+      "finalAnswer": "a: S; b: Đ; c: S; d: Đ",
+      "commonMistakes": [
+        "Quên nhân biên độ $2$ khi tìm tập giá trị hoặc bỏ sót họ nghiệm thứ hai khi giải $\\sin u = \\frac{\\sqrt{3}}{2}$."
+      ],
+      "reviewSuggestions": [
+        "Ôn lại hàm số lượng giác và cách tìm nghiệm thuộc một đoạn cho trước."
+      ]
+    },
+    {
+      "id": "sol-math11-hn-kd-2027-gk1-q14",
+      "questionId": "math11-hn-kd-2027-gk1-q14",
+      "recognition": "Vận dụng giao tuyến song song, giao điểm đường thẳng với mặt phẳng và tỉ số đồng phẳng trong $(SAC)$.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Ý a) — Đúng",
+          "explanation": "Hai mặt phẳng $(SAD)$ và $(SBC)$ có điểm chung $S$ và lần lượt chứa hai đường thẳng song song $AD \\parallel BC$ nên giao tuyến là đường thẳng đi qua $S$ và song song với $AD$ (và $BC$)."
+        },
+        {
+          "order": 2,
+          "title": "Ý b) — Đúng",
+          "explanation": "Trong $(SCD)$, ta có $\\frac{SM}{SD} = \\frac{1}{2}$ và $\\frac{SN}{SC} = \\frac{2}{3}$. Vì $\\frac{1}{2} \\ne \\frac{2}{3}$ nên $MN$ không song song với $CD$, do đó $MN$ cắt $CD$ tại một điểm $J \\in CD \\subset (ABCD)$. Vậy giao điểm của $MN$ với $(ABCD)$ nằm trên đường thẳng $CD$."
+        },
+        {
+          "order": 3,
+          "title": "Ý c) — Đúng",
+          "explanation": "Vì $E, M$ lần lượt là trung điểm của $SA, SD$ nên $ME$ là đường trung bình của tam giác $SAD$, suy ra $ME \\parallel AD$."
+        },
+        {
+          "order": 4,
+          "title": "Ý d) — Sai",
+          "explanation": "Chọn mặt phẳng $(SAC)$ chứa $AN$. Giao tuyến của $(SAC)$ và $(SBD)$ là $SO$, do đó $K = AN \\cap SO$. Kẻ $OP \\parallel AN$ với $P \\in SC$. Vì $O$ là trung điểm $AC$ nên $OP$ là đường trung bình của tam giác $ANC$, suy ra $P$ là trung điểm $NC$ ($NP = PC = \\frac{1}{2}NC$) và $OP = \\frac{1}{2}AN$. Vì $SN = 2NC$ nên $SP = SN + NP = \\frac{5}{2}NC$. Trong tam giác $SOP$ có $KN \\parallel OP$ nên theo định lí Thalès: $\\frac{KN}{OP} = \\frac{SN}{SP} = \\frac{2}{5/2} = \\frac{4}{5}$, suy ra $KN = \\frac{4}{5} \\cdot \\frac{1}{2}AN = \\frac{2}{5}AN$. Do đó $\\frac{AK}{AN} = 1 - \\frac{2}{5} = \\frac{3}{5} \\ne \\frac{1}{2}$."
+        }
+      ],
+      "finalAnswer": "a: Đ; b: Đ; c: Đ; d: S",
+      "commonMistakes": [
+        "Ngộ nhận $N$ là trung điểm $SC$ hoặc nhầm tỉ số $\\frac{AK}{AN}$ với $\\frac{1}{2}$ do nhìn hình vẽ thiếu chính xác."
+      ],
+      "reviewSuggestions": [
+        "Ôn lại phương pháp tìm giao tuyến, giao điểm đường–mặt và tính tỉ số đoạn thẳng bằng đường song song phụ hoặc định lí Menelaus."
+      ]
+    },
+    {
+      "id": "sol-math11-hn-kd-2027-gk1-q15",
+      "questionId": "math11-hn-kd-2027-gk1-q15",
+      "recognition": "Tính độ dài cung tròn bằng công thức $l = R\\alpha$ với góc quay tính theo radian.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Tìm góc quay",
+          "explanation": "Đu quay có $28$ cabin cách đều nhau nên khi đi từ vị trí số $1$ đến vị trí số $9$ ngược chiều kim đồng hồ, cabin đã quét $9 - 1 = 8$ khoảng. Số đo góc ở tâm là $\\alpha = \\frac{8}{28} \\cdot 2\\pi = \\frac{4\\pi}{7}\\text{ (rad)}$."
+        },
+        {
+          "order": 2,
+          "title": "Tính quãng đường",
+          "explanation": "Quãng đường dịch chuyển là $l = R\\alpha = 75 \\cdot \\frac{4\\pi}{7} = \\frac{300\\pi}{7} \\approx 134,64\\text{ m}$. Làm tròn đến hàng đơn vị được $135\\text{ m}$."
+        }
+      ],
+      "finalAnswer": "135",
+      "commonMistakes": [
+        "Đếm nhầm $9$ khoảng thay vì $9 - 1 = 8$ khoảng giữa các cabin."
+      ],
+      "reviewSuggestions": [
+        "Ôn lại công thức độ dài cung tròn $l = R\\alpha$."
+      ]
+    },
+    {
+      "id": "sol-math11-hn-kd-2027-gk1-q16",
+      "questionId": "math11-hn-kd-2027-gk1-q16",
+      "recognition": "Mô hình hóa số học sinh ở từng hàng bằng một cấp số nhân.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Lập cấp số nhân",
+          "explanation": "Số học sinh ở các hàng lập thành cấp số nhân $(u_n)$ với số hạng đầu $u_1 = 3$ và công bội $q = 2$."
+        },
+        {
+          "order": 2,
+          "title": "Tính $u_8$",
+          "explanation": "Số học sinh ở hàng thứ $8$ là $u_8 = u_1 \\cdot q^7 = 3 \\cdot 2^7 = 3 \\cdot 128 = 384$."
+        }
+      ],
+      "finalAnswer": "384",
+      "commonMistakes": [
+        "Dùng nhầm số mũ $q^8$ thay vì $q^{n-1} = q^7$."
+      ],
+      "reviewSuggestions": [
+        "Ôn lại công thức số hạng tổng quát của cấp số nhân."
+      ]
+    },
+    {
+      "id": "sol-math11-hn-kd-2027-gk1-q17",
+      "questionId": "math11-hn-kd-2027-gk1-q17",
+      "recognition": "Xác định tham số $a, b$ từ giá trị lớn nhất, nhỏ nhất rồi đếm nghiệm của phương trình lượng giác trên đoạn $[0; 5]$.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Tìm $a$ và $b$",
+          "explanation": "Vì $a > 0$ và $-1 \\le \\sin\\left(\\frac{5\\pi}{2}t\\right) \\le 1$ nên huyết áp tối đa là $b + a = 120$ và tối thiểu là $b - a = 80$. Giải hệ ta được $a = 20$ và $b = 100$. Do đó $P(t) = 20\\sin\\left(\\frac{5\\pi}{2}t\\right) + 100$."
+        },
+        {
+          "order": 2,
+          "title": "Giải phương trình $P(t) = 110$",
+          "explanation": "Ta có $20\\sin\\left(\\frac{5\\pi}{2}t\\right) + 100 = 110 \\Leftrightarrow \\sin\\left(\\frac{5\\pi}{2}t\\right) = \\frac{1}{2}$. Đặt $u = \\frac{5\\pi}{2}t$. Với $0 \\le t \\le 5$, ta có $0 \\le u \\le \\frac{25\\pi}{2} = 12\\pi + \\frac{\\pi}{2}$."
+        },
+        {
+          "order": 3,
+          "title": "Đếm số nghiệm",
+          "explanation": "Trên mỗi chu kì độ dài $2\\pi$, phương trình $\\sin u = \\frac{1}{2}$ có $2$ nghiệm, nên trên $[0; 12\\pi]$ có $6 \\cdot 2 = 12$ nghiệm. Trên khoảng còn lại $\\left(12\\pi; 12\\pi + \\frac{\\pi}{2}\\right]$ có thêm đúng $1$ nghiệm ($u = 12\\pi + \\frac{\\pi}{6}$). Tổng cộng có $12 + 1 = 13$ lần."
+        }
+      ],
+      "finalAnswer": "13",
+      "commonMistakes": [
+        "Quên cộng thêm nghiệm trên đoạn dư $\\left(12\\pi; \\frac{25\\pi}{2}\\right]$ hoặc giải nhầm $a = 40$."
+      ],
+      "reviewSuggestions": [
+        "Ôn lại ứng dụng hàm số và phương trình lượng giác trong bài toán thực tiễn."
+      ]
+    },
+    {
+      "id": "sol-math11-hn-kd-2027-gk1-q18",
+      "questionId": "math11-hn-kd-2027-gk1-q18",
+      "recognition": "Nhận diện số ô trên mỗi vòng lập thành cấp số cộng và tính tổng $8$ số hạng đầu.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Lập cấp số cộng",
+          "explanation": "Số ô lục giác ở vòng $1, 2, 3, \\ldots$ lần lượt là $6; 12; 18; \\ldots$, tạo thành cấp số cộng với $u_1 = 6$ và công sai $d = 6$."
+        },
+        {
+          "order": 2,
+          "title": "Tính tổng $8$ vòng",
+          "explanation": "Tổng số ô trên $8$ vòng (không tính ô trung tâm) là $S_8 = \\frac{8(2u_1 + 7d)}{2} = 4(2 \\cdot 6 + 7 \\cdot 6) = 4 \\cdot 54 = 216$."
+        }
+      ],
+      "finalAnswer": "216",
+      "commonMistakes": [
+        "Cộng thêm $1$ ô trung tâm dù đề bài yêu cầu không tính ô trung tâm."
+      ],
+      "reviewSuggestions": [
+        "Ôn lại công thức tính tổng $n$ số hạng đầu của cấp số cộng."
+      ]
+    },
+    {
+      "id": "sol-math11-hn-kd-2027-gk1-q19",
+      "questionId": "math11-hn-kd-2027-gk1-q19",
+      "recognition": "Đưa về phương trình lượng giác cơ bản $\\cos u = \\cos \\alpha$.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Đưa về cùng dạng cos (0,25 điểm)",
+          "explanation": "Ta có $\\cos\\left(2x - \\frac{\\pi}{6}\\right) = \\frac{1}{2} \\Leftrightarrow \\cos\\left(2x - \\frac{\\pi}{6}\\right) = \\cos\\frac{\\pi}{3}$. Do đó $2x - \\frac{\\pi}{6} = \\frac{\\pi}{3} + k2\\pi$ hoặc $2x - \\frac{\\pi}{6} = -\\frac{\\pi}{3} + k2\\pi$ ($k \\in \\mathbb{Z}$)."
+        },
+        {
+          "order": 2,
+          "title": "Giải tìm $x$ (0,25 điểm)",
+          "explanation": "Suy ra $2x = \\frac{\\pi}{2} + k2\\pi$ hoặc $2x = -\\frac{\\pi}{6} + k2\\pi$, tức là $x = \\frac{\\pi}{4} + k\\pi$ hoặc $x = -\\frac{\\pi}{12} + k\\pi$ ($k \\in \\mathbb{Z}$)."
+        }
+      ],
+      "finalAnswer": "$x = \\frac{\\pi}{4} + k\\pi$ hoặc $x = -\\frac{\\pi}{12} + k\\pi$ ($k \\in \\mathbb{Z}$).",
+      "commonMistakes": [
+        "Nhầm $\\cos\\frac{\\pi}{6} = \\frac{1}{2}$ thay vì $\\cos\\frac{\\pi}{3} = \\frac{1}{2}$, hoặc quên chia chu kì $k2\\pi$ cho $2$."
+      ],
+      "reviewSuggestions": [
+        "Ôn lại công thức nghiệm của phương trình $\\cos u = \\cos \\alpha$."
+      ],
+      "rubric": [
+        {
+          "id": "kd27-tl1-1",
+          "description": "Đưa đúng về $\\cos\\left(2x - \\frac{\\pi}{6}\\right) = \\cos\\frac{\\pi}{3}$ và tách đúng hai trường hợp góc",
+          "points": 0.25,
+          "evidence": [
+            "cos(pi/3)",
+            "2x - pi/6 = +- pi/3 + k2pi"
+          ]
+        },
+        {
+          "id": "kd27-tl1-2",
+          "description": "Giải đúng hai họ nghiệm $x = \\frac{\\pi}{4} + k\\pi$ hoặc $x = -\\frac{\\pi}{12} + k\\pi$ ($k \\in \\mathbb{Z}$)",
+          "points": 0.25,
+          "evidence": [
+            "pi/4 + kpi",
+            "-pi/12 + kpi",
+            "k in Z"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sol-math11-hn-kd-2027-gk1-q20",
+      "questionId": "math11-hn-kd-2027-gk1-q20",
+      "recognition": "Dùng hệ thức cơ bản $\\sin^2\\alpha + \\cos^2\\alpha = 1$ kết hợp xét dấu theo góc phần tư thứ II, sau đó áp dụng công thức cộng $\\sin(a - b)$.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Ý a) — Tính $\\sin \\alpha$ (0,25 điểm)",
+          "explanation": "Vì $\\alpha \\in \\left(\\frac{\\pi}{2}; \\pi\\right)$ nên $\\sin \\alpha > 0$. Do đó $\\sin \\alpha = \\sqrt{1 - \\cos^2 \\alpha} = \\sqrt{1 - \\left(-\\frac{1}{4}\\right)^2} = \\frac{\\sqrt{15}}{4}$."
+        },
+        {
+          "order": 2,
+          "title": "Ý a) — Tính $\\tan \\alpha$ (0,25 điểm)",
+          "explanation": "Ta có $\\tan \\alpha = \\frac{\\sin \\alpha}{\\cos \\alpha} = \\frac{\\frac{\\sqrt{15}}{4}}{-\\frac{1}{4}} = -\\sqrt{15}$."
+        },
+        {
+          "order": 3,
+          "title": "Ý b) — Khai triển công thức cộng (0,25 điểm)",
+          "explanation": "Ta có $\\sin\\left(\\alpha - \\frac{\\pi}{3}\\right) = \\sin \\alpha \\cos\\frac{\\pi}{3} - \\cos \\alpha \\sin\\frac{\\pi}{3}$."
+        },
+        {
+          "order": 4,
+          "title": "Ý b) — Thay số và rút gọn (0,25 điểm)",
+          "explanation": "Thay các giá trị vào: $\\sin\\left(\\alpha - \\frac{\\pi}{3}\\right) = \\frac{\\sqrt{15}}{4} \\cdot \\frac{1}{2} - \\left(-\\frac{1}{4}\\right) \\cdot \\frac{\\sqrt{3}}{2} = \\frac{\\sqrt{15} + \\sqrt{3}}{8}$."
+        }
+      ],
+      "finalAnswer": "a) $\\tan \\alpha = -\\sqrt{15}$; b) $\\sin\\left(\\alpha - \\frac{\\pi}{3}\\right) = \\frac{\\sqrt{15} + \\sqrt{3}}{8}$.",
+      "commonMistakes": [
+        "Lấy sai dấu $\\sin \\alpha < 0$ trên khoảng $\\left(\\frac{\\pi}{2}; \\pi\\right)$ hoặc quên đổi dấu khi trừ số âm $-\\left(-\\frac{1}{4}\\right)$."
+      ],
+      "reviewSuggestions": [
+        "Ôn lại hệ thức lượng giác cơ bản và công thức cộng."
+      ],
+      "rubric": [
+        {
+          "id": "kd27-tl2a-1",
+          "description": "Chỉ ra $\\sin \\alpha > 0$ và tính đúng $\\sin \\alpha = \\frac{\\sqrt{15}}{4}$",
+          "points": 0.25,
+          "evidence": [
+            "sin alpha > 0",
+            "sqrt(15)/4"
+          ]
+        },
+        {
+          "id": "kd27-tl2a-2",
+          "description": "Tính đúng $\\tan \\alpha = -\\sqrt{15}$",
+          "points": 0.25,
+          "evidence": [
+            "tan alpha = -sqrt(15)"
+          ]
+        },
+        {
+          "id": "kd27-tl2b-1",
+          "description": "Áp dụng đúng công thức $\\sin\\left(\\alpha - \\frac{\\pi}{3}\\right) = \\sin \\alpha \\cos\\frac{\\pi}{3} - \\cos \\alpha \\sin\\frac{\\pi}{3}$",
+          "points": 0.25,
+          "evidence": [
+            "sin alpha cos(pi/3) - cos alpha sin(pi/3)"
+          ]
+        },
+        {
+          "id": "kd27-tl2b-2",
+          "description": "Thay số và rút gọn đúng kết quả $\\frac{\\sqrt{15} + \\sqrt{3}}{8}$",
+          "points": 0.25,
+          "evidence": [
+            "(sqrt(15) + sqrt(3))/8"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sol-math11-hn-kd-2027-gk1-q21",
+      "questionId": "math11-hn-kd-2027-gk1-q21",
+      "recognition": "Tìm hai điểm chung để xác định giao tuyến hai mặt phẳng và chọn mặt phẳng phụ chứa $EF$ để tìm giao điểm $EF \\cap (ABCD)$.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Vẽ hình (0,25 điểm)",
+          "explanation": "Vẽ đúng hình chóp $S.ABCD$ có đáy $ABCD$ là hình thang với đáy lớn $AB \\parallel CD$; lấy đúng $E \\in SC$, $F \\in SD$ sao cho $EF$ không song song với $CD$, phân biệt nét liền và nét đứt."
+        },
+        {
+          "order": 2,
+          "title": "Ý a) — Xác định giao tuyến $(SAC) \\cap (SBD)$ (0,75 điểm)",
+          "explanation": "Ta có $S \\in (SAC)$ và $S \\in (SBD)$ nên $S \\in (SAC) \\cap (SBD)$. Trong mặt phẳng $(ABCD)$, gọi $O = AC \\cap BD$. Vì $O \\in AC \\subset (SAC)$ và $O \\in BD \\subset (SBD)$ nên $O \\in (SAC) \\cap (SBD)$. Vậy giao tuyến của $(SAC)$ và $(SBD)$ là đường thẳng $SO$."
+        },
+        {
+          "order": 3,
+          "title": "Ý b) — Xác định giao điểm $EF \\cap (ABCD)$ (0,5 điểm)",
+          "explanation": "Chọn mặt phẳng phụ $(SCD)$ chứa đường thẳng $EF$. Giao tuyến của $(SCD)$ và $(ABCD)$ là $CD$. Trong mặt phẳng $(SCD)$, vì $EF$ không song song với $CD$ nên kéo dài $EF$ cắt $CD$ tại $K$. Khi đó $K \\in EF$ và $K \\in CD \\subset (ABCD)$, suy ra $K$ chính là giao điểm của $EF$ với mặt phẳng $(ABCD)$."
+        }
+      ],
+      "finalAnswer": "a) $(SAC) \\cap (SBD) = SO$ với $O = AC \\cap BD$; b) $EF \\cap (ABCD) = K$ với $K = EF \\cap CD$ trong $(SCD)$.",
+      "commonMistakes": [
+        "Không nêu rõ điều kiện $EF$ không song song với $CD$ khi cho hai đường thẳng cắt nhau trong $(SCD)$."
+      ],
+      "reviewSuggestions": [
+        "Ôn lại phương pháp tìm giao tuyến hai mặt phẳng và giao điểm giữa đường thẳng với mặt phẳng."
+      ],
+      "rubric": [
+        {
+          "id": "kd27-tl3-fig",
+          "description": "Vẽ hình chóp $S.ABCD$ đáy hình thang ($AB$ đáy lớn), lấy đúng $E \\in SC, F \\in SD$ và đường nét liền/đứt hợp lý",
+          "points": 0.25,
+          "evidence": [
+            "hình vẽ đúng S.ABCD, E thuộc SC, F thuộc SD"
+          ]
+        },
+        {
+          "id": "kd27-tl3a-1",
+          "description": "Chỉ ra điểm chung thứ nhất $S \\in (SAC) \\cap (SBD)$",
+          "points": 0.25,
+          "evidence": [
+            "S thuộc (SAC) giao (SBD)"
+          ]
+        },
+        {
+          "id": "kd27-tl3a-2",
+          "description": "Gọi $O = AC \\cap BD$ và chứng minh $O \\in (SAC) \\cap (SBD)$",
+          "points": 0.25,
+          "evidence": [
+            "O = AC giao BD",
+            "O thuộc (SAC) giao (SBD)"
+          ]
+        },
+        {
+          "id": "kd27-tl3a-3",
+          "description": "Kết luận đúng giao tuyến $(SAC) \\cap (SBD) = SO$",
+          "points": 0.25,
+          "evidence": [
+            "SO"
+          ]
+        },
+        {
+          "id": "kd27-tl3b-1",
+          "description": "Chọn mặt phẳng phụ $(SCD)$ chứa $EF$ và xác định giao tuyến $(SCD) \\cap (ABCD) = CD$",
+          "points": 0.25,
+          "evidence": [
+            "(SCD) chứa EF",
+            "(SCD) giao (ABCD) = CD"
+          ]
+        },
+        {
+          "id": "kd27-tl3b-2",
+          "description": "Trong $(SCD)$ gọi $K = EF \\cap CD$ và kết luận $K = EF \\cap (ABCD)$",
+          "points": 0.25,
+          "evidence": [
+            "K = EF giao CD",
+            "K = EF giao (ABCD)"
+          ]
+        }
+      ]
+    }
+  ]
+}

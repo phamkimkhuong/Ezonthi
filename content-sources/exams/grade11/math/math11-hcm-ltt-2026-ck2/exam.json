@@ -1,0 +1,1447 @@
+{
+  "schemaVersion": "1.0.0",
+  "exam": {
+    "id": "math11-hcm-ltt-2026-ck2",
+    "subjectId": "math",
+    "title": "Kiểm tra Cuối học kỳ II",
+    "duration": 90,
+    "kind": "final",
+    "semester": 2,
+    "focus": "mixed",
+    "province": "TP. Hồ Chí Minh",
+    "sourceOrganization": "THPT Lê Trọng Tấn",
+    "academicYear": "2025–2026",
+    "examOrigin": "official_reference",
+    "seriesOrder": 14,
+    "scopeTopicIds": [
+      "math11-t06",
+      "math11-t07",
+      "math11-t08",
+      "math11-t09"
+    ],
+    "totalPoints": 10,
+    "formCode": "1101",
+    "blueprintId": "math11-blueprint-hcm-ltt-2026-ck2",
+    "assessmentVersion": "1.0.0",
+    "resultReleasePolicy": "after_submit",
+    "sourceDocuments": [
+      {
+        "id": "page-1",
+        "label": "Trang 1",
+        "path": "exams/grade11/math/math11-hcm-ltt-2026-ck2/page-1.webp",
+        "kind": "exam_page",
+        "pageNumber": 1
+      },
+      {
+        "id": "page-2",
+        "label": "Trang 2",
+        "path": "exams/grade11/math/math11-hcm-ltt-2026-ck2/page-2.webp",
+        "kind": "exam_page",
+        "pageNumber": 2
+      },
+      {
+        "id": "page-3",
+        "label": "Trang 3",
+        "path": "exams/grade11/math/math11-hcm-ltt-2026-ck2/page-3.webp",
+        "kind": "exam_page",
+        "pageNumber": 3
+      },
+      {
+        "id": "page-4",
+        "label": "Trang 4",
+        "path": "exams/grade11/math/math11-hcm-ltt-2026-ck2/page-4.webp",
+        "kind": "exam_page",
+        "pageNumber": 4
+      }
+    ],
+    "instructions": [
+      "Đề kiểm tra học kì 2 năm học 2025–2026 của Trường THPT Lê Trọng Tấn (Sở GD&ĐT TP. Hồ Chí Minh) – Mã đề 1101.",
+      "Cấu trúc gồm 4 phần: Phần I (12 câu nhiều lựa chọn, 3,0đ); Phần II (2 câu Đúng/Sai, 2,0đ); Phần III (4 câu trả lời ngắn, 2,0đ); Phần Tự luận (3 câu, 3,0đ — đối chiếu đáp án và tự chấm theo hướng dẫn chấm chính thức).",
+      "Thời gian làm bài 90 phút, không kể thời gian phát đề."
+    ],
+    "questionIds": [
+      "math11-hcm-ltt-2026-ck2-q01",
+      "math11-hcm-ltt-2026-ck2-q02",
+      "math11-hcm-ltt-2026-ck2-q03",
+      "math11-hcm-ltt-2026-ck2-q04",
+      "math11-hcm-ltt-2026-ck2-q05",
+      "math11-hcm-ltt-2026-ck2-q06",
+      "math11-hcm-ltt-2026-ck2-q07",
+      "math11-hcm-ltt-2026-ck2-q08",
+      "math11-hcm-ltt-2026-ck2-q09",
+      "math11-hcm-ltt-2026-ck2-q10",
+      "math11-hcm-ltt-2026-ck2-q11",
+      "math11-hcm-ltt-2026-ck2-q12",
+      "math11-hcm-ltt-2026-ck2-q13",
+      "math11-hcm-ltt-2026-ck2-q14",
+      "math11-hcm-ltt-2026-ck2-q15",
+      "math11-hcm-ltt-2026-ck2-q16",
+      "math11-hcm-ltt-2026-ck2-q17",
+      "math11-hcm-ltt-2026-ck2-q18",
+      "math11-hcm-ltt-2026-ck2-q19",
+      "math11-hcm-ltt-2026-ck2-q20",
+      "math11-hcm-ltt-2026-ck2-q21"
+    ],
+    "createdAt": "2026-12-25T12:00:00.000Z",
+    "dataSource": "r2",
+    "externalDataPath": "exams/grade11/math/math11-hcm-ltt-2026-ck2/exam.json"
+  },
+  "blueprint": {
+    "id": "math11-blueprint-hcm-ltt-2026-ck2",
+    "subjectId": "math",
+    "title": "Kiểm tra Cuối học kỳ II – THPT Lê Trọng Tấn (2025–2026)",
+    "kind": "final",
+    "focus": "mixed",
+    "duration": 90,
+    "totalPoints": 10,
+    "scopeTopicIds": [
+      "math11-t06",
+      "math11-t07",
+      "math11-t08",
+      "math11-t09"
+    ],
+    "topicWeights": {
+      "math11-t06": 0.15,
+      "math11-t07": 0.35,
+      "math11-t08": 0.2,
+      "math11-t09": 0.3
+    },
+    "outcomeIds": [],
+    "competencyWeights": {
+      "mathematical_reasoning": 0.225,
+      "mathematical_problem_solving": 0.525,
+      "mathematical_modeling": 0.25
+    },
+    "difficultyWeights": {
+      "easy": 0.3,
+      "medium": 0.6,
+      "hard": 0.1
+    },
+    "sections": [
+      {
+        "id": "mcq",
+        "title": "Phần I. Câu trắc nghiệm nhiều phương án lựa chọn",
+        "itemCount": 12,
+        "points": 3,
+        "responseType": "multiple_choice"
+      },
+      {
+        "id": "tf",
+        "title": "Phần II. Câu trắc nghiệm đúng sai",
+        "itemCount": 2,
+        "points": 2,
+        "responseType": "true_false_cluster"
+      },
+      {
+        "id": "short",
+        "title": "Phần III. Câu hỏi trả lời ngắn",
+        "itemCount": 4,
+        "points": 2,
+        "responseType": "short_answer"
+      },
+      {
+        "id": "essay",
+        "title": "Phần Tự luận",
+        "itemCount": 3,
+        "points": 3,
+        "responseType": "constructed_response"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "math11-hcm-ltt-2026-ck2-q01",
+      "subjectId": "math",
+      "topicId": "math11-t06",
+      "questionTypeId": "math11-qt19",
+      "content": "Với $a$ là số thực dương tùy ý, $\\log_3\\left(\\frac{3}{a}\\right)$ bằng:",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "TP. Hồ Chí Minh",
+      "year": 2026,
+      "responseType": "single_choice",
+      "points": 0.25,
+      "outcomeIds": [],
+      "competency": "mathematical_reasoning",
+      "cognitiveLevel": "recognition",
+      "estimatedSeconds": 60,
+      "options": [
+        {
+          "id": "A",
+          "text": "$3 - \\log_3 a$."
+        },
+        {
+          "id": "B",
+          "text": "$1 - \\log_3 a$."
+        },
+        {
+          "id": "C",
+          "text": "$1 + \\log_3 a$."
+        },
+        {
+          "id": "D",
+          "text": "$\\frac{1}{\\log_3 a}$."
+        }
+      ],
+      "correctAnswer": "B",
+      "acceptedAnswers": [
+        "B",
+        "b"
+      ],
+      "validatorType": "choice"
+    },
+    {
+      "id": "math11-hcm-ltt-2026-ck2-q02",
+      "subjectId": "math",
+      "topicId": "math11-t07",
+      "questionTypeId": "math11-qt27",
+      "content": "Thể tích của khối hộp chữ nhật có ba kích thước là $6a$; $4a$; $3a$ bằng bao nhiêu (đơn vị thể tích)?",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "TP. Hồ Chí Minh",
+      "year": 2026,
+      "responseType": "single_choice",
+      "points": 0.25,
+      "outcomeIds": [],
+      "competency": "mathematical_reasoning",
+      "cognitiveLevel": "recognition",
+      "estimatedSeconds": 60,
+      "options": [
+        {
+          "id": "A",
+          "text": "$72a^3$."
+        },
+        {
+          "id": "B",
+          "text": "$5184a^3$."
+        },
+        {
+          "id": "C",
+          "text": "$24$."
+        },
+        {
+          "id": "D",
+          "text": "$24a^3$."
+        }
+      ],
+      "correctAnswer": "A",
+      "acceptedAnswers": [
+        "A",
+        "a"
+      ],
+      "validatorType": "choice"
+    },
+    {
+      "id": "math11-hcm-ltt-2026-ck2-q03",
+      "subjectId": "math",
+      "topicId": "math11-t08",
+      "questionTypeId": "math11-qt29",
+      "content": "Một hộp chứa $5$ viên bi xanh và $4$ viên bi đỏ có cùng kích thước và khối lượng. Lấy ra ngẫu nhiên đồng thời $2$ viên bi từ hộp. Tính xác suất để $2$ viên bi lấy ra cùng màu.",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "TP. Hồ Chí Minh",
+      "year": 2026,
+      "responseType": "single_choice",
+      "points": 0.25,
+      "outcomeIds": [],
+      "competency": "mathematical_problem_solving",
+      "cognitiveLevel": "understanding",
+      "estimatedSeconds": 90,
+      "options": [
+        {
+          "id": "A",
+          "text": "$\\frac{4}{9}$."
+        },
+        {
+          "id": "B",
+          "text": "$\\frac{2}{3}$."
+        },
+        {
+          "id": "C",
+          "text": "$\\frac{5}{9}$."
+        },
+        {
+          "id": "D",
+          "text": "$\\frac{3}{4}$."
+        }
+      ],
+      "correctAnswer": "A",
+      "acceptedAnswers": [
+        "A",
+        "a"
+      ],
+      "validatorType": "choice"
+    },
+    {
+      "id": "math11-hcm-ltt-2026-ck2-q04",
+      "subjectId": "math",
+      "topicId": "math11-t07",
+      "questionTypeId": "math11-qt24",
+      "content": "Cho hình hộp chữ nhật $ABCD.A'B'C'D'$ có $AB = AD = 5$ và $AA' = 5\\sqrt{2}$ (tham khảo hình vẽ bên). Góc giữa đường thẳng $CA'$ và mặt phẳng $(ABCD)$ bằng:",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "TP. Hồ Chí Minh",
+      "year": 2026,
+      "responseType": "single_choice",
+      "points": 0.25,
+      "outcomeIds": [],
+      "competency": "mathematical_problem_solving",
+      "cognitiveLevel": "understanding",
+      "estimatedSeconds": 90,
+      "options": [
+        {
+          "id": "A",
+          "text": "$45^\\circ$."
+        },
+        {
+          "id": "B",
+          "text": "$90^\\circ$."
+        },
+        {
+          "id": "C",
+          "text": "$30^\\circ$."
+        },
+        {
+          "id": "D",
+          "text": "$60^\\circ$."
+        }
+      ],
+      "correctAnswer": "A",
+      "acceptedAnswers": [
+        "A",
+        "a"
+      ],
+      "validatorType": "choice",
+      "media": [
+        {
+          "id": "math11-hcm-ltt-2026-ck2-p1-q4-box",
+          "type": "diagram",
+          "src": "exams/grade11/math/math11-hcm-ltt-2026-ck2/diagrams/ltt-2026-p1-q4-box.webp",
+          "alt": "Hình hộp chữ nhật ABCD.A'B'C'D' với hai đường chéo AC và CA'",
+          "caption": "Hình minh họa Câu 4",
+          "width": 307,
+          "height": 272
+        }
+      ]
+    },
+    {
+      "id": "math11-hcm-ltt-2026-ck2-q05",
+      "subjectId": "math",
+      "topicId": "math11-t07",
+      "questionTypeId": "math11-qt22",
+      "content": "Trong không gian, cho hai đường thẳng $a$ và $b$ vuông góc với nhau. Khi đó:",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "TP. Hồ Chí Minh",
+      "year": 2026,
+      "responseType": "single_choice",
+      "points": 0.25,
+      "outcomeIds": [],
+      "competency": "mathematical_reasoning",
+      "cognitiveLevel": "recognition",
+      "estimatedSeconds": 60,
+      "options": [
+        {
+          "id": "A",
+          "text": "Hai đường thẳng $a$ và $b$ có thể cắt nhau hoặc chéo nhau."
+        },
+        {
+          "id": "B",
+          "text": "Hai đường thẳng $a$ và $b$ luôn cắt nhau."
+        },
+        {
+          "id": "C",
+          "text": "Hai đường thẳng $a$ và $b$ chéo nhau."
+        },
+        {
+          "id": "D",
+          "text": "Hai đường thẳng $a$ và $b$ song song nhau."
+        }
+      ],
+      "correctAnswer": "A",
+      "acceptedAnswers": [
+        "A",
+        "a"
+      ],
+      "validatorType": "choice"
+    },
+    {
+      "id": "math11-hcm-ltt-2026-ck2-q06",
+      "subjectId": "math",
+      "topicId": "math11-t09",
+      "questionTypeId": "math11-qt32",
+      "content": "Tính đạo hàm của hàm số $y = 13^x$.",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "TP. Hồ Chí Minh",
+      "year": 2026,
+      "responseType": "single_choice",
+      "points": 0.25,
+      "outcomeIds": [],
+      "competency": "mathematical_reasoning",
+      "cognitiveLevel": "recognition",
+      "estimatedSeconds": 60,
+      "options": [
+        {
+          "id": "A",
+          "text": "$y' = x \\cdot 13^{x-1}$."
+        },
+        {
+          "id": "B",
+          "text": "$y' = 13^x$."
+        },
+        {
+          "id": "C",
+          "text": "$y' = \\frac{13^x}{\\ln 13}$."
+        },
+        {
+          "id": "D",
+          "text": "$y' = 13^x \\ln 13$."
+        }
+      ],
+      "correctAnswer": "D",
+      "acceptedAnswers": [
+        "D",
+        "d"
+      ],
+      "validatorType": "choice"
+    },
+    {
+      "id": "math11-hcm-ltt-2026-ck2-q07",
+      "subjectId": "math",
+      "topicId": "math11-t07",
+      "questionTypeId": "math11-qt23",
+      "content": "Cho hình chóp $S.ABC$, biết $SA \\perp (ABC)$ và tam giác $ABC$ vuông tại $A$. Đường thẳng $AB$ vuông góc với mặt phẳng nào?",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "TP. Hồ Chí Minh",
+      "year": 2026,
+      "responseType": "single_choice",
+      "points": 0.25,
+      "outcomeIds": [],
+      "competency": "mathematical_reasoning",
+      "cognitiveLevel": "recognition",
+      "estimatedSeconds": 60,
+      "options": [
+        {
+          "id": "A",
+          "text": "$AB \\perp (SAB)$."
+        },
+        {
+          "id": "B",
+          "text": "$AB \\perp (SBC)$."
+        },
+        {
+          "id": "C",
+          "text": "$AB \\perp (ABC)$."
+        },
+        {
+          "id": "D",
+          "text": "$AB \\perp (SAC)$."
+        }
+      ],
+      "correctAnswer": "D",
+      "acceptedAnswers": [
+        "D",
+        "d"
+      ],
+      "validatorType": "choice"
+    },
+    {
+      "id": "math11-hcm-ltt-2026-ck2-q08",
+      "subjectId": "math",
+      "topicId": "math11-t06",
+      "questionTypeId": "math11-qt18",
+      "content": "Cho $x > 0$. Biểu thức $T = x \\cdot \\sqrt[9]{x}$ bằng:",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "TP. Hồ Chí Minh",
+      "year": 2026,
+      "responseType": "single_choice",
+      "points": 0.25,
+      "outcomeIds": [],
+      "competency": "mathematical_reasoning",
+      "cognitiveLevel": "recognition",
+      "estimatedSeconds": 60,
+      "options": [
+        {
+          "id": "A",
+          "text": "$x^{\\frac{1}{9}}$."
+        },
+        {
+          "id": "B",
+          "text": "$x^{\\frac{11}{9}}$."
+        },
+        {
+          "id": "C",
+          "text": "$x^{\\frac{8}{9}}$."
+        },
+        {
+          "id": "D",
+          "text": "$x^{\\frac{10}{9}}$."
+        }
+      ],
+      "correctAnswer": "D",
+      "acceptedAnswers": [
+        "D",
+        "d"
+      ],
+      "validatorType": "choice"
+    },
+    {
+      "id": "math11-hcm-ltt-2026-ck2-q09",
+      "subjectId": "math",
+      "topicId": "math11-t08",
+      "questionTypeId": "math11-qt29",
+      "content": "Cho $A, B$ là hai biến cố xung khắc. Biết $P(A) = \\frac{1}{3}$, $P(B) = \\frac{1}{4}$. Tính $P(A \\cup B)$.",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "TP. Hồ Chí Minh",
+      "year": 2026,
+      "responseType": "single_choice",
+      "points": 0.25,
+      "outcomeIds": [],
+      "competency": "mathematical_reasoning",
+      "cognitiveLevel": "recognition",
+      "estimatedSeconds": 60,
+      "options": [
+        {
+          "id": "A",
+          "text": "$\\frac{1}{12}$."
+        },
+        {
+          "id": "B",
+          "text": "$\\frac{1}{2}$."
+        },
+        {
+          "id": "C",
+          "text": "$\\frac{7}{12}$."
+        },
+        {
+          "id": "D",
+          "text": "$\\frac{1}{7}$."
+        }
+      ],
+      "correctAnswer": "C",
+      "acceptedAnswers": [
+        "C",
+        "c"
+      ],
+      "validatorType": "choice"
+    },
+    {
+      "id": "math11-hcm-ltt-2026-ck2-q10",
+      "subjectId": "math",
+      "topicId": "math11-t09",
+      "questionTypeId": "math11-qt31",
+      "content": "Cho hàm số $f(x) = x^3 + x + 1$ có đồ thị $(C)$. Hệ số góc của tiếp tuyến của đồ thị $(C)$ tại điểm có hoành độ $x = 1$ là:",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "TP. Hồ Chí Minh",
+      "year": 2026,
+      "responseType": "single_choice",
+      "points": 0.25,
+      "outcomeIds": [],
+      "competency": "mathematical_reasoning",
+      "cognitiveLevel": "understanding",
+      "estimatedSeconds": 60,
+      "options": [
+        {
+          "id": "A",
+          "text": "$-4$."
+        },
+        {
+          "id": "B",
+          "text": "$4$."
+        },
+        {
+          "id": "C",
+          "text": "$-3$."
+        },
+        {
+          "id": "D",
+          "text": "$3$."
+        }
+      ],
+      "correctAnswer": "B",
+      "acceptedAnswers": [
+        "B",
+        "b"
+      ],
+      "validatorType": "choice"
+    },
+    {
+      "id": "math11-hcm-ltt-2026-ck2-q11",
+      "subjectId": "math",
+      "topicId": "math11-t06",
+      "questionTypeId": "math11-qt21",
+      "content": "Bất phương trình $\\log_2(2x - 1) \\le 1$ có tập nghiệm là:",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "TP. Hồ Chí Minh",
+      "year": 2026,
+      "responseType": "single_choice",
+      "points": 0.25,
+      "outcomeIds": [],
+      "competency": "mathematical_problem_solving",
+      "cognitiveLevel": "understanding",
+      "estimatedSeconds": 90,
+      "options": [
+        {
+          "id": "A",
+          "text": "$\\left(-\\infty; \\frac{3}{2}\\right]$."
+        },
+        {
+          "id": "B",
+          "text": "$\\left(\\frac{1}{2}; \\frac{3}{2}\\right]$."
+        },
+        {
+          "id": "C",
+          "text": "$\\left[\\frac{3}{2}; +\\infty\\right)$."
+        },
+        {
+          "id": "D",
+          "text": "$\\left[\\frac{1}{2}; \\frac{3}{2}\\right]$."
+        }
+      ],
+      "correctAnswer": "B",
+      "acceptedAnswers": [
+        "B",
+        "b"
+      ],
+      "validatorType": "choice"
+    },
+    {
+      "id": "math11-hcm-ltt-2026-ck2-q12",
+      "subjectId": "math",
+      "topicId": "math11-t06",
+      "questionTypeId": "math11-qt20",
+      "content": "Đồ thị dưới đây là đồ thị của hàm số nào?",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "TP. Hồ Chí Minh",
+      "year": 2026,
+      "responseType": "single_choice",
+      "points": 0.25,
+      "outcomeIds": [],
+      "competency": "mathematical_reasoning",
+      "cognitiveLevel": "recognition",
+      "estimatedSeconds": 60,
+      "options": [
+        {
+          "id": "A",
+          "text": "$y = 3^x$."
+        },
+        {
+          "id": "B",
+          "text": "$y = (\\sqrt{3})^x$."
+        },
+        {
+          "id": "C",
+          "text": "$y = \\left(\\frac{2}{3}\\right)^x$."
+        },
+        {
+          "id": "D",
+          "text": "$y = \\left(\\frac{1}{3}\\right)^x$."
+        }
+      ],
+      "correctAnswer": "D",
+      "acceptedAnswers": [
+        "D",
+        "d"
+      ],
+      "validatorType": "choice",
+      "media": [
+        {
+          "id": "math11-hcm-ltt-2026-ck2-p2-q12-exp",
+          "type": "diagram",
+          "src": "exams/grade11/math/math11-hcm-ltt-2026-ck2/diagrams/ltt-2026-p2-q12-exp.webp",
+          "alt": "Đồ thị hàm số mũ nghịch biến đi qua điểm (-1; 3) và nằm phía trên trục hoành",
+          "caption": "Đồ thị Câu 12",
+          "width": 257,
+          "height": 264
+        }
+      ]
+    },
+    {
+      "id": "math11-hcm-ltt-2026-ck2-q13",
+      "subjectId": "math",
+      "topicId": "math11-t07",
+      "questionTypeId": "math11-qt25",
+      "content": "Cho hình chóp tam giác đều $S.ABC$ có đáy tâm $O$, cạnh đáy bằng $a$ và cạnh bên bằng $2a$. Các khẳng định sau đây đúng hay sai?",
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "TP. Hồ Chí Minh",
+      "year": 2026,
+      "responseType": "true_false_cluster",
+      "points": 1,
+      "outcomeIds": [],
+      "competency": "mathematical_problem_solving",
+      "cognitiveLevel": "understanding",
+      "estimatedSeconds": 240,
+      "correctAnswer": "a: S; b: Đ; c: Đ; d: S",
+      "acceptedAnswers": [
+        "a: S; b: Đ; c: Đ; d: S",
+        "SĐĐS",
+        "SDDS"
+      ],
+      "validatorType": "exact",
+      "answerSchema": {
+        "type": "true-false-cluster",
+        "proofImageRequired": false,
+        "autoCheckMode": "exact",
+        "scoringMode": "per_field",
+        "fieldWeights": {
+          "a": 1,
+          "b": 1,
+          "c": 1,
+          "d": 1
+        },
+        "fields": [
+          {
+            "key": "a",
+            "label": "a) $SA \\perp (ABC)$.",
+            "valueType": "choice",
+            "required": true
+          },
+          {
+            "key": "b",
+            "label": "b) $SO \\perp AC$.",
+            "valueType": "choice",
+            "required": true
+          },
+          {
+            "key": "c",
+            "label": "c) $(SAC) \\perp (SBO)$.",
+            "valueType": "choice",
+            "required": true
+          },
+          {
+            "key": "d",
+            "label": "d) Góc phẳng nhị diện $[S, BC, O]$ có số đo xấp xỉ bằng $80^\\circ$.",
+            "valueType": "choice",
+            "required": true
+          }
+        ]
+      },
+      "correctFinalAnswer": {
+        "a": "S",
+        "b": "Đ",
+        "c": "Đ",
+        "d": "S"
+      },
+      "acceptedFinalAnswers": [
+        {
+          "a": "S",
+          "b": "Đ",
+          "c": "Đ",
+          "d": "S"
+        },
+        {
+          "a": "S",
+          "b": "D",
+          "c": "D",
+          "d": "S"
+        }
+      ]
+    },
+    {
+      "id": "math11-hcm-ltt-2026-ck2-q14",
+      "subjectId": "math",
+      "topicId": "math11-t09",
+      "questionTypeId": "math11-qt33",
+      "content": "Cho hai hàm số $f(x) = 3x^3 - 3x^2 + 6x - 1$ và $g(x) = x^3 + x^2 - 2$. Các khẳng định sau đây đúng hay sai?",
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "TP. Hồ Chí Minh",
+      "year": 2026,
+      "responseType": "true_false_cluster",
+      "points": 1,
+      "outcomeIds": [],
+      "competency": "mathematical_problem_solving",
+      "cognitiveLevel": "application",
+      "estimatedSeconds": 300,
+      "correctAnswer": "a: Đ; b: S; c: Đ; d: S",
+      "acceptedAnswers": [
+        "a: Đ; b: S; c: Đ; d: S",
+        "ĐSĐS",
+        "DSDS"
+      ],
+      "validatorType": "exact",
+      "answerSchema": {
+        "type": "true-false-cluster",
+        "proofImageRequired": false,
+        "autoCheckMode": "exact",
+        "scoringMode": "per_field",
+        "fieldWeights": {
+          "a": 1,
+          "b": 1,
+          "c": 1,
+          "d": 1
+        },
+        "fields": [
+          {
+            "key": "a",
+            "label": "a) $f'(x) = 9x^2 - 6x + 6$.",
+            "valueType": "choice",
+            "required": true
+          },
+          {
+            "key": "b",
+            "label": "b) Hệ số góc của tiếp tuyến của đồ thị hàm số $y = g(x)$ tại điểm có hoành độ bằng $-1$ là $g'(1) = -5$.",
+            "valueType": "choice",
+            "required": true
+          },
+          {
+            "key": "c",
+            "label": "c) Bất phương trình $f''(x) - f'(x) + g'(x) - 8 \\ge 0$ có tập nghiệm là $\\left[1; \\frac{10}{3}\\right]$.",
+            "valueType": "choice",
+            "required": true
+          },
+          {
+            "key": "d",
+            "label": "d) Có $2026$ số nguyên $m \\in (-2026; 2026)$ thỏa mãn: $g'(x) + m > 0$, với mọi $x \\in \\mathbb{R}$.",
+            "valueType": "choice",
+            "required": true
+          }
+        ]
+      },
+      "correctFinalAnswer": {
+        "a": "Đ",
+        "b": "S",
+        "c": "Đ",
+        "d": "S"
+      },
+      "acceptedFinalAnswers": [
+        {
+          "a": "Đ",
+          "b": "S",
+          "c": "Đ",
+          "d": "S"
+        },
+        {
+          "a": "D",
+          "b": "S",
+          "c": "D",
+          "d": "S"
+        }
+      ]
+    },
+    {
+      "id": "math11-hcm-ltt-2026-ck2-q15",
+      "subjectId": "math",
+      "topicId": "math11-t07",
+      "questionTypeId": "math11-qt27",
+      "content": "Người ta thiết kế một thiết bị kim loại có hình dạng như hình vẽ (giá tiền mua kim loại là $2500\\text{ đồng/cm}^3$). Thiết bị gồm $2$ phần, phần dưới là khối lăng trụ tứ giác đều, phần trên là khối chóp tứ giác đều. Số tiền mua kim loại dùng để làm thiết bị đó là bao nhiêu nghìn đồng (*làm tròn kết quả đến hàng đơn vị*)?",
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "TP. Hồ Chí Minh",
+      "year": 2026,
+      "responseType": "short_answer",
+      "points": 0.5,
+      "outcomeIds": [],
+      "competency": "mathematical_modeling",
+      "cognitiveLevel": "application",
+      "estimatedSeconds": 240,
+      "correctAnswer": "24",
+      "acceptedAnswers": [
+        "24"
+      ],
+      "validatorType": "number",
+      "media": [
+        {
+          "id": "math11-hcm-ltt-2026-ck2-p3-sa1-solid",
+          "type": "diagram",
+          "src": "exams/grade11/math/math11-hcm-ltt-2026-ck2/diagrams/ltt-2026-p3-sa1-solid.webp",
+          "alt": "Thiết bị kim loại gồm khối lăng trụ tứ giác đều cạnh đáy 2 cm, chiều cao 1,5 cm và khối chóp tứ giác đều cạnh bên 3 cm đặt ở phía trên",
+          "caption": "Hình minh họa Phần III Câu 1",
+          "width": 356,
+          "height": 282
+        }
+      ]
+    },
+    {
+      "id": "math11-hcm-ltt-2026-ck2-q16",
+      "subjectId": "math",
+      "topicId": "math11-t06",
+      "questionTypeId": "math11-qt20",
+      "content": "Dân số thế giới được tính theo công thức $S = A \\cdot e^{nr}$, trong đó $A$ là dân số của năm lấy làm mốc tính, $S$ là dân số sau $n$ năm, $r$ là tỉ lệ tăng dân số hằng năm. Cho biết năm $2005$ Việt Nam có khoảng $80.902.400$ người và tỉ lệ tăng dân số là $1{,}47\\%$ một năm. Như vậy, nếu tỉ lệ tăng dân số hằng năm không đổi thì tối thiểu đến năm bao nhiêu số dân của Việt Nam có khoảng $93.713.000$ người?",
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "TP. Hồ Chí Minh",
+      "year": 2026,
+      "responseType": "short_answer",
+      "points": 0.5,
+      "outcomeIds": [],
+      "competency": "mathematical_modeling",
+      "cognitiveLevel": "application",
+      "estimatedSeconds": 240,
+      "correctAnswer": "2015",
+      "acceptedAnswers": [
+        "2015"
+      ],
+      "validatorType": "number"
+    },
+    {
+      "id": "math11-hcm-ltt-2026-ck2-q17",
+      "subjectId": "math",
+      "topicId": "math11-t08",
+      "questionTypeId": "math11-qt30",
+      "content": "Hai bệnh nhân $X$ và $Y$ bị nhiễm vi rút SARS-CoV-2. Biết rằng xác suất bị biến chứng nặng của bệnh nhân $X$ là $0{,}15$ và của bệnh nhân $Y$ là $0{,}25$. Khả năng bị biến chứng nặng của hai bệnh nhân là độc lập. Hãy tính xác suất của biến cố: \"Cả hai bệnh nhân đều không bị biến chứng nặng\". (*Kết quả làm tròn đến hàng phần trăm*)",
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "TP. Hồ Chí Minh",
+      "year": 2026,
+      "responseType": "short_answer",
+      "points": 0.5,
+      "outcomeIds": [],
+      "competency": "mathematical_modeling",
+      "cognitiveLevel": "understanding",
+      "estimatedSeconds": 180,
+      "correctAnswer": "0,64",
+      "acceptedAnswers": [
+        "0,64",
+        "0.64"
+      ],
+      "validatorType": "number"
+    },
+    {
+      "id": "math11-hcm-ltt-2026-ck2-q18",
+      "subjectId": "math",
+      "topicId": "math11-t09",
+      "questionTypeId": "math11-qt32",
+      "content": "Đạo hàm của hàm số $y = \\frac{x^2 + 4x - 1}{2x + 3}$ có dạng $y' = \\frac{ax^2 + bx + c}{(2x + 3)^2}$. Khi đó, giá trị biểu thức $T = b + c - a^2$ bằng bao nhiêu?",
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "TP. Hồ Chí Minh",
+      "year": 2026,
+      "responseType": "short_answer",
+      "points": 0.5,
+      "outcomeIds": [],
+      "competency": "mathematical_problem_solving",
+      "cognitiveLevel": "understanding",
+      "estimatedSeconds": 180,
+      "correctAnswer": "16",
+      "acceptedAnswers": [
+        "16"
+      ],
+      "validatorType": "number"
+    },
+    {
+      "id": "math11-hcm-ltt-2026-ck2-q19",
+      "subjectId": "math",
+      "topicId": "math11-t09",
+      "questionTypeId": "math11-qt31",
+      "content": "**Câu 1 (1 điểm).** Cân nặng trung bình của một em bé trong độ tuổi từ $0$ đến $36$ tháng có thể được tính gần đúng bởi hàm số $w(t) = 0{,}00076t^3 - 0{,}06t^2 + 1{,}8t + 8{,}2$, trong đó $t$ là độ tuổi, được tính bằng tháng và $w$ là cân nặng, được tính bằng pound. Tính tốc độ thay đổi cân nặng của em bé đó tại thời điểm $15$ tháng tuổi (*kết quả viết dưới dạng số thập phân và làm tròn đến hàng phần trăm*).",
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "TP. Hồ Chí Minh",
+      "year": 2026,
+      "responseType": "constructed_response",
+      "points": 1,
+      "outcomeIds": [],
+      "competency": "mathematical_modeling",
+      "cognitiveLevel": "application",
+      "estimatedSeconds": 360,
+      "correctAnswer": "$0{,}51$ pound/tháng.",
+      "acceptedAnswers": [
+        "$0{,}51$ pound/tháng."
+      ],
+      "validatorType": "manual"
+    },
+    {
+      "id": "math11-hcm-ltt-2026-ck2-q20",
+      "subjectId": "math",
+      "topicId": "math11-t08",
+      "questionTypeId": "math11-qt29",
+      "content": "**Câu 2 (1 điểm).** Chọn ngẫu nhiên một số tự nhiên có hai chữ số. Tính xác suất của biến cố $M$: \"Số tự nhiên có hai chữ số được chọn chia hết cho $11$ hoặc chia hết cho $12$\".",
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "TP. Hồ Chí Minh",
+      "year": 2026,
+      "responseType": "constructed_response",
+      "points": 1,
+      "outcomeIds": [],
+      "competency": "mathematical_problem_solving",
+      "cognitiveLevel": "understanding",
+      "estimatedSeconds": 360,
+      "correctAnswer": "$\\frac{17}{90}$.",
+      "acceptedAnswers": [
+        "$\\frac{17}{90}$."
+      ],
+      "validatorType": "manual"
+    },
+    {
+      "id": "math11-hcm-ltt-2026-ck2-q21",
+      "subjectId": "math",
+      "topicId": "math11-t07",
+      "questionTypeId": "math11-qt26",
+      "content": "**Câu 3 (1 điểm).** Cho hình chóp $S.ABCD$ có đáy $ABCD$ là hình vuông cạnh $a$. Cạnh bên $SA \\perp (ABCD)$ và $SA = a\\sqrt{2}$.\na) Chứng minh: $BC \\perp (SAB)$.\nb) Tính khoảng cách từ điểm $B$ đến mặt phẳng $(SCD)$.",
+      "difficulty": "hard",
+      "sourceType": "official_exam",
+      "province": "TP. Hồ Chí Minh",
+      "year": 2026,
+      "responseType": "constructed_response",
+      "points": 1,
+      "outcomeIds": [],
+      "competency": "mathematical_problem_solving",
+      "cognitiveLevel": "application",
+      "estimatedSeconds": 480,
+      "correctAnswer": "a) $BC \\perp (SAB)$ vì $BC \\perp SA$ và $BC \\perp AB$; b) $d(B, (SCD)) = \\frac{a\\sqrt{6}}{3}$.",
+      "acceptedAnswers": [
+        "a) $BC \\perp (SAB)$ vì $BC \\perp SA$ và $BC \\perp AB$; b) $d(B, (SCD)) = \\frac{a\\sqrt{6}}{3}$."
+      ],
+      "validatorType": "manual"
+    }
+  ],
+  "solutions": [
+    {
+      "id": "sol-math11-hcm-ltt-2026-ck2-q01",
+      "questionId": "math11-hcm-ltt-2026-ck2-q01",
+      "recognition": "Áp dụng công thức lôgarit của một thương: $\\log_c\\left(\\frac{x}{y}\\right) = \\log_c x - \\log_c y$.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Lời giải",
+          "explanation": "Với $a > 0$, ta có $\\log_3\\left(\\frac{3}{a}\\right) = \\log_3 3 - \\log_3 a = 1 - \\log_3 a$."
+        }
+      ],
+      "finalAnswer": "B"
+    },
+    {
+      "id": "sol-math11-hcm-ltt-2026-ck2-q02",
+      "questionId": "math11-hcm-ltt-2026-ck2-q02",
+      "recognition": "Thể tích khối hộp chữ nhật có ba kích thước $x, y, z$ là $V = x \\cdot y \\cdot z$.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Lời giải",
+          "explanation": "Ta có $V = 6a \\cdot 4a \\cdot 3a = 72a^3$ (đơn vị thể tích)."
+        }
+      ],
+      "finalAnswer": "A"
+    },
+    {
+      "id": "sol-math11-hcm-ltt-2026-ck2-q03",
+      "questionId": "math11-hcm-ltt-2026-ck2-q03",
+      "recognition": "Đếm số cách chọn $2$ viên bi cùng màu (cả hai xanh hoặc cả hai đỏ) chia cho $C_9^2$.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Không gian mẫu và số kết quả thuận lợi",
+          "explanation": "Tổng số bi là $5 + 4 = 9$, suy ra $n(\\Omega) = C_9^2 = 36$. Số cách lấy $2$ bi cùng màu là $C_5^2 + C_4^2 = 10 + 6 = 16$."
+        },
+        {
+          "order": 2,
+          "title": "Tính xác suất",
+          "explanation": "Xác suất cần tìm là $P = \\frac{16}{36} = \\frac{4}{9}$."
+        }
+      ],
+      "finalAnswer": "A"
+    },
+    {
+      "id": "sol-math11-hcm-ltt-2026-ck2-q04",
+      "questionId": "math11-hcm-ltt-2026-ck2-q04",
+      "recognition": "Xác định hình chiếu vuông góc của $CA'$ lên mặt phẳng $(ABCD)$ là $CA$.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Xác định góc",
+          "explanation": "Vì $AA' \\perp (ABCD)$ nên $CA$ là hình chiếu vuông góc của $CA'$ lên $(ABCD)$. Do đó góc giữa $CA'$ và $(ABCD)$ là $\\widehat{A'CA}$."
+        },
+        {
+          "order": 2,
+          "title": "Tính góc",
+          "explanation": "Ta có $AC = \\sqrt{AB^2 + AD^2} = \\sqrt{5^2 + 5^2} = 5\\sqrt{2}$. Tam giác $A'AC$ vuông tại $A$ có $\\tan\\widehat{A'CA} = \\frac{AA'}{AC} = \\frac{5\\sqrt{2}}{5\\sqrt{2}} = 1$, suy ra $\\widehat{A'CA} = 45^\\circ$."
+        }
+      ],
+      "finalAnswer": "A"
+    },
+    {
+      "id": "sol-math11-hcm-ltt-2026-ck2-q05",
+      "questionId": "math11-hcm-ltt-2026-ck2-q05",
+      "recognition": "Định nghĩa hai đường thẳng vuông góc trong không gian.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Lời giải",
+          "explanation": "Trong không gian, hai đường thẳng $a$ và $b$ được gọi là vuông góc với nhau nếu góc giữa chúng bằng $90^\\circ$; chúng có thể cắt nhau hoặc chéo nhau."
+        }
+      ],
+      "finalAnswer": "A"
+    },
+    {
+      "id": "sol-math11-hcm-ltt-2026-ck2-q06",
+      "questionId": "math11-hcm-ltt-2026-ck2-q06",
+      "recognition": "Áp dụng công thức đạo hàm hàm số mũ $(a^x)' = a^x \\ln a$ ($a > 0, a \\ne 1$).",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Lời giải",
+          "explanation": "Ta có $(13^x)' = 13^x \\ln 13$."
+        }
+      ],
+      "finalAnswer": "D"
+    },
+    {
+      "id": "sol-math11-hcm-ltt-2026-ck2-q07",
+      "questionId": "math11-hcm-ltt-2026-ck2-q07",
+      "recognition": "Dùng điều kiện để đường thẳng vuông góc với mặt phẳng.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Lời giải",
+          "explanation": "Ta có $AB \\perp AC$ (vì $\\triangle ABC$ vuông tại $A$) và $AB \\perp SA$ (vì $SA \\perp (ABC)$). Mà $SA, AC \\subset (SAC)$ và $SA \\cap AC = A$ nên $AB \\perp (SAC)$."
+        }
+      ],
+      "finalAnswer": "D"
+    },
+    {
+      "id": "sol-math11-hcm-ltt-2026-ck2-q08",
+      "questionId": "math11-hcm-ltt-2026-ck2-q08",
+      "recognition": "Đổi căn bậc $n$ sang lũy thừa số mũ hữu tỉ và cộng số mũ.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Lời giải",
+          "explanation": "Với $x > 0$, ta có $T = x \\cdot x^{\\frac{1}{9}} = x^{1 + \\frac{1}{9}} = x^{\\frac{10}{9}}$."
+        }
+      ],
+      "finalAnswer": "D"
+    },
+    {
+      "id": "sol-math11-hcm-ltt-2026-ck2-q09",
+      "questionId": "math11-hcm-ltt-2026-ck2-q09",
+      "recognition": "Quy tắc cộng xác suất cho hai biến cố xung khắc: $P(A \\cup B) = P(A) + P(B)$.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Lời giải",
+          "explanation": "Vì $A$ và $B$ xung khắc nên $P(A \\cup B) = P(A) + P(B) = \\frac{1}{3} + \\frac{1}{4} = \\frac{7}{12}$."
+        }
+      ],
+      "finalAnswer": "C"
+    },
+    {
+      "id": "sol-math11-hcm-ltt-2026-ck2-q10",
+      "questionId": "math11-hcm-ltt-2026-ck2-q10",
+      "recognition": "Hệ số góc của tiếp tuyến đồ thị $(C)$ tại $x_0 = 1$ là $f'(1)$.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Lời giải",
+          "explanation": "Ta có $f'(x) = 3x^2 + 1$. Do đó hệ số góc của tiếp tuyến tại điểm có hoành độ $x = 1$ là $f'(1) = 3 \\cdot 1^2 + 1 = 4$."
+        }
+      ],
+      "finalAnswer": "B"
+    },
+    {
+      "id": "sol-math11-hcm-ltt-2026-ck2-q11",
+      "questionId": "math11-hcm-ltt-2026-ck2-q11",
+      "recognition": "Giải bất phương trình lôgarit cơ số $2 > 1$ kết hợp điều kiện xác định.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Điều kiện và giải bất phương trình",
+          "explanation": "Điều kiện xác định: $2x - 1 > 0 \\Leftrightarrow x > \\frac{1}{2}$. Vì cơ số $2 > 1$ nên $\\log_2(2x - 1) \\le 1 \\Leftrightarrow 2x - 1 \\le 2 \\Leftrightarrow x \\le \\frac{3}{2}$. Kết hợp điều kiện, tập nghiệm là $\\left(\\frac{1}{2}; \\frac{3}{2}\\right]$."
+        }
+      ],
+      "finalAnswer": "B"
+    },
+    {
+      "id": "sol-math11-hcm-ltt-2026-ck2-q12",
+      "questionId": "math11-hcm-ltt-2026-ck2-q12",
+      "recognition": "Đọc tính nghịch biến và điểm đi qua $(-1; 3)$ trên đồ thị hàm số mũ.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Lời giải",
+          "explanation": "Đồ thị nghịch biến trên $\\mathbb{R}$ (nên loại $y = 3^x$ và $y = (\\sqrt{3})^x$). Thay $x = -1$ vào $y = \\left(\\frac{1}{3}\\right)^x$ được $y = 3$, khớp với điểm $(-1; 3)$ trên đồ thị (loại $y = \\left(\\frac{2}{3}\\right)^x$ vì tại $x = -1$ cho $y = \\frac{3}{2}$)."
+        }
+      ],
+      "finalAnswer": "D"
+    },
+    {
+      "id": "sol-math11-hcm-ltt-2026-ck2-q13",
+      "questionId": "math11-hcm-ltt-2026-ck2-q13",
+      "recognition": "Vận dụng tính chất đường cao hình chóp tam giác đều, điều kiện vuông góc và định nghĩa góc phẳng nhị diện.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Ý a) — Sai",
+          "explanation": "Vì $S.ABC$ là hình chóp tam giác đều có đáy tâm $O$ nên $SO \\perp (ABC)$, không phải $SA \\perp (ABC)$."
+        },
+        {
+          "order": 2,
+          "title": "Ý b) — Đúng",
+          "explanation": "Vì $SO \\perp (ABC)$ và $AC \\subset (ABC)$ nên $SO \\perp AC$."
+        },
+        {
+          "order": 3,
+          "title": "Ý c) — Đúng",
+          "explanation": "Trong tam giác đều $ABC$ tâm $O$, ta có $BO \\perp AC$. Lại có $SO \\perp AC$ (do ý b) nên $AC \\perp (SBO)$. Vì $AC \\subset (SAC)$ suy ra $(SAC) \\perp (SBO)$."
+        },
+        {
+          "order": 4,
+          "title": "Ý d) — Sai",
+          "explanation": "Gọi $M$ là trung điểm $BC$. Vì $\\triangle SBC$ cân tại $S$ và $\\triangle ABC$ đều nên $SM \\perp BC$ và $OM \\perp BC$, suy ra góc phẳng nhị diện $[S, BC, O]$ là $\\widehat{SMO}$. Ta có $OM = \\frac{1}{3} \\cdot \\frac{a\\sqrt{3}}{2} = \\frac{a\\sqrt{3}}{6}$ và $SM = \\sqrt{SB^2 - BM^2} = \\sqrt{4a^2 - \\frac{a^2}{4}} = \\frac{a\\sqrt{15}}{2}$. Do đó $\\cos\\widehat{SMO} = \\frac{OM}{SM} = \\frac{\\sqrt{5}}{15}$, suy ra $\\widehat{SMO} \\approx 81{,}4^\\circ$ (không phải xấp xỉ $80^\\circ$)."
+        }
+      ],
+      "finalAnswer": "a: S; b: Đ; c: Đ; d: S"
+    },
+    {
+      "id": "sol-math11-hcm-ltt-2026-ck2-q14",
+      "questionId": "math11-hcm-ltt-2026-ck2-q14",
+      "recognition": "Tính đạo hàm cấp một, cấp hai và vận dụng tam thức bậc hai.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Ý a) — Đúng",
+          "explanation": "Ta có $f'(x) = (3x^3 - 3x^2 + 6x - 1)' = 9x^2 - 6x + 6$."
+        },
+        {
+          "order": 2,
+          "title": "Ý b) — Sai",
+          "explanation": "Ta có $g'(x) = 3x^2 + 2x$. Hệ số góc tiếp tuyến tại điểm có hoành độ $x = -1$ là $g'(-1) = 3(-1)^2 + 2(-1) = 1$. Khẳng định ghi $g'(1) = -5$ là sai (vừa sai hoành độ, vừa sai giá trị vì $g'(1) = 5$)."
+        },
+        {
+          "order": 3,
+          "title": "Ý c) — Đúng",
+          "explanation": "Ta có $f''(x) = 18x - 6$. Do đó $f''(x) - f'(x) + g'(x) - 8 = (18x - 6) - (9x^2 - 6x + 6) + (3x^2 + 2x) - 8 = -6x^2 + 26x - 20$. Bất phương trình tương đương $3x^2 - 13x + 10 \\le 0 \\Leftrightarrow (x - 1)(3x - 10) \\le 0 \\Leftrightarrow 1 \\le x \\le \\frac{10}{3}$."
+        },
+        {
+          "order": 4,
+          "title": "Ý d) — Sai",
+          "explanation": "Ta có $g'(x) + m = 3x^2 + 2x + m > 0$ với mọi $x \\in \\mathbb{R}$ khi và chỉ khi $\\Delta' = 1^2 - 3m < 0 \\Leftrightarrow m > \\frac{1}{3}$. Kết hợp $m \\in \\mathbb{Z}$ và $m \\in (-2026; 2026)$ suy ra $m \\in \\{1; 2; \\dots; 2025\\}$, có tất cả $2025$ giá trị nguyên (không phải $2026$)."
+        }
+      ],
+      "finalAnswer": "a: Đ; b: S; c: Đ; d: S"
+    },
+    {
+      "id": "sol-math11-hcm-ltt-2026-ck2-q15",
+      "questionId": "math11-hcm-ltt-2026-ck2-q15",
+      "recognition": "Cộng thể tích khối lăng trụ tứ giác đều và khối chóp tứ giác đều có chung mặt đáy hình vuông cạnh $2\\text{ cm}$.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Thể tích phần lăng trụ",
+          "explanation": "Đáy là hình vuông cạnh $2\\text{ cm}$ có diện tích $S = 2^2 = 4\\text{ cm}^2$. Chiều cao lăng trụ là $h_1 = 1{,}5\\text{ cm}$ nên $V_1 = S \\cdot h_1 = 4 \\cdot 1{,}5 = 6\\text{ cm}^3$."
+        },
+        {
+          "order": 2,
+          "title": "Thể tích phần chóp tứ giác đều",
+          "explanation": "Nửa đường chéo đáy là $r = \\frac{2\\sqrt{2}}{2} = \\sqrt{2}\\text{ cm}$, cạnh bên chóp là $3\\text{ cm}$ nên chiều cao chóp là $h_2 = \\sqrt{3^2 - (\\sqrt{2})^2} = \\sqrt{7}\\text{ cm}$. Thể tích phần chóp là $V_2 = \\frac{1}{3} S \\cdot h_2 = \\frac{4\\sqrt{7}}{3}\\text{ cm}^3$."
+        },
+        {
+          "order": 3,
+          "title": "Tính tiền mua kim loại",
+          "explanation": "Tổng thể tích $V = 6 + \\frac{4\\sqrt{7}}{3} \\approx 9{,}528\\text{ cm}^3$. Số tiền mua kim loại là $V \\cdot 2500 \\approx 23819\\text{ đồng} \\approx 23{,}82\\text{ nghìn đồng}$, làm tròn đến hàng đơn vị được $24$ nghìn đồng."
+        }
+      ],
+      "finalAnswer": "24"
+    },
+    {
+      "id": "sol-math11-hcm-ltt-2026-ck2-q16",
+      "questionId": "math11-hcm-ltt-2026-ck2-q16",
+      "recognition": "Giải bất phương trình mũ $A \\cdot e^{nr} \\ge S$ bằng lôgarit tự nhiên.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Thiết lập và giải bất phương trình",
+          "explanation": "Ta cần $80\\,902\\,400 \\cdot e^{0{,}0147n} \\ge 93\\,713\\,000 \\Leftrightarrow e^{0{,}0147n} \\ge \\frac{93\\,713\\,000}{80\\,902\\,400} \\Leftrightarrow n \\ge \\frac{\\ln\\left(\\frac{93\\,713\\,000}{80\\,902\\,400}\\right)}{0{,}0147} \\approx 9{,}9996$."
+        },
+        {
+          "order": 2,
+          "title": "Kết luận năm",
+          "explanation": "Số năm nguyên nhỏ nhất thỏa mãn là $n = 10$. Vậy tối thiểu đến năm $2005 + 10 = 2015$."
+        }
+      ],
+      "finalAnswer": "2015"
+    },
+    {
+      "id": "sol-math11-hcm-ltt-2026-ck2-q17",
+      "questionId": "math11-hcm-ltt-2026-ck2-q17",
+      "recognition": "Dùng biến cố đối và quy tắc nhân xác suất cho hai biến cố độc lập.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Tính xác suất từng bệnh nhân không bị biến chứng nặng",
+          "explanation": "Gọi $A, B$ lần lượt là biến cố bệnh nhân $X, Y$ bị biến chứng nặng. Khi đó $P(\\overline{A}) = 1 - 0{,}15 = 0{,}85$ và $P(\\overline{B}) = 1 - 0{,}25 = 0{,}75$."
+        },
+        {
+          "order": 2,
+          "title": "Áp dụng quy tắc nhân",
+          "explanation": "Vì $A, B$ độc lập nên $\\overline{A}, \\overline{B}$ độc lập. Vậy $P(\\overline{A} \\cap \\overline{B}) = 0{,}85 \\cdot 0{,}75 = 0{,}6375 \\approx 0{,}64$."
+        }
+      ],
+      "finalAnswer": "0,64"
+    },
+    {
+      "id": "sol-math11-hcm-ltt-2026-ck2-q18",
+      "questionId": "math11-hcm-ltt-2026-ck2-q18",
+      "recognition": "Áp dụng quy tắc tính đạo hàm của một thương $\\left(\\frac{u}{v}\\right)' = \\frac{u'v - uv'}{v^2}$.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Tính đạo hàm",
+          "explanation": "Ta có $y' = \\frac{(2x + 4)(2x + 3) - 2(x^2 + 4x - 1)}{(2x + 3)^2} = \\frac{(4x^2 + 14x + 12) - (2x^2 + 8x - 2)}{(2x + 3)^2} = \\frac{2x^2 + 6x + 14}{(2x + 3)^2}$."
+        },
+        {
+          "order": 2,
+          "title": "Tính giá trị biểu thức",
+          "explanation": "Đồng nhất hệ số ta được $a = 2, b = 6, c = 14$. Khi đó $T = b + c - a^2 = 6 + 14 - 2^2 = 16$."
+        }
+      ],
+      "finalAnswer": "16"
+    },
+    {
+      "id": "sol-math11-hcm-ltt-2026-ck2-q19",
+      "questionId": "math11-hcm-ltt-2026-ck2-q19",
+      "recognition": "Tốc độ thay đổi tức thời của cân nặng tại thời điểm $t = 15$ là $w'(15)$.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Tính đạo hàm (0,5 điểm)",
+          "explanation": "Ta có $w'(t) = \\frac{57}{25000}t^2 - \\frac{3}{25}t + 1{,}8$ (hay $w'(t) = 0{,}00228t^2 - 0{,}12t + 1{,}8$)."
+        },
+        {
+          "order": 2,
+          "title": "Tính tốc độ tại $t = 15$ (0,5 điểm)",
+          "explanation": "Thay $t = 15$: $w'(15) = \\frac{57}{25000} \\cdot 15^2 - \\frac{3}{25} \\cdot 15 + 1{,}8 = 0{,}513 \\approx 0{,}51$ (pound/tháng)."
+        }
+      ],
+      "finalAnswer": "$0{,}51$ pound/tháng.",
+      "rubric": [
+        {
+          "id": "ltt26-tl1a",
+          "description": "Tính đúng đạo hàm $w'(t) = \\frac{57}{25000}t^2 - \\frac{3}{25}t + 1{,}8$ (hoặc dạng thập phân $0{,}00228t^2 - 0{,}12t + 1{,}8$)",
+          "points": 0.5,
+          "evidence": [
+            "w'(t) = 0,00228t^2 - 0,12t + 1,8"
+          ]
+        },
+        {
+          "id": "ltt26-tl1b",
+          "description": "Thay $t = 15$ và kết luận tốc độ thay đổi cân nặng $w'(15) \\approx 0{,}51$ (pound/tháng)",
+          "points": 0.5,
+          "evidence": [
+            "w'(15) = 0,51"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sol-math11-hcm-ltt-2026-ck2-q20",
+      "questionId": "math11-hcm-ltt-2026-ck2-q20",
+      "recognition": "Phân tích $M = A \\cup B$ với hai biến cố xung khắc $A$ (chia hết cho $11$) và $B$ (chia hết cho $12$).",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Không gian mẫu (0,25 điểm)",
+          "explanation": "Các số tự nhiên có hai chữ số từ $10$ đến $99$ có $n(\\Omega) = 9 \\cdot 10 = 90$ số."
+        },
+        {
+          "order": 2,
+          "title": "Biến cố chia hết cho $11$ (0,25 điểm)",
+          "explanation": "Xét biến cố $A$: \"Số được chọn chia hết cho $11$\". Các số thỏa mãn là $11, 22, \\dots, 99$, nên $n(A) = 9 \\Rightarrow P(A) = \\frac{9}{90} = \\frac{1}{10}$."
+        },
+        {
+          "order": 3,
+          "title": "Biến cố chia hết cho $12$ (0,25 điểm)",
+          "explanation": "Xét biến cố $B$: \"Số được chọn chia hết cho $12$\". Các số thỏa mãn là $12, 24, \\dots, 96$, nên $n(B) = 8 \\Rightarrow P(B) = \\frac{8}{90} = \\frac{4}{45}$."
+        },
+        {
+          "order": 4,
+          "title": "Áp dụng quy tắc cộng (0,25 điểm)",
+          "explanation": "Vì $\\text{BCNN}(11, 12) = 132 > 99$ nên $A$ và $B$ xung khắc. Do đó $P(M) = P(A) + P(B) = \\frac{1}{10} + \\frac{4}{45} = \\frac{17}{90}$."
+        }
+      ],
+      "finalAnswer": "$\\frac{17}{90}$.",
+      "rubric": [
+        {
+          "id": "ltt26-tl2a",
+          "description": "Tính đúng số phần tử của không gian mẫu $n(\\Omega) = 90$",
+          "points": 0.25,
+          "evidence": [
+            "n(Ω) = 90"
+          ]
+        },
+        {
+          "id": "ltt26-tl2b",
+          "description": "Xét biến cố $A$ (chia hết cho $11$), tính $n(A) = 9$ và $P(A) = \\frac{1}{10}$",
+          "points": 0.25,
+          "evidence": [
+            "n(A) = 9",
+            "P(A) = 1/10"
+          ]
+        },
+        {
+          "id": "ltt26-tl2c",
+          "description": "Xét biến cố $B$ (chia hết cho $12$), tính $n(B) = 8$ và $P(B) = \\frac{4}{45}$",
+          "points": 0.25,
+          "evidence": [
+            "n(B) = 8",
+            "P(B) = 4/45"
+          ]
+        },
+        {
+          "id": "ltt26-tl2d",
+          "description": "Áp dụng quy tắc cộng cho hai biến cố xung khắc, tính đúng $P(M) = \\frac{17}{90}$",
+          "points": 0.25,
+          "evidence": [
+            "P(M) = 17/90"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sol-math11-hcm-ltt-2026-ck2-q21",
+      "questionId": "math11-hcm-ltt-2026-ck2-q21",
+      "recognition": "Dùng dấu hiệu đường vuông góc mặt phẳng, chuyển khoảng cách từ $B$ về chân đường cao $A$ do $AB \\parallel (SCD)$.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Ý a) — Chứng minh $BC \\perp (SAB)$ (0,5 điểm)",
+          "explanation": "Ta có $BC \\perp SA$ (do $SA \\perp (ABCD)$), $BC \\perp AB$ (do $ABCD$ là hình vuông). Trong mặt phẳng $(SAB)$, $SA \\cap AB = A$. Suy ra $BC \\perp (SAB)$."
+        },
+        {
+          "order": 2,
+          "title": "Ý b) — Dựng khoảng cách từ $A$ đến $(SCD)$ (0,25 điểm)",
+          "explanation": "Ta có $CD \\perp SA$ (do $SA \\perp (ABCD)$) và $CD \\perp AD$ (do $ABCD$ là hình vuông), với $SA \\cap AD = A$ trong $(SAD)$, suy ra $CD \\perp (SAD)$. Kẻ $AH \\perp SD$ tại $H$ ($H \\in SD$). Mà $AH \\perp CD$ (do $CD \\perp (SAD)$ chứa $AH$) nên $AH \\perp (SCD)$ tại $H$. Vậy $d(A, (SCD)) = AH$."
+        },
+        {
+          "order": 3,
+          "title": "Tính $AH$ và suy ra $d(B, (SCD))$ (0,25 điểm)",
+          "explanation": "Xét tam giác $SAD$ vuông tại $A$ có $AH$ là đường cao: $\\frac{1}{AH^2} = \\frac{1}{SA^2} + \\frac{1}{AD^2} \\Rightarrow AH = \\frac{SA \\cdot AD}{\\sqrt{SA^2 + AD^2}} = \\frac{a\\sqrt{2} \\cdot a}{\\sqrt{2a^2 + a^2}} = \\frac{a\\sqrt{6}}{3}$. Vì $AB \\parallel CD \\subset (SCD)$ và $AB \\not\\subset (SCD)$ nên $AB \\parallel (SCD)$, suy ra $d(B, (SCD)) = d(A, (SCD)) = \\frac{a\\sqrt{6}}{3}$."
+        }
+      ],
+      "finalAnswer": "a) $BC \\perp (SAB)$ vì $BC \\perp SA$ và $BC \\perp AB$; b) $d(B, (SCD)) = \\frac{a\\sqrt{6}}{3}$.",
+      "rubric": [
+        {
+          "id": "ltt26-tl3a",
+          "description": "Chứng minh đầy đủ $BC \\perp (SAB)$ (chỉ ra $BC \\perp SA$, $BC \\perp AB$ và $SA \\cap AB = A$ trong $(SAB)$)",
+          "points": 0.5,
+          "evidence": [
+            "BC vuông góc (SAB)"
+          ]
+        },
+        {
+          "id": "ltt26-tl3b1",
+          "description": "Chứng minh $CD \\perp (SAD)$, kẻ $AH \\perp SD$ tại $H$, chứng minh $AH \\perp (SCD)$ và suy ra $d(A, (SCD)) = AH$",
+          "points": 0.25,
+          "evidence": [
+            "AH vuông góc (SCD)"
+          ]
+        },
+        {
+          "id": "ltt26-tl3b2",
+          "description": "Tính đúng $AH = \\frac{a\\sqrt{6}}{3}$ và suy ra $d(B, (SCD)) = d(A, (SCD)) = \\frac{a\\sqrt{6}}{3}$ do $AB \\parallel (SCD)$",
+          "points": 0.25,
+          "evidence": [
+            "a sqrt(6)/3"
+          ]
+        }
+      ]
+    }
+  ]
+}

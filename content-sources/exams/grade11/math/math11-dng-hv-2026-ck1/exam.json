@@ -1,0 +1,1413 @@
+{
+  "schemaVersion": "1.0.0",
+  "exam": {
+    "id": "math11-dng-hv-2026-ck1",
+    "subjectId": "math",
+    "title": "Kiểm tra Cuối học kỳ I",
+    "duration": 90,
+    "kind": "final",
+    "semester": 1,
+    "focus": "mixed",
+    "province": "Đà Nẵng",
+    "sourceOrganization": "THPT Hòa Vang",
+    "academicYear": "2025–2026",
+    "examOrigin": "official_reference",
+    "seriesOrder": 8,
+    "scopeTopicIds": [
+      "math11-t01",
+      "math11-t02",
+      "math11-t03",
+      "math11-t04",
+      "math11-t05"
+    ],
+    "totalPoints": 10,
+    "formCode": "101",
+    "blueprintId": "math11-blueprint-dng-hv-2026-ck1",
+    "assessmentVersion": "1.0.0",
+    "resultReleasePolicy": "after_submit",
+    "sourceDocuments": [
+      {
+        "id": "page-1",
+        "label": "Trang 1",
+        "path": "exams/grade11/math/math11-dng-hv-2026-ck1/page-1.webp",
+        "kind": "exam_page",
+        "pageNumber": 1
+      },
+      {
+        "id": "page-2",
+        "label": "Trang 2",
+        "path": "exams/grade11/math/math11-dng-hv-2026-ck1/page-2.webp",
+        "kind": "exam_page",
+        "pageNumber": 2
+      },
+      {
+        "id": "page-3",
+        "label": "Trang 3",
+        "path": "exams/grade11/math/math11-dng-hv-2026-ck1/page-3.webp",
+        "kind": "exam_page",
+        "pageNumber": 3
+      }
+    ],
+    "instructions": [
+      "Đề kiểm tra Cuối học kỳ I năm học 2025–2026 của trường THPT Hòa Vang (TP. Đà Nẵng) – Mã đề 101.",
+      "Cấu trúc gồm 4 phần: Phần I (12 câu nhiều lựa chọn, 3,0đ); Phần II (2 câu Đúng/Sai, 2,0đ); Phần III (4 câu trả lời ngắn, 2,0đ); Phần IV (3 câu Tự luận, 3,0đ — đối chiếu đáp án & tự chấm theo rubric chính thức).",
+      "Thời gian làm bài: 90 phút (theo chuẩn đề kiểm tra cuối kỳ Toán 11; bản gốc PDF không in thời lượng)."
+    ],
+    "questionIds": [
+      "math11-dng-hv-2026-ck1-q01",
+      "math11-dng-hv-2026-ck1-q02",
+      "math11-dng-hv-2026-ck1-q03",
+      "math11-dng-hv-2026-ck1-q04",
+      "math11-dng-hv-2026-ck1-q05",
+      "math11-dng-hv-2026-ck1-q06",
+      "math11-dng-hv-2026-ck1-q07",
+      "math11-dng-hv-2026-ck1-q08",
+      "math11-dng-hv-2026-ck1-q09",
+      "math11-dng-hv-2026-ck1-q10",
+      "math11-dng-hv-2026-ck1-q11",
+      "math11-dng-hv-2026-ck1-q12",
+      "math11-dng-hv-2026-ck1-q13",
+      "math11-dng-hv-2026-ck1-q14",
+      "math11-dng-hv-2026-ck1-q15",
+      "math11-dng-hv-2026-ck1-q16",
+      "math11-dng-hv-2026-ck1-q17",
+      "math11-dng-hv-2026-ck1-q18",
+      "math11-dng-hv-2026-ck1-q19",
+      "math11-dng-hv-2026-ck1-q20",
+      "math11-dng-hv-2026-ck1-q21"
+    ],
+    "createdAt": "2026-12-25T12:00:00.000Z",
+    "dataSource": "r2",
+    "externalDataPath": "exams/grade11/math/math11-dng-hv-2026-ck1/exam.json"
+  },
+  "blueprint": {
+    "id": "math11-blueprint-dng-hv-2026-ck1",
+    "subjectId": "math",
+    "title": "Kiểm tra Cuối học kỳ I – THPT Hòa Vang (Đà Nẵng, 2025–2026)",
+    "kind": "final",
+    "focus": "mixed",
+    "duration": 90,
+    "totalPoints": 10,
+    "scopeTopicIds": [
+      "math11-t01",
+      "math11-t02",
+      "math11-t03",
+      "math11-t04",
+      "math11-t05"
+    ],
+    "topicWeights": {
+      "math11-t02": 0.1,
+      "math11-t05": 0.3,
+      "math11-t04": 0.375,
+      "math11-t01": 0.15,
+      "math11-t03": 0.075
+    },
+    "outcomeIds": [],
+    "competencyWeights": {
+      "mathematical_problem_solving": 0.575,
+      "mathematical_reasoning": 0.3,
+      "mathematical_modeling": 0.125
+    },
+    "difficultyWeights": {
+      "easy": 0.3,
+      "medium": 0.6,
+      "hard": 0.1
+    },
+    "sections": [
+      {
+        "id": "mcq",
+        "title": "Phần I. Trắc nghiệm nhiều lựa chọn",
+        "itemCount": 12,
+        "points": 3,
+        "responseType": "multiple_choice"
+      },
+      {
+        "id": "tf",
+        "title": "Phần II. Trắc nghiệm Đúng/Sai",
+        "itemCount": 2,
+        "points": 2,
+        "responseType": "true_false_cluster"
+      },
+      {
+        "id": "short",
+        "title": "Phần III. Trả lời ngắn",
+        "itemCount": 4,
+        "points": 2,
+        "responseType": "short_answer"
+      },
+      {
+        "id": "essay",
+        "title": "Phần IV. Tự luận",
+        "itemCount": 3,
+        "points": 3,
+        "responseType": "constructed_response"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "math11-dng-hv-2026-ck1-q01",
+      "subjectId": "math",
+      "topicId": "math11-t02",
+      "questionTypeId": "math11-qt05",
+      "content": "Cho dãy số $(u_n)$, biết $u_n = \\frac{2n}{2^n + 1}$. Ba số hạng đầu tiên của dãy số đó là",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Đà Nẵng",
+      "year": 2026,
+      "responseType": "single_choice",
+      "points": 0.25,
+      "outcomeIds": [],
+      "competency": "mathematical_problem_solving",
+      "cognitiveLevel": "recognition",
+      "estimatedSeconds": 60,
+      "options": [
+        {
+          "id": "A",
+          "text": "$\\frac{2}{3};\\; \\frac{4}{5};\\; \\frac{2}{3}$."
+        },
+        {
+          "id": "B",
+          "text": "$\\frac{1}{2};\\; \\frac{1}{4};\\; \\frac{1}{8}$."
+        },
+        {
+          "id": "C",
+          "text": "$\\frac{4}{5};\\; \\frac{2}{3};\\; \\frac{3}{4}$."
+        },
+        {
+          "id": "D",
+          "text": "$\\frac{1}{2};\\; \\frac{3}{4};\\; \\frac{4}{5}$."
+        }
+      ],
+      "correctAnswer": "A",
+      "acceptedAnswers": [
+        "A",
+        "a"
+      ],
+      "validatorType": "choice"
+    },
+    {
+      "id": "math11-dng-hv-2026-ck1-q02",
+      "subjectId": "math",
+      "topicId": "math11-t02",
+      "questionTypeId": "math11-qt06",
+      "content": "Cho cấp số cộng $(u_n)$ có: $u_1 = -3$, $u_6 = 27$. Công sai của cấp số cộng đó là",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Đà Nẵng",
+      "year": 2026,
+      "responseType": "single_choice",
+      "points": 0.25,
+      "outcomeIds": [],
+      "competency": "mathematical_problem_solving",
+      "cognitiveLevel": "recognition",
+      "estimatedSeconds": 60,
+      "options": [
+        {
+          "id": "A",
+          "text": "$8$."
+        },
+        {
+          "id": "B",
+          "text": "$5$."
+        },
+        {
+          "id": "C",
+          "text": "$7$."
+        },
+        {
+          "id": "D",
+          "text": "$6$."
+        }
+      ],
+      "correctAnswer": "D",
+      "acceptedAnswers": [
+        "D",
+        "d"
+      ],
+      "validatorType": "choice"
+    },
+    {
+      "id": "math11-dng-hv-2026-ck1-q03",
+      "subjectId": "math",
+      "topicId": "math11-t05",
+      "questionTypeId": "math11-qt15",
+      "content": "Trong các giới hạn sau, giới hạn nào bằng $0$?",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Đà Nẵng",
+      "year": 2026,
+      "responseType": "single_choice",
+      "points": 0.25,
+      "outcomeIds": [],
+      "competency": "mathematical_reasoning",
+      "cognitiveLevel": "recognition",
+      "estimatedSeconds": 60,
+      "options": [
+        {
+          "id": "A",
+          "text": "$\\lim_{n \\to +\\infty} 2^n$"
+        },
+        {
+          "id": "B",
+          "text": "$\\lim_{n \\to +\\infty} \\left(\\frac{4}{5}\\right)^n$"
+        },
+        {
+          "id": "C",
+          "text": "$\\lim_{n \\to +\\infty} \\frac{n}{n + 1}$"
+        },
+        {
+          "id": "D",
+          "text": "$\\lim_{n \\to +\\infty} n^4$"
+        }
+      ],
+      "correctAnswer": "B",
+      "acceptedAnswers": [
+        "B",
+        "b"
+      ],
+      "validatorType": "choice"
+    },
+    {
+      "id": "math11-dng-hv-2026-ck1-q04",
+      "subjectId": "math",
+      "topicId": "math11-t05",
+      "questionTypeId": "math11-qt16",
+      "content": "Nếu $\\lim_{x \\to 3} f(x) = 2$ thì $\\lim_{x \\to 3} [3x - 4f(x)]$ bằng",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Đà Nẵng",
+      "year": 2026,
+      "responseType": "single_choice",
+      "points": 0.25,
+      "outcomeIds": [],
+      "competency": "mathematical_problem_solving",
+      "cognitiveLevel": "recognition",
+      "estimatedSeconds": 60,
+      "options": [
+        {
+          "id": "A",
+          "text": "$-1$."
+        },
+        {
+          "id": "B",
+          "text": "$6$."
+        },
+        {
+          "id": "C",
+          "text": "$-3$."
+        },
+        {
+          "id": "D",
+          "text": "$1$."
+        }
+      ],
+      "correctAnswer": "D",
+      "acceptedAnswers": [
+        "D",
+        "d"
+      ],
+      "validatorType": "choice"
+    },
+    {
+      "id": "math11-dng-hv-2026-ck1-q05",
+      "subjectId": "math",
+      "topicId": "math11-t04",
+      "questionTypeId": "math11-qt13",
+      "content": "Cho hình hộp $ABCD.A'B'C'D'$ (như hình vẽ). Mặt phẳng $(ABA')$ song song với mặt phẳng nào sau đây?",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Đà Nẵng",
+      "year": 2026,
+      "responseType": "single_choice",
+      "points": 0.25,
+      "outcomeIds": [],
+      "competency": "mathematical_reasoning",
+      "cognitiveLevel": "recognition",
+      "estimatedSeconds": 60,
+      "options": [
+        {
+          "id": "A",
+          "text": "$(ADD')$."
+        },
+        {
+          "id": "B",
+          "text": "$(BB'A')$."
+        },
+        {
+          "id": "C",
+          "text": "$(AA'C')$."
+        },
+        {
+          "id": "D",
+          "text": "$(DCD')$."
+        }
+      ],
+      "correctAnswer": "D",
+      "acceptedAnswers": [
+        "D",
+        "d"
+      ],
+      "validatorType": "choice",
+      "media": [
+        {
+          "id": "math11-dng-hv-2026-ck1-hv-2026-p1-q5-box",
+          "type": "diagram",
+          "src": "exams/grade11/math/math11-dng-hv-2026-ck1/diagrams/hv-2026-p1-q5-box.webp",
+          "alt": "Hình hộp ABCD.A'B'C'D'",
+          "caption": "Hình minh họa Phần I Câu 5",
+          "width": 198,
+          "height": 179
+        }
+      ]
+    },
+    {
+      "id": "math11-dng-hv-2026-ck1-q06",
+      "subjectId": "math",
+      "topicId": "math11-t01",
+      "questionTypeId": "math11-qt01",
+      "content": "Cho $-\\frac{\\pi}{2} < \\alpha < 0$. Khẳng định nào sau đây **đúng**?",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Đà Nẵng",
+      "year": 2026,
+      "responseType": "single_choice",
+      "points": 0.25,
+      "outcomeIds": [],
+      "competency": "mathematical_reasoning",
+      "cognitiveLevel": "recognition",
+      "estimatedSeconds": 60,
+      "options": [
+        {
+          "id": "A",
+          "text": "$\\sin\\alpha < 0;\\; \\cos\\alpha > 0$."
+        },
+        {
+          "id": "B",
+          "text": "$\\sin\\alpha > 0;\\; \\cos\\alpha < 0$."
+        },
+        {
+          "id": "C",
+          "text": "$\\sin\\alpha < 0;\\; \\cos\\alpha < 0$."
+        },
+        {
+          "id": "D",
+          "text": "$\\sin\\alpha > 0;\\; \\cos\\alpha > 0$."
+        }
+      ],
+      "correctAnswer": "A",
+      "acceptedAnswers": [
+        "A",
+        "a"
+      ],
+      "validatorType": "choice"
+    },
+    {
+      "id": "math11-dng-hv-2026-ck1-q07",
+      "subjectId": "math",
+      "topicId": "math11-t04",
+      "questionTypeId": "math11-qt12",
+      "content": "Cho tứ diện $ABCD$, gọi $I, J$ lần lượt là trung điểm của các cạnh $AB$ và $AD$. Khẳng định nào sau đây đúng?",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Đà Nẵng",
+      "year": 2026,
+      "responseType": "single_choice",
+      "points": 0.25,
+      "outcomeIds": [],
+      "competency": "mathematical_reasoning",
+      "cognitiveLevel": "recognition",
+      "estimatedSeconds": 60,
+      "options": [
+        {
+          "id": "A",
+          "text": "$IJ \\parallel (ACD)$."
+        },
+        {
+          "id": "B",
+          "text": "$IJ \\parallel (BCD)$."
+        },
+        {
+          "id": "C",
+          "text": "$IJ \\parallel (ABC)$."
+        },
+        {
+          "id": "D",
+          "text": "$IJ \\parallel (ABD)$."
+        }
+      ],
+      "correctAnswer": "B",
+      "acceptedAnswers": [
+        "B",
+        "b"
+      ],
+      "validatorType": "choice"
+    },
+    {
+      "id": "math11-dng-hv-2026-ck1-q08",
+      "subjectId": "math",
+      "topicId": "math11-t04",
+      "questionTypeId": "math11-qt14",
+      "content": "Cho hình lăng trụ $ABC.A'B'C'$, qua phép chiếu song song theo phương $AA'$ lên mặt phẳng $(A'B'C')$, tam giác $ABC'$ biến thành tam giác nào sau đây?",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Đà Nẵng",
+      "year": 2026,
+      "responseType": "single_choice",
+      "points": 0.25,
+      "outcomeIds": [],
+      "competency": "mathematical_reasoning",
+      "cognitiveLevel": "recognition",
+      "estimatedSeconds": 60,
+      "options": [
+        {
+          "id": "A",
+          "text": "$AB'C'$."
+        },
+        {
+          "id": "B",
+          "text": "$A'B'C$."
+        },
+        {
+          "id": "C",
+          "text": "$A'B'C'$."
+        },
+        {
+          "id": "D",
+          "text": "$ABC$."
+        }
+      ],
+      "correctAnswer": "C",
+      "acceptedAnswers": [
+        "C",
+        "c"
+      ],
+      "validatorType": "choice"
+    },
+    {
+      "id": "math11-dng-hv-2026-ck1-q09",
+      "subjectId": "math",
+      "topicId": "math11-t01",
+      "questionTypeId": "math11-qt02",
+      "content": "Công thức nào sau đây **sai**?",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Đà Nẵng",
+      "year": 2026,
+      "responseType": "single_choice",
+      "points": 0.25,
+      "outcomeIds": [],
+      "competency": "mathematical_reasoning",
+      "cognitiveLevel": "recognition",
+      "estimatedSeconds": 60,
+      "options": [
+        {
+          "id": "A",
+          "text": "$\\sin(a - b) = \\sin a\\cos b - \\cos a\\sin b$."
+        },
+        {
+          "id": "B",
+          "text": "$\\sin(a + b) = \\sin a\\cos b + \\cos a\\sin b$."
+        },
+        {
+          "id": "C",
+          "text": "$\\cos(a - b) = \\sin a\\sin b + \\cos a\\cos b$."
+        },
+        {
+          "id": "D",
+          "text": "$\\cos(a + b) = \\sin a\\sin b - \\cos a\\cos b$."
+        }
+      ],
+      "correctAnswer": "D",
+      "acceptedAnswers": [
+        "D",
+        "d"
+      ],
+      "validatorType": "choice"
+    },
+    {
+      "id": "math11-dng-hv-2026-ck1-q10",
+      "subjectId": "math",
+      "topicId": "math11-t04",
+      "questionTypeId": "math11-qt10",
+      "content": "Các yếu tố nào sau đây xác định một mặt phẳng duy nhất?",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Đà Nẵng",
+      "year": 2026,
+      "responseType": "single_choice",
+      "points": 0.25,
+      "outcomeIds": [],
+      "competency": "mathematical_reasoning",
+      "cognitiveLevel": "recognition",
+      "estimatedSeconds": 60,
+      "options": [
+        {
+          "id": "A",
+          "text": "Một điểm và một đường thẳng."
+        },
+        {
+          "id": "B",
+          "text": "Bốn điểm phân biệt."
+        },
+        {
+          "id": "C",
+          "text": "Hai đường thẳng cắt nhau."
+        },
+        {
+          "id": "D",
+          "text": "Ba điểm phân biệt."
+        }
+      ],
+      "correctAnswer": "C",
+      "acceptedAnswers": [
+        "C",
+        "c"
+      ],
+      "validatorType": "choice"
+    },
+    {
+      "id": "math11-dng-hv-2026-ck1-q11",
+      "subjectId": "math",
+      "topicId": "math11-t03",
+      "questionTypeId": "math11-qt08",
+      "content": "Điểm thi môn Toán (thang điểm $100$, điểm được làm tròn đến hàng đơn vị) của $60$ thí sinh được cho trong bảng sau:\n\n| Điểm | $[20; 30)$ | $[30; 40)$ | $[40; 50)$ | $[50; 60)$ | $[60; 70)$ | $[70; 80)$ | $[80; 90)$ | $[90; 100]$ |\n| --- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |\n| Số thí sinh | $4$ | $6$ | $15$ | $12$ | $10$ | $6$ | $4$ | $3$ |\n\nCó bao nhiêu học sinh đạt từ $50$ điểm trở lên?",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Đà Nẵng",
+      "year": 2026,
+      "responseType": "single_choice",
+      "points": 0.25,
+      "outcomeIds": [],
+      "competency": "mathematical_modeling",
+      "cognitiveLevel": "recognition",
+      "estimatedSeconds": 60,
+      "options": [
+        {
+          "id": "A",
+          "text": "$34$"
+        },
+        {
+          "id": "B",
+          "text": "$36$"
+        },
+        {
+          "id": "C",
+          "text": "$35$"
+        },
+        {
+          "id": "D",
+          "text": "$37$"
+        }
+      ],
+      "correctAnswer": "C",
+      "acceptedAnswers": [
+        "C",
+        "c"
+      ],
+      "validatorType": "choice"
+    },
+    {
+      "id": "math11-dng-hv-2026-ck1-q12",
+      "subjectId": "math",
+      "topicId": "math11-t04",
+      "questionTypeId": "math11-qt11",
+      "content": "Cho hình chóp $S.ABCD$ có đáy $ABCD$ là hình bình hành. Gọi $F, H$ là hai điểm lần lượt nằm trên các cạnh $SA, SD$ (như hình vẽ). Vị trí tương đối của hai đường thẳng $FH$ và $CD$ là",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Đà Nẵng",
+      "year": 2026,
+      "responseType": "single_choice",
+      "points": 0.25,
+      "outcomeIds": [],
+      "competency": "mathematical_reasoning",
+      "cognitiveLevel": "recognition",
+      "estimatedSeconds": 60,
+      "options": [
+        {
+          "id": "A",
+          "text": "cắt nhau."
+        },
+        {
+          "id": "B",
+          "text": "chéo nhau."
+        },
+        {
+          "id": "C",
+          "text": "song song."
+        },
+        {
+          "id": "D",
+          "text": "trùng nhau."
+        }
+      ],
+      "correctAnswer": "B",
+      "acceptedAnswers": [
+        "B",
+        "b"
+      ],
+      "validatorType": "choice",
+      "media": [
+        {
+          "id": "math11-dng-hv-2026-ck1-hv-2026-p1-q12-pyramid",
+          "type": "diagram",
+          "src": "exams/grade11/math/math11-dng-hv-2026-ck1/diagrams/hv-2026-p1-q12-pyramid.webp",
+          "alt": "Hình chóp S.ABCD có F thuộc SA và H thuộc SD",
+          "caption": "Hình minh họa Phần I Câu 12",
+          "width": 234,
+          "height": 223
+        }
+      ]
+    },
+    {
+      "id": "math11-dng-hv-2026-ck1-q13",
+      "subjectId": "math",
+      "topicId": "math11-t04",
+      "questionTypeId": "math11-qt13",
+      "content": "Cho hình chóp $S.ABCD$ có đáy là hình bình hành tâm $O$. Gọi $M, N$ lần lượt là trung điểm của $SA, AD$.",
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "Đà Nẵng",
+      "year": 2026,
+      "responseType": "true_false_cluster",
+      "points": 1,
+      "outcomeIds": [],
+      "competency": "mathematical_reasoning",
+      "cognitiveLevel": "understanding",
+      "estimatedSeconds": 180,
+      "correctAnswer": "a: Đ; b: S; c: Đ; d: S",
+      "acceptedAnswers": [
+        "a: Đ; b: S; c: Đ; d: S",
+        "ĐSĐS",
+        "DSDS"
+      ],
+      "validatorType": "exact",
+      "answerSchema": {
+        "type": "true-false-cluster",
+        "proofImageRequired": false,
+        "autoCheckMode": "exact",
+        "scoringMode": "per_field",
+        "fieldWeights": {
+          "a": 1,
+          "b": 1,
+          "c": 1,
+          "d": 1
+        },
+        "fields": [
+          {
+            "key": "a",
+            "label": "a) Giao tuyến của mặt phẳng $(SAC)$ và mặt phẳng $(SBD)$ là đường thẳng $SO$.",
+            "valueType": "choice",
+            "required": true
+          },
+          {
+            "key": "b",
+            "label": "b) Giao tuyến của mặt phẳng $(SCD)$ và mặt phẳng $(SAB)$ là đường thẳng qua $S$ song song với $BC$.",
+            "valueType": "choice",
+            "required": true
+          },
+          {
+            "key": "c",
+            "label": "c) Mặt phẳng $(MNO)$ song song với mặt phẳng $(SCD)$.",
+            "valueType": "choice",
+            "required": true
+          },
+          {
+            "key": "d",
+            "label": "d) Đường thẳng $OM$ cắt mặt phẳng $(SBC)$.",
+            "valueType": "choice",
+            "required": true
+          }
+        ]
+      },
+      "correctFinalAnswer": {
+        "a": "Đ",
+        "b": "S",
+        "c": "Đ",
+        "d": "S"
+      },
+      "acceptedFinalAnswers": [
+        {
+          "a": "Đ",
+          "b": "S",
+          "c": "Đ",
+          "d": "S"
+        },
+        {
+          "a": "D",
+          "b": "S",
+          "c": "D",
+          "d": "S"
+        }
+      ]
+    },
+    {
+      "id": "math11-dng-hv-2026-ck1-q14",
+      "subjectId": "math",
+      "topicId": "math11-t01",
+      "questionTypeId": "math11-qt04",
+      "content": "Cho hàm số $f(x) = 2\\sin\\left(3x + \\frac{\\pi}{3}\\right) + \\sqrt{3}$.",
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "Đà Nẵng",
+      "year": 2026,
+      "responseType": "true_false_cluster",
+      "points": 1,
+      "outcomeIds": [],
+      "competency": "mathematical_problem_solving",
+      "cognitiveLevel": "understanding",
+      "estimatedSeconds": 180,
+      "correctAnswer": "a: S; b: Đ; c: S; d: Đ",
+      "acceptedAnswers": [
+        "a: S; b: Đ; c: S; d: Đ",
+        "SĐSĐ",
+        "SDSD"
+      ],
+      "validatorType": "exact",
+      "answerSchema": {
+        "type": "true-false-cluster",
+        "proofImageRequired": false,
+        "autoCheckMode": "exact",
+        "scoringMode": "per_field",
+        "fieldWeights": {
+          "a": 1,
+          "b": 1,
+          "c": 1,
+          "d": 1
+        },
+        "fields": [
+          {
+            "key": "a",
+            "label": "a) Hàm số có tập giá trị là $[-2; 2]$.",
+            "valueType": "choice",
+            "required": true
+          },
+          {
+            "key": "b",
+            "label": "b) Hàm số có tập xác định là $\\mathbb{R}$.",
+            "valueType": "choice",
+            "required": true
+          },
+          {
+            "key": "c",
+            "label": "c) Phương trình $f(x) = 0$ có tập nghiệm là $S = \\left\\{-\\frac{\\pi}{9} + k\\frac{2\\pi}{3};\\; \\frac{\\pi}{3} + k\\frac{2\\pi}{3} \\mid k \\in \\mathbb{Z}\\right\\}$.",
+            "valueType": "choice",
+            "required": true
+          },
+          {
+            "key": "d",
+            "label": "d) Tổng các nghiệm của phương trình $f(x) = 0$ trong khoảng $\\left(0; \\frac{\\pi}{2}\\right)$ bằng $\\frac{7\\pi}{9}$.",
+            "valueType": "choice",
+            "required": true
+          }
+        ]
+      },
+      "correctFinalAnswer": {
+        "a": "S",
+        "b": "Đ",
+        "c": "S",
+        "d": "Đ"
+      },
+      "acceptedFinalAnswers": [
+        {
+          "a": "S",
+          "b": "Đ",
+          "c": "S",
+          "d": "Đ"
+        },
+        {
+          "a": "S",
+          "b": "D",
+          "c": "S",
+          "d": "D"
+        }
+      ]
+    },
+    {
+      "id": "math11-dng-hv-2026-ck1-q15",
+      "subjectId": "math",
+      "topicId": "math11-t02",
+      "questionTypeId": "math11-qt07",
+      "content": "Bác Nam có một căn nhà cho thuê, năm đầu tiên bác cho thuê với giá $120$ triệu đồng/năm, kể từ năm thứ $2$ trở đi giá cho thuê mỗi năm tăng $4\\%$ so với năm liền trước nó. Hỏi sau $5$ năm, tổng số tiền bác nhận được từ tiền cho thuê nhà là bao nhiêu triệu đồng? (làm tròn đến hàng đơn vị)",
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "Đà Nẵng",
+      "year": 2026,
+      "responseType": "short_answer",
+      "points": 0.5,
+      "outcomeIds": [],
+      "competency": "mathematical_modeling",
+      "cognitiveLevel": "application",
+      "estimatedSeconds": 180,
+      "correctAnswer": "650",
+      "acceptedAnswers": [
+        "650"
+      ],
+      "validatorType": "number"
+    },
+    {
+      "id": "math11-dng-hv-2026-ck1-q16",
+      "subjectId": "math",
+      "topicId": "math11-t03",
+      "questionTypeId": "math11-qt09",
+      "content": "Khảo sát tổng thời gian sử dụng điện thoại thông minh trong ngày (đơn vị: phút) của một số học sinh, thu được mẫu số liệu ghép nhóm sau:\n\n| Thời gian | $[0; 30)$ | $[30; 60)$ | $[60; 90)$ | $[90; 120)$ | $[120; 150)$ | $[150; 180)$ |\n| --- | :---: | :---: | :---: | :---: | :---: | :---: |\n| Số học sinh | $12$ | $24$ | $30$ | $20$ | $12$ | $2$ |\n\nTìm trung vị của mẫu số liệu trên.",
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "Đà Nẵng",
+      "year": 2026,
+      "responseType": "short_answer",
+      "points": 0.5,
+      "outcomeIds": [],
+      "competency": "mathematical_modeling",
+      "cognitiveLevel": "understanding",
+      "estimatedSeconds": 180,
+      "correctAnswer": "74",
+      "acceptedAnswers": [
+        "74"
+      ],
+      "validatorType": "number"
+    },
+    {
+      "id": "math11-dng-hv-2026-ck1-q17",
+      "subjectId": "math",
+      "topicId": "math11-t04",
+      "questionTypeId": "math11-qt10",
+      "content": "Cho hình chóp $S.ABCD$ có đáy là hình bình hành. Gọi $M$ là trung điểm của $SC$; $I$ là giao điểm của $AM$ và $(SBD)$. Tính tỉ số $\\frac{IA}{IM}$.",
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "Đà Nẵng",
+      "year": 2026,
+      "responseType": "short_answer",
+      "points": 0.5,
+      "outcomeIds": [],
+      "competency": "mathematical_problem_solving",
+      "cognitiveLevel": "application",
+      "estimatedSeconds": 180,
+      "correctAnswer": "2",
+      "acceptedAnswers": [
+        "2"
+      ],
+      "validatorType": "number"
+    },
+    {
+      "id": "math11-dng-hv-2026-ck1-q18",
+      "subjectId": "math",
+      "topicId": "math11-t05",
+      "questionTypeId": "math11-qt16",
+      "content": "Có bao nhiêu giá trị $a$ nguyên thuộc $[-20; 20]$ để $\\lim_{x \\to -\\infty} (2ax^3 + 3x^2 + ax - 4) = -\\infty$? (Với $a$ là tham số)",
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "Đà Nẵng",
+      "year": 2026,
+      "responseType": "short_answer",
+      "points": 0.5,
+      "outcomeIds": [],
+      "competency": "mathematical_problem_solving",
+      "cognitiveLevel": "application",
+      "estimatedSeconds": 180,
+      "correctAnswer": "20",
+      "acceptedAnswers": [
+        "20"
+      ],
+      "validatorType": "number"
+    },
+    {
+      "id": "math11-dng-hv-2026-ck1-q19",
+      "subjectId": "math",
+      "topicId": "math11-t05",
+      "questionTypeId": "math11-qt15",
+      "content": "**Câu 1 (1,0 điểm).** Tính các giới hạn sau:\na) $\\lim_{n \\to +\\infty} \\left(\\frac{3n + \\sqrt{9n^2 - 2n}}{2n + 1}\\right)$.\nb) $\\lim_{x \\to 3^-} \\frac{x - 5}{x - 3}$.",
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "Đà Nẵng",
+      "year": 2026,
+      "responseType": "constructed_response",
+      "points": 1,
+      "outcomeIds": [],
+      "competency": "mathematical_problem_solving",
+      "cognitiveLevel": "understanding",
+      "estimatedSeconds": 300,
+      "correctAnswer": "a) $3$; b) $+\\infty$.",
+      "acceptedAnswers": [
+        "a) $3$; b) $+\\infty$."
+      ],
+      "validatorType": "manual"
+    },
+    {
+      "id": "math11-dng-hv-2026-ck1-q20",
+      "subjectId": "math",
+      "topicId": "math11-t05",
+      "questionTypeId": "math11-qt17",
+      "content": "**Câu 2 (1,0 điểm).** Cho hàm số $f(x) = \\begin{cases} \\frac{\\sqrt{m^2 x + 4} - 2}{x} & \\text{khi } x > 0 \\\\ x^2 + 1 & \\text{khi } x \\le 0 \\end{cases}$, với $m$ là tham số. Tìm giá trị của tham số $m$ để hàm số $f(x)$ liên tục tại $x = 0$.",
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "Đà Nẵng",
+      "year": 2026,
+      "responseType": "constructed_response",
+      "points": 1,
+      "outcomeIds": [],
+      "competency": "mathematical_problem_solving",
+      "cognitiveLevel": "application",
+      "estimatedSeconds": 300,
+      "correctAnswer": "$m = \\pm 2$.",
+      "acceptedAnswers": [
+        "$m = \\pm 2$."
+      ],
+      "validatorType": "manual"
+    },
+    {
+      "id": "math11-dng-hv-2026-ck1-q21",
+      "subjectId": "math",
+      "topicId": "math11-t04",
+      "questionTypeId": "math11-qt12",
+      "content": "**Câu 3 (1,0 điểm).** Cho hình chóp $S.ABCD$ có đáy là hình thang, $AB \\parallel CD$ và $AB = 2CD$. Gọi $O$ là giao điểm của $AC$ và $BD$; $G$ là trọng tâm tam giác $SAB$.\na) Chứng minh rằng: $OG \\parallel (SAD)$.\nb) Tìm giao điểm $I$ của đường thẳng $BG$ và mặt phẳng $(SCD)$.",
+      "difficulty": "hard",
+      "sourceType": "official_exam",
+      "province": "Đà Nẵng",
+      "year": 2026,
+      "responseType": "constructed_response",
+      "points": 1,
+      "outcomeIds": [],
+      "competency": "mathematical_problem_solving",
+      "cognitiveLevel": "application",
+      "estimatedSeconds": 360,
+      "correctAnswer": "a) $OG \\parallel MD \\subset (SAD) \\Rightarrow OG \\parallel (SAD)$ (với $M$ là trung điểm $SA$); b) $I = Sx \\cap BG$ trong $(SAB)$, với $Sx = (SAB) \\cap (SCD)$ ($Sx \\parallel AB \\parallel CD$).",
+      "acceptedAnswers": [
+        "a) $OG \\parallel MD \\subset (SAD) \\Rightarrow OG \\parallel (SAD)$ (với $M$ là trung điểm $SA$); b) $I = Sx \\cap BG$ trong $(SAB)$, với $Sx = (SAB) \\cap (SCD)$ ($Sx \\parallel AB \\parallel CD$)."
+      ],
+      "validatorType": "manual"
+    }
+  ],
+  "solutions": [
+    {
+      "id": "sol-math11-dng-hv-2026-ck1-q01",
+      "questionId": "math11-dng-hv-2026-ck1-q01",
+      "recognition": "Thay lần lượt $n = 1, 2, 3$ vào công thức số hạng tổng quát $u_n = \\frac{2n}{2^n + 1}$.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Lời giải",
+          "explanation": "Ta có: $u_1 = \\frac{2 \\cdot 1}{2^1 + 1} = \\frac{2}{3}$; $u_2 = \\frac{2 \\cdot 2}{2^2 + 1} = \\frac{4}{5}$; $u_3 = \\frac{2 \\cdot 3}{2^3 + 1} = \\frac{6}{9} = \\frac{2}{3}$. Vậy ba số hạng đầu tiên là $\\frac{2}{3};\\; \\frac{4}{5};\\; \\frac{2}{3}$."
+        }
+      ],
+      "finalAnswer": "A"
+    },
+    {
+      "id": "sol-math11-dng-hv-2026-ck1-q02",
+      "questionId": "math11-dng-hv-2026-ck1-q02",
+      "recognition": "Áp dụng công thức số hạng tổng quát của cấp số cộng: $u_n = u_1 + (n - 1)d$.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Lời giải",
+          "explanation": "Ta có $u_6 = u_1 + 5d \\Rightarrow 27 = -3 + 5d \\Leftrightarrow 5d = 30 \\Leftrightarrow d = 6$."
+        }
+      ],
+      "finalAnswer": "D"
+    },
+    {
+      "id": "sol-math11-dng-hv-2026-ck1-q03",
+      "questionId": "math11-dng-hv-2026-ck1-q03",
+      "recognition": "Sử dụng giới hạn cơ bản $\\lim_{n \\to +\\infty} q^n = 0$ khi $|q| < 1$.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Lời giải",
+          "explanation": "Vì $\\left|\\frac{4}{5}\\right| < 1$ nên $\\lim_{n \\to +\\infty} \\left(\\frac{4}{5}\\right)^n = 0$. Các giới hạn còn lại: $\\lim_{n \\to +\\infty} 2^n = +\\infty$, $\\lim_{n \\to +\\infty} \\frac{n}{n + 1} = 1$, $\\lim_{n \\to +\\infty} n^4 = +\\infty$."
+        }
+      ],
+      "finalAnswer": "B"
+    },
+    {
+      "id": "sol-math11-dng-hv-2026-ck1-q04",
+      "questionId": "math11-dng-hv-2026-ck1-q04",
+      "recognition": "Áp dụng các quy tắc tính giới hạn của hiệu và tích với hằng số.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Lời giải",
+          "explanation": "Ta có $\\lim_{x \\to 3} [3x - 4f(x)] = 3 \\cdot 3 - 4 \\lim_{x \\to 3} f(x) = 9 - 4 \\cdot 2 = 1$."
+        }
+      ],
+      "finalAnswer": "D"
+    },
+    {
+      "id": "sol-math11-dng-hv-2026-ck1-q05",
+      "questionId": "math11-dng-hv-2026-ck1-q05",
+      "recognition": "Nhận diện hai mặt bên đối diện song song của hình hộp $ABCD.A'B'C'D'$.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Lời giải",
+          "explanation": "Trong hình hộp $ABCD.A'B'C'D'$, mặt bên $(ABA')$ chính là $(ABB'A')$, còn mặt bên đối diện $(DCD')$ chính là $(DCC'D')$. Hai mặt bên đối diện song song nên $(ABA') \\parallel (DCD')$."
+        }
+      ],
+      "finalAnswer": "D"
+    },
+    {
+      "id": "sol-math11-dng-hv-2026-ck1-q06",
+      "questionId": "math11-dng-hv-2026-ck1-q06",
+      "recognition": "Xác định góc phần tư chứa điểm biểu diễn của góc $\\alpha$ trên đường tròn lượng giác.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Lời giải",
+          "explanation": "Với $-\\frac{\\pi}{2} < \\alpha < 0$, điểm biểu diễn của $\\alpha$ nằm ở góc phần tư thứ IV nên hoành độ dương ($\\cos\\alpha > 0$) và tung độ âm ($\\sin\\alpha < 0$)."
+        }
+      ],
+      "finalAnswer": "A"
+    },
+    {
+      "id": "sol-math11-dng-hv-2026-ck1-q07",
+      "questionId": "math11-dng-hv-2026-ck1-q07",
+      "recognition": "Dùng tính chất đường trung bình của tam giác $ABD$ và dấu hiệu đường thẳng song song mặt phẳng.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Lời giải",
+          "explanation": "Vì $I, J$ lần lượt là trung điểm của $AB, AD$ nên $IJ$ là đường trung bình của $\\triangle ABD$, suy ra $IJ \\parallel BD$. Lại có $BD \\subset (BCD)$ và $IJ \\not\\subset (BCD)$ nên $IJ \\parallel (BCD)$."
+        }
+      ],
+      "finalAnswer": "B"
+    },
+    {
+      "id": "sol-math11-dng-hv-2026-ck1-q08",
+      "questionId": "math11-dng-hv-2026-ck1-q08",
+      "recognition": "Tìm ảnh của từng đỉnh $A, B, C'$ qua phép chiếu song song phương $AA'$ lên mặt phẳng $(A'B'C')$.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Lời giải",
+          "explanation": "Qua phép chiếu song song theo phương $AA'$ lên mặt phẳng $(A'B'C')$: điểm $A$ biến thành $A'$; điểm $B$ biến thành $B'$ (do $BB' \\parallel AA'$ và $B' \\in (A'B'C')$); điểm $C'$ thuộc mặt phẳng chiếu $(A'B'C')$ nên biến thành chính nó. Vậy tam giác $ABC'$ biến thành tam giác $A'B'C'$."
+        }
+      ],
+      "finalAnswer": "C"
+    },
+    {
+      "id": "sol-math11-dng-hv-2026-ck1-q09",
+      "questionId": "math11-dng-hv-2026-ck1-q09",
+      "recognition": "Kiểm tra dấu của các công thức cộng lượng giác.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Lời giải",
+          "explanation": "Công thức đúng phải là $\\cos(a + b) = \\cos a\\cos b - \\sin a\\sin b$, nên phương án $\\cos(a + b) = \\sin a\\sin b - \\cos a\\cos b$ là sai."
+        }
+      ],
+      "finalAnswer": "D"
+    },
+    {
+      "id": "sol-math11-dng-hv-2026-ck1-q10",
+      "questionId": "math11-dng-hv-2026-ck1-q10",
+      "recognition": "Nhắc lại các cách xác định duy nhất một mặt phẳng trong không gian.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Lời giải",
+          "explanation": "Hai đường thẳng cắt nhau xác định duy nhất một mặt phẳng. Các phương án còn lại thiếu điều kiện (điểm nằm ngoài đường thẳng, ba điểm không thẳng hàng, bốn điểm đồng phẳng)."
+        }
+      ],
+      "finalAnswer": "C"
+    },
+    {
+      "id": "sol-math11-dng-hv-2026-ck1-q11",
+      "questionId": "math11-dng-hv-2026-ck1-q11",
+      "recognition": "Cộng tần số của tất cả các nhóm có đầu mút trái lớn hơn hoặc bằng $50$.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Lời giải",
+          "explanation": "Số học sinh đạt từ $50$ điểm trở lên là tổng tần số các nhóm $[50; 60)$, $[60; 70)$, $[70; 80)$, $[80; 90)$, $[90; 100]$: $12 + 10 + 6 + 4 + 3 = 35$ (học sinh)."
+        }
+      ],
+      "finalAnswer": "C"
+    },
+    {
+      "id": "sol-math11-dng-hv-2026-ck1-q12",
+      "questionId": "math11-dng-hv-2026-ck1-q12",
+      "recognition": "Xét xem hai đường thẳng $FH$ và $CD$ có đồng phẳng hay không dựa vào mặt phẳng $(SAD)$.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Lời giải",
+          "explanation": "Ta có $FH \\subset (SAD)$ và $CD \\cap (SAD) = \\{D\\}$. Quan sát hình vẽ, $H$ nằm giữa $S$ và $D$ nên $D \\notin FH$. Do đó hai đường thẳng $FH$ và $CD$ không đồng phẳng, tức là chéo nhau."
+        }
+      ],
+      "finalAnswer": "B"
+    },
+    {
+      "id": "sol-math11-dng-hv-2026-ck1-q13",
+      "questionId": "math11-dng-hv-2026-ck1-q13",
+      "recognition": "Sử dụng định lý giao tuyến chứa hai đường song song, tính chất đường trung bình và dấu hiệu hai mặt phẳng song song.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Ý a) — Đúng",
+          "explanation": "Vì $S$ là điểm chung và $O = AC \\cap BD$ cũng là điểm chung của $(SAC)$ và $(SBD)$ nên giao tuyến là đường thẳng $SO$."
+        },
+        {
+          "order": 2,
+          "title": "Ý b) — Sai",
+          "explanation": "Hai mặt phẳng $(SCD)$ và $(SAB)$ có điểm chung $S$ và lần lượt chứa hai đường thẳng song song $CD, AB$. Do đó giao tuyến đi qua $S$ và song song với $AB, CD$ (không phải song song với $BC$)."
+        },
+        {
+          "order": 3,
+          "title": "Ý c) — Đúng",
+          "explanation": "Trong $\\triangle SAD$, $MN$ là đường trung bình nên $MN \\parallel SD \\subset (SCD)$. Trong $\\triangle ABD$, $NO$ là đường trung bình ($N$ là trung điểm $AD$, $O$ là trung điểm $BD$) nên $NO \\parallel AB \\parallel CD \\subset (SCD)$. Vì $MN$ và $NO$ cắt nhau tại $N$ trong $(MNO)$ nên $(MNO) \\parallel (SCD)$."
+        },
+        {
+          "order": 4,
+          "title": "Ý d) — Sai",
+          "explanation": "Trong $\\triangle SAC$, $O$ là trung điểm $AC$ và $M$ là trung điểm $SA$ nên $OM$ là đường trung bình, suy ra $OM \\parallel SC$. Vì $SC \\subset (SBC)$ và $OM \\not\\subset (SBC)$ nên $OM \\parallel (SBC)$, không cắt $(SBC)$."
+        }
+      ],
+      "finalAnswer": "a: Đ; b: S; c: Đ; d: S"
+    },
+    {
+      "id": "sol-math11-dng-hv-2026-ck1-q14",
+      "questionId": "math11-dng-hv-2026-ck1-q14",
+      "recognition": "Tìm tập xác định, tập giá trị hàm số sin và giải phương trình lượng giác cơ bản $\\sin u = -\\frac{\\sqrt{3}}{2}$.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Ý a) — Sai",
+          "explanation": "Vì $-1 \\le \\sin\\left(3x + \\frac{\\pi}{3}\\right) \\le 1$ nên $-2 + \\sqrt{3} \\le f(x) \\le 2 + \\sqrt{3}$. Tập giá trị của hàm số là $[-2 + \\sqrt{3};\\; 2 + \\sqrt{3}]$, khác $[-2; 2]$."
+        },
+        {
+          "order": 2,
+          "title": "Ý b) — Đúng",
+          "explanation": "Hàm số $y = \\sin u$ xác định với mọi $u \\in \\mathbb{R}$, do đó tập xác định của $f(x)$ là $D = \\mathbb{R}$."
+        },
+        {
+          "order": 3,
+          "title": "Ý c) — Sai",
+          "explanation": "Ta có $f(x) = 0 \\Leftrightarrow \\sin\\left(3x + \\frac{\\pi}{3}\\right) = -\\frac{\\sqrt{3}}{2} = \\sin\\left(-\\frac{\\pi}{3}\\right) \\Leftrightarrow 3x + \\frac{\\pi}{3} = -\\frac{\\pi}{3} + k2\\pi$ hoặc $3x + \\frac{\\pi}{3} = \\frac{4\\pi}{3} + k2\\pi$ ($k \\in \\mathbb{Z}$), tức $x = -\\frac{2\\pi}{9} + k\\frac{2\\pi}{3}$ hoặc $x = \\frac{\\pi}{3} + k\\frac{2\\pi}{3}$ ($k \\in \\mathbb{Z}$). Họ nghiệm thứ nhất là $-\\frac{2\\pi}{9} + k\\frac{2\\pi}{3}$, không phải $-\\frac{\\pi}{9} + k\\frac{2\\pi}{3}$."
+        },
+        {
+          "order": 4,
+          "title": "Ý d) — Đúng",
+          "explanation": "Xét $x \\in \\left(0; \\frac{\\pi}{2}\\right)$: với $x = -\\frac{2\\pi}{9} + k\\frac{2\\pi}{3}$, chỉ có $k = 1$ cho $x = \\frac{4\\pi}{9} \\in \\left(0; \\frac{\\pi}{2}\\right)$; với $x = \\frac{\\pi}{3} + k\\frac{2\\pi}{3}$, chỉ có $k = 0$ cho $x = \\frac{\\pi}{3} = \\frac{3\\pi}{9} \\in \\left(0; \\frac{\\pi}{2}\\right)$. Tổng các nghiệm là $\\frac{4\\pi}{9} + \\frac{3\\pi}{9} = \\frac{7\\pi}{9}$."
+        }
+      ],
+      "finalAnswer": "a: S; b: Đ; c: S; d: Đ"
+    },
+    {
+      "id": "sol-math11-dng-hv-2026-ck1-q15",
+      "questionId": "math11-dng-hv-2026-ck1-q15",
+      "recognition": "Mô hình hóa tiền thuê nhà hằng năm bằng cấp số nhân với $u_1 = 120$, công bội $q = 1,04$ và tính tổng $S_5$.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Lời giải",
+          "explanation": "Tiền thuê nhà mỗi năm lập thành một cấp số nhân có số hạng đầu $u_1 = 120$ (triệu đồng) và công bội $q = 1 + 0,04 = 1,04$. Tổng số tiền sau $5$ năm là $S_5 = u_1 \\cdot \\frac{q^5 - 1}{q - 1} = 120 \\cdot \\frac{1,04^5 - 1}{1,04 - 1} = 3000 \\cdot (1,04^5 - 1) \\approx 649,96$ (triệu đồng). Làm tròn đến hàng đơn vị được $650$ (triệu đồng)."
+        }
+      ],
+      "finalAnswer": "650"
+    },
+    {
+      "id": "sol-math11-dng-hv-2026-ck1-q16",
+      "questionId": "math11-dng-hv-2026-ck1-q16",
+      "recognition": "Áp dụng công thức tính trung vị của mẫu số liệu ghép nhóm $M_e = u_m + \\frac{\\frac{n}{2} - C}{n_m}(u_{m+1} - u_m)$.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Lời giải",
+          "explanation": "Cỡ mẫu $n = 12 + 24 + 30 + 20 + 12 + 2 = 100$, suy ra $\\frac{n}{2} = 50$. Tần số tích lũy đến hết nhóm $[30; 60)$ là $C = 12 + 24 = 36$, đến hết nhóm $[60; 90)$ là $36 + 30 = 66$. Do $36 < 50 \\le 66$ nên nhóm chứa trung vị là $[60; 90)$ với $u_m = 60$, $n_m = 30$, $u_{m+1} - u_m = 30$. Suy ra $M_e = 60 + \\frac{50 - 36}{30} \\cdot 30 = 60 + 14 = 74$."
+        }
+      ],
+      "finalAnswer": "74"
+    },
+    {
+      "id": "sol-math11-dng-hv-2026-ck1-q17",
+      "questionId": "math11-dng-hv-2026-ck1-q17",
+      "recognition": "Tìm giao điểm $I = AM \\cap (SBD)$ thông qua giao tuyến $SO = (SAC) \\cap (SBD)$ và nhận xét $I$ là trọng tâm $\\triangle SAC$.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Lời giải",
+          "explanation": "Gọi $O = AC \\cap BD$. Khi đó $(SAC) \\cap (SBD) = SO$, nên trong mặt phẳng $(SAC)$ ta có $I = AM \\cap SO$. Vì $O$ là trung điểm $AC$ và $M$ là trung điểm $SC$ nên $SO$ và $AM$ là hai đường trung tuyến của $\\triangle SAC$. Suy ra $I$ là trọng tâm $\\triangle SAC$, do đó $\\frac{IA}{AM} = \\frac{2}{3} \\Rightarrow \\frac{IA}{IM} = 2$."
+        }
+      ],
+      "finalAnswer": "2"
+    },
+    {
+      "id": "sol-math11-dng-hv-2026-ck1-q18",
+      "questionId": "math11-dng-hv-2026-ck1-q18",
+      "recognition": "Xét dấu của giới hạn đa thức khi $x \\to -\\infty$ theo các trường hợp $a = 0$, $a > 0$, $a < 0$.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Lời giải",
+          "explanation": "Nếu $a = 0$: $\\lim_{x \\to -\\infty} (3x^2 - 4) = +\\infty$ (không thỏa mãn). Nếu $a \\ne 0$: $\\lim_{x \\to -\\infty} (2ax^3 + 3x^2 + ax - 4) = \\lim_{x \\to -\\infty} x^3\\left(2a + \\frac{3}{x} + \\frac{a}{x^2} - \\frac{4}{x^3}\\right)$. Vì $\\lim_{x \\to -\\infty} x^3 = -\\infty$ nên giới hạn đã cho bằng $-\\infty$ khi và chỉ khi $2a > 0 \\Leftrightarrow a > 0$. Kết hợp $a \\in \\mathbb{Z} \\cap [-20; 20]$ được $a \\in \\{1; 2; \\dots; 20\\}$, gồm $20$ giá trị."
+        }
+      ],
+      "finalAnswer": "20"
+    },
+    {
+      "id": "sol-math11-dng-hv-2026-ck1-q19",
+      "questionId": "math11-dng-hv-2026-ck1-q19",
+      "recognition": "Chia cả tử và mẫu cho $n$ ở câu a; xét giới hạn tử, mẫu và dấu của mẫu khi $x \\to 3^-$ ở câu b.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Ý a) (0,5 điểm)",
+          "explanation": "Ta có $\\lim_{n \\to +\\infty} \\left(\\frac{3n + \\sqrt{9n^2 - 2n}}{2n + 1}\\right) = \\lim_{n \\to +\\infty} \\frac{3n + n\\sqrt{9 - \\frac{2}{n}}}{2n + 1} = \\lim_{n \\to +\\infty} \\frac{3 + \\sqrt{9 - \\frac{2}{n}}}{2 + \\frac{1}{n}} = \\frac{3 + 3}{2} = 3$."
+        },
+        {
+          "order": 2,
+          "title": "Ý b) (0,5 điểm)",
+          "explanation": "Vì $\\lim_{x \\to 3^-} (x - 5) = -2 < 0$, $\\lim_{x \\to 3^-} (x - 3) = 0$ và $x \\to 3^- \\Rightarrow x - 3 < 0$, nên $\\lim_{x \\to 3^-} \\frac{x - 5}{x - 3} = +\\infty$."
+        }
+      ],
+      "finalAnswer": "a) $3$; b) $+\\infty$.",
+      "rubric": [
+        {
+          "id": "hv26-tl1a1",
+          "description": "Đưa $n$ ra ngoài căn đúng: $\\lim_{n \\to +\\infty} \\frac{3n + n\\sqrt{9 - \\frac{2}{n}}}{2n + 1}$",
+          "points": 0.25,
+          "evidence": [
+            "sqrt(9 - 2/n)"
+          ]
+        },
+        {
+          "id": "hv26-tl1a2",
+          "description": "Chia tử và mẫu cho $n$, tính đúng kết quả bằng $3$",
+          "points": 0.25,
+          "evidence": [
+            "3"
+          ]
+        },
+        {
+          "id": "hv26-tl1b1",
+          "description": "Chỉ ra đủ $\\lim_{x \\to 3^-}(x - 5) = -2$, $\\lim_{x \\to 3^-}(x - 3) = 0$ và $x - 3 < 0$ khi $x \\to 3^-$",
+          "points": 0.25,
+          "evidence": [
+            "-2",
+            "x - 3 < 0"
+          ]
+        },
+        {
+          "id": "hv26-tl1b2",
+          "description": "Kết luận đúng $\\lim_{x \\to 3^-} \\frac{x - 5}{x - 3} = +\\infty$",
+          "points": 0.25,
+          "evidence": [
+            "+infty"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sol-math11-dng-hv-2026-ck1-q20",
+      "questionId": "math11-dng-hv-2026-ck1-q20",
+      "recognition": "Dùng điều kiện liên tục tại $x = 0$: $\\lim_{x \\to 0^-} f(x) = \\lim_{x \\to 0^+} f(x) = f(0)$ và nhân lượng liên hợp để khử dạng vô định $\\frac{0}{0}$.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Tập xác định, $f(0)$ và giới hạn trái (0,25 điểm)",
+          "explanation": "Tập xác định: $D = \\mathbb{R}$ (vì với $x > 0$, $m^2 x + 4 \\ge 4 > 0$ với mọi $m \\in \\mathbb{R}$). Ta có $f(0) = 0^2 + 1 = 1$ và $\\lim_{x \\to 0^-} f(x) = \\lim_{x \\to 0^-} (x^2 + 1) = 1$."
+        },
+        {
+          "order": 2,
+          "title": "Tính giới hạn phải (0,25 điểm)",
+          "explanation": "Ta có $\\lim_{x \\to 0^+} f(x) = \\lim_{x \\to 0^+} \\frac{\\sqrt{m^2 x + 4} - 2}{x} = \\lim_{x \\to 0^+} \\frac{m^2 x}{x\\left(\\sqrt{m^2 x + 4} + 2\\right)} = \\lim_{x \\to 0^+} \\frac{m^2}{\\sqrt{m^2 x + 4} + 2} = \\frac{m^2}{4}$."
+        },
+        {
+          "order": 3,
+          "title": "Điều kiện liên tục và kết luận (0,5 điểm)",
+          "explanation": "Để hàm số $f(x)$ liên tục tại $x = 0$ thì $\\lim_{x \\to 0^-} f(x) = \\lim_{x \\to 0^+} f(x) = f(0) \\Rightarrow \\frac{m^2}{4} = 1 \\Leftrightarrow m^2 = 4 \\Leftrightarrow m = \\pm 2$."
+        }
+      ],
+      "finalAnswer": "$m = \\pm 2$.",
+      "rubric": [
+        {
+          "id": "hv26-tl2a",
+          "description": "Nêu tập xác định $D = \\mathbb{R}$ và tính đúng $f(0) = 1$, $\\lim_{x \\to 0^-} f(x) = 1$",
+          "points": 0.25,
+          "evidence": [
+            "f(0) = 1",
+            "lim trái = 1"
+          ]
+        },
+        {
+          "id": "hv26-tl2b",
+          "description": "Nhân lượng liên hợp và tính đúng $\\lim_{x \\to 0^+} f(x) = \\frac{m^2}{4}$",
+          "points": 0.25,
+          "evidence": [
+            "m^2/4"
+          ]
+        },
+        {
+          "id": "hv26-tl2c",
+          "description": "Nêu đúng điều kiện liên tục tại $x = 0$: $\\lim_{x \\to 0^-} f(x) = \\lim_{x \\to 0^+} f(x) = f(0)$",
+          "points": 0.25,
+          "evidence": [
+            "liên tục tại x = 0"
+          ]
+        },
+        {
+          "id": "hv26-tl2d",
+          "description": "Giải $\\frac{m^2}{4} = 1$ và kết luận đúng $m = \\pm 2$",
+          "points": 0.25,
+          "evidence": [
+            "m = 2",
+            "m = -2"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sol-math11-dng-hv-2026-ck1-q21",
+      "questionId": "math11-dng-hv-2026-ck1-q21",
+      "recognition": "Dùng định lý Thalès đảo trong $\\triangle BMD$ cho câu a và định lý giao tuyến chứa hai đường song song $AB \\parallel CD$ cho câu b.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Ý a) (0,5 điểm)",
+          "explanation": "Gọi $M$ là trung điểm của $SA$. Vì $G$ là trọng tâm $\\triangle SAB$ nên $BG$ đi qua $M$ và $\\frac{BG}{BM} = \\frac{2}{3}$. Mặt khác, do $AB \\parallel CD$ nên $\\triangle OAB \\sim \\triangle OCD \\Rightarrow \\frac{OB}{OD} = \\frac{AB}{CD} = 2 \\Rightarrow \\frac{OB}{BD} = \\frac{2}{3}$. Xét $\\triangle BMD$ có $\\frac{OB}{BD} = \\frac{BG}{BM} = \\frac{2}{3}$, theo định lý Thalès đảo suy ra $OG \\parallel MD$. Mà $MD \\subset (SAD)$ và $OG \\not\\subset (SAD)$ nên $OG \\parallel (SAD)$. (Lưu ý: bản in hướng dẫn chấm gốc viết nhầm tỉ số đảo thành $\\frac{BM}{BG} = \\frac{2}{3}$; hệ thống đã chuẩn hóa lại là $\\frac{BG}{BM} = \\frac{2}{3}$.)"
+        },
+        {
+          "order": 2,
+          "title": "Ý b) (0,5 điểm)",
+          "explanation": "Ta có $S$ là điểm chung của hai mặt phẳng $(SAB)$ và $(SCD)$. Vì $AB \\subset (SAB)$, $CD \\subset (SCD)$ và $AB \\parallel CD$ nên giao tuyến $(SAB) \\cap (SCD) = Sx$ với $Sx \\parallel AB \\parallel CD$. Trong mặt phẳng $(SAB)$, gọi $I = Sx \\cap BG$ ($BG$ cắt $Sx$ vì $BG$ cắt $SA$ tại $M$ nên không song song với $AB$). Khi đó $I \\in BG$ và $I \\in Sx \\subset (SCD)$, suy ra $I = BG \\cap (SCD)$."
+        }
+      ],
+      "finalAnswer": "a) $OG \\parallel MD \\subset (SAD) \\Rightarrow OG \\parallel (SAD)$ (với $M$ là trung điểm $SA$); b) $I = Sx \\cap BG$ trong $(SAB)$, với $Sx = (SAB) \\cap (SCD)$ ($Sx \\parallel AB \\parallel CD$).",
+      "rubric": [
+        {
+          "id": "hv26-tl3a1",
+          "description": "Gọi $M$ là trung điểm $SA$, lập đúng $\\frac{BG}{BM} = \\frac{2}{3}$ và $\\frac{OB}{BD} = \\frac{2}{3}$",
+          "points": 0.25,
+          "evidence": [
+            "BG/BM = 2/3",
+            "OB/BD = 2/3"
+          ]
+        },
+        {
+          "id": "hv26-tl3a2",
+          "description": "Áp dụng định lý Thalès đảo trong $\\triangle BMD$ suy ra $OG \\parallel MD$, kết luận $OG \\parallel (SAD)$",
+          "points": 0.25,
+          "evidence": [
+            "OG // MD",
+            "OG // (SAD)"
+          ]
+        },
+        {
+          "id": "hv26-tl3b1",
+          "description": "Xác định đúng giao tuyến $(SAB) \\cap (SCD) = Sx$ với $Sx \\parallel AB \\parallel CD$",
+          "points": 0.25,
+          "evidence": [
+            "Sx // AB // CD"
+          ]
+        },
+        {
+          "id": "hv26-tl3b2",
+          "description": "Trong $(SAB)$ gọi $I = Sx \\cap BG$ và lập luận đúng $I = BG \\cap (SCD)$",
+          "points": 0.25,
+          "evidence": [
+            "I = Sx giao BG"
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -11,7 +11,7 @@ import { aiService } from '@/services/aiService';
 import { authService } from '@/services/authService';
 import { calculateExamAnalysis, calculateTopicAnalysis } from '../../utils/examAnalysis';
 import { formatAnswerForDisplay, isOpenEndedConstructedQuestion } from '@/utils/answerValidator';
-import { formatTime, formatExamDocumentHeadline } from '../../utils/examFormatters';
+import { formatTime, formatExamDocumentHeadline, parseChoiceOption, type RawChoiceOption } from '../../utils/examFormatters';
 import type { LocalProofImage } from '@/utils/proofImages';
 import { cn } from '@/utils/cn';
 import { ZALO_COMMUNITY_NAME, ZALO_COMMUNITY_URL } from '@/utils/community';
@@ -906,8 +906,8 @@ export const ExamResultView: React.FC<ExamResultViewProps> = ({
                     {/* Multiple Choice Options */}
                     {q.options && q.options.length > 0 && (
                       <div className="grid grid-cols-1 sm:grid-cols-2 gap-2.5 mt-2">
-                        {q.options.map((opt: string, i: number) => {
-                          const optLetter = opt.charAt(0);
+                        {(q.options as unknown as RawChoiceOption[]).map((opt, i: number) => {
+                          const { letter: optLetter, text: optText } = parseChoiceOption(opt, i);
                           const isCorrectOpt = optLetter === q.correctAnswer;
                           const isUserSelected = attempt?.userAnswer === optLetter;
 
@@ -923,7 +923,7 @@ export const ExamResultView: React.FC<ExamResultViewProps> = ({
                               key={i}
                               className={`p-3 rounded-xl text-xs font-semibold border flex items-center justify-between transition-all ${optStyle}`}
                             >
-                              <span className="flex-1"><LatexRenderer text={opt} /></span>
+                              <span className="flex-1"><LatexRenderer text={`${optLetter}. ${optText}`} /></span>
                               {isCorrectOpt && (
                                 <span className="text-[10px] bg-emerald-100 dark:bg-emerald-950 text-emerald-700 dark:text-emerald-300 px-2 py-0.5 rounded-full font-extrabold uppercase shrink-0 ml-2">
                                   Đáp án đúng

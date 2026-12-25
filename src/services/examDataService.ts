@@ -19,6 +19,7 @@ import type {
   SubjectCode,
 } from '@/types';
 import { resolveR2AssetUrl } from '@/utils/r2Assets';
+import { normalizeChoiceOptions, type RawChoiceOption } from '@/features/exam-engine/utils/examFormatters';
 
 const GLOBAL_INDEX_STORAGE_KEY = 'ez_exams_global_index_v1';
 const COURSE_INDEX_STORAGE_PREFIX = 'ez_exams_course_index_v1_';
@@ -176,7 +177,11 @@ class ExamDataServiceClass {
     this.memoryPackages.set(pkg.exam.id, pkg);
     const qMap = this.getCourseQuestionMap(courseKey);
     for (const q of pkg.questions) {
-      qMap.set(q.id, q);
+      const normalizedOptions = normalizeChoiceOptions(q.options as unknown as RawChoiceOption[] | undefined);
+      const normalizedQuestion = normalizedOptions && normalizedOptions !== q.options
+        ? { ...q, options: normalizedOptions }
+        : q;
+      qMap.set(q.id, normalizedQuestion);
     }
     const sMap = this.getCourseSolutionMap(courseKey);
     for (const s of pkg.solutions) {

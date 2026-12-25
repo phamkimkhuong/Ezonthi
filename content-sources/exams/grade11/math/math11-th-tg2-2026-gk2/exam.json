@@ -1,0 +1,1483 @@
+{
+  "schemaVersion": "1.0.0",
+  "exam": {
+    "id": "math11-th-tg2-2026-gk2",
+    "subjectId": "math",
+    "title": "Kiểm tra Giữa học kỳ II",
+    "duration": 90,
+    "kind": "midterm",
+    "semester": 2,
+    "focus": "mixed",
+    "province": "Thanh Hóa",
+    "sourceOrganization": "THPT Tĩnh Gia 2",
+    "academicYear": "2025–2026",
+    "examOrigin": "official_reference",
+    "seriesOrder": 11,
+    "scopeTopicIds": [
+      "math11-t06",
+      "math11-t07"
+    ],
+    "totalPoints": 10,
+    "formCode": "123",
+    "blueprintId": "math11-blueprint-th-tg2-2026-gk2",
+    "assessmentVersion": "1.0.0",
+    "resultReleasePolicy": "after_submit",
+    "sourceDocuments": [
+      {
+        "id": "page-1",
+        "label": "Trang 1",
+        "path": "exams/grade11/math/math11-th-tg2-2026-gk2/page-1.webp",
+        "kind": "exam_page",
+        "pageNumber": 1
+      },
+      {
+        "id": "page-2",
+        "label": "Trang 2",
+        "path": "exams/grade11/math/math11-th-tg2-2026-gk2/page-2.webp",
+        "kind": "exam_page",
+        "pageNumber": 2
+      },
+      {
+        "id": "page-3",
+        "label": "Trang 3",
+        "path": "exams/grade11/math/math11-th-tg2-2026-gk2/page-3.webp",
+        "kind": "exam_page",
+        "pageNumber": 3
+      },
+      {
+        "id": "page-4",
+        "label": "Trang 4",
+        "path": "exams/grade11/math/math11-th-tg2-2026-gk2/page-4.webp",
+        "kind": "exam_page",
+        "pageNumber": 4
+      }
+    ],
+    "instructions": [
+      "Đề kiểm tra Giữa học kỳ II năm học 2025–2026 của Trường THPT Tĩnh Gia 2 (Thanh Hóa) – Mã đề 123 (Tự luận Đề 1 / Đề A).",
+      "Cấu trúc gồm 4 phần: Phần I (12 câu nhiều lựa chọn, 3,0đ); Phần II (2 câu Đúng/Sai, 2,0đ); Phần III (4 câu trả lời ngắn, 2,0đ); Phần IV (3 câu Tự luận, 3,0đ — đối chiếu đáp án và tự chấm theo hướng dẫn chấm).",
+      "Thời gian làm bài 90 phút, không kể thời gian phát đề."
+    ],
+    "questionIds": [
+      "math11-th-tg2-2026-gk2-q01",
+      "math11-th-tg2-2026-gk2-q02",
+      "math11-th-tg2-2026-gk2-q03",
+      "math11-th-tg2-2026-gk2-q04",
+      "math11-th-tg2-2026-gk2-q05",
+      "math11-th-tg2-2026-gk2-q06",
+      "math11-th-tg2-2026-gk2-q07",
+      "math11-th-tg2-2026-gk2-q08",
+      "math11-th-tg2-2026-gk2-q09",
+      "math11-th-tg2-2026-gk2-q10",
+      "math11-th-tg2-2026-gk2-q11",
+      "math11-th-tg2-2026-gk2-q12",
+      "math11-th-tg2-2026-gk2-q13",
+      "math11-th-tg2-2026-gk2-q14",
+      "math11-th-tg2-2026-gk2-q15",
+      "math11-th-tg2-2026-gk2-q16",
+      "math11-th-tg2-2026-gk2-q17",
+      "math11-th-tg2-2026-gk2-q18",
+      "math11-th-tg2-2026-gk2-q19",
+      "math11-th-tg2-2026-gk2-q20",
+      "math11-th-tg2-2026-gk2-q21"
+    ],
+    "createdAt": "2026-12-25T12:00:00.000Z",
+    "dataSource": "r2",
+    "externalDataPath": "exams/grade11/math/math11-th-tg2-2026-gk2/exam.json"
+  },
+  "blueprint": {
+    "id": "math11-blueprint-th-tg2-2026-gk2",
+    "subjectId": "math",
+    "title": "Kiểm tra Giữa học kỳ II – THPT Tĩnh Gia 2 (2025–2026)",
+    "kind": "midterm",
+    "focus": "mixed",
+    "duration": 90,
+    "totalPoints": 10,
+    "scopeTopicIds": [
+      "math11-t06",
+      "math11-t07"
+    ],
+    "topicWeights": {
+      "math11-t06": 0.6,
+      "math11-t07": 0.4
+    },
+    "outcomeIds": [],
+    "competencyWeights": {
+      "mathematical_reasoning": 0.25,
+      "mathematical_problem_solving": 0.7,
+      "mathematical_modeling": 0.05
+    },
+    "difficultyWeights": {
+      "easy": 0.35,
+      "medium": 0.55,
+      "hard": 0.1
+    },
+    "sections": [
+      {
+        "id": "mcq",
+        "title": "Phần I. Trắc nghiệm nhiều lựa chọn",
+        "itemCount": 12,
+        "points": 3,
+        "responseType": "multiple_choice"
+      },
+      {
+        "id": "tf",
+        "title": "Phần II. Trắc nghiệm Đúng/Sai",
+        "itemCount": 2,
+        "points": 2,
+        "responseType": "true_false_cluster"
+      },
+      {
+        "id": "short",
+        "title": "Phần III. Trả lời ngắn",
+        "itemCount": 4,
+        "points": 2,
+        "responseType": "short_answer"
+      },
+      {
+        "id": "essay",
+        "title": "Phần IV. Tự luận",
+        "itemCount": 3,
+        "points": 3,
+        "responseType": "constructed_response"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "math11-th-tg2-2026-gk2-q01",
+      "subjectId": "math",
+      "topicId": "math11-t07",
+      "questionTypeId": "math11-qt23",
+      "content": "Cho hình chóp $S.ABCD$ có đáy là hình vuông, cạnh bên $SA$ vuông góc với đáy $(ABCD)$. Khi đó $AB$ vuông góc với mặt phẳng nào?",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Thanh Hóa",
+      "year": 2026,
+      "responseType": "single_choice",
+      "points": 0.25,
+      "outcomeIds": [],
+      "competency": "mathematical_reasoning",
+      "cognitiveLevel": "recognition",
+      "estimatedSeconds": 60,
+      "options": [
+        {
+          "id": "A",
+          "text": "$(SAC)$."
+        },
+        {
+          "id": "B",
+          "text": "$(ABCD)$."
+        },
+        {
+          "id": "C",
+          "text": "$(SAD)$."
+        },
+        {
+          "id": "D",
+          "text": "$(SBC)$."
+        }
+      ],
+      "correctAnswer": "C",
+      "acceptedAnswers": [
+        "C",
+        "c"
+      ],
+      "validatorType": "choice",
+      "media": [
+        {
+          "id": "math11-th-tg2-2026-gk2-q01-pyramid",
+          "type": "diagram",
+          "src": "exams/grade11/math/math11-th-tg2-2026-gk2/diagrams/q01-pyramid.webp",
+          "alt": "Hình chóp S.ABCD có đáy ABCD là hình vuông và cạnh bên SA vuông góc với đáy",
+          "caption": "Hình minh họa Phần I Câu 1",
+          "width": 276,
+          "height": 178
+        }
+      ]
+    },
+    {
+      "id": "math11-th-tg2-2026-gk2-q02",
+      "subjectId": "math",
+      "topicId": "math11-t06",
+      "questionTypeId": "math11-qt20",
+      "content": "Tập xác định của hàm số $y = \\log_3(x - 3)$ là",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Thanh Hóa",
+      "year": 2026,
+      "responseType": "single_choice",
+      "points": 0.25,
+      "outcomeIds": [],
+      "competency": "mathematical_reasoning",
+      "cognitiveLevel": "recognition",
+      "estimatedSeconds": 45,
+      "options": [
+        {
+          "id": "A",
+          "text": "$(-\\infty; 3)$."
+        },
+        {
+          "id": "B",
+          "text": "$(3; +\\infty)$."
+        },
+        {
+          "id": "C",
+          "text": "$[3; +\\infty)$."
+        },
+        {
+          "id": "D",
+          "text": "$(-\\infty; 3]$."
+        }
+      ],
+      "correctAnswer": "B",
+      "acceptedAnswers": [
+        "B",
+        "b"
+      ],
+      "validatorType": "choice"
+    },
+    {
+      "id": "math11-th-tg2-2026-gk2-q03",
+      "subjectId": "math",
+      "topicId": "math11-t07",
+      "questionTypeId": "math11-qt25",
+      "content": "Cho hình hộp $ABCD.A'B'C'D'$ có $AA' \\perp (ABCD)$. Mặt phẳng $(ABB'A')$ vuông góc với mặt phẳng nào?",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Thanh Hóa",
+      "year": 2026,
+      "responseType": "single_choice",
+      "points": 0.25,
+      "outcomeIds": [],
+      "competency": "mathematical_reasoning",
+      "cognitiveLevel": "recognition",
+      "estimatedSeconds": 60,
+      "options": [
+        {
+          "id": "A",
+          "text": "$(ACC'A')$."
+        },
+        {
+          "id": "B",
+          "text": "$(BCC'B')$."
+        },
+        {
+          "id": "C",
+          "text": "$(ABCD)$."
+        },
+        {
+          "id": "D",
+          "text": "$(ADD'A')$."
+        }
+      ],
+      "correctAnswer": "C",
+      "acceptedAnswers": [
+        "C",
+        "c"
+      ],
+      "validatorType": "choice",
+      "media": [
+        {
+          "id": "math11-th-tg2-2026-gk2-q03-box",
+          "type": "diagram",
+          "src": "exams/grade11/math/math11-th-tg2-2026-gk2/diagrams/q03-box.webp",
+          "alt": "Hình hộp ABCD.A'B'C'D' có cạnh bên AA' vuông góc với đáy ABCD",
+          "caption": "Hình minh họa Phần I Câu 3",
+          "width": 256,
+          "height": 206
+        }
+      ]
+    },
+    {
+      "id": "math11-th-tg2-2026-gk2-q04",
+      "subjectId": "math",
+      "topicId": "math11-t06",
+      "questionTypeId": "math11-qt18",
+      "content": "Biểu thức $x^2 \\cdot \\sqrt[5]{x}$ với $x > 0$ viết dưới dạng luỹ thừa với số mũ hữu tỷ là",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Thanh Hóa",
+      "year": 2026,
+      "responseType": "single_choice",
+      "points": 0.25,
+      "outcomeIds": [],
+      "competency": "mathematical_reasoning",
+      "cognitiveLevel": "recognition",
+      "estimatedSeconds": 45,
+      "options": [
+        {
+          "id": "A",
+          "text": "$x^{\\frac{7}{5}}$."
+        },
+        {
+          "id": "B",
+          "text": "$x^{\\frac{4}{5}}$."
+        },
+        {
+          "id": "C",
+          "text": "$x^{\\frac{6}{5}}$."
+        },
+        {
+          "id": "D",
+          "text": "$x^{\\frac{11}{5}}$."
+        }
+      ],
+      "correctAnswer": "D",
+      "acceptedAnswers": [
+        "D",
+        "d"
+      ],
+      "validatorType": "choice"
+    },
+    {
+      "id": "math11-th-tg2-2026-gk2-q05",
+      "subjectId": "math",
+      "topicId": "math11-t06",
+      "questionTypeId": "math11-qt18",
+      "content": "Rút gọn biểu thức $Q = b^{\\frac{5}{3}} : \\sqrt[3]{b}$ với $b > 0$.",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Thanh Hóa",
+      "year": 2026,
+      "responseType": "single_choice",
+      "points": 0.25,
+      "outcomeIds": [],
+      "competency": "mathematical_reasoning",
+      "cognitiveLevel": "recognition",
+      "estimatedSeconds": 45,
+      "options": [
+        {
+          "id": "A",
+          "text": "$Q = b^{\\frac{5}{9}}$."
+        },
+        {
+          "id": "B",
+          "text": "$Q = b^2$."
+        },
+        {
+          "id": "C",
+          "text": "$Q = b^{\\frac{4}{3}}$."
+        },
+        {
+          "id": "D",
+          "text": "$Q = b^{-\\frac{4}{3}}$."
+        }
+      ],
+      "correctAnswer": "C",
+      "acceptedAnswers": [
+        "C",
+        "c"
+      ],
+      "validatorType": "choice"
+    },
+    {
+      "id": "math11-th-tg2-2026-gk2-q06",
+      "subjectId": "math",
+      "topicId": "math11-t06",
+      "questionTypeId": "math11-qt19",
+      "content": "Với $a$ là số thực dương tùy ý, $\\log_2(16a) - \\log_2(2a)$ bằng",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Thanh Hóa",
+      "year": 2026,
+      "responseType": "single_choice",
+      "points": 0.25,
+      "outcomeIds": [],
+      "competency": "mathematical_reasoning",
+      "cognitiveLevel": "recognition",
+      "estimatedSeconds": 45,
+      "options": [
+        {
+          "id": "A",
+          "text": "$3$."
+        },
+        {
+          "id": "B",
+          "text": "$4$."
+        },
+        {
+          "id": "C",
+          "text": "$\\log_2(4a)$."
+        },
+        {
+          "id": "D",
+          "text": "$\\log_2(8a)$."
+        }
+      ],
+      "correctAnswer": "A",
+      "acceptedAnswers": [
+        "A",
+        "a"
+      ],
+      "validatorType": "choice"
+    },
+    {
+      "id": "math11-th-tg2-2026-gk2-q07",
+      "subjectId": "math",
+      "topicId": "math11-t07",
+      "questionTypeId": "math11-qt23",
+      "content": "Cho hình chóp $S.ABCD$ có đáy là hình thoi tâm $O$ và $SA = SC$, $SB = SD$. Trong các mệnh đề sau mệnh đề nào **sai**?",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Thanh Hóa",
+      "year": 2026,
+      "responseType": "single_choice",
+      "points": 0.25,
+      "outcomeIds": [],
+      "competency": "mathematical_reasoning",
+      "cognitiveLevel": "understanding",
+      "estimatedSeconds": 60,
+      "options": [
+        {
+          "id": "A",
+          "text": "$AC \\perp SO$."
+        },
+        {
+          "id": "B",
+          "text": "$BD \\perp SO$."
+        },
+        {
+          "id": "C",
+          "text": "$BD \\perp AC$."
+        },
+        {
+          "id": "D",
+          "text": "$AB \\perp BC$."
+        }
+      ],
+      "correctAnswer": "D",
+      "acceptedAnswers": [
+        "D",
+        "d"
+      ],
+      "validatorType": "choice",
+      "media": [
+        {
+          "id": "math11-th-tg2-2026-gk2-q07-rhombus-pyramid",
+          "type": "diagram",
+          "src": "exams/grade11/math/math11-th-tg2-2026-gk2/diagrams/q07-rhombus-pyramid.webp",
+          "alt": "Hình chóp S.ABCD có đáy ABCD là hình thoi tâm O và đường cao SO",
+          "caption": "Hình minh họa Phần I Câu 7",
+          "width": 264,
+          "height": 204
+        }
+      ]
+    },
+    {
+      "id": "math11-th-tg2-2026-gk2-q08",
+      "subjectId": "math",
+      "topicId": "math11-t06",
+      "questionTypeId": "math11-qt19",
+      "content": "Cho các số thực dương $a, b$ khác $1$. Khẳng định nào sau đây **sai**?",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Thanh Hóa",
+      "year": 2026,
+      "responseType": "single_choice",
+      "points": 0.25,
+      "outcomeIds": [],
+      "competency": "mathematical_reasoning",
+      "cognitiveLevel": "recognition",
+      "estimatedSeconds": 45,
+      "options": [
+        {
+          "id": "A",
+          "text": "$\\log_a(b^2) = 2\\log_a b$."
+        },
+        {
+          "id": "B",
+          "text": "$\\log_a b = -\\log_b a$."
+        },
+        {
+          "id": "C",
+          "text": "$\\log_{a^3} b = \\frac{1}{3}\\log_a b$."
+        },
+        {
+          "id": "D",
+          "text": "$\\log_a b \\cdot \\log_b a = 1$."
+        }
+      ],
+      "correctAnswer": "B",
+      "acceptedAnswers": [
+        "B",
+        "b"
+      ],
+      "validatorType": "choice"
+    },
+    {
+      "id": "math11-th-tg2-2026-gk2-q09",
+      "subjectId": "math",
+      "topicId": "math11-t06",
+      "questionTypeId": "math11-qt19",
+      "content": "Cho $a, b, x$ là các số thực dương thỏa mãn: $\\log_2 x = 5\\log_2 a + 4\\log_2 b$, khi đó $x$ bằng:",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Thanh Hóa",
+      "year": 2026,
+      "responseType": "single_choice",
+      "points": 0.25,
+      "outcomeIds": [],
+      "competency": "mathematical_problem_solving",
+      "cognitiveLevel": "understanding",
+      "estimatedSeconds": 60,
+      "options": [
+        {
+          "id": "A",
+          "text": "$a^5 \\cdot b^4$."
+        },
+        {
+          "id": "B",
+          "text": "$a^4 \\cdot b^5$."
+        },
+        {
+          "id": "C",
+          "text": "$5a + 4b$."
+        },
+        {
+          "id": "D",
+          "text": "$4a + 5b$."
+        }
+      ],
+      "correctAnswer": "A",
+      "acceptedAnswers": [
+        "A",
+        "a"
+      ],
+      "validatorType": "choice"
+    },
+    {
+      "id": "math11-th-tg2-2026-gk2-q10",
+      "subjectId": "math",
+      "topicId": "math11-t07",
+      "questionTypeId": "math11-qt22",
+      "content": "Cho hình lăng trụ tam giác đều $ABC.A'B'C'$ có $M$ là trung điểm cạnh $BC$. Trong các khẳng định sau, khẳng định nào **đúng**?",
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "Thanh Hóa",
+      "year": 2026,
+      "responseType": "single_choice",
+      "points": 0.25,
+      "outcomeIds": [],
+      "competency": "mathematical_reasoning",
+      "cognitiveLevel": "understanding",
+      "estimatedSeconds": 75,
+      "options": [
+        {
+          "id": "A",
+          "text": "$AB \\perp A'M$."
+        },
+        {
+          "id": "B",
+          "text": "$AA' \\perp BC$."
+        },
+        {
+          "id": "C",
+          "text": "$AC \\perp A'M$."
+        },
+        {
+          "id": "D",
+          "text": "$CC' \\perp A'B$."
+        }
+      ],
+      "correctAnswer": "B",
+      "acceptedAnswers": [
+        "B",
+        "b"
+      ],
+      "validatorType": "choice",
+      "media": [
+        {
+          "id": "math11-th-tg2-2026-gk2-q10-prism",
+          "type": "diagram",
+          "src": "exams/grade11/math/math11-th-tg2-2026-gk2/diagrams/q10-prism.webp",
+          "alt": "Hình lăng trụ tam giác đều ABC.A'B'C' với M là trung điểm cạnh BC",
+          "caption": "Hình minh họa Phần I Câu 10",
+          "width": 209,
+          "height": 206
+        }
+      ]
+    },
+    {
+      "id": "math11-th-tg2-2026-gk2-q11",
+      "subjectId": "math",
+      "topicId": "math11-t07",
+      "questionTypeId": "math11-qt23",
+      "content": "Cho hình chóp $S.ABC$ có đáy $ABC$ là tam giác vuông tại $B$, $SA$ vuông góc với mặt phẳng $(ABC)$, $AH$ là đường cao trong tam giác $SAB$. Đường thẳng $BC$ vuông góc với mặt phẳng nào?",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Thanh Hóa",
+      "year": 2026,
+      "responseType": "single_choice",
+      "points": 0.25,
+      "outcomeIds": [],
+      "competency": "mathematical_reasoning",
+      "cognitiveLevel": "understanding",
+      "estimatedSeconds": 60,
+      "options": [
+        {
+          "id": "A",
+          "text": "$(SAC)$."
+        },
+        {
+          "id": "B",
+          "text": "$(AHC)$."
+        },
+        {
+          "id": "C",
+          "text": "$(SBC)$."
+        },
+        {
+          "id": "D",
+          "text": "$(SAB)$."
+        }
+      ],
+      "correctAnswer": "D",
+      "acceptedAnswers": [
+        "D",
+        "d"
+      ],
+      "validatorType": "choice",
+      "media": [
+        {
+          "id": "math11-th-tg2-2026-gk2-q11-pyramid-abc",
+          "type": "diagram",
+          "src": "exams/grade11/math/math11-th-tg2-2026-gk2/diagrams/q11-pyramid-abc.webp",
+          "alt": "Hình chóp S.ABC có đáy ABC vuông tại B, SA vuông góc với (ABC) và AH vuông góc SB",
+          "caption": "Hình minh họa Phần I Câu 11",
+          "width": 240,
+          "height": 244
+        }
+      ]
+    },
+    {
+      "id": "math11-th-tg2-2026-gk2-q12",
+      "subjectId": "math",
+      "topicId": "math11-t07",
+      "questionTypeId": "math11-qt25",
+      "content": "Cho hình chóp $S.ABC$ có đáy $ABC$ là tam giác vuông cân tại $B$, $SA$ vuông góc với đáy. Gọi $M$ là trung điểm $AC$. Khẳng định nào sau đây **đúng**?",
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "Thanh Hóa",
+      "year": 2026,
+      "responseType": "single_choice",
+      "points": 0.25,
+      "outcomeIds": [],
+      "competency": "mathematical_problem_solving",
+      "cognitiveLevel": "understanding",
+      "estimatedSeconds": 75,
+      "options": [
+        {
+          "id": "A",
+          "text": "$(SAB) \\perp (SBC)$."
+        },
+        {
+          "id": "B",
+          "text": "$(SMB) \\perp (SAB)$."
+        },
+        {
+          "id": "C",
+          "text": "$(SBC) \\perp (SAC)$."
+        },
+        {
+          "id": "D",
+          "text": "$(SBM) \\perp (ABC)$."
+        }
+      ],
+      "correctAnswer": "A",
+      "acceptedAnswers": [
+        "A",
+        "a"
+      ],
+      "validatorType": "choice",
+      "media": [
+        {
+          "id": "math11-th-tg2-2026-gk2-q12-pyramid-m",
+          "type": "diagram",
+          "src": "exams/grade11/math/math11-th-tg2-2026-gk2/diagrams/q12-pyramid-m.webp",
+          "alt": "Hình chóp S.ABC có đáy ABC vuông cân tại B, SA vuông góc đáy và M là trung điểm AC",
+          "caption": "Hình minh họa Phần I Câu 12",
+          "width": 212,
+          "height": 231
+        }
+      ]
+    },
+    {
+      "id": "math11-th-tg2-2026-gk2-q13",
+      "subjectId": "math",
+      "topicId": "math11-t07",
+      "questionTypeId": "math11-qt24",
+      "content": "Cho hình chóp $S.ABCD$ có đáy $ABCD$ là hình vuông tâm $O$, $SA \\perp (ABCD)$. Xét tính đúng sai của các mệnh đề sau:",
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "Thanh Hóa",
+      "year": 2026,
+      "responseType": "true_false_cluster",
+      "points": 1,
+      "outcomeIds": [],
+      "competency": "mathematical_problem_solving",
+      "cognitiveLevel": "understanding",
+      "estimatedSeconds": 180,
+      "correctAnswer": "a: S; b: Đ; c: Đ; d: S",
+      "acceptedAnswers": [
+        "a: S; b: Đ; c: Đ; d: S",
+        "SĐĐS",
+        "SDDS"
+      ],
+      "validatorType": "exact",
+      "answerSchema": {
+        "type": "true-false-cluster",
+        "proofImageRequired": false,
+        "autoCheckMode": "exact",
+        "scoringMode": "per_field",
+        "fieldWeights": {
+          "a": 1,
+          "b": 1,
+          "c": 1,
+          "d": 1
+        },
+        "fields": [
+          {
+            "key": "a",
+            "label": "a) $BC \\perp (SCD)$",
+            "valueType": "choice",
+            "required": true
+          },
+          {
+            "key": "b",
+            "label": "b) Hình chiếu của $SB$ lên mặt phẳng $(ABCD)$ là $AB$",
+            "valueType": "choice",
+            "required": true
+          },
+          {
+            "key": "c",
+            "label": "c) Góc giữa hai đường thẳng $BC$ và $SD$ là góc $\\widehat{SDA}$",
+            "valueType": "choice",
+            "required": true
+          },
+          {
+            "key": "d",
+            "label": "d) $(SBC) \\perp (ABCD)$",
+            "valueType": "choice",
+            "required": true
+          }
+        ]
+      },
+      "correctFinalAnswer": {
+        "a": "S",
+        "b": "Đ",
+        "c": "Đ",
+        "d": "S"
+      },
+      "acceptedFinalAnswers": [
+        {
+          "a": "S",
+          "b": "Đ",
+          "c": "Đ",
+          "d": "S"
+        },
+        {
+          "a": "S",
+          "b": "D",
+          "c": "D",
+          "d": "S"
+        }
+      ],
+      "media": [
+        {
+          "id": "math11-th-tg2-2026-gk2-q13-pyramid-o",
+          "type": "diagram",
+          "src": "exams/grade11/math/math11-th-tg2-2026-gk2/diagrams/q13-pyramid-o.webp",
+          "alt": "Hình chóp S.ABCD có đáy hình vuông tâm O và SA vuông góc với (ABCD)",
+          "caption": "Hình minh họa Phần II Câu 1",
+          "width": 318,
+          "height": 270
+        }
+      ]
+    },
+    {
+      "id": "math11-th-tg2-2026-gk2-q14",
+      "subjectId": "math",
+      "topicId": "math11-t06",
+      "questionTypeId": "math11-qt20",
+      "content": "Cho hàm số $y = f(x) = \\log_2(4x^2 - 15x - 4)$. Xét tính đúng sai của các mệnh đề sau:",
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "Thanh Hóa",
+      "year": 2026,
+      "responseType": "true_false_cluster",
+      "points": 1,
+      "outcomeIds": [],
+      "competency": "mathematical_problem_solving",
+      "cognitiveLevel": "application",
+      "estimatedSeconds": 210,
+      "correctAnswer": "a: Đ; b: Đ; c: S; d: S",
+      "acceptedAnswers": [
+        "a: Đ; b: Đ; c: S; d: S",
+        "ĐĐSS",
+        "DDSS"
+      ],
+      "validatorType": "exact",
+      "answerSchema": {
+        "type": "true-false-cluster",
+        "proofImageRequired": false,
+        "autoCheckMode": "exact",
+        "scoringMode": "per_field",
+        "fieldWeights": {
+          "a": 1,
+          "b": 1,
+          "c": 1,
+          "d": 1
+        },
+        "fields": [
+          {
+            "key": "a",
+            "label": "a) Tập xác định của hàm số là: $D = \\left(-\\infty; -\\frac{1}{4}\\right) \\cup (4; +\\infty)$",
+            "valueType": "choice",
+            "required": true
+          },
+          {
+            "key": "b",
+            "label": "b) $f(-2) = 1 + \\log_2(21)$",
+            "valueType": "choice",
+            "required": true
+          },
+          {
+            "key": "c",
+            "label": "c) Biết $x_1; x_2$ là hai nghiệm của phương trình $f(x) = 2$. Khi đó: $x_1 + x_2 = \\frac{15}{8}$",
+            "valueType": "choice",
+            "required": true
+          },
+          {
+            "key": "d",
+            "label": "d) Bất phương trình $f(x) \\le 2$ có nghiệm nguyên lớn nhất là $x = 5$",
+            "valueType": "choice",
+            "required": true
+          }
+        ]
+      },
+      "correctFinalAnswer": {
+        "a": "Đ",
+        "b": "Đ",
+        "c": "S",
+        "d": "S"
+      },
+      "acceptedFinalAnswers": [
+        {
+          "a": "Đ",
+          "b": "Đ",
+          "c": "S",
+          "d": "S"
+        },
+        {
+          "a": "D",
+          "b": "D",
+          "c": "S",
+          "d": "S"
+        }
+      ]
+    },
+    {
+      "id": "math11-th-tg2-2026-gk2-q15",
+      "subjectId": "math",
+      "topicId": "math11-t06",
+      "questionTypeId": "math11-qt18",
+      "content": "Cho $x, y$ là các số thực dương. Rút gọn biểu thức $P = \\frac{x^3 y^{\\frac{8}{5}}}{x^2 y}$ ta được dạng $x^m y^n$. Tính giá trị của biểu thức $A = 5n - 8m$.",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Thanh Hóa",
+      "year": 2026,
+      "responseType": "short_answer",
+      "points": 0.5,
+      "outcomeIds": [],
+      "competency": "mathematical_problem_solving",
+      "cognitiveLevel": "understanding",
+      "estimatedSeconds": 120,
+      "correctAnswer": "-5",
+      "acceptedAnswers": [
+        "-5"
+      ],
+      "validatorType": "number"
+    },
+    {
+      "id": "math11-th-tg2-2026-gk2-q16",
+      "subjectId": "math",
+      "topicId": "math11-t06",
+      "questionTypeId": "math11-qt19",
+      "content": "Cho $a, b$ là các số thực dương, khác $1$ thoả mãn $\\log_a b = 2$. Tính giá trị của biểu thức $T = \\log_a\\left(a^{\\frac{2}{3}} b^3\\right) + 6$. (Kết quả làm tròn đến hàng phần chục).",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Thanh Hóa",
+      "year": 2026,
+      "responseType": "short_answer",
+      "points": 0.5,
+      "outcomeIds": [],
+      "competency": "mathematical_problem_solving",
+      "cognitiveLevel": "understanding",
+      "estimatedSeconds": 120,
+      "correctAnswer": "12,7",
+      "acceptedAnswers": [
+        "12,7",
+        "12.7"
+      ],
+      "validatorType": "number"
+    },
+    {
+      "id": "math11-th-tg2-2026-gk2-q17",
+      "subjectId": "math",
+      "topicId": "math11-t07",
+      "questionTypeId": "math11-qt24",
+      "content": "Cho hình hộp chữ nhật $ABCD.A'B'C'D'$ có $AB = a\\sqrt{2}$, $BC = a$, $AA' = a\\sqrt{3}$. Gọi $\\varphi$ là góc giữa đường thẳng $AC'$ và mặt phẳng $(ABCD)$. Khi đó giá trị của $\\cos\\varphi$ bằng bao nhiêu? (Kết quả làm tròn đến hàng phần trăm).",
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "Thanh Hóa",
+      "year": 2026,
+      "responseType": "short_answer",
+      "points": 0.5,
+      "outcomeIds": [],
+      "competency": "mathematical_problem_solving",
+      "cognitiveLevel": "application",
+      "estimatedSeconds": 180,
+      "correctAnswer": "0,71",
+      "acceptedAnswers": [
+        "0,71",
+        "0.71"
+      ],
+      "validatorType": "number"
+    },
+    {
+      "id": "math11-th-tg2-2026-gk2-q18",
+      "subjectId": "math",
+      "topicId": "math11-t06",
+      "questionTypeId": "math11-qt20",
+      "content": "Một người gửi tiết kiệm $150$ triệu đồng vào một ngân hàng với lãi suất $7{,}5\\%$ một năm. Biết rằng nếu không rút tiền ra khỏi ngân hàng thì cứ sau mỗi năm số tiền lãi sẽ được nhập vào vốn để tính lãi cho năm tiếp theo. Hỏi sau ít nhất bao nhiêu năm người đó nhận được $270$ triệu đồng (cả số tiền gửi ban đầu và lãi), giả định trong khoảng thời gian này lãi suất không thay đổi và người đó không rút tiền ra?",
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "Thanh Hóa",
+      "year": 2026,
+      "responseType": "short_answer",
+      "points": 0.5,
+      "outcomeIds": [],
+      "competency": "mathematical_modeling",
+      "cognitiveLevel": "application",
+      "estimatedSeconds": 180,
+      "correctAnswer": "9",
+      "acceptedAnswers": [
+        "9"
+      ],
+      "validatorType": "number"
+    },
+    {
+      "id": "math11-th-tg2-2026-gk2-q19",
+      "subjectId": "math",
+      "topicId": "math11-t06",
+      "questionTypeId": "math11-qt21",
+      "content": "Giải bất phương trình: $4^{4x^2 - x} > 8$.",
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "Thanh Hóa",
+      "year": 2026,
+      "responseType": "constructed_response",
+      "points": 1,
+      "outcomeIds": [],
+      "competency": "mathematical_problem_solving",
+      "cognitiveLevel": "understanding",
+      "estimatedSeconds": 240,
+      "correctAnswer": "$S = \\left(-\\infty; -\\frac{1}{2}\\right) \\cup \\left(\\frac{3}{4}; +\\infty\\right)$.",
+      "acceptedAnswers": [
+        "$S = \\left(-\\infty; -\\frac{1}{2}\\right) \\cup \\left(\\frac{3}{4}; +\\infty\\right)$."
+      ],
+      "validatorType": "manual"
+    },
+    {
+      "id": "math11-th-tg2-2026-gk2-q20",
+      "subjectId": "math",
+      "topicId": "math11-t06",
+      "questionTypeId": "math11-qt21",
+      "content": "Giải phương trình: $\\log_{\\frac{1}{3}}(-x^2 + x + 7) = \\log_{\\frac{1}{3}}(2x - 5)$.",
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "Thanh Hóa",
+      "year": 2026,
+      "responseType": "constructed_response",
+      "points": 1,
+      "outcomeIds": [],
+      "competency": "mathematical_problem_solving",
+      "cognitiveLevel": "application",
+      "estimatedSeconds": 300,
+      "correctAnswer": "$x = 3$.",
+      "acceptedAnswers": [
+        "$x = 3$."
+      ],
+      "validatorType": "manual"
+    },
+    {
+      "id": "math11-th-tg2-2026-gk2-q21",
+      "subjectId": "math",
+      "topicId": "math11-t07",
+      "questionTypeId": "math11-qt24",
+      "content": "Cho hình chóp $S.ABCD$ có đáy $ABCD$ là hình vuông cạnh $a$; $SA = a\\sqrt{2}$ và $SA$ vuông góc với mặt đáy $(ABCD)$. Gọi $M; N$ lần lượt là hình chiếu vuông góc của đỉnh $A$ lên các cạnh $SB$ và $SD$.\na) Chứng minh $AM \\perp SC$.\nb) Tính $\\sin$ góc giữa đường thẳng $SB$ và mặt phẳng $(AMN)$.",
+      "difficulty": "hard",
+      "sourceType": "official_exam",
+      "province": "Thanh Hóa",
+      "year": 2026,
+      "responseType": "constructed_response",
+      "points": 1,
+      "outcomeIds": [],
+      "competency": "mathematical_problem_solving",
+      "cognitiveLevel": "application",
+      "estimatedSeconds": 480,
+      "correctAnswer": "a) Chứng minh $AM \\perp (SBC) \\Rightarrow AM \\perp SC$; b) $\\sin(SB, (AMN)) = \\frac{\\sqrt{3}}{2}$.",
+      "acceptedAnswers": [
+        "a) Chứng minh $AM \\perp (SBC) \\Rightarrow AM \\perp SC$; b) $\\sin(SB, (AMN)) = \\frac{\\sqrt{3}}{2}$."
+      ],
+      "validatorType": "manual"
+    }
+  ],
+  "solutions": [
+    {
+      "id": "sol-math11-th-tg2-2026-gk2-q01",
+      "questionId": "math11-th-tg2-2026-gk2-q01",
+      "recognition": "Chứng minh đường thẳng vuông góc với hai đường cắt nhau nằm trong mặt phẳng $(SAD)$.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Lời giải",
+          "explanation": "Vì $ABCD$ là hình vuông nên $AB \\perp AD$. Mặt khác $SA \\perp (ABCD)$ nên $AB \\perp SA$. Do $SA, AD \\subset (SAD)$ và $SA \\cap AD = A$, suy ra $AB \\perp (SAD)$."
+        }
+      ],
+      "finalAnswer": "C",
+      "commonMistakes": [],
+      "reviewSuggestions": []
+    },
+    {
+      "id": "sol-math11-th-tg2-2026-gk2-q02",
+      "questionId": "math11-th-tg2-2026-gk2-q02",
+      "recognition": "Hàm số $y = \\log_a u(x)$ với $a > 0, a \\ne 1$ xác định khi $u(x) > 0$.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Lời giải",
+          "explanation": "Điều kiện xác định: $x - 3 > 0 \\Leftrightarrow x > 3$. Vậy tập xác định của hàm số là $(3; +\\infty)$."
+        }
+      ],
+      "finalAnswer": "B",
+      "commonMistakes": [],
+      "reviewSuggestions": []
+    },
+    {
+      "id": "sol-math11-th-tg2-2026-gk2-q03",
+      "questionId": "math11-th-tg2-2026-gk2-q03",
+      "recognition": "Áp dụng dấu hiệu nhận biết hai mặt phẳng vuông góc.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Lời giải",
+          "explanation": "Vì $AA' \\subset (ABB'A')$ và $AA' \\perp (ABCD)$ nên $(ABB'A') \\perp (ABCD)$."
+        }
+      ],
+      "finalAnswer": "C",
+      "commonMistakes": [],
+      "reviewSuggestions": []
+    },
+    {
+      "id": "sol-math11-th-tg2-2026-gk2-q04",
+      "questionId": "math11-th-tg2-2026-gk2-q04",
+      "recognition": "Đổi căn thức sang số mũ hữu tỉ $\\sqrt[n]{x} = x^{\\frac{1}{n}}$ và cộng số mũ.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Lời giải",
+          "explanation": "Với $x > 0$, ta có $x^2 \\cdot \\sqrt[5]{x} = x^2 \\cdot x^{\\frac{1}{5}} = x^{2 + \\frac{1}{5}} = x^{\\frac{11}{5}}$."
+        }
+      ],
+      "finalAnswer": "D",
+      "commonMistakes": [],
+      "reviewSuggestions": []
+    },
+    {
+      "id": "sol-math11-th-tg2-2026-gk2-q05",
+      "questionId": "math11-th-tg2-2026-gk2-q05",
+      "recognition": "Áp dụng quy tắc chia hai lũy thừa cùng cơ số $b^{\\alpha} : b^{\\beta} = b^{\\alpha - \\beta}$.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Lời giải",
+          "explanation": "Với $b > 0$, ta có $Q = b^{\\frac{5}{3}} : b^{\\frac{1}{3}} = b^{\\frac{5}{3} - \\frac{1}{3}} = b^{\\frac{4}{3}}$."
+        }
+      ],
+      "finalAnswer": "C",
+      "commonMistakes": [],
+      "reviewSuggestions": []
+    },
+    {
+      "id": "sol-math11-th-tg2-2026-gk2-q06",
+      "questionId": "math11-th-tg2-2026-gk2-q06",
+      "recognition": "Áp dụng quy tắc hiệu hai lôgarit cùng cơ số.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Lời giải",
+          "explanation": "Với $a > 0$, ta có $\\log_2(16a) - \\log_2(2a) = \\log_2\\frac{16a}{2a} = \\log_2 8 = 3$."
+        }
+      ],
+      "finalAnswer": "A",
+      "commonMistakes": [],
+      "reviewSuggestions": []
+    },
+    {
+      "id": "sol-math11-th-tg2-2026-gk2-q07",
+      "questionId": "math11-th-tg2-2026-gk2-q07",
+      "recognition": "Khai thác tính chất tam giác cân $SAC, SBD$ và đường chéo hình thoi.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Lời giải",
+          "explanation": "Do $O$ là trung điểm $AC$ và $BD$ nên $SA = SC \\Rightarrow AC \\perp SO$ và $SB = SD \\Rightarrow BD \\perp SO$. Đáy là hình thoi nên $BD \\perp AC$. Hai cạnh kề $AB, BC$ của hình thoi nói chung không vuông góc nên khẳng định $AB \\perp BC$ sai."
+        }
+      ],
+      "finalAnswer": "D",
+      "commonMistakes": [],
+      "reviewSuggestions": []
+    },
+    {
+      "id": "sol-math11-th-tg2-2026-gk2-q08",
+      "questionId": "math11-th-tg2-2026-gk2-q08",
+      "recognition": "Kiểm tra các công thức đổi cơ số và đưa số mũ ra ngoài dấu lôgarit.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Lời giải",
+          "explanation": "Với $a, b > 0$ và $a, b \\ne 1$, công thức đúng là $\\log_a b = \\frac{1}{\\log_b a}$, không phải $-\\log_b a$. Do đó mệnh đề B sai."
+        }
+      ],
+      "finalAnswer": "B",
+      "commonMistakes": [],
+      "reviewSuggestions": []
+    },
+    {
+      "id": "sol-math11-th-tg2-2026-gk2-q09",
+      "questionId": "math11-th-tg2-2026-gk2-q09",
+      "recognition": "Đưa tổng lôgarit cùng cơ số về lôgarit của một tích.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Lời giải",
+          "explanation": "Ta có $\\log_2 x = 5\\log_2 a + 4\\log_2 b = \\log_2(a^5) + \\log_2(b^4) = \\log_2(a^5 b^4)$, suy ra $x = a^5 \\cdot b^4$."
+        }
+      ],
+      "finalAnswer": "A",
+      "commonMistakes": [],
+      "reviewSuggestions": []
+    },
+    {
+      "id": "sol-math11-th-tg2-2026-gk2-q10",
+      "questionId": "math11-th-tg2-2026-gk2-q10",
+      "recognition": "Lăng trụ tam giác đều là lăng trụ đứng nên cạnh bên vuông góc với mặt đáy.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Lời giải",
+          "explanation": "Vì $ABC.A'B'C'$ là lăng trụ tam giác đều nên $AA' \\perp (ABC)$. Do $BC \\subset (ABC)$ nên $AA' \\perp BC$. Các khẳng định còn lại đều sai."
+        }
+      ],
+      "finalAnswer": "B",
+      "commonMistakes": [],
+      "reviewSuggestions": []
+    },
+    {
+      "id": "sol-math11-th-tg2-2026-gk2-q11",
+      "questionId": "math11-th-tg2-2026-gk2-q11",
+      "recognition": "Dùng điều kiện đường thẳng vuông góc với hai đường thẳng cắt nhau của $(SAB)$.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Lời giải",
+          "explanation": "Ta có $BC \\perp AB$ (vì $\\triangle ABC$ vuông tại $B$) và $BC \\perp SA$ (vì $SA \\perp (ABC)$). Mà $AB, SA \\subset (SAB)$ và $AB \\cap SA = A$ nên $BC \\perp (SAB)$."
+        }
+      ],
+      "finalAnswer": "D",
+      "commonMistakes": [],
+      "reviewSuggestions": []
+    },
+    {
+      "id": "sol-math11-th-tg2-2026-gk2-q12",
+      "questionId": "math11-th-tg2-2026-gk2-q12",
+      "recognition": "Tìm đường thẳng nằm trong một mặt phẳng và vuông góc với mặt phẳng còn lại.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Lời giải",
+          "explanation": "Ta có $BC \\perp AB$ và $BC \\perp SA$ nên $BC \\perp (SAB)$. Mà $BC \\subset (SBC)$ nên $(SBC) \\perp (SAB)$, hay $(SAB) \\perp (SBC)$."
+        }
+      ],
+      "finalAnswer": "A",
+      "commonMistakes": [],
+      "reviewSuggestions": []
+    },
+    {
+      "id": "sol-math11-th-tg2-2026-gk2-q13",
+      "questionId": "math11-th-tg2-2026-gk2-q13",
+      "recognition": "Khai thác $SA \\perp (ABCD)$ và đáy hình vuông $ABCD$ để kiểm tra quan hệ vuông góc, hình chiếu và góc giữa hai đường thẳng.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Ý a) — Sai",
+          "explanation": "Ta có $BC \\parallel AD$. Trong $\\triangle SAD$ vuông tại $A$, cạnh huyền $SD$ không vuông góc với $AD$, nên $BC$ không vuông góc với $SD$. Do đó $BC$ không vuông góc với $(SCD)$."
+        },
+        {
+          "order": 2,
+          "title": "Ý b) — Đúng",
+          "explanation": "Do $SA \\perp (ABCD)$ nên hình chiếu vuông góc của $S$ lên $(ABCD)$ là $A$, còn $B \\in (ABCD)$ nên hình chiếu của $SB$ lên $(ABCD)$ là $AB$."
+        },
+        {
+          "order": 3,
+          "title": "Ý c) — Đúng",
+          "explanation": "Vì $BC \\parallel AD$ nên $(BC, SD) = (AD, SD)$. Trong $\\triangle SAD$ vuông tại $A$, góc $\\widehat{SDA}$ nhọn nên $(BC, SD) = \\widehat{SDA}$."
+        },
+        {
+          "order": 4,
+          "title": "Ý d) — Sai",
+          "explanation": "Ta có $BC \\perp AB$ và $BC \\perp SB$ (do $BC \\perp (SAB)$), nên góc giữa hai mặt phẳng $(SBC)$ và $(ABCD)$ là góc nhọn $\\widehat{SBA} < 90^\\circ$. Vậy $(SBC)$ không vuông góc với $(ABCD)$."
+        }
+      ],
+      "finalAnswer": "a: S; b: Đ; c: Đ; d: S",
+      "commonMistakes": [],
+      "reviewSuggestions": []
+    },
+    {
+      "id": "sol-math11-th-tg2-2026-gk2-q14",
+      "questionId": "math11-th-tg2-2026-gk2-q14",
+      "recognition": "Kết hợp điều kiện xác định của hàm lôgarit, định lí Vi-ét và giải bất phương trình lôgarit cơ số $2 > 1$.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Ý a) — Đúng",
+          "explanation": "Điều kiện xác định: $4x^2 - 15x - 4 > 0 \\Leftrightarrow (4x + 1)(x - 4) > 0 \\Leftrightarrow x < -\\frac{1}{4}$ hoặc $x > 4$. Vậy $D = \\left(-\\infty; -\\frac{1}{4}\\right) \\cup (4; +\\infty)$."
+        },
+        {
+          "order": 2,
+          "title": "Ý b) — Đúng",
+          "explanation": "Ta có $f(-2) = \\log_2\\left(4(-2)^2 - 15(-2) - 4\\right) = \\log_2(42) = \\log_2(2 \\cdot 21) = 1 + \\log_2(21)$."
+        },
+        {
+          "order": 3,
+          "title": "Ý c) — Sai",
+          "explanation": "Ta có $f(x) = 2 \\Leftrightarrow 4x^2 - 15x - 4 = 4 \\Leftrightarrow 4x^2 - 15x - 8 = 0$. Phương trình có hai nghiệm phân biệt thỏa mãn điều kiện xác định (vì khi đó biểu thức trong lôgarit bằng $4 > 0$), và theo định lí Vi-ét thì $x_1 + x_2 = \\frac{15}{4} \\ne \\frac{15}{8}$."
+        },
+        {
+          "order": 4,
+          "title": "Ý d) — Sai",
+          "explanation": "Bất phương trình $f(x) \\le 2 \\Leftrightarrow 0 < 4x^2 - 15x - 4 \\le 4$. Hai nghiệm của $4x^2 - 15x - 8 = 0$ là $x = \\frac{15 \\pm \\sqrt{353}}{8}$ (xấp xỉ $-0{,}47$ và $4{,}22$). Do đó tập nghiệm là $\\left[\\frac{15 - \\sqrt{353}}{8}; -\\frac{1}{4}\\right) \\cup \\left(4; \\frac{15 + \\sqrt{353}}{8}\\right]$, nên nghiệm nguyên lớn nhất là $x = -1$ (với $x = 5$ thì $f(5) = \\log_2 21 > 2$)."
+        }
+      ],
+      "finalAnswer": "a: Đ; b: Đ; c: S; d: S",
+      "commonMistakes": [],
+      "reviewSuggestions": []
+    },
+    {
+      "id": "sol-math11-th-tg2-2026-gk2-q15",
+      "questionId": "math11-th-tg2-2026-gk2-q15",
+      "recognition": "Rút gọn thương hai lũy thừa theo từng biến $x$ và $y$.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Lời giải",
+          "explanation": "Ta có $P = \\frac{x^3 y^{\\frac{8}{5}}}{x^2 y} = x^{3 - 2} y^{\\frac{8}{5} - 1} = x^1 y^{\\frac{3}{5}}$. Suy ra $m = 1$ và $n = \\frac{3}{5}$. Vậy $A = 5n - 8m = 5 \\cdot \\frac{3}{5} - 8 \\cdot 1 = 3 - 8 = -5$."
+        }
+      ],
+      "finalAnswer": "-5",
+      "commonMistakes": [],
+      "reviewSuggestions": []
+    },
+    {
+      "id": "sol-math11-th-tg2-2026-gk2-q16",
+      "questionId": "math11-th-tg2-2026-gk2-q16",
+      "recognition": "Tách lôgarit của tích và thay giá trị $\\log_a b = 2$.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Lời giải",
+          "explanation": "Ta có $T = \\log_a\\left(a^{\\frac{2}{3}}\\right) + \\log_a\\left(b^3\\right) + 6 = \\frac{2}{3} + 3\\log_a b + 6 = \\frac{2}{3} + 3 \\cdot 2 + 6 = \\frac{38}{3} \\approx 12{,}7$."
+        }
+      ],
+      "finalAnswer": "12,7",
+      "commonMistakes": [],
+      "reviewSuggestions": []
+    },
+    {
+      "id": "sol-math11-th-tg2-2026-gk2-q17",
+      "questionId": "math11-th-tg2-2026-gk2-q17",
+      "recognition": "Xác định hình chiếu vuông góc của $AC'$ lên $(ABCD)$ là đường chéo $AC$.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Lời giải",
+          "explanation": "Vì $CC' \\perp (ABCD)$ nên hình chiếu của $AC'$ lên $(ABCD)$ là $AC$, suy ra $\\varphi = (AC', (ABCD)) = \\widehat{C'AC}$. Ta có $AC = \\sqrt{AB^2 + BC^2} = \\sqrt{2a^2 + a^2} = a\\sqrt{3}$ và $CC' = AA' = a\\sqrt{3}$, nên $AC' = \\sqrt{AC^2 + CC'^2} = a\\sqrt{6}$. Do đó $\\cos\\varphi = \\frac{AC}{AC'} = \\frac{a\\sqrt{3}}{a\\sqrt{6}} = \\frac{\\sqrt{2}}{2} \\approx 0{,}71$."
+        }
+      ],
+      "finalAnswer": "0,71",
+      "commonMistakes": [],
+      "reviewSuggestions": []
+    },
+    {
+      "id": "sol-math11-th-tg2-2026-gk2-q18",
+      "questionId": "math11-th-tg2-2026-gk2-q18",
+      "recognition": "Áp dụng công thức lãi kép $T = A(1 + r)^n$.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Lời giải",
+          "explanation": "Số tiền nhận được sau $n$ năm là $150 \\cdot (1 + 0{,}075)^n = 150 \\cdot 1{,}075^n$ (triệu đồng). Yêu cầu bài toán tương đương $150 \\cdot 1{,}075^n \\ge 270 \\Leftrightarrow 1{,}075^n \\ge 1{,}8 \\Leftrightarrow n \\ge \\log_{1{,}075}(1{,}8) \\approx 8{,}13$. Vì $n$ là số nguyên dương nên ít nhất sau $9$ năm người đó nhận được ít nhất $270$ triệu đồng."
+        }
+      ],
+      "finalAnswer": "9",
+      "commonMistakes": [],
+      "reviewSuggestions": []
+    },
+    {
+      "id": "sol-math11-th-tg2-2026-gk2-q19",
+      "questionId": "math11-th-tg2-2026-gk2-q19",
+      "recognition": "Đưa bất phương trình mũ cơ số $4 > 1$ về bất phương trình bậc hai.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Lôgarit hóa hai vế (0,5 điểm)",
+          "explanation": "Vì cơ số $4 > 1$ nên $4^{4x^2 - x} > 8 \\Leftrightarrow 4x^2 - x > \\log_4 8$."
+        },
+        {
+          "order": 2,
+          "title": "Giải bất phương trình bậc hai và kết luận (0,5 điểm)",
+          "explanation": "Ta có $\\log_4 8 = \\frac{3}{2}$, nên $4x^2 - x - \\frac{3}{2} > 0 \\Leftrightarrow (4x - 3)(2x + 1) > 0 \\Leftrightarrow x > \\frac{3}{4}$ hoặc $x < -\\frac{1}{2}$. Vậy tập nghiệm của bất phương trình là $S = \\left(-\\infty; -\\frac{1}{2}\\right) \\cup \\left(\\frac{3}{4}; +\\infty\\right)$."
+        }
+      ],
+      "finalAnswer": "$S = \\left(-\\infty; -\\frac{1}{2}\\right) \\cup \\left(\\frac{3}{4}; +\\infty\\right)$.",
+      "commonMistakes": [],
+      "reviewSuggestions": [],
+      "rubric": [
+        {
+          "id": "tg2-2026-tl1a",
+          "description": "Biến đổi đúng $4^{4x^2 - x} > 8 \\Leftrightarrow 4x^2 - x > \\log_4 8$",
+          "points": 0.5,
+          "evidence": [
+            "4x^2 - x > log_4 8"
+          ]
+        },
+        {
+          "id": "tg2-2026-tl1b",
+          "description": "Giải đúng $4x^2 - x - \\frac{3}{2} > 0$ và kết luận tập nghiệm $\\left(-\\infty; -\\frac{1}{2}\\right) \\cup \\left(\\frac{3}{4}; +\\infty\\right)$",
+          "points": 0.5,
+          "evidence": [
+            "x > 3/4 hoặc x < -1/2"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sol-math11-th-tg2-2026-gk2-q20",
+      "questionId": "math11-th-tg2-2026-gk2-q20",
+      "recognition": "Đặt điều kiện xác định rồi khử lôgarit cùng cơ số $\\frac{1}{3}$.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Điều kiện xác định (0,25 điểm)",
+          "explanation": "Điều kiện: $\\begin{cases} -x^2 + x + 7 > 0 \\\\ 2x - 5 > 0 \\end{cases} \\Leftrightarrow \\begin{cases} \\frac{1 - \\sqrt{29}}{2} < x < \\frac{1 + \\sqrt{29}}{2} \\\\ x > \\frac{5}{2} \\end{cases} \\Leftrightarrow \\frac{5}{2} < x < \\frac{1 + \\sqrt{29}}{2}$."
+        },
+        {
+          "order": 2,
+          "title": "Giải phương trình (0,5 điểm)",
+          "explanation": "Phương trình tương đương $-x^2 + x + 7 = 2x - 5 \\Leftrightarrow -x^2 - x + 12 = 0 \\Leftrightarrow x = -4$ (loại) hoặc $x = 3$ (thỏa mãn vì $2{,}5 < 3 < \\frac{1 + \\sqrt{29}}{2} \\approx 3{,}19$)."
+        },
+        {
+          "order": 3,
+          "title": "Kết luận (0,25 điểm)",
+          "explanation": "Vậy phương trình có nghiệm duy nhất $x = 3$. (Lưu ý: hướng dẫn chấm gốc trên PDF in nhầm cụm chữ \"có 2 nghiệm: $x = 3$\"; kết luận đúng là phương trình có $1$ nghiệm duy nhất $x = 3$.)"
+        }
+      ],
+      "finalAnswer": "$x = 3$.",
+      "commonMistakes": [],
+      "reviewSuggestions": [],
+      "rubric": [
+        {
+          "id": "tg2-2026-tl2a",
+          "description": "Đặt và giải đúng điều kiện xác định $\\frac{5}{2} < x < \\frac{1 + \\sqrt{29}}{2}$",
+          "points": 0.25,
+          "evidence": [
+            "5/2 < x < (1 + sqrt(29))/2"
+          ]
+        },
+        {
+          "id": "tg2-2026-tl2b",
+          "description": "Biến đổi về $-x^2 - x + 12 = 0$ và tìm được $x = -4$ (loại), $x = 3$ (thỏa mãn)",
+          "points": 0.5,
+          "evidence": [
+            "x = -4",
+            "x = 3"
+          ]
+        },
+        {
+          "id": "tg2-2026-tl2c",
+          "description": "Đối chiếu điều kiện và kết luận đúng nghiệm duy nhất $x = 3$",
+          "points": 0.25,
+          "evidence": [
+            "x = 3"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sol-math11-th-tg2-2026-gk2-q21",
+      "questionId": "math11-th-tg2-2026-gk2-q21",
+      "recognition": "Dùng quan hệ vuông góc đường–mặt để chứng minh $AM \\perp (SBC)$, $AN \\perp (SCD)$, suy ra $SC \\perp (AMN)$ và xác định góc $(SB, (AMN))$.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Ý a) Chứng minh $AM \\perp SC$ (0,5 điểm)",
+          "explanation": "Vẽ hình chóp $S.ABCD$ có $SA \\perp (ABCD)$, kẻ $AM \\perp SB$, $AN \\perp SD$, gọi $P = SC \\cap (AMN)$ và $O = AC \\cap BD$. Ta có $\\begin{cases} SA \\perp BC \\\\ AB \\perp BC \\end{cases} \\Rightarrow BC \\perp (SAB) \\Rightarrow BC \\perp AM$. Kết hợp $AM \\perp SB$ suy ra $AM \\perp (SBC) \\Rightarrow AM \\perp SC$."
+        },
+        {
+          "order": 2,
+          "title": "Ý b) Xác định góc giữa $SB$ và $(AMN)$ (0,25 điểm)",
+          "explanation": "Tương tự, $\\begin{cases} SA \\perp CD \\\\ AD \\perp CD \\end{cases} \\Rightarrow CD \\perp (SAD) \\Rightarrow CD \\perp AN$. Kết hợp $AN \\perp SD$ suy ra $AN \\perp (SCD) \\Rightarrow AN \\perp SC$. Do đó $SC \\perp (AMN)$, nên $AP \\perp SC$ và $PM$ là hình chiếu vuông góc của $SM$ (hay $SB$) lên $(AMN)$. Vậy $(SB, (AMN)) = (SB, PM) = \\widehat{SMP}$ (do $\\triangle SMP$ vuông tại $P$)."
+        },
+        {
+          "order": 3,
+          "title": "Ý b) Tính $\\sin(SB, (AMN))$ (0,25 điểm)",
+          "explanation": "Vì $ABCD$ là hình vuông cạnh $a$ nên $AC = a\\sqrt{2} = SA$, suy ra $\\triangle SAC$ vuông cân tại $A$ nên $P$ là trung điểm $SC$ và $SP = \\frac{1}{2}SC = \\frac{1}{2}\\sqrt{SA^2 + AC^2} = a$. Trong $\\triangle SAB$ vuông tại $A$, ta có $SM \\cdot SB = SA^2 \\Rightarrow SM = \\frac{SA^2}{\\sqrt{SA^2 + AB^2}} = \\frac{(a\\sqrt{2})^2}{\\sqrt{2a^2 + a^2}} = \\frac{2a\\sqrt{3}}{3}$. Do đó $\\sin(SB, (AMN)) = \\sin\\widehat{SMP} = \\frac{SP}{SM} = \\frac{a}{\\frac{2a\\sqrt{3}}{3}} = \\frac{\\sqrt{3}}{2}$ (tức góc bằng $60^\\circ$)."
+        }
+      ],
+      "finalAnswer": "a) Chứng minh $AM \\perp (SBC) \\Rightarrow AM \\perp SC$; b) $\\sin(SB, (AMN)) = \\frac{\\sqrt{3}}{2}$.",
+      "commonMistakes": [],
+      "reviewSuggestions": [],
+      "rubric": [
+        {
+          "id": "tg2-2026-tl3a",
+          "description": "Vẽ hình đúng và chứng minh $BC \\perp (SAB) \\Rightarrow BC \\perp AM$, kết hợp $AM \\perp SB \\Rightarrow AM \\perp (SBC) \\Rightarrow AM \\perp SC$",
+          "points": 0.5,
+          "evidence": [
+            "BC vuông góc (SAB)",
+            "AM vuông góc (SBC)"
+          ]
+        },
+        {
+          "id": "tg2-2026-tl3b1",
+          "description": "Chứng minh $AN \\perp SC \\Rightarrow SC \\perp (AMN)$, gọi $P = SC \\cap (AMN)$ và xác định đúng $(SB, (AMN)) = \\widehat{SMP}$",
+          "points": 0.25,
+          "evidence": [
+            "SC vuông góc (AMN)",
+            "góc SMP"
+          ]
+        },
+        {
+          "id": "tg2-2026-tl3b2",
+          "description": "Tính đúng $SP = a$, $SM = \\frac{2a\\sqrt{3}}{3}$ và kết luận $\\sin(SB, (AMN)) = \\frac{\\sqrt{3}}{2}$",
+          "points": 0.25,
+          "evidence": [
+            "SP = a",
+            "SM = 2a sqrt(3)/3",
+            "sin = sqrt(3)/2"
+          ]
+        }
+      ]
+    }
+  ]
+}

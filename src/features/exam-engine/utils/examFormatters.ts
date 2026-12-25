@@ -132,3 +132,48 @@ export const formatExamDocumentHeadline = (exam: MockExam): string => {
   }
   return exam.formCode ? `${cleanTitle} · Mã ${exam.formCode}` : cleanTitle;
 };
+
+const CHOICE_PREFIX_REGEX = /^([A-Da-d])(?:\.|\))\s*(.*)$/s;
+
+export type RawChoiceOption = string | { id?: string; text?: string };
+
+/**
+ * Chuẩn hóa một phương án trắc nghiệm từ cả 3 định dạng dữ liệu đang tồn tại:
+ * - Object legacy `{ id: 'A', text: '...' }`
+ * - Chuỗi có tiền tố `'A. ...'`
+ * - Chuỗi thuần `'...'` (suy ra nhãn `A/B/C/D` theo vị trí `index`)
+ */
+export const parseChoiceOption = (
+  option: RawChoiceOption,
+  index: number
+): { letter: string; text: string } => {
+  const fallbackLetter = String.fromCharCode(65 + index);
+  if (option && typeof option === 'object') {
+    const rawId = String(option.id ?? '').trim().toUpperCase();
+    const letter = /^[A-D]$/.test(rawId) ? rawId : fallbackLetter;
+    const rawText = String(option.text ?? '').trim();
+    const stripped = rawText.replace(CHOICE_PREFIX_REGEX, '$2').trim();
+    return { letter, text: stripped || rawText };
+  }
+  const str = String(option ?? '').trim();
+  const match = str.match(CHOICE_PREFIX_REGEX);
+  if (match) {
+    return { letter: match[1].toUpperCase(), text: match[2].trim() };
+  }
+  return { letter: fallbackLetter, text: str };
+};
+
+/**
+ * Chuyển danh sách `options` (nếu chứa object `{id, text}`) sang mảng chuỗi `'A. ...'`
+ * để tương thích mọi màn hình dùng `Question.options: string[]` (như Sổ lỗi sai).
+ */
+export const normalizeChoiceOptions = (options?: RawChoiceOption[]): string[] | undefined => {
+  if (!Array.isArray(options)) return undefined;
+  if (options.length === 0) return [];
+  const hasObjectOption = options.some(opt => opt !== null && typeof opt === 'object');
+  if (!hasObjectOption) return options as string[];
+  return options.map((opt, idx) => {
+    const { letter, text } = parseChoiceOption(opt, idx);
+    return `${letter}. ${text}`;
+  });
+};

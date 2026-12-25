@@ -1,0 +1,1428 @@
+{
+  "schemaVersion": "1.0.0",
+  "exam": {
+    "id": "math11-qn-cntt-2026-gk2",
+    "subjectId": "math",
+    "title": "Kiểm tra Giữa học kỳ II",
+    "duration": 90,
+    "kind": "midterm",
+    "semester": 2,
+    "focus": "mixed",
+    "province": "Quảng Ngãi",
+    "sourceOrganization": "THPT Chuyên Nguyễn Tất Thành",
+    "academicYear": "2025–2026",
+    "examOrigin": "official_reference",
+    "seriesOrder": 10,
+    "scopeTopicIds": [
+      "math11-t06",
+      "math11-t07"
+    ],
+    "totalPoints": 10,
+    "formCode": "1101",
+    "blueprintId": "math11-blueprint-qn-cntt-2026-gk2",
+    "assessmentVersion": "1.0.0",
+    "resultReleasePolicy": "after_submit",
+    "sourceDocuments": [
+      {
+        "id": "page-1",
+        "label": "Trang 1",
+        "path": "exams/grade11/math/math11-qn-cntt-2026-gk2/page-1.webp",
+        "kind": "exam_page",
+        "pageNumber": 1
+      },
+      {
+        "id": "page-2",
+        "label": "Trang 2",
+        "path": "exams/grade11/math/math11-qn-cntt-2026-gk2/page-2.webp",
+        "kind": "exam_page",
+        "pageNumber": 2
+      },
+      {
+        "id": "page-3",
+        "label": "Trang 3",
+        "path": "exams/grade11/math/math11-qn-cntt-2026-gk2/page-3.webp",
+        "kind": "exam_page",
+        "pageNumber": 3
+      },
+      {
+        "id": "page-4",
+        "label": "Trang 4",
+        "path": "exams/grade11/math/math11-qn-cntt-2026-gk2/page-4.webp",
+        "kind": "exam_page",
+        "pageNumber": 4
+      }
+    ],
+    "instructions": [
+      "Đề kiểm tra Giữa học kỳ II năm học 2025–2026 của trường THPT Chuyên Nguyễn Tất Thành (Quảng Ngãi) – Mã đề 1101.",
+      "Cấu trúc gồm 4 phần: Phần I (12 câu nhiều lựa chọn, 3,0đ); Phần II (2 câu Đúng/Sai, 2,0đ); Phần III (4 câu trả lời ngắn, 2,0đ); Phần B. Tự luận (3 câu, 3,0đ — đối chiếu đáp án & tự chấm theo rubric chính thức).",
+      "Thời gian làm bài 90 phút, không kể thời gian giao đề."
+    ],
+    "questionIds": [
+      "math11-qn-cntt-2026-gk2-q01",
+      "math11-qn-cntt-2026-gk2-q02",
+      "math11-qn-cntt-2026-gk2-q03",
+      "math11-qn-cntt-2026-gk2-q04",
+      "math11-qn-cntt-2026-gk2-q05",
+      "math11-qn-cntt-2026-gk2-q06",
+      "math11-qn-cntt-2026-gk2-q07",
+      "math11-qn-cntt-2026-gk2-q08",
+      "math11-qn-cntt-2026-gk2-q09",
+      "math11-qn-cntt-2026-gk2-q10",
+      "math11-qn-cntt-2026-gk2-q11",
+      "math11-qn-cntt-2026-gk2-q12",
+      "math11-qn-cntt-2026-gk2-q13",
+      "math11-qn-cntt-2026-gk2-q14",
+      "math11-qn-cntt-2026-gk2-q15",
+      "math11-qn-cntt-2026-gk2-q16",
+      "math11-qn-cntt-2026-gk2-q17",
+      "math11-qn-cntt-2026-gk2-q18",
+      "math11-qn-cntt-2026-gk2-q19",
+      "math11-qn-cntt-2026-gk2-q20",
+      "math11-qn-cntt-2026-gk2-q21"
+    ],
+    "createdAt": "2026-12-25T12:00:00.000Z",
+    "dataSource": "r2",
+    "externalDataPath": "exams/grade11/math/math11-qn-cntt-2026-gk2/exam.json"
+  },
+  "blueprint": {
+    "id": "math11-blueprint-qn-cntt-2026-gk2",
+    "subjectId": "math",
+    "title": "Kiểm tra Giữa học kỳ II – THPT Chuyên Nguyễn Tất Thành (Quảng Ngãi, 2025–2026)",
+    "kind": "midterm",
+    "focus": "mixed",
+    "duration": 90,
+    "totalPoints": 10,
+    "scopeTopicIds": [
+      "math11-t06",
+      "math11-t07"
+    ],
+    "topicWeights": {
+      "math11-t06": 0.6,
+      "math11-t07": 0.4
+    },
+    "outcomeIds": [],
+    "competencyWeights": {
+      "mathematical_reasoning": 0.275,
+      "mathematical_problem_solving": 0.575,
+      "mathematical_modeling": 0.15
+    },
+    "difficultyWeights": {
+      "easy": 0.3,
+      "medium": 0.5,
+      "hard": 0.2
+    },
+    "sections": [
+      {
+        "id": "mcq",
+        "title": "Phần I. Trắc nghiệm nhiều lựa chọn",
+        "itemCount": 12,
+        "points": 3,
+        "responseType": "multiple_choice"
+      },
+      {
+        "id": "tf",
+        "title": "Phần II. Trắc nghiệm Đúng/Sai",
+        "itemCount": 2,
+        "points": 2,
+        "responseType": "true_false_cluster"
+      },
+      {
+        "id": "short",
+        "title": "Phần III. Trả lời ngắn",
+        "itemCount": 4,
+        "points": 2,
+        "responseType": "short_answer"
+      },
+      {
+        "id": "essay",
+        "title": "Phần B. Tự luận",
+        "itemCount": 3,
+        "points": 3,
+        "responseType": "constructed_response"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "math11-qn-cntt-2026-gk2-q01",
+      "subjectId": "math",
+      "topicId": "math11-t06",
+      "questionTypeId": "math11-qt21",
+      "content": "Nghiệm của phương trình $3^x = 9$ là",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Quảng Ngãi",
+      "year": 2026,
+      "responseType": "single_choice",
+      "points": 0.25,
+      "outcomeIds": [],
+      "competency": "mathematical_reasoning",
+      "cognitiveLevel": "recognition",
+      "estimatedSeconds": 45,
+      "options": [
+        {
+          "id": "A",
+          "text": "$x = -3$."
+        },
+        {
+          "id": "B",
+          "text": "$x = -2$."
+        },
+        {
+          "id": "C",
+          "text": "$x = 2$."
+        },
+        {
+          "id": "D",
+          "text": "$x = 3$."
+        }
+      ],
+      "correctAnswer": "C",
+      "acceptedAnswers": [
+        "C",
+        "c"
+      ],
+      "validatorType": "choice"
+    },
+    {
+      "id": "math11-qn-cntt-2026-gk2-q02",
+      "subjectId": "math",
+      "topicId": "math11-t06",
+      "questionTypeId": "math11-qt19",
+      "content": "Cho $a, b$ là hai số thực dương và khác $1$, $M$ là số thực dương tùy ý. Khẳng định nào sau đây đúng?",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Quảng Ngãi",
+      "year": 2026,
+      "responseType": "single_choice",
+      "points": 0.25,
+      "outcomeIds": [],
+      "competency": "mathematical_reasoning",
+      "cognitiveLevel": "recognition",
+      "estimatedSeconds": 45,
+      "options": [
+        {
+          "id": "A",
+          "text": "$\\log_a M = \\log_b M - \\log_b a$."
+        },
+        {
+          "id": "B",
+          "text": "$\\log_a M = \\frac{\\log_b M}{\\log_b a}$."
+        },
+        {
+          "id": "C",
+          "text": "$\\log_a M = \\log_b M \\cdot \\log_b a$."
+        },
+        {
+          "id": "D",
+          "text": "$\\log_a M = \\frac{\\log_a M}{\\log_a b}$."
+        }
+      ],
+      "correctAnswer": "B",
+      "acceptedAnswers": [
+        "B",
+        "b"
+      ],
+      "validatorType": "choice"
+    },
+    {
+      "id": "math11-qn-cntt-2026-gk2-q03",
+      "subjectId": "math",
+      "topicId": "math11-t06",
+      "questionTypeId": "math11-qt18",
+      "content": "Với $a$ là số thực dương. Khi đó $\\sqrt[2022]{a^3}$ bằng",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Quảng Ngãi",
+      "year": 2026,
+      "responseType": "single_choice",
+      "points": 0.25,
+      "outcomeIds": [],
+      "competency": "mathematical_reasoning",
+      "cognitiveLevel": "recognition",
+      "estimatedSeconds": 45,
+      "options": [
+        {
+          "id": "A",
+          "text": "$a^{\\frac{3}{2022}}$."
+        },
+        {
+          "id": "B",
+          "text": "$a^{2022}$."
+        },
+        {
+          "id": "C",
+          "text": "$a^{\\frac{2022}{3}}$."
+        },
+        {
+          "id": "D",
+          "text": "$a^3$."
+        }
+      ],
+      "correctAnswer": "A",
+      "acceptedAnswers": [
+        "A",
+        "a"
+      ],
+      "validatorType": "choice"
+    },
+    {
+      "id": "math11-qn-cntt-2026-gk2-q04",
+      "subjectId": "math",
+      "topicId": "math11-t07",
+      "questionTypeId": "math11-qt23",
+      "content": "Cho hình chóp $S.ABC$ có $SA \\perp (ABC)$. Khẳng định nào sau đây đúng?",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Quảng Ngãi",
+      "year": 2026,
+      "responseType": "single_choice",
+      "points": 0.25,
+      "outcomeIds": [],
+      "competency": "mathematical_reasoning",
+      "cognitiveLevel": "recognition",
+      "estimatedSeconds": 45,
+      "options": [
+        {
+          "id": "A",
+          "text": "$SA \\perp AB$."
+        },
+        {
+          "id": "B",
+          "text": "$SC \\perp AC$."
+        },
+        {
+          "id": "C",
+          "text": "$SA \\perp SC$."
+        },
+        {
+          "id": "D",
+          "text": "$SA \\perp SB$."
+        }
+      ],
+      "correctAnswer": "A",
+      "acceptedAnswers": [
+        "A",
+        "a"
+      ],
+      "validatorType": "choice"
+    },
+    {
+      "id": "math11-qn-cntt-2026-gk2-q05",
+      "subjectId": "math",
+      "topicId": "math11-t06",
+      "questionTypeId": "math11-qt20",
+      "content": "Cho $b, c$ là hai số thực dương tùy ý thỏa mãn $\\log_5 b \\ge \\log_5 c$, khẳng định nào dưới đây là đúng?",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Quảng Ngãi",
+      "year": 2026,
+      "responseType": "single_choice",
+      "points": 0.25,
+      "outcomeIds": [],
+      "competency": "mathematical_reasoning",
+      "cognitiveLevel": "recognition",
+      "estimatedSeconds": 45,
+      "options": [
+        {
+          "id": "A",
+          "text": "$b < c$."
+        },
+        {
+          "id": "B",
+          "text": "$b \\le c$."
+        },
+        {
+          "id": "C",
+          "text": "$b > c$."
+        },
+        {
+          "id": "D",
+          "text": "$b \\ge c$."
+        }
+      ],
+      "correctAnswer": "D",
+      "acceptedAnswers": [
+        "D",
+        "d"
+      ],
+      "validatorType": "choice"
+    },
+    {
+      "id": "math11-qn-cntt-2026-gk2-q06",
+      "subjectId": "math",
+      "topicId": "math11-t06",
+      "questionTypeId": "math11-qt20",
+      "content": "Trong các hàm số sau đây hàm số nào đồng biến trên $\\mathbb{R}$?",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Quảng Ngãi",
+      "year": 2026,
+      "responseType": "single_choice",
+      "points": 0.25,
+      "outcomeIds": [],
+      "competency": "mathematical_reasoning",
+      "cognitiveLevel": "recognition",
+      "estimatedSeconds": 45,
+      "options": [
+        {
+          "id": "A",
+          "text": "$y = \\log_2 x$."
+        },
+        {
+          "id": "B",
+          "text": "$y = 2^x$."
+        },
+        {
+          "id": "C",
+          "text": "$y = \\log_{\\frac{1}{2}} x$."
+        },
+        {
+          "id": "D",
+          "text": "$y = \\left(\\frac{1}{2}\\right)^x$."
+        }
+      ],
+      "correctAnswer": "B",
+      "acceptedAnswers": [
+        "B",
+        "b"
+      ],
+      "validatorType": "choice"
+    },
+    {
+      "id": "math11-qn-cntt-2026-gk2-q07",
+      "subjectId": "math",
+      "topicId": "math11-t06",
+      "questionTypeId": "math11-qt19",
+      "content": "Cho $a$ là số thực dương và khác $1$. Khẳng định nào sau đây đúng?",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Quảng Ngãi",
+      "year": 2026,
+      "responseType": "single_choice",
+      "points": 0.25,
+      "outcomeIds": [],
+      "competency": "mathematical_reasoning",
+      "cognitiveLevel": "recognition",
+      "estimatedSeconds": 45,
+      "options": [
+        {
+          "id": "A",
+          "text": "$\\log_a 1 = 0$."
+        },
+        {
+          "id": "B",
+          "text": "$\\log_a 1 = a$."
+        },
+        {
+          "id": "C",
+          "text": "$\\log_a 1 = \\frac{1}{a}$."
+        },
+        {
+          "id": "D",
+          "text": "$\\log_a 1 = 1$."
+        }
+      ],
+      "correctAnswer": "A",
+      "acceptedAnswers": [
+        "A",
+        "a"
+      ],
+      "validatorType": "choice"
+    },
+    {
+      "id": "math11-qn-cntt-2026-gk2-q08",
+      "subjectId": "math",
+      "topicId": "math11-t07",
+      "questionTypeId": "math11-qt22",
+      "content": "Trong không gian cho $3$ đường thẳng phân biệt $a, b, c$. Trong các mệnh đề sau, mệnh đề nào đúng?",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Quảng Ngãi",
+      "year": 2026,
+      "responseType": "single_choice",
+      "points": 0.25,
+      "outcomeIds": [],
+      "competency": "mathematical_reasoning",
+      "cognitiveLevel": "understanding",
+      "estimatedSeconds": 60,
+      "options": [
+        {
+          "id": "A",
+          "text": "Nếu $\\begin{cases} a \\perp b \\\\ c \\parallel b \\end{cases}$ thì $a \\perp c$."
+        },
+        {
+          "id": "B",
+          "text": "Nếu $\\begin{cases} a \\perp b \\\\ c \\perp b \\end{cases}$ thì $a \\parallel c$."
+        },
+        {
+          "id": "C",
+          "text": "Nếu $a \\perp c$ thì $a$ cắt $c$."
+        },
+        {
+          "id": "D",
+          "text": "Nếu $\\begin{cases} a \\perp b \\\\ c \\perp b \\end{cases}$ thì $a \\perp c$."
+        }
+      ],
+      "correctAnswer": "A",
+      "acceptedAnswers": [
+        "A",
+        "a"
+      ],
+      "validatorType": "choice"
+    },
+    {
+      "id": "math11-qn-cntt-2026-gk2-q09",
+      "subjectId": "math",
+      "topicId": "math11-t06",
+      "questionTypeId": "math11-qt20",
+      "content": "Trong các hàm số sau đây hàm số nào là hàm số mũ?",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Quảng Ngãi",
+      "year": 2026,
+      "responseType": "single_choice",
+      "points": 0.25,
+      "outcomeIds": [],
+      "competency": "mathematical_reasoning",
+      "cognitiveLevel": "recognition",
+      "estimatedSeconds": 45,
+      "options": [
+        {
+          "id": "A",
+          "text": "$y = \\log x$."
+        },
+        {
+          "id": "B",
+          "text": "$y = \\frac{1}{x^{2025}}$."
+        },
+        {
+          "id": "C",
+          "text": "$y = 2^x$."
+        },
+        {
+          "id": "D",
+          "text": "$y = x^3$."
+        }
+      ],
+      "correctAnswer": "C",
+      "acceptedAnswers": [
+        "C",
+        "c"
+      ],
+      "validatorType": "choice"
+    },
+    {
+      "id": "math11-qn-cntt-2026-gk2-q10",
+      "subjectId": "math",
+      "topicId": "math11-t06",
+      "questionTypeId": "math11-qt18",
+      "content": "Cho $a$ là số thực dương và $m, n$ là hai số thực tùy ý. Khẳng định nào sau đây đúng?",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Quảng Ngãi",
+      "year": 2026,
+      "responseType": "single_choice",
+      "points": 0.25,
+      "outcomeIds": [],
+      "competency": "mathematical_reasoning",
+      "cognitiveLevel": "recognition",
+      "estimatedSeconds": 45,
+      "options": [
+        {
+          "id": "A",
+          "text": "$(a^m)^n = a$."
+        },
+        {
+          "id": "B",
+          "text": "$(a^m)^n = a^{m \\cdot n}$."
+        },
+        {
+          "id": "C",
+          "text": "$(a^m)^n = a^{m+n}$."
+        },
+        {
+          "id": "D",
+          "text": "$(a^m)^n = a^{m-n}$."
+        }
+      ],
+      "correctAnswer": "B",
+      "acceptedAnswers": [
+        "B",
+        "b"
+      ],
+      "validatorType": "choice"
+    },
+    {
+      "id": "math11-qn-cntt-2026-gk2-q11",
+      "subjectId": "math",
+      "topicId": "math11-t07",
+      "questionTypeId": "math11-qt23",
+      "content": "Cho tứ diện $OABC$ có $OA \\perp OB$ và $OA \\perp OC$. Khẳng định nào sau đây đúng?",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Quảng Ngãi",
+      "year": 2026,
+      "responseType": "single_choice",
+      "points": 0.25,
+      "outcomeIds": [],
+      "competency": "mathematical_reasoning",
+      "cognitiveLevel": "recognition",
+      "estimatedSeconds": 45,
+      "options": [
+        {
+          "id": "A",
+          "text": "$OC \\perp (OAB)$."
+        },
+        {
+          "id": "B",
+          "text": "$OA \\perp (OBC)$."
+        },
+        {
+          "id": "C",
+          "text": "$OB \\perp (OAC)$."
+        },
+        {
+          "id": "D",
+          "text": "$OA \\perp (ABC)$."
+        }
+      ],
+      "correctAnswer": "B",
+      "acceptedAnswers": [
+        "B",
+        "b"
+      ],
+      "validatorType": "choice"
+    },
+    {
+      "id": "math11-qn-cntt-2026-gk2-q12",
+      "subjectId": "math",
+      "topicId": "math11-t07",
+      "questionTypeId": "math11-qt22",
+      "content": "Cho hình lập phương $ABCD.A'B'C'D'$. Góc giữa hai đường thẳng $AB$ và $C'D'$ bằng",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Quảng Ngãi",
+      "year": 2026,
+      "responseType": "single_choice",
+      "points": 0.25,
+      "outcomeIds": [],
+      "competency": "mathematical_problem_solving",
+      "cognitiveLevel": "recognition",
+      "estimatedSeconds": 60,
+      "options": [
+        {
+          "id": "A",
+          "text": "$60^\\circ$."
+        },
+        {
+          "id": "B",
+          "text": "$30^\\circ$."
+        },
+        {
+          "id": "C",
+          "text": "$0^\\circ$."
+        },
+        {
+          "id": "D",
+          "text": "$45^\\circ$."
+        }
+      ],
+      "correctAnswer": "C",
+      "acceptedAnswers": [
+        "C",
+        "c"
+      ],
+      "validatorType": "choice",
+      "media": [
+        {
+          "id": "math11-qn-cntt-2026-gk2-q12-cube",
+          "type": "diagram",
+          "src": "exams/grade11/math/math11-qn-cntt-2026-gk2/diagrams/q12-cube.webp",
+          "alt": "Hình lập phương ABCD.A'B'C'D'",
+          "caption": "Hình minh họa Phần I Câu 12",
+          "width": 239,
+          "height": 184
+        }
+      ]
+    },
+    {
+      "id": "math11-qn-cntt-2026-gk2-q13",
+      "subjectId": "math",
+      "topicId": "math11-t06",
+      "questionTypeId": "math11-qt20",
+      "content": "Cho hàm số $f(x) = \\log_5(x - 10)$.",
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "Quảng Ngãi",
+      "year": 2026,
+      "responseType": "true_false_cluster",
+      "points": 1,
+      "outcomeIds": [],
+      "competency": "mathematical_problem_solving",
+      "cognitiveLevel": "understanding",
+      "estimatedSeconds": 180,
+      "correctAnswer": "a: S; b: Đ; c: S; d: S",
+      "acceptedAnswers": [
+        "a: S; b: Đ; c: S; d: S",
+        "SĐSS",
+        "SDSS"
+      ],
+      "validatorType": "exact",
+      "answerSchema": {
+        "type": "true-false-cluster",
+        "proofImageRequired": false,
+        "autoCheckMode": "exact",
+        "scoringMode": "per_field",
+        "fieldWeights": {
+          "a": 1,
+          "b": 1,
+          "c": 1,
+          "d": 1
+        },
+        "fields": [
+          {
+            "key": "a",
+            "label": "a) Tập xác định của hàm $f(x)$ là $D = [10; +\\infty)$.",
+            "valueType": "choice",
+            "required": true
+          },
+          {
+            "key": "b",
+            "label": "b) Nếu $\\log_{25} a = 2f(x)$ thì công thức biểu thị $a$ theo $x$ là $a = (x - 10)^4$.",
+            "valueType": "choice",
+            "required": true
+          },
+          {
+            "key": "c",
+            "label": "c) Đồ thị hàm số $f(x)$ đi qua điểm $A(1; 15)$.",
+            "valueType": "choice",
+            "required": true
+          },
+          {
+            "key": "d",
+            "label": "d) Phương trình $f(x) = -1$ vô nghiệm.",
+            "valueType": "choice",
+            "required": true
+          }
+        ]
+      },
+      "correctFinalAnswer": {
+        "a": "S",
+        "b": "Đ",
+        "c": "S",
+        "d": "S"
+      },
+      "acceptedFinalAnswers": [
+        {
+          "a": "S",
+          "b": "Đ",
+          "c": "S",
+          "d": "S"
+        },
+        {
+          "a": "S",
+          "b": "D",
+          "c": "S",
+          "d": "S"
+        }
+      ]
+    },
+    {
+      "id": "math11-qn-cntt-2026-gk2-q14",
+      "subjectId": "math",
+      "topicId": "math11-t07",
+      "questionTypeId": "math11-qt23",
+      "content": "Cho hình chóp $S.ABCD$ có đáy $ABCD$ là hình chữ nhật và $SA \\perp (ABCD)$. Gọi $J$ là trung điểm của đoạn thẳng $SD$.",
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "Quảng Ngãi",
+      "year": 2026,
+      "responseType": "true_false_cluster",
+      "points": 1,
+      "outcomeIds": [],
+      "competency": "mathematical_problem_solving",
+      "cognitiveLevel": "understanding",
+      "estimatedSeconds": 180,
+      "correctAnswer": "a: Đ; b: S; c: Đ; d: Đ",
+      "acceptedAnswers": [
+        "a: Đ; b: S; c: Đ; d: Đ",
+        "ĐSĐĐ",
+        "DSDD"
+      ],
+      "validatorType": "exact",
+      "answerSchema": {
+        "type": "true-false-cluster",
+        "proofImageRequired": false,
+        "autoCheckMode": "exact",
+        "scoringMode": "per_field",
+        "fieldWeights": {
+          "a": 1,
+          "b": 1,
+          "c": 1,
+          "d": 1
+        },
+        "fields": [
+          {
+            "key": "a",
+            "label": "a) Hai đường thẳng $SA, BC$ chéo nhau và vuông góc với nhau.",
+            "valueType": "choice",
+            "required": true
+          },
+          {
+            "key": "b",
+            "label": "b) $BD \\perp (SAC)$.",
+            "valueType": "choice",
+            "required": true
+          },
+          {
+            "key": "c",
+            "label": "c) $CD \\perp AJ$.",
+            "valueType": "choice",
+            "required": true
+          },
+          {
+            "key": "d",
+            "label": "d) $SA \\perp AC$.",
+            "valueType": "choice",
+            "required": true
+          }
+        ]
+      },
+      "correctFinalAnswer": {
+        "a": "Đ",
+        "b": "S",
+        "c": "Đ",
+        "d": "Đ"
+      },
+      "acceptedFinalAnswers": [
+        {
+          "a": "Đ",
+          "b": "S",
+          "c": "Đ",
+          "d": "Đ"
+        },
+        {
+          "a": "D",
+          "b": "S",
+          "c": "D",
+          "d": "D"
+        }
+      ],
+      "media": [
+        {
+          "id": "math11-qn-cntt-2026-gk2-q14-pyramid",
+          "type": "diagram",
+          "src": "exams/grade11/math/math11-qn-cntt-2026-gk2/diagrams/q14-pyramid.webp",
+          "alt": "Hình chóp S.ABCD có đáy ABCD là hình chữ nhật và SA vuông góc với (ABCD)",
+          "caption": "Hình minh họa Phần II Câu 2",
+          "width": 331,
+          "height": 273
+        }
+      ]
+    },
+    {
+      "id": "math11-qn-cntt-2026-gk2-q15",
+      "subjectId": "math",
+      "topicId": "math11-t06",
+      "questionTypeId": "math11-qt19",
+      "content": "Biết $x, y$ là hai số thực dương; $x$ khác $1$ thỏa mãn $\\log_x y = 3$ và $\\sqrt[3]{y} = 3$. Khi đó, tổng $x + y$ có giá trị bằng bao nhiêu?",
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "Quảng Ngãi",
+      "year": 2026,
+      "responseType": "short_answer",
+      "points": 0.5,
+      "outcomeIds": [],
+      "competency": "mathematical_problem_solving",
+      "cognitiveLevel": "application",
+      "estimatedSeconds": 150,
+      "correctAnswer": "30",
+      "acceptedAnswers": [
+        "30"
+      ],
+      "validatorType": "number"
+    },
+    {
+      "id": "math11-qn-cntt-2026-gk2-q16",
+      "subjectId": "math",
+      "topicId": "math11-t06",
+      "questionTypeId": "math11-qt20",
+      "content": "Cường độ của một trận động đất (độ Richter) được xác định bởi công thức $R = \\log \\frac{A}{A_0}$, trong đó $A$ là biên độ rung chấn cực đại và $A_0$ là biên độ chuẩn (hằng số).\n- Ngày 31/8/2025 một trận động đất xảy ra ở tỉnh Kunar, Afghanistan có cường độ $6$ độ Richter.\n- Ngày 30/9/2025 một trận động đất ở tỉnh Cebu, Philipin có biên độ rung chấn cực đại gấp $8$ lần biên độ rung chấn cực đại của trận động đất ở Kunar, Afghanistan.\nHỏi trận động đất ở Cebu, Philipin có cường độ bao nhiêu độ Richter (*làm tròn kết quả đến hàng phần mười*)?",
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "Quảng Ngãi",
+      "year": 2026,
+      "responseType": "short_answer",
+      "points": 0.5,
+      "outcomeIds": [],
+      "competency": "mathematical_modeling",
+      "cognitiveLevel": "application",
+      "estimatedSeconds": 180,
+      "correctAnswer": "6,9",
+      "acceptedAnswers": [
+        "6,9",
+        "6.9"
+      ],
+      "validatorType": "number"
+    },
+    {
+      "id": "math11-qn-cntt-2026-gk2-q17",
+      "subjectId": "math",
+      "topicId": "math11-t07",
+      "questionTypeId": "math11-qt22",
+      "content": "Cho tứ diện $ABCD$ có $CB = CD = a, BD = a\\sqrt{3}$. Gọi $I, J$ lần lượt là trung điểm của các cạnh $AB, AC$. Tính côsin góc giữa hai đường thẳng $IJ$ và $CD$.",
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "Quảng Ngãi",
+      "year": 2026,
+      "responseType": "short_answer",
+      "points": 0.5,
+      "outcomeIds": [],
+      "competency": "mathematical_problem_solving",
+      "cognitiveLevel": "application",
+      "estimatedSeconds": 180,
+      "correctAnswer": "0,5",
+      "acceptedAnswers": [
+        "0,5",
+        "0.5",
+        "1/2"
+      ],
+      "validatorType": "number"
+    },
+    {
+      "id": "math11-qn-cntt-2026-gk2-q18",
+      "subjectId": "math",
+      "topicId": "math11-t07",
+      "questionTypeId": "math11-qt22",
+      "content": "Cho hình chóp $S.ABC$ có tất cả các cạnh bằng nhau. Gọi $\\alpha$ là góc giữa hai đường thẳng $SA$ và $BC$. Giá trị của $\\sin\\alpha$ bằng bao nhiêu?",
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "Quảng Ngãi",
+      "year": 2026,
+      "responseType": "short_answer",
+      "points": 0.5,
+      "outcomeIds": [],
+      "competency": "mathematical_problem_solving",
+      "cognitiveLevel": "application",
+      "estimatedSeconds": 180,
+      "correctAnswer": "1",
+      "acceptedAnswers": [
+        "1"
+      ],
+      "validatorType": "number"
+    },
+    {
+      "id": "math11-qn-cntt-2026-gk2-q19",
+      "subjectId": "math",
+      "topicId": "math11-t06",
+      "questionTypeId": "math11-qt21",
+      "content": "**Câu 1 (1,0 điểm).** Giải phương trình và bất phương trình sau:\na) $\\log_3 x + \\log_3(x - 2) = 1$.\nb) $4^{x-2} \\le 4$.",
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "Quảng Ngãi",
+      "year": 2026,
+      "responseType": "constructed_response",
+      "points": 1,
+      "outcomeIds": [],
+      "competency": "mathematical_problem_solving",
+      "cognitiveLevel": "understanding",
+      "estimatedSeconds": 300,
+      "correctAnswer": "a) $x = 3$; b) $S = (-\\infty; 3]$.",
+      "acceptedAnswers": [
+        "a) $x = 3$; b) $S = (-\\infty; 3]$."
+      ],
+      "validatorType": "manual"
+    },
+    {
+      "id": "math11-qn-cntt-2026-gk2-q20",
+      "subjectId": "math",
+      "topicId": "math11-t06",
+      "questionTypeId": "math11-qt20",
+      "content": "**Câu 2 (1,0 điểm).**\na) Cho biết $\\log_2 a = 3$, $\\log_2 b = 5$. Tính $M = \\log_2(a^5 \\cdot b^3)$.\nb) Tết năm 2026, bạn Nam nhận được $10$ triệu đồng tiền lì xì. Ngày $1/3/2026$ Nam quyết định gửi tiết kiệm toàn bộ $10$ triệu đồng đó. Bạn chọn hình thức gửi lãi kép kì hạn $1$ tháng với lãi suất $4,8\\%$ một năm. Hỏi sau ít nhất bao nhiêu tháng (kể từ ngày $1/3/2026$), Nam nhận được số tiền cả gốc lẫn lãi không dưới $15$ triệu đồng?",
+      "difficulty": "hard",
+      "sourceType": "official_exam",
+      "province": "Quảng Ngãi",
+      "year": 2026,
+      "responseType": "constructed_response",
+      "points": 1,
+      "outcomeIds": [],
+      "competency": "mathematical_modeling",
+      "cognitiveLevel": "application",
+      "estimatedSeconds": 360,
+      "correctAnswer": "a) $M = 30$; b) ít nhất $102$ tháng.",
+      "acceptedAnswers": [
+        "a) $M = 30$; b) ít nhất $102$ tháng."
+      ],
+      "validatorType": "manual"
+    },
+    {
+      "id": "math11-qn-cntt-2026-gk2-q21",
+      "subjectId": "math",
+      "topicId": "math11-t07",
+      "questionTypeId": "math11-qt23",
+      "content": "**Câu 3 (1,0 điểm).** Cho hình chóp $S.ABCD$ có đáy $ABCD$ là hình thoi tâm $O$, $\\widehat{ABC} = 60^\\circ$, $SA = SC$, $SB = SD$.\na) Chứng minh rằng $SO \\perp (ABCD)$.\nb) Gọi $K$ là điểm trên cạnh $CD$ sao cho $CK = \\frac{1}{4}CD$ và $G$ là trọng tâm tam giác $SAC$. Tính góc giữa hai đường thẳng $AB$ và $GK$.",
+      "difficulty": "hard",
+      "sourceType": "official_exam",
+      "province": "Quảng Ngãi",
+      "year": 2026,
+      "responseType": "constructed_response",
+      "points": 1,
+      "outcomeIds": [],
+      "competency": "mathematical_problem_solving",
+      "cognitiveLevel": "application",
+      "estimatedSeconds": 420,
+      "correctAnswer": "a) $SO \\perp (ABCD)$; b) $(AB, GK) = 90^\\circ$.",
+      "acceptedAnswers": [
+        "a) $SO \\perp (ABCD)$; b) $(AB, GK) = 90^\\circ$."
+      ],
+      "validatorType": "manual"
+    }
+  ],
+  "solutions": [
+    {
+      "id": "sol-math11-qn-cntt-2026-gk2-q01",
+      "questionId": "math11-qn-cntt-2026-gk2-q01",
+      "recognition": "Đưa hai vế về cùng cơ số $3$.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Lời giải",
+          "explanation": "Ta có $3^x = 9 \\Leftrightarrow 3^x = 3^2 \\Leftrightarrow x = 2$."
+        }
+      ],
+      "finalAnswer": "C"
+    },
+    {
+      "id": "sol-math11-qn-cntt-2026-gk2-q02",
+      "questionId": "math11-qn-cntt-2026-gk2-q02",
+      "recognition": "Áp dụng công thức đổi cơ số lôgarit.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Lời giải",
+          "explanation": "Với $a, b > 0$, $a \\ne 1$, $b \\ne 1$ và $M > 0$, ta có $\\log_a M = \\frac{\\log_b M}{\\log_b a}$."
+        }
+      ],
+      "finalAnswer": "B"
+    },
+    {
+      "id": "sol-math11-qn-cntt-2026-gk2-q03",
+      "questionId": "math11-qn-cntt-2026-gk2-q03",
+      "recognition": "Dùng quy tắc $\\sqrt[n]{a^m} = a^{\\frac{m}{n}}$ với $a > 0$.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Lời giải",
+          "explanation": "Với $a > 0$, ta có $\\sqrt[2022]{a^3} = a^{\\frac{3}{2022}}$."
+        }
+      ],
+      "finalAnswer": "A"
+    },
+    {
+      "id": "sol-math11-qn-cntt-2026-gk2-q04",
+      "questionId": "math11-qn-cntt-2026-gk2-q04",
+      "recognition": "Đường thẳng vuông góc với một mặt phẳng thì vuông góc với mọi đường thẳng nằm trong mặt phẳng đó.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Lời giải",
+          "explanation": "Vì $SA \\perp (ABC)$ và $AB \\subset (ABC)$ nên $SA \\perp AB$."
+        }
+      ],
+      "finalAnswer": "A"
+    },
+    {
+      "id": "sol-math11-qn-cntt-2026-gk2-q05",
+      "questionId": "math11-qn-cntt-2026-gk2-q05",
+      "recognition": "Xét tính đơn điệu của hàm số lôgarit có cơ số lớn hơn $1$.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Lời giải",
+          "explanation": "Vì cơ số $5 > 1$ nên hàm số $y = \\log_5 x$ đồng biến trên $(0; +\\infty)$. Do đó $\\log_5 b \\ge \\log_5 c \\Leftrightarrow b \\ge c$."
+        }
+      ],
+      "finalAnswer": "D"
+    },
+    {
+      "id": "sol-math11-qn-cntt-2026-gk2-q06",
+      "questionId": "math11-qn-cntt-2026-gk2-q06",
+      "recognition": "Hàm số mũ $y = a^x$ có tập xác định $\\mathbb{R}$ và đồng biến trên $\\mathbb{R}$ khi $a > 1$.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Lời giải",
+          "explanation": "Hai hàm số lôgarit chỉ xác định trên $(0; +\\infty)$. Hàm số $y = \\left(\\frac{1}{2}\\right)^x$ có cơ số $\\frac{1}{2} \\in (0; 1)$ nên nghịch biến trên $\\mathbb{R}$. Hàm số $y = 2^x$ có cơ số $2 > 1$ nên đồng biến trên $\\mathbb{R}$."
+        }
+      ],
+      "finalAnswer": "B"
+    },
+    {
+      "id": "sol-math11-qn-cntt-2026-gk2-q07",
+      "questionId": "math11-qn-cntt-2026-gk2-q07",
+      "recognition": "Áp dụng tính chất cơ bản của lôgarit.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Lời giải",
+          "explanation": "Với mọi $a > 0$, $a \\ne 1$, vì $a^0 = 1$ nên $\\log_a 1 = 0$."
+        }
+      ],
+      "finalAnswer": "A"
+    },
+    {
+      "id": "sol-math11-qn-cntt-2026-gk2-q08",
+      "questionId": "math11-qn-cntt-2026-gk2-q08",
+      "recognition": "Phân biệt tính chất góc và quan hệ vuông góc giữa các đường thẳng trong không gian.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Lời giải",
+          "explanation": "Nếu $a \\perp b$ và $c \\parallel b$ thì $(a, c) = (a, b) = 90^\\circ$, suy ra $a \\perp c$. Các mệnh đề B, C, D đều sai trong không gian vì hai đường thẳng vuông góc có thể chéo nhau, và hai đường thẳng cùng vuông góc với đường thẳng thứ ba có thể cắt nhau, chéo nhau hoặc song song."
+        }
+      ],
+      "finalAnswer": "A"
+    },
+    {
+      "id": "sol-math11-qn-cntt-2026-gk2-q09",
+      "questionId": "math11-qn-cntt-2026-gk2-q09",
+      "recognition": "Nhận dạng hàm số mũ có dạng $y = a^x$ ($a > 0$, $a \\ne 1$).",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Lời giải",
+          "explanation": "Trong các hàm số đã cho, chỉ có $y = 2^x$ có biến số $x$ ở số mũ với cơ số $2 > 0, 2 \\ne 1$ nên là hàm số mũ."
+        }
+      ],
+      "finalAnswer": "C"
+    },
+    {
+      "id": "sol-math11-qn-cntt-2026-gk2-q10",
+      "questionId": "math11-qn-cntt-2026-gk2-q10",
+      "recognition": "Áp dụng tính chất lũy thừa của lũy thừa.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Lời giải",
+          "explanation": "Với $a > 0$ và $m, n \\in \\mathbb{R}$, ta có $(a^m)^n = a^{m \\cdot n}$."
+        }
+      ],
+      "finalAnswer": "B"
+    },
+    {
+      "id": "sol-math11-qn-cntt-2026-gk2-q11",
+      "questionId": "math11-qn-cntt-2026-gk2-q11",
+      "recognition": "Điều kiện để một đường thẳng vuông góc với một mặt phẳng.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Lời giải",
+          "explanation": "Vì $OA$ vuông góc với hai đường thẳng cắt nhau $OB$ và $OC$ trong mặt phẳng $(OBC)$ nên $OA \\perp (OBC)$."
+        }
+      ],
+      "finalAnswer": "B"
+    },
+    {
+      "id": "sol-math11-qn-cntt-2026-gk2-q12",
+      "questionId": "math11-qn-cntt-2026-gk2-q12",
+      "recognition": "Hai đường thẳng song song có góc giữa chúng bằng $0^\\circ$.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Lời giải",
+          "explanation": "Trong hình lập phương $ABCD.A'B'C'D'$, ta có $AB \\parallel CD$ và $CD \\parallel C'D'$, suy ra $AB \\parallel C'D'$. Do đó $(AB, C'D') = 0^\\circ$."
+        }
+      ],
+      "finalAnswer": "C"
+    },
+    {
+      "id": "sol-math11-qn-cntt-2026-gk2-q13",
+      "questionId": "math11-qn-cntt-2026-gk2-q13",
+      "recognition": "Khai thác điều kiện xác định, quy tắc đổi cơ số lôgarit và phương trình lôgarit cơ bản.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Ý a) — Sai",
+          "explanation": "Điều kiện xác định của $f(x) = \\log_5(x - 10)$ là $x - 10 > 0 \\Leftrightarrow x > 10$. Vậy tập xác định là $D = (10; +\\infty)$, không phải $[10; +\\infty)$."
+        },
+        {
+          "order": 2,
+          "title": "Ý b) — Đúng",
+          "explanation": "Với $x > 10$, ta có $\\log_{25} a = 2f(x) \\Leftrightarrow \\log_{5^2} a = 2\\log_5(x - 10) \\Leftrightarrow \\frac{1}{2}\\log_5 a = 2\\log_5(x - 10) \\Leftrightarrow \\log_5 a = 4\\log_5(x - 10) = \\log_5(x - 10)^4 \\Leftrightarrow a = (x - 10)^4$."
+        },
+        {
+          "order": 3,
+          "title": "Ý c) — Sai",
+          "explanation": "Hoành độ $x = 1$ không thuộc tập xác định $(10; +\\infty)$ nên đồ thị không đi qua $A(1; 15)$ (thực tế $f(15) = \\log_5 5 = 1$, đồ thị đi qua $(15; 1)$)."
+        },
+        {
+          "order": 4,
+          "title": "Ý d) — Sai",
+          "explanation": "Phương trình $f(x) = -1 \\Leftrightarrow \\log_5(x - 10) = -1 \\Leftrightarrow x - 10 = 5^{-1} = \\frac{1}{5} \\Leftrightarrow x = \\frac{51}{5}$ (thỏa mãn $x > 10$). Vậy phương trình có nghiệm duy nhất."
+        }
+      ],
+      "finalAnswer": "a: S; b: Đ; c: S; d: S"
+    },
+    {
+      "id": "sol-math11-qn-cntt-2026-gk2-q14",
+      "questionId": "math11-qn-cntt-2026-gk2-q14",
+      "recognition": "Dùng tính chất $SA \\perp (ABCD)$ và dấu hiệu đường thẳng vuông góc với mặt phẳng.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Ý a) — Đúng",
+          "explanation": "Đường thẳng $SA$ cắt $(ABCD)$ tại $A \\notin BC$ nên $SA$ và $BC$ chéo nhau. Mặt khác $SA \\perp (ABCD)$ và $BC \\subset (ABCD)$ nên $SA \\perp BC$."
+        },
+        {
+          "order": 2,
+          "title": "Ý b) — Sai",
+          "explanation": "Đáy $ABCD$ chỉ là hình chữ nhật (nói chung không phải hình vuông), nên hai đường chéo $BD$ và $AC$ không nhất thiết vuông góc. Do đó không thể kết luận $BD \\perp (SAC)$."
+        },
+        {
+          "order": 3,
+          "title": "Ý c) — Đúng",
+          "explanation": "Ta có $CD \\perp AD$ (do $ABCD$ là hình chữ nhật) và $CD \\perp SA$ (do $SA \\perp (ABCD)$). Mà $AD, SA$ cắt nhau trong $(SAD)$ nên $CD \\perp (SAD)$. Vì $J \\in SD$ nên $AJ \\subset (SAD)$, suy ra $CD \\perp AJ$."
+        },
+        {
+          "order": 4,
+          "title": "Ý d) — Đúng",
+          "explanation": "Vì $SA \\perp (ABCD)$ và $AC \\subset (ABCD)$ nên $SA \\perp AC$."
+        }
+      ],
+      "finalAnswer": "a: Đ; b: S; c: Đ; d: Đ"
+    },
+    {
+      "id": "sol-math11-qn-cntt-2026-gk2-q15",
+      "questionId": "math11-qn-cntt-2026-gk2-q15",
+      "recognition": "Tìm $y$ từ $\\sqrt[3]{y} = 3$, sau đó tìm $x$ từ định nghĩa lôgarit.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Tìm $y$ và $x$",
+          "explanation": "Từ $\\sqrt[3]{y} = 3$, suy ra $y = 3^3 = 27$. Thay vào $\\log_x y = 3$, ta được $\\log_x 27 = 3 \\Leftrightarrow x^3 = 27 \\Leftrightarrow x = 3$ (thỏa mãn $x > 0, x \\ne 1$)."
+        },
+        {
+          "order": 2,
+          "title": "Tính tổng",
+          "explanation": "Vậy $x + y = 3 + 27 = 30$."
+        }
+      ],
+      "finalAnswer": "30"
+    },
+    {
+      "id": "sol-math11-qn-cntt-2026-gk2-q16",
+      "questionId": "math11-qn-cntt-2026-gk2-q16",
+      "recognition": "Dùng tính chất lôgarit của tích: $\\log(8 \\cdot u) = \\log 8 + \\log u$.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Thiết lập công thức",
+          "explanation": "Gọi $A_1, A_2$ lần lượt là biên độ rung chấn cực đại của trận động đất ở Kunar và Cebu. Theo giả thiết, $\\log \\frac{A_1}{A_0} = 6$ và $A_2 = 8A_1$."
+        },
+        {
+          "order": 2,
+          "title": "Tính cường độ trận động đất ở Cebu",
+          "explanation": "Ta có $R_2 = \\log \\frac{A_2}{A_0} = \\log \\frac{8A_1}{A_0} = \\log 8 + \\log \\frac{A_1}{A_0} = \\log 8 + 6 \\approx 0,903 + 6 = 6,903$. Làm tròn đến hàng phần mười được $6,9$."
+        }
+      ],
+      "finalAnswer": "6,9"
+    },
+    {
+      "id": "sol-math11-qn-cntt-2026-gk2-q17",
+      "questionId": "math11-qn-cntt-2026-gk2-q17",
+      "recognition": "Dùng đường trung bình $IJ \\parallel BC$ để quy về góc giữa $BC$ và $CD$ trong $\\triangle BCD$.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Đưa về hai đường cắt nhau",
+          "explanation": "Vì $I, J$ lần lượt là trung điểm của $AB, AC$ nên $IJ$ là đường trung bình của $\\triangle ABC$, do đó $IJ \\parallel BC$. Suy ra $(IJ, CD) = (BC, CD)$."
+        },
+        {
+          "order": 2,
+          "title": "Áp dụng định lí côsin trong $\\triangle BCD$",
+          "explanation": "Ta có $\\cos\\widehat{BCD} = \\frac{CB^2 + CD^2 - BD^2}{2 \\cdot CB \\cdot CD} = \\frac{a^2 + a^2 - 3a^2}{2a^2} = -\\frac{1}{2}$, nên $\\widehat{BCD} = 120^\\circ$. Vậy $(IJ, CD) = (BC, CD) = 180^\\circ - 120^\\circ = 60^\\circ$, và $\\cos(IJ, CD) = \\cos 60^\\circ = \\frac{1}{2} = 0,5$."
+        }
+      ],
+      "finalAnswer": "0,5"
+    },
+    {
+      "id": "sol-math11-qn-cntt-2026-gk2-q18",
+      "questionId": "math11-qn-cntt-2026-gk2-q18",
+      "recognition": "Trong tứ diện đều, mỗi cặp cạnh đối diện vuông góc với nhau.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Chứng minh $SA \\perp BC$",
+          "explanation": "Gọi $M$ là trung điểm của $BC$. Vì $S.ABC$ có tất cả các cạnh bằng nhau nên hai tam giác $SBC$ và $ABC$ đều. Do đó $SM \\perp BC$ và $AM \\perp BC$, suy ra $BC \\perp (SAM)$. Vì $SA \\subset (SAM)$ nên $BC \\perp SA$."
+        },
+        {
+          "order": 2,
+          "title": "Tính $\\sin\\alpha$",
+          "explanation": "Suy ra $\\alpha = (SA, BC) = 90^\\circ$, nên $\\sin\\alpha = \\sin 90^\\circ = 1$."
+        }
+      ],
+      "finalAnswer": "1"
+    },
+    {
+      "id": "sol-math11-qn-cntt-2026-gk2-q19",
+      "questionId": "math11-qn-cntt-2026-gk2-q19",
+      "recognition": "Áp dụng điều kiện xác định và công thức tổng lôgarit ở câu a; đưa về cùng cơ số $4 > 1$ ở câu b.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Ý a) — Giải phương trình $\\log_3 x + \\log_3(x - 2) = 1$ (0,5 điểm)",
+          "explanation": "Điều kiện xác định: $\\begin{cases} x > 0 \\\\ x - 2 > 0 \\end{cases} \\Leftrightarrow x > 2$.\nPhương trình tương đương $\\log_3[x(x - 2)] = 1 \\Leftrightarrow x(x - 2) = 3 \\Leftrightarrow x^2 - 2x - 3 = 0 \\Leftrightarrow x = -1$ (loại) hoặc $x = 3$ (nhận).\nVậy phương trình có nghiệm duy nhất là $x = 3$."
+        },
+        {
+          "order": 2,
+          "title": "Ý b) — Giải bất phương trình $4^{x-2} \\le 4$ (0,5 điểm)",
+          "explanation": "Ta có $4^{x-2} \\le 4 \\Leftrightarrow 4^{x-2} \\le 4^1 \\Leftrightarrow x - 2 \\le 1$ (vì cơ số $4 > 1$) $\\Leftrightarrow x \\le 3$.\nVậy tập nghiệm của bất phương trình là $S = (-\\infty; 3]$."
+        }
+      ],
+      "finalAnswer": "a) $x = 3$; b) $S = (-\\infty; 3]$.",
+      "rubric": [
+        {
+          "id": "qncntt26-tl1a1",
+          "description": "Đặt đúng điều kiện $x > 2$ và biến đổi phương trình về $x(x - 2) = 3$",
+          "points": 0.25,
+          "evidence": [
+            "x > 2",
+            "x(x - 2) = 3"
+          ]
+        },
+        {
+          "id": "qncntt26-tl1a2",
+          "description": "Giải $x^2 - 2x - 3 = 0$, đối chiếu điều kiện và kết luận nghiệm duy nhất $x = 3$",
+          "points": 0.25,
+          "evidence": [
+            "x = 3"
+          ]
+        },
+        {
+          "id": "qncntt26-tl1b1",
+          "description": "Biến đổi $4^{x-2} \\le 4^1 \\Leftrightarrow x - 2 \\le 1$ (vì $4 > 1$)",
+          "points": 0.25,
+          "evidence": [
+            "x - 2 <= 1"
+          ]
+        },
+        {
+          "id": "qncntt26-tl1b2",
+          "description": "Giải ra $x \\le 3$ và kết luận tập nghiệm $S = (-\\infty; 3]$",
+          "points": 0.25,
+          "evidence": [
+            "(-infty; 3]"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sol-math11-qn-cntt-2026-gk2-q20",
+      "questionId": "math11-qn-cntt-2026-gk2-q20",
+      "recognition": "Dùng tính chất lôgarit của tích và lũy thừa ở câu a; dùng mô hình lãi kép kì hạn $1$ tháng ở câu b.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Ý a) — Tính $M = \\log_2(a^5 \\cdot b^3)$ (0,5 điểm)",
+          "explanation": "Ta có $M = \\log_2(a^5 \\cdot b^3) = \\log_2 a^5 + \\log_2 b^3 = 5\\log_2 a + 3\\log_2 b = 5 \\cdot 3 + 3 \\cdot 5 = 30$."
+        },
+        {
+          "order": 2,
+          "title": "Ý b) — Bài toán lãi kép (0,5 điểm)",
+          "explanation": "Lãi suất mỗi tháng là $\\frac{4,8\\%}{12} = 0,4\\% = 0,004$.\nSau $n$ tháng, số tiền cả gốc lẫn lãi Nam nhận được là $T_n = 10\\left(1 + \\frac{0,048}{12}\\right)^n = 10 \\cdot 1,004^n$ (triệu đồng).\nĐể số tiền nhận được không dưới $15$ triệu đồng, ta cần $10 \\cdot 1,004^n \\ge 15 \\Leftrightarrow 1,004^n \\ge 1,5 \\Leftrightarrow n \\ge \\log_{1,004} 1,5 \\approx 101,57$.\nVì $n$ nguyên dương nên sau ít nhất $102$ tháng (kể từ ngày $1/3/2026$), Nam có số tiền cả gốc lẫn lãi không dưới $15$ triệu đồng."
+        }
+      ],
+      "finalAnswer": "a) $M = 30$; b) ít nhất $102$ tháng.",
+      "rubric": [
+        {
+          "id": "qncntt26-tl2a1",
+          "description": "Tách đúng $M = \\log_2 a^5 + \\log_2 b^3$",
+          "points": 0.25,
+          "evidence": [
+            "log_2 a^5 + log_2 b^3"
+          ]
+        },
+        {
+          "id": "qncntt26-tl2a2",
+          "description": "Biến đổi $M = 5\\log_2 a + 3\\log_2 b$ và tính đúng $M = 30$",
+          "points": 0.25,
+          "evidence": [
+            "30"
+          ]
+        },
+        {
+          "id": "qncntt26-tl2b1",
+          "description": "Lập đúng công thức số tiền sau $n$ tháng: $T_n = 10\\left(1 + \\frac{0,048}{12}\\right)^n = 10 \\cdot 1,004^n$ (triệu đồng)",
+          "points": 0.25,
+          "evidence": [
+            "1,004^n"
+          ]
+        },
+        {
+          "id": "qncntt26-tl2b2",
+          "description": "Giải bất phương trình $10 \\cdot 1,004^n \\ge 15 \\Leftrightarrow n \\ge \\log_{1,004} 1,5$ và kết luận ít nhất $102$ tháng",
+          "points": 0.25,
+          "evidence": [
+            "102"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sol-math11-qn-cntt-2026-gk2-q21",
+      "questionId": "math11-qn-cntt-2026-gk2-q21",
+      "recognition": "Dùng tính chất tam giác cân trong câu a; gọi thêm trung điểm $E$ của $CD$ để dựng đường trung bình $OK \\parallel AE$ và chứng minh $CD \\perp (SOK)$ trong câu b.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Ý a) — Chứng minh $SO \\perp (ABCD)$ (0,5 điểm)",
+          "explanation": "Vì $ABCD$ là hình thoi tâm $O$ nên $O$ là trung điểm của cả $AC$ và $BD$.\nTam giác $SAC$ có $SA = SC$ nên cân tại $S$, có $SO$ là đường trung tuyến nên $SO \\perp AC$.\nTam giác $SBD$ có $SB = SD$ nên cân tại $S$, có $SO$ là đường trung tuyến nên $SO \\perp BD$.\nVì $AC, BD \\subset (ABCD)$ và $AC \\cap BD = O$, suy ra $SO \\perp (ABCD)$.\n(Lưu ý: hướng dẫn chấm gốc in nhầm \"$\\triangle SAB$ cân tại $S$\" ở ý $SA = SC$; tam giác đúng là $\\triangle SAC$.)"
+        },
+        {
+          "order": 2,
+          "title": "Ý b) — Tính góc giữa $AB$ và $GK$ (0,5 điểm)",
+          "explanation": "Gọi $E$ là trung điểm của $CD$. Vì $CK = \\frac{1}{4}CD = \\frac{1}{2}CE$ nên $K$ là trung điểm của $CE$. Lại có $O$ là trung điểm của $AC$ nên $OK$ là đường trung bình của $\\triangle ACE$, suy ra $OK \\parallel AE$ (1).\nXét hình thoi $ABCD$ có $\\widehat{ABC} = 60^\\circ$ nên tam giác cân $ABC$ đều, suy ra $AC = AB = AD = CD$, do đó tam giác $ACD$ cũng đều. Vì $E$ là trung điểm của $CD$ nên $AE \\perp CD$ (2).\nTừ (1) và (2) suy ra $OK \\perp CD$. Kết hợp với $SO \\perp CD$ (do $SO \\perp (ABCD)$) và $OK \\cap SO = O$ trong $(SOK)$, ta có $CD \\perp (SOK)$.\nVì $G$ là trọng tâm tam giác $SAC$ và $O$ là trung điểm $AC$ nên $G$ thuộc trung tuyến $SO \\subset (SOK)$. Do đó $GK \\subset (SOK)$, suy ra $CD \\perp GK$.\nMặt khác $AB \\parallel CD$ nên $AB \\perp GK$. Vậy góc giữa hai đường thẳng $AB$ và $GK$ bằng $90^\\circ$."
+        }
+      ],
+      "finalAnswer": "a) $SO \\perp (ABCD)$; b) $(AB, GK) = 90^\\circ$.",
+      "rubric": [
+        {
+          "id": "qncntt26-tl3a1",
+          "description": "Chứng minh được $SO \\perp AC$ (do $\\triangle SAC$ cân tại $S$) và $SO \\perp BD$ (do $\\triangle SBD$ cân tại $S$)",
+          "points": 0.25,
+          "evidence": [
+            "SO perp AC",
+            "SO perp BD"
+          ]
+        },
+        {
+          "id": "qncntt26-tl3a2",
+          "description": "Từ $SO \\perp AC, SO \\perp BD$ và $AC \\cap BD = O$ kết luận $SO \\perp (ABCD)$",
+          "points": 0.25,
+          "evidence": [
+            "SO perp (ABCD)"
+          ]
+        },
+        {
+          "id": "qncntt26-tl3b1",
+          "description": "Gọi $E$ là trung điểm $CD$, chứng minh $OK \\parallel AE$ và $\\triangle ACD$ đều nên $AE \\perp CD$, suy ra $OK \\perp CD$",
+          "points": 0.25,
+          "evidence": [
+            "OK // AE",
+            "OK perp CD"
+          ]
+        },
+        {
+          "id": "qncntt26-tl3b2",
+          "description": "Chứng minh $CD \\perp (SOK)$, suy ra $CD \\perp GK$ (do $G \\in SO$), kết hợp $AB \\parallel CD$ kết luận $(AB, GK) = 90^\\circ$",
+          "points": 0.25,
+          "evidence": [
+            "CD perp (SOK)",
+            "90^circ"
+          ]
+        }
+      ]
+    }
+  ]
+}

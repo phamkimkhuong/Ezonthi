@@ -1,0 +1,1502 @@
+{
+  "schemaVersion": "1.0.0",
+  "exam": {
+    "id": "math11-dl-ngt1-2026-ck2",
+    "subjectId": "math",
+    "title": "Kiểm tra Cuối học kỳ II",
+    "duration": 90,
+    "kind": "final",
+    "semester": 2,
+    "focus": "mixed",
+    "province": "Đắk Lắk",
+    "sourceOrganization": "THPT Số 1 Ngô Gia Tự",
+    "academicYear": "2025–2026",
+    "examOrigin": "official_reference",
+    "seriesOrder": 13,
+    "scopeTopicIds": [
+      "math11-t06",
+      "math11-t07",
+      "math11-t08",
+      "math11-t09"
+    ],
+    "totalPoints": 10,
+    "formCode": "111",
+    "blueprintId": "math11-blueprint-dl-ngt1-2026-ck2",
+    "assessmentVersion": "1.0.0",
+    "resultReleasePolicy": "after_submit",
+    "sourceDocuments": [
+      {
+        "id": "page-1",
+        "label": "Trang 1",
+        "path": "exams/grade11/math/math11-dl-ngt1-2026-ck2/page-1.webp",
+        "kind": "exam_page",
+        "pageNumber": 1
+      },
+      {
+        "id": "page-2",
+        "label": "Trang 2",
+        "path": "exams/grade11/math/math11-dl-ngt1-2026-ck2/page-2.webp",
+        "kind": "exam_page",
+        "pageNumber": 2
+      },
+      {
+        "id": "page-3",
+        "label": "Trang 3",
+        "path": "exams/grade11/math/math11-dl-ngt1-2026-ck2/page-3.webp",
+        "kind": "exam_page",
+        "pageNumber": 3
+      },
+      {
+        "id": "page-4",
+        "label": "Trang 4",
+        "path": "exams/grade11/math/math11-dl-ngt1-2026-ck2/page-4.webp",
+        "kind": "exam_page",
+        "pageNumber": 4
+      }
+    ],
+    "instructions": [
+      "Đề kiểm tra Cuối học kỳ II năm học 2025–2026 của trường THPT Số 1 Ngô Gia Tự (Đắk Lắk) – Mã đề 111.",
+      "Cấu trúc gồm 4 phần: Phần I (12 câu nhiều lựa chọn, 3,0đ); Phần II (3 câu Đúng/Sai, 3,0đ); Phần III (4 câu trả lời ngắn, 2,0đ); Phần IV (3 câu tự luận, 2,0đ — đối chiếu đáp án và tự chấm theo hướng dẫn chấm).",
+      "Thời gian làm bài 90 phút, không kể thời gian phát đề."
+    ],
+    "questionIds": [
+      "math11-dl-ngt1-2026-ck2-q01",
+      "math11-dl-ngt1-2026-ck2-q02",
+      "math11-dl-ngt1-2026-ck2-q03",
+      "math11-dl-ngt1-2026-ck2-q04",
+      "math11-dl-ngt1-2026-ck2-q05",
+      "math11-dl-ngt1-2026-ck2-q06",
+      "math11-dl-ngt1-2026-ck2-q07",
+      "math11-dl-ngt1-2026-ck2-q08",
+      "math11-dl-ngt1-2026-ck2-q09",
+      "math11-dl-ngt1-2026-ck2-q10",
+      "math11-dl-ngt1-2026-ck2-q11",
+      "math11-dl-ngt1-2026-ck2-q12",
+      "math11-dl-ngt1-2026-ck2-q13",
+      "math11-dl-ngt1-2026-ck2-q14",
+      "math11-dl-ngt1-2026-ck2-q15",
+      "math11-dl-ngt1-2026-ck2-q16",
+      "math11-dl-ngt1-2026-ck2-q17",
+      "math11-dl-ngt1-2026-ck2-q18",
+      "math11-dl-ngt1-2026-ck2-q19",
+      "math11-dl-ngt1-2026-ck2-q20",
+      "math11-dl-ngt1-2026-ck2-q21",
+      "math11-dl-ngt1-2026-ck2-q22"
+    ],
+    "createdAt": "2026-12-25T12:00:00.000Z",
+    "dataSource": "r2",
+    "externalDataPath": "exams/grade11/math/math11-dl-ngt1-2026-ck2/exam.json"
+  },
+  "blueprint": {
+    "id": "math11-blueprint-dl-ngt1-2026-ck2",
+    "subjectId": "math",
+    "title": "Kiểm tra Cuối học kỳ II – THPT Số 1 Ngô Gia Tự (Đắk Lắk, 2025–2026)",
+    "kind": "final",
+    "focus": "mixed",
+    "duration": 90,
+    "totalPoints": 10,
+    "scopeTopicIds": [
+      "math11-t06",
+      "math11-t07",
+      "math11-t08",
+      "math11-t09"
+    ],
+    "topicWeights": {
+      "math11-t06": 0.1,
+      "math11-t07": 0.3,
+      "math11-t08": 0.3,
+      "math11-t09": 0.3
+    },
+    "outcomeIds": [],
+    "competencyWeights": {
+      "mathematical_reasoning": 0.325,
+      "mathematical_problem_solving": 0.425,
+      "mathematical_modeling": 0.25
+    },
+    "difficultyWeights": {
+      "easy": 0.275,
+      "medium": 0.575,
+      "hard": 0.15
+    },
+    "sections": [
+      {
+        "id": "mcq",
+        "title": "Phần I. Trắc nghiệm nhiều lựa chọn",
+        "itemCount": 12,
+        "points": 3,
+        "responseType": "multiple_choice"
+      },
+      {
+        "id": "tf",
+        "title": "Phần II. Trắc nghiệm Đúng/Sai",
+        "itemCount": 3,
+        "points": 3,
+        "responseType": "true_false_cluster"
+      },
+      {
+        "id": "short",
+        "title": "Phần III. Trả lời ngắn",
+        "itemCount": 4,
+        "points": 2,
+        "responseType": "short_answer"
+      },
+      {
+        "id": "essay",
+        "title": "Phần IV. Tự luận",
+        "itemCount": 3,
+        "points": 2,
+        "responseType": "constructed_response"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "math11-dl-ngt1-2026-ck2-q01",
+      "subjectId": "math",
+      "topicId": "math11-t06",
+      "questionTypeId": "math11-qt19",
+      "content": "Cho $a$ và $b$ là các số thực dương. Khẳng định nào dưới đây là đúng?",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Đắk Lắk",
+      "year": 2026,
+      "responseType": "single_choice",
+      "points": 0.25,
+      "outcomeIds": [],
+      "competency": "mathematical_reasoning",
+      "cognitiveLevel": "recognition",
+      "estimatedSeconds": 45,
+      "options": [
+        "$\\log_2(ab) = \\log_2 a \\cdot \\log_2 b$",
+        "$\\log_2(ab) = \\log_2 a + \\log_2 b$",
+        "$\\log_2\\left(\\frac{a}{b}\\right) = \\log_2 a \\cdot \\log_2 b$",
+        "$\\log_2(a + b) = \\log_2 a + \\log_2 b$"
+      ],
+      "correctAnswer": "B",
+      "acceptedAnswers": [
+        "B",
+        "b"
+      ],
+      "validatorType": "choice"
+    },
+    {
+      "id": "math11-dl-ngt1-2026-ck2-q02",
+      "subjectId": "math",
+      "topicId": "math11-t09",
+      "questionTypeId": "math11-qt31",
+      "content": "Cho hàm số $y = f(x)$ xác định trên $\\mathbb{R}$ và có đạo hàm tại điểm $x = 6$. Khẳng định nào dưới đây là đúng?",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Đắk Lắk",
+      "year": 2026,
+      "responseType": "single_choice",
+      "points": 0.25,
+      "outcomeIds": [],
+      "competency": "mathematical_reasoning",
+      "cognitiveLevel": "recognition",
+      "estimatedSeconds": 45,
+      "options": [
+        "$f'(6) = \\lim_{x \\to 6} \\frac{f(x) - f(6)}{x - 6}$",
+        "$f'(6) = \\lim_{x \\to 6} \\frac{f(x) + f(6)}{x - 6}$",
+        "$f'(6) = \\lim_{x \\to 6} \\frac{f(x) + f(6)}{x + 6}$",
+        "$f'(6) = \\lim_{x \\to 6} \\frac{f(x) - f(6)}{x + 6}$"
+      ],
+      "correctAnswer": "A",
+      "acceptedAnswers": [
+        "A",
+        "a"
+      ],
+      "validatorType": "choice"
+    },
+    {
+      "id": "math11-dl-ngt1-2026-ck2-q03",
+      "subjectId": "math",
+      "topicId": "math11-t07",
+      "questionTypeId": "math11-qt27",
+      "content": "Thể tích của khối chóp có diện tích đáy bằng $S$ và chiều cao $h$ là",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Đắk Lắk",
+      "year": 2026,
+      "responseType": "single_choice",
+      "points": 0.25,
+      "outcomeIds": [],
+      "competency": "mathematical_reasoning",
+      "cognitiveLevel": "recognition",
+      "estimatedSeconds": 45,
+      "options": [
+        "$V = Sh$",
+        "$V = \\frac{1}{3}Sh$",
+        "$V = 3Sh$",
+        "$V = \\frac{4}{3}Sh$"
+      ],
+      "correctAnswer": "B",
+      "acceptedAnswers": [
+        "B",
+        "b"
+      ],
+      "validatorType": "choice"
+    },
+    {
+      "id": "math11-dl-ngt1-2026-ck2-q04",
+      "subjectId": "math",
+      "topicId": "math11-t07",
+      "questionTypeId": "math11-qt23",
+      "content": "Cho hình chóp tứ giác đều $S.ABCD$ có đáy $ABCD$ là hình vuông tâm $O$. Khẳng định nào dưới đây là đúng?",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Đắk Lắk",
+      "year": 2026,
+      "responseType": "single_choice",
+      "points": 0.25,
+      "outcomeIds": [],
+      "competency": "mathematical_reasoning",
+      "cognitiveLevel": "recognition",
+      "estimatedSeconds": 45,
+      "options": [
+        "$SA \\perp (ABCD)$",
+        "$AC \\perp (SBC)$",
+        "$SO \\perp (ABCD)$",
+        "$AC \\perp (SCD)$"
+      ],
+      "correctAnswer": "C",
+      "acceptedAnswers": [
+        "C",
+        "c"
+      ],
+      "validatorType": "choice"
+    },
+    {
+      "id": "math11-dl-ngt1-2026-ck2-q05",
+      "subjectId": "math",
+      "topicId": "math11-t09",
+      "questionTypeId": "math11-qt32",
+      "content": "Đạo hàm của hàm số $y = \\tan x - 2x$ là",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Đắk Lắk",
+      "year": 2026,
+      "responseType": "single_choice",
+      "points": 0.25,
+      "outcomeIds": [],
+      "competency": "mathematical_reasoning",
+      "cognitiveLevel": "recognition",
+      "estimatedSeconds": 45,
+      "options": [
+        "$y' = \\frac{1}{\\cos^2 x} - 2$",
+        "$y' = \\frac{1}{\\sin^2 x} - 2$",
+        "$y' = \\frac{-1}{\\cos^2 x} - 2x$",
+        "$y' = \\frac{-1}{\\sin^2 x} - 2$"
+      ],
+      "correctAnswer": "A",
+      "acceptedAnswers": [
+        "A",
+        "a"
+      ],
+      "validatorType": "choice"
+    },
+    {
+      "id": "math11-dl-ngt1-2026-ck2-q06",
+      "subjectId": "math",
+      "topicId": "math11-t08",
+      "questionTypeId": "math11-qt29",
+      "content": "Một hộp đựng $4$ quả cầu màu xanh và $5$ quả cầu màu đỏ có cùng kích thước và khối lượng. Chọn ngẫu nhiên $3$ quả cầu trong hộp. Xác suất để chọn được $3$ quả cầu có cùng màu là",
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "Đắk Lắk",
+      "year": 2026,
+      "responseType": "single_choice",
+      "points": 0.25,
+      "outcomeIds": [],
+      "competency": "mathematical_problem_solving",
+      "cognitiveLevel": "understanding",
+      "estimatedSeconds": 60,
+      "options": [
+        "$\\frac{2}{5}$",
+        "$\\frac{1}{6}$",
+        "$\\frac{3}{4}$",
+        "$\\frac{1}{4}$"
+      ],
+      "correctAnswer": "B",
+      "acceptedAnswers": [
+        "B",
+        "b"
+      ],
+      "validatorType": "choice"
+    },
+    {
+      "id": "math11-dl-ngt1-2026-ck2-q07",
+      "subjectId": "math",
+      "topicId": "math11-t06",
+      "questionTypeId": "math11-qt21",
+      "content": "Phương trình $3^x = 7$ có nghiệm là",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Đắk Lắk",
+      "year": 2026,
+      "responseType": "single_choice",
+      "points": 0.25,
+      "outcomeIds": [],
+      "competency": "mathematical_reasoning",
+      "cognitiveLevel": "recognition",
+      "estimatedSeconds": 45,
+      "options": [
+        "$x = 7^3$",
+        "$x = \\frac{7}{3}$",
+        "$x = \\log_3 7$",
+        "$x = \\log_7 3$"
+      ],
+      "correctAnswer": "C",
+      "acceptedAnswers": [
+        "C",
+        "c"
+      ],
+      "validatorType": "choice"
+    },
+    {
+      "id": "math11-dl-ngt1-2026-ck2-q08",
+      "subjectId": "math",
+      "topicId": "math11-t08",
+      "questionTypeId": "math11-qt28",
+      "content": "Hai vận động viên bắn súng $X$ và $Y$ mỗi người bắn một viên đạn vào tấm bia một cách độc lập. Xét các biến cố sau:\n$A_1$: \"Vận động viên $X$ bắn trúng vòng $9$\"\n$A_2$: \"Vận động viên $Y$ bắn trúng vòng $9$\".\nMệnh đề nào sau đây là sai?",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Đắk Lắk",
+      "year": 2026,
+      "responseType": "single_choice",
+      "points": 0.25,
+      "outcomeIds": [],
+      "competency": "mathematical_reasoning",
+      "cognitiveLevel": "understanding",
+      "estimatedSeconds": 60,
+      "options": [
+        "$A_1A_2$: \"Cả hai vận động viên $X$ và $Y$ đều bắn trúng vòng $9$\"",
+        "$\\overline{A_1}$: \"Vận động viên $X$ không bắn trúng vòng $9$\"",
+        "$A_1 \\cup A_2$: \"Có ít nhất một vận động viên bắn trúng vòng $9$\"",
+        "$A_1\\overline{A_2}$: \"Có đúng một vận động viên bắn trúng vòng $9$\""
+      ],
+      "correctAnswer": "D",
+      "acceptedAnswers": [
+        "D",
+        "d"
+      ],
+      "validatorType": "choice"
+    },
+    {
+      "id": "math11-dl-ngt1-2026-ck2-q09",
+      "subjectId": "math",
+      "topicId": "math11-t08",
+      "questionTypeId": "math11-qt29",
+      "content": "Cho $A$ và $B$ là hai biến cố xung khắc. Mệnh đề nào sau đây là đúng?",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Đắk Lắk",
+      "year": 2026,
+      "responseType": "single_choice",
+      "points": 0.25,
+      "outcomeIds": [],
+      "competency": "mathematical_reasoning",
+      "cognitiveLevel": "recognition",
+      "estimatedSeconds": 45,
+      "options": [
+        "$P(A \\cup B) = P(A) - P(B) + P(A) \\cdot P(B)$",
+        "$P(A \\cup B) = P(A) + P(B)$",
+        "$P(A \\cup B) = P(A) \\cdot P(B)$",
+        "$P(A \\cup B) = P(A) - P(B)$"
+      ],
+      "correctAnswer": "B",
+      "acceptedAnswers": [
+        "B",
+        "b"
+      ],
+      "validatorType": "choice"
+    },
+    {
+      "id": "math11-dl-ngt1-2026-ck2-q10",
+      "subjectId": "math",
+      "topicId": "math11-t09",
+      "questionTypeId": "math11-qt32",
+      "content": "Cho $c$ là hằng số và $n$ là số tự nhiên lớn hơn $1$. Mệnh đề nào sau đây **sai**?",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Đắk Lắk",
+      "year": 2026,
+      "responseType": "single_choice",
+      "points": 0.25,
+      "outcomeIds": [],
+      "competency": "mathematical_reasoning",
+      "cognitiveLevel": "recognition",
+      "estimatedSeconds": 45,
+      "options": [
+        "$(x^n)' = n \\cdot x^{n-1}$",
+        "$(c)' = 0$",
+        "$(\\sqrt{x})' = \\frac{1}{\\sqrt{x}}$ với $x > 0$",
+        "$(x)' = 1$"
+      ],
+      "correctAnswer": "C",
+      "acceptedAnswers": [
+        "C",
+        "c"
+      ],
+      "validatorType": "choice"
+    },
+    {
+      "id": "math11-dl-ngt1-2026-ck2-q11",
+      "subjectId": "math",
+      "topicId": "math11-t08",
+      "questionTypeId": "math11-qt30",
+      "content": "Cho $A$ và $B$ là hai biến cố độc lập. Biết $P(A) = 0,5$ và $P(AB) = 0,3$. Khi đó $P(B)$ bằng",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Đắk Lắk",
+      "year": 2026,
+      "responseType": "single_choice",
+      "points": 0.25,
+      "outcomeIds": [],
+      "competency": "mathematical_problem_solving",
+      "cognitiveLevel": "understanding",
+      "estimatedSeconds": 45,
+      "options": [
+        "$0,2$",
+        "$0,6$",
+        "$0,7$",
+        "$0,8$"
+      ],
+      "correctAnswer": "B",
+      "acceptedAnswers": [
+        "B",
+        "b"
+      ],
+      "validatorType": "choice"
+    },
+    {
+      "id": "math11-dl-ngt1-2026-ck2-q12",
+      "subjectId": "math",
+      "topicId": "math11-t09",
+      "questionTypeId": "math11-qt32",
+      "content": "Đạo hàm của hàm số $y = e^x \\cdot \\sin x$ là",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Đắk Lắk",
+      "year": 2026,
+      "responseType": "single_choice",
+      "points": 0.25,
+      "outcomeIds": [],
+      "competency": "mathematical_problem_solving",
+      "cognitiveLevel": "understanding",
+      "estimatedSeconds": 60,
+      "options": [
+        "$y' = -e^x \\cdot \\cos x$",
+        "$y' = e^x \\cdot \\sin x + e^x \\cdot \\cos x$",
+        "$y' = e^x \\cdot \\sin x - e^x \\cdot \\cos x$",
+        "$y' = e^x \\cdot \\cos x$"
+      ],
+      "correctAnswer": "B",
+      "acceptedAnswers": [
+        "B",
+        "b"
+      ],
+      "validatorType": "choice"
+    },
+    {
+      "id": "math11-dl-ngt1-2026-ck2-q13",
+      "subjectId": "math",
+      "topicId": "math11-t08",
+      "questionTypeId": "math11-qt29",
+      "content": "Phỏng vấn $40$ học sinh lớp 10C về các môn học yêu thích thu được kết quả có $20$ học sinh thích học môn Toán, $25$ học sinh thích học môn Lý, $15$ học sinh thích học cả hai môn Toán và Lý. Chọn ngẫu nhiên một học sinh trong lớp 10C.\nGọi $A$ là biến cố: \"Học sinh được chọn thích học môn Toán\".\nGọi $B$ là biến cố: \"Học sinh được chọn thích học môn Lý\".",
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "Đắk Lắk",
+      "year": 2026,
+      "responseType": "true_false_cluster",
+      "points": 1,
+      "outcomeIds": [],
+      "competency": "mathematical_modeling",
+      "cognitiveLevel": "understanding",
+      "estimatedSeconds": 180,
+      "correctAnswer": "a: S; b: S; c: Đ; d: Đ",
+      "acceptedAnswers": [
+        "a: S; b: S; c: Đ; d: Đ",
+        "SSĐĐ",
+        "SSDD"
+      ],
+      "validatorType": "exact",
+      "answerSchema": {
+        "type": "true-false-cluster",
+        "proofImageRequired": false,
+        "autoCheckMode": "exact",
+        "scoringMode": "per_field",
+        "fieldWeights": {
+          "a": 1,
+          "b": 1,
+          "c": 1,
+          "d": 1
+        },
+        "fields": [
+          {
+            "key": "a",
+            "label": "a) $P(A) = \\frac{2}{3}$.",
+            "valueType": "choice",
+            "required": true
+          },
+          {
+            "key": "b",
+            "label": "b) Xác suất để học sinh được chọn thích học cả hai môn Toán và Lý là $\\frac{5}{8}$.",
+            "valueType": "choice",
+            "required": true
+          },
+          {
+            "key": "c",
+            "label": "c) $P(A \\cup B) = \\frac{3}{4}$.",
+            "valueType": "choice",
+            "required": true
+          },
+          {
+            "key": "d",
+            "label": "d) $A \\cup B$ là biến cố: \"Học sinh được chọn thích học môn Toán hoặc thích học môn Lý\".",
+            "valueType": "choice",
+            "required": true
+          }
+        ]
+      },
+      "correctFinalAnswer": {
+        "a": "S",
+        "b": "S",
+        "c": "Đ",
+        "d": "Đ"
+      },
+      "acceptedFinalAnswers": [
+        {
+          "a": "S",
+          "b": "S",
+          "c": "Đ",
+          "d": "Đ"
+        },
+        {
+          "a": "S",
+          "b": "S",
+          "c": "D",
+          "d": "D"
+        }
+      ]
+    },
+    {
+      "id": "math11-dl-ngt1-2026-ck2-q14",
+      "subjectId": "math",
+      "topicId": "math11-t09",
+      "questionTypeId": "math11-qt31",
+      "content": "Cho hàm số $f(x) = \\frac{x^3}{3} - 3x^2 + 5x + 4$ có đồ thị $(C)$.",
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "Đắk Lắk",
+      "year": 2026,
+      "responseType": "true_false_cluster",
+      "points": 1,
+      "outcomeIds": [],
+      "competency": "mathematical_problem_solving",
+      "cognitiveLevel": "understanding",
+      "estimatedSeconds": 180,
+      "correctAnswer": "a: S; b: S; c: Đ; d: S",
+      "acceptedAnswers": [
+        "a: S; b: S; c: Đ; d: S",
+        "SSĐS",
+        "SSDS"
+      ],
+      "validatorType": "exact",
+      "answerSchema": {
+        "type": "true-false-cluster",
+        "proofImageRequired": false,
+        "autoCheckMode": "exact",
+        "scoringMode": "per_field",
+        "fieldWeights": {
+          "a": 1,
+          "b": 1,
+          "c": 1,
+          "d": 1
+        },
+        "fields": [
+          {
+            "key": "a",
+            "label": "a) $f'(x) = x^2 - 6x + 4$.",
+            "valueType": "choice",
+            "required": true
+          },
+          {
+            "key": "b",
+            "label": "b) Phương trình tiếp tuyến của $(C)$ tại điểm $M(3; 1)$ có phương trình là $y = -4x + 10$.",
+            "valueType": "choice",
+            "required": true
+          },
+          {
+            "key": "c",
+            "label": "c) Hệ số góc của tiếp tuyến của $(C)$ tại điểm có hoành độ $x = 3$ là $k = f'(3)$.",
+            "valueType": "choice",
+            "required": true
+          },
+          {
+            "key": "d",
+            "label": "d) Phương trình $f''(x) = 0$ có nghiệm $x = 4$.",
+            "valueType": "choice",
+            "required": true
+          }
+        ]
+      },
+      "correctFinalAnswer": {
+        "a": "S",
+        "b": "S",
+        "c": "Đ",
+        "d": "S"
+      },
+      "acceptedFinalAnswers": [
+        {
+          "a": "S",
+          "b": "S",
+          "c": "Đ",
+          "d": "S"
+        },
+        {
+          "a": "S",
+          "b": "S",
+          "c": "D",
+          "d": "S"
+        }
+      ]
+    },
+    {
+      "id": "math11-dl-ngt1-2026-ck2-q15",
+      "subjectId": "math",
+      "topicId": "math11-t07",
+      "questionTypeId": "math11-qt24",
+      "content": "Cho hình chóp $S.ABCD$ có đáy là hình vuông cạnh $a$, $SA \\perp (ABCD)$ và $SA = 2a$.",
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "Đắk Lắk",
+      "year": 2026,
+      "responseType": "true_false_cluster",
+      "points": 1,
+      "outcomeIds": [],
+      "competency": "mathematical_reasoning",
+      "cognitiveLevel": "understanding",
+      "estimatedSeconds": 180,
+      "correctAnswer": "a: Đ; b: S; c: Đ; d: Đ",
+      "acceptedAnswers": [
+        "a: Đ; b: S; c: Đ; d: Đ",
+        "ĐSĐĐ",
+        "DSDD"
+      ],
+      "validatorType": "exact",
+      "answerSchema": {
+        "type": "true-false-cluster",
+        "proofImageRequired": false,
+        "autoCheckMode": "exact",
+        "scoringMode": "per_field",
+        "fieldWeights": {
+          "a": 1,
+          "b": 1,
+          "c": 1,
+          "d": 1
+        },
+        "fields": [
+          {
+            "key": "a",
+            "label": "a) $(SAC) \\perp (ABCD)$.",
+            "valueType": "choice",
+            "required": true
+          },
+          {
+            "key": "b",
+            "label": "b) Thể tích khối chóp $S.ABCD$ bằng $2a^3$.",
+            "valueType": "choice",
+            "required": true
+          },
+          {
+            "key": "c",
+            "label": "c) Góc giữa đường thẳng $SD$ và $\\text{mp}(ABCD)$ là $\\widehat{SDA}$.",
+            "valueType": "choice",
+            "required": true
+          },
+          {
+            "key": "d",
+            "label": "d) Khoảng cách từ $S$ đến $\\text{mp}(ABCD)$ bằng $2a$.",
+            "valueType": "choice",
+            "required": true
+          }
+        ]
+      },
+      "correctFinalAnswer": {
+        "a": "Đ",
+        "b": "S",
+        "c": "Đ",
+        "d": "Đ"
+      },
+      "acceptedFinalAnswers": [
+        {
+          "a": "Đ",
+          "b": "S",
+          "c": "Đ",
+          "d": "Đ"
+        },
+        {
+          "a": "D",
+          "b": "S",
+          "c": "D",
+          "d": "D"
+        }
+      ]
+    },
+    {
+      "id": "math11-dl-ngt1-2026-ck2-q16",
+      "subjectId": "math",
+      "topicId": "math11-t06",
+      "questionTypeId": "math11-qt20",
+      "content": "Ông Tân gửi tiết kiệm $100$ triệu đồng vào ngân hàng theo thể thức lãi kép kì hạn $12$ tháng với lãi suất không đổi là $6,6\\%$ một năm. Hỏi số tiền (cả vốn lẫn lãi) mà ông Tân nhận được sau $5$ năm là bao nhiêu triệu đồng? (Kết quả làm tròn đến hàng đơn vị).",
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "Đắk Lắk",
+      "year": 2026,
+      "responseType": "short_answer",
+      "points": 0.5,
+      "outcomeIds": [],
+      "competency": "mathematical_modeling",
+      "cognitiveLevel": "application",
+      "estimatedSeconds": 150,
+      "correctAnswer": "138",
+      "acceptedAnswers": [
+        "138"
+      ],
+      "validatorType": "number"
+    },
+    {
+      "id": "math11-dl-ngt1-2026-ck2-q17",
+      "subjectId": "math",
+      "topicId": "math11-t07",
+      "questionTypeId": "math11-qt26",
+      "content": "Một chiếc tháp có phần dưới dạng hình hộp chữ nhật, đáy là hình vuông có cạnh dài $4\\text{ m}$, chiều cao của hình hộp chữ nhật là $10\\text{ m}$. Phần trên tháp có dạng hình chóp tứ giác đều, các mặt bên là các tam giác cân chung đỉnh (hình vẽ). Mỗi cạnh bên của hình chóp dài $6\\text{ m}$. Tính chiều cao của tháp (Đơn vị: mét và làm tròn đến hàng phần chục).",
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "Đắk Lắk",
+      "year": 2026,
+      "responseType": "short_answer",
+      "points": 0.5,
+      "outcomeIds": [],
+      "competency": "mathematical_modeling",
+      "cognitiveLevel": "application",
+      "estimatedSeconds": 180,
+      "correctAnswer": "15,3",
+      "acceptedAnswers": [
+        "15,3",
+        "15.3"
+      ],
+      "validatorType": "number",
+      "media": [
+        {
+          "id": "math11-dl-ngt1-2026-ck2-p3-tower",
+          "type": "diagram",
+          "src": "exams/grade11/math/math11-dl-ngt1-2026-ck2/diagrams/dl-ngt1-2026-p3-tower.webp",
+          "alt": "Ảnh minh họa chiếc tháp gồm phần dưới dạng hình hộp chữ nhật đáy vuông và phần trên dạng hình chóp tứ giác đều",
+          "caption": "Hình minh họa Câu 2 Phần III",
+          "width": 270,
+          "height": 400
+        }
+      ]
+    },
+    {
+      "id": "math11-dl-ngt1-2026-ck2-q18",
+      "subjectId": "math",
+      "topicId": "math11-t09",
+      "questionTypeId": "math11-qt32",
+      "content": "Cho hàm số $y = \\frac{2x^2 - x + 4}{x - 1}$. Biết $y' = \\frac{ax^2 + bx + c}{(x - 1)^2}$. Biểu thức $S = a^2 + b^2 + c^2$ có giá trị bằng bao nhiêu?",
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "Đắk Lắk",
+      "year": 2026,
+      "responseType": "short_answer",
+      "points": 0.5,
+      "outcomeIds": [],
+      "competency": "mathematical_problem_solving",
+      "cognitiveLevel": "application",
+      "estimatedSeconds": 150,
+      "correctAnswer": "29",
+      "acceptedAnswers": [
+        "29"
+      ],
+      "validatorType": "number"
+    },
+    {
+      "id": "math11-dl-ngt1-2026-ck2-q19",
+      "subjectId": "math",
+      "topicId": "math11-t08",
+      "questionTypeId": "math11-qt30",
+      "content": "Một xạ thủ có xác suất bắn trúng bia là $0,75$ và bắn trượt bia là $0,25$. Giả sử kết quả bắn các lần trước không ảnh hưởng tới tâm lý các lần sau. Xạ thủ này bắn liên tiếp cho đến khi nào bắn trúng $4$ lần thì dừng. Biết xác suất để xạ thủ này bắn đúng $7$ lần là phân số tối giản $\\frac{a}{b}$, với $a$ và $b$ là số nguyên dương. Hãy tính giá trị biểu thức $b - a$.",
+      "difficulty": "hard",
+      "sourceType": "official_exam",
+      "province": "Đắk Lắk",
+      "year": 2026,
+      "responseType": "short_answer",
+      "points": 0.5,
+      "outcomeIds": [],
+      "competency": "mathematical_problem_solving",
+      "cognitiveLevel": "application",
+      "estimatedSeconds": 240,
+      "correctAnswer": "3691",
+      "acceptedAnswers": [
+        "3691"
+      ],
+      "validatorType": "number"
+    },
+    {
+      "id": "math11-dl-ngt1-2026-ck2-q20",
+      "subjectId": "math",
+      "topicId": "math11-t09",
+      "questionTypeId": "math11-qt33",
+      "content": "**Câu 1 (0,5 điểm).** Phương trình chuyển động của một hạt được cho bởi $s(t) = 5 + \\sqrt{2}\\sin\\left(4\\pi t + \\frac{\\pi}{6}\\right)$, trong đó $t > 0$, $t$ tính bằng giây và $s(t)$ tính bằng centimét. Tính vận tốc của hạt tại thời điểm $t = 4$ giây (làm tròn kết quả đến chữ số thập phân thứ nhất).",
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "Đắk Lắk",
+      "year": 2026,
+      "responseType": "constructed_response",
+      "points": 0.5,
+      "outcomeIds": [],
+      "competency": "mathematical_modeling",
+      "cognitiveLevel": "application",
+      "estimatedSeconds": 180,
+      "correctAnswer": "$v(4) \\approx 15,4\\text{ cm/s}$.",
+      "acceptedAnswers": [
+        "$v(4) \\approx 15,4\\text{ cm/s}$.",
+        "$15,4\\text{ cm/s}$",
+        "15,4",
+        "15.4"
+      ],
+      "validatorType": "manual"
+    },
+    {
+      "id": "math11-dl-ngt1-2026-ck2-q21",
+      "subjectId": "math",
+      "topicId": "math11-t08",
+      "questionTypeId": "math11-qt30",
+      "content": "**Câu 2 (0,5 điểm).** Một hộp đựng $5$ viên bi màu đỏ và $7$ viên bi màu vàng, có cùng kích thước và khối lượng. Bạn Phong lấy ngẫu nhiên một viên bi từ hộp (lấy xong không trả lại vào hộp). Tiếp đó đến bạn Hoàng lấy ngẫu nhiên một viên bi từ hộp đó. Tính xác suất để bạn Phong lấy được viên bi màu đỏ và bạn Hoàng lấy được viên bi màu vàng.",
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "Đắk Lắk",
+      "year": 2026,
+      "responseType": "constructed_response",
+      "points": 0.5,
+      "outcomeIds": [],
+      "competency": "mathematical_problem_solving",
+      "cognitiveLevel": "understanding",
+      "estimatedSeconds": 180,
+      "correctAnswer": "$\\frac{35}{132}$.",
+      "acceptedAnswers": [
+        "$\\frac{35}{132}$.",
+        "35/132"
+      ],
+      "validatorType": "manual"
+    },
+    {
+      "id": "math11-dl-ngt1-2026-ck2-q22",
+      "subjectId": "math",
+      "topicId": "math11-t07",
+      "questionTypeId": "math11-qt27",
+      "content": "**Câu 3 (1,0 điểm).** Cho khối lăng trụ $ABC.A'B'C'$ có đáy $A'B'C'$ là tam giác vuông tại $A'$ với $A'B' = a$; $B'C' = 2a$. Mặt bên $(ABB'A')$ là hình thoi có $\\widehat{ABB'} = 60^\\circ$. Gọi $K$ là trung điểm của $B'C'$. Tính thể tích khối lăng trụ $ABC.A'B'C'$ biết khoảng cách giữa hai đường thẳng $A'B'$ và $AK$ bằng $\\frac{3a}{4}$.",
+      "difficulty": "hard",
+      "sourceType": "official_exam",
+      "province": "Đắk Lắk",
+      "year": 2026,
+      "responseType": "constructed_response",
+      "points": 1,
+      "outcomeIds": [],
+      "competency": "mathematical_problem_solving",
+      "cognitiveLevel": "application",
+      "estimatedSeconds": 360,
+      "correctAnswer": "$V_{ABC.A'B'C'} = \\frac{3\\sqrt{3}a^3}{8}$.",
+      "acceptedAnswers": [
+        "$V_{ABC.A'B'C'} = \\frac{3\\sqrt{3}a^3}{8}$.",
+        "$\\frac{3\\sqrt{3}a^3}{8}$"
+      ],
+      "validatorType": "manual"
+    }
+  ],
+  "solutions": [
+    {
+      "id": "sol-math11-dl-ngt1-2026-ck2-q01",
+      "questionId": "math11-dl-ngt1-2026-ck2-q01",
+      "recognition": "Áp dụng quy tắc lôgarit của một tích với $a > 0, b > 0$.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Lời giải",
+          "explanation": "Với hai số thực dương $a, b$ và cơ số $2$, ta có $\\log_2(ab) = \\log_2 a + \\log_2 b$."
+        }
+      ],
+      "finalAnswer": "B",
+      "commonMistakes": [
+        "Nhầm $\\log_2(ab) = \\log_2 a \\cdot \\log_2 b$ hoặc $\\log_2(a + b) = \\log_2 a + \\log_2 b$."
+      ],
+      "reviewSuggestions": [
+        "Ôn lại các quy tắc tính lôgarit: tích, thương, lũy thừa và đổi cơ số."
+      ]
+    },
+    {
+      "id": "sol-math11-dl-ngt1-2026-ck2-q02",
+      "questionId": "math11-dl-ngt1-2026-ck2-q02",
+      "recognition": "Áp dụng định nghĩa đạo hàm của hàm số $y = f(x)$ tại điểm $x_0 = 6$.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Lời giải",
+          "explanation": "Theo định nghĩa, đạo hàm của hàm số $y = f(x)$ tại điểm $x = 6$ là $f'(6) = \\lim_{x \\to 6} \\frac{f(x) - f(6)}{x - 6}$."
+        }
+      ],
+      "finalAnswer": "A",
+      "commonMistakes": [
+        "Nhầm dấu cộng thay vì dấu trừ ở tử hoặc mẫu."
+      ],
+      "reviewSuggestions": [
+        "Ôn lại định nghĩa đạo hàm tại một điểm."
+      ]
+    },
+    {
+      "id": "sol-math11-dl-ngt1-2026-ck2-q03",
+      "questionId": "math11-dl-ngt1-2026-ck2-q03",
+      "recognition": "Công thức tính thể tích khối chóp.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Lời giải",
+          "explanation": "Thể tích của khối chóp có diện tích đáy $S$ và chiều cao $h$ là $V = \\frac{1}{3}Sh$."
+        }
+      ],
+      "finalAnswer": "B",
+      "commonMistakes": [
+        "Quên hệ số $\\frac{1}{3}$ (nhầm với thể tích khối lăng trụ $V = Sh$)."
+      ],
+      "reviewSuggestions": [
+        "Ôn lại công thức thể tích khối chóp và khối lăng trụ."
+      ]
+    },
+    {
+      "id": "sol-math11-dl-ngt1-2026-ck2-q04",
+      "questionId": "math11-dl-ngt1-2026-ck2-q04",
+      "recognition": "Tính chất đường cao của hình chóp tứ giác đều.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Lời giải",
+          "explanation": "Trong hình chóp tứ giác đều $S.ABCD$, hình chiếu vuông góc của đỉnh $S$ lên mặt phẳng đáy $(ABCD)$ là tâm $O$ của hình vuông $ABCD$, nên $SO \\perp (ABCD)$."
+        }
+      ],
+      "finalAnswer": "C",
+      "commonMistakes": [
+        "Nhầm cạnh bên $SA$ vuông góc với đáy."
+      ],
+      "reviewSuggestions": [
+        "Ôn lại tính chất hình chóp đều và quan hệ đường thẳng vuông góc mặt phẳng."
+      ]
+    },
+    {
+      "id": "sol-math11-dl-ngt1-2026-ck2-q05",
+      "questionId": "math11-dl-ngt1-2026-ck2-q05",
+      "recognition": "Dùng công thức đạo hàm $(\\tan x)' = \\frac{1}{\\cos^2 x}$ và quy tắc hiệu.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Lời giải",
+          "explanation": "Ta có $y' = (\\tan x)' - (2x)' = \\frac{1}{\\cos^2 x} - 2$."
+        }
+      ],
+      "finalAnswer": "A",
+      "commonMistakes": [
+        "Nhầm đạo hàm của $\\tan x$ với $\\cot x$ hoặc quên đạo hàm của $2x$."
+      ],
+      "reviewSuggestions": [
+        "Ôn lại bảng đạo hàm các hàm số lượng giác cơ bản."
+      ]
+    },
+    {
+      "id": "sol-math11-dl-ngt1-2026-ck2-q06",
+      "questionId": "math11-dl-ngt1-2026-ck2-q06",
+      "recognition": "Tính xác suất cổ điển bằng tổ hợp và hai trường hợp xung khắc (3 xanh hoặc 3 đỏ).",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Không gian mẫu và biến cố",
+          "explanation": "Tổng số quả cầu là $4 + 5 = 9$, nên số phần tử không gian mẫu là $n(\\Omega) = C_9^3 = 84$. Gọi $A$ là biến cố chọn được $3$ quả cầu cùng màu, gồm $3$ quả xanh hoặc $3$ quả đỏ: $n(A) = C_4^3 + C_5^3 = 4 + 10 = 14$."
+        },
+        {
+          "order": 2,
+          "title": "Tính xác suất",
+          "explanation": "Xác suất cần tìm là $P(A) = \\frac{14}{84} = \\frac{1}{6}$."
+        }
+      ],
+      "finalAnswer": "B",
+      "commonMistakes": [
+        "Chỉ đếm một màu hoặc nhầm tổ hợp $C_n^k$ thành chỉnh hợp $A_n^k$."
+      ],
+      "reviewSuggestions": [
+        "Ôn lại quy tắc cộng xác suất và công thức tổ hợp."
+      ]
+    },
+    {
+      "id": "sol-math11-dl-ngt1-2026-ck2-q07",
+      "questionId": "math11-dl-ngt1-2026-ck2-q07",
+      "recognition": "Giải phương trình mũ cơ bản $a^x = b$ ($a > 0, a \\ne 1, b > 0$).",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Lời giải",
+          "explanation": "Ta có $3^x = 7 \\Leftrightarrow x = \\log_3 7$."
+        }
+      ],
+      "finalAnswer": "C",
+      "commonMistakes": [
+        "Đảo vị trí cơ số và đối số thành $\\log_7 3$."
+      ],
+      "reviewSuggestions": [
+        "Ôn lại phương trình mũ cơ bản $a^x = b \\Leftrightarrow x = \\log_a b$."
+      ]
+    },
+    {
+      "id": "sol-math11-dl-ngt1-2026-ck2-q08",
+      "questionId": "math11-dl-ngt1-2026-ck2-q08",
+      "recognition": "Phân biệt biến cố giao $A_1\\overline{A_2}$ với biến cố \"có đúng một vận động viên bắn trúng vòng $9$\".",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Lời giải",
+          "explanation": "Biến cố $A_1\\overline{A_2}$ mô tả \"Vận động viên $X$ bắn trúng vòng $9$ và vận động viên $Y$ không bắn trúng vòng $9$\". Còn biến cố \"Có đúng một vận động viên bắn trúng vòng $9$\" phải là $A_1\\overline{A_2} \\cup \\overline{A_1}A_2$. Vậy mệnh đề D sai; các mệnh đề A, B, C đều đúng."
+        }
+      ],
+      "finalAnswer": "D",
+      "commonMistakes": [
+        "Quên trường hợp ngược lại $\\overline{A_1}A_2$ ($X$ trượt, $Y$ trúng)."
+      ],
+      "reviewSuggestions": [
+        "Ôn lại các phép toán hợp, giao và biến cố đối."
+      ]
+    },
+    {
+      "id": "sol-math11-dl-ngt1-2026-ck2-q09",
+      "questionId": "math11-dl-ngt1-2026-ck2-q09",
+      "recognition": "Quy tắc cộng xác suất cho hai biến cố xung khắc.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Lời giải",
+          "explanation": "Vì $A$ và $B$ là hai biến cố xung khắc nên $AB = \\varnothing$, do đó $P(A \\cup B) = P(A) + P(B)$."
+        }
+      ],
+      "finalAnswer": "B",
+      "commonMistakes": [
+        "Nhầm công thức cộng với công thức nhân $P(AB) = P(A)P(B)$ của hai biến cố độc lập."
+      ],
+      "reviewSuggestions": [
+        "Ôn lại công thức cộng xác suất cho biến cố xung khắc và biến cố bất kì."
+      ]
+    },
+    {
+      "id": "sol-math11-dl-ngt1-2026-ck2-q10",
+      "questionId": "math11-dl-ngt1-2026-ck2-q10",
+      "recognition": "Kiểm tra các công thức đạo hàm sơ cấp cơ bản.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Lời giải",
+          "explanation": "Với $x > 0$, đạo hàm đúng của $\\sqrt{x}$ là $(\\sqrt{x})' = \\frac{1}{2\\sqrt{x}}$, không phải $\\frac{1}{\\sqrt{x}}$. Các công thức A, B, D đều đúng. Vậy mệnh đề sai là C."
+        }
+      ],
+      "finalAnswer": "C",
+      "commonMistakes": [
+        "Quên hệ số $2$ ở mẫu trong công thức $(\\sqrt{x})' = \\frac{1}{2\\sqrt{x}}$."
+      ],
+      "reviewSuggestions": [
+        "Ôn lại bảng đạo hàm của các hàm số thường gặp."
+      ]
+    },
+    {
+      "id": "sol-math11-dl-ngt1-2026-ck2-q11",
+      "questionId": "math11-dl-ngt1-2026-ck2-q11",
+      "recognition": "Áp dụng công thức nhân xác suất cho hai biến cố độc lập: $P(AB) = P(A) \\cdot P(B)$.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Lời giải",
+          "explanation": "Vì $A$ và $B$ độc lập nên $P(AB) = P(A) \\cdot P(B) \\Rightarrow P(B) = \\frac{P(AB)}{P(A)} = \\frac{0,3}{0,5} = 0,6$."
+        }
+      ],
+      "finalAnswer": "B",
+      "commonMistakes": [
+        "Dùng công thức cộng rồi lấy $0,5 - 0,3 = 0,2$ hoặc $0,5 + 0,3 = 0,8$."
+      ],
+      "reviewSuggestions": [
+        "Ôn lại công thức nhân xác suất cho hai biến cố độc lập."
+      ]
+    },
+    {
+      "id": "sol-math11-dl-ngt1-2026-ck2-q12",
+      "questionId": "math11-dl-ngt1-2026-ck2-q12",
+      "recognition": "Áp dụng quy tắc đạo hàm của tích $(uv)' = u'v + uv'$.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Lời giải",
+          "explanation": "Ta có $y' = (e^x)' \\cdot \\sin x + e^x \\cdot (\\sin x)' = e^x \\cdot \\sin x + e^x \\cdot \\cos x$."
+        }
+      ],
+      "finalAnswer": "B",
+      "commonMistakes": [
+        "Lấy đạo hàm từng thừa số rồi nhân lại thành $e^x \\cdot \\cos x$."
+      ],
+      "reviewSuggestions": [
+        "Ôn lại quy tắc tính đạo hàm của tích hai hàm số."
+      ]
+    },
+    {
+      "id": "sol-math11-dl-ngt1-2026-ck2-q13",
+      "questionId": "math11-dl-ngt1-2026-ck2-q13",
+      "recognition": "Tính xác suất từ số liệu phỏng vấn và áp dụng quy tắc cộng $P(A \\cup B) = P(A) + P(B) - P(AB)$.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Ý a) — Sai",
+          "explanation": "Lớp có $40$ học sinh, $20$ em thích Toán nên $P(A) = \\frac{20}{40} = \\frac{1}{2} \\ne \\frac{2}{3}$."
+        },
+        {
+          "order": 2,
+          "title": "Ý b) — Sai",
+          "explanation": "Có $15$ học sinh thích cả Toán và Lý nên $P(AB) = \\frac{15}{40} = \\frac{3}{8} \\ne \\frac{5}{8}$."
+        },
+        {
+          "order": 3,
+          "title": "Ý c) — Đúng",
+          "explanation": "Ta có $P(B) = \\frac{25}{40} = \\frac{5}{8}$. Theo quy tắc cộng, $P(A \\cup B) = P(A) + P(B) - P(AB) = \\frac{20 + 25 - 15}{40} = \\frac{30}{40} = \\frac{3}{4}$."
+        },
+        {
+          "order": 4,
+          "title": "Ý d) — Đúng",
+          "explanation": "Theo định nghĩa biến cố hợp, $A \\cup B$ là biến cố: \"Học sinh được chọn thích học môn Toán hoặc thích học môn Lý\"."
+        }
+      ],
+      "finalAnswer": "a: S; b: S; c: Đ; d: Đ",
+      "commonMistakes": [
+        "Quên trừ phần giao $P(AB)$ khi tính $P(A \\cup B)$."
+      ],
+      "reviewSuggestions": [
+        "Ôn lại biến cố hợp, giao và công thức cộng tổng quát."
+      ]
+    },
+    {
+      "id": "sol-math11-dl-ngt1-2026-ck2-q14",
+      "questionId": "math11-dl-ngt1-2026-ck2-q14",
+      "recognition": "Tính đạo hàm cấp một, phương trình tiếp tuyến và đạo hàm cấp hai của hàm đa thức bậc ba.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Ý a) — Sai",
+          "explanation": "Ta có $f'(x) = \\left(\\frac{x^3}{3} - 3x^2 + 5x + 4\\right)' = x^2 - 6x + 5 \\ne x^2 - 6x + 4$."
+        },
+        {
+          "order": 2,
+          "title": "Ý b) — Sai",
+          "explanation": "Tại $x = 3$, $f(3) = 9 - 27 + 15 + 4 = 1$ (nên $M(3; 1) \\in (C)$) và hệ số góc tiếp tuyến là $k = f'(3) = 9 - 18 + 5 = -4$. Phương trình tiếp tuyến là $y = -4(x - 3) + 1 = -4x + 13 \\ne -4x + 10$."
+        },
+        {
+          "order": 3,
+          "title": "Ý c) — Đúng",
+          "explanation": "Theo ý nghĩa hình học của đạo hàm, hệ số góc của tiếp tuyến với $(C)$ tại điểm có hoành độ $x = 3$ là $k = f'(3)$."
+        },
+        {
+          "order": 4,
+          "title": "Ý d) — Sai",
+          "explanation": "Ta có $f''(x) = (x^2 - 6x + 5)' = 2x - 6$. Do đó $f''(x) = 0 \\Leftrightarrow 2x - 6 = 0 \\Leftrightarrow x = 3 \\ne 4$."
+        }
+      ],
+      "finalAnswer": "a: S; b: S; c: Đ; d: S",
+      "commonMistakes": [
+        "Nhầm đạo hàm của hằng số $4$ hoặc cộng nhầm hằng số tự do khi khai triển $-4(x - 3) + 1$."
+      ],
+      "reviewSuggestions": [
+        "Ôn lại phương trình tiếp tuyến $y = f'(x_0)(x - x_0) + f(x_0)$ và đạo hàm cấp hai."
+      ]
+    },
+    {
+      "id": "sol-math11-dl-ngt1-2026-ck2-q15",
+      "questionId": "math11-dl-ngt1-2026-ck2-q15",
+      "recognition": "Khai thác giả thiết $SA \\perp (ABCD)$ để xét hai mặt phẳng vuông góc, thể tích, góc đường–mặt và khoảng cách.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Ý a) — Đúng",
+          "explanation": "Vì $SA \\subset (SAC)$ và $SA \\perp (ABCD)$ nên $(SAC) \\perp (ABCD)$."
+        },
+        {
+          "order": 2,
+          "title": "Ý b) — Sai",
+          "explanation": "Thể tích khối chóp $S.ABCD$ là $V = \\frac{1}{3} S_{ABCD} \\cdot SA = \\frac{1}{3} a^2 \\cdot 2a = \\frac{2a^3}{3} \\ne 2a^3$."
+        },
+        {
+          "order": 3,
+          "title": "Ý c) — Đúng",
+          "explanation": "Do $SA \\perp (ABCD)$ nên $AD$ là hình chiếu vuông góc của $SD$ lên mặt phẳng $(ABCD)$. Vậy góc giữa $SD$ và $\\text{mp}(ABCD)$ là $\\widehat{SDA}$."
+        },
+        {
+          "order": 4,
+          "title": "Ý d) — Đúng",
+          "explanation": "Do $SA \\perp (ABCD)$ tại $A$ nên khoảng cách từ $S$ đến $\\text{mp}(ABCD)$ bằng $SA = 2a$."
+        }
+      ],
+      "finalAnswer": "a: Đ; b: S; c: Đ; d: Đ",
+      "commonMistakes": [
+        "Quên nhân $\\frac{1}{3}$ khi tính thể tích khối chóp."
+      ],
+      "reviewSuggestions": [
+        "Ôn lại dấu hiệu hai mặt phẳng vuông góc, góc giữa đường thẳng và mặt phẳng, công thức thể tích khối chóp."
+      ]
+    },
+    {
+      "id": "sol-math11-dl-ngt1-2026-ck2-q16",
+      "questionId": "math11-dl-ngt1-2026-ck2-q16",
+      "recognition": "Áp dụng công thức lãi kép $A = P(1 + r)^n$.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Lời giải",
+          "explanation": "Số tiền (cả vốn lẫn lãi) ông Tân nhận được sau $5$ năm là $A = 100(1 + 0,066)^5 = 100 \\cdot 1,066^5 \\approx 137,6531$ (triệu đồng). Làm tròn đến hàng đơn vị ta được $138$ triệu đồng."
+        }
+      ],
+      "finalAnswer": "138",
+      "commonMistakes": [
+        "Dùng công thức lãi đơn $100(1 + 5 \\cdot 0,066) = 133$ thay vì lãi kép."
+      ],
+      "reviewSuggestions": [
+        "Ôn lại bài toán ứng dụng mũ–lôgarit trong lãi kép."
+      ]
+    },
+    {
+      "id": "sol-math11-dl-ngt1-2026-ck2-q17",
+      "questionId": "math11-dl-ngt1-2026-ck2-q17",
+      "recognition": "Tổng chiều cao tháp bằng chiều cao hình hộp chữ nhật cộng chiều cao hình chóp tứ giác đều.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Tính chiều cao phần chóp",
+          "explanation": "Đáy hình chóp là hình vuông cạnh $4\\text{ m}$ nên đường chéo đáy dài $4\\sqrt{2}\\text{ m}$, suy ra khoảng cách từ tâm $O$ đến một đỉnh đáy là $OA = \\frac{4\\sqrt{2}}{2} = 2\\sqrt{2}\\text{ m}$. Chiều cao hình chóp là $h_1 = \\sqrt{6^2 - (2\\sqrt{2})^2} = \\sqrt{36 - 8} = \\sqrt{28} = 2\\sqrt{7} \\approx 5,2915\\text{ m}$."
+        },
+        {
+          "order": 2,
+          "title": "Tính tổng chiều cao tháp",
+          "explanation": "Chiều cao của tháp là $H = 10 + 2\\sqrt{7} \\approx 15,2915 \\approx 15,3\\text{ m}$."
+        }
+      ],
+      "finalAnswer": "15,3",
+      "commonMistakes": [
+        "Dùng nửa cạnh đáy $2\\text{ m}$ thay vì nửa đường chéo đáy $2\\sqrt{2}\\text{ m}$ khi tính đường cao hình chóp đều."
+      ],
+      "reviewSuggestions": [
+        "Ôn lại tính chất hình chóp tứ giác đều và định lí Pythagore trong không gian."
+      ]
+    },
+    {
+      "id": "sol-math11-dl-ngt1-2026-ck2-q18",
+      "questionId": "math11-dl-ngt1-2026-ck2-q18",
+      "recognition": "Áp dụng quy tắc đạo hàm của thương $\\left(\\frac{u}{v}\\right)' = \\frac{u'v - uv'}{v^2}$.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Tính đạo hàm",
+          "explanation": "Ta có $y' = \\frac{(4x - 1)(x - 1) - (2x^2 - x + 4) \\cdot 1}{(x - 1)^2} = \\frac{4x^2 - 5x + 1 - 2x^2 + x - 4}{(x - 1)^2} = \\frac{2x^2 - 4x - 3}{(x - 1)^2}$."
+        },
+        {
+          "order": 2,
+          "title": "Tính giá trị biểu thức $S$",
+          "explanation": "Đồng nhất hệ số ta được $a = 2, b = -4, c = -3$. Vậy $S = 2^2 + (-4)^2 + (-3)^2 = 4 + 16 + 9 = 29$."
+        }
+      ],
+      "finalAnswer": "29",
+      "commonMistakes": [
+        "Quên đổi dấu khi phá ngoặc trước biểu thức $(2x^2 - x + 4)$."
+      ],
+      "reviewSuggestions": [
+        "Ôn lại quy tắc đạo hàm của hàm phân thức bậc hai trên bậc nhất."
+      ]
+    },
+    {
+      "id": "sol-math11-dl-ngt1-2026-ck2-q19",
+      "questionId": "math11-dl-ngt1-2026-ck2-q19",
+      "recognition": "Để dừng đúng ở lần bắn thứ $7$, trong $6$ lần đầu phải có đúng $3$ lần trúng, $3$ lần trượt và lần thứ $7$ phải bắn trúng.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Phân tích biến cố",
+          "explanation": "Xác suất bắn trúng mỗi lần là $\\frac{3}{4}$, trượt là $\\frac{1}{4}$. Để xạ thủ dừng đúng ở lần bắn thứ $7$ thì trong $6$ lần bắn đầu tiên có đúng $3$ lần trúng (và $3$ lần trượt), và lần bắn thứ $7$ trúng bia."
+        },
+        {
+          "order": 2,
+          "title": "Tính xác suất và $b - a$",
+          "explanation": "Vì các lần bắn độc lập nên xác suất cần tìm là $P = C_6^3 \\cdot \\left(\\frac{3}{4}\\right)^3 \\cdot \\left(\\frac{1}{4}\\right)^3 \\cdot \\frac{3}{4} = 20 \\cdot \\frac{81}{4^7} = \\frac{405}{4096}$. Phân số $\\frac{405}{4096}$ tối giản do $\\gcd(405, 4096) = 1$, nên $a = 405, b = 4096$. Vậy $b - a = 4096 - 405 = 3691$."
+        }
+      ],
+      "finalAnswer": "3691",
+      "commonMistakes": [
+        "Dùng $C_7^4$ thay vì cố định lần bắn thứ $7$ là trúng và chọn $C_6^3$ trong $6$ lần đầu."
+      ],
+      "reviewSuggestions": [
+        "Ôn lại quy tắc nhân xác suất cho dãy phép thử độc lập."
+      ]
+    },
+    {
+      "id": "sol-math11-dl-ngt1-2026-ck2-q20",
+      "questionId": "math11-dl-ngt1-2026-ck2-q20",
+      "recognition": "Ý nghĩa cơ học của đạo hàm: vận tốc tức thời $v(t) = s'(t)$.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Tính vận tốc tức thời $v(t)$ (0,25 điểm)",
+          "explanation": "Vận tốc tức thời của hạt tại thời điểm $t$ là $v(t) = s'(t) = \\sqrt{2} \\cdot \\left(4\\pi t + \\frac{\\pi}{6}\\right)' \\cos\\left(4\\pi t + \\frac{\\pi}{6}\\right) = 4\\pi\\sqrt{2}\\cos\\left(4\\pi t + \\frac{\\pi}{6}\\right)$."
+        },
+        {
+          "order": 2,
+          "title": "Thay $t = 4$ (0,25 điểm)",
+          "explanation": "Vận tốc của hạt tại thời điểm $t = 4$ giây là $v(4) = 4\\pi\\sqrt{2}\\cos\\left(16\\pi + \\frac{\\pi}{6}\\right) = 4\\pi\\sqrt{2} \\cdot \\frac{\\sqrt{3}}{2} = 2\\pi\\sqrt{6} \\approx 15,4\\text{ (cm/s)}$."
+        }
+      ],
+      "finalAnswer": "$v(4) \\approx 15,4\\text{ cm/s}$.",
+      "commonMistakes": [
+        "Quên nhân thêm đạo hàm hàm hợp $4\\pi$ khi lấy đạo hàm của $\\sin\\left(4\\pi t + \\frac{\\pi}{6}\\right)$."
+      ],
+      "reviewSuggestions": [
+        "Ôn lại đạo hàm hàm hợp lượng giác và ý nghĩa vật lí của đạo hàm."
+      ],
+      "rubric": [
+        {
+          "id": "dlngt1-26-tl1a",
+          "description": "Tính đúng hàm vận tốc tức thời $v(t) = s'(t) = 4\\pi\\sqrt{2}\\cos\\left(4\\pi t + \\frac{\\pi}{6}\\right)$",
+          "points": 0.25,
+          "evidence": [
+            "4pi sqrt(2) cos(4pi t + pi/6)"
+          ]
+        },
+        {
+          "id": "dlngt1-26-tl1b",
+          "description": "Thay $t = 4$ và làm tròn đúng kết quả $v(4) \\approx 15,4\\text{ cm/s}$",
+          "points": 0.25,
+          "evidence": [
+            "15,4 cm/s"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sol-math11-dl-ngt1-2026-ck2-q21",
+      "questionId": "math11-dl-ngt1-2026-ck2-q21",
+      "recognition": "Phép thử gồm hai công đoạn liên tiếp không hoàn lại.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Tính số phần tử không gian mẫu (0,25 điểm)",
+          "explanation": "Công đoạn 1: Phong lấy ngẫu nhiên một viên bi từ hộp (không trả lại) có $12$ cách. Công đoạn 2: Sau công đoạn 1 trong hộp còn $11$ viên bi, Hoàng lấy ngẫu nhiên một viên bi có $11$ cách. Vậy $n(\\Omega) = 12 \\cdot 11 = 132$."
+        },
+        {
+          "order": 2,
+          "title": "Tính xác suất biến cố $A$ (0,25 điểm)",
+          "explanation": "Gọi $A$ là biến cố \"Bạn Phong lấy được viên bi màu đỏ và bạn Hoàng lấy được viên bi màu vàng\". Ta có $n(A) = 5 \\cdot 7 = 35$, suy ra $P(A) = \\frac{35}{132}$."
+        }
+      ],
+      "finalAnswer": "$\\frac{35}{132}$.",
+      "commonMistakes": [
+        "Nhầm bài toán không hoàn lại thành có hoàn lại nên lấy mẫu số là $12 \\cdot 12 = 144$."
+      ],
+      "reviewSuggestions": [
+        "Ôn lại quy tắc nhân đếm và xác suất của phép thử lấy lần lượt không hoàn lại."
+      ],
+      "rubric": [
+        {
+          "id": "dlngt1-26-tl2a",
+          "description": "Tính đúng số phần tử không gian mẫu $n(\\Omega) = 12 \\cdot 11 = 132$",
+          "points": 0.25,
+          "evidence": [
+            "n(Omega) = 132"
+          ]
+        },
+        {
+          "id": "dlngt1-26-tl2b",
+          "description": "Tính đúng $n(A) = 5 \\cdot 7 = 35$ và kết luận $P(A) = \\frac{35}{132}$",
+          "points": 0.25,
+          "evidence": [
+            "35/132"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sol-math11-dl-ngt1-2026-ck2-q22",
+      "questionId": "math11-dl-ngt1-2026-ck2-q22",
+      "recognition": "Dựng mặt phẳng vuông góc với $A'B'$ để đồng thời xác định chân đường cao $H$ của lăng trụ và đoạn vuông góc chung của $A'B'$ và $AK$.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Vẽ hình (0,25 điểm)",
+          "explanation": "Vẽ hình lăng trụ $ABC.A'B'C'$, lấy $E$ là trung điểm $A'B'$, $K$ là trung điểm $B'C'$, kẻ $AH \\perp KE$ ($H \\in KE$) và lấy $F$ là trung điểm $AK$."
+        },
+        {
+          "order": 2,
+          "title": "Xác định đường cao $AH$ (0,25 điểm)",
+          "explanation": "Gọi $E$ là trung điểm của $A'B'$. Vì $ABB'A'$ là hình thoi có $AA' = A'B' = a$ và $\\widehat{AA'B'} = \\widehat{ABB'} = 60^\\circ$ nên $\\triangle AA'B'$ là tam giác đều cạnh $a$, suy ra $AE \\perp A'B'$. Lại có $KE$ là đường trung bình của $\\triangle A'B'C'$ nên $KE \\parallel A'C'$, mà $A'C' \\perp A'B'$ nên $KE \\perp A'B'$. Do đó $A'B' \\perp (AEK)$. Kẻ $AH \\perp KE$ ($H \\in KE$) thì $AH \\perp (A'B'C')$."
+        },
+        {
+          "order": 3,
+          "title": "Khai thác khoảng cách $d(A'B', AK) = \\frac{3a}{4}$ (0,25 điểm)",
+          "explanation": "Trong $\\triangle A'B'C'$ vuông tại $A'$, $A'C' = \\sqrt{B'C'^2 - A'B'^2} = \\sqrt{4a^2 - a^2} = a\\sqrt{3}$, nên $KE = \\frac{a\\sqrt{3}}{2}$. Đồng thời $AE = \\frac{a\\sqrt{3}}{2}$, suy ra $\\triangle AKE$ cân tại $E$. Gọi $F$ là trung điểm $AK$ thì $EF \\perp AK$. Mặt khác $A'B' \\perp (AKE)$ nên $EF \\perp A'B'$. Do đó $d(A'B', AK) = EF = \\frac{3a}{4}$. Trong $\\triangle AEF$ vuông tại $F$: $AF = \\sqrt{AE^2 - EF^2} = \\sqrt{\\left(\\frac{a\\sqrt{3}}{2}\\right)^2 - \\left(\\frac{3a}{4}\\right)^2} = \\frac{a\\sqrt{3}}{4}$, suy ra $AK = 2AF = \\frac{a\\sqrt{3}}{2}$."
+        },
+        {
+          "order": 4,
+          "title": "Tính chiều cao và thể tích (0,25 điểm)",
+          "explanation": "Vì $AE = KE = AK = \\frac{a\\sqrt{3}}{2}$ nên $\\triangle AKE$ đều, do đó đường cao $AH = \\frac{\\sqrt{3}}{2} \\cdot \\frac{a\\sqrt{3}}{2} = \\frac{3a}{4}$. Diện tích đáy $S_{A'B'C'} = \\frac{1}{2} A'B' \\cdot A'C' = \\frac{a^2\\sqrt{3}}{2}$. Vậy thể tích khối lăng trụ là $V_{ABC.A'B'C'} = \\frac{1}{2} \\cdot a \\cdot a\\sqrt{3} \\cdot \\frac{3a}{4} = \\frac{3\\sqrt{3}a^3}{8}$."
+        }
+      ],
+      "finalAnswer": "$V_{ABC.A'B'C'} = \\frac{3\\sqrt{3}a^3}{8}$.",
+      "commonMistakes": [
+        "Xác định sai đoạn vuông góc chung của $A'B'$ và $AK$, hoặc quên nhân $\\frac{1}{2}$ khi tính diện tích tam giác đáy."
+      ],
+      "reviewSuggestions": [
+        "Ôn lại phương pháp dựng đoạn vuông góc chung giữa hai đường thẳng chéo nhau và công thức thể tích khối lăng trụ."
+      ],
+      "rubric": [
+        {
+          "id": "dlngt1-26-tl3a",
+          "description": "Vẽ đúng hình lăng trụ $ABC.A'B'C'$ với các điểm phụ $E, K, H, F$ phục vụ lời giải",
+          "points": 0.25,
+          "evidence": [
+            "hình lăng trụ"
+          ]
+        },
+        {
+          "id": "dlngt1-26-tl3b",
+          "description": "Chứng minh $A'B' \\perp (AEK)$ và xác định đúng đường cao $AH \\perp (A'B'C')$",
+          "points": 0.25,
+          "evidence": [
+            "A'B' vuông góc (AEK)",
+            "AH vuông góc (A'B'C')"
+          ]
+        },
+        {
+          "id": "dlngt1-26-tl3c",
+          "description": "Xác định $d(A'B', AK) = EF = \\frac{3a}{4}$, tính đúng $AF = \\frac{a\\sqrt{3}}{4}$ và $AK = \\frac{a\\sqrt{3}}{2}$",
+          "points": 0.25,
+          "evidence": [
+            "EF = 3a/4",
+            "AK = a sqrt(3)/2"
+          ]
+        },
+        {
+          "id": "dlngt1-26-tl3d",
+          "description": "Suy ra $\\triangle AKE$ đều, tính $AH = \\frac{3a}{4}$ và kết luận $V_{ABC.A'B'C'} = \\frac{3\\sqrt{3}a^3}{8}$",
+          "points": 0.25,
+          "evidence": [
+            "AH = 3a/4",
+            "3 sqrt(3) a^3 / 8"
+          ]
+        }
+      ]
+    }
+  ]
+}
