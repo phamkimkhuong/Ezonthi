@@ -450,7 +450,7 @@ export const TargetScoreCalculator: React.FC = () => {
             {/* Action Button */}
             <div className="pt-2">
               <Link
-                to="/roadmap/"
+                to="/app/grade9/math/roadmap/"
                 className="btn-shimmer w-full inline-flex items-center justify-center gap-2 rounded-2xl bg-primary py-3 px-5 text-sm font-black text-primary-foreground shadow-lg shadow-primary/25 active:scale-95 transition-all"
               >
                 <span>Bắt đầu lộ trình này ngay</span>

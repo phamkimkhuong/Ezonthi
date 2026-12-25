@@ -1,0 +1,1180 @@
+{
+  "schemaVersion": "1.0.0",
+  "exam": {
+    "id": "his10-ddt-dn-2026-gk1",
+    "subjectId": "history",
+    "title": "Kiểm tra Giữa học kỳ I",
+    "duration": 45,
+    "kind": "midterm",
+    "focus": "mixed",
+    "semester": 1,
+    "province": "Đà Nẵng",
+    "sourceOrganization": "THPT Đỗ Đăng Tuyển",
+    "academicYear": "2026–2027",
+    "examOrigin": "official_reference",
+    "seriesOrder": 2,
+    "formCode": "1002",
+    "scopeTopicIds": [
+      "g10-his-topic-1",
+      "g10-his-topic-2"
+    ],
+    "totalPoints": 10,
+    "blueprintId": "his10-blueprint-ddt-dn-2026-gk1",
+    "assessmentVersion": "1.0.0",
+    "resultReleasePolicy": "after_submit",
+    "sourceDocuments": [
+      {
+        "id": "page-1",
+        "label": "Trang 1",
+        "path": "exams/grade10/history/his10-ddt-dn-2026-gk1/page-1.webp",
+        "kind": "exam_page",
+        "pageNumber": 1
+      },
+      {
+        "id": "page-2",
+        "label": "Trang 2",
+        "path": "exams/grade10/history/his10-ddt-dn-2026-gk1/page-2.webp",
+        "kind": "exam_page",
+        "pageNumber": 2
+      },
+      {
+        "id": "page-3",
+        "label": "Trang 3",
+        "path": "exams/grade10/history/his10-ddt-dn-2026-gk1/page-3.webp",
+        "kind": "exam_page",
+        "pageNumber": 3
+      }
+    ],
+    "instructions": [
+      "Thời gian làm bài: 45 phút (theo Hướng dẫn chấm chính thức; tiêu đề đề thi gốc để trống '... phút'). Mã đề: 1002.",
+      "Phần I (3,0 điểm): 12 câu trắc nghiệm nhiều phương án lựa chọn (0,25 điểm/câu). Lưu ý: Câu 7 và Câu 8 đã được đính chính so với bảng đáp án HDC in lỗi (chi tiết trong lời giải).",
+      "Phần II (4,0 điểm): 4 câu trắc nghiệm Đúng/Sai (1,0 điểm/câu; theo HDC, mỗi ý đúng được 0,25 điểm).",
+      "Phần III (3,0 điểm): 2 câu tự luận (Câu 1: 1,0 điểm; Câu 2: 2,0 điểm), chấm đối chiếu theo từng ý của Hướng dẫn chấm chính thức."
+    ],
+    "questionIds": [
+      "his10-ddt-dn-2026-gk1-q01",
+      "his10-ddt-dn-2026-gk1-q02",
+      "his10-ddt-dn-2026-gk1-q03",
+      "his10-ddt-dn-2026-gk1-q04",
+      "his10-ddt-dn-2026-gk1-q05",
+      "his10-ddt-dn-2026-gk1-q06",
+      "his10-ddt-dn-2026-gk1-q07",
+      "his10-ddt-dn-2026-gk1-q08",
+      "his10-ddt-dn-2026-gk1-q09",
+      "his10-ddt-dn-2026-gk1-q10",
+      "his10-ddt-dn-2026-gk1-q11",
+      "his10-ddt-dn-2026-gk1-q12",
+      "his10-ddt-dn-2026-gk1-q13",
+      "his10-ddt-dn-2026-gk1-q14",
+      "his10-ddt-dn-2026-gk1-q15",
+      "his10-ddt-dn-2026-gk1-q16",
+      "his10-ddt-dn-2026-gk1-q17",
+      "his10-ddt-dn-2026-gk1-q18"
+    ],
+    "createdAt": "2026-12-25T00:00:00.000Z",
+    "dataSource": "r2",
+    "externalDataPath": "exams/grade10/history/his10-ddt-dn-2026-gk1/exam.json"
+  },
+  "blueprint": {
+    "id": "his10-blueprint-ddt-dn-2026-gk1",
+    "subjectId": "history",
+    "title": "Kiểm tra Giữa học kỳ I – THPT Đỗ Đăng Tuyển, Đà Nẵng (2026–2027) – Mã đề 1002",
+    "kind": "midterm",
+    "focus": "mixed",
+    "semester": 1,
+    "duration": 45,
+    "totalPoints": 10,
+    "scopeTopicIds": [
+      "g10-his-topic-1",
+      "g10-his-topic-2"
+    ],
+    "topicWeights": {
+      "g10-his-topic-1": 0.625,
+      "g10-his-topic-2": 0.375
+    },
+    "outcomeIds": [],
+    "competencyWeights": {
+      "historical_cognition": 0.35,
+      "historical_inquiry": 0.25,
+      "historical_application": 0.4
+    },
+    "difficultyWeights": {
+      "easy": 0.3,
+      "medium": 0.4,
+      "hard": 0.3
+    },
+    "sections": [
+      {
+        "id": "mcq",
+        "title": "Phần I. Câu trắc nghiệm nhiều phương án lựa chọn",
+        "itemCount": 12,
+        "points": 3,
+        "responseType": "multiple_choice"
+      },
+      {
+        "id": "tf",
+        "title": "Phần II. Câu trắc nghiệm đúng sai",
+        "itemCount": 4,
+        "points": 4,
+        "responseType": "true_false_cluster"
+      },
+      {
+        "id": "essay",
+        "title": "Phần III. Tự luận",
+        "itemCount": 2,
+        "points": 3,
+        "responseType": "constructed_response"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "his10-ddt-dn-2026-gk1-q01",
+      "subjectId": "history",
+      "topicId": "g10-his-topic-1",
+      "questionTypeId": "g10-his-type-1",
+      "content": "Nội dung nào phản ánh đúng nhất khái niệm hiện thực lịch sử?",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Đà Nẵng",
+      "year": 2026,
+      "responseType": "single_choice",
+      "points": 0.25,
+      "outcomeIds": [],
+      "competency": "historical_cognition",
+      "cognitiveLevel": "recognition",
+      "options": [
+        "Toàn bộ những gì đã thực sự xảy ra trong quá khứ.",
+        "Những câu chuyện được truyền miệng qua nhiều thế hệ.",
+        "Các công trình nghiên cứu do nhà sử học công bố.",
+        "Nhận xét của con người về một sự kiện đã xảy ra."
+      ],
+      "correctAnswer": "A",
+      "acceptedAnswers": [
+        "A",
+        "a"
+      ],
+      "validatorType": "choice"
+    },
+    {
+      "id": "his10-ddt-dn-2026-gk1-q02",
+      "subjectId": "history",
+      "topicId": "g10-his-topic-1",
+      "questionTypeId": "g10-his-type-1",
+      "content": "Chức năng của sử học gồm:",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Đà Nẵng",
+      "year": 2026,
+      "responseType": "single_choice",
+      "points": 0.25,
+      "outcomeIds": [],
+      "competency": "historical_cognition",
+      "cognitiveLevel": "recognition",
+      "options": [
+        "Chức năng khoa học, dự báo.",
+        "Chức năng khoa học, xã hội.",
+        "Chức năng giáo dục, nhận thức.",
+        "Chức năng xã hội, dự báo."
+      ],
+      "correctAnswer": "B",
+      "acceptedAnswers": [
+        "B",
+        "b"
+      ],
+      "validatorType": "choice"
+    },
+    {
+      "id": "his10-ddt-dn-2026-gk1-q03",
+      "subjectId": "history",
+      "topicId": "g10-his-topic-1",
+      "questionTypeId": "g10-his-type-2",
+      "content": "Khi sưu tầm tư liệu lịch sử trên internet, thao tác nào cần thực hiện?",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Đà Nẵng",
+      "year": 2026,
+      "responseType": "single_choice",
+      "points": 0.25,
+      "outcomeIds": [],
+      "competency": "historical_inquiry",
+      "cognitiveLevel": "recognition",
+      "options": [
+        "Chỉ chọn bài viết có nhiều lượt chia sẻ.",
+        "Ưu tiên thông tin gây ấn tượng mạnh.",
+        "Sao chép nguyên văn mà không ghi xuất.",
+        "Kiểm tra nguồn, tác giả, thời điểm công bố và đối chiếu thông tin."
+      ],
+      "correctAnswer": "D",
+      "acceptedAnswers": [
+        "D",
+        "d"
+      ],
+      "validatorType": "choice"
+    },
+    {
+      "id": "his10-ddt-dn-2026-gk1-q04",
+      "subjectId": "history",
+      "topicId": "g10-his-topic-1",
+      "questionTypeId": "g10-his-type-2",
+      "content": "Cần học tập lịch sử suốt đời vì tri thức lịch sử:",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Đà Nẵng",
+      "year": 2026,
+      "responseType": "single_choice",
+      "points": 0.25,
+      "outcomeIds": [],
+      "competency": "historical_cognition",
+      "cognitiveLevel": "recognition",
+      "options": [
+        "liên quan và ảnh hưởng quyết định đến tất cả mọi sự vật, hiện tượng.",
+        "quá khứ có thể được tạo lại theo nhu cầu hiện tại.",
+        "rất rộng lớn và đa dạng, lại biến đổi và phát triển không ngừng.",
+        "giúp cá nhân hội nhập nhanh chóng vào cuộc sống hiện đại."
+      ],
+      "correctAnswer": "C",
+      "acceptedAnswers": [
+        "C",
+        "c"
+      ],
+      "validatorType": "choice"
+    },
+    {
+      "id": "his10-ddt-dn-2026-gk1-q05",
+      "subjectId": "history",
+      "topicId": "g10-his-topic-1",
+      "questionTypeId": "g10-his-type-2",
+      "content": "Hai nhiệm vụ cơ bản nhất của công tác chuẩn bị sử liệu là:",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Đà Nẵng",
+      "year": 2026,
+      "responseType": "single_choice",
+      "points": 0.25,
+      "outcomeIds": [],
+      "competency": "historical_inquiry",
+      "cognitiveLevel": "recognition",
+      "options": [
+        "sưu tầm, thu thập và xử lí thông tin sử liệu.",
+        "xác định vấn đề và chuẩn bị nguồn sử liệu.",
+        "tìm kiếm hình ảnh minh họa và chọn các sự kiện.",
+        "biên soạn và tái hiện lại toàn bộ nội dung lịch sử."
+      ],
+      "correctAnswer": "A",
+      "acceptedAnswers": [
+        "A",
+        "a"
+      ],
+      "validatorType": "choice"
+    },
+    {
+      "id": "his10-ddt-dn-2026-gk1-q06",
+      "subjectId": "history",
+      "topicId": "g10-his-topic-2",
+      "questionTypeId": "g10-his-type-4",
+      "content": "Di sản nào dưới đây thuộc loại hình di sản văn hóa phi vật thể?",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Đà Nẵng",
+      "year": 2026,
+      "responseType": "single_choice",
+      "points": 0.25,
+      "outcomeIds": [],
+      "competency": "historical_cognition",
+      "cognitiveLevel": "recognition",
+      "options": [
+        "Thánh Địa Mỹ Sơn.",
+        "Vịnh Hạ Long.",
+        "Hoàng thành Thăng Long.",
+        "Nhã nhạc - Nhạc cung đình Huế."
+      ],
+      "correctAnswer": "D",
+      "acceptedAnswers": [
+        "D",
+        "d"
+      ],
+      "validatorType": "choice"
+    },
+    {
+      "id": "his10-ddt-dn-2026-gk1-q07",
+      "subjectId": "history",
+      "topicId": "g10-his-topic-1",
+      "questionTypeId": "g10-his-type-1",
+      "content": "Nội dung nào sau đây không đúng về khái niệm lịch sử?",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Đà Nẵng",
+      "year": 2026,
+      "responseType": "single_choice",
+      "points": 0.25,
+      "outcomeIds": [],
+      "competency": "historical_cognition",
+      "cognitiveLevel": "recognition",
+      "options": [
+        "Những gì đã diễn ra trong quá khứ của xã hội loài người.",
+        "Những nhận thức, hiểu biết của con người về quá khứ.",
+        "Sự tưởng tượng của con người về xã hội tương lai.",
+        "Khoa học nghiên cứu về sự tương tác của con người với xã hội."
+      ],
+      "correctAnswer": "C",
+      "acceptedAnswers": [
+        "C",
+        "c"
+      ],
+      "validatorType": "choice"
+    },
+    {
+      "id": "his10-ddt-dn-2026-gk1-q08",
+      "subjectId": "history",
+      "topicId": "g10-his-topic-2",
+      "questionTypeId": "g10-his-type-4",
+      "content": "Công tác bảo vệ, bảo quản, tu bổ, phục hồi di sản văn hóa được xem là nhiệm vụ:",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Đà Nẵng",
+      "year": 2026,
+      "responseType": "single_choice",
+      "points": 0.25,
+      "outcomeIds": [],
+      "competency": "historical_cognition",
+      "cognitiveLevel": "recognition",
+      "options": [
+        "thường xuyên và quan trọng.",
+        "xuyên suốt và cấp bách hiện nay.",
+        "trước mắt phải thực hiện ngay.",
+        "mang tính chiến lược lâu dài."
+      ],
+      "correctAnswer": "A",
+      "acceptedAnswers": [
+        "A",
+        "a"
+      ],
+      "validatorType": "choice"
+    },
+    {
+      "id": "his10-ddt-dn-2026-gk1-q09",
+      "subjectId": "history",
+      "topicId": "g10-his-topic-1",
+      "questionTypeId": "g10-his-type-1",
+      "content": "Giáo dục tư tưởng, tình cảm, đạo đức, rút ra bài học kinh nghiệm cho cuộc sống hiện tại là:",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Đà Nẵng",
+      "year": 2026,
+      "responseType": "single_choice",
+      "points": 0.25,
+      "outcomeIds": [],
+      "competency": "historical_cognition",
+      "cognitiveLevel": "recognition",
+      "options": [
+        "nhiệm vụ giáo dục của Sử học.",
+        "nhiệm vụ dự báo Sử học.",
+        "chức năng khoa học của Sử học.",
+        "chức năng xã hội của Sử học."
+      ],
+      "correctAnswer": "D",
+      "acceptedAnswers": [
+        "D",
+        "d"
+      ],
+      "validatorType": "choice"
+    },
+    {
+      "id": "his10-ddt-dn-2026-gk1-q10",
+      "subjectId": "history",
+      "topicId": "g10-his-topic-1",
+      "questionTypeId": "g10-his-type-1",
+      "content": "Lịch sử được con người nhận thức phụ thuộc vào yếu tố nào sau đây?",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Đà Nẵng",
+      "year": 2026,
+      "responseType": "single_choice",
+      "points": 0.25,
+      "outcomeIds": [],
+      "competency": "historical_cognition",
+      "cognitiveLevel": "recognition",
+      "options": [
+        "Điều kiện và phương pháp tìm hiểu.",
+        "Những điều kiện về kinh tế, xã hội.",
+        "Những điều kiện không gian, địa lí.",
+        "Khả năng điều tra ngoài thực địa."
+      ],
+      "correctAnswer": "A",
+      "acceptedAnswers": [
+        "A",
+        "a"
+      ],
+      "validatorType": "choice"
+    },
+    {
+      "id": "his10-ddt-dn-2026-gk1-q11",
+      "subjectId": "history",
+      "topicId": "g10-his-topic-1",
+      "questionTypeId": "g10-his-type-2",
+      "content": "Toàn bộ những hình thức khác nhau của tư liệu lịch sử, chứa đựng thông tin về quá khứ được gọi là gì?",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Đà Nẵng",
+      "year": 2026,
+      "responseType": "single_choice",
+      "points": 0.25,
+      "outcomeIds": [],
+      "competency": "historical_cognition",
+      "cognitiveLevel": "recognition",
+      "options": [
+        "Sử học.",
+        "Sử liệu.",
+        "Sử thi.",
+        "Sử sách."
+      ],
+      "correctAnswer": "B",
+      "acceptedAnswers": [
+        "B",
+        "b"
+      ],
+      "validatorType": "choice"
+    },
+    {
+      "id": "his10-ddt-dn-2026-gk1-q12",
+      "subjectId": "history",
+      "topicId": "g10-his-topic-2",
+      "questionTypeId": "g10-his-type-4",
+      "content": "Công tác bảo tồn và phát huy giá trị di sản văn hóa vật thể có vai trò như thế nào?",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Đà Nẵng",
+      "year": 2026,
+      "responseType": "single_choice",
+      "points": 0.25,
+      "outcomeIds": [],
+      "competency": "historical_cognition",
+      "cognitiveLevel": "recognition",
+      "options": [
+        "Góp phần lưu trữ và thực hành di sản từ thế hệ này sang thế hệ khác.",
+        "Góp phần phát triển đa dạng sinh học và làm tăng giá trị của di sản.",
+        "Hạn chế tác động tiêu cực của điều kiện tự nhiên và con người đến di sản.",
+        "Tạo ra môi trường thuận lợi cho sự sinh sống và phát triển của các di sản."
+      ],
+      "correctAnswer": "C",
+      "acceptedAnswers": [
+        "C",
+        "c"
+      ],
+      "validatorType": "choice"
+    },
+    {
+      "id": "his10-ddt-dn-2026-gk1-q13",
+      "subjectId": "history",
+      "topicId": "g10-his-topic-1",
+      "questionTypeId": "g10-his-type-2",
+      "content": "Đọc đoạn tư liệu sau đây:\nĐại tướng Võ Nguyên Giáp kể lại rằng, “đứng trước khả năng phải bắt buộc cầm súng đánh thực dân, Bác Hồ sai người đi tìm cuốn Việt Nam sử lược – khi đó là cuốn sách duy nhất biên soạn mạch lạc về lịch sử nước nhà để trao cho các vị lãnh đạo cuộc kháng chiến đọc. Không chỉ chí khí của người xưa mà nhiều bài học về cách đánh và cách thắng của ông cha chúng ta đem lại những tri thức rất bổ ích cho cuộc chiến đấu ở thế kỉ XX”.\n(Dương Trung Quốc, *Võ Nguyên Giáp dưới góc nhìn của người viết sử*, Báo Tuổi trẻ ngày 6 – 5 – 2004)\n\nTrong mỗi ý a), b), c), d) hãy chọn đúng (Đ) hoặc sai (S).",
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "Đà Nẵng",
+      "year": 2026,
+      "responseType": "true_false_cluster",
+      "points": 1,
+      "outcomeIds": [],
+      "competency": "historical_inquiry",
+      "cognitiveLevel": "understanding",
+      "correctAnswer": "SSĐĐ",
+      "acceptedAnswers": [
+        "SSĐĐ",
+        "SSDD"
+      ],
+      "validatorType": "exact",
+      "answerSchema": {
+        "type": "true-false-cluster",
+        "scoringMode": "per_field",
+        "fields": [
+          {
+            "key": "a",
+            "label": "a) Nội dung đoạn tư liệu trên hoàn toàn là hiện thực lịch sử vì do chính Đại tướng Võ Nguyên Giáp kể lại.",
+            "valueType": "choice",
+            "placeholder": "Đ hoặc S",
+            "hint": "Chọn Đúng hoặc Sai"
+          },
+          {
+            "key": "b",
+            "label": "b) Toàn bộ cuộc chiến đấu của nhân dân ta trong thế kỉ XX chỉ có thể được khôi phục lại qua cuốn Việt Nam sử lược.",
+            "valueType": "choice",
+            "placeholder": "Đ hoặc S",
+            "hint": "Chọn Đúng hoặc Sai"
+          },
+          {
+            "key": "c",
+            "label": "c) Từ việc nghiên cứu lịch sử các cuộc kháng chiến trong quá khứ, những kinh nghiệm về tổ chức lực lượng và nghệ thuật quân sự có thể được kế thừa, vận dụng phù hợp vào sự nghiệp bảo vệ Tổ quốc hiện nay.",
+            "valueType": "choice",
+            "placeholder": "Đ hoặc S",
+            "hint": "Chọn Đúng hoặc Sai"
+          },
+          {
+            "key": "d",
+            "label": "d) Khi tiếp cận một nhận định về lịch sử dân tộc được trích dẫn trong sách Việt Nam sử lược, người nghiên cứu cần đối chiếu với các nguồn sử liệu khác để có cơ sở đánh giá mức độ xác thực của thông tin.",
+            "valueType": "choice",
+            "placeholder": "Đ hoặc S",
+            "hint": "Chọn Đúng hoặc Sai"
+          }
+        ]
+      },
+      "correctFinalAnswer": {
+        "a": "S",
+        "b": "S",
+        "c": "Đ",
+        "d": "Đ"
+      },
+      "acceptedFinalAnswers": [
+        {
+          "a": "S",
+          "b": "S",
+          "c": "Đ",
+          "d": "Đ"
+        },
+        {
+          "a": "S",
+          "b": "S",
+          "c": "D",
+          "d": "D"
+        }
+      ]
+    },
+    {
+      "id": "his10-ddt-dn-2026-gk1-q14",
+      "subjectId": "history",
+      "topicId": "g10-his-topic-1",
+      "questionTypeId": "g10-his-type-1",
+      "content": "Đọc đoạn tư liệu sau đây:\nĐầu tháng 8 – 1945, quân đội Mĩ ném hai quả bom nguyên tử xuống thành phố Hi – rô – si – ma và Na – ga – xa – ki của Nhật Bản. Đây là một hiện thực lịch sử, nhưng đến nay, hiện thực lịch sử này vẫn còn những nhận thức, đánh giá trái chiều:\nLuồng ý kiến thứ nhất: Mĩ ném bom nguyên tử xuống Nhật Bản làm cho Chiến tranh thế giới thứ hai chấm dứt sớm hơn nhiều tháng, hạn chế thiệt hại sinh mạng cho các bên tham chiến.\nLuồng ý kiến thứ hai: Mĩ không cần thiết phải ném bom nguyên tử. Đó là tội ác chiến tranh, là hành vi tàn bạo chống lại lịch sử loài người.\n\nTrong mỗi ý a), b), c), d) hãy chọn đúng (Đ) hoặc sai (S).",
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "Đà Nẵng",
+      "year": 2026,
+      "responseType": "true_false_cluster",
+      "points": 1,
+      "outcomeIds": [],
+      "competency": "historical_inquiry",
+      "cognitiveLevel": "understanding",
+      "correctAnswer": "ĐSĐS",
+      "acceptedAnswers": [
+        "ĐSĐS",
+        "DSDS"
+      ],
+      "validatorType": "exact",
+      "answerSchema": {
+        "type": "true-false-cluster",
+        "scoringMode": "per_field",
+        "fields": [
+          {
+            "key": "a",
+            "label": "a) Sự kiện đầu tháng 8 – 1945, quân đội Mĩ ném bom nguyên tử xuống hai thành phố lớn của Nhật Bản là hiện thực lịch sử.",
+            "valueType": "choice",
+            "placeholder": "Đ hoặc S",
+            "hint": "Chọn Đúng hoặc Sai"
+          },
+          {
+            "key": "b",
+            "label": "b) Nhận thức “Mĩ ném bom nguyên tử xuống Nhật Bản hạn chế thiệt hại sinh mạng cho các bên tham chiến” có trước sự kiện Mĩ ném bom nguyên tử xuống Nhật Bản.",
+            "valueType": "choice",
+            "placeholder": "Đ hoặc S",
+            "hint": "Chọn Đúng hoặc Sai"
+          },
+          {
+            "key": "c",
+            "label": "c) Từ hai luồng ý kiến trên có thể thấy cùng một hiện thực lịch sử có thể được con người nhận thức và đánh giá khác nhau.",
+            "valueType": "choice",
+            "placeholder": "Đ hoặc S",
+            "hint": "Chọn Đúng hoặc Sai"
+          },
+          {
+            "key": "d",
+            "label": "d) Khi đánh giá một sự kiện lịch sử còn có nhiều ý kiến trái chiều, chỉ cần dựa vào một nguồn tư liệu được xem là đáng tin cậy là có thể bảo đảm tính khách quan.",
+            "valueType": "choice",
+            "placeholder": "Đ hoặc S",
+            "hint": "Chọn Đúng hoặc Sai"
+          }
+        ]
+      },
+      "correctFinalAnswer": {
+        "a": "Đ",
+        "b": "S",
+        "c": "Đ",
+        "d": "S"
+      },
+      "acceptedFinalAnswers": [
+        {
+          "a": "Đ",
+          "b": "S",
+          "c": "Đ",
+          "d": "S"
+        },
+        {
+          "a": "D",
+          "b": "S",
+          "c": "D",
+          "d": "S"
+        }
+      ]
+    },
+    {
+      "id": "his10-ddt-dn-2026-gk1-q15",
+      "subjectId": "history",
+      "topicId": "g10-his-topic-1",
+      "questionTypeId": "g10-his-type-2",
+      "content": "Đọc đoạn tư liệu sau đây:\nHiện tại luôn khởi nguồn từ quá khứ. Những vấn đề thực tiễn hiện nay đều bắt nguồn từ những gì đã diễn ra trong quá khứ, là kết quả của quá trình hình thành, phát triển, biến đổi qua thời gian. Tri thức lịch sử có mối liên hệ chặt chẽ với các lĩnh vực của cuộc sống (chính trị, kinh tế, văn hóa, giáo dục, môi trường,...). Muốn hiểu rõ và giải thích được những vấn đề của cuộc sống hiện tại cần sử dụng tri thức lịch sử trong quá khứ, qua đó rút ra những bài học kinh nghiệm, vận dụng vào thực tiễn để giải quyết vấn đề hiện tại. Thậm chí có thể dự đoán được thời cơ và thách thức trong tương lai.\n\nTrong mỗi ý a), b), c), d) hãy chọn đúng (Đ) hoặc sai (S).",
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "Đà Nẵng",
+      "year": 2026,
+      "responseType": "true_false_cluster",
+      "points": 1,
+      "outcomeIds": [],
+      "competency": "historical_application",
+      "cognitiveLevel": "understanding",
+      "correctAnswer": "ĐĐSĐ",
+      "acceptedAnswers": [
+        "ĐĐSĐ",
+        "DDSD"
+      ],
+      "validatorType": "exact",
+      "answerSchema": {
+        "type": "true-false-cluster",
+        "scoringMode": "per_field",
+        "fields": [
+          {
+            "key": "a",
+            "label": "a) Những vấn đề thực tiễn hiện nay đều bắt nguồn từ những gì đã diễn ra trong quá khứ.",
+            "valueType": "choice",
+            "placeholder": "Đ hoặc S",
+            "hint": "Chọn Đúng hoặc Sai"
+          },
+          {
+            "key": "b",
+            "label": "b) Tri thức lịch sử có mối liên hệ chặt chẽ với các lĩnh vực của cuộc sống như chính trị, kinh tế, văn hóa, giáo dục và môi trường.",
+            "valueType": "choice",
+            "placeholder": "Đ hoặc S",
+            "hint": "Chọn Đúng hoặc Sai"
+          },
+          {
+            "key": "c",
+            "label": "c) Những biến động trong tương lai hoàn toàn không có mối liên hệ với các sự kiện, quá trình lịch sử đã diễn ra trong quá khứ.",
+            "valueType": "choice",
+            "placeholder": "Đ hoặc S",
+            "hint": "Chọn Đúng hoặc Sai"
+          },
+          {
+            "key": "d",
+            "label": "d) Khi đứng trước một quyết định quan trọng trong cuộc sống hiện tại, con người có thể tham khảo những bài học kinh nghiệm từ quá khứ để lựa chọn cách giải quyết phù hợp.",
+            "valueType": "choice",
+            "placeholder": "Đ hoặc S",
+            "hint": "Chọn Đúng hoặc Sai"
+          }
+        ]
+      },
+      "correctFinalAnswer": {
+        "a": "Đ",
+        "b": "Đ",
+        "c": "S",
+        "d": "Đ"
+      },
+      "acceptedFinalAnswers": [
+        {
+          "a": "Đ",
+          "b": "Đ",
+          "c": "S",
+          "d": "Đ"
+        },
+        {
+          "a": "D",
+          "b": "D",
+          "c": "S",
+          "d": "D"
+        }
+      ]
+    },
+    {
+      "id": "his10-ddt-dn-2026-gk1-q16",
+      "subjectId": "history",
+      "topicId": "g10-his-topic-2",
+      "questionTypeId": "g10-his-type-4",
+      "content": "Đọc đoạn tư liệu sau đây:\n“Được UNESCO ghi danh là Di sản văn hoá thế giới từ năm 1993 nhưng quần thể di tích Cố đô Huế thường xuyên phải đối mặt với nạn xâm hại. Ngày 21 - 11 - 2017, lăng mộ của bà Trần Thị Nga - mẹ vua Dục Đức bị kẻ gian đập phá, đào bới, khiến nhiều người đau lòng. Đáng buồn hơn, trước đó, nhiều di tích, hiện vật khác như lăng Khải Định, Trường Quốc Tử Giám, bia Quốc học, Cửu vị thần công, Phu Văn Lâu, Chùa Thiên Mụ,... cũng bị tàn phá nghiêm trọng, chủ yếu là do ý thức kém của người dân cũng như khách tham quan.”\n(Nguồn: https://nhandan.vn/binh-luan-phe-phan/nguy-co-bien-mat-nhieu-di-tich-lich-su-311448)\n\nTrong mỗi ý a), b), c), d) hãy chọn đúng (Đ) hoặc sai (S).",
+      "difficulty": "hard",
+      "sourceType": "official_exam",
+      "province": "Đà Nẵng",
+      "year": 2026,
+      "responseType": "true_false_cluster",
+      "points": 1,
+      "outcomeIds": [],
+      "competency": "historical_application",
+      "cognitiveLevel": "application",
+      "correctAnswer": "SSSĐ",
+      "acceptedAnswers": [
+        "SSSĐ",
+        "SSSD"
+      ],
+      "validatorType": "exact",
+      "answerSchema": {
+        "type": "true-false-cluster",
+        "scoringMode": "per_field",
+        "fields": [
+          {
+            "key": "a",
+            "label": "a) Với giá trị lịch sử - văn hóa lâu đời, cố đô Huế là quần thể di tích duy nhất của nước ta đã được UNESCO ghi danh.",
+            "valueType": "choice",
+            "placeholder": "Đ hoặc S",
+            "hint": "Chọn Đúng hoặc Sai"
+          },
+          {
+            "key": "b",
+            "label": "b) Những thiệt hại đối với các di tích thuộc quần thể Cố đô Huế chủ yếu bắt nguồn từ tác động của thiên tai và thời gian.",
+            "valueType": "choice",
+            "placeholder": "Đ hoặc S",
+            "hint": "Chọn Đúng hoặc Sai"
+          },
+          {
+            "key": "c",
+            "label": "c) Những di tích đã được UNESCO ghi danh là Di sản văn hóa thế giới không cần sự tham gia bảo vệ của cộng đồng vì đã có tổ chức quốc tế chịu trách nhiệm bảo tồn.",
+            "valueType": "choice",
+            "placeholder": "Đ hoặc S",
+            "hint": "Chọn Đúng hoặc Sai"
+          },
+          {
+            "key": "d",
+            "label": "d) Việc nghiên cứu các di tích, hiện vật thuộc quần thể Cố đô Huế bị hư hại có thể cung cấp những thông tin hữu ích cho việc tìm hiểu lịch sử và đánh giá thực trạng bảo tồn di sản.",
+            "valueType": "choice",
+            "placeholder": "Đ hoặc S",
+            "hint": "Chọn Đúng hoặc Sai"
+          }
+        ]
+      },
+      "correctFinalAnswer": {
+        "a": "S",
+        "b": "S",
+        "c": "S",
+        "d": "Đ"
+      },
+      "acceptedFinalAnswers": [
+        {
+          "a": "S",
+          "b": "S",
+          "c": "S",
+          "d": "Đ"
+        },
+        {
+          "a": "S",
+          "b": "S",
+          "c": "S",
+          "d": "D"
+        }
+      ]
+    },
+    {
+      "id": "his10-ddt-dn-2026-gk1-q17",
+      "subjectId": "history",
+      "topicId": "g10-his-topic-1",
+      "questionTypeId": "g10-his-type-2",
+      "content": "Câu 1 (1,0 điểm): Giải thích vì sao con người cần học tập và khám phá lịch sử suốt đời.",
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "Đà Nẵng",
+      "year": 2026,
+      "responseType": "constructed_response",
+      "points": 1,
+      "outcomeIds": [],
+      "competency": "historical_cognition",
+      "cognitiveLevel": "understanding",
+      "correctAnswer": "Con người cần học tập và khám phá lịch sử suốt đời vì: tri thức lịch sử rất rộng lớn, đa dạng; giúp hiểu hiện tại, bồi dưỡng bản sắc, rút kinh nghiệm và tránh lặp lại sai lầm quá khứ; tri thức lịch sử biến đổi và phát triển không ngừng theo thời gian; mở ra nhiều cơ hội nghề nghiệp thú vị.",
+      "acceptedAnswers": [
+        "Con người cần học tập và khám phá lịch sử suốt đời vì: tri thức lịch sử rất rộng lớn, đa dạng; giúp hiểu hiện tại, bồi dưỡng bản sắc, rút kinh nghiệm và tránh lặp lại sai lầm quá khứ; tri thức lịch sử biến đổi và phát triển không ngừng theo thời gian; mở ra nhiều cơ hội nghề nghiệp thú vị."
+      ],
+      "validatorType": "manual"
+    },
+    {
+      "id": "his10-ddt-dn-2026-gk1-q18",
+      "subjectId": "history",
+      "topicId": "g10-his-topic-2",
+      "questionTypeId": "g10-his-type-4",
+      "content": "Câu 2 (2,0 điểm): Kể tên một số di sản văn hóa của địa phương em được UNESCO ghi danh là Di sản Văn hóa Thế giới. Theo em, chúng ta nên làm gì để bảo tồn và phát huy tốt hơn giá trị của di sản đó?",
+      "difficulty": "hard",
+      "sourceType": "official_exam",
+      "province": "Đà Nẵng",
+      "year": 2026,
+      "responseType": "constructed_response",
+      "points": 2,
+      "outcomeIds": [],
+      "competency": "historical_application",
+      "cognitiveLevel": "application",
+      "correctAnswer": "Di sản văn hóa thế giới tại địa phương: Phố cổ Hội An, Thánh địa Mỹ Sơn. Giải pháp bảo tồn và phát huy: vệ sinh môi trường và bảo vệ cảnh quan/hiện vật; đề ra phương án khai thác - bảo tồn khoa học; tuân thủ quy định bảo vệ di tích; tuyên truyền quảng bá gắn với du lịch phù hợp; giáo dục thế hệ trẻ về truyền thống và ý thức bảo vệ di sản.",
+      "acceptedAnswers": [
+        "Di sản văn hóa thế giới tại địa phương: Phố cổ Hội An, Thánh địa Mỹ Sơn. Giải pháp bảo tồn và phát huy: vệ sinh môi trường và bảo vệ cảnh quan/hiện vật; đề ra phương án khai thác - bảo tồn khoa học; tuân thủ quy định bảo vệ di tích; tuyên truyền quảng bá gắn với du lịch phù hợp; giáo dục thế hệ trẻ về truyền thống và ý thức bảo vệ di sản."
+      ],
+      "validatorType": "manual"
+    }
+  ],
+  "solutions": [
+    {
+      "id": "sol-his10-ddt-dn-2026-gk1-q01",
+      "questionId": "his10-ddt-dn-2026-gk1-q01",
+      "recognition": "Phân biệt hiện thực lịch sử với lịch sử được con người nhận thức.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Xác định định nghĩa hiện thực lịch sử",
+          "explanation": "Hiện thực lịch sử là toàn bộ những gì đã thực sự diễn ra trong quá khứ của xã hội loài người, tồn tại khách quan, không phụ thuộc vào ý muốn chủ quan của con người."
+        }
+      ],
+      "finalAnswer": "A"
+    },
+    {
+      "id": "sol-his10-ddt-dn-2026-gk1-q02",
+      "questionId": "his10-ddt-dn-2026-gk1-q02",
+      "recognition": "Nhớ hai chức năng cơ bản của Sử học.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Liệt kê chức năng của Sử học",
+          "explanation": "Sử học có hai chức năng cơ bản là chức năng khoa học (khôi phục hiện thực lịch sử, rút ra quy luật) và chức năng xã hội (giáo dục tư tưởng, đạo đức, rút ra bài học kinh nghiệm)."
+        }
+      ],
+      "finalAnswer": "B"
+    },
+    {
+      "id": "sol-his10-ddt-dn-2026-gk1-q03",
+      "questionId": "his10-ddt-dn-2026-gk1-q03",
+      "recognition": "Kỹ năng kiểm chứng sử liệu trên môi trường số.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Đánh giá độ tin cậy của tư liệu internet",
+          "explanation": "Khi sưu tầm tư liệu lịch sử trên internet, cần kiểm tra nguồn gốc, tác giả, thời điểm công bố và đối chiếu với các nguồn thông tin khác để bảo đảm tính xác thực."
+        }
+      ],
+      "finalAnswer": "D"
+    },
+    {
+      "id": "sol-his10-ddt-dn-2026-gk1-q04",
+      "questionId": "his10-ddt-dn-2026-gk1-q04",
+      "recognition": "Đặc điểm của tri thức lịch sử gắn với nhu cầu học tập suốt đời.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Giải thích lý do học lịch sử suốt đời",
+          "explanation": "Tri thức lịch sử rất rộng lớn và đa dạng, đồng thời luôn biến đổi và phát triển không ngừng theo thời gian nên con người cần học tập, khám phá suốt đời."
+        }
+      ],
+      "finalAnswer": "C"
+    },
+    {
+      "id": "sol-his10-ddt-dn-2026-gk1-q05",
+      "questionId": "his10-ddt-dn-2026-gk1-q05",
+      "recognition": "Quy trình chuẩn bị sử liệu trong học tập và nghiên cứu lịch sử.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Xác định hai nhiệm vụ cơ bản nhất",
+          "explanation": "Trong công tác chuẩn bị sử liệu, hai nhiệm vụ cơ bản nhất là sưu tầm, thu thập sử liệu và xử lí thông tin sử liệu."
+        }
+      ],
+      "finalAnswer": "A"
+    },
+    {
+      "id": "sol-his10-ddt-dn-2026-gk1-q06",
+      "questionId": "his10-ddt-dn-2026-gk1-q06",
+      "recognition": "Phân loại di sản văn hóa vật thể, phi vật thể và di sản thiên nhiên.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Phân loại từng di sản",
+          "explanation": "Thánh địa Mỹ Sơn và Hoàng thành Thăng Long là di sản văn hóa vật thể; Vịnh Hạ Long là di sản thiên nhiên; Nhã nhạc - Nhạc cung đình Huế là di sản văn hóa phi vật thể."
+        }
+      ],
+      "finalAnswer": "D"
+    },
+    {
+      "id": "sol-his10-ddt-dn-2026-gk1-q07",
+      "questionId": "his10-ddt-dn-2026-gk1-q07",
+      "recognition": "Xác định nội dung không thuộc khái niệm lịch sử (Lưu ý: đã đính chính lỗi in bảng đáp án HDC).",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Loại trừ các phát biểu đúng",
+          "explanation": "Các phương án A (hiện thực lịch sử), B (nhận thức lịch sử) và D (ngành khoa học nghiên cứu về quá khứ con người trong xã hội) đều gắn với quá khứ. Sự tưởng tượng về xã hội tương lai (C) không phải là lịch sử."
+        },
+        {
+          "order": 2,
+          "title": "Ghi chú đối chiếu HDC gốc",
+          "explanation": "Bảng đáp án HDC mã đề 1002 in nhầm phương án A; đáp án chính xác về mặt học thuật là C."
+        }
+      ],
+      "finalAnswer": "C"
+    },
+    {
+      "id": "sol-his10-ddt-dn-2026-gk1-q08",
+      "questionId": "his10-ddt-dn-2026-gk1-q08",
+      "recognition": "Vị trí của công tác bảo vệ, bảo quản, tu bổ, phục hồi di sản văn hóa (Lưu ý: đã đính chính lỗi in bảng đáp án HDC).",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Xác định bản chất nhiệm vụ bảo tồn di sản",
+          "explanation": "Theo chương trình Lịch sử 10, công tác bảo vệ, bảo quản, tu bổ, phục hồi di sản văn hóa được xem là nhiệm vụ thường xuyên và quan trọng (phương án A)."
+        },
+        {
+          "order": 2,
+          "title": "Ghi chú đối chiếu HDC gốc",
+          "explanation": "Bảng đáp án HDC mã đề 1002 in C (do đảo vị trí phương án A/C so với câu hỏi gốc chưa cập nhật bảng đáp án); đáp án chính xác là A."
+        }
+      ],
+      "finalAnswer": "A"
+    },
+    {
+      "id": "sol-his10-ddt-dn-2026-gk1-q09",
+      "questionId": "his10-ddt-dn-2026-gk1-q09",
+      "recognition": "Phân biệt chức năng khoa học và chức năng xã hội của Sử học.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Nhận diện chức năng xã hội",
+          "explanation": "Giáo dục tư tưởng, tình cảm, đạo đức và rút ra bài học kinh nghiệm cho cuộc sống hiện tại là nội dung cốt lõi của chức năng xã hội của Sử học."
+        }
+      ],
+      "finalAnswer": "D"
+    },
+    {
+      "id": "sol-his10-ddt-dn-2026-gk1-q10",
+      "questionId": "his10-ddt-dn-2026-gk1-q10",
+      "recognition": "Đặc điểm tính chủ quan và điều kiện chi phối nhận thức lịch sử.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Xác định yếu tố chi phối trực tiếp",
+          "explanation": "Lịch sử được con người nhận thức luôn phụ thuộc vào điều kiện (tư liệu, bối cảnh, trình độ) và phương pháp tìm hiểu của người nghiên cứu."
+        }
+      ],
+      "finalAnswer": "A"
+    },
+    {
+      "id": "sol-his10-ddt-dn-2026-gk1-q11",
+      "questionId": "his10-ddt-dn-2026-gk1-q11",
+      "recognition": "Khái niệm sử liệu.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Định nghĩa sử liệu",
+          "explanation": "Sử liệu là toàn bộ những hình thức khác nhau của tư liệu lịch sử, chứa đựng thông tin về quá khứ."
+        }
+      ],
+      "finalAnswer": "B"
+    },
+    {
+      "id": "sol-his10-ddt-dn-2026-gk1-q12",
+      "questionId": "his10-ddt-dn-2026-gk1-q12",
+      "recognition": "Vai trò bảo tồn di sản văn hóa vật thể so với phi vật thể.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Phân biệt vai trò theo loại hình di sản",
+          "explanation": "Bảo tồn di sản văn hóa vật thể (kiến trúc, hiện vật, di tích) giúp hạn chế tác động tiêu cực của điều kiện tự nhiên và con người, tránh xuống cấp hay hư hại. Phương án A thuộc về di sản phi vật thể."
+        }
+      ],
+      "finalAnswer": "C"
+    },
+    {
+      "id": "sol-his10-ddt-dn-2026-gk1-q13",
+      "questionId": "his10-ddt-dn-2026-gk1-q13",
+      "recognition": "Phân tích tư liệu báo chí hồi ký về vai trò của Việt Nam sử lược trong kháng chiến.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Đánh giá từng nhận định",
+          "explanation": "- **a) Sai:** Lời kể lại của nhân chứng là sự tái hiện, nhận thức về quá khứ (lịch sử được con người nhận thức), không thể đồng nhất hoàn toàn với toàn bộ hiện thực lịch sử.\n- **b) Sai:** Không thể chỉ dựa vào một cuốn sách để khôi phục toàn bộ cuộc chiến đấu trong thế kỉ XX mà cần đa dạng các nguồn sử liệu khác nhau.\n- **c) Đúng:** Bài học lịch sử về tổ chức lực lượng và nghệ thuật quân sự có giá trị kế thừa, vận dụng cho sự nghiệp bảo vệ Tổ quốc hiện nay.\n- **d) Đúng:** Đối chiếu nhiều nguồn sử liệu là nguyên tắc bắt buộc để kiểm chứng độ xác thực của thông tin lịch sử."
+        }
+      ],
+      "finalAnswer": "a) S; b) S; c) Đ; d) Đ"
+    },
+    {
+      "id": "sol-his10-ddt-dn-2026-gk1-q14",
+      "questionId": "his10-ddt-dn-2026-gk1-q14",
+      "recognition": "Phân biệt hiện thực lịch sử với các nhận thức, đánh giá trái chiều về sự kiện tháng 8/1945.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Đánh giá từng nhận định",
+          "explanation": "- **a) Đúng:** Sự kiện quân đội Mĩ ném bom nguyên tử xuống Nhật Bản đầu tháng 8 – 1945 là điều đã thực sự xảy ra, tức là hiện thực lịch sử.\n- **b) Sai:** Nhận thức lịch sử luôn xuất hiện sau hiện thực lịch sử, không thể có trước sự kiện.\n- **c) Đúng:** Hai luồng ý kiến trái chiều minh chứng cùng một hiện thực lịch sử có thể được nhận thức và đánh giá khác nhau.\n- **d) Sai:** Với sự kiện còn nhiều tranh cãi, cần đối chiếu nhiều nguồn tư liệu độc lập mới bảo đảm tính khách quan."
+        }
+      ],
+      "finalAnswer": "a) Đ; b) S; c) Đ; d) S"
+    },
+    {
+      "id": "sol-his10-ddt-dn-2026-gk1-q15",
+      "questionId": "his10-ddt-dn-2026-gk1-q15",
+      "recognition": "Mối liên hệ giữa quá khứ – hiện tại – tương lai và vai trò của tri thức lịch sử.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Đánh giá từng nhận định",
+          "explanation": "- **a) Đúng:** Khớp trực tiếp với tư liệu: “Những vấn đề thực tiễn hiện nay đều bắt nguồn từ những gì đã diễn ra trong quá khứ”.\n- **b) Đúng:** Tri thức lịch sử gắn bó chặt chẽ với chính trị, kinh tế, văn hóa, giáo dục, môi trường.\n- **c) Sai:** Tư liệu nêu rõ từ việc nghiên cứu quá khứ và hiện tại có thể dự đoán thời cơ và thách thức trong tương lai.\n- **d) Đúng:** Bài học kinh nghiệm từ quá khứ là cơ sở tham khảo hữu ích khi đưa ra quyết định trong cuộc sống hiện tại."
+        }
+      ],
+      "finalAnswer": "a) Đ; b) Đ; c) S; d) Đ"
+    },
+    {
+      "id": "sol-his10-ddt-dn-2026-gk1-q16",
+      "questionId": "his10-ddt-dn-2026-gk1-q16",
+      "recognition": "Phân tích thực trạng xâm hại di tích Cố đô Huế và trách nhiệm bảo tồn di sản.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Đánh giá từng nhận định",
+          "explanation": "- **a) Sai:** Việt Nam có nhiều di sản văn hóa thế giới được UNESCO ghi danh (Hoàng thành Thăng Long, Phố cổ Hội An, Thánh địa Mỹ Sơn, Thành nhà Hồ,...), không chỉ duy nhất Cố đô Huế.\n- **b) Sai:** Đoạn tư liệu chỉ rõ thiệt hại chủ yếu do ý thức kém của người dân và khách tham quan (nạn xâm hại), không phải chủ yếu do thiên tai và thời gian.\n- **c) Sai:** Bảo tồn di sản đòi hỏi sự chung tay của nhà nước, cơ quan chuyên môn, cộng đồng địa phương và du khách, không thể phó mặc riêng cho tổ chức quốc tế.\n- **d) Đúng:** Việc khảo sát, nghiên cứu di tích và hiện vật bị hư hại cung cấp thông tin quan trọng để tìm hiểu lịch sử và đánh giá đúng thực trạng bảo tồn."
+        }
+      ],
+      "finalAnswer": "a) S; b) S; c) S; d) Đ"
+    },
+    {
+      "id": "sol-his10-ddt-dn-2026-gk1-q17",
+      "questionId": "his10-ddt-dn-2026-gk1-q17",
+      "recognition": "Tổng hợp các ý chính giải thích nhu cầu học tập và khám phá lịch sử suốt đời theo HDC.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Tri thức lịch sử rộng lớn, đa dạng (0,25đ)",
+          "explanation": "Tri thức lịch sử rất rộng lớn, đa dạng, muốn hiểu đầy đủ và đúng đắn cần có một quá trình lâu dài."
+        },
+        {
+          "order": 2,
+          "title": "Ý nghĩa đối với cuộc sống hiện tại (0,25đ)",
+          "explanation": "Tri thức và bài học lịch sử giúp con người hiểu hiện tại, bồi dưỡng bản sắc, rút kinh nghiệm và có cơ sở lựa chọn cách ứng xử phù hợp với những vấn đề của cuộc sống, tránh lặp lại sai lầm trong quá khứ."
+        },
+        {
+          "order": 3,
+          "title": "Tính biến đổi, phát triển của tri thức lịch sử (0,25đ)",
+          "explanation": "Tri thức lịch sử có sự biến đổi và phát triển không ngừng theo thời gian. Vì vậy, việc học tập và khám phá lịch sử suốt đời là cần thiết."
+        },
+        {
+          "order": 4,
+          "title": "Cơ hội nghề nghiệp (0,25đ)",
+          "explanation": "Học tập và khám phá lịch sử đưa lại cho con người những cơ hội nghề nghiệp thú vị."
+        }
+      ],
+      "finalAnswer": "Con người cần học tập và khám phá lịch sử suốt đời vì: tri thức lịch sử rất rộng lớn, đa dạng; giúp hiểu hiện tại, bồi dưỡng bản sắc, rút kinh nghiệm và tránh lặp lại sai lầm quá khứ; tri thức lịch sử biến đổi và phát triển không ngừng theo thời gian; mở ra nhiều cơ hội nghề nghiệp thú vị.",
+      "rubric": [
+        {
+          "id": "ddt-tl1-1",
+          "description": "Nêu được tri thức lịch sử rất rộng lớn, đa dạng, muốn hiểu đầy đủ và đúng đắn cần một quá trình lâu dài",
+          "points": 0.25,
+          "evidence": [
+            "rộng lớn",
+            "đa dạng",
+            "lâu dài"
+          ]
+        },
+        {
+          "id": "ddt-tl1-2",
+          "description": "Nêu được vai trò giúp hiểu hiện tại, bồi dưỡng bản sắc, rút kinh nghiệm, ứng xử phù hợp và tránh lặp lại sai lầm quá khứ",
+          "points": 0.25,
+          "evidence": [
+            "hiểu hiện tại",
+            "bản sắc",
+            "sai lầm"
+          ]
+        },
+        {
+          "id": "ddt-tl1-3",
+          "description": "Nêu được tri thức lịch sử biến đổi và phát triển không ngừng theo thời gian",
+          "points": 0.25,
+          "evidence": [
+            "biến đổi",
+            "phát triển không ngừng"
+          ]
+        },
+        {
+          "id": "ddt-tl1-4",
+          "description": "Nêu được học tập và khám phá lịch sử mở ra những cơ hội nghề nghiệp thú vị",
+          "points": 0.25,
+          "evidence": [
+            "cơ hội nghề nghiệp"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sol-his10-ddt-dn-2026-gk1-q18",
+      "questionId": "his10-ddt-dn-2026-gk1-q18",
+      "recognition": "Liên hệ di sản văn hóa thế giới tại địa phương (Hội An, Mỹ Sơn) và đề xuất giải pháp bảo tồn, phát huy theo HDC.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Kể tên di sản văn hóa địa phương được UNESCO ghi danh (0,5đ)",
+          "explanation": "Phố cổ Hội An, Thánh địa Mỹ Sơn."
+        },
+        {
+          "order": 2,
+          "title": "Các giải pháp bảo tồn và phát huy giá trị di sản (1,5đ)",
+          "explanation": "- Tham gia vệ sinh môi trường khu di tích, không phá hoại cảnh quan và hiện vật, ngăn chặn và thông báo cho cơ quan chức năng về các hành vi xâm hại di sản (`0,3đ`).\n- Đề ra phương án khai thác và bảo tồn di sản văn hóa một cách phù hợp, đúng đắn, dựa trên cơ sở kết quả nghiên cứu của các ngành khoa học (`0,3đ`).\n- Tuân thủ các quy định về bảo vệ di tích, không tự ý sửa chữa, làm thay đổi hiện trạng di sản (`0,3đ`).\n- Tuyên truyền, giới thiệu, quảng bá hình ảnh về di tích địa phương ra bên ngoài, kết hợp bảo tồn di sản với phát triển du lịch phù hợp (`0,3đ`).\n- Giáo dục thế hệ trẻ về truyền thống lịch sử, văn hóa và ý thức trách nhiệm trong việc bảo vệ di sản,… (`0,3đ`)."
+        }
+      ],
+      "finalAnswer": "Di sản văn hóa thế giới tại địa phương: Phố cổ Hội An, Thánh địa Mỹ Sơn. Giải pháp bảo tồn và phát huy: vệ sinh môi trường và bảo vệ cảnh quan/hiện vật; đề ra phương án khai thác - bảo tồn khoa học; tuân thủ quy định bảo vệ di tích; tuyên truyền quảng bá gắn với du lịch phù hợp; giáo dục thế hệ trẻ về truyền thống và ý thức bảo vệ di sản.",
+      "rubric": [
+        {
+          "id": "ddt-tl2-name",
+          "description": "Kể đúng tên di sản văn hóa thế giới tại địa phương (Phố cổ Hội An, Thánh địa Mỹ Sơn)",
+          "points": 0.5,
+          "evidence": [
+            "Phố cổ Hội An",
+            "Thánh địa Mỹ Sơn"
+          ]
+        },
+        {
+          "id": "ddt-tl2-s1",
+          "description": "Tham gia vệ sinh môi trường khu di tích, không phá hoại cảnh quan và hiện vật, ngăn chặn và báo cáo hành vi xâm hại di sản",
+          "points": 0.3,
+          "evidence": [
+            "vệ sinh môi trường",
+            "không phá hoại",
+            "xâm hại"
+          ]
+        },
+        {
+          "id": "ddt-tl2-s2",
+          "description": "Đề ra phương án khai thác và bảo tồn phù hợp, đúng đắn dựa trên kết quả nghiên cứu khoa học",
+          "points": 0.3,
+          "evidence": [
+            "phương án",
+            "nghiên cứu",
+            "khoa học"
+          ]
+        },
+        {
+          "id": "ddt-tl2-s3",
+          "description": "Tuân thủ quy định bảo vệ di tích, không tự ý sửa chữa, làm thay đổi hiện trạng di sản",
+          "points": 0.3,
+          "evidence": [
+            "tuân thủ",
+            "quy định",
+            "hiện trạng"
+          ]
+        },
+        {
+          "id": "ddt-tl2-s4",
+          "description": "Tuyên truyền, quảng bá hình ảnh di tích kết hợp bảo tồn với phát triển du lịch phù hợp",
+          "points": 0.3,
+          "evidence": [
+            "tuyên truyền",
+            "quảng bá",
+            "du lịch"
+          ]
+        },
+        {
+          "id": "ddt-tl2-s5",
+          "description": "Giáo dục thế hệ trẻ về truyền thống lịch sử, văn hóa và ý thức trách nhiệm bảo vệ di sản",
+          "points": 0.3,
+          "evidence": [
+            "giáo dục",
+            "thế hệ trẻ",
+            "trách nhiệm"
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -22,7 +22,6 @@ import {
   isOptionalEnglishListeningTopic,
 } from '@/utils/subject';
 import { SeoHead } from '@/components/common/SeoHead';
-import { createBreadcrumbSchema } from '@/utils/seoSchemas';
 import { buildCoursePath, isCourseContext } from '@/utils/courseRoutes';
 import { revokeLocalProofImages } from '@/utils/proofImages';
 
@@ -1507,14 +1506,7 @@ export const PracticeEngine: React.FC = () => {
     ? `Luyện tập thực chiến dạng bài ${requestedQuestionType.name} môn ${practiceSubjectName} ${practiceGradeLabel} có đáp án và giải thích chi tiết.`
     : `Luyện tập trắc nghiệm & tự luận các môn Toán, Tiếng Anh, Hóa học, Vật lý bám sát chương trình GDPT 2018.`;
 
-  const practiceCanonical = questionTypeId ? buildCoursePath(effectiveGrade, routeSubject, 'question-types', questionTypeId) : buildCoursePath(effectiveGrade, routeSubject, 'practice');
-
-  const practiceBreadcrumbs = createBreadcrumbSchema([
-    { name: 'Trang chủ', item: '/' },
-    { name: practiceGradeLabel, item: buildCoursePath(effectiveGrade, routeSubject, 'roadmap') },
-    { name: `Luyện tập ${practiceSubjectName}`, item: buildCoursePath(effectiveGrade, routeSubject, 'practice') },
-    ...(requestedQuestionType ? [{ name: requestedQuestionType.name, item: buildCoursePath(effectiveGrade, routeSubject, 'practice', requestedQuestionType.id) }] : [])
-  ]);
+  const practiceCanonical = buildCoursePath(effectiveGrade, routeSubject, 'practice', questionTypeId);
 
   return (
     <div className="w-full max-w-4xl xl:max-w-6xl 2xl:max-w-7xl mx-auto space-y-4 px-3 sm:px-6 py-3 animate-fade-in pb-12">
@@ -1523,7 +1515,6 @@ export const PracticeEngine: React.FC = () => {
         description={practiceDesc}
         canonicalUrl={practiceCanonical}
         robots="noindex, follow"
-        jsonLd={practiceBreadcrumbs}
       />
 
       {/* Khung thông báo Chế độ luyện tập xem thử dành cho khách */}

@@ -168,7 +168,7 @@ export const GuidedLearningJourney: React.FC = () => {
 
           <div className="pt-2">
             <Link
-              to="/roadmap/"
+              to="/app/grade9/math/roadmap/"
               className="inline-flex items-center gap-1.5 text-xs sm:text-sm font-black text-primary hover:underline"
             >
               <span>Khám phá toàn bộ Cây Tri Thức Toán & Tiếng Anh</span>
@@ -253,7 +253,7 @@ export const GuidedLearningJourney: React.FC = () => {
                     Chiếm {hoveredNode.scoreWeight} tổng điểm • 100% câu hỏi có video & lời giải từng bước.
                   </p>
                 </div>
-                <Link to="/roadmap/" className="text-[11px] font-black text-primary hover:underline shrink-0 ml-3">
+                <Link to="/app/grade9/math/roadmap/" className="text-[11px] font-black text-primary hover:underline shrink-0 ml-3">
                   Luyện ngay →
                 </Link>
               </div>
@@ -392,7 +392,7 @@ export const GuidedLearningJourney: React.FC = () => {
 
           <div className="pt-2">
             <Link
-              to="/notebook/"
+              to="/app/grade9/math/mistakes/"
               className="inline-flex items-center gap-1.5 text-xs sm:text-sm font-black text-amber-600 dark:text-amber-400 hover:underline"
             >
               <span>Tìm hiểu thêm về Sổ Tay Lỗi Sai Thông Minh</span>
@@ -521,7 +521,7 @@ export const GuidedLearningJourney: React.FC = () => {
               <div className="pt-1 flex items-center justify-between">
                 <span className="text-[11px] font-bold text-muted-foreground">Phổ điểm dự kiến: 8.5 - 9.0đ</span>
                 <Link
-                  to="/exam/"
+                  to="/app/grade9/math/exam/"
                   className="btn-shimmer inline-flex items-center gap-1 px-4 py-1.5 rounded-full bg-primary text-primary-foreground text-xs font-black shadow-sm"
                 >
                   Vào thi thử <ArrowRight size={13} />

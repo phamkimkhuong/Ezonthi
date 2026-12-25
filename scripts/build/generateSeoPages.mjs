@@ -239,9 +239,9 @@ function renderLandingShell({ route, eyebrow, h1, intro, primaryHref = '/dashboa
       <p class="ez-intro">${safeIntro}</p>
       <div class="ez-hero-actions">
         <a class="ez-btn-lg ez-btn-primary" href="/dashboard/">Bắt đầu học ngay →</a>
-        <a class="ez-btn-lg ez-btn-secondary" href="/de-thi-that-lop-12/">Duyệt 127 đề thi thật</a>
+        <a class="ez-btn-lg ez-btn-secondary" href="/de-thi-that-lop-12/">Duyệt 133 đề thi thật</a>
       </div>
-      <div class="ez-proof"><span>127 đề Sở &amp; trường thật · 3.289 câu hỏi kèm ảnh đề gốc · Chuẩn GDPT 2018</span></div>
+      <div class="ez-proof"><span>133 đề Sở &amp; trường thật · 3.423 câu hỏi kèm ảnh đề gốc · Chuẩn GDPT 2018</span></div>
     </div>
     <div class="ez-stage" aria-hidden="true">
       <div class="ez-stage-head">
