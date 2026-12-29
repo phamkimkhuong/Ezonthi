@@ -1,0 +1,1379 @@
+{
+  "schemaVersion": "1.0.0",
+  "exam": {
+    "id": "bio11-bg-bh-2025-gk2",
+    "title": "Đề kiểm tra giữa Học kỳ II",
+    "duration": 45,
+    "kind": "midterm",
+    "focus": "mixed",
+    "semester": 2,
+    "province": "Bắc Giang",
+    "sourceOrganization": "Trường THPT Bố Hạ",
+    "academicYear": "2024–2025",
+    "formCode": "101",
+    "seriesOrder": 11,
+    "blueprintId": "bio11-blueprint-bg-bh-2025-gk2",
+    "instructions": [
+      "Đề kiểm tra giữa Học kỳ II năm học 2024–2025 – Trường THPT Bố Hạ, Tổ Hóa–Sinh–CN (Mã đề 101).",
+      "Phần I (4,0 điểm): 16 câu trắc nghiệm nhiều phương án lựa chọn (0,25đ/câu).",
+      "Phần II (2,0 điểm): 2 câu trắc nghiệm Đúng/Sai (1,0đ/câu; đúng 1 ý 0,1đ, 2 ý 0,25đ, 3 ý 0,5đ, 4 ý 1,0đ).",
+      "Phần III (1,0 điểm): 2 câu trắc nghiệm trả lời ngắn (0,5đ/câu).",
+      "Phần IV (3,0 điểm): 3 câu tự luận kèm thang điểm chấm chi tiết (HDC chính thức)."
+    ],
+    "subjectId": "biology",
+    "scopeTopicIds": [
+      "bio11-t02",
+      "bio11-t03"
+    ],
+    "totalPoints": 10,
+    "resultReleasePolicy": "after_submit",
+    "assessmentVersion": "1.0.0",
+    "examOrigin": "official_reference",
+    "sourceDocuments": [
+      {
+        "id": "page-1",
+        "label": "Trang 1",
+        "path": "exams/grade11/biology/bio11-bg-bh-2025-gk2/page-1.webp",
+        "kind": "exam_page",
+        "pageNumber": 1
+      },
+      {
+        "id": "page-2",
+        "label": "Trang 2",
+        "path": "exams/grade11/biology/bio11-bg-bh-2025-gk2/page-2.webp",
+        "kind": "exam_page",
+        "pageNumber": 2
+      },
+      {
+        "id": "page-3",
+        "label": "Trang 3",
+        "path": "exams/grade11/biology/bio11-bg-bh-2025-gk2/page-3.webp",
+        "kind": "exam_page",
+        "pageNumber": 3
+      }
+    ],
+    "questionIds": [
+      "bio11-bg-bh-2025-gk2-q01",
+      "bio11-bg-bh-2025-gk2-q02",
+      "bio11-bg-bh-2025-gk2-q03",
+      "bio11-bg-bh-2025-gk2-q04",
+      "bio11-bg-bh-2025-gk2-q05",
+      "bio11-bg-bh-2025-gk2-q06",
+      "bio11-bg-bh-2025-gk2-q07",
+      "bio11-bg-bh-2025-gk2-q08",
+      "bio11-bg-bh-2025-gk2-q09",
+      "bio11-bg-bh-2025-gk2-q10",
+      "bio11-bg-bh-2025-gk2-q11",
+      "bio11-bg-bh-2025-gk2-q12",
+      "bio11-bg-bh-2025-gk2-q13",
+      "bio11-bg-bh-2025-gk2-q14",
+      "bio11-bg-bh-2025-gk2-q15",
+      "bio11-bg-bh-2025-gk2-q16",
+      "bio11-bg-bh-2025-gk2-q17",
+      "bio11-bg-bh-2025-gk2-q18",
+      "bio11-bg-bh-2025-gk2-q19",
+      "bio11-bg-bh-2025-gk2-q20",
+      "bio11-bg-bh-2025-gk2-q21",
+      "bio11-bg-bh-2025-gk2-q22",
+      "bio11-bg-bh-2025-gk2-q23"
+    ],
+    "dataSource": "r2",
+    "externalDataPath": "exams/grade11/biology/bio11-bg-bh-2025-gk2/exam.json",
+    "createdAt": "2026-12-29T14:35:00.000Z"
+  },
+  "blueprint": {
+    "id": "bio11-blueprint-bg-bh-2025-gk2",
+    "subjectId": "biology",
+    "title": "Đề kiểm tra giữa Học kỳ II – Trường THPT Bố Hạ (2024–2025)",
+    "kind": "midterm",
+    "focus": "mixed",
+    "semester": 2,
+    "duration": 45,
+    "totalPoints": 10,
+    "scopeTopicIds": [
+      "bio11-t02",
+      "bio11-t03"
+    ],
+    "topicWeights": {
+      "bio11-t02": 0.575,
+      "bio11-t03": 0.425
+    },
+    "outcomeIds": [
+      "out-bio11-25",
+      "out-bio11-27",
+      "out-bio11-28",
+      "out-bio11-30",
+      "out-bio11-31",
+      "out-bio11-32",
+      "out-bio11-33",
+      "out-bio11-35"
+    ],
+    "competencyWeights": {
+      "biological_cognition": 0.75,
+      "biological_inquiry": 0.025,
+      "biological_application": 0.225
+    },
+    "difficultyWeights": {
+      "easy": 0.425,
+      "medium": 0.425,
+      "hard": 0.15
+    },
+    "sections": [
+      {
+        "id": "mcq",
+        "title": "Phần I. Trắc nghiệm nhiều phương án lựa chọn",
+        "itemCount": 16,
+        "points": 4,
+        "responseType": "multiple_choice"
+      },
+      {
+        "id": "tf",
+        "title": "Phần II. Trắc nghiệm Đúng/Sai",
+        "itemCount": 2,
+        "points": 2,
+        "responseType": "true_false_cluster"
+      },
+      {
+        "id": "short",
+        "title": "Phần III. Trả lời ngắn",
+        "itemCount": 2,
+        "points": 1,
+        "responseType": "short_answer"
+      },
+      {
+        "id": "essay",
+        "title": "Phần IV. Tự luận",
+        "itemCount": 3,
+        "points": 3,
+        "responseType": "constructed_response"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "bio11-bg-bh-2025-gk2-q01",
+      "subjectId": "biology",
+      "topicId": "bio11-t02",
+      "questionTypeId": "bio11-qt25",
+      "content": "Bệnh nào dưới đây **không** liên quan đến hệ thần kinh?",
+      "options": [
+        "A. Tiểu đường.",
+        "B. Bại liệt.",
+        "C. Parkinson.",
+        "D. Alzheimer."
+      ],
+      "responseType": "single_choice",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Bắc Giang",
+      "year": 2025,
+      "correctAnswer": "A",
+      "acceptedAnswers": [
+        "A"
+      ],
+      "validatorType": "exact",
+      "points": 0.25,
+      "outcomeIds": [
+        "out-bio11-25"
+      ],
+      "competency": "biological_application",
+      "cognitiveLevel": "understanding",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "bio11-bg-bh-2025-gk2-q02",
+      "subjectId": "biology",
+      "topicId": "bio11-t02",
+      "questionTypeId": "bio11-qt28",
+      "content": "Cho các tập tính sau ở một số loài động vật, em hãy cho biết đâu là tập tính kiếm ăn?",
+      "options": [
+        "A. Nhện giăng tơ.",
+        "B. Sau khi người vỗ tay thì cá nổi lên mặt nước tìm thức ăn.",
+        "C. Ếch đực kêu vào mùa sinh sản.",
+        "D. Sự di cư của cá hồi."
+      ],
+      "responseType": "single_choice",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Bắc Giang",
+      "year": 2025,
+      "correctAnswer": "A",
+      "acceptedAnswers": [
+        "A"
+      ],
+      "validatorType": "exact",
+      "points": 0.25,
+      "outcomeIds": [
+        "out-bio11-28"
+      ],
+      "competency": "biological_cognition",
+      "cognitiveLevel": "recognition",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "bio11-bg-bh-2025-gk2-q03",
+      "subjectId": "biology",
+      "topicId": "bio11-t03",
+      "questionTypeId": "bio11-qt31",
+      "content": "Mô phân sinh lóng **không** có ở?",
+      "options": [
+        "A. cây 2 lá mầm.",
+        "B. chồi đỉnh.",
+        "C. đỉnh rễ.",
+        "D. chồi nách."
+      ],
+      "responseType": "single_choice",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Bắc Giang",
+      "year": 2025,
+      "correctAnswer": "A",
+      "acceptedAnswers": [
+        "A"
+      ],
+      "validatorType": "exact",
+      "points": 0.25,
+      "outcomeIds": [
+        "out-bio11-31"
+      ],
+      "competency": "biological_cognition",
+      "cognitiveLevel": "recognition",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "bio11-bg-bh-2025-gk2-q04",
+      "subjectId": "biology",
+      "topicId": "bio11-t02",
+      "questionTypeId": "bio11-qt25",
+      "content": "Những hiện tượng nào dưới đây ở người do rối loạn vận động?",
+      "options": [
+        "A. Mất thăng bằng.",
+        "B. Vàng da.",
+        "C. Xuất huyết.",
+        "D. Phù nề."
+      ],
+      "responseType": "single_choice",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Bắc Giang",
+      "year": 2025,
+      "correctAnswer": "A",
+      "acceptedAnswers": [
+        "A"
+      ],
+      "validatorType": "exact",
+      "points": 0.25,
+      "outcomeIds": [
+        "out-bio11-25"
+      ],
+      "competency": "biological_cognition",
+      "cognitiveLevel": "recognition",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "bio11-bg-bh-2025-gk2-q05",
+      "subjectId": "biology",
+      "topicId": "bio11-t03",
+      "questionTypeId": "bio11-qt32",
+      "content": "Gibêrelin có vai trò:",
+      "options": [
+        "A. làm tăng số lần nguyên phân, giảm chiều dài của tế bào và tăng chiều dài thân.",
+        "B. làm tăng số lần nguyên phân, chiều dài của tế bào và giảm chiều dài thân.",
+        "C. làm tăng số lần nguyên phân, chiều dài của tế bào và chiều dài thân.",
+        "D. làm giảm số lần nguyên phân, chiều dài của tế bào và chiều dài thân."
+      ],
+      "responseType": "single_choice",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Bắc Giang",
+      "year": 2025,
+      "correctAnswer": "C",
+      "acceptedAnswers": [
+        "C"
+      ],
+      "validatorType": "exact",
+      "points": 0.25,
+      "outcomeIds": [
+        "out-bio11-32"
+      ],
+      "competency": "biological_cognition",
+      "cognitiveLevel": "recognition",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "bio11-bg-bh-2025-gk2-q06",
+      "subjectId": "biology",
+      "topicId": "bio11-t03",
+      "questionTypeId": "bio11-qt31",
+      "content": "Mô phân sinh đỉnh **không** có ở vị trí nào của cây?",
+      "options": [
+        "A. Ở chồi nách.",
+        "B. Ở đỉnh rễ.",
+        "C. Ở chồi đỉnh.",
+        "D. Ở thân."
+      ],
+      "responseType": "single_choice",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Bắc Giang",
+      "year": 2025,
+      "correctAnswer": "D",
+      "acceptedAnswers": [
+        "D"
+      ],
+      "validatorType": "exact",
+      "points": 0.25,
+      "outcomeIds": [
+        "out-bio11-31"
+      ],
+      "competency": "biological_cognition",
+      "cognitiveLevel": "recognition",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "bio11-bg-bh-2025-gk2-q07",
+      "subjectId": "biology",
+      "topicId": "bio11-t03",
+      "questionTypeId": "bio11-qt30",
+      "content": "Khoảng thời gian tính từ khi cơ thể được sinh ra, lớn lên, phát triển thành cơ thể trưởng thành, sinh sản tạo ra cá thể mới, già đi rồi chết được gọi là",
+      "options": [
+        "A. Vòng đời",
+        "B. Tuổi thọ",
+        "C. Chu kỳ chết",
+        "D. Tuổi đời"
+      ],
+      "responseType": "single_choice",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Bắc Giang",
+      "year": 2025,
+      "correctAnswer": "A",
+      "acceptedAnswers": [
+        "A"
+      ],
+      "validatorType": "exact",
+      "points": 0.25,
+      "outcomeIds": [
+        "out-bio11-30"
+      ],
+      "competency": "biological_cognition",
+      "cognitiveLevel": "recognition",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "bio11-bg-bh-2025-gk2-q08",
+      "subjectId": "biology",
+      "topicId": "bio11-t02",
+      "questionTypeId": "bio11-qt28",
+      "content": "Tập tính bẩm sinh là những tập tính",
+      "options": [
+        "A. học được trong đời sống, không có tính di truyền, mang tính cá thể",
+        "B. sinh ra đã có, được di truyền từ bố mẹ, đặc trưng cho cá thể",
+        "C. sinh ra đã có, được di truyền từ bố mẹ, đặc trưng cho loài",
+        "D. được di truyền từ bố mẹ, đặc trưng cho cá thể hoặc đặc trưng cho loài"
+      ],
+      "responseType": "single_choice",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Bắc Giang",
+      "year": 2025,
+      "correctAnswer": "C",
+      "acceptedAnswers": [
+        "C"
+      ],
+      "validatorType": "exact",
+      "points": 0.25,
+      "outcomeIds": [
+        "out-bio11-28"
+      ],
+      "competency": "biological_cognition",
+      "cognitiveLevel": "recognition",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "bio11-bg-bh-2025-gk2-q09",
+      "subjectId": "biology",
+      "topicId": "bio11-t02",
+      "questionTypeId": "bio11-qt28",
+      "content": "Hình thức học tập nào dưới đây phù hợp với hình ảnh?",
+      "options": [
+        "A. Điều kiện hóa hành động.",
+        "B. Điều kiện hóa đáp ứng.",
+        "C. Quen nhờn.",
+        "D. In vết."
+      ],
+      "responseType": "single_choice",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Bắc Giang",
+      "year": 2025,
+      "correctAnswer": "D",
+      "acceptedAnswers": [
+        "D"
+      ],
+      "validatorType": "exact",
+      "points": 0.25,
+      "outcomeIds": [
+        "out-bio11-28"
+      ],
+      "competency": "biological_cognition",
+      "cognitiveLevel": "recognition",
+      "estimatedSeconds": 45,
+      "media": [
+        {
+          "id": "bio11-bg-bh-2025-gk2-p1-q09-imprinting",
+          "type": "diagram",
+          "src": "exams/grade11/biology/bio11-bg-bh-2025-gk2/diagrams/bg-bh-2025-gk2-p1-q09-imprinting.webp",
+          "alt": "Hình ảnh gà mẹ dẫn theo đàn vịt con đi hàng nối tiếp nhau",
+          "width": 418,
+          "height": 313
+        }
+      ]
+    },
+    {
+      "id": "bio11-bg-bh-2025-gk2-q10",
+      "subjectId": "biology",
+      "topicId": "bio11-t03",
+      "questionTypeId": "bio11-qt33",
+      "content": "Trong vòng đời của cây đậu tương, để cho hạt nảy mầm nhanh người nông dân cần đảm bảo các yếu tố nào dưới đây?",
+      "options": [
+        "A. Tưới đủ nước và tăng nhiệt độ trên 50 °C.",
+        "B. Ngâm hạt vào trong nước cho đến khi hạt nảy mầm.",
+        "C. Tưới đủ nước, giữ nhiệt độ thích hợp, đủ độ ẩm cho đất.",
+        "D. Giữ đất luôn khô, thoáng."
+      ],
+      "responseType": "single_choice",
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "Bắc Giang",
+      "year": 2025,
+      "correctAnswer": "C",
+      "acceptedAnswers": [
+        "C"
+      ],
+      "validatorType": "exact",
+      "points": 0.25,
+      "outcomeIds": [
+        "out-bio11-33"
+      ],
+      "competency": "biological_application",
+      "cognitiveLevel": "understanding",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "bio11-bg-bh-2025-gk2-q11",
+      "subjectId": "biology",
+      "topicId": "bio11-t02",
+      "questionTypeId": "bio11-qt28",
+      "content": "Cho các ví dụ sau về các hình thức học tập ở một số loài động vật. Ví dụ nào nói về hình thức học tập quen nhờn?",
+      "options": [
+        "A. Gà con mới nở bám theo vật chuyển động mà chúng nhìn thấy đầu tiên.",
+        "B. Tinh tinh biết xếp chồng các hộp lên nhau và trèo lên hộp để lấy chuối khi bị nhốt vào căn phòng có một số hộp trên sàn và nải chuối treo trên cao hơn tầm với của tinh tinh.",
+        "C. Thả một hòn đá nhỏ bên cạnh rùa, rùa sẽ rụt đầu vào chân và mai. Nhiều lần như vậy rùa không rụt đầu và chân vào mai nữa.",
+        "D. Tinh tinh con học cách lấy hai hòn đá đập vỡ quả cọ dầu để lấy nhân."
+      ],
+      "responseType": "single_choice",
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "Bắc Giang",
+      "year": 2025,
+      "correctAnswer": "C",
+      "acceptedAnswers": [
+        "C"
+      ],
+      "validatorType": "exact",
+      "points": 0.25,
+      "outcomeIds": [
+        "out-bio11-28"
+      ],
+      "competency": "biological_inquiry",
+      "cognitiveLevel": "understanding",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "bio11-bg-bh-2025-gk2-q12",
+      "subjectId": "biology",
+      "topicId": "bio11-t02",
+      "questionTypeId": "bio11-qt25",
+      "content": "Phản xạ ở động vật là phản ứng của cơ thể trả lời các kích thích",
+      "options": [
+        "A. chỉ bên ngoài cơ thể.",
+        "B. từ bên ngoài cơ thể.",
+        "C. từ bên trong cơ thể.",
+        "D. từ bên trong hoặc bên ngoài cơ thể."
+      ],
+      "responseType": "single_choice",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Bắc Giang",
+      "year": 2025,
+      "correctAnswer": "D",
+      "acceptedAnswers": [
+        "D"
+      ],
+      "validatorType": "exact",
+      "points": 0.25,
+      "outcomeIds": [
+        "out-bio11-25"
+      ],
+      "competency": "biological_cognition",
+      "cognitiveLevel": "recognition",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "bio11-bg-bh-2025-gk2-q13",
+      "subjectId": "biology",
+      "topicId": "bio11-t02",
+      "questionTypeId": "bio11-qt25",
+      "content": "Thuộc loại phản xạ có điều kiện là",
+      "options": [
+        "A. nghe tiếng sấm nổ ta giật mình",
+        "B. nghe gọi tên mình ta quay đầu về phía có tiếng gọi",
+        "C. ánh sáng chói chiếu vào mắt, ta nheo mắt lại",
+        "D. chuột túi mới sinh có thể tự bò vào túi mẹ"
+      ],
+      "responseType": "single_choice",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Bắc Giang",
+      "year": 2025,
+      "correctAnswer": "B",
+      "acceptedAnswers": [
+        "B"
+      ],
+      "validatorType": "exact",
+      "points": 0.25,
+      "outcomeIds": [
+        "out-bio11-25"
+      ],
+      "competency": "biological_cognition",
+      "cognitiveLevel": "understanding",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "bio11-bg-bh-2025-gk2-q14",
+      "subjectId": "biology",
+      "topicId": "bio11-t02",
+      "questionTypeId": "bio11-qt25",
+      "content": "Cho ví dụ sau:\nỞ người: Khi chạm tay vào vật nóng thì lập tức rụt tay lại. Đây là ví dụ nói về",
+      "options": [
+        "A. phản xạ.",
+        "B. tập tính học được.",
+        "C. hình thức học tập giải quyết vấn đề.",
+        "D. hình thức học tập in vết."
+      ],
+      "responseType": "single_choice",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Bắc Giang",
+      "year": 2025,
+      "correctAnswer": "A",
+      "acceptedAnswers": [
+        "A"
+      ],
+      "validatorType": "exact",
+      "points": 0.25,
+      "outcomeIds": [
+        "out-bio11-25"
+      ],
+      "competency": "biological_cognition",
+      "cognitiveLevel": "recognition",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "bio11-bg-bh-2025-gk2-q15",
+      "subjectId": "biology",
+      "topicId": "bio11-t03",
+      "questionTypeId": "bio11-qt30",
+      "content": "Thứ tự đúng về vòng đời của các loài sinh sản hữu tính:\n1. Phôi\n2. Hợp tử\n3. Con non hoặc cây non\n4. Cá thể trưởng thành\n5. Cá thể chết",
+      "options": [
+        "A. 1 → 2 → 3 → 4 → 5.",
+        "B. 1 → 2 → 4 → 3 → 5.",
+        "C. 2 → 1 → 3 → 4 → 5.",
+        "D. 2 → 1 → 4 → 3 → 5."
+      ],
+      "responseType": "single_choice",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Bắc Giang",
+      "year": 2025,
+      "correctAnswer": "C",
+      "acceptedAnswers": [
+        "C"
+      ],
+      "validatorType": "exact",
+      "points": 0.25,
+      "outcomeIds": [
+        "out-bio11-30"
+      ],
+      "competency": "biological_cognition",
+      "cognitiveLevel": "recognition",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "bio11-bg-bh-2025-gk2-q16",
+      "subjectId": "biology",
+      "topicId": "bio11-t03",
+      "questionTypeId": "bio11-qt31",
+      "content": "Trong sản xuất nông nghiệp, người ta nhổ mạ lên rồi cấy nhằm mục đích:",
+      "options": [
+        "A. Kìm hãm sự phát triển của lúa chống lốp đổ.",
+        "B. Làm đất thoáng khí.",
+        "C. Giúp cây lúa đẻ nhánh tốt.",
+        "D. Làm đứt đỉnh rễ giúp bộ rễ phát triển mạnh."
+      ],
+      "responseType": "single_choice",
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "Bắc Giang",
+      "year": 2025,
+      "correctAnswer": "D",
+      "acceptedAnswers": [
+        "D"
+      ],
+      "validatorType": "exact",
+      "points": 0.25,
+      "outcomeIds": [
+        "out-bio11-31"
+      ],
+      "competency": "biological_application",
+      "cognitiveLevel": "understanding",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "bio11-bg-bh-2025-gk2-q17",
+      "subjectId": "biology",
+      "topicId": "bio11-t02",
+      "questionTypeId": "bio11-qt25",
+      "content": "Khi nói về phản xạ đâu là phát biểu đúng? đâu là phát biểu sai?",
+      "responseType": "true_false_cluster",
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "Bắc Giang",
+      "year": 2025,
+      "correctAnswer": "ĐĐĐS",
+      "acceptedAnswers": [
+        "ĐĐĐS",
+        "DDDS"
+      ],
+      "validatorType": "exact",
+      "points": 1,
+      "outcomeIds": [
+        "out-bio11-25"
+      ],
+      "competency": "biological_cognition",
+      "cognitiveLevel": "understanding",
+      "estimatedSeconds": 120,
+      "answerSchema": {
+        "type": "true-false-cluster",
+        "proofImageRequired": false,
+        "autoCheckMode": "exact",
+        "scoringMode": "per_field",
+        "fieldWeights": {
+          "a": 1,
+          "b": 1,
+          "c": 1,
+          "d": 1
+        },
+        "fields": [
+          {
+            "key": "a",
+            "label": "a) Phản xạ được coi là một dạng điển hình của cảm ứng.",
+            "valueType": "choice",
+            "required": true,
+            "placeholder": "Đ hoặc S",
+            "hint": "Chọn Đúng hoặc Sai"
+          },
+          {
+            "key": "b",
+            "label": "b) Phản xạ được thực hiện nhờ cung phản xạ.",
+            "valueType": "choice",
+            "required": true,
+            "placeholder": "Đ hoặc S",
+            "hint": "Chọn Đúng hoặc Sai"
+          },
+          {
+            "key": "c",
+            "label": "c) Phản xạ chỉ có ở những sinh vật có hệ thần kinh.",
+            "valueType": "choice",
+            "required": true,
+            "placeholder": "Đ hoặc S",
+            "hint": "Chọn Đúng hoặc Sai"
+          },
+          {
+            "key": "d",
+            "label": "d) Phản xạ là khái niệm rộng hơn cảm ứng.",
+            "valueType": "choice",
+            "required": true,
+            "placeholder": "Đ hoặc S",
+            "hint": "Chọn Đúng hoặc Sai"
+          }
+        ]
+      },
+      "correctFinalAnswer": {
+        "a": "Đ",
+        "b": "Đ",
+        "c": "Đ",
+        "d": "S"
+      },
+      "acceptedFinalAnswers": [
+        {
+          "a": "Đ",
+          "b": "Đ",
+          "c": "Đ",
+          "d": "S"
+        },
+        {
+          "a": "D",
+          "b": "D",
+          "c": "D",
+          "d": "S"
+        }
+      ]
+    },
+    {
+      "id": "bio11-bg-bh-2025-gk2-q18",
+      "subjectId": "biology",
+      "topicId": "bio11-t02",
+      "questionTypeId": "bio11-qt28",
+      "content": "Đặc điểm nào dưới đây là Đúng hay Sai khi nói về tập tính học được?",
+      "responseType": "true_false_cluster",
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "Bắc Giang",
+      "year": 2025,
+      "correctAnswer": "SĐĐS",
+      "acceptedAnswers": [
+        "SĐĐS",
+        "SDDS"
+      ],
+      "validatorType": "exact",
+      "points": 1,
+      "outcomeIds": [
+        "out-bio11-28"
+      ],
+      "competency": "biological_cognition",
+      "cognitiveLevel": "understanding",
+      "estimatedSeconds": 120,
+      "answerSchema": {
+        "type": "true-false-cluster",
+        "proofImageRequired": false,
+        "autoCheckMode": "exact",
+        "scoringMode": "per_field",
+        "fieldWeights": {
+          "a": 1,
+          "b": 1,
+          "c": 1,
+          "d": 1
+        },
+        "fields": [
+          {
+            "key": "a",
+            "label": "a) Đặc trưng cho từng loài.",
+            "valueType": "choice",
+            "required": true,
+            "placeholder": "Đ hoặc S",
+            "hint": "Chọn Đúng hoặc Sai"
+          },
+          {
+            "key": "b",
+            "label": "b) Số lượng các tập tính không giới hạn.",
+            "valueType": "choice",
+            "required": true,
+            "placeholder": "Đ hoặc S",
+            "hint": "Chọn Đúng hoặc Sai"
+          },
+          {
+            "key": "c",
+            "label": "c) Dựa trên các phản xạ có điều kiện.",
+            "valueType": "choice",
+            "required": true,
+            "placeholder": "Đ hoặc S",
+            "hint": "Chọn Đúng hoặc Sai"
+          },
+          {
+            "key": "d",
+            "label": "d) Sinh ra đã có, được di truyền từ bố mẹ.",
+            "valueType": "choice",
+            "required": true,
+            "placeholder": "Đ hoặc S",
+            "hint": "Chọn Đúng hoặc Sai"
+          }
+        ]
+      },
+      "correctFinalAnswer": {
+        "a": "S",
+        "b": "Đ",
+        "c": "Đ",
+        "d": "S"
+      },
+      "acceptedFinalAnswers": [
+        {
+          "a": "S",
+          "b": "Đ",
+          "c": "Đ",
+          "d": "S"
+        },
+        {
+          "a": "S",
+          "b": "D",
+          "c": "D",
+          "d": "S"
+        }
+      ]
+    },
+    {
+      "id": "bio11-bg-bh-2025-gk2-q19",
+      "subjectId": "biology",
+      "topicId": "bio11-t02",
+      "questionTypeId": "bio11-qt25",
+      "content": "Cấu tạo của neuron gồm mấy phần?",
+      "responseType": "short_answer",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Bắc Giang",
+      "year": 2025,
+      "correctAnswer": "3",
+      "acceptedAnswers": [
+        "3"
+      ],
+      "validatorType": "number",
+      "points": 0.5,
+      "outcomeIds": [
+        "out-bio11-25"
+      ],
+      "competency": "biological_cognition",
+      "cognitiveLevel": "recognition",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "bio11-bg-bh-2025-gk2-q20",
+      "subjectId": "biology",
+      "topicId": "bio11-t03",
+      "questionTypeId": "bio11-qt32",
+      "content": "Có mấy nhóm Hormone thực vật? Auxin, Giberellin, abscisic acid, cytokinin, ethylene?",
+      "responseType": "short_answer",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Bắc Giang",
+      "year": 2025,
+      "correctAnswer": "2",
+      "acceptedAnswers": [
+        "2"
+      ],
+      "validatorType": "number",
+      "points": 0.5,
+      "outcomeIds": [
+        "out-bio11-32"
+      ],
+      "competency": "biological_cognition",
+      "cognitiveLevel": "recognition",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "bio11-bg-bh-2025-gk2-q21",
+      "subjectId": "biology",
+      "topicId": "bio11-t03",
+      "questionTypeId": "bio11-qt30",
+      "content": "**Câu 1 (1,5 điểm):** Em hãy trình bày các dấu hiệu đặc trưng của sinh trưởng và phát triển ở sinh vật? Lấy 1 ví dụ về sinh trưởng của sinh vật?",
+      "responseType": "constructed_response",
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "Bắc Giang",
+      "year": 2025,
+      "correctAnswer": "Sinh trưởng: tăng số lượng, kích thước tế bào và tăng khối lượng tế bào. Phát triển gồm: sinh trưởng, phân hóa tế bào và phát sinh hình thái cơ quan, cơ thể. Kèm 1 ví dụ đúng về sinh trưởng.",
+      "acceptedAnswers": [
+        "Sinh trưởng: tăng số lượng, kích thước tế bào và tăng khối lượng tế bào. Phát triển gồm: sinh trưởng, phân hóa tế bào và phát sinh hình thái cơ quan, cơ thể. Kèm 1 ví dụ đúng về sinh trưởng."
+      ],
+      "validatorType": "manual",
+      "points": 1.5,
+      "outcomeIds": [
+        "out-bio11-30"
+      ],
+      "competency": "biological_cognition",
+      "cognitiveLevel": "understanding",
+      "estimatedSeconds": 300
+    },
+    {
+      "id": "bio11-bg-bh-2025-gk2-q22",
+      "subjectId": "biology",
+      "topicId": "bio11-t02",
+      "questionTypeId": "bio11-qt27",
+      "content": "**Câu 2 (1,0 điểm):** Cần làm gì để cai nghiện chất kích thích?",
+      "responseType": "constructed_response",
+      "difficulty": "hard",
+      "sourceType": "official_exam",
+      "province": "Bắc Giang",
+      "year": 2025,
+      "correctAnswer": "Người muốn cai nghiện phải đặt ra quyết tâm cai nghiện rất cao, thực hiện nghiêm túc quy trình cai nghiện và cần có sự hỗ trợ, tư vấn của bác sĩ chuyên khoa về cai nghiện.",
+      "acceptedAnswers": [
+        "Người muốn cai nghiện phải đặt ra quyết tâm cai nghiện rất cao, thực hiện nghiêm túc quy trình cai nghiện và cần có sự hỗ trợ, tư vấn của bác sĩ chuyên khoa về cai nghiện."
+      ],
+      "validatorType": "manual",
+      "points": 1,
+      "outcomeIds": [
+        "out-bio11-27"
+      ],
+      "competency": "biological_application",
+      "cognitiveLevel": "application",
+      "estimatedSeconds": 240
+    },
+    {
+      "id": "bio11-bg-bh-2025-gk2-q23",
+      "subjectId": "biology",
+      "topicId": "bio11-t03",
+      "questionTypeId": "bio11-qt35",
+      "content": "**Câu 3 (0,5 điểm):** Em hãy vẽ sơ đồ vòng đời của muỗi (0,25đ), từ đó cho biết những ứng dụng của con người trong thực tiễn về việc phòng ngừa loài muỗi (0,25đ)?",
+      "responseType": "constructed_response",
+      "difficulty": "hard",
+      "sourceType": "official_exam",
+      "province": "Bắc Giang",
+      "year": 2025,
+      "correctAnswer": "Sơ đồ vòng đời muỗi (HDC: Muỗi trưởng thành → Trứng → ấu trùng → muỗi non → muỗi trưởng thành; chuẩn sinh học: Trứng → ấu trùng/bọ gậy → nhộng/quăng → muỗi trưởng thành). Phòng ngừa: ngăn muỗi đẻ trứng và nơi sống của ấu trùng; vệ sinh nơi ở, loại bỏ dụng cụ chứa nước lâu ngày.",
+      "acceptedAnswers": [
+        "Sơ đồ vòng đời muỗi (HDC: Muỗi trưởng thành → Trứng → ấu trùng → muỗi non → muỗi trưởng thành; chuẩn sinh học: Trứng → ấu trùng/bọ gậy → nhộng/quăng → muỗi trưởng thành). Phòng ngừa: ngăn muỗi đẻ trứng và nơi sống của ấu trùng; vệ sinh nơi ở, loại bỏ dụng cụ chứa nước lâu ngày."
+      ],
+      "validatorType": "manual",
+      "points": 0.5,
+      "outcomeIds": [
+        "out-bio11-35"
+      ],
+      "competency": "biological_application",
+      "cognitiveLevel": "application",
+      "estimatedSeconds": 180
+    }
+  ],
+  "solutions": [
+    {
+      "id": "sol-bio11-bg-bh-2025-gk2-q01",
+      "questionId": "bio11-bg-bh-2025-gk2-q01",
+      "recognition": "Xác định bệnh liên quan đến rối loạn chuyển hóa/nội tiết thay vì tổn thương hệ thần kinh.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Chọn đáp án A",
+          "explanation": "**Tiểu đường** (đái tháo đường) là bệnh rối loạn chuyển hóa glucose liên quan đến hormone insulin (tuyến tụy). Bại liệt, Parkinson và Alzheimer đều là các bệnh liên quan đến tổn thương hệ thần kinh."
+        }
+      ],
+      "finalAnswer": "A"
+    },
+    {
+      "id": "sol-bio11-bg-bh-2025-gk2-q02",
+      "questionId": "bio11-bg-bh-2025-gk2-q02",
+      "recognition": "Phân loại các tập tính phổ biến ở động vật theo chức năng sinh học.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Chọn đáp án A",
+          "explanation": "**Nhện giăng tơ** là tập tính kiếm ăn (giăng lưới bắt mồi). Phương án C là tập tính sinh sản; D là tập tính di cư; B là ví dụ điển hình về hình thức học tập (điều kiện hóa đáp ứng) gắn với kích thích vỗ tay."
+        }
+      ],
+      "finalAnswer": "A"
+    },
+    {
+      "id": "sol-bio11-bg-bh-2025-gk2-q03",
+      "questionId": "bio11-bg-bh-2025-gk2-q03",
+      "recognition": "Xác định nhóm thực vật có mô phân sinh lóng.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Chọn đáp án A",
+          "explanation": "Mô phân sinh lóng chỉ có ở các mắt thân của **cây Một lá mầm**, không có ở **cây Hai lá mầm** (A). (Lưu ý đề gốc: xét theo vị trí mô trên cây thì chồi đỉnh, đỉnh rễ và chồi nách chứa mô phân sinh đỉnh chứ không phải mô phân sinh lóng; tuy nhiên câu hỏi nhằm kiểm tra nhóm cây không có mô phân sinh lóng và bảng đáp án chính thức Mã đề 101 chọn **A**.)"
+        }
+      ],
+      "finalAnswer": "A"
+    },
+    {
+      "id": "sol-bio11-bg-bh-2025-gk2-q04",
+      "questionId": "bio11-bg-bh-2025-gk2-q04",
+      "recognition": "Nhận diện biểu hiện rối loạn vận động do tổn thương hệ thần kinh.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Chọn đáp án A",
+          "explanation": "**Mất thăng bằng** là biểu hiện thường gặp khi rối loạn vận động (liên quan đến tiểu não hoặc hệ thần kinh vận động). Vàng da, xuất huyết, phù nề thuộc các bệnh lí tiêu hóa, máu hoặc tuần hoàn/thận."
+        }
+      ],
+      "finalAnswer": "A"
+    },
+    {
+      "id": "sol-bio11-bg-bh-2025-gk2-q05",
+      "questionId": "bio11-bg-bh-2025-gk2-q05",
+      "recognition": "Nhớ đúng vai trò sinh lí của hormone gibberellin (GA) ở thực vật.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Chọn đáp án C",
+          "explanation": "Gibberellin kích thích sinh trưởng theo chiều dài nhờ **tăng số lần nguyên phân, tăng chiều dài của tế bào và tăng chiều dài thân**."
+        }
+      ],
+      "finalAnswer": "C"
+    },
+    {
+      "id": "sol-bio11-bg-bh-2025-gk2-q06",
+      "questionId": "bio11-bg-bh-2025-gk2-q06",
+      "recognition": "Xác định vị trí phân bố của mô phân sinh đỉnh.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Chọn đáp án D",
+          "explanation": "Mô phân sinh đỉnh phân bố ở **chồi đỉnh, chồi nách và đỉnh rễ**, giúp cây sinh trưởng sơ cấp (tăng chiều dài). Ở phần thân trưởng thành có mô phân sinh bên (cây Hai lá mầm) hoặc mô phân sinh lóng (cây Một lá mầm), không có mô phân sinh đỉnh."
+        }
+      ],
+      "finalAnswer": "D"
+    },
+    {
+      "id": "sol-bio11-bg-bh-2025-gk2-q07",
+      "questionId": "bio11-bg-bh-2025-gk2-q07",
+      "recognition": "Phân biệt khái niệm vòng đời và tuổi thọ của sinh vật.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Chọn đáp án A",
+          "explanation": "**Vòng đời** (chu kì sống) là khoảng thời gian tính từ khi cơ thể được sinh ra, lớn lên, phát triển thành cơ thể trưởng thành, sinh sản tạo ra cá thể mới, già đi rồi chết."
+        }
+      ],
+      "finalAnswer": "A"
+    },
+    {
+      "id": "sol-bio11-bg-bh-2025-gk2-q08",
+      "questionId": "bio11-bg-bh-2025-gk2-q08",
+      "recognition": "Nêu đúng đặc điểm cốt lõi của tập tính bẩm sinh.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Chọn đáp án C",
+          "explanation": "Tập tính bẩm sinh là loại tập tính **sinh ra đã có, được di truyền từ bố mẹ và đặc trưng cho loài**."
+        }
+      ],
+      "finalAnswer": "C"
+    },
+    {
+      "id": "sol-bio11-bg-bh-2025-gk2-q09",
+      "questionId": "bio11-bg-bh-2025-gk2-q09",
+      "recognition": "Nhận diện hình thức học tập qua hình ảnh con non bám theo cá thể khác loài.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Chọn đáp án D",
+          "explanation": "Hình ảnh đàn vịt con mới nở đi theo gà mẹ minh họa hình thức học tập **in vết** (imprinting): con non có xu hướng bám theo vật chuyển động đầu tiên mà chúng nhìn thấy trong giai đoạn nhạy cảm ngay sau khi nở."
+        }
+      ],
+      "finalAnswer": "D"
+    },
+    {
+      "id": "sol-bio11-bg-bh-2025-gk2-q10",
+      "questionId": "bio11-bg-bh-2025-gk2-q10",
+      "recognition": "Vận dụng các nhân tố môi trường ảnh hưởng đến sự nảy mầm của hạt.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Chọn đáp án C",
+          "explanation": "Để hạt đậu tương nảy mầm nhanh và khỏe cần **tưới đủ nước, giữ nhiệt độ thích hợp và đủ độ ẩm cho đất** (kết hợp đất thoáng khí có oxygen). Nhiệt độ trên 50 °C làm biến tính enzyme/chết phôi; ngâm ngập nước lâu gây thiếu oxygen; đất khô khiến hạt không hút đủ nước."
+        }
+      ],
+      "finalAnswer": "C"
+    },
+    {
+      "id": "sol-bio11-bg-bh-2025-gk2-q11",
+      "questionId": "bio11-bg-bh-2025-gk2-q11",
+      "recognition": "Phân biệt hình thức học tập quen nhờn với in vết, học giải quyết vấn đề và học xã hội.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Chọn đáp án C",
+          "explanation": "Rùa ngừng rụt đầu khi hòn đá nhỏ rơi bên cạnh lặp lại nhiều lần mà không gây nguy hiểm là ví dụ của **quen nhờn** (giảm dần và ngừng đáp ứng với kích thích lặp lại vô hại). A là in vết; B là học giải quyết vấn đề; D là học xã hội."
+        }
+      ],
+      "finalAnswer": "C"
+    },
+    {
+      "id": "sol-bio11-bg-bh-2025-gk2-q12",
+      "questionId": "bio11-bg-bh-2025-gk2-q12",
+      "recognition": "Xác định định nghĩa phản xạ ở động vật.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Chọn đáp án D",
+          "explanation": "Phản xạ là phản ứng của cơ thể trả lời các kích thích **từ bên trong hoặc bên ngoài cơ thể** thông qua hệ thần kinh."
+        }
+      ],
+      "finalAnswer": "D"
+    },
+    {
+      "id": "sol-bio11-bg-bh-2025-gk2-q13",
+      "questionId": "bio11-bg-bh-2025-gk2-q13",
+      "recognition": "Phân biệt phản xạ có điều kiện với phản xạ không điều kiện.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Chọn đáp án B",
+          "explanation": "**Nghe gọi tên mình ta quay đầu về phía có tiếng gọi** là phản xạ hình thành qua học tập, rèn luyện trong đời sống (phản xạ có điều kiện). Các phương án A, C, D đều là phản xạ không điều kiện (bẩm sinh)."
+        }
+      ],
+      "finalAnswer": "B"
+    },
+    {
+      "id": "sol-bio11-bg-bh-2025-gk2-q14",
+      "questionId": "bio11-bg-bh-2025-gk2-q14",
+      "recognition": "Nhận diện ví dụ về phản xạ tự vệ không điều kiện.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Chọn đáp án A",
+          "explanation": "Chạm tay vào vật nóng lập tức rụt tay lại là một **phản xạ** (cụ thể là phản xạ không điều kiện do tủy sống điều khiển giúp bảo vệ cơ thể)."
+        }
+      ],
+      "finalAnswer": "A"
+    },
+    {
+      "id": "sol-bio11-bg-bh-2025-gk2-q15",
+      "questionId": "bio11-bg-bh-2025-gk2-q15",
+      "recognition": "Sắp xếp đúng trình tự các giai đoạn trong vòng đời sinh vật sinh sản hữu tính.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Chọn đáp án C",
+          "explanation": "Trình tự đúng là: **(2) Hợp tử → (1) Phôi → (3) Con non hoặc cây non → (4) Cá thể trưởng thành → (5) Cá thể chết**."
+        }
+      ],
+      "finalAnswer": "C"
+    },
+    {
+      "id": "sol-bio11-bg-bh-2025-gk2-q16",
+      "questionId": "bio11-bg-bh-2025-gk2-q16",
+      "recognition": "Vận dụng kiến thức về mô phân sinh đỉnh ở rễ trong thực tiễn trồng lúa.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Chọn đáp án D",
+          "explanation": "Khi nhổ mạ lên rồi cấy, một phần đỉnh sinh trưởng ở rễ bị đứt, làm giảm ưu thế đỉnh ở rễ chính và kích thích ra nhiều rễ bên, giúp **bộ rễ phát triển mạnh**, hút nước và khoáng tốt hơn."
+        }
+      ],
+      "finalAnswer": "D"
+    },
+    {
+      "id": "sol-bio11-bg-bh-2025-gk2-q17",
+      "questionId": "bio11-bg-bh-2025-gk2-q17",
+      "recognition": "Đánh giá độc lập từng mệnh đề a, b, c, d về khái niệm phản xạ ở động vật.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "a) Đúng",
+          "explanation": "Phản xạ là dạng điển hình của cảm ứng ở động vật có hệ thần kinh."
+        },
+        {
+          "order": 2,
+          "title": "b) Đúng",
+          "explanation": "Mọi phản xạ đều được thực hiện dựa trên cấu trúc cung phản xạ (thụ thể, neuron cảm giác, trung ương thần kinh, neuron vận động, cơ quan đáp ứng)."
+        },
+        {
+          "order": 3,
+          "title": "c) Đúng",
+          "explanation": "Chỉ những sinh vật có hệ thần kinh mới có phản xạ."
+        },
+        {
+          "order": 4,
+          "title": "d) Sai",
+          "explanation": "Cảm ứng là khái niệm rộng hơn phản xạ (gồm cả cảm ứng ở thực vật và động vật chưa có hệ thần kinh). Lưu ý: trang HDC riêng của PDF ghi S-S-Đ-Đ (ứng với Mã đề 000 đã đảo thứ tự ý), còn bảng đáp án chính thức Mã đề 101 khớp đúng nội dung đề này là **Đ-Đ-Đ-S**."
+        }
+      ],
+      "finalAnswer": "a: Đ; b: Đ; c: Đ; d: S"
+    },
+    {
+      "id": "sol-bio11-bg-bh-2025-gk2-q18",
+      "questionId": "bio11-bg-bh-2025-gk2-q18",
+      "recognition": "Đánh giá độc lập từng mệnh đề a, b, c, d về đặc điểm của tập tính học được.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "a) Sai",
+          "explanation": "Tập tính học được đặc trưng cho **cá thể** (không đặc trưng cho từng loài)."
+        },
+        {
+          "order": 2,
+          "title": "b) Đúng",
+          "explanation": "Do được hình thành trong đời sống qua học tập và kinh nghiệm, số lượng tập tính học được là không giới hạn."
+        },
+        {
+          "order": 3,
+          "title": "c) Đúng",
+          "explanation": "Cơ sở sinh lí thần kinh của tập tính học được là các phản xạ có điều kiện."
+        },
+        {
+          "order": 4,
+          "title": "d) Sai",
+          "explanation": "Đặc điểm \"sinh ra đã có, được di truyền từ bố mẹ\" thuộc về **tập tính bẩm sinh**. Lưu ý: trang HDC riêng của PDF ghi Đ-Đ-Đ-S (ứng với Mã đề 000 đã đảo thứ tự ý), còn bảng đáp án chính thức Mã đề 101 khớp đúng nội dung đề này là **S-Đ-Đ-S**."
+        }
+      ],
+      "finalAnswer": "a: S; b: Đ; c: Đ; d: S"
+    },
+    {
+      "id": "sol-bio11-bg-bh-2025-gk2-q19",
+      "questionId": "bio11-bg-bh-2025-gk2-q19",
+      "recognition": "Nhớ đúng cấu tạo cơ bản của một tế bào thần kinh (neuron).",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Lời giải",
+          "explanation": "Cấu tạo của một neuron điển hình gồm **3** phần chính: thân neuron, sợi nhánh và sợi trục (đáp án chính thức: **3**)."
+        }
+      ],
+      "finalAnswer": "3"
+    },
+    {
+      "id": "sol-bio11-bg-bh-2025-gk2-q20",
+      "questionId": "bio11-bg-bh-2025-gk2-q20",
+      "recognition": "Phân nhóm các hormone thực vật theo tác dụng kích thích hoặc ức chế sinh trưởng.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Lời giải",
+          "explanation": "5 hormone được nêu được chia thành **2** nhóm chính: nhóm kích thích sinh trưởng (auxin, gibberellin, cytokinin) và nhóm ức chế sinh trưởng (abscisic acid, ethylene). Lưu ý đề gốc in `Giberellin,abcisic acid`; đã chuẩn hóa chính tả thành `abscisic acid`. Đáp án chính thức: **2**."
+        }
+      ],
+      "finalAnswer": "2"
+    },
+    {
+      "id": "sol-bio11-bg-bh-2025-gk2-q21",
+      "questionId": "bio11-bg-bh-2025-gk2-q21",
+      "recognition": "Áp dụng đúng Hướng dẫn chấm chính thức của đề thi (lưu ý: trang HDC PDF ghi nhầm năm 2023–2024 nhưng nội dung khớp đề 2024–2025).",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Ý 1: Các dấu hiệu đặc trưng của sinh trưởng và phát triển (1,25đ)",
+          "explanation": "- **Dấu hiệu của sinh trưởng (0,5đ):**\n  + Tăng số lượng, kích thước của tế bào (0,25đ).\n  + Tăng khối lượng tế bào (0,25đ).\n- **Dấu hiệu của phát triển (0,75đ):**\n  + Sinh trưởng (0,25đ).\n  + Phân hóa (biệt hóa) tế bào (0,25đ).\n  + Phát sinh hình thái cơ quan, cơ thể (0,25đ)."
+        },
+        {
+          "order": 2,
+          "title": "Ý 2: Lấy 1 ví dụ về sinh trưởng của sinh vật (0,25đ)",
+          "explanation": "Học sinh lấy đúng 1 ví dụ về sự tăng kích thước hoặc khối lượng cơ thể (ví dụ: chiều cao của cây đậu tăng từ 5 cm lên 15 cm sau 2 tuần, hoặc lợn con tăng khối lượng từ 2 kg lên 5 kg)."
+        }
+      ],
+      "finalAnswer": "Sinh trưởng: tăng số lượng, kích thước tế bào và tăng khối lượng tế bào. Phát triển gồm: sinh trưởng, phân hóa tế bào và phát sinh hình thái cơ quan, cơ thể. Kèm 1 ví dụ đúng về sinh trưởng.",
+      "rubric": [
+        {
+          "id": "bgbh-tl1-1a",
+          "description": "Dấu hiệu sinh trưởng: tăng số lượng, kích thước của tế bào.",
+          "points": 0.25,
+          "evidence": [
+            "số lượng",
+            "kích thước"
+          ]
+        },
+        {
+          "id": "bgbh-tl1-1b",
+          "description": "Dấu hiệu sinh trưởng: tăng khối lượng tế bào.",
+          "points": 0.25,
+          "evidence": [
+            "khối lượng"
+          ]
+        },
+        {
+          "id": "bgbh-tl1-1c",
+          "description": "Dấu hiệu phát triển: sinh trưởng.",
+          "points": 0.25,
+          "evidence": [
+            "sinh trưởng"
+          ]
+        },
+        {
+          "id": "bgbh-tl1-1d",
+          "description": "Dấu hiệu phát triển: phân hóa (biệt hóa) tế bào.",
+          "points": 0.25,
+          "evidence": [
+            "phân hóa"
+          ]
+        },
+        {
+          "id": "bgbh-tl1-1e",
+          "description": "Dấu hiệu phát triển: phát sinh hình thái cơ quan, cơ thể.",
+          "points": 0.25,
+          "evidence": [
+            "hình thái"
+          ]
+        },
+        {
+          "id": "bgbh-tl1-2",
+          "description": "Lấy đúng 1 ví dụ về sinh trưởng của sinh vật.",
+          "points": 0.25,
+          "evidence": [
+            "ví dụ"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sol-bio11-bg-bh-2025-gk2-q22",
+      "questionId": "bio11-bg-bh-2025-gk2-q22",
+      "recognition": "Áp dụng đúng Hướng dẫn chấm chính thức của đề thi về biện pháp cai nghiện chất kích thích.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Lời giải theo HDC (1,0đ)",
+          "explanation": "Khi bị nghiện chất kích thích nào đó, việc cai nghiện là rất khó khăn.\n- Người muốn cai nghiện phải đặt ra **quyết tâm cai nghiện rất cao** và **thực hiện nghiêm túc quy trình cai nghiện** (0,5đ).\n- Quy trình cai nghiện cần có **sự hỗ trợ, tư vấn của bác sĩ chuyên khoa về cai nghiện** (0,5đ)."
+        }
+      ],
+      "finalAnswer": "Người muốn cai nghiện phải đặt ra quyết tâm cai nghiện rất cao, thực hiện nghiêm túc quy trình cai nghiện và cần có sự hỗ trợ, tư vấn của bác sĩ chuyên khoa về cai nghiện.",
+      "rubric": [
+        {
+          "id": "bgbh-tl2-a",
+          "description": "Đặt ra quyết tâm cai nghiện rất cao và thực hiện nghiêm túc quy trình cai nghiện.",
+          "points": 0.5,
+          "evidence": [
+            "quyết tâm",
+            "quy trình cai nghiện"
+          ]
+        },
+        {
+          "id": "bgbh-tl2-b",
+          "description": "Cần có sự hỗ trợ, tư vấn của bác sĩ chuyên khoa về cai nghiện.",
+          "points": 0.5,
+          "evidence": [
+            "bác sĩ chuyên khoa",
+            "tư vấn"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sol-bio11-bg-bh-2025-gk2-q23",
+      "questionId": "bio11-bg-bh-2025-gk2-q23",
+      "recognition": "Áp dụng đúng Hướng dẫn chấm chính thức về vòng đời và biện pháp phòng ngừa muỗi.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Ý 1: Sơ đồ vòng đời của muỗi (0,25đ)",
+          "explanation": "Theo HDC gốc của trường: **Muỗi trưởng thành → Trứng → ấu trùng → muỗi non → muỗi trưởng thành**. (Lưu ý sinh học: muỗi biến thái hoàn toàn gồm 4 giai đoạn **Trứng → Ấu trùng (bọ gậy/lăng quăng) → Nhộng (quăng) → Muỗi trưởng thành**; HDC gốc ghi \"muỗi non\" thay cho \"nhộng/quăng\".)"
+        },
+        {
+          "order": 2,
+          "title": "Ý 2: Biện pháp phòng ngừa loài muỗi (0,25đ)",
+          "explanation": "- Ngăn không cho muỗi trưởng thành đẻ trứng và phá bỏ nơi sống của ấu trùng.\n- Vệ sinh nơi ở thường xuyên, đặc biệt tránh những dụng cụ chứa nước lâu ngày.\n(Ghi chú HDC gốc bị cắt chữ cuối dòng: \"( HS nêu được 1 trong 2 ý vẫn được...\", hiểu là vẫn được trọn 0,25đ.)"
+        }
+      ],
+      "finalAnswer": "Sơ đồ vòng đời muỗi (HDC: Muỗi trưởng thành → Trứng → ấu trùng → muỗi non → muỗi trưởng thành; chuẩn sinh học: Trứng → ấu trùng/bọ gậy → nhộng/quăng → muỗi trưởng thành). Phòng ngừa: ngăn muỗi đẻ trứng và nơi sống của ấu trùng; vệ sinh nơi ở, loại bỏ dụng cụ chứa nước lâu ngày.",
+      "rubric": [
+        {
+          "id": "bgbh-tl3-1",
+          "description": "Vẽ đúng sơ đồ vòng đời của muỗi (HDC: Muỗi trưởng thành → Trứng → ấu trùng → muỗi non → muỗi trưởng thành; chuẩn sinh học có giai đoạn nhộng/quăng).",
+          "points": 0.25,
+          "evidence": [
+            "trứng",
+            "ấu trùng",
+            "muỗi trưởng thành"
+          ]
+        },
+        {
+          "id": "bgbh-tl3-2",
+          "description": "Nêu được ít nhất 1 trong 2 biện pháp phòng ngừa: ngăn muỗi trưởng thành đẻ trứng và nơi sống của ấu trùng; vệ sinh nơi ở thường xuyên, tránh dụng cụ chứa nước lâu ngày.",
+          "points": 0.25,
+          "evidence": [
+            "đẻ trứng",
+            "chứa nước"
+          ]
+        }
+      ]
+    }
+  ]
+}

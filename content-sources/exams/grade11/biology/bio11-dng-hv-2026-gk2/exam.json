@@ -1,0 +1,1080 @@
+{
+  "schemaVersion": "1.0.0",
+  "exam": {
+    "id": "bio11-dng-hv-2026-gk2",
+    "title": "Đề kiểm tra giữa Học kỳ II",
+    "duration": 45,
+    "kind": "midterm",
+    "focus": "mixed",
+    "semester": 2,
+    "province": "Đà Nẵng",
+    "sourceOrganization": "Trường THPT Hùng Vương",
+    "academicYear": "2025–2026",
+    "formCode": "1101",
+    "seriesOrder": 10,
+    "blueprintId": "bio11-blueprint-dng-hv-2026-gk2",
+    "instructions": [
+      "Đề kiểm tra giữa Học kỳ II năm học 2025–2026 – Trường THPT Hùng Vương, Đà Nẵng (Mã đề 1101).",
+      "Phần I (3,0 điểm): 9 câu trắc nghiệm nhiều phương án lựa chọn. Lưu ý từ PDF gốc: các mã đề lẻ (1101, 1103, 1105, 1107) có 9 câu cho 3,0 điểm (trong khi mã đề chẵn có 10 câu), nên quy đổi 0,33 điểm cho các câu 1, 2, 3, 5, 6, 7 và 0,34 điểm cho các câu 4, 8, 9 để khớp đúng 3,0 điểm.",
+      "Phần II (2,0 điểm): 2 câu Đúng/Sai (1,0đ/câu).",
+      "Phần III (2,0 điểm): 4 câu trả lời ngắn (0,5đ/câu), điền kết quả theo thứ tự từ nhỏ đến lớn.",
+      "Phần IV (3,0 điểm): 2 câu tự luận (Câu 1: 2,0đ; Câu 2: 1,0đ) kèm thang điểm chấm chi tiết (HDC chính thức)."
+    ],
+    "subjectId": "biology",
+    "scopeTopicIds": [
+      "bio11-t02",
+      "bio11-t03"
+    ],
+    "totalPoints": 10,
+    "resultReleasePolicy": "after_submit",
+    "assessmentVersion": "1.0.0",
+    "examOrigin": "official_reference",
+    "sourceDocuments": [
+      {
+        "id": "page-1",
+        "label": "Trang 1",
+        "path": "exams/grade11/biology/bio11-dng-hv-2026-gk2/page-1.webp",
+        "kind": "exam_page",
+        "pageNumber": 1
+      },
+      {
+        "id": "page-2",
+        "label": "Trang 2",
+        "path": "exams/grade11/biology/bio11-dng-hv-2026-gk2/page-2.webp",
+        "kind": "exam_page",
+        "pageNumber": 2
+      }
+    ],
+    "questionIds": [
+      "bio11-dng-hv-2026-gk2-q01",
+      "bio11-dng-hv-2026-gk2-q02",
+      "bio11-dng-hv-2026-gk2-q03",
+      "bio11-dng-hv-2026-gk2-q04",
+      "bio11-dng-hv-2026-gk2-q05",
+      "bio11-dng-hv-2026-gk2-q06",
+      "bio11-dng-hv-2026-gk2-q07",
+      "bio11-dng-hv-2026-gk2-q08",
+      "bio11-dng-hv-2026-gk2-q09",
+      "bio11-dng-hv-2026-gk2-q10",
+      "bio11-dng-hv-2026-gk2-q11",
+      "bio11-dng-hv-2026-gk2-q12",
+      "bio11-dng-hv-2026-gk2-q13",
+      "bio11-dng-hv-2026-gk2-q14",
+      "bio11-dng-hv-2026-gk2-q15",
+      "bio11-dng-hv-2026-gk2-q16",
+      "bio11-dng-hv-2026-gk2-q17"
+    ],
+    "dataSource": "r2",
+    "externalDataPath": "exams/grade11/biology/bio11-dng-hv-2026-gk2/exam.json",
+    "createdAt": "2026-12-29T14:30:00.000Z"
+  },
+  "blueprint": {
+    "id": "bio11-blueprint-dng-hv-2026-gk2",
+    "subjectId": "biology",
+    "title": "Đề kiểm tra giữa Học kỳ II – Trường THPT Hùng Vương (2025–2026)",
+    "kind": "midterm",
+    "focus": "mixed",
+    "semester": 2,
+    "duration": 45,
+    "totalPoints": 10,
+    "scopeTopicIds": [
+      "bio11-t02",
+      "bio11-t03"
+    ],
+    "topicWeights": {
+      "bio11-t02": 0.517,
+      "bio11-t03": 0.483
+    },
+    "outcomeIds": [
+      "out-bio11-25",
+      "out-bio11-27",
+      "out-bio11-28",
+      "out-bio11-30",
+      "out-bio11-31",
+      "out-bio11-33",
+      "out-bio11-37"
+    ],
+    "competencyWeights": {
+      "biological_cognition": 0.8,
+      "biological_inquiry": 0.1,
+      "biological_application": 0.1
+    },
+    "difficultyWeights": {
+      "easy": 0.366,
+      "medium": 0.634
+    },
+    "sections": [
+      {
+        "id": "mcq",
+        "title": "Phần I. Trắc nghiệm nhiều phương án lựa chọn",
+        "itemCount": 9,
+        "points": 3,
+        "responseType": "multiple_choice"
+      },
+      {
+        "id": "tf",
+        "title": "Phần II. Trắc nghiệm Đúng/Sai",
+        "itemCount": 2,
+        "points": 2,
+        "responseType": "true_false_cluster"
+      },
+      {
+        "id": "short",
+        "title": "Phần III. Trả lời ngắn",
+        "itemCount": 4,
+        "points": 2,
+        "responseType": "short_answer"
+      },
+      {
+        "id": "essay",
+        "title": "Phần IV. Tự luận",
+        "itemCount": 2,
+        "points": 3,
+        "responseType": "constructed_response"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "bio11-dng-hv-2026-gk2-q01",
+      "subjectId": "biology",
+      "topicId": "bio11-t03",
+      "questionTypeId": "bio11-qt30",
+      "content": "Sinh trưởng ở sinh vật là quá trình tăng",
+      "options": [
+        "A. kích thước và khối lượng cơ thể.",
+        "B. thể tích và khối lượng của cơ thể.",
+        "C. kích thước và tuổi của cơ thể.",
+        "D. khối lượng và tuổi thọ của cơ thể."
+      ],
+      "responseType": "single_choice",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Đà Nẵng",
+      "year": 2026,
+      "correctAnswer": "A",
+      "acceptedAnswers": [
+        "A"
+      ],
+      "validatorType": "exact",
+      "points": 0.33,
+      "outcomeIds": [
+        "out-bio11-30"
+      ],
+      "competency": "biological_cognition",
+      "cognitiveLevel": "recognition",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "bio11-dng-hv-2026-gk2-q02",
+      "subjectId": "biology",
+      "topicId": "bio11-t03",
+      "questionTypeId": "bio11-qt30",
+      "content": "Tuổi thọ của một loài sinh vật là thời gian sống",
+      "options": [
+        "A. thực tế của các cá thể trong loài.",
+        "B. trung bình của các cá thể trong loài.",
+        "C. trung bình của các cá thể trong môi trường.",
+        "D. của một sinh vật."
+      ],
+      "responseType": "single_choice",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Đà Nẵng",
+      "year": 2026,
+      "correctAnswer": "B",
+      "acceptedAnswers": [
+        "B"
+      ],
+      "validatorType": "exact",
+      "points": 0.33,
+      "outcomeIds": [
+        "out-bio11-30"
+      ],
+      "competency": "biological_cognition",
+      "cognitiveLevel": "recognition",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "bio11-dng-hv-2026-gk2-q03",
+      "subjectId": "biology",
+      "topicId": "bio11-t02",
+      "questionTypeId": "bio11-qt25",
+      "content": "Động vật có hệ thần kinh dạng ống bao gồm nhóm nào sau đây?",
+      "options": [
+        "A. Chân khớp, thân mềm.",
+        "B. Thân mềm, giun.",
+        "C. Ruột khoang, giun.",
+        "D. Cá, bò sát, thú."
+      ],
+      "responseType": "single_choice",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Đà Nẵng",
+      "year": 2026,
+      "correctAnswer": "D",
+      "acceptedAnswers": [
+        "D"
+      ],
+      "validatorType": "exact",
+      "points": 0.33,
+      "outcomeIds": [
+        "out-bio11-25"
+      ],
+      "competency": "biological_cognition",
+      "cognitiveLevel": "recognition",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "bio11-dng-hv-2026-gk2-q04",
+      "subjectId": "biology",
+      "topicId": "bio11-t02",
+      "questionTypeId": "bio11-qt25",
+      "content": "Hầu hết neuron đều được cấu tạo từ những bộ phận nào?\n(1) Thân.\n(2) Sợi trục.\n(3) Eo Ranvier.\n(4) Sợi nhánh.\n(5) Chùy synapse.",
+      "options": [
+        "A. (2), (3), (4).",
+        "B. (1), (2), (4).",
+        "C. (1), (2), (5).",
+        "D. (2), (3), (5)."
+      ],
+      "responseType": "single_choice",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Đà Nẵng",
+      "year": 2026,
+      "correctAnswer": "B",
+      "acceptedAnswers": [
+        "B"
+      ],
+      "validatorType": "exact",
+      "points": 0.34,
+      "outcomeIds": [
+        "out-bio11-25"
+      ],
+      "competency": "biological_cognition",
+      "cognitiveLevel": "recognition",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "bio11-dng-hv-2026-gk2-q05",
+      "subjectId": "biology",
+      "topicId": "bio11-t02",
+      "questionTypeId": "bio11-qt25",
+      "content": "Thụ thể nào sau đây có khả năng phát hiện tổn thương mô do các tác nhân cơ học?",
+      "options": [
+        "A. Thụ thể nhiệt.",
+        "B. Thụ thể đau.",
+        "C. Thụ thể cơ học.",
+        "D. Thụ thể hóa học."
+      ],
+      "responseType": "single_choice",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Đà Nẵng",
+      "year": 2026,
+      "correctAnswer": "B",
+      "acceptedAnswers": [
+        "B"
+      ],
+      "validatorType": "exact",
+      "points": 0.33,
+      "outcomeIds": [
+        "out-bio11-25"
+      ],
+      "competency": "biological_cognition",
+      "cognitiveLevel": "recognition",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "bio11-dng-hv-2026-gk2-q06",
+      "subjectId": "biology",
+      "topicId": "bio11-t03",
+      "questionTypeId": "bio11-qt31",
+      "content": "Mô phân sinh là những tế bào",
+      "options": [
+        "A. chưa phân hóa, không có khả năng phân chia.",
+        "B. đã phân hóa, có khả năng phân chia.",
+        "C. chưa phân hóa, có khả năng phân chia.",
+        "D. đã phân hóa, không có khả năng phân chia."
+      ],
+      "responseType": "single_choice",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Đà Nẵng",
+      "year": 2026,
+      "correctAnswer": "C",
+      "acceptedAnswers": [
+        "C"
+      ],
+      "validatorType": "exact",
+      "points": 0.33,
+      "outcomeIds": [
+        "out-bio11-31"
+      ],
+      "competency": "biological_cognition",
+      "cognitiveLevel": "recognition",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "bio11-dng-hv-2026-gk2-q07",
+      "subjectId": "biology",
+      "topicId": "bio11-t02",
+      "questionTypeId": "bio11-qt28",
+      "content": "Tập tính nào sau đây là tập tính quan trọng hàng đầu đối với sự sinh tồn của động vật?",
+      "options": [
+        "A. Bảo vệ lãnh thổ.",
+        "B. Di cư.",
+        "C. Xã hội.",
+        "D. Kiếm ăn."
+      ],
+      "responseType": "single_choice",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Đà Nẵng",
+      "year": 2026,
+      "correctAnswer": "D",
+      "acceptedAnswers": [
+        "D"
+      ],
+      "validatorType": "exact",
+      "points": 0.33,
+      "outcomeIds": [
+        "out-bio11-28"
+      ],
+      "competency": "biological_cognition",
+      "cognitiveLevel": "recognition",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "bio11-dng-hv-2026-gk2-q08",
+      "subjectId": "biology",
+      "topicId": "bio11-t02",
+      "questionTypeId": "bio11-qt25",
+      "content": "Vị giác thuộc bộ phận nào trong cung phản xạ?",
+      "options": [
+        "A. Bộ phận tiếp nhận kích thích.",
+        "B. Bộ phận trung ương.",
+        "C. Đường hướng tâm.",
+        "D. Bộ phận đáp ứng."
+      ],
+      "responseType": "single_choice",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Đà Nẵng",
+      "year": 2026,
+      "correctAnswer": "A",
+      "acceptedAnswers": [
+        "A"
+      ],
+      "validatorType": "exact",
+      "points": 0.34,
+      "outcomeIds": [
+        "out-bio11-25"
+      ],
+      "competency": "biological_cognition",
+      "cognitiveLevel": "understanding",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "bio11-dng-hv-2026-gk2-q09",
+      "subjectId": "biology",
+      "topicId": "bio11-t03",
+      "questionTypeId": "bio11-qt31",
+      "content": "Ý nào sau đây *không phải* là đặc điểm của sinh trưởng và phát triển ở thực vật?",
+      "options": [
+        "A. Sinh trưởng của thực vật do sự phân chia liên tục của các tế bào mô phân sinh.",
+        "B. Sinh trưởng của thực vật chỉ diễn ra khi cây còn non.",
+        "C. Sinh trưởng xảy ra ở một số vị trí, cơ quan trên cơ thể thực vật.",
+        "D. Diễn ra trong suốt đời sống của thực vật thân gỗ."
+      ],
+      "responseType": "single_choice",
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "Đà Nẵng",
+      "year": 2026,
+      "correctAnswer": "B",
+      "acceptedAnswers": [
+        "B"
+      ],
+      "validatorType": "exact",
+      "points": 0.34,
+      "outcomeIds": [
+        "out-bio11-31"
+      ],
+      "competency": "biological_cognition",
+      "cognitiveLevel": "understanding",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "bio11-dng-hv-2026-gk2-q10",
+      "subjectId": "biology",
+      "topicId": "bio11-t02",
+      "questionTypeId": "bio11-qt27",
+      "content": "Các phát biểu sau về synapse là đúng hay sai?",
+      "responseType": "true_false_cluster",
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "Đà Nẵng",
+      "year": 2026,
+      "correctAnswer": "SĐSS",
+      "acceptedAnswers": [
+        "SĐSS",
+        "SDSS"
+      ],
+      "validatorType": "exact",
+      "points": 1,
+      "outcomeIds": [
+        "out-bio11-27"
+      ],
+      "competency": "biological_cognition",
+      "cognitiveLevel": "understanding",
+      "estimatedSeconds": 120,
+      "answerSchema": {
+        "type": "true-false-cluster",
+        "proofImageRequired": false,
+        "autoCheckMode": "exact",
+        "scoringMode": "per_field",
+        "fieldWeights": {
+          "a": 1,
+          "b": 1,
+          "c": 1,
+          "d": 1
+        },
+        "fields": [
+          {
+            "key": "a",
+            "label": "a) Synapse điện là synapse phổ biến ở động vật.",
+            "valueType": "choice",
+            "placeholder": "Đ hoặc S",
+            "hint": "Chọn Đúng hoặc Sai",
+            "required": true
+          },
+          {
+            "key": "b",
+            "label": "b) Synapse có hai loại là synapse điện và synapse hóa học.",
+            "valueType": "choice",
+            "placeholder": "Đ hoặc S",
+            "hint": "Chọn Đúng hoặc Sai",
+            "required": true
+          },
+          {
+            "key": "c",
+            "label": "c) Cấu tạo synapse gồm: màng trước, khe synapse, chất trung gian hóa học.",
+            "valueType": "choice",
+            "placeholder": "Đ hoặc S",
+            "hint": "Chọn Đúng hoặc Sai",
+            "required": true
+          },
+          {
+            "key": "d",
+            "label": "d) Mỗi synapse thường chứa nhiều loại chất trung gian hóa học.",
+            "valueType": "choice",
+            "placeholder": "Đ hoặc S",
+            "hint": "Chọn Đúng hoặc Sai",
+            "required": true
+          }
+        ]
+      },
+      "correctFinalAnswer": {
+        "a": "S",
+        "b": "Đ",
+        "c": "S",
+        "d": "S"
+      },
+      "acceptedFinalAnswers": [
+        {
+          "a": "S",
+          "b": "Đ",
+          "c": "S",
+          "d": "S"
+        },
+        {
+          "a": "S",
+          "b": "D",
+          "c": "S",
+          "d": "S"
+        }
+      ]
+    },
+    {
+      "id": "bio11-dng-hv-2026-gk2-q11",
+      "subjectId": "biology",
+      "topicId": "bio11-t03",
+      "questionTypeId": "bio11-qt33",
+      "content": "Dựa vào bảng kết quả thí nghiệm xác định sự ảnh hưởng của nhiệt độ đến sự nảy mầm của hạt táo Berber, một nhóm học sinh đã đưa ra các nhận định sau:\n\n| Nhiệt độ (°C) | 15 | 20 | 25 | 30 | 35 | 40 | 45 |\n| --- | :---: | :---: | :---: | :---: | :---: | :---: | :---: |\n| Tỉ lệ nảy mầm của hạt (%) | 25 | 45 | 75 | 79 | 100 | 61 | 3 |\n| Thời gian nảy mầm của hạt (ngày) | 10 | 8 | 4,5 | 4,3 | 4 | 4,5 | 5 |",
+      "responseType": "true_false_cluster",
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "Đà Nẵng",
+      "year": 2026,
+      "correctAnswer": "SSĐĐ",
+      "acceptedAnswers": [
+        "SSĐĐ",
+        "SSDD",
+        "SSĐD",
+        "SSDĐ"
+      ],
+      "validatorType": "exact",
+      "points": 1,
+      "outcomeIds": [
+        "out-bio11-33"
+      ],
+      "competency": "biological_inquiry",
+      "cognitiveLevel": "understanding",
+      "estimatedSeconds": 120,
+      "answerSchema": {
+        "type": "true-false-cluster",
+        "proofImageRequired": false,
+        "autoCheckMode": "exact",
+        "scoringMode": "per_field",
+        "fieldWeights": {
+          "a": 1,
+          "b": 1,
+          "c": 1,
+          "d": 1
+        },
+        "fields": [
+          {
+            "key": "a",
+            "label": "a) Nhiệt độ tối ưu cho hạt táo Berber nảy mầm dao động trong khoảng 15 – 20°C.",
+            "valueType": "choice",
+            "placeholder": "Đ hoặc S",
+            "hint": "Chọn Đúng hoặc Sai",
+            "required": true
+          },
+          {
+            "key": "b",
+            "label": "b) Khi nhiệt độ tăng sẽ làm tăng tỉ lệ nảy mầm và rút ngắn thời gian nảy mầm của hạt.",
+            "valueType": "choice",
+            "placeholder": "Đ hoặc S",
+            "hint": "Chọn Đúng hoặc Sai",
+            "required": true
+          },
+          {
+            "key": "c",
+            "label": "c) Nhiệt độ quá cao hoặc quá thấp sẽ ảnh hưởng đến sự nảy mầm của hạt.",
+            "valueType": "choice",
+            "placeholder": "Đ hoặc S",
+            "hint": "Chọn Đúng hoặc Sai",
+            "required": true
+          },
+          {
+            "key": "d",
+            "label": "d) Nhiệt độ ảnh hưởng đến quá trình hô hấp của hạt nên sẽ ảnh hưởng đến sự nảy mầm của hạt.",
+            "valueType": "choice",
+            "placeholder": "Đ hoặc S",
+            "hint": "Chọn Đúng hoặc Sai",
+            "required": true
+          }
+        ]
+      },
+      "correctFinalAnswer": {
+        "a": "S",
+        "b": "S",
+        "c": "Đ",
+        "d": "Đ"
+      },
+      "acceptedFinalAnswers": [
+        {
+          "a": "S",
+          "b": "S",
+          "c": "Đ",
+          "d": "Đ"
+        },
+        {
+          "a": "S",
+          "b": "S",
+          "c": "D",
+          "d": "D"
+        }
+      ]
+    },
+    {
+      "id": "bio11-dng-hv-2026-gk2-q12",
+      "subjectId": "biology",
+      "topicId": "bio11-t03",
+      "questionTypeId": "bio11-qt37",
+      "content": "Trong các yếu tố ảnh hưởng đến tuổi thọ của con người dưới đây, yếu tố nào là yếu tố bên ngoài?\n1. Di truyền.\n2. Chế độ ăn uống.\n3. Tập thể dục, thể thao.\n4. Lối sống lành mạnh, thái độ sống tích cực.",
+      "responseType": "short_answer",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Đà Nẵng",
+      "year": 2026,
+      "correctAnswer": "234",
+      "acceptedAnswers": [
+        "234"
+      ],
+      "validatorType": "number",
+      "points": 0.5,
+      "outcomeIds": [
+        "out-bio11-37"
+      ],
+      "competency": "biological_cognition",
+      "cognitiveLevel": "understanding",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "bio11-dng-hv-2026-gk2-q13",
+      "subjectId": "biology",
+      "topicId": "bio11-t02",
+      "questionTypeId": "bio11-qt28",
+      "content": "Ví dụ nào sau đây *không* thuộc về tập tính học được?\n1. Nhện thực hiện rất nhiều động tác nối tiếp để tạo thành tấm lưới.\n2. Tinh tinh lấy đá để đập quả dầu cọ.\n3. Chim hải âu non mổ lên chấm đỏ trên mỏ hải âu mẹ.\n4. Mọt gỗ chuyển động rất nhanh để rời khỏi vùng khô.",
+      "responseType": "short_answer",
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "Đà Nẵng",
+      "year": 2026,
+      "correctAnswer": "134",
+      "acceptedAnswers": [
+        "134"
+      ],
+      "validatorType": "number",
+      "points": 0.5,
+      "outcomeIds": [
+        "out-bio11-28"
+      ],
+      "competency": "biological_cognition",
+      "cognitiveLevel": "understanding",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "bio11-dng-hv-2026-gk2-q14",
+      "subjectId": "biology",
+      "topicId": "bio11-t03",
+      "questionTypeId": "bio11-qt30",
+      "content": "Sinh trưởng và phát triển có mối quan hệ như thế nào?\n1. Sinh trưởng tạo tiền đề cho quá trình phát triển.\n2. Phát triển là điều kiện thúc đẩy quá trình sinh trưởng.\n3. Quá trình phát triển chỉ diễn ra sau khi quá trình sinh trưởng đã hoàn thiện và kết thúc.\n4. Sinh trưởng và phát triển là hai quá trình diễn ra độc lập, không liên quan nhau.",
+      "responseType": "short_answer",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Đà Nẵng",
+      "year": 2026,
+      "correctAnswer": "12",
+      "acceptedAnswers": [
+        "12"
+      ],
+      "validatorType": "number",
+      "points": 0.5,
+      "outcomeIds": [
+        "out-bio11-30"
+      ],
+      "competency": "biological_cognition",
+      "cognitiveLevel": "understanding",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "bio11-dng-hv-2026-gk2-q15",
+      "subjectId": "biology",
+      "topicId": "bio11-t03",
+      "questionTypeId": "bio11-qt31",
+      "content": "Có bao nhiêu nhận xét đúng khi nói về mô phân sinh?\n1. Mô phân sinh đỉnh chỉ có ở chóp rễ.\n2. Mô phân sinh bên chỉ có ở cây hai lá mầm.\n3. Mô phân sinh lóng làm tăng chiều dài của cây một lá mầm.\n4. Mô phân sinh đỉnh có cả ở cây hai lá mầm và một lá mầm.",
+      "responseType": "short_answer",
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "Đà Nẵng",
+      "year": 2026,
+      "correctAnswer": "234",
+      "acceptedAnswers": [
+        "234"
+      ],
+      "validatorType": "number",
+      "points": 0.5,
+      "outcomeIds": [
+        "out-bio11-31"
+      ],
+      "competency": "biological_cognition",
+      "cognitiveLevel": "understanding",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "bio11-dng-hv-2026-gk2-q16",
+      "subjectId": "biology",
+      "topicId": "bio11-t02",
+      "questionTypeId": "bio11-qt25",
+      "content": "**Câu 1 (2,0 điểm):** Phân biệt đặc điểm của phản xạ không điều kiện và phản xạ có điều kiện (Nguồn gốc, tính chất, tác nhân kích thích, số lượng, trung ương)? Cho 4 ví dụ phản xạ có điều kiện.",
+      "responseType": "constructed_response",
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "Đà Nẵng",
+      "year": 2026,
+      "correctAnswer": "Phân biệt 5 tiêu chí (nguồn gốc, tính chất, tác nhân kích thích, số lượng, trung ương thần kinh) giữa phản xạ không điều kiện và phản xạ có điều kiện; nêu đúng 4 ví dụ phản xạ có điều kiện.",
+      "acceptedAnswers": [
+        "Phân biệt 5 tiêu chí (nguồn gốc, tính chất, tác nhân kích thích, số lượng, trung ương thần kinh) giữa phản xạ không điều kiện và phản xạ có điều kiện; nêu đúng 4 ví dụ phản xạ có điều kiện."
+      ],
+      "validatorType": "manual",
+      "points": 2,
+      "outcomeIds": [
+        "out-bio11-25"
+      ],
+      "competency": "biological_cognition",
+      "cognitiveLevel": "understanding",
+      "estimatedSeconds": 360
+    },
+    {
+      "id": "bio11-dng-hv-2026-gk2-q17",
+      "subjectId": "biology",
+      "topicId": "bio11-t03",
+      "questionTypeId": "bio11-qt30",
+      "content": "**Câu 2 (1,0 điểm):** Hiểu biết về vòng đời của thực vật đem lại lợi ích gì?",
+      "responseType": "constructed_response",
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "Đà Nẵng",
+      "year": 2026,
+      "correctAnswer": "Đưa ra các biện pháp chăm sóc phù hợp với từng giai đoạn (bón phân, tưới nước, phòng bệnh) để thu hiệu quả kinh tế cao và đưa ra biện pháp phù hợp để bảo vệ cây trồng.",
+      "acceptedAnswers": [
+        "Đưa ra các biện pháp chăm sóc phù hợp với từng giai đoạn (bón phân, tưới nước, phòng bệnh) để thu hiệu quả kinh tế cao và đưa ra biện pháp phù hợp để bảo vệ cây trồng."
+      ],
+      "validatorType": "manual",
+      "points": 1,
+      "outcomeIds": [
+        "out-bio11-30"
+      ],
+      "competency": "biological_application",
+      "cognitiveLevel": "application",
+      "estimatedSeconds": 240
+    }
+  ],
+  "solutions": [
+    {
+      "id": "sol-bio11-dng-hv-2026-gk2-q01",
+      "questionId": "bio11-dng-hv-2026-gk2-q01",
+      "recognition": "Xác định đúng khái niệm sinh trưởng ở sinh vật.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Chọn đáp án A",
+          "explanation": "Sinh trưởng ở sinh vật là quá trình tăng **kích thước và khối lượng cơ thể** do tăng số lượng và kích thước tế bào."
+        }
+      ],
+      "finalAnswer": "A"
+    },
+    {
+      "id": "sol-bio11-dng-hv-2026-gk2-q02",
+      "questionId": "bio11-dng-hv-2026-gk2-q02",
+      "recognition": "Xác định đúng khái niệm tuổi thọ của một loài sinh vật.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Chọn đáp án B",
+          "explanation": "Tuổi thọ của một loài sinh vật là thời gian sống **trung bình của các cá thể trong loài** (khác với tuổi thọ của một sinh vật là thời gian sống từ lúc sinh ra đến lúc chết)."
+        }
+      ],
+      "finalAnswer": "B"
+    },
+    {
+      "id": "sol-bio11-dng-hv-2026-gk2-q03",
+      "questionId": "bio11-dng-hv-2026-gk2-q03",
+      "recognition": "Nhận diện các nhóm động vật có hệ thần kinh dạng ống.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Chọn đáp án D",
+          "explanation": "Hệ thần kinh dạng ống gặp ở động vật có xương sống như **cá, lưỡng cư, bò sát, chim và thú**. Ruột khoang có hệ thần kinh dạng lưới; giun, thân mềm, chân khớp có hệ thần kinh dạng chuỗi hạch."
+        }
+      ],
+      "finalAnswer": "D"
+    },
+    {
+      "id": "sol-bio11-dng-hv-2026-gk2-q04",
+      "questionId": "bio11-dng-hv-2026-gk2-q04",
+      "recognition": "Nhớ đúng 3 bộ phận cấu tạo cơ bản của hầu hết neuron.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Chọn đáp án B",
+          "explanation": "Hầu hết neuron được cấu tạo từ 3 bộ phận chính: **(1) thân**, **(2) sợi trục** và **(4) sợi nhánh**. Không phải sợi trục của neuron nào cũng có bao myelin nên eo Ranvier không có mặt ở mọi neuron."
+        }
+      ],
+      "finalAnswer": "B"
+    },
+    {
+      "id": "sol-bio11-dng-hv-2026-gk2-q05",
+      "questionId": "bio11-dng-hv-2026-gk2-q05",
+      "recognition": "Phân biệt chức năng các loại thụ thể cảm giác.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Chọn đáp án B",
+          "explanation": "**Thụ thể đau** phát hiện tổn thương mô gây ra bởi các tác nhân cơ học (cắt, đâm, ép mạnh), nhiệt, hóa học, điện hoặc áp lực."
+        }
+      ],
+      "finalAnswer": "B"
+    },
+    {
+      "id": "sol-bio11-dng-hv-2026-gk2-q06",
+      "questionId": "bio11-dng-hv-2026-gk2-q06",
+      "recognition": "Nhận diện đặc điểm tế bào mô phân sinh ở thực vật.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Chọn đáp án C",
+          "explanation": "Mô phân sinh là nhóm các tế bào **chưa phân hóa**, duy trì **khả năng phân chia** liên tục để tạo tế bào mới giúp cây sinh trưởng."
+        }
+      ],
+      "finalAnswer": "C"
+    },
+    {
+      "id": "sol-bio11-dng-hv-2026-gk2-q07",
+      "questionId": "bio11-dng-hv-2026-gk2-q07",
+      "recognition": "Xác định vai trò của các dạng tập tính ở động vật.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Chọn đáp án D",
+          "explanation": "Tập tính **kiếm ăn** giúp động vật thu nhận chất dinh dưỡng và năng lượng để duy trì sự sống, là tập tính quan trọng hàng đầu đối với sự sinh tồn của động vật."
+        }
+      ],
+      "finalAnswer": "D"
+    },
+    {
+      "id": "sol-bio11-dng-hv-2026-gk2-q08",
+      "questionId": "bio11-dng-hv-2026-gk2-q08",
+      "recognition": "Xác định vị trí của thụ thể vị giác trong cung phản xạ.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Chọn đáp án A",
+          "explanation": "Các thụ thể vị giác ở lưỡi tiếp nhận kích thích hóa học từ thức ăn nên thuộc **bộ phận tiếp nhận kích thích** trong cung phản xạ."
+        }
+      ],
+      "finalAnswer": "A"
+    },
+    {
+      "id": "sol-bio11-dng-hv-2026-gk2-q09",
+      "questionId": "bio11-dng-hv-2026-gk2-q09",
+      "recognition": "Nhận diện phát biểu sai về đặc điểm sinh trưởng và phát triển ở thực vật.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Chọn đáp án B",
+          "explanation": "Sinh trưởng ở thực vật diễn ra gần như **trong suốt đời sống** (nhờ hoạt động của các mô phân sinh), không phải chỉ diễn ra khi cây còn non. Vì vậy phương án B là không đúng."
+        }
+      ],
+      "finalAnswer": "B"
+    },
+    {
+      "id": "sol-bio11-dng-hv-2026-gk2-q10",
+      "questionId": "bio11-dng-hv-2026-gk2-q10",
+      "recognition": "Đánh giá độc lập từng mệnh đề a, b, c, d về cấu tạo và phân loại synapse.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "a) Sai",
+          "explanation": "**Synapse hóa học** mới là loại synapse phổ biến ở động vật, không phải synapse điện."
+        },
+        {
+          "order": 2,
+          "title": "b) Đúng",
+          "explanation": "Dựa vào cơ chế truyền tin, synapse được chia thành hai loại là synapse điện và synapse hóa học."
+        },
+        {
+          "order": 3,
+          "title": "c) Sai",
+          "explanation": "Phát biểu này liệt kê thiếu **màng sau synapse** (nơi có các thụ thể tiếp nhận chất trung gian hóa học)."
+        },
+        {
+          "order": 4,
+          "title": "d) Sai",
+          "explanation": "Theo chương trình Sinh học 11 (khớp HDC chính thức), mỗi synapse hóa học chỉ chứa một loại chất trung gian hóa học."
+        }
+      ],
+      "finalAnswer": "a: S; b: Đ; c: S; d: S"
+    },
+    {
+      "id": "sol-bio11-dng-hv-2026-gk2-q11",
+      "questionId": "bio11-dng-hv-2026-gk2-q11",
+      "recognition": "Phân tích bảng số liệu ảnh hưởng của nhiệt độ đến sự nảy mầm của hạt táo Berber.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "a) Sai",
+          "explanation": "Theo bảng số liệu, tỉ lệ nảy mầm cao nhất (100%) và thời gian nảy mầm ngắn nhất (4 ngày) đạt ở **35°C** (và vùng cao từ 25 – 35°C), không phải 15 – 20°C."
+        },
+        {
+          "order": 2,
+          "title": "b) Sai",
+          "explanation": "Nhận định này chỉ đúng trong khoảng 15 – 35°C. Khi nhiệt độ tiếp tục tăng lên 40°C và 45°C, tỉ lệ nảy mầm **giảm mạnh** (61% rồi 3%) và thời gian nảy mầm **kéo dài trở lại** (4,5 rồi 5 ngày)."
+        },
+        {
+          "order": 3,
+          "title": "c) Đúng",
+          "explanation": "Ở nhiệt độ quá thấp (15°C: 25%, 10 ngày) hoặc quá cao (45°C: 3%, 5 ngày), sự nảy mầm của hạt đều bị suy giảm rõ rệt."
+        },
+        {
+          "order": 4,
+          "title": "d) Đúng",
+          "explanation": "Nhiệt độ chi phối hoạt tính của các enzyme hô hấp trong hạt, từ đó ảnh hưởng đến lượng năng lượng cung cấp cho quá trình nảy mầm."
+        }
+      ],
+      "finalAnswer": "a: S; b: S; c: Đ; d: Đ"
+    },
+    {
+      "id": "sol-bio11-dng-hv-2026-gk2-q12",
+      "questionId": "bio11-dng-hv-2026-gk2-q12",
+      "recognition": "Phân biệt yếu tố bên trong và yếu tố bên ngoài ảnh hưởng đến tuổi thọ con người.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Lời giải",
+          "explanation": "(1) Di truyền là yếu tố bên trong. Các yếu tố bên ngoài gồm **(2) chế độ ăn uống**, **(3) tập thể dục, thể thao**, **(4) lối sống lành mạnh, thái độ sống tích cực** → **234**."
+        }
+      ],
+      "finalAnswer": "234"
+    },
+    {
+      "id": "sol-bio11-dng-hv-2026-gk2-q13",
+      "questionId": "bio11-dng-hv-2026-gk2-q13",
+      "recognition": "Phân biệt tập tính bẩm sinh và tập tính học được.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Lời giải",
+          "explanation": "Các ví dụ **không** thuộc tập tính học được (là tập tính bẩm sinh): **(1)** nhện giăng lưới, **(3)** chim hải âu non mổ lên chấm đỏ trên mỏ hải âu mẹ, **(4)** mọt gỗ rời khỏi vùng khô → **134**. Chỉ có (2) tinh tinh lấy đá đập quả dầu cọ là tập tính học được."
+        }
+      ],
+      "finalAnswer": "134"
+    },
+    {
+      "id": "sol-bio11-dng-hv-2026-gk2-q14",
+      "questionId": "bio11-dng-hv-2026-gk2-q14",
+      "recognition": "Xác định mối quan hệ qua lại giữa sinh trưởng và phát triển.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Lời giải",
+          "explanation": "Sinh trưởng và phát triển liên quan mật thiết và diễn ra xen kẽ nhau: **(1)** sinh trưởng tạo tiền đề cho phát triển và **(2)** phát triển là điều kiện thúc đẩy sinh trưởng → **12**. Các ý (3) và (4) sai."
+        }
+      ],
+      "finalAnswer": "12"
+    },
+    {
+      "id": "sol-bio11-dng-hv-2026-gk2-q15",
+      "questionId": "bio11-dng-hv-2026-gk2-q15",
+      "recognition": "Kiểm tra đặc điểm các loại mô phân sinh và lưu ý sai lệch giữa câu dẫn và HDC gốc.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Xét từng nhận xét",
+          "explanation": "- (1) Sai: mô phân sinh đỉnh có ở cả đỉnh thân (chồi đỉnh, chồi nách) và chóp rễ.\n- (2) Đúng theo SGK Sinh học 11: mô phân sinh bên có ở cây Hai lá mầm (thân gỗ; lưu ý thực vật học rộng cũng có ở cây Hạt trần).\n- (3) Đúng: mô phân sinh lóng làm tăng chiều dài lóng ở cây Một lá mầm.\n- (4) Đúng: cả cây Hai lá mầm và Một lá mầm đều có mô phân sinh đỉnh.\n→ Các nhận xét đúng theo thứ tự từ nhỏ đến lớn là **(2), (3), (4)** → **234**."
+        },
+        {
+          "order": 2,
+          "title": "Lưu ý sai sót trong đề/HDC gốc",
+          "explanation": "Câu dẫn trên PDF gốc hỏi \"Có bao nhiêu nhận xét đúng...\" (số lượng là **3**), nhưng bảng đáp án HDC chính thức cho cả 8 mã đề đều ghi chuỗi số thứ tự các ý đúng (mã đề 1101: **234**) theo hướng dẫn chung của Phần III. Đáp án hệ thống giữ nguyên **234** theo đúng HDC chính thức."
+        }
+      ],
+      "finalAnswer": "234"
+    },
+    {
+      "id": "sol-bio11-dng-hv-2026-gk2-q16",
+      "questionId": "bio11-dng-hv-2026-gk2-q16",
+      "recognition": "Áp dụng đúng Hướng dẫn chấm chính thức của đề thi (mã đề lẻ 1101).",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Phân biệt 5 đặc điểm (1,0đ — đúng 1 ý được 0,2đ)",
+          "explanation": "- **Nguồn gốc (0,2đ):** Không điều kiện: di truyền, sinh ra đã có | Có điều kiện: hình thành trong đời sống cá thể, không di truyền.\n- **Tính chất (0,2đ):** Không điều kiện: rất bền vững | Có điều kiện: dễ mất nếu không được củng cố.\n- **Tác nhân kích thích (0,2đ):** Không điều kiện: tác nhân kích thích thích ứng với thụ thể cảm giác | Có điều kiện: tác nhân kích thích thích ứng bất kì đối với thụ thể cảm giác. *(Lưu ý HDC gốc bị lặp từ: \"Tác nhân kích thích thích\".)*\n- **Số lượng (0,2đ):** Không điều kiện: có giới hạn | Có điều kiện: không giới hạn.\n- **Trung ương (0,2đ):** Không điều kiện: tủy sống, thân não | Có điều kiện: có sự tham gia của vỏ não."
+        },
+        {
+          "order": 2,
+          "title": "4 ví dụ phản xạ có điều kiện (1,0đ — mỗi ví dụ đúng 0,25đ)",
+          "explanation": "Ví dụ minh họa:\n1. Dừng xe khi thấy đèn giao thông chuyển sang màu đỏ.\n2. Nghe tiếng chuông báo thức thì tỉnh dậy.\n3. Nhìn thấy quả chanh chua (hoặc nghĩ đến món ăn chua) thì tiết nước bọt.\n4. Quay đầu lại khi nghe người khác gọi tên mình."
+        }
+      ],
+      "finalAnswer": "Phân biệt 5 tiêu chí (nguồn gốc, tính chất, tác nhân kích thích, số lượng, trung ương thần kinh) giữa phản xạ không điều kiện và phản xạ có điều kiện; nêu đúng 4 ví dụ phản xạ có điều kiện.",
+      "rubric": [
+        {
+          "id": "dng-hv-tl1-a",
+          "description": "Phân biệt nguồn gốc: PXKĐK di truyền, sinh ra đã có; PXCĐK hình thành trong đời sống cá thể, không di truyền.",
+          "points": 0.2,
+          "evidence": [
+            "di truyền",
+            "đời sống cá thể"
+          ]
+        },
+        {
+          "id": "dng-hv-tl1-b",
+          "description": "Phân biệt tính chất: PXKĐK rất bền vững; PXCĐK dễ mất nếu không được củng cố.",
+          "points": 0.2,
+          "evidence": [
+            "bền vững",
+            "củng cố"
+          ]
+        },
+        {
+          "id": "dng-hv-tl1-c",
+          "description": "Phân biệt tác nhân kích thích: PXKĐK thích ứng với thụ thể cảm giác; PXCĐK thích ứng bất kì đối với thụ thể cảm giác.",
+          "points": 0.2,
+          "evidence": [
+            "thụ thể cảm giác",
+            "bất kì"
+          ]
+        },
+        {
+          "id": "dng-hv-tl1-d",
+          "description": "Phân biệt số lượng: PXKĐK có giới hạn; PXCĐK không giới hạn.",
+          "points": 0.2,
+          "evidence": [
+            "có giới hạn",
+            "không giới hạn"
+          ]
+        },
+        {
+          "id": "dng-hv-tl1-e",
+          "description": "Phân biệt trung ương thần kinh: PXKĐK ở tủy sống, thân não; PXCĐK có sự tham gia của vỏ não.",
+          "points": 0.2,
+          "evidence": [
+            "tủy sống",
+            "vỏ não"
+          ]
+        },
+        {
+          "id": "dng-hv-tl1-f",
+          "description": "Cho đúng 4 ví dụ phản xạ có điều kiện (mỗi ví dụ đúng được 0,25 điểm).",
+          "points": 1,
+          "evidence": [
+            "4 ví dụ phản xạ có điều kiện"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sol-bio11-dng-hv-2026-gk2-q17",
+      "questionId": "bio11-dng-hv-2026-gk2-q17",
+      "recognition": "Áp dụng đúng Hướng dẫn chấm chính thức của đề thi (mã đề lẻ 1101).",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Lợi ích thứ nhất (0,5đ)",
+          "explanation": "Đưa ra các biện pháp chăm sóc phù hợp với từng giai đoạn nhằm thu được hiệu quả kinh tế cao (có biện pháp bón phân, tưới nước, phòng bệnh phù hợp)."
+        },
+        {
+          "order": 2,
+          "title": "Lợi ích thứ hai (0,5đ)",
+          "explanation": "Đưa ra biện pháp phù hợp để bảo vệ cây trồng."
+        }
+      ],
+      "finalAnswer": "Đưa ra các biện pháp chăm sóc phù hợp với từng giai đoạn (bón phân, tưới nước, phòng bệnh) để thu hiệu quả kinh tế cao và đưa ra biện pháp phù hợp để bảo vệ cây trồng.",
+      "rubric": [
+        {
+          "id": "dng-hv-tl2-a",
+          "description": "Đưa ra các biện pháp chăm sóc phù hợp với từng giai đoạn (bón phân, tưới nước, phòng bệnh) nhằm thu được hiệu quả kinh tế cao.",
+          "points": 0.5,
+          "evidence": [
+            "biện pháp chăm sóc",
+            "hiệu quả kinh tế cao",
+            "bón phân"
+          ]
+        },
+        {
+          "id": "dng-hv-tl2-b",
+          "description": "Đưa ra biện pháp phù hợp để bảo vệ cây trồng.",
+          "points": 0.5,
+          "evidence": [
+            "bảo vệ cây trồng"
+          ]
+        }
+      ]
+    }
+  ]
+}

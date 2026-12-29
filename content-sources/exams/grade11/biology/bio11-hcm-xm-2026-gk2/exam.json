@@ -1,0 +1,1391 @@
+{
+  "schemaVersion": "1.0.0",
+  "exam": {
+    "id": "bio11-hcm-xm-2026-gk2",
+    "title": "Đề kiểm tra giữa Học kỳ II",
+    "duration": 45,
+    "kind": "midterm",
+    "focus": "mixed",
+    "semester": 2,
+    "province": "TP. Hồ Chí Minh",
+    "sourceOrganization": "Trường THPT Xuyên Mộc",
+    "academicYear": "2025–2026",
+    "formCode": "101",
+    "seriesOrder": 9,
+    "blueprintId": "bio11-blueprint-hcm-xm-2026-gk2",
+    "instructions": [
+      "Đề kiểm tra giữa Học kỳ II năm học 2025–2026 – Trường THPT Xuyên Mộc, TP. Hồ Chí Minh (Mã đề 101).",
+      "Phần I (3,0 điểm): 12 câu trắc nghiệm nhiều phương án lựa chọn (0,25đ/câu).",
+      "Phần II (3,0 điểm): 3 câu trắc nghiệm Đúng/Sai (1,0đ/câu).",
+      "Phần III (1,0 điểm): 4 câu trắc nghiệm trả lời ngắn (0,25đ/câu).",
+      "Phần IV (3,0 điểm): 2 câu tự luận kèm đáp án và thang điểm chấm."
+    ],
+    "subjectId": "biology",
+    "scopeTopicIds": [
+      "bio11-t02",
+      "bio11-t03"
+    ],
+    "totalPoints": 10,
+    "resultReleasePolicy": "after_submit",
+    "assessmentVersion": "1.0.0",
+    "examOrigin": "official_reference",
+    "sourceDocuments": [
+      {
+        "id": "page-1",
+        "label": "Trang 1",
+        "path": "exams/grade11/biology/bio11-hcm-xm-2026-gk2/page-1.webp",
+        "kind": "exam_page",
+        "pageNumber": 1
+      },
+      {
+        "id": "page-2",
+        "label": "Trang 2",
+        "path": "exams/grade11/biology/bio11-hcm-xm-2026-gk2/page-2.webp",
+        "kind": "exam_page",
+        "pageNumber": 2
+      },
+      {
+        "id": "page-3",
+        "label": "Trang 3",
+        "path": "exams/grade11/biology/bio11-hcm-xm-2026-gk2/page-3.webp",
+        "kind": "exam_page",
+        "pageNumber": 3
+      },
+      {
+        "id": "page-4",
+        "label": "Trang 4",
+        "path": "exams/grade11/biology/bio11-hcm-xm-2026-gk2/page-4.webp",
+        "kind": "exam_page",
+        "pageNumber": 4
+      }
+    ],
+    "questionIds": [
+      "bio11-hcm-xm-2026-gk2-q01",
+      "bio11-hcm-xm-2026-gk2-q02",
+      "bio11-hcm-xm-2026-gk2-q03",
+      "bio11-hcm-xm-2026-gk2-q04",
+      "bio11-hcm-xm-2026-gk2-q05",
+      "bio11-hcm-xm-2026-gk2-q06",
+      "bio11-hcm-xm-2026-gk2-q07",
+      "bio11-hcm-xm-2026-gk2-q08",
+      "bio11-hcm-xm-2026-gk2-q09",
+      "bio11-hcm-xm-2026-gk2-q10",
+      "bio11-hcm-xm-2026-gk2-q11",
+      "bio11-hcm-xm-2026-gk2-q12",
+      "bio11-hcm-xm-2026-gk2-q13",
+      "bio11-hcm-xm-2026-gk2-q14",
+      "bio11-hcm-xm-2026-gk2-q15",
+      "bio11-hcm-xm-2026-gk2-q16",
+      "bio11-hcm-xm-2026-gk2-q17",
+      "bio11-hcm-xm-2026-gk2-q18",
+      "bio11-hcm-xm-2026-gk2-q19",
+      "bio11-hcm-xm-2026-gk2-q20",
+      "bio11-hcm-xm-2026-gk2-q21"
+    ],
+    "dataSource": "r2",
+    "externalDataPath": "exams/grade11/biology/bio11-hcm-xm-2026-gk2/exam.json",
+    "createdAt": "2026-12-29T14:35:00.000Z"
+  },
+  "blueprint": {
+    "id": "bio11-blueprint-hcm-xm-2026-gk2",
+    "subjectId": "biology",
+    "title": "Đề kiểm tra giữa Học kỳ II – Trường THPT Xuyên Mộc (2025–2026)",
+    "kind": "midterm",
+    "focus": "mixed",
+    "semester": 2,
+    "duration": 45,
+    "totalPoints": 10,
+    "scopeTopicIds": [
+      "bio11-t02",
+      "bio11-t03"
+    ],
+    "topicWeights": {
+      "bio11-t02": 0.675,
+      "bio11-t03": 0.325
+    },
+    "outcomeIds": [
+      "out-bio11-25",
+      "out-bio11-27",
+      "out-bio11-28",
+      "out-bio11-29",
+      "out-bio11-30",
+      "out-bio11-31",
+      "out-bio11-32",
+      "out-bio11-34"
+    ],
+    "competencyWeights": {
+      "biological_cognition": 0.4,
+      "biological_inquiry": 0.2,
+      "biological_application": 0.4
+    },
+    "difficultyWeights": {
+      "easy": 0.25,
+      "medium": 0.75
+    },
+    "sections": [
+      {
+        "id": "mcq",
+        "title": "Phần I. Trắc nghiệm nhiều phương án lựa chọn",
+        "itemCount": 12,
+        "points": 3,
+        "responseType": "multiple_choice"
+      },
+      {
+        "id": "tf",
+        "title": "Phần II. Trắc nghiệm Đúng/Sai",
+        "itemCount": 3,
+        "points": 3,
+        "responseType": "true_false_cluster"
+      },
+      {
+        "id": "short",
+        "title": "Phần III. Trắc nghiệm trả lời ngắn",
+        "itemCount": 4,
+        "points": 1,
+        "responseType": "short_answer"
+      },
+      {
+        "id": "essay",
+        "title": "Phần IV. Tự luận",
+        "itemCount": 2,
+        "points": 3,
+        "responseType": "constructed_response"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "bio11-hcm-xm-2026-gk2-q01",
+      "subjectId": "biology",
+      "topicId": "bio11-t02",
+      "questionTypeId": "bio11-qt25",
+      "content": "Ở động vật có hệ thần kinh, dựa vào đặc điểm cấu trúc hệ thần kinh chia thành các nhóm",
+      "options": [
+        "A. hệ thần kinh dạng lưới, hệ thần kinh dạng chuỗi hạch, hệ thần kinh dạng ống.",
+        "B. hệ thần kinh dạng đốt và hệ thần kinh dạng ống.",
+        "C. hệ thần kinh dạng lưới, hệ thần kinh dạng đốt, hệ thần kinh dạng ống.",
+        "D. hệ thần kinh dạng lưới và hệ thần kinh dạng ống."
+      ],
+      "responseType": "single_choice",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "TP. Hồ Chí Minh",
+      "year": 2026,
+      "correctAnswer": "A",
+      "acceptedAnswers": [
+        "A"
+      ],
+      "validatorType": "exact",
+      "points": 0.25,
+      "outcomeIds": [
+        "out-bio11-25"
+      ],
+      "competency": "biological_cognition",
+      "cognitiveLevel": "recognition",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "bio11-hcm-xm-2026-gk2-q02",
+      "subjectId": "biology",
+      "topicId": "bio11-t02",
+      "questionTypeId": "bio11-qt25",
+      "content": "Ngành động vật nào sau đây có hệ thần kinh dạng lưới?",
+      "options": [
+        "A. Giun dẹp.",
+        "B. Chân khớp.",
+        "C. Giun tròn.",
+        "D. Ruột khoang."
+      ],
+      "responseType": "single_choice",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "TP. Hồ Chí Minh",
+      "year": 2026,
+      "correctAnswer": "D",
+      "acceptedAnswers": [
+        "D"
+      ],
+      "validatorType": "exact",
+      "points": 0.25,
+      "outcomeIds": [
+        "out-bio11-25"
+      ],
+      "competency": "biological_cognition",
+      "cognitiveLevel": "recognition",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "bio11-hcm-xm-2026-gk2-q03",
+      "subjectId": "biology",
+      "topicId": "bio11-t03",
+      "questionTypeId": "bio11-qt31",
+      "content": "Chức năng của mô phân sinh đỉnh là gì?",
+      "options": [
+        "A. Làm cho thân và rễ cây dài ra.",
+        "B. Làm cho thân cây, cành cây to ra.",
+        "C. Làm cho rễ dài và to ra.",
+        "D. Làm cho thân cây dài và to ra."
+      ],
+      "responseType": "single_choice",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "TP. Hồ Chí Minh",
+      "year": 2026,
+      "correctAnswer": "A",
+      "acceptedAnswers": [
+        "A"
+      ],
+      "validatorType": "exact",
+      "points": 0.25,
+      "outcomeIds": [
+        "out-bio11-31"
+      ],
+      "competency": "biological_cognition",
+      "cognitiveLevel": "recognition",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "bio11-hcm-xm-2026-gk2-q04",
+      "subjectId": "biology",
+      "topicId": "bio11-t03",
+      "questionTypeId": "bio11-qt32",
+      "content": "Ghép nội dung ở cột bên phải với nội dung ở cột bên trái để trở thành một câu có nội dung đúng về vai trò của hormone.\n\n| Cột trái | Cột phải |\n| :--- | :--- |\n| 1. Cytokinine | a. Kìm hãm sự sinh trưởng của cành, lóng, gây trạng thái ngủ của chồi, của hạt, làm khí khổng đóng. |\n| 2. Abscisic acid | b. Thúc quả chóng chín, rụng lá, rụng quả. |\n| 3. Ethylene | c. Kích thích nguyên phân ở mô phân sinh và phát triển chồi bên, làm chậm sự hoá già của tế bào. |\n| 4. Gibberellin | d. Kích thích nảy mầm của hạt, chồi, củ, sinh trưởng chiều cao của cây, tạo quả không hạt. |",
+      "options": [
+        "A. 1-c, 2-b, 3-d, 4-a.",
+        "B. 1-c, 2-a, 3-b, 4-d.",
+        "C. 1-b, 2-c, 3-a, 4-d.",
+        "D. 1-b, 2-a, 3-d, 4-c."
+      ],
+      "responseType": "single_choice",
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "TP. Hồ Chí Minh",
+      "year": 2026,
+      "correctAnswer": "B",
+      "acceptedAnswers": [
+        "B"
+      ],
+      "validatorType": "exact",
+      "points": 0.25,
+      "outcomeIds": [
+        "out-bio11-32"
+      ],
+      "competency": "biological_cognition",
+      "cognitiveLevel": "understanding",
+      "estimatedSeconds": 75
+    },
+    {
+      "id": "bio11-hcm-xm-2026-gk2-q05",
+      "subjectId": "biology",
+      "topicId": "bio11-t03",
+      "questionTypeId": "bio11-qt32",
+      "content": "Hormone thực vật là những chất hữu cơ cho cơ thể thực vật tiết ra",
+      "options": [
+        "A. có tác dụng kháng bệnh cho cây.",
+        "B. chỉ có tác dụng kích thích sinh trưởng của cây.",
+        "C. có tác dụng điều hòa hoạt động của cây.",
+        "D. chỉ có tác dụng ức chế hoạt động của cây."
+      ],
+      "responseType": "single_choice",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "TP. Hồ Chí Minh",
+      "year": 2026,
+      "correctAnswer": "C",
+      "acceptedAnswers": [
+        "C"
+      ],
+      "validatorType": "exact",
+      "points": 0.25,
+      "outcomeIds": [
+        "out-bio11-32"
+      ],
+      "competency": "biological_cognition",
+      "cognitiveLevel": "recognition",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "bio11-hcm-xm-2026-gk2-q06",
+      "subjectId": "biology",
+      "topicId": "bio11-t02",
+      "questionTypeId": "bio11-qt25",
+      "content": "Chức năng giữ thăng bằng của cơ thể là nhờ",
+      "options": [
+        "A. cơ quan tiền đình nằm trong trung khu thần kinh.",
+        "B. cơ quan tiền đình nằm trong hành não.",
+        "C. cơ quan tiền đình nằm trong tai trong.",
+        "D. cơ quan tiền đình nằm trong tiểu não."
+      ],
+      "responseType": "single_choice",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "TP. Hồ Chí Minh",
+      "year": 2026,
+      "correctAnswer": "C",
+      "acceptedAnswers": [
+        "C"
+      ],
+      "validatorType": "exact",
+      "points": 0.25,
+      "outcomeIds": [
+        "out-bio11-25"
+      ],
+      "competency": "biological_cognition",
+      "cognitiveLevel": "recognition",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "bio11-hcm-xm-2026-gk2-q07",
+      "subjectId": "biology",
+      "topicId": "bio11-t03",
+      "questionTypeId": "bio11-qt30",
+      "content": "Sinh trưởng sinh vật là quá trình tăng",
+      "options": [
+        "A. kích thước và khối lượng cơ thể.",
+        "B. về kích thước của cơ thể do tăng thể tích của tế bào.",
+        "C. bề mặt của cơ thể do tăng bề mặt của tế bào.",
+        "D. chiều dài của cơ thể do tăng chiều dài của tế bào."
+      ],
+      "responseType": "single_choice",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "TP. Hồ Chí Minh",
+      "year": 2026,
+      "correctAnswer": "A",
+      "acceptedAnswers": [
+        "A"
+      ],
+      "validatorType": "exact",
+      "points": 0.25,
+      "outcomeIds": [
+        "out-bio11-30"
+      ],
+      "competency": "biological_cognition",
+      "cognitiveLevel": "recognition",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "bio11-hcm-xm-2026-gk2-q08",
+      "subjectId": "biology",
+      "topicId": "bio11-t02",
+      "questionTypeId": "bio11-qt28",
+      "content": "Tập tính học được là tập tính",
+      "options": [
+        "A. không phải là một hành động hay chuỗi hành động được quyết định bởi quá trình điều kiện hóa.",
+        "B. luôn có thể phân biệt rạch ròi được với tập tính bẩm sinh.",
+        "C. sinh ra sau vài ngày là có, học hỏi từ bố mẹ.",
+        "D. hình thành trong quá trình sống của cá thể, thông qua học tập và rút kinh nghiệm."
+      ],
+      "responseType": "single_choice",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "TP. Hồ Chí Minh",
+      "year": 2026,
+      "correctAnswer": "D",
+      "acceptedAnswers": [
+        "D"
+      ],
+      "validatorType": "exact",
+      "points": 0.25,
+      "outcomeIds": [
+        "out-bio11-28"
+      ],
+      "competency": "biological_cognition",
+      "cognitiveLevel": "recognition",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "bio11-hcm-xm-2026-gk2-q09",
+      "subjectId": "biology",
+      "topicId": "bio11-t02",
+      "questionTypeId": "bio11-qt28",
+      "content": "Con lớn thường đi đầu đàn là ví dụ về",
+      "options": [
+        "A. tập tính kiếm ăn.",
+        "B. tập tính thứ bậc.",
+        "C. tập tính vị tha.",
+        "D. tập tính hợp tác."
+      ],
+      "responseType": "single_choice",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "TP. Hồ Chí Minh",
+      "year": 2026,
+      "correctAnswer": "B",
+      "acceptedAnswers": [
+        "B"
+      ],
+      "validatorType": "exact",
+      "points": 0.25,
+      "outcomeIds": [
+        "out-bio11-28"
+      ],
+      "competency": "biological_cognition",
+      "cognitiveLevel": "understanding",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "bio11-hcm-xm-2026-gk2-q10",
+      "subjectId": "biology",
+      "topicId": "bio11-t02",
+      "questionTypeId": "bio11-qt28",
+      "content": "Khi thời tiết lạnh, cơ thể thằn lằn bị hạ nhiệt độ, thụ thể sẽ báo tin về não và buộc thằn lằn phải di chuyển đến nơi có ánh nắng để thu nhiệt là ví dụ về vai trò",
+      "options": [
+        "A. tăng khả năng học hỏi của động vật.",
+        "B. tăng khả năng thành công sinh sản.",
+        "C. tăng khả năng hình thành tập tính mới.",
+        "D. duy trì môi trường bên trong cơ thể ổn định."
+      ],
+      "responseType": "single_choice",
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "TP. Hồ Chí Minh",
+      "year": 2026,
+      "correctAnswer": "D",
+      "acceptedAnswers": [
+        "D"
+      ],
+      "validatorType": "exact",
+      "points": 0.25,
+      "outcomeIds": [
+        "out-bio11-28"
+      ],
+      "competency": "biological_cognition",
+      "cognitiveLevel": "understanding",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "bio11-hcm-xm-2026-gk2-q11",
+      "subjectId": "biology",
+      "topicId": "bio11-t02",
+      "questionTypeId": "bio11-qt25",
+      "content": "Trong các nhận định sau, có bao nhiêu nhận định đúng về hệ thần kinh dạng ống?\n(1) Hệ thần kinh ống được cấu tạo từ số lượng rất lớn tế bào thần kinh.\n(2) Hệ thần kinh ống gặp ở động vật thuộc các lớp Cá, Lưỡng cư, Bò sát, Chim và Thú.\n(3) Các tế bào thần kinh tập trung thành một ống nằm ở phần lưng cơ thể.\n(4) Các tế bào thần kinh được phân chia thành thần kinh trung ương (gồm các hạch thần kinh và các dây thần kinh) và thần kinh ngoại biên (gồm não bộ và tủy sống).",
+      "options": [
+        "A. 2.",
+        "B. 1.",
+        "C. 3.",
+        "D. 4."
+      ],
+      "responseType": "single_choice",
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "TP. Hồ Chí Minh",
+      "year": 2026,
+      "correctAnswer": "C",
+      "acceptedAnswers": [
+        "C"
+      ],
+      "validatorType": "exact",
+      "points": 0.25,
+      "outcomeIds": [
+        "out-bio11-25"
+      ],
+      "competency": "biological_cognition",
+      "cognitiveLevel": "understanding",
+      "estimatedSeconds": 75
+    },
+    {
+      "id": "bio11-hcm-xm-2026-gk2-q12",
+      "subjectId": "biology",
+      "topicId": "bio11-t02",
+      "questionTypeId": "bio11-qt28",
+      "content": "Một ví dụ **không** thuộc về tập tính bẩm sinh là",
+      "options": [
+        "A. tinh tinh lấy đá để đập quả dầu cọ.",
+        "B. gà con chạy trốn khi thấy đám đen trên đầu sà xuống đất.",
+        "C. chấm đỏ trên mỏ chim hải âu mẹ kích thích chim non ăn mồi.",
+        "D. nhện thực hiện rất nhiều động tác nối tiếp để tạo thành tấm lưới."
+      ],
+      "responseType": "single_choice",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "TP. Hồ Chí Minh",
+      "year": 2026,
+      "correctAnswer": "A",
+      "acceptedAnswers": [
+        "A"
+      ],
+      "validatorType": "exact",
+      "points": 0.25,
+      "outcomeIds": [
+        "out-bio11-28"
+      ],
+      "competency": "biological_cognition",
+      "cognitiveLevel": "understanding",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "bio11-hcm-xm-2026-gk2-q13",
+      "subjectId": "biology",
+      "topicId": "bio11-t02",
+      "questionTypeId": "bio11-qt28",
+      "content": "Ở loài chim tu hú, thay vì làm tổ, đẻ trứng rồi ấp và chăm con như những loài chim khác, vào mùa sinh sản, chim tu hú cái thường đi tìm tổ chim chích và gửi trứng của mình ở trong đó. Trước khi bỏ đi, tu hú mẹ không quên “tẩm bổ” cho mình bằng một quả trứng chim chích, vừa mới được vài ngày tuổi. Vì trứng chim tu hú khá giống trứng của loài chim chích, khiến chim chích cứ vô tư ấp nở như lẽ tự nhiên. Ngoài ra, thức ăn của tu hú mẹ là các loài sâu có độc tố. Đối với chim tu hú trưởng thành chúng có khả năng miễn nhiễm, tuy vậy ở chim tu hú non còn yếu ớt rất dễ gặp nguy hiểm, thậm chí mất mạng khi ăn phải loài sâu này. Tìm hiểu về loài chim tu hú và xét các nhận định sau đây, nhận định nào đúng, nhận định nào sai?",
+      "responseType": "true_false_cluster",
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "TP. Hồ Chí Minh",
+      "year": 2026,
+      "correctAnswer": "ĐSSĐ",
+      "acceptedAnswers": [
+        "ĐSSĐ",
+        "DSSD"
+      ],
+      "validatorType": "exact",
+      "points": 1,
+      "outcomeIds": [
+        "out-bio11-28"
+      ],
+      "competency": "biological_inquiry",
+      "cognitiveLevel": "understanding",
+      "estimatedSeconds": 120,
+      "answerSchema": {
+        "type": "true-false-cluster",
+        "proofImageRequired": false,
+        "autoCheckMode": "exact",
+        "scoringMode": "per_field",
+        "fields": [
+          {
+            "key": "a",
+            "label": "a) Tập tính bẩm sinh của loài chim tu hú là đẻ trứng vào tổ của chim chích và để chim chích ấp trứng thay mình.",
+            "valueType": "choice",
+            "required": true
+          },
+          {
+            "key": "b",
+            "label": "b) Khi nhìn thấy trứng của chim chích, tập tính săn mồi của chim tu hú trỗi dậy và chúng ăn luôn những quả trứng đó.",
+            "valueType": "choice",
+            "required": true
+          },
+          {
+            "key": "c",
+            "label": "c) Tập tính vị tha đã khiến chim chích vô tư ấp nở trứng của chim tu hú.",
+            "valueType": "choice",
+            "required": true
+          },
+          {
+            "key": "d",
+            "label": "d) Đẻ và nhờ loài khác nuôi hộ con của mình là việc làm cần thiết để tránh nguy hiểm cho con non.",
+            "valueType": "choice",
+            "required": true
+          }
+        ],
+        "fieldWeights": {
+          "a": 1,
+          "b": 1,
+          "c": 1,
+          "d": 1
+        }
+      },
+      "correctFinalAnswer": {
+        "a": "Đ",
+        "b": "S",
+        "c": "S",
+        "d": "Đ"
+      },
+      "acceptedFinalAnswers": [
+        {
+          "a": "Đ",
+          "b": "S",
+          "c": "S",
+          "d": "Đ"
+        },
+        {
+          "a": "D",
+          "b": "S",
+          "c": "S",
+          "d": "D"
+        }
+      ]
+    },
+    {
+      "id": "bio11-hcm-xm-2026-gk2-q14",
+      "subjectId": "biology",
+      "topicId": "bio11-t02",
+      "questionTypeId": "bio11-qt25",
+      "content": "Tai biến mạch máu não hay còn gọi là đột quỵ, xảy ra khi nguồn máu cung cấp cho não bị tắc nghẽn. Đây được xem là một trong những bệnh lý nguy hiểm nhất, nguy cơ tử vong cao nếu không sớm nhận biết triệu chứng tai biến và can thiệp kịp thời. Thời gian càng dài thì não tổn thương càng nặng, bệnh nhân sẽ tiến gần với bờ vực tử vong thêm một bước. Các cơ quan trên cơ thể được điều khiển bởi não bộ sẽ không tiếp tục hoạt động được nữa. Nếu may mắn được cứu sống thì người bệnh cũng dễ gặp những biến chứng nghiêm trọng như tê liệt tay chân, liệt nửa người, không thể giao tiếp.\n\nNhững nghiên cứu gần đây cho thấy người có độ tuổi từ 65 trở lên rất dễ bị tai biến, tuy nhiên những năm gần đây bệnh này càng ngày càng trẻ hóa. Sử dụng dữ liệu và hình vẽ trên hãy cho biết mỗi nhận định sau đây Đúng hay Sai?",
+      "responseType": "true_false_cluster",
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "TP. Hồ Chí Minh",
+      "year": 2026,
+      "correctAnswer": "ĐSĐĐ",
+      "acceptedAnswers": [
+        "ĐSĐĐ",
+        "DSDD"
+      ],
+      "validatorType": "exact",
+      "points": 1,
+      "outcomeIds": [
+        "out-bio11-25"
+      ],
+      "competency": "biological_application",
+      "cognitiveLevel": "understanding",
+      "estimatedSeconds": 120,
+      "answerSchema": {
+        "type": "true-false-cluster",
+        "proofImageRequired": false,
+        "autoCheckMode": "exact",
+        "scoringMode": "per_field",
+        "fields": [
+          {
+            "key": "a",
+            "label": "a) Do các mạch máu bị vỡ hoặc tắc nên lúc này não sẽ không được cung cấp oxy và dưỡng chất khiến các tế bào trong đó chết dần.",
+            "valueType": "choice",
+            "required": true
+          },
+          {
+            "key": "b",
+            "label": "b) Khi não bị tổn thương, các tín hiệu thần kinh từ tủy sống đến não sẽ không xử lý được dẫn đến cung phản xạ sẽ gián đoạn mất chức năng.",
+            "valueType": "choice",
+            "required": true
+          },
+          {
+            "key": "c",
+            "label": "c) Người lớn tuổi rất dễ bị bệnh lý này do các mạch máu não bị giòn dẫn tới dễ vỡ.",
+            "valueType": "choice",
+            "required": true
+          },
+          {
+            "key": "d",
+            "label": "d) Để ngăn ngừa bệnh tai biến mạch máu não cần có lối sống lành mạnh, tập thể dục thể thao, ăn uống khoa học đặc biệt là hạn chế thức ăn có nhiều chất béo cholesterol.",
+            "valueType": "choice",
+            "required": true
+          }
+        ],
+        "fieldWeights": {
+          "a": 1,
+          "b": 1,
+          "c": 1,
+          "d": 1
+        }
+      },
+      "correctFinalAnswer": {
+        "a": "Đ",
+        "b": "S",
+        "c": "Đ",
+        "d": "Đ"
+      },
+      "acceptedFinalAnswers": [
+        {
+          "a": "Đ",
+          "b": "S",
+          "c": "Đ",
+          "d": "Đ"
+        },
+        {
+          "a": "D",
+          "b": "S",
+          "c": "D",
+          "d": "D"
+        }
+      ],
+      "media": [
+        {
+          "id": "bio11-hcm-xm-2026-gk2-p2-q02-stroke",
+          "type": "diagram",
+          "src": "exams/grade11/biology/bio11-hcm-xm-2026-gk2/diagrams/hcm-xm-2026-gk2-p2-q02-stroke.webp",
+          "alt": "Hình minh họa tai biến mạch máu não với não bộ và 3 hình phóng to các dạng tắc nghẽn hoặc vỡ mạch máu não",
+          "width": 327,
+          "height": 297
+        }
+      ]
+    },
+    {
+      "id": "bio11-hcm-xm-2026-gk2-q15",
+      "subjectId": "biology",
+      "topicId": "bio11-t02",
+      "questionTypeId": "bio11-qt28",
+      "content": "Trong suốt sự nghiệp của mình, Pavlov quan tâm đến hoạt động của hệ thần kinh và các cơ chế điều hòa cơ thể. Thông thường, khi con người ăn, dạ dày sẽ tiết ra một lượng lớn dịch vị để giúp tiêu hóa thức ăn. Quyết tâm tìm hiểu cách đại não truyền mệnh lệnh này cho dạ dày, Pavlov đã tiến hành thí nghiệm trên chó. Ông nhận thấy dịch vị của chó tăng lên rất nhiều khi chúng nghe thấy tiếng bước chân của nhân viên thường mang thức ăn đến cho chúng. Pavlov cho rằng tiếng bước chân báo hiệu cho chú chó biết thức ăn đang được mang tới, thông qua thần kinh, đại não ra mệnh lệnh làm cho dạ dày tiết ra dịch vị. Từ phát hiện này, Pavlov nghĩ rằng, bất kỳ một tín hiệu nào như tiếng chuông, tiếng huýt sáo... gắn liền với sự xuất hiện của thức ăn trong một thời gian dài liên tục sẽ cho ra kết quả tương tự. Các nhận định dưới đây là đúng hay sai về thí nghiệm trên?",
+      "responseType": "true_false_cluster",
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "TP. Hồ Chí Minh",
+      "year": 2026,
+      "correctAnswer": "SSĐĐ",
+      "acceptedAnswers": [
+        "SSĐĐ",
+        "SSDD"
+      ],
+      "validatorType": "exact",
+      "points": 1,
+      "outcomeIds": [
+        "out-bio11-28"
+      ],
+      "competency": "biological_inquiry",
+      "cognitiveLevel": "understanding",
+      "estimatedSeconds": 120,
+      "answerSchema": {
+        "type": "true-false-cluster",
+        "proofImageRequired": false,
+        "autoCheckMode": "exact",
+        "scoringMode": "per_field",
+        "fields": [
+          {
+            "key": "a",
+            "label": "a) Thí nghiệm trên chứng minh về sự phản xạ không điều kiện của động vật.",
+            "valueType": "choice",
+            "required": true
+          },
+          {
+            "key": "b",
+            "label": "b) Số lượng tập tính học được là có hạn chế.",
+            "valueType": "choice",
+            "required": true
+          },
+          {
+            "key": "c",
+            "label": "c) Thí nghiệm trên phản ánh tập tính học được của loài chó.",
+            "valueType": "choice",
+            "required": true
+          },
+          {
+            "key": "d",
+            "label": "d) Tiếng chuông là điều kiện để kích hoạt phản xạ của chó.",
+            "valueType": "choice",
+            "required": true
+          }
+        ],
+        "fieldWeights": {
+          "a": 1,
+          "b": 1,
+          "c": 1,
+          "d": 1
+        }
+      },
+      "correctFinalAnswer": {
+        "a": "S",
+        "b": "S",
+        "c": "Đ",
+        "d": "Đ"
+      },
+      "acceptedFinalAnswers": [
+        {
+          "a": "S",
+          "b": "S",
+          "c": "Đ",
+          "d": "Đ"
+        },
+        {
+          "a": "S",
+          "b": "S",
+          "c": "D",
+          "d": "D"
+        }
+      ],
+      "media": [
+        {
+          "id": "bio11-hcm-xm-2026-gk2-p2-q03-pavlov",
+          "type": "diagram",
+          "src": "exams/grade11/biology/bio11-hcm-xm-2026-gk2/diagrams/hcm-xm-2026-gk2-p2-q03-pavlov.webp",
+          "alt": "Sơ đồ 4 giai đoạn thí nghiệm của Pavlov về phản xạ tiết nước bọt có điều kiện ở chó với thức ăn và tiếng chuông",
+          "width": 473,
+          "height": 292
+        }
+      ]
+    },
+    {
+      "id": "bio11-hcm-xm-2026-gk2-q16",
+      "subjectId": "biology",
+      "topicId": "bio11-t02",
+      "questionTypeId": "bio11-qt28",
+      "content": "Cho các ví dụ về tập tính ở động vật, hãy cho biết những ví dụ nào thuộc tập tính học được? (sắp xếp theo thứ tự từ nhỏ đến lớn).\n(1) Chuồn chuồn bay thấp thì mưa, bay cao thì nắng, bay vừa thì râm” (ca dao).\n(2) Sau bữa ăn bình thường của gia đình (có nuôi chó mèo), khi có các tín hiệu âm thanh hoặc hành động thể hiện sự dọn dẹp chén bát, đồ ăn thừa... Chó, mèo thường thể hiện thái độ mừng rỡ vì chúng biết rằng mình sẽ được ăn.\n(3) Vào mùa sinh sản, chim nhạn đực (Sterne kirundo) tỏ tình bằng cách mang một con cá đến biếu con chim Nhạn cái, thậm chí nó còn đút cá vào miệng con chim cái.\n(4) Khi thấy đèn giao thông bật đỏ, những người tham gia giao thông sẽ dừng lại. Đây là một hoạt động bình thường của những người tham gia giao thông.",
+      "responseType": "short_answer",
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "TP. Hồ Chí Minh",
+      "year": 2026,
+      "correctAnswer": "24",
+      "acceptedAnswers": [
+        "24"
+      ],
+      "validatorType": "number",
+      "points": 0.25,
+      "outcomeIds": [
+        "out-bio11-28"
+      ],
+      "competency": "biological_cognition",
+      "cognitiveLevel": "understanding",
+      "estimatedSeconds": 90
+    },
+    {
+      "id": "bio11-hcm-xm-2026-gk2-q17",
+      "subjectId": "biology",
+      "topicId": "bio11-t02",
+      "questionTypeId": "bio11-qt28",
+      "content": "Trong các tập tính sau đây, có bao nhiêu tập tính học được?\n(1) Ếch kêu vào mùa sinh sản.\n(2) Tò vò đào hố trên mặt đất để làm tổ sinh sản.\n(3) Mèo săn đuổi chuột để bắt mồi.\n(4) Chuột nghe tiếng mèo thì bỏ chạy.\n(5) Chuồn chuồn bay thấp thì mưa, bay cao thì nắng, bay vừa trời râm.\n(6) Ve kêu vào mùa hè.\n(7) Khi tham gia giao thông, thấy tín hiệu đèn đỏ thì dừng lại.",
+      "responseType": "short_answer",
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "TP. Hồ Chí Minh",
+      "year": 2026,
+      "correctAnswer": "3",
+      "acceptedAnswers": [
+        "3"
+      ],
+      "validatorType": "number",
+      "points": 0.25,
+      "outcomeIds": [
+        "out-bio11-28"
+      ],
+      "competency": "biological_cognition",
+      "cognitiveLevel": "understanding",
+      "estimatedSeconds": 90
+    },
+    {
+      "id": "bio11-hcm-xm-2026-gk2-q18",
+      "subjectId": "biology",
+      "topicId": "bio11-t03",
+      "questionTypeId": "bio11-qt32",
+      "content": "Cho các hormone: Auxin, abscisic acid, cytokinin, gibberelin và ethylene. Có bao nhiêu hoocmon kích thích sinh trưởng của cơ thể thực vật?",
+      "responseType": "short_answer",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "TP. Hồ Chí Minh",
+      "year": 2026,
+      "correctAnswer": "3",
+      "acceptedAnswers": [
+        "3"
+      ],
+      "validatorType": "number",
+      "points": 0.25,
+      "outcomeIds": [
+        "out-bio11-32"
+      ],
+      "competency": "biological_cognition",
+      "cognitiveLevel": "recognition",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "bio11-hcm-xm-2026-gk2-q19",
+      "subjectId": "biology",
+      "topicId": "bio11-t02",
+      "questionTypeId": "bio11-qt25",
+      "content": "Cho các phản xạ sau:\n(1) Khi ngứa, ta đưa tay lên gãi.\n(2) Dừng lại khi gặp đèn đỏ.\n(3) Chạm tay vào vật nóng thì tay co lại.\n(4) Thở nhanh khi không khí trong phòng không đủ oxi.\n(5) Trời lạnh biết mặc thêm áo khoác.\nCó những phản xạ nào được xếp vào nhóm phản xạ không điều kiện? (nếu có 1 đáp án đúng thì nêu đáp án đó, nếu có nhiều hơn 1 đáp án đúng thì sắp xếp theo thứ tự từ nhỏ đến lớn).",
+      "responseType": "short_answer",
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "TP. Hồ Chí Minh",
+      "year": 2026,
+      "correctAnswer": "134",
+      "acceptedAnswers": [
+        "134"
+      ],
+      "validatorType": "number",
+      "points": 0.25,
+      "outcomeIds": [
+        "out-bio11-25"
+      ],
+      "competency": "biological_cognition",
+      "cognitiveLevel": "understanding",
+      "estimatedSeconds": 90
+    },
+    {
+      "id": "bio11-hcm-xm-2026-gk2-q20",
+      "subjectId": "biology",
+      "topicId": "bio11-t03",
+      "questionTypeId": "bio11-qt34",
+      "content": "**Câu 1 (2,0 điểm):** Nêu các ví dụ về áp dụng tập tính động vật vào thực tiễn (1đ). Trình bày các ứng dụng hiểu biết về sinh trưởng, phát triển của thực vật trong thực tiễn (1đ).",
+      "responseType": "constructed_response",
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "TP. Hồ Chí Minh",
+      "year": 2026,
+      "correctAnswer": "Ý 1 (1,0đ): Nêu ví dụ áp dụng tập tính động vật trong giải trí (dạy khỉ, cá heo biểu diễn xiếc nhân đạo), an ninh – quốc phòng (chó nghiệp vụ bắt kẻ gian, phát hiện ma túy), nông nghiệp (huấn luyện trâu bò về chuồng nghe kẻng, bù nhìn đuổi chim/chuột, nuôi ong mắt đỏ diệt sâu hại). Ý 2 (1,0đ): Điều chỉnh trạng thái ngủ nghỉ của hạt giống, củ giống (dùng abscisic acid/ethylene để ức chế hoặc gibberellin và điều kiện thuận lợi để phá ngủ thúc nảy mầm); điều khiển ra hoa (quang chu kì, xuân hóa, hormone, xử lí nhiệt độ thấp); xác định tuổi thọ cây qua đếm vòng gỗ.",
+      "acceptedAnswers": [
+        "Ý 1 (1,0đ): Nêu ví dụ áp dụng tập tính động vật trong giải trí (dạy khỉ, cá heo biểu diễn xiếc nhân đạo), an ninh – quốc phòng (chó nghiệp vụ bắt kẻ gian, phát hiện ma túy), nông nghiệp (huấn luyện trâu bò về chuồng nghe kẻng, bù nhìn đuổi chim/chuột, nuôi ong mắt đỏ diệt sâu hại). Ý 2 (1,0đ): Điều chỉnh trạng thái ngủ nghỉ của hạt giống, củ giống (dùng abscisic acid/ethylene để ức chế hoặc gibberellin và điều kiện thuận lợi để phá ngủ thúc nảy mầm); điều khiển ra hoa (quang chu kì, xuân hóa, hormone, xử lí nhiệt độ thấp); xác định tuổi thọ cây qua đếm vòng gỗ."
+      ],
+      "validatorType": "manual",
+      "points": 2,
+      "outcomeIds": [
+        "out-bio11-29",
+        "out-bio11-34"
+      ],
+      "competency": "biological_application",
+      "cognitiveLevel": "application",
+      "estimatedSeconds": 360
+    },
+    {
+      "id": "bio11-hcm-xm-2026-gk2-q21",
+      "subjectId": "biology",
+      "topicId": "bio11-t02",
+      "questionTypeId": "bio11-qt27",
+      "content": "**Câu 2 (1,0 điểm):** Vi khuẩn Clostridium botulinum đôi khi xuất hiện trong thức ăn để lâu ngoài không khí tiết ra độc tố botulinum, độc tố này ngăn cản giải phóng acetylcholine ở chùy synapse thần kinh – cơ xương. Nếu ăn phải thức ăn có loại vi khuẩn này thì hậu quả sẽ như thế nào? Giải thích. (1đ)",
+      "responseType": "constructed_response",
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "TP. Hồ Chí Minh",
+      "year": 2026,
+      "correctAnswer": "Acetylcholine không được giải phóng ở chùy synapse thần kinh – cơ xương làm các cơ xương (kể cả cơ hô hấp) không co dãn, cơ bị liệt khiến cơ thể thiếu oxy. Mức độ nhẹ gây mệt mỏi, mỏi cơ như suy nhược, không làm được động tác gắng sức; mức độ nặng diễn tiến nhanh gây liệt cơ, ứ đọng đờm dãi, suy hô hấp, ngừng thở dẫn đến tử vong.",
+      "acceptedAnswers": [
+        "Acetylcholine không được giải phóng ở chùy synapse thần kinh – cơ xương làm các cơ xương (kể cả cơ hô hấp) không co dãn, cơ bị liệt khiến cơ thể thiếu oxy. Mức độ nhẹ gây mệt mỏi, mỏi cơ như suy nhược, không làm được động tác gắng sức; mức độ nặng diễn tiến nhanh gây liệt cơ, ứ đọng đờm dãi, suy hô hấp, ngừng thở dẫn đến tử vong."
+      ],
+      "validatorType": "manual",
+      "points": 1,
+      "outcomeIds": [
+        "out-bio11-27"
+      ],
+      "competency": "biological_application",
+      "cognitiveLevel": "application",
+      "estimatedSeconds": 240
+    }
+  ],
+  "solutions": [
+    {
+      "id": "sol-bio11-hcm-xm-2026-gk2-q01",
+      "questionId": "bio11-hcm-xm-2026-gk2-q01",
+      "recognition": "Xác định đúng cách phân loại cấu trúc hệ thần kinh ở động vật.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Chọn đáp án A",
+          "explanation": "Dựa vào đặc điểm cấu trúc, hệ thần kinh ở động vật được chia thành 3 nhóm tiến hóa: **hệ thần kinh dạng lưới**, **hệ thần kinh dạng chuỗi hạch** và **hệ thần kinh dạng ống**."
+        }
+      ],
+      "finalAnswer": "A"
+    },
+    {
+      "id": "sol-bio11-hcm-xm-2026-gk2-q02",
+      "questionId": "bio11-hcm-xm-2026-gk2-q02",
+      "recognition": "Nhận diện ngành động vật có hệ thần kinh dạng lưới.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Chọn đáp án D",
+          "explanation": "**Ruột khoang** (như thủy tức, sứa, san hô) có hệ thần kinh dạng lưới; Giun dẹp, Giun tròn và Chân khớp có hệ thần kinh dạng chuỗi hạch."
+        }
+      ],
+      "finalAnswer": "D"
+    },
+    {
+      "id": "sol-bio11-hcm-xm-2026-gk2-q03",
+      "questionId": "bio11-hcm-xm-2026-gk2-q03",
+      "recognition": "Nêu đúng chức năng của mô phân sinh đỉnh.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Chọn đáp án A",
+          "explanation": "Mô phân sinh đỉnh nằm ở đỉnh thân và đỉnh rễ, thực hiện sinh trưởng sơ cấp giúp **làm cho thân và rễ cây dài ra**."
+        }
+      ],
+      "finalAnswer": "A"
+    },
+    {
+      "id": "sol-bio11-hcm-xm-2026-gk2-q04",
+      "questionId": "bio11-hcm-xm-2026-gk2-q04",
+      "recognition": "Ghép đúng vai trò sinh lí của 4 hormone thực vật phổ biến.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Chọn đáp án B (1-c, 2-a, 3-b, 4-d)",
+          "explanation": "- **1. Cytokinine → c:** kích thích nguyên phân ở mô phân sinh, phát triển chồi bên, làm chậm già hóa tế bào.\n- **2. Abscisic acid → a:** kìm hãm sinh trưởng cành/lóng, gây ngủ nghỉ của chồi và hạt, đóng khí khổng.\n- **3. Ethylene → b:** thúc quả chóng chín, rụng lá, rụng quả.\n- **4. Gibberellin → d:** kích thích nảy mầm hạt/chồi/củ, tăng chiều cao cây, tạo quả không hạt."
+        },
+        {
+          "order": 2,
+          "title": "Lưu ý bản in PDF",
+          "explanation": "Trong bản gốc PDF, câu dẫn viết \"ghép nội dung ở cột bên phải với nội dung ở cột bên trái\" (đảo thứ tự diễn đạt thông thường) và dòng phương án thiếu khoảng trắng giữa `4-d.` và `D.`."
+        }
+      ],
+      "finalAnswer": "B"
+    },
+    {
+      "id": "sol-bio11-hcm-xm-2026-gk2-q05",
+      "questionId": "bio11-hcm-xm-2026-gk2-q05",
+      "recognition": "Nêu đúng khái niệm hormone thực vật.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Chọn đáp án C",
+          "explanation": "Hormone thực vật là những chất hữu cơ do cơ thể thực vật tiết ra có tác dụng **điều hòa hoạt động sống của cây** (bao gồm cả nhóm kích thích và nhóm ức chế)."
+        },
+        {
+          "order": 2,
+          "title": "Lưu ý lỗi đánh máy bản gốc PDF",
+          "explanation": "Bản gốc PDF in nhầm chữ \"cho\" trong cụm \"cho cơ thể thực vật tiết ra\" (đúng phải là \"**do** cơ thể thực vật tiết ra\")."
+        }
+      ],
+      "finalAnswer": "C"
+    },
+    {
+      "id": "sol-bio11-hcm-xm-2026-gk2-q06",
+      "questionId": "bio11-hcm-xm-2026-gk2-q06",
+      "recognition": "Xác định đúng vị trí cơ quan tiền đình giữ thăng bằng.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Chọn đáp án C",
+          "explanation": "Chức năng giữ thăng bằng của cơ thể nhờ **cơ quan tiền đình nằm trong tai trong** (gồm các ống bán khuyên và tiền đình ghi nhận tư thế, gia tốc đầu rồi gửi xung về tiểu não)."
+        }
+      ],
+      "finalAnswer": "C"
+    },
+    {
+      "id": "sol-bio11-hcm-xm-2026-gk2-q07",
+      "questionId": "bio11-hcm-xm-2026-gk2-q07",
+      "recognition": "Nêu đúng khái niệm sinh trưởng ở sinh vật.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Chọn đáp án A",
+          "explanation": "Sinh trưởng ở sinh vật là quá trình tăng về **kích thước và khối lượng cơ thể** do sự tăng số lượng và kích thước tế bào."
+        }
+      ],
+      "finalAnswer": "A"
+    },
+    {
+      "id": "sol-bio11-hcm-xm-2026-gk2-q08",
+      "questionId": "bio11-hcm-xm-2026-gk2-q08",
+      "recognition": "Nêu đúng định nghĩa tập tính học được.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Chọn đáp án D",
+          "explanation": "Tập tính học được là tập tính được **hình thành trong quá trình sống của cá thể, thông qua học tập và rút kinh nghiệm**, không di truyền trực tiếp từ bố mẹ."
+        }
+      ],
+      "finalAnswer": "D"
+    },
+    {
+      "id": "sol-bio11-hcm-xm-2026-gk2-q09",
+      "questionId": "bio11-hcm-xm-2026-gk2-q09",
+      "recognition": "Phân loại dạng tập tính xã hội ở động vật.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Chọn đáp án B",
+          "explanation": "Trong bầy đàn, cá thể lớn/mạnh giữ vị trí đầu đàn phản ánh sự phân chia thứ bậc ưu thế — đây là **tập tính thứ bậc**."
+        }
+      ],
+      "finalAnswer": "B"
+    },
+    {
+      "id": "sol-bio11-hcm-xm-2026-gk2-q10",
+      "questionId": "bio11-hcm-xm-2026-gk2-q10",
+      "recognition": "Xác định vai trò của tập tính trong việc thích nghi với môi trường.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Chọn đáp án D",
+          "explanation": "Thằn lằn là động vật biến nhiệt; việc di chuyển ra nơi có ánh nắng để sưởi ấm giúp tăng thân nhiệt, qua đó **duy trì môi trường bên trong cơ thể ổn định**."
+        }
+      ],
+      "finalAnswer": "D"
+    },
+    {
+      "id": "sol-bio11-hcm-xm-2026-gk2-q11",
+      "questionId": "bio11-hcm-xm-2026-gk2-q11",
+      "recognition": "Kiểm tra từng đặc điểm cấu tạo của hệ thần kinh dạng ống.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Chọn đáp án C (3 nhận định đúng)",
+          "explanation": "- **(1) Đúng:** Hệ thần kinh ống có số lượng rất lớn tế bào thần kinh.\n- **(2) Đúng:** Có ở động vật có xương sống (Cá, Lưỡng cư, Bò sát, Chim, Thú).\n- **(3) Đúng:** Tập trung thành một ống nằm ở phần lưng cơ thể.\n- **(4) Sai:** Bị đảo ngược hai bộ phận. Thực tế, **thần kinh trung ương** gồm não bộ và tủy sống; **thần kinh ngoại biên** gồm các hạch thần kinh và dây thần kinh."
+        }
+      ],
+      "finalAnswer": "C"
+    },
+    {
+      "id": "sol-bio11-hcm-xm-2026-gk2-q12",
+      "questionId": "bio11-hcm-xm-2026-gk2-q12",
+      "recognition": "Phân biệt tập tính bẩm sinh và tập tính học được.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Chọn đáp án A",
+          "explanation": "**Tinh tinh lấy đá để đập quả dầu cọ** là hành vi sử dụng công cụ học được qua quan sát và rút kinh nghiệm (tập tính học được). Các đáp án B, C, D đều là tập tính bẩm sinh."
+        }
+      ],
+      "finalAnswer": "A"
+    },
+    {
+      "id": "sol-bio11-hcm-xm-2026-gk2-q13",
+      "questionId": "bio11-hcm-xm-2026-gk2-q13",
+      "recognition": "Đánh giá từng nhận định về tập tính đẻ nhờ của chim tu hú dựa trên đoạn thông tin.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "a) Đúng",
+          "explanation": "Đẻ trứng vào tổ chim chích để chim chích ấp và nuôi thay là tập tính sinh sản bẩm sinh (kí sinh nuôi dưỡng) đặc trưng của loài chim tu hú."
+        },
+        {
+          "order": 2,
+          "title": "b) Sai",
+          "explanation": "Chim tu hú mẹ ăn một quả trứng chim chích không phải do tập tính săn mồi ngẫu nhiên khi thấy trứng, mà để giảm số lượng trứng trong tổ giúp trứng tu hú có cơ hội được ấp nở và nuôi dưỡng tốt hơn."
+        },
+        {
+          "order": 3,
+          "title": "c) Sai",
+          "explanation": "Chim chích ấp trứng tu hú là do **trứng tu hú khá giống trứng chim chích** nên chim chích bị đánh lừa và ấp như trứng của mình, không phải tập tính vị tha."
+        },
+        {
+          "order": 4,
+          "title": "d) Đúng",
+          "explanation": "Theo dữ kiện bài đọc, thức ăn của tu hú mẹ là loài sâu có độc tố có thể gây nguy hiểm hoặc tử vong cho tu hú non, nên nhờ loài khác nuôi hộ giúp bảo vệ con non."
+        }
+      ],
+      "finalAnswer": "a: Đ; b: S; c: S; d: Đ"
+    },
+    {
+      "id": "sol-bio11-hcm-xm-2026-gk2-q14",
+      "questionId": "bio11-hcm-xm-2026-gk2-q14",
+      "recognition": "Phân tích dữ kiện và hình vẽ về tai biến mạch máu não (đột quỵ).",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "a) Đúng",
+          "explanation": "Khi mạch máu não bị vỡ hoặc tắc nghẽn, vùng não tương ứng thiếu oxy và dưỡng chất nên tế bào thần kinh bị tổn thương và chết dần."
+        },
+        {
+          "order": 2,
+          "title": "b) Sai",
+          "explanation": "Các cung phản xạ không điều kiện đơn giản có trung khu ở **tủy sống** vẫn có thể thực hiện được; tổn thương não chủ yếu ảnh hưởng đến cảm giác, xử lí cấp cao và vận động có ý thức, không làm mất hoàn toàn mọi cung phản xạ."
+        },
+        {
+          "order": 3,
+          "title": "c) Đúng",
+          "explanation": "Theo đáp án chính thức của đề, người lớn tuổi có thành mạch máu não kém đàn hồi (giòn) hơn nên dễ bị tổn thương, nứt vỡ gây tai biến."
+        },
+        {
+          "order": 4,
+          "title": "d) Đúng",
+          "explanation": "Lối sống lành mạnh, vận động thường xuyên và hạn chế thức ăn nhiều cholesterol giúp giảm nguy cơ xơ vữa, tắc nghẽn mạch máu não."
+        }
+      ],
+      "finalAnswer": "a: Đ; b: S; c: Đ; d: Đ"
+    },
+    {
+      "id": "sol-bio11-hcm-xm-2026-gk2-q15",
+      "questionId": "bio11-hcm-xm-2026-gk2-q15",
+      "recognition": "Phân tích sơ đồ 4 giai đoạn thí nghiệm phản xạ có điều kiện của Pavlov.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "a) Sai",
+          "explanation": "Thí nghiệm của Pavlov chứng minh sự hình thành **phản xạ có điều kiện** (tiết nước bọt khi nghe tiếng chuông sau khi ghép cặp nhiều lần với thức ăn), không phải phản xạ không điều kiện."
+        },
+        {
+          "order": 2,
+          "title": "b) Sai",
+          "explanation": "Số lượng tập tính học được là **rất lớn, không bị giới hạn** (ngược lại tập tính bẩm sinh mới có số lượng hạn chế)."
+        },
+        {
+          "order": 3,
+          "title": "c) Đúng",
+          "explanation": "Việc chó học cách tiết nước bọt theo tiếng chuông phản ánh tập tính học được hình thành qua điều kiện hóa cổ điển."
+        },
+        {
+          "order": 4,
+          "title": "d) Đúng",
+          "explanation": "Sau khi được kết hợp lặp đi lặp lại với thức ăn (hình 3), tiếng chuông trở thành kích thích có điều kiện kích hoạt phản xạ tiết nước bọt ở chó (hình 4)."
+        }
+      ],
+      "finalAnswer": "a: S; b: S; c: Đ; d: Đ"
+    },
+    {
+      "id": "sol-bio11-hcm-xm-2026-gk2-q16",
+      "questionId": "bio11-hcm-xm-2026-gk2-q16",
+      "recognition": "Phân loại các ví dụ thành tập tính bẩm sinh và tập tính học được.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Lời giải",
+          "explanation": "- **(1) Bẩm sinh:** chuồn chuồn bay thấp/cao theo áp suất, độ ẩm không khí.\n- **(2) Học được:** chó, mèo quen với tín hiệu dọn chén bát báo hiệu giờ ăn.\n- **(3) Bẩm sinh:** chim nhạn đực tỏ tình mang cá cho chim nhạn cái vào mùa sinh sản.\n- **(4) Học được:** người dừng lại khi đèn giao thông bật đỏ.\n\nSắp xếp theo thứ tự từ nhỏ đến lớn: **24**."
+        },
+        {
+          "order": 2,
+          "title": "Lưu ý bản in PDF",
+          "explanation": "Bản gốc PDF thiếu dấu ngoặc kép mở trước cụm \"Chuồn chuồn...\" ở ý (1) và in tên khoa học chim nhạn là \"Sterne kirundo\" (tên chuẩn là *Sterna hirundo*)."
+        }
+      ],
+      "finalAnswer": "24"
+    },
+    {
+      "id": "sol-bio11-hcm-xm-2026-gk2-q17",
+      "questionId": "bio11-hcm-xm-2026-gk2-q17",
+      "recognition": "Đếm số ví dụ thuộc tập tính học được theo đáp án chính thức.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Lời giải",
+          "explanation": "Theo đáp án chính thức của Trường THPT Xuyên Mộc (khớp đối chiếu Mã đề 102):\n- **Tập tính bẩm sinh (4 ý):** (1) ếch kêu vào mùa sinh sản, (2) tò vò đào hố làm tổ, (5) chuồn chuồn bay thấp/cao, (6) ve kêu vào mùa hè.\n- **Tập tính học được (3 ý):** **(3)** mèo săn đuổi chuột để bắt mồi, **(4)** chuột nghe tiếng mèo thì bỏ chạy, **(7)** thấy tín hiệu đèn đỏ thì dừng lại.\n\nTổng số tập tính học được là **3**."
+        },
+        {
+          "order": 2,
+          "title": "Lưu ý kiến thức SGK",
+          "explanation": "Trong thực tế sinh học, hành vi (3) và (4) có sự phối hợp giữa bản năng (bẩm sinh) và rèn luyện/kinh nghiệm (học được), nhưng theo đáp án chính thức của đề thi (và câu đối chiếu Mã đề 102 ghi `4 (1256)` bẩm sinh), đáp án chuẩn là **3** (3, 4, 7)."
+        }
+      ],
+      "finalAnswer": "3"
+    },
+    {
+      "id": "sol-bio11-hcm-xm-2026-gk2-q18",
+      "questionId": "bio11-hcm-xm-2026-gk2-q18",
+      "recognition": "Phân biệt nhóm hormone kích thích và nhóm hormone ức chế sinh trưởng ở thực vật.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Lời giải",
+          "explanation": "- **Nhóm kích thích sinh trưởng (3 loại):** **Auxin, cytokinin, gibberellin**.\n- **Nhóm ức chế sinh trưởng (2 loại):** abscisic acid, ethylene.\n\nĐáp án: **3**."
+        },
+        {
+          "order": 2,
+          "title": "Lưu ý bản in PDF",
+          "explanation": "Bản gốc PDF viết lẫn thuật ngữ \"hormone\" và \"hoocmon\", đồng thời viết \"gibberelin\" thiếu một chữ `l` (đúng là *gibberellin*)."
+        }
+      ],
+      "finalAnswer": "3"
+    },
+    {
+      "id": "sol-bio11-hcm-xm-2026-gk2-q19",
+      "questionId": "bio11-hcm-xm-2026-gk2-q19",
+      "recognition": "Phân biệt phản xạ không điều kiện và phản xạ có điều kiện.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Lời giải",
+          "explanation": "- **Phản xạ không điều kiện:** **(1)** khi ngứa đưa tay lên gãi, **(3)** chạm tay vào vật nóng tay co lại, **(4)** thở nhanh khi không khí trong phòng không đủ oxy.\n- **Phản xạ có điều kiện:** (2) dừng lại khi gặp đèn đỏ, (5) trời lạnh biết mặc thêm áo khoác.\n\nSắp xếp theo thứ tự từ nhỏ đến lớn: **134** (khớp hoàn toàn với đáp án chính thức và câu đối chiếu `15` ở Mã đề 102)."
+        }
+      ],
+      "finalAnswer": "134"
+    },
+    {
+      "id": "sol-bio11-hcm-xm-2026-gk2-q20",
+      "questionId": "bio11-hcm-xm-2026-gk2-q20",
+      "recognition": "Áp dụng đúng đáp án tự luận chính thức của Trường THPT Xuyên Mộc (trang 9).",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Ý 1. Các ví dụ áp dụng tập tính động vật vào thực tiễn (1,0đ)",
+          "explanation": "Con người đã và đang áp dụng hiểu biết về tập tính động vật vào một số lĩnh vực của đời sống:\n- **Giải trí (0,25đ):** dạy khỉ, cá heo... biểu diễn xiếc, tuy nhiên cần đối xử nhân đạo đối với động vật.\n- **An ninh, quốc phòng (0,25đ):** sử dụng chó nghiệp vụ bắt kẻ gian, phát hiện ma túy.\n- **Nông nghiệp (0,5đ):**\n  + Trâu bò được huấn luyện trở về chuồng khi nghe thấy tiếng kẻng.\n  + Đặt bù nhìn hình người trong ruộng lúa hoặc trong nương rẫy để đuổi chim, chuột phá hoại cây trồng.\n  + Sử dụng các loài thiên địch để tiêu diệt các nhóm sâu, bệnh phá hoại cây trồng. Ví dụ: Nuôi thả ong mắt đỏ để chúng đẻ trứng vào sâu đục thân, sâu xanh, sâu tơ; ong non nở ra từ trứng sẽ ăn thịt sâu hại."
+        },
+        {
+          "order": 2,
+          "title": "Ý 2. Ứng dụng hiểu biết về sinh trưởng, phát triển của thực vật trong thực tiễn (1,0đ)",
+          "explanation": "- **Điều chỉnh trạng thái ngủ nghỉ của hạt giống, củ giống (0,5đ):**\n  + Sử dụng hormone (abscisic acid, ethylene) hay các chất ức chế sinh trưởng để duy trì trạng thái ngủ, ức chế sự nảy mầm của hạt, củ giống trong bảo quản (0,25đ).\n  + Phá vỡ trạng thái ngủ nghỉ, thúc đẩy sự nảy mầm bằng cách sử dụng gibberellin hay đặt hạt giống, củ giống trong điều kiện môi trường (nước, ánh sáng, nhiệt độ thích hợp) thuận lợi (0,25đ).\n- **Điều khiển sự ra hoa của thực vật (0,25đ):** dựa trên các hiểu biết về quang chu kì, sự xuân hóa, tương quan dinh dưỡng hay vai trò của các loại hormone... Ngoài ra, xử lí nhiệt độ thấp cũng góp phần rút ngắn thời gian sinh trưởng sinh dưỡng, kích thích các cây như loa kèn, ly... ra hoa.\n- **Xác định tuổi thọ của cây (0,25đ):** thông qua đếm vòng gỗ."
+        },
+        {
+          "order": 3,
+          "title": "Lưu ý phân chia điểm thành phần",
+          "explanation": "Bản HDC gốc ghi tổng điểm từng ý lớn (1đ + 1đ) nhưng không tách điểm lẻ cho từng gạch đầu dòng; biểu điểm chi tiết ở trên được chuẩn hóa để khớp đúng tổng 2,0 điểm của Câu 1."
+        }
+      ],
+      "finalAnswer": "Ý 1 (1,0đ): Nêu ví dụ áp dụng tập tính động vật trong giải trí (dạy khỉ, cá heo biểu diễn xiếc nhân đạo), an ninh – quốc phòng (chó nghiệp vụ bắt kẻ gian, phát hiện ma túy), nông nghiệp (huấn luyện trâu bò về chuồng nghe kẻng, bù nhìn đuổi chim/chuột, nuôi ong mắt đỏ diệt sâu hại). Ý 2 (1,0đ): Điều chỉnh trạng thái ngủ nghỉ của hạt giống, củ giống (dùng abscisic acid/ethylene để ức chế hoặc gibberellin và điều kiện thuận lợi để phá ngủ thúc nảy mầm); điều khiển ra hoa (quang chu kì, xuân hóa, hormone, xử lí nhiệt độ thấp); xác định tuổi thọ cây qua đếm vòng gỗ.",
+      "rubric": [
+        {
+          "id": "hcm-xm-tl1-1a",
+          "description": "Ví dụ giải trí: dạy khỉ, cá heo biểu diễn xiếc (lưu ý đối xử nhân đạo với động vật).",
+          "points": 0.25,
+          "evidence": [
+            "giải trí",
+            "biểu diễn xiếc"
+          ]
+        },
+        {
+          "id": "hcm-xm-tl1-1b",
+          "description": "Ví dụ an ninh, quốc phòng: sử dụng chó nghiệp vụ bắt kẻ gian, phát hiện ma túy.",
+          "points": 0.25,
+          "evidence": [
+            "chó nghiệp vụ"
+          ]
+        },
+        {
+          "id": "hcm-xm-tl1-1c",
+          "description": "Ví dụ nông nghiệp: huấn luyện trâu bò về chuồng theo tiếng kẻng, đặt bù nhìn đuổi chim/chuột phá hoại cây trồng.",
+          "points": 0.25,
+          "evidence": [
+            "tiếng kẻng",
+            "bù nhìn"
+          ]
+        },
+        {
+          "id": "hcm-xm-tl1-1d",
+          "description": "Ví dụ nông nghiệp (thiên địch): nuôi thả ong mắt đỏ đẻ trứng ký sinh tiêu diệt sâu đục thân, sâu xanh, sâu tơ.",
+          "points": 0.25,
+          "evidence": [
+            "thiên địch",
+            "ong mắt đỏ"
+          ]
+        },
+        {
+          "id": "hcm-xm-tl1-2a",
+          "description": "Duy trì trạng thái ngủ, ức chế nảy mầm hạt/củ giống trong bảo quản bằng abscisic acid, ethylene hoặc chất ức chế sinh trưởng.",
+          "points": 0.25,
+          "evidence": [
+            "abscisic acid",
+            "ức chế sự nảy mầm"
+          ]
+        },
+        {
+          "id": "hcm-xm-tl1-2b",
+          "description": "Phá vỡ ngủ nghỉ, thúc đẩy nảy mầm bằng gibberellin hoặc điều kiện môi trường (nước, ánh sáng, nhiệt độ) thuận lợi.",
+          "points": 0.25,
+          "evidence": [
+            "gibberellin",
+            "phá vỡ trạng thái ngủ nghỉ"
+          ]
+        },
+        {
+          "id": "hcm-xm-tl1-2c",
+          "description": "Điều khiển sự ra hoa dựa trên quang chu kì, xuân hóa, tương quan dinh dưỡng, hormone hoặc xử lí nhiệt độ thấp (loa kèn, ly...).",
+          "points": 0.25,
+          "evidence": [
+            "quang chu kì",
+            "xuân hóa"
+          ]
+        },
+        {
+          "id": "hcm-xm-tl1-2d",
+          "description": "Xác định tuổi thọ của cây thông qua đếm vòng gỗ.",
+          "points": 0.25,
+          "evidence": [
+            "đếm vòng gỗ"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bio11-hcm-xm-2026-gk2-q21",
+      "questionId": "bio11-hcm-xm-2026-gk2-q21",
+      "recognition": "Áp dụng đúng đáp án tự luận chính thức của Trường THPT Xuyên Mộc (trang 9).",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Cơ chế tác động (0,5đ)",
+          "explanation": "Acetylcholine không được giải phóng ở chùy synapse thần kinh – cơ xương dẫn đến các cơ xương không co dãn, kể cả cơ hô hấp. Khi cơ bị liệt, cơ hô hấp không co dãn, cơ thể thiếu Oxy."
+        },
+        {
+          "order": 2,
+          "title": "Hậu quả theo mức độ nhiễm độc (0,5đ)",
+          "explanation": "- **Mức độ nhẹ:** người bệnh có thể chỉ mệt mỏi, mỏi cơ tương tự như suy nhược cơ thể, không làm được các động tác gắng sức bình thường,...\n- **Mức độ nặng:** bệnh tiến triển nhanh, người bệnh có thể liệt tất cả các cơ dẫn đến ứ đọng đờm dãi, suy hô hấp, gây ngừng thở dẫn đến tử vong."
+        },
+        {
+          "order": 3,
+          "title": "Lưu ý chuyên môn và biểu điểm",
+          "explanation": "Thực tế sinh học, vi khuẩn *Clostridium botulinum* là vi khuẩn **kị khí bắt buộc**, thường phát triển và tiết độc tố trong thực phẩm đóng hộp, hút chân không hoặc để kín **thiếu không khí** (đề gốc PDF ghi nhầm là \"để lâu ngoài không khí\"). Ngoài ra, biểu điểm 0,5đ + 0,5đ được chuẩn hóa từ HDC gốc 1,0đ."
+        }
+      ],
+      "finalAnswer": "Acetylcholine không được giải phóng ở chùy synapse thần kinh – cơ xương làm các cơ xương (kể cả cơ hô hấp) không co dãn, cơ bị liệt khiến cơ thể thiếu oxy. Mức độ nhẹ gây mệt mỏi, mỏi cơ như suy nhược, không làm được động tác gắng sức; mức độ nặng diễn tiến nhanh gây liệt cơ, ứ đọng đờm dãi, suy hô hấp, ngừng thở dẫn đến tử vong.",
+      "rubric": [
+        {
+          "id": "hcm-xm-tl2-a",
+          "description": "Giải thích cơ chế: acetylcholine không được giải phóng ở chùy synapse thần kinh – cơ xương làm các cơ xương và cơ hô hấp không co dãn, cơ bị liệt, cơ thể thiếu oxy.",
+          "points": 0.5,
+          "evidence": [
+            "acetylcholine",
+            "cơ hô hấp",
+            "thiếu oxy"
+          ]
+        },
+        {
+          "id": "hcm-xm-tl2-b",
+          "description": "Nêu hậu quả mức độ nhẹ (mệt mỏi, mỏi cơ, suy nhược, không gắng sức được) và mức độ nặng (liệt cơ, ứ đọng đờm dãi, suy hô hấp, ngừng thở, tử vong).",
+          "points": 0.5,
+          "evidence": [
+            "mỏi cơ",
+            "suy hô hấp",
+            "ngừng thở"
+          ]
+        }
+      ]
+    }
+  ]
+}

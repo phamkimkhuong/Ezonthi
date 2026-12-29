@@ -40,7 +40,7 @@ export const seoLandingPages: SeoLandingPageConfig[] = [
       {
         heading: 'Đầy đủ lộ trình Lớp 9, 10, 11 và 12',
         paragraphs: [
-          'Lộ trình lớp 11 đủ 5 môn Toán, Vật lí, Hóa học, Tiếng Anh và Sinh học (35 chương/Units, 265 dạng bài, 5.287 câu luyện tập) kèm 42 đề thi thật (1.017 câu) từ các Sở GD&ĐT và trường THPT.',
+          'Lộ trình lớp 11 đủ 5 môn Toán, Vật lí, Hóa học, Tiếng Anh và Sinh học (35 chương/Units, 265 dạng bài, 5.287 câu luyện tập) kèm 66 đề thi thật (1.553 câu) từ các Sở GD&ĐT và trường THPT.',
           'Lộ trình lớp 10 đủ 6 môn kèm 90 đề thi thật (2.219 câu hỏi: 21 Vật lí, 17 Hóa học, 16 Toán, 15 Sinh học, 15 Tiếng Anh, 6 Lịch sử) và lộ trình ôn thi vào 10 dành cho học sinh lớp 9 môn Toán và Tiếng Anh.'
         ]
       },
@@ -53,7 +53,7 @@ export const seoLandingPages: SeoLandingPageConfig[] = [
       { label: 'Luyện thi TN THPT 2026/2027', href: '/luyen-thi-thpt-2026-2027/', description: 'Lộ trình 5 môn Lớp 12 chuẩn GDPT 2018 và đề thi thật.' },
       { label: 'Kho 23 đề thi thật Lớp 12', href: '/de-thi-that-lop-12/', description: 'Đề chính thức Bộ GD&ĐT, đề khảo sát Sở và trường THPT.' },
       { label: 'Học tốt lớp 11', href: '/lop-11/', description: 'Đủ 5 môn GDPT 2018 với 265 dạng bài và 5.287 câu luyện.' },
-      { label: 'Kho 42 đề thi thật Lớp 11', href: '/de-thi-that-lop-11/', description: '16 đề Vật lí, 14 Toán, 4 Hóa, 4 Anh, 4 Sinh từ các Sở & trường THPT.' },
+      { label: 'Kho 66 đề thi thật Lớp 11', href: '/de-thi-that-lop-11/', description: '16 Vật lí, 16 Hóa, 16 Sinh, 14 Toán, 4 Anh từ các Sở & trường THPT.' },
       { label: 'Học tốt lớp 10', href: '/lop-10/', description: 'Đủ 6 môn kèm 90 đề thi thật GK1, CK1 và CK2.' },
       { label: 'Ôn thi vào 10', href: '/on-thi-vao-10/', description: 'Lộ trình tuyển sinh lớp 10 môn Toán và Tiếng Anh.' }
     ]
@@ -189,11 +189,11 @@ export const seoLandingPages: SeoLandingPageConfig[] = [
   } satisfies SeoLandingPageConfig)),
   {
     route: '/lop-11/',
-    title: 'Học tốt Lớp 11 & Kho 42 đề thi thật GK/CK | ezonthi',
-    description: 'Ôn tập lớp 11 chuẩn GDPT 2018 đủ 5 môn Toán, Vật lí, Hóa học, Tiếng Anh, Sinh học với 35 chương/Units, 265 dạng bài, 5.287 câu luyện tập và 42 đề thi thật (1.017 câu) từ các Sở GD&ĐT và trường THPT.',
+    title: 'Học tốt Lớp 11 & Kho 66 đề thi thật GK/CK | ezonthi',
+    description: 'Ôn tập lớp 11 chuẩn GDPT 2018 đủ 5 môn Toán, Vật lí, Hóa học, Tiếng Anh, Sinh học với 35 chương/Units, 265 dạng bài, 5.287 câu luyện tập và 66 đề thi thật (1.553 câu) từ các Sở GD&ĐT và trường THPT.',
     eyebrow: 'Dành cho học sinh lớp 11',
     h1: 'Ôn thi lớp 11 và học tốt từng môn',
-    intro: 'Trọn bộ 5 môn THPT Lớp 11 theo chương trình GDPT 2018 (35 chương/Units, 265 dạng bài, 5.287 câu luyện tập và 42 đề thi thật từ các Sở GD&ĐT, trường THPT).',
+    intro: 'Trọn bộ 5 môn THPT Lớp 11 theo chương trình GDPT 2018 (35 chương/Units, 265 dạng bài, 5.287 câu luyện tập và 66 đề thi thật từ các Sở GD&ĐT, trường THPT).',
     sections: [
       {
         heading: 'Học đúng trọng tâm chương trình lớp 11',
@@ -201,44 +201,44 @@ export const seoLandingPages: SeoLandingPageConfig[] = [
       },
       {
         heading: 'Các môn và đề thi thật hiện có',
-        paragraphs: ['Hệ thống phủ đủ 5 môn Lớp 11 kèm 42 đề thi thật (1.017 câu hỏi).'],
+        paragraphs: ['Hệ thống phủ đủ 5 môn Lớp 11 kèm 66 đề thi thật (1.553 câu hỏi).'],
         bullets: [
           'Toán 11: 9 chương, 33 dạng bài, 921 câu luyện tập + 14 đề thi thật (299 câu, đủ GK1/CK1/GK2/CK2).',
           'Vật lí 11: 4 chương, 31 dạng bài, 704 câu luyện tập + 16 đề thi thật (366 câu, đủ GK1/CK1/GK2/CK2).',
-          'Hóa học 11: 7 chương, 89 dạng bài, 1.814 câu luyện tập + 4 đề thi thật (109 câu).',
+          'Hóa học 11: 7 chương, 89 dạng bài, 1.814 câu luyện tập + 16 đề thi thật (375 câu, đủ GK1/CK1/GK2/CK2).',
           'Tiếng Anh 11: 10 Units, 60 dạng bài, 720 câu luyện tập + 4 đề thi thật (145 câu).',
-          'Sinh học 11: 5 chương, 52 dạng bài, 1.128 câu luyện tập + 4 đề thi thật (98 câu).'
+          'Sinh học 11: 5 chương, 52 dạng bài, 1.128 câu luyện tập + 16 đề thi thật (368 câu, đủ GK1/CK1/GK2/CK2).'
         ]
       }
     ],
     links: [
       { label: 'Toán lớp 11', href: '/lop-11/toan/', description: '9 chương, 33 dạng bài & 14 đề thi thật.' },
       { label: 'Vật lí lớp 11', href: '/lop-11/vat-ly/', description: '4 chương, 31 dạng bài & 16 đề thi thật.' },
-      { label: 'Hóa học lớp 11', href: '/lop-11/hoa-hoc/', description: '7 chương, 89 dạng bài & 4 đề thi thật.' },
+      { label: 'Hóa học lớp 11', href: '/lop-11/hoa-hoc/', description: '7 chương, 89 dạng bài & 16 đề thi thật.' },
       { label: 'Tiếng Anh lớp 11', href: '/lop-11/tieng-anh/', description: '10 Units, 60 dạng bài & 4 đề thi thật.' },
-      { label: 'Sinh học lớp 11', href: '/lop-11/sinh-hoc/', description: '5 chương, 52 dạng bài & 4 đề thi thật.' },
-      { label: 'Kho 42 đề thi thật Lớp 11', href: '/de-thi-that-lop-11/', description: 'Đề chính thức GK1/CK1/GK2/CK2 từ Sở GD&ĐT và trường THPT.' }
+      { label: 'Sinh học lớp 11', href: '/lop-11/sinh-hoc/', description: '5 chương, 52 dạng bài & 16 đề thi thật.' },
+      { label: 'Kho 66 đề thi thật Lớp 11', href: '/de-thi-that-lop-11/', description: 'Đề chính thức GK1/CK1/GK2/CK2 từ Sở GD&ĐT và trường THPT.' }
     ]
   },
   {
     route: '/de-thi-that-lop-11/',
-    title: 'Kho 42 đề thi thật Lớp 11 có đáp án & ảnh đề gốc | ezonthi',
-    description: 'Tổng hợp 42 đề thi thật Lớp 11 (1.017 câu hỏi) đủ 5 môn Toán, Vật lí, Hóa học, Tiếng Anh, Sinh học từ các Sở GD&ĐT và trường THPT năm 2024–2027, kèm ảnh đề gốc và lời giải chi tiết.',
+    title: 'Kho 66 đề thi thật Lớp 11 có đáp án & ảnh đề gốc | ezonthi',
+    description: 'Tổng hợp 66 đề thi thật Lớp 11 (1.553 câu hỏi) đủ 5 môn Toán, Vật lí, Hóa học, Tiếng Anh, Sinh học từ các Sở GD&ĐT và trường THPT năm 2024–2027, kèm ảnh đề gốc và lời giải chi tiết.',
     eyebrow: 'Ngân hàng đề kiểm chứng từ nguồn thật',
-    h1: 'Kho 42 đề thi thật Lớp 11 – Đầy đủ 5 môn GDPT 2018',
+    h1: 'Kho 66 đề thi thật Lớp 11 – Đầy đủ 5 môn GDPT 2018',
     intro: 'Toàn bộ đề được số hóa từ bản gốc của các Sở GD&ĐT và trường THPT trên cả nước, đính kèm ảnh từng trang đề gốc trắng sạch và hình vẽ/đồ thị tách nét để đối chiếu minh bạch.',
     sections: [
       {
-        heading: 'Nguồn đề thật theo từng môn học (1.017 câu hỏi)',
+        heading: 'Nguồn đề thật theo từng môn học (1.553 câu hỏi)',
         paragraphs: [
           'Dữ liệu chỉ thống kê đúng số đề đã xuất bản trong hệ thống thi thử trực tuyến của ezonthi.'
         ],
         bullets: [
           'Toán 11 (14 đề, 299 câu, đủ GK1/CK1/GK2/CK2): Sở Bắc Ninh, Hưng Yên, Ninh Bình; Hà Nội (Chuyên Chu Văn An, Khương Đình); TP.HCM (Marie Curie, Lê Trọng Tấn); Hải Phòng (Thanh Miện); Thanh Hóa (Tĩnh Gia 2); Đà Nẵng (Hòa Vang); Quảng Ngãi (Chuyên Nguyễn Tất Thành); Đắk Lắk (Số 1 Ngô Gia Tự); Đồng Nai (Hoàng Diệu); An Giang (Chu Văn An).',
           'Vật lí 11 (16 đề, 366 câu, đủ GK1/CK1/GK2/CK2): Sở Bắc Ninh (CK1 & CK2), Ninh Bình, Nam Định; THPT Thuận Thành số 2 (Bắc Ninh); Chuyên Lê Khiết (Quảng Ngãi); Số 1 Lê Hồng Phong & Số 1 Ngô Gia Tự (Đắk Lắk); Nguyễn Trãi, Hùng Vương & Đỗ Đăng Tuyển (Đà Nẵng); Nguyễn Khuyến, Xuyên Mộc & Bình Chiểu (TP.HCM); Lê Quý Đôn (Quảng Trị); Kẻ Sặt (Hải Dương).',
-          'Hóa học 11 (4 đề, 109 câu): Sở GD&ĐT Bắc Ninh, Ninh Bình, Nam Định và THPT Chuyên Lê Hồng Phong (TP.HCM).',
+          'Hóa học 11 (16 đề, 375 câu, đủ GK1/CK1/GK2/CK2): Sở Bắc Ninh (CK1 & CK2), Ninh Bình, Nam Định; THPT Thuận Thành số 2 (Bắc Ninh); Bố Hạ (Bắc Giang); Quảng Trị & Lê Quý Đôn (Quảng Trị); Nguyễn Trãi – Hội An & Hùng Vương (Đà Nẵng); Hồ Nghinh (Quảng Nam); Duy Tân (Quảng Ngãi); Số 1 Lê Hồng Phong (Đắk Lắk); Chuyên Lê Hồng Phong, Xuyên Mộc & Bình Chiểu (TP.HCM).',
           'Tiếng Anh 11 (4 đề, 145 câu): Sở GD&ĐT Bắc Ninh, Nam Định, THPT Nguyễn Trãi – Hội An (Đà Nẵng) và THPT Xuyên Mộc (TP.HCM).',
-          'Sinh học 11 (4 đề, 98 câu): Sở GD&ĐT Bắc Ninh (HK1 & HK2), THPT Số 1 Lê Hồng Phong (Đắk Lắk) và THPT Bình Chiểu (TP.HCM).'
+          'Sinh học 11 (16 đề, 368 câu, đủ GK1/CK1/GK2/CK2): Sở Bắc Ninh (CK1 & CK2), Nam Định; THPT Thuận Thành số 2 (Bắc Ninh); Bố Hạ (Bắc Giang); Kẻ Sặt (Hải Dương); Lê Quý Đôn (Quảng Trị); Đỗ Đăng Tuyển & Hùng Vương (Đà Nẵng); Nguyễn Huệ (Quảng Nam); Duy Tân (Quảng Ngãi); Số 1 Lê Hồng Phong & Số 1 Ngô Gia Tự (Đắk Lắk); Lương Thế Vinh, Xuyên Mộc & Bình Chiểu (TP.HCM).'
         ]
       },
       {
@@ -256,9 +256,9 @@ export const seoLandingPages: SeoLandingPageConfig[] = [
     links: [
       { label: 'Luyện đề thật Toán 11 (14 đề)', href: '/app/grade11/math/exam/', description: 'Vào phòng thi trực tuyến môn Toán 11.' },
       { label: 'Luyện đề thật Vật lí 11 (16 đề)', href: '/app/grade11/physics/exam/', description: 'Vào phòng thi trực tuyến môn Vật lí 11.' },
-      { label: 'Luyện đề thật Hóa học 11 (4 đề)', href: '/app/grade11/chemistry/exam/', description: 'Vào phòng thi trực tuyến môn Hóa học 11.' },
+      { label: 'Luyện đề thật Hóa học 11 (16 đề)', href: '/app/grade11/chemistry/exam/', description: 'Vào phòng thi trực tuyến môn Hóa học 11.' },
       { label: 'Luyện đề thật Tiếng Anh 11 (4 đề)', href: '/app/grade11/english/exam/', description: 'Vào phòng thi trực tuyến môn Tiếng Anh 11.' },
-      { label: 'Luyện đề thật Sinh học 11 (4 đề)', href: '/app/grade11/biology/exam/', description: 'Vào phòng thi trực tuyến môn Sinh học 11.' },
+      { label: 'Luyện đề thật Sinh học 11 (16 đề)', href: '/app/grade11/biology/exam/', description: 'Vào phòng thi trực tuyến môn Sinh học 11.' },
       { label: 'Tổng quan chương trình Lớp 11', href: '/lop-11/', description: 'Ôn theo từng dạng bài trước khi vào làm đề tổng hợp.' }
     ]
   },
@@ -286,10 +286,10 @@ export const seoLandingPages: SeoLandingPageConfig[] = [
         slug: 'hoa-hoc',
         subject: 'Hóa học',
         code: 'chemistry',
-        stats: '7 chương, 89 dạng bài, 1.814 câu luyện tập và 4 đề thi thật (109 câu)',
-        examSummary: '4 đề chính thức (2 HK1 + 2 HK2)',
+        stats: '7 chương, 89 dạng bài, 1.814 câu luyện tập và 16 đề thi thật (375 câu)',
+        examSummary: '16 đề chính thức (3 GK1 + 5 CK1 + 3 GK2 + 5 CK2)',
         focus: 'cân bằng hóa học, nitrogen – sulfur, đại cương hóa hữu cơ, hydrocarbon, dẫn xuất halogen – alcohol – phenol và hợp chất carbonyl – carboxylic acid',
-        exams: 'Sở GD&ĐT Bắc Ninh, Ninh Bình, Nam Định và THPT Chuyên Lê Hồng Phong (TP.HCM)',
+        exams: '10 tỉnh/thành phố (Sở Bắc Ninh, Ninh Bình, Nam Định và các trường THPT tại Bắc Ninh, Bắc Giang, Quảng Trị, Đà Nẵng, Quảng Nam, Quảng Ngãi, Đắk Lắk, TP.HCM)',
       },
       {
         slug: 'tieng-anh',
@@ -304,10 +304,10 @@ export const seoLandingPages: SeoLandingPageConfig[] = [
         slug: 'sinh-hoc',
         subject: 'Sinh học',
         code: 'biology',
-        stats: '5 chương, 52 dạng bài, 1.128 câu luyện tập và 4 đề thi thật (98 câu)',
-        examSummary: '4 đề chính thức (2 HK1 + 2 HK2)',
+        stats: '5 chương, 52 dạng bài, 1.128 câu luyện tập và 16 đề thi thật (368 câu)',
+        examSummary: '16 đề chính thức (3 GK1 + 5 CK1 + 3 GK2 + 5 CK2)',
         focus: 'trao đổi chất và chuyển hóa năng lượng, cảm ứng, sinh trưởng và phát triển, sinh sản ở sinh vật và sinh học cơ thể',
-        exams: 'Sở GD&ĐT Bắc Ninh (HK1 & HK2), THPT Số 1 Lê Hồng Phong (Đắk Lắk) và THPT Bình Chiểu (TP.HCM)',
+        exams: '10 tỉnh/thành phố (Sở Bắc Ninh, Nam Định và các trường THPT tại Bắc Ninh, Bắc Giang, Hải Dương, Quảng Trị, Đà Nẵng, Quảng Nam, Quảng Ngãi, Đắk Lắk, TP.HCM)',
       },
     ] as const
   ).map(item => ({
@@ -339,7 +339,7 @@ export const seoLandingPages: SeoLandingPageConfig[] = [
     links: [
       { label: `Lộ trình ${item.subject} 11`, href: `/app/grade11/${item.code}/roadmap/`, description: 'Vào học ngay theo từng chương Học kỳ I & II.' },
       { label: `Đề thi thật ${item.subject} 11`, href: `/app/grade11/${item.code}/exam/`, description: 'Làm đề chính thức Sở/trường có bấm giờ.' },
-      { label: 'Kho 42 đề thi thật Lớp 11', href: '/de-thi-that-lop-11/', description: 'Xem toàn bộ đề thi thật của cả 5 môn Lớp 11.' },
+      { label: 'Kho 66 đề thi thật Lớp 11', href: '/de-thi-that-lop-11/', description: 'Xem toàn bộ đề thi thật của cả 5 môn Lớp 11.' },
       { label: 'Tổng quan Lớp 11', href: '/lop-11/', description: 'Quay lại trang tổng hợp 5 môn học Lớp 11.' }
     ]
   } satisfies SeoLandingPageConfig)),

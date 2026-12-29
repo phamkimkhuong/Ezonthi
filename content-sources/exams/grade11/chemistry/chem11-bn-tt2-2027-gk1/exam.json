@@ -1,0 +1,1281 @@
+{
+  "schemaVersion": "1.0.0",
+  "exam": {
+    "id": "chem11-bn-tt2-2027-gk1",
+    "subjectId": "chemistry",
+    "title": "Kiểm tra Giữa học kỳ I",
+    "duration": 45,
+    "kind": "midterm",
+    "semester": 1,
+    "focus": "mixed",
+    "province": "Bắc Ninh",
+    "sourceOrganization": "THPT Thuận Thành số 2",
+    "academicYear": "2026–2027",
+    "examOrigin": "official_reference",
+    "seriesOrder": 7,
+    "scopeTopicIds": [
+      "chem11-t1",
+      "chem11-t2"
+    ],
+    "totalPoints": 10,
+    "formCode": "3003",
+    "blueprintId": "chem11-blueprint-bn-tt2-2027-gk1",
+    "assessmentVersion": "1.0.0",
+    "resultReleasePolicy": "after_submit",
+    "sourceDocuments": [
+      {
+        "id": "page-1",
+        "label": "Trang 1",
+        "path": "exams/grade11/chemistry/chem11-bn-tt2-2027-gk1/page-1.webp",
+        "kind": "exam_page",
+        "pageNumber": 1
+      },
+      {
+        "id": "page-2",
+        "label": "Trang 2",
+        "path": "exams/grade11/chemistry/chem11-bn-tt2-2027-gk1/page-2.webp",
+        "kind": "exam_page",
+        "pageNumber": 2
+      }
+    ],
+    "instructions": [
+      "Đề chính thức Trường THPT Thuận Thành số 2 (Sở GDĐT Thành phố Bắc Ninh) năm học 2026–2027 – Mã đề 3003.",
+      "Cấu trúc gồm: Phần A. Trắc nghiệm (7,0đ — I. 12 câu nhiều lựa chọn 3,0đ; II. 2 câu Đúng/Sai 2,0đ; III. 4 câu trả lời ngắn 2,0đ) và Phần B. Tự luận (3,0đ — 3 câu).",
+      "Cho biết nguyên tử khối: H = 1; C = 12; N = 14; O = 16; Na = 23; Mg = 24; Ca = 40.",
+      "Thời gian làm bài: 45 phút (không kể thời gian giao đề)."
+    ],
+    "questionIds": [
+      "chem11-bn-tt2-2027-gk1-q01",
+      "chem11-bn-tt2-2027-gk1-q02",
+      "chem11-bn-tt2-2027-gk1-q03",
+      "chem11-bn-tt2-2027-gk1-q04",
+      "chem11-bn-tt2-2027-gk1-q05",
+      "chem11-bn-tt2-2027-gk1-q06",
+      "chem11-bn-tt2-2027-gk1-q07",
+      "chem11-bn-tt2-2027-gk1-q08",
+      "chem11-bn-tt2-2027-gk1-q09",
+      "chem11-bn-tt2-2027-gk1-q10",
+      "chem11-bn-tt2-2027-gk1-q11",
+      "chem11-bn-tt2-2027-gk1-q12",
+      "chem11-bn-tt2-2027-gk1-q13",
+      "chem11-bn-tt2-2027-gk1-q14",
+      "chem11-bn-tt2-2027-gk1-q15",
+      "chem11-bn-tt2-2027-gk1-q16",
+      "chem11-bn-tt2-2027-gk1-q17",
+      "chem11-bn-tt2-2027-gk1-q18",
+      "chem11-bn-tt2-2027-gk1-q19",
+      "chem11-bn-tt2-2027-gk1-q20",
+      "chem11-bn-tt2-2027-gk1-q21"
+    ],
+    "createdAt": "2026-12-29T13:45:00.000Z",
+    "dataSource": "r2",
+    "externalDataPath": "exams/grade11/chemistry/chem11-bn-tt2-2027-gk1/exam.json"
+  },
+  "blueprint": {
+    "id": "chem11-blueprint-bn-tt2-2027-gk1",
+    "subjectId": "chemistry",
+    "title": "Kiểm tra Giữa học kỳ I – THPT Thuận Thành số 2 (2026–2027)",
+    "kind": "midterm",
+    "focus": "mixed",
+    "duration": 45,
+    "totalPoints": 10,
+    "scopeTopicIds": [
+      "chem11-t1",
+      "chem11-t2"
+    ],
+    "topicWeights": {
+      "chem11-t1": 0.625,
+      "chem11-t2": 0.375
+    },
+    "outcomeIds": [
+      "chem11-aq-bronsted-role",
+      "chem11-aq-dissociation",
+      "chem11-aq-electrolyte",
+      "chem11-aq-ph-context",
+      "chem11-aq-ph-simple-solution",
+      "chem11-aq-strong-weak",
+      "chem11-eq-experiment-temperature",
+      "chem11-eq-kc-calculation",
+      "chem11-eq-kc-expression",
+      "chem11-eq-reversible",
+      "chem11-eq-shift-temperature",
+      "chem11-ns-hno3-acid",
+      "chem11-ns-hno3-oxidizing",
+      "chem11-ns-n2-high-temperature-reactions",
+      "chem11-ns-n2-natural",
+      "chem11-ns-nh3-reducing",
+      "chem11-ns-nh3-structure",
+      "chem11-ns-nox-acid-rain"
+    ],
+    "competencyWeights": {
+      "chemical_cognition": 0.7,
+      "chemical_inquiry": 0.1,
+      "chemical_application": 0.2
+    },
+    "difficultyWeights": {
+      "easy": 0.55,
+      "medium": 0.35,
+      "hard": 0.1
+    },
+    "sections": [
+      {
+        "id": "mcq",
+        "title": "Phần A.I. Trắc nghiệm nhiều lựa chọn",
+        "itemCount": 12,
+        "points": 3,
+        "responseType": "multiple_choice"
+      },
+      {
+        "id": "tf",
+        "title": "Phần A.II. Trắc nghiệm Đúng/Sai",
+        "itemCount": 2,
+        "points": 2,
+        "responseType": "true_false_cluster"
+      },
+      {
+        "id": "short",
+        "title": "Phần A.III. Trắc nghiệm trả lời ngắn",
+        "itemCount": 4,
+        "points": 2,
+        "responseType": "short_answer"
+      },
+      {
+        "id": "essay",
+        "title": "Phần B. Tự luận",
+        "itemCount": 3,
+        "points": 3,
+        "responseType": "constructed_response"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "chem11-bn-tt2-2027-gk1-q01",
+      "subjectId": "chemistry",
+      "topicId": "chem11-t1",
+      "questionTypeId": "chem11-qt03",
+      "content": "Cho phản ứng hóa học sau: $\\text{H}_2(\\text{g}) + \\text{Br}_2(\\text{g}) \\rightleftharpoons 2\\text{HBr}(\\text{g})$. Biểu thức hằng số cân bằng ($K_C$) của phản ứng trên là",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Bắc Ninh",
+      "year": 2027,
+      "responseType": "single_choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "chem11-eq-kc-expression"
+      ],
+      "competency": "chemical_cognition",
+      "cognitiveLevel": "remembering",
+      "estimatedSeconds": 45,
+      "options": [
+        "A. $K_C = \\dfrac{2[\\text{HBr}]}{[\\text{Br}_2][\\text{H}_2]}$.",
+        "B. $K_C = \\dfrac{[\\text{HBr}]^2}{[\\text{H}_2][\\text{Br}_2]}$.",
+        "C. $K_C = \\dfrac{[\\text{H}_2][\\text{Br}_2]}{[\\text{HBr}]^2}$.",
+        "D. $K_C = \\dfrac{[\\text{H}_2][\\text{Br}_2]}{2[\\text{HBr}]}$."
+      ],
+      "correctAnswer": "B",
+      "acceptedAnswers": [
+        "B"
+      ],
+      "validatorType": "exact"
+    },
+    {
+      "id": "chem11-bn-tt2-2027-gk1-q02",
+      "subjectId": "chemistry",
+      "topicId": "chem11-t1",
+      "questionTypeId": "chem11-qt08",
+      "content": "Trong phản ứng sau đây: $\\text{H}_2\\text{S}(\\text{aq}) + \\text{H}_2\\text{O} \\rightleftharpoons \\text{HS}^-(\\text{aq}) + \\text{H}_3\\text{O}^+(\\text{aq})$. Chất nào đóng vai trò là acid theo thuyết Brønsted – Lowry?",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Bắc Ninh",
+      "year": 2027,
+      "responseType": "single_choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "chem11-aq-bronsted-role"
+      ],
+      "competency": "chemical_cognition",
+      "cognitiveLevel": "understanding",
+      "estimatedSeconds": 50,
+      "options": [
+        "A. $\\text{H}_2\\text{S}$ và $\\text{H}_2\\text{O}$.",
+        "B. $\\text{H}_2\\text{S}$ và $\\text{H}_3\\text{O}^+$.",
+        "C. $\\text{H}_2\\text{S}$ và $\\text{HS}^-$.",
+        "D. $\\text{H}_2\\text{O}$ và $\\text{H}_3\\text{O}^+$."
+      ],
+      "correctAnswer": "B",
+      "acceptedAnswers": [
+        "B"
+      ],
+      "validatorType": "exact"
+    },
+    {
+      "id": "chem11-bn-tt2-2027-gk1-q03",
+      "subjectId": "chemistry",
+      "topicId": "chem11-t1",
+      "questionTypeId": "chem11-qt05",
+      "content": "Cho cân bằng hóa học: $\\text{PCl}_5(\\text{g}) \\rightleftharpoons \\text{PCl}_3(\\text{g}) + \\text{Cl}_2(\\text{g})$; $\\Delta_r H^\\circ_{298} > 0$.\nCân bằng chuyển dịch theo chiều thuận khi",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Bắc Ninh",
+      "year": 2027,
+      "responseType": "single_choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "chem11-eq-shift-temperature"
+      ],
+      "competency": "chemical_cognition",
+      "cognitiveLevel": "understanding",
+      "estimatedSeconds": 55,
+      "options": [
+        "A. Thêm $\\text{PCl}_3$ vào hệ phản ứng.",
+        "B. Tăng áp suất của hệ phản ứng.",
+        "C. Tăng nhiệt độ của hệ phản ứng.",
+        "D. Thêm $\\text{Cl}_2$ vào hệ phản ứng."
+      ],
+      "correctAnswer": "C",
+      "acceptedAnswers": [
+        "C"
+      ],
+      "validatorType": "exact"
+    },
+    {
+      "id": "chem11-bn-tt2-2027-gk1-q04",
+      "subjectId": "chemistry",
+      "topicId": "chem11-t1",
+      "questionTypeId": "chem11-qt07",
+      "content": "Chất nào sau đây **không** phải chất điện li?",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Bắc Ninh",
+      "year": 2027,
+      "responseType": "single_choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "chem11-aq-electrolyte"
+      ],
+      "competency": "chemical_cognition",
+      "cognitiveLevel": "remembering",
+      "estimatedSeconds": 40,
+      "options": [
+        "A. $\\text{KOH}$.",
+        "B. $\\text{K}_2\\text{SO}_4$.",
+        "C. $\\text{HCl}$.",
+        "D. $\\text{C}_{12}\\text{H}_{22}\\text{O}_{11}$."
+      ],
+      "correctAnswer": "D",
+      "acceptedAnswers": [
+        "D"
+      ],
+      "validatorType": "exact"
+    },
+    {
+      "id": "chem11-bn-tt2-2027-gk1-q05",
+      "subjectId": "chemistry",
+      "topicId": "chem11-t1",
+      "questionTypeId": "chem11-qt07",
+      "content": "Phương trình điện li nào dưới đây viết **không** đúng?",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Bắc Ninh",
+      "year": 2027,
+      "responseType": "single_choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "chem11-aq-dissociation"
+      ],
+      "competency": "chemical_cognition",
+      "cognitiveLevel": "understanding",
+      "estimatedSeconds": 45,
+      "options": [
+        "A. $\\text{HCl} \\to \\text{H}^+ + \\text{Cl}^-$.",
+        "B. $\\text{CH}_3\\text{COOH} \\rightleftharpoons \\text{CH}_3\\text{COO}^- + \\text{H}^+$.",
+        "C. $\\text{NaOH} \\rightleftharpoons \\text{Na}^+ + \\text{OH}^-$.",
+        "D. $\\text{Na}_3\\text{PO}_4 \\to 3\\text{Na}^+ + \\text{PO}_4^{3-}$."
+      ],
+      "correctAnswer": "C",
+      "acceptedAnswers": [
+        "C"
+      ],
+      "validatorType": "exact"
+    },
+    {
+      "id": "chem11-bn-tt2-2027-gk1-q06",
+      "subjectId": "chemistry",
+      "topicId": "chem11-t2",
+      "questionTypeId": "chem11-qt16",
+      "content": "Trong phản ứng: $\\text{N}_2(\\text{g}) + 3\\text{H}_2(\\text{g}) \\overset{\\text{xt},\\,t^\\circ,\\,p}{\\rightleftharpoons} 2\\text{NH}_3(\\text{g})$. $\\text{N}_2$ thể hiện",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Bắc Ninh",
+      "year": 2027,
+      "responseType": "single_choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "chem11-ns-n2-high-temperature-reactions"
+      ],
+      "competency": "chemical_cognition",
+      "cognitiveLevel": "understanding",
+      "estimatedSeconds": 45,
+      "options": [
+        "A. Tính khử.",
+        "B. Tính oxi hóa.",
+        "C. Tính base.",
+        "D. Tính acid."
+      ],
+      "correctAnswer": "B",
+      "acceptedAnswers": [
+        "B"
+      ],
+      "validatorType": "exact"
+    },
+    {
+      "id": "chem11-bn-tt2-2027-gk1-q07",
+      "subjectId": "chemistry",
+      "topicId": "chem11-t2",
+      "questionTypeId": "chem11-qt16",
+      "content": "Cho các hợp chất sau: $\\text{NH}_3$, $\\text{N}_2\\text{O}$, $\\text{NO}_2$, $\\text{HNO}_3$. Số oxi hóa của $\\text{N}$ trong các hợp chất trên lần lượt là",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Bắc Ninh",
+      "year": 2027,
+      "responseType": "single_choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "chem11-ns-n2-high-temperature-reactions"
+      ],
+      "competency": "chemical_cognition",
+      "cognitiveLevel": "understanding",
+      "estimatedSeconds": 50,
+      "options": [
+        "A. $-3$, $+4$, $+1$, $+5$.",
+        "B. $-3$, $+1$, $+4$, $+5$.",
+        "C. $-3$, $+4$, $+2$, $+3$.",
+        "D. $-3$, $+2$, $+4$, $+5$."
+      ],
+      "correctAnswer": "B",
+      "acceptedAnswers": [
+        "B"
+      ],
+      "validatorType": "exact"
+    },
+    {
+      "id": "chem11-bn-tt2-2027-gk1-q08",
+      "subjectId": "chemistry",
+      "topicId": "chem11-t2",
+      "questionTypeId": "chem11-qt17",
+      "content": "Công thức phân tử của ammonia là",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Bắc Ninh",
+      "year": 2027,
+      "responseType": "single_choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "chem11-ns-nh3-structure"
+      ],
+      "competency": "chemical_cognition",
+      "cognitiveLevel": "remembering",
+      "estimatedSeconds": 30,
+      "options": [
+        "A. $\\text{N}_2$.",
+        "B. $\\text{HNO}_3$.",
+        "C. $\\text{NH}_3$.",
+        "D. $\\text{NH}_4^+$."
+      ],
+      "correctAnswer": "C",
+      "acceptedAnswers": [
+        "C"
+      ],
+      "validatorType": "exact"
+    },
+    {
+      "id": "chem11-bn-tt2-2027-gk1-q09",
+      "subjectId": "chemistry",
+      "topicId": "chem11-t2",
+      "questionTypeId": "chem11-qt23",
+      "content": "Tính chất hóa học của $\\text{HNO}_3$ là",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Bắc Ninh",
+      "year": 2027,
+      "responseType": "single_choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "chem11-ns-hno3-acid",
+        "chem11-ns-hno3-oxidizing"
+      ],
+      "competency": "chemical_cognition",
+      "cognitiveLevel": "remembering",
+      "estimatedSeconds": 35,
+      "options": [
+        "A. Tính acid yếu, tính khử.",
+        "B. Tính base, tính oxi hóa mạnh.",
+        "C. Tính acid mạnh, tính oxi hóa mạnh.",
+        "D. Tính acid, tính khử."
+      ],
+      "correctAnswer": "C",
+      "acceptedAnswers": [
+        "C"
+      ],
+      "validatorType": "exact"
+    },
+    {
+      "id": "chem11-bn-tt2-2027-gk1-q10",
+      "subjectId": "chemistry",
+      "topicId": "chem11-t1",
+      "questionTypeId": "chem11-qt09",
+      "content": "Dung dịch nào sau đây có $\\text{pH} > 7$?",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Bắc Ninh",
+      "year": 2027,
+      "responseType": "single_choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "chem11-aq-ph-simple-solution"
+      ],
+      "competency": "chemical_cognition",
+      "cognitiveLevel": "remembering",
+      "estimatedSeconds": 35,
+      "options": [
+        "A. $\\text{NaCl}$.",
+        "B. $\\text{NaOH}$.",
+        "C. $\\text{HNO}_3$.",
+        "D. $\\text{H}_2\\text{SO}_4$."
+      ],
+      "correctAnswer": "B",
+      "acceptedAnswers": [
+        "B"
+      ],
+      "validatorType": "exact"
+    },
+    {
+      "id": "chem11-bn-tt2-2027-gk1-q11",
+      "subjectId": "chemistry",
+      "topicId": "chem11-t2",
+      "questionTypeId": "chem11-qt23",
+      "content": "Cho $\\text{Cu}$ tác dụng với dung dịch $\\text{HNO}_3$ loãng thu được khí X không màu hóa nâu trong không khí. Khí X là",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Bắc Ninh",
+      "year": 2027,
+      "responseType": "single_choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "chem11-ns-hno3-oxidizing"
+      ],
+      "competency": "chemical_cognition",
+      "cognitiveLevel": "remembering",
+      "estimatedSeconds": 40,
+      "options": [
+        "A. $\\text{N}_2$.",
+        "B. $\\text{N}_2\\text{O}$.",
+        "C. $\\text{NO}$.",
+        "D. $\\text{NO}_2$."
+      ],
+      "correctAnswer": "C",
+      "acceptedAnswers": [
+        "C"
+      ],
+      "validatorType": "exact"
+    },
+    {
+      "id": "chem11-bn-tt2-2027-gk1-q12",
+      "subjectId": "chemistry",
+      "topicId": "chem11-t1",
+      "questionTypeId": "chem11-qt01",
+      "content": "Phản ứng nào sau đây là phản ứng thuận nghịch?",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Bắc Ninh",
+      "year": 2027,
+      "responseType": "single_choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "chem11-eq-reversible"
+      ],
+      "competency": "chemical_cognition",
+      "cognitiveLevel": "remembering",
+      "estimatedSeconds": 30,
+      "options": [
+        "A. $\\text{N}_2 + 3\\text{H}_2 \\rightleftharpoons 2\\text{NH}_3$.",
+        "B. $\\text{Fe} + 2\\text{HCl} \\to \\text{FeCl}_2 + \\text{H}_2$.",
+        "C. $\\text{H}_2 + \\text{Cl}_2 \\to 2\\text{HCl}$.",
+        "D. $2\\text{H}_2 + \\text{O}_2 \\to 2\\text{H}_2\\text{O}$."
+      ],
+      "correctAnswer": "A",
+      "acceptedAnswers": [
+        "A"
+      ],
+      "validatorType": "exact"
+    },
+    {
+      "id": "chem11-bn-tt2-2027-gk1-q13",
+      "subjectId": "chemistry",
+      "topicId": "chem11-t1",
+      "questionTypeId": "chem11-qt06",
+      "content": "Cho cân bằng hóa học của phản ứng sau:\n$$2\\text{NO}_2(\\text{g})\\text{ (màu nâu đỏ)} \\rightleftharpoons \\text{N}_2\\text{O}_4(\\text{g})\\text{ (không màu)}\\quad \\Delta H^\\circ_{298} = -58\\text{ kJ}$$",
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "Bắc Ninh",
+      "year": 2027,
+      "responseType": "true_false_cluster",
+      "points": 1,
+      "outcomeIds": [
+        "chem11-eq-experiment-temperature"
+      ],
+      "competency": "chemical_inquiry",
+      "cognitiveLevel": "understanding",
+      "estimatedSeconds": 180,
+      "correctAnswer": "a: Đ; b: Đ; c: S; d: S",
+      "acceptedAnswers": [
+        "a: Đ; b: Đ; c: S; d: S",
+        "ĐĐSS",
+        "DDSS"
+      ],
+      "validatorType": "exact",
+      "answerSchema": {
+        "type": "true-false-cluster",
+        "proofImageRequired": false,
+        "autoCheckMode": "exact",
+        "scoringMode": "per_field",
+        "fieldWeights": {
+          "a": 1,
+          "b": 1,
+          "c": 1,
+          "d": 1
+        },
+        "fields": [
+          {
+            "key": "a",
+            "label": "a) Chiều thuận là quá trình tỏa nhiệt.",
+            "valueType": "choice",
+            "required": true
+          },
+          {
+            "key": "b",
+            "label": "b) Khi hệ đạt trạng thái cân bằng, nếu ngâm vào cốc nước nóng sẽ làm màu hỗn hợp đậm dần lên.",
+            "valueType": "choice",
+            "required": true
+          },
+          {
+            "key": "c",
+            "label": "c) Khi hệ đạt trạng thái cân bằng, nếu ngâm vào cốc nước đá cân bằng dịch chuyển theo chiều nghịch.",
+            "valueType": "choice",
+            "required": true
+          },
+          {
+            "key": "d",
+            "label": "d) Tại trạng thái cân bằng, số mol $\\text{NO}_2$ bằng số mol $\\text{N}_2\\text{O}_4$.",
+            "valueType": "choice",
+            "required": true
+          }
+        ]
+      },
+      "correctFinalAnswer": {
+        "a": "Đ",
+        "b": "Đ",
+        "c": "S",
+        "d": "S"
+      },
+      "acceptedFinalAnswers": [
+        {
+          "a": "Đ",
+          "b": "Đ",
+          "c": "S",
+          "d": "S"
+        },
+        {
+          "a": "D",
+          "b": "D",
+          "c": "S",
+          "d": "S"
+        }
+      ]
+    },
+    {
+      "id": "chem11-bn-tt2-2027-gk1-q14",
+      "subjectId": "chemistry",
+      "topicId": "chem11-t2",
+      "questionTypeId": "chem11-qt21",
+      "content": "Phát biểu nào sau đây là đúng hay sai về mưa acid?",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Bắc Ninh",
+      "year": 2027,
+      "responseType": "true_false_cluster",
+      "points": 1,
+      "outcomeIds": [
+        "chem11-ns-nox-acid-rain"
+      ],
+      "competency": "chemical_application",
+      "cognitiveLevel": "understanding",
+      "estimatedSeconds": 150,
+      "correctAnswer": "a: Đ; b: S; c: Đ; d: Đ",
+      "acceptedAnswers": [
+        "a: Đ; b: S; c: Đ; d: Đ",
+        "ĐSĐĐ",
+        "DSDD"
+      ],
+      "validatorType": "exact",
+      "answerSchema": {
+        "type": "true-false-cluster",
+        "proofImageRequired": false,
+        "autoCheckMode": "exact",
+        "scoringMode": "per_field",
+        "fieldWeights": {
+          "a": 1,
+          "b": 1,
+          "c": 1,
+          "d": 1
+        },
+        "fields": [
+          {
+            "key": "a",
+            "label": "a) Khi nước mưa có pH nhỏ hơn $5,6$ thì gọi là hiện tượng mưa acid.",
+            "valueType": "choice",
+            "required": true
+          },
+          {
+            "key": "b",
+            "label": "b) Hai tác nhân chính gây mưa acid là khí $\\text{NO}_x$ và hơi nước.",
+            "valueType": "choice",
+            "required": true
+          },
+          {
+            "key": "c",
+            "label": "c) Mưa acid gây tác động xấu đối với môi trường, con người và sinh vật.",
+            "valueType": "choice",
+            "required": true
+          },
+          {
+            "key": "d",
+            "label": "d) Mưa acid ảnh hưởng đến sinh vật, ăn mòn công trình xây dựng, kiến trúc bằng đá và kim loại.",
+            "valueType": "choice",
+            "required": true
+          }
+        ]
+      },
+      "correctFinalAnswer": {
+        "a": "Đ",
+        "b": "S",
+        "c": "Đ",
+        "d": "Đ"
+      },
+      "acceptedFinalAnswers": [
+        {
+          "a": "Đ",
+          "b": "S",
+          "c": "Đ",
+          "d": "Đ"
+        },
+        {
+          "a": "D",
+          "b": "S",
+          "c": "D",
+          "d": "D"
+        }
+      ]
+    },
+    {
+      "id": "chem11-bn-tt2-2027-gk1-q15",
+      "subjectId": "chemistry",
+      "topicId": "chem11-t1",
+      "questionTypeId": "chem11-qt09",
+      "content": "Tính pH của dung dịch $\\text{H}_2\\text{SO}_4$ $0,005\\text{ M}$.",
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "Bắc Ninh",
+      "year": 2027,
+      "responseType": "short_answer",
+      "points": 0.5,
+      "outcomeIds": [
+        "chem11-aq-ph-simple-solution"
+      ],
+      "competency": "chemical_cognition",
+      "cognitiveLevel": "application",
+      "estimatedSeconds": 90,
+      "correctAnswer": "2",
+      "acceptedAnswers": [
+        "2"
+      ],
+      "validatorType": "number"
+    },
+    {
+      "id": "chem11-bn-tt2-2027-gk1-q16",
+      "subjectId": "chemistry",
+      "topicId": "chem11-t2",
+      "questionTypeId": "chem11-qt15",
+      "content": "Ở dạng đơn chất, nitrogen chiếm khoảng bao nhiêu phần trăm thể tích của không khí?",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Bắc Ninh",
+      "year": 2027,
+      "responseType": "short_answer",
+      "points": 0.5,
+      "outcomeIds": [
+        "chem11-ns-n2-natural"
+      ],
+      "competency": "chemical_cognition",
+      "cognitiveLevel": "remembering",
+      "estimatedSeconds": 45,
+      "correctAnswer": "78",
+      "acceptedAnswers": [
+        "78"
+      ],
+      "validatorType": "number",
+      "media": [
+        {
+          "id": "chem11-bn-tt2-2027-gk1-air-volume-pie-chart",
+          "type": "diagram",
+          "src": "exams/grade11/chemistry/chem11-bn-tt2-2027-gk1/diagrams/air-volume-pie-chart.webp",
+          "alt": "Biểu đồ tròn thể hiện thành phần thể tích không khí gồm 78% nitrogen, 21% oxygen và khoảng 1% các khí khác",
+          "caption": "Biểu đồ thể tích của không khí",
+          "width": 203,
+          "height": 113
+        }
+      ]
+    },
+    {
+      "id": "chem11-bn-tt2-2027-gk1-q17",
+      "subjectId": "chemistry",
+      "topicId": "chem11-t1",
+      "questionTypeId": "chem11-qt07",
+      "content": "Cho các chất dưới đây: $\\text{HClO}_4$, $\\text{HClO}$, $\\text{HF}$, $\\text{HNO}_3$, $\\text{H}_2\\text{S}$, $\\text{H}_2\\text{SO}_3$, $\\text{NaOH}$, $\\text{NaCl}$, $\\text{CuSO}_4$. Số chất thuộc loại chất điện li mạnh là bao nhiêu?",
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "Bắc Ninh",
+      "year": 2027,
+      "responseType": "short_answer",
+      "points": 0.5,
+      "outcomeIds": [
+        "chem11-aq-strong-weak"
+      ],
+      "competency": "chemical_cognition",
+      "cognitiveLevel": "understanding",
+      "estimatedSeconds": 90,
+      "correctAnswer": "5",
+      "acceptedAnswers": [
+        "5"
+      ],
+      "validatorType": "number"
+    },
+    {
+      "id": "chem11-bn-tt2-2027-gk1-q18",
+      "subjectId": "chemistry",
+      "topicId": "chem11-t1",
+      "questionTypeId": "chem11-qt03",
+      "content": "Cho phản ứng sau ở $430^\\circ\\text{C}$: $\\text{H}_2(\\text{g}) + \\text{I}_2(\\text{g}) \\rightleftharpoons 2\\text{HI}(\\text{g})$. Ở trạng thái cân bằng, nồng độ các chất là: $[\\text{H}_2] = [\\text{I}_2] = 0,107\\text{ M}$; $[\\text{HI}] = 0,786\\text{ M}$. Hằng số cân bằng $K_C$ của phản ứng ở nhiệt độ trên có giá trị là bao nhiêu?",
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "Bắc Ninh",
+      "year": 2027,
+      "responseType": "short_answer",
+      "points": 0.5,
+      "outcomeIds": [
+        "chem11-eq-kc-calculation"
+      ],
+      "competency": "chemical_cognition",
+      "cognitiveLevel": "application",
+      "estimatedSeconds": 120,
+      "correctAnswer": "54",
+      "acceptedAnswers": [
+        "54"
+      ],
+      "validatorType": "number"
+    },
+    {
+      "id": "chem11-bn-tt2-2027-gk1-q19",
+      "subjectId": "chemistry",
+      "topicId": "chem11-t2",
+      "questionTypeId": "chem11-qt18",
+      "content": "**Câu 1 (1,0 điểm).** Hoàn thành chuỗi sơ đồ phản ứng sau, ghi rõ điều kiện phản ứng (nếu có).\n$$\\text{N}_2 \\xrightarrow{(1)} \\text{NH}_3 \\xrightarrow{(2)} \\text{NO} \\xrightarrow{(3)} \\text{NO}_2 \\xrightarrow{(4)} \\text{HNO}_3$$",
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "Bắc Ninh",
+      "year": 2027,
+      "responseType": "constructed_response",
+      "points": 1,
+      "outcomeIds": [
+        "chem11-ns-n2-high-temperature-reactions",
+        "chem11-ns-nh3-reducing",
+        "chem11-ns-nox-acid-rain"
+      ],
+      "competency": "chemical_cognition",
+      "cognitiveLevel": "application",
+      "estimatedSeconds": 240,
+      "correctAnswer": "(1) $\\text{N}_2 + 3\\text{H}_2 \\overset{t^\\circ,\\,p,\\,\\text{xt}}{\\rightleftharpoons} 2\\text{NH}_3$; (2) $4\\text{NH}_3 + 5\\text{O}_2 \\xrightarrow{\\text{Pt},\\,t^\\circ} 4\\text{NO} + 6\\text{H}_2\\text{O}$; (3) $2\\text{NO} + \\text{O}_2 \\to 2\\text{NO}_2$; (4) $4\\text{NO}_2 + \\text{O}_2 + 2\\text{H}_2\\text{O} \\to 4\\text{HNO}_3$ (hoặc $3\\text{NO}_2 + \\text{H}_2\\text{O} \\to 2\\text{HNO}_3 + \\text{NO}$).",
+      "acceptedAnswers": [
+        "(1) N2 + 3H2 ⇌ 2NH3 (t°, p, xt); (2) 4NH3 + 5O2 → 4NO + 6H2O (Pt, t°); (3) 2NO + O2 → 2NO2; (4) 4NO2 + O2 + 2H2O → 4HNO3."
+      ],
+      "validatorType": "manual"
+    },
+    {
+      "id": "chem11-bn-tt2-2027-gk1-q20",
+      "subjectId": "chemistry",
+      "topicId": "chem11-t1",
+      "questionTypeId": "chem11-qt07",
+      "content": "**Câu 2 (1,0 điểm).** Viết phương trình điện li của các chất sau trong nước: $\\text{HNO}_2$, $\\text{Fe}_2(\\text{SO}_4)_3$.",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Bắc Ninh",
+      "year": 2027,
+      "responseType": "constructed_response",
+      "points": 1,
+      "outcomeIds": [
+        "chem11-aq-dissociation"
+      ],
+      "competency": "chemical_cognition",
+      "cognitiveLevel": "understanding",
+      "estimatedSeconds": 120,
+      "correctAnswer": "$\\text{HNO}_2 \\rightleftharpoons \\text{H}^+ + \\text{NO}_2^-$; $\\text{Fe}_2(\\text{SO}_4)_3 \\to 2\\text{Fe}^{3+} + 3\\text{SO}_4^{2-}$.",
+      "acceptedAnswers": [
+        "HNO2 ⇌ H+ + NO2-; Fe2(SO4)3 → 2Fe3+ + 3SO4(2-)."
+      ],
+      "validatorType": "manual"
+    },
+    {
+      "id": "chem11-bn-tt2-2027-gk1-q21",
+      "subjectId": "chemistry",
+      "topicId": "chem11-t1",
+      "questionTypeId": "chem11-qt10",
+      "content": "**Câu 3 (1,0 điểm).** Một mẫu nước thải của nhà máy sản xuất có $\\text{pH} = 4$. Để thải ra ngoài môi trường thì cần phải tăng pH lên từ $5,8$ đến $8,6$ (theo đúng qui định), nhà máy phải dùng vôi sống cho vào nước thải. Để nâng pH của $40\\text{ m}^3$ nước thải từ $4$ lên $7,0$ cần dùng $m$ gam vôi sống. Tìm giá trị của $m$.",
+      "difficulty": "hard",
+      "sourceType": "official_exam",
+      "province": "Bắc Ninh",
+      "year": 2027,
+      "responseType": "constructed_response",
+      "points": 1,
+      "outcomeIds": [
+        "chem11-aq-ph-context"
+      ],
+      "competency": "chemical_application",
+      "cognitiveLevel": "application",
+      "estimatedSeconds": 240,
+      "correctAnswer": "$m = 112\\text{ gam}$.",
+      "acceptedAnswers": [
+        "112 gam",
+        "112 g",
+        "112"
+      ],
+      "validatorType": "manual"
+    }
+  ],
+  "solutions": [
+    {
+      "id": "sol-chem11-bn-tt2-2027-gk1-q01",
+      "questionId": "chem11-bn-tt2-2027-gk1-q01",
+      "recognition": "Biểu thức hằng số cân bằng $K_C$ bằng tích nồng độ sản phẩm chia tích nồng độ chất phản ứng với số mũ là hệ số tỉ lượng.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Lời giải",
+          "explanation": "Với cân bằng $\\text{H}_2(\\text{g}) + \\text{Br}_2(\\text{g}) \\rightleftharpoons 2\\text{HBr}(\\text{g})$, tất cả các chất đều ở thể khí nên: $K_C = \\dfrac{[\\text{HBr}]^2}{[\\text{H}_2][\\text{Br}_2]}$."
+        }
+      ],
+      "finalAnswer": "B"
+    },
+    {
+      "id": "sol-chem11-bn-tt2-2027-gk1-q02",
+      "questionId": "chem11-bn-tt2-2027-gk1-q02",
+      "recognition": "Theo thuyết Brønsted – Lowry, acid là chất cho proton ($\\text{H}^+$).",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Lời giải",
+          "explanation": "Ở chiều thuận, $\\text{H}_2\\text{S}$ cho $\\text{H}^+$ cho $\\text{H}_2\\text{O}$ nên $\\text{H}_2\\text{S}$ là acid. Ở chiều nghịch, $\\text{H}_3\\text{O}^+$ cho $\\text{H}^+$ cho $\\text{HS}^-$ nên $\\text{H}_3\\text{O}^+$ là acid. Vậy các chất đóng vai trò acid là **$\\text{H}_2\\text{S}$ và $\\text{H}_3\\text{O}^+$**."
+        }
+      ],
+      "finalAnswer": "B"
+    },
+    {
+      "id": "sol-chem11-bn-tt2-2027-gk1-q03",
+      "questionId": "chem11-bn-tt2-2027-gk1-q03",
+      "recognition": "Vận dụng nguyên lí chuyển dịch cân bằng Le Chatelier cho phản ứng thu nhiệt ($\\Delta_r H^\\circ_{298} > 0$).",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Lời giải",
+          "explanation": "Phản ứng có $\\Delta_r H^\\circ_{298} > 0$ nên chiều thuận là chiều thu nhiệt. Khi **tăng nhiệt độ**, cân bằng chuyển dịch theo chiều thu nhiệt (chiều thuận). Thêm $\\text{PCl}_3$, thêm $\\text{Cl}_2$ hoặc tăng áp suất (từ $1\\text{ mol}$ khí sang $2\\text{ mol}$ khí) đều làm cân bằng chuyển dịch theo chiều nghịch."
+        }
+      ],
+      "finalAnswer": "C"
+    },
+    {
+      "id": "sol-chem11-bn-tt2-2027-gk1-q04",
+      "questionId": "chem11-bn-tt2-2027-gk1-q04",
+      "recognition": "Acid, base, muối tan là chất điện li; hợp chất cộng hóa trị không phân li thành ion như đường saccharose không điện li.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Lời giải",
+          "explanation": "$\\text{KOH}$ (base), $\\text{K}_2\\text{SO}_4$ (muối) và $\\text{HCl}$ (acid) là các chất điện li. **$\\text{C}_{12}\\text{H}_{22}\\text{O}_{11}$** (saccharose) tan trong nước nhưng không phân li ra ion nên không phải chất điện li."
+        }
+      ],
+      "finalAnswer": "D"
+    },
+    {
+      "id": "sol-chem11-bn-tt2-2027-gk1-q05",
+      "questionId": "chem11-bn-tt2-2027-gk1-q05",
+      "recognition": "Chất điện li mạnh dùng mũi tên một chiều ($\\to$); chất điện li yếu dùng mũi tên thuận nghịch ($\\rightleftharpoons$).",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Lời giải",
+          "explanation": "$\\text{NaOH}$ là base mạnh, thuộc loại chất điện li mạnh nên phải viết mũi tên một chiều: $\\text{NaOH} \\to \\text{Na}^+ + \\text{OH}^-$. Phương án C dùng mũi tên hai chiều ($\\rightleftharpoons$) là viết **không đúng**."
+        }
+      ],
+      "finalAnswer": "C"
+    },
+    {
+      "id": "sol-chem11-bn-tt2-2027-gk1-q06",
+      "questionId": "chem11-bn-tt2-2027-gk1-q06",
+      "recognition": "Xác định vai trò chất oxi hóa/chất khử dựa vào sự thay đổi số oxi hóa của $\\text{N}$.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Lời giải",
+          "explanation": "Trong phản ứng $\\overset{0}{\\text{N}_2} + 3\\text{H}_2 \\rightleftharpoons 2\\overset{-3}{\\text{N}}\\text{H}_3$, số oxi hóa của $\\text{N}$ giảm từ $0$ xuống $-3$ nên $\\text{N}_2$ nhận electron và thể hiện **tính oxi hóa**."
+        }
+      ],
+      "finalAnswer": "B"
+    },
+    {
+      "id": "sol-chem11-bn-tt2-2027-gk1-q07",
+      "questionId": "chem11-bn-tt2-2027-gk1-q07",
+      "recognition": "Quy tắc xác định số oxi hóa: $\\text{H}$ là $+1$, $\\text{O}$ là $-2$, tổng số oxi hóa trong phân tử trung hòa bằng $0$.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Lời giải",
+          "explanation": "Lần lượt tính được số oxi hóa của $\\text{N}$: trong $\\text{NH}_3$ là $-3$; trong $\\text{N}_2\\text{O}$ là $+1$; trong $\\text{NO}_2$ là $+4$; trong $\\text{HNO}_3$ là $+5$. Đáp án đúng là **$-3, +1, +4, +5$**."
+        }
+      ],
+      "finalAnswer": "B"
+    },
+    {
+      "id": "sol-chem11-bn-tt2-2027-gk1-q08",
+      "questionId": "chem11-bn-tt2-2027-gk1-q08",
+      "recognition": "Nhận diện công thức phân tử của ammonia.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Lời giải",
+          "explanation": "Ammonia có công thức phân tử là **$\\text{NH}_3$** ($\\text{N}_2$ là nitrogen, $\\text{HNO}_3$ là nitric acid, $\\text{NH}_4^+$ là ion ammonium)."
+        }
+      ],
+      "finalAnswer": "C"
+    },
+    {
+      "id": "sol-chem11-bn-tt2-2027-gk1-q09",
+      "questionId": "chem11-bn-tt2-2027-gk1-q09",
+      "recognition": "Tính chất hóa học đặc trưng của nitric acid ($\\text{HNO}_3$).",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Lời giải",
+          "explanation": "$\\text{HNO}_3$ là một trong những acid mạnh (phân li hoàn toàn trong nước) và trong phân tử $\\text{N}$ có số oxi hóa cao nhất $+5$ nên thể hiện **tính acid mạnh và tính oxi hóa mạnh**."
+        }
+      ],
+      "finalAnswer": "C"
+    },
+    {
+      "id": "sol-chem11-bn-tt2-2027-gk1-q10",
+      "questionId": "chem11-bn-tt2-2027-gk1-q10",
+      "recognition": "Dung dịch môi trường kiềm (base) có $\\text{pH} > 7$.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Lời giải",
+          "explanation": "$\\text{NaOH}$ là dung dịch base mạnh nên có $\\text{pH} > 7$. $\\text{NaCl}$ có $\\text{pH} = 7$; $\\text{HNO}_3$ và $\\text{H}_2\\text{SO}_4$ là các dung dịch acid nên có $\\text{pH} < 7$."
+        }
+      ],
+      "finalAnswer": "B"
+    },
+    {
+      "id": "sol-chem11-bn-tt2-2027-gk1-q11",
+      "questionId": "chem11-bn-tt2-2027-gk1-q11",
+      "recognition": "Sản phẩm khử phổ biến khi kim loại trung bình/yếu tác dụng với $\\text{HNO}_3$ loãng.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Lời giải",
+          "explanation": "$3\\text{Cu} + 8\\text{HNO}_3\\text{ (loãng)} \\to 3\\text{Cu(NO}_3)_2 + 2\\text{NO}\\uparrow + 4\\text{H}_2\\text{O}$. Khí **$\\text{NO}$** không màu, khi ra không khí bị oxi hóa thành khí $\\text{NO}_2$ màu nâu đỏ: $2\\text{NO} + \\text{O}_2 \\to 2\\text{NO}_2$."
+        }
+      ],
+      "finalAnswer": "C"
+    },
+    {
+      "id": "sol-chem11-bn-tt2-2027-gk1-q12",
+      "questionId": "chem11-bn-tt2-2027-gk1-q12",
+      "recognition": "Phản ứng thuận nghịch xảy ra theo hai chiều ngược nhau trong cùng điều kiện và được biểu diễn bằng mũi tên hai chiều ($\\rightleftharpoons$).",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Lời giải",
+          "explanation": "Phản ứng tổng hợp ammonia **$\\text{N}_2 + 3\\text{H}_2 \\rightleftharpoons 2\\text{NH}_3$** là phản ứng thuận nghịch. Ba phản ứng còn lại là phản ứng một chiều."
+        }
+      ],
+      "finalAnswer": "A"
+    },
+    {
+      "id": "sol-chem11-bn-tt2-2027-gk1-q13",
+      "questionId": "chem11-bn-tt2-2027-gk1-q13",
+      "recognition": "Phân tích ảnh hưởng của nhiệt độ đến cân bằng $\\text{NO}_2$/$\\text{N}_2\\text{O}_4$ và bản chất trạng thái cân bằng động. (Lưu ý đề gốc đánh nhãn ý A, B, C, D thay cho a, b, c, d.)",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Ý a) — Đúng",
+          "explanation": "Phản ứng thuận có $\\Delta H^\\circ_{298} = -58\\text{ kJ} < 0$ nên là quá trình tỏa nhiệt."
+        },
+        {
+          "order": 2,
+          "title": "Ý b) — Đúng",
+          "explanation": "Khi ngâm vào nước nóng (tăng nhiệt độ), cân bằng chuyển dịch theo chiều thu nhiệt (chiều nghịch), tạo thêm khí $\\text{NO}_2$ màu nâu đỏ nên màu hỗn hợp đậm dần lên."
+        },
+        {
+          "order": 3,
+          "title": "Ý c) — Sai",
+          "explanation": "Khi ngâm vào nước đá (giảm nhiệt độ), cân bằng chuyển dịch theo chiều tỏa nhiệt (**chiều thuận**), tạo thêm $\\text{N}_2\\text{O}_4$ không màu nên màu nhạt dần, không phải chiều nghịch."
+        },
+        {
+          "order": 4,
+          "title": "Ý d) — Sai",
+          "explanation": "Tại trạng thái cân bằng, tốc độ phản ứng thuận bằng tốc độ phản ứng nghịch và số mol (nồng độ) các chất không đổi theo thời gian, nhưng không nhất thiết $n_{\\text{NO}_2} = n_{\\text{N}_2\\text{O}_4}$."
+        }
+      ],
+      "finalAnswer": "a: Đ; b: Đ; c: S; d: S"
+    },
+    {
+      "id": "sol-chem11-bn-tt2-2027-gk1-q14",
+      "questionId": "chem11-bn-tt2-2027-gk1-q14",
+      "recognition": "Khái niệm, nguyên nhân và tác hại của mưa acid. (Lưu ý đề gốc in lặp chữ \"về về\" ở câu dẫn và đánh nhãn A, B, C, D thay cho a, b, c, d.)",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Ý a) — Đúng",
+          "explanation": "Nước mưa bình thường hòa tan $\\text{CO}_2$ có $\\text{pH} \\approx 5,6$; khi nước mưa có $\\text{pH} < 5,6$ được gọi là mưa acid."
+        },
+        {
+          "order": 2,
+          "title": "Ý b) — Sai",
+          "explanation": "Hai tác nhân chính gây mưa acid là khí **$\\text{SO}_2$ và $\\text{NO}_x$** (kết hợp với $\\text{O}_2$ và hơi nước tạo $\\text{H}_2\\text{SO}_4$, $\\text{HNO}_3$), không phải $\\text{NO}_x$ và hơi nước."
+        },
+        {
+          "order": 3,
+          "title": "Ý c) — Đúng",
+          "explanation": "Mưa acid làm chua đất, ô nhiễm nguồn nước, ảnh hưởng xấu đến sức khỏe con người và hệ sinh thái."
+        },
+        {
+          "order": 4,
+          "title": "Ý d) — Đúng",
+          "explanation": "Acid trong nước mưa gây hại sinh vật và ăn mòn các công trình xây dựng, tượng đá ($\\text{CaCO}_3$), cầu đường và kết cấu kim loại."
+        }
+      ],
+      "finalAnswer": "a: Đ; b: S; c: Đ; d: Đ"
+    },
+    {
+      "id": "sol-chem11-bn-tt2-2027-gk1-q15",
+      "questionId": "chem11-bn-tt2-2027-gk1-q15",
+      "recognition": "Tính pH của dung dịch acid mạnh hai nấc $\\text{H}_2\\text{SO}_4$ loãng.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Lời giải",
+          "explanation": "$\\text{H}_2\\text{SO}_4 \\to 2\\text{H}^+ + \\text{SO}_4^{2-}$.\nNồng độ ion $\\text{H}^+$: $[\\text{H}^+] = 2 \\times 0,005 = 0,01 = 10^{-2}\\text{ M}$.\nSuy ra $\\text{pH} = -\\log[\\text{H}^+] = -\\log(10^{-2}) = 2$."
+        }
+      ],
+      "finalAnswer": "2"
+    },
+    {
+      "id": "sol-chem11-bn-tt2-2027-gk1-q16",
+      "questionId": "chem11-bn-tt2-2027-gk1-q16",
+      "recognition": "Thành phần phần trăm thể tích của khí nitrogen trong không khí khô.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Lời giải",
+          "explanation": "Quan sát biểu đồ thể tích không khí và theo kiến thức thực tế, ở dạng đơn chất khí $\\text{N}_2$ chiếm khoảng **$78\\%$** thể tích không khí ($\\text{O}_2$ chiếm khoảng $21\\%$, còn lại là các khí khác)."
+        }
+      ],
+      "finalAnswer": "78"
+    },
+    {
+      "id": "sol-chem11-bn-tt2-2027-gk1-q17",
+      "questionId": "chem11-bn-tt2-2027-gk1-q17",
+      "recognition": "Phân loại chất điện li mạnh (acid mạnh, base mạnh, hầu hết các muối tan) và chất điện li yếu (acid yếu, base yếu).",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Lời giải",
+          "explanation": "Các chất điện li mạnh gồm **$5$ chất**: $\\text{HClO}_4$, $\\text{HNO}_3$ (acid mạnh); $\\text{NaOH}$ (base mạnh); $\\text{NaCl}$, $\\text{CuSO}_4$ (muối tan).\nCác chất điện li yếu gồm $4$ chất: $\\text{HClO}$, $\\text{HF}$, $\\text{H}_2\\text{S}$, $\\text{H}_2\\text{SO}_3$ (acid yếu)."
+        }
+      ],
+      "finalAnswer": "5"
+    },
+    {
+      "id": "sol-chem11-bn-tt2-2027-gk1-q18",
+      "questionId": "chem11-bn-tt2-2027-gk1-q18",
+      "recognition": "Thay nồng độ các chất ở trạng thái cân bằng vào biểu thức $K_C$. (Lưu ý đề gốc không ghi yêu cầu làm tròn, đáp án chính thức làm tròn đến hàng đơn vị.)",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Lời giải",
+          "explanation": "$K_C = \\dfrac{[\\text{HI}]^2}{[\\text{H}_2][\\text{I}_2]} = \\dfrac{0,786^2}{0,107 \\times 0,107} = \\dfrac{0,617796}{0,011449} \\approx 53,96 \\approx 54$."
+        }
+      ],
+      "finalAnswer": "54"
+    },
+    {
+      "id": "sol-chem11-bn-tt2-2027-gk1-q19",
+      "questionId": "chem11-bn-tt2-2027-gk1-q19",
+      "recognition": "Chuỗi chuyển hóa các hợp chất quan trọng của nitrogen: $\\text{N}_2 \\to \\text{NH}_3 \\to \\text{NO} \\to \\text{NO}_2 \\to \\text{HNO}_3$.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Phương trình (1) — 0,25 điểm",
+          "explanation": "$\\text{N}_2 + 3\\text{H}_2 \\overset{t^\\circ,\\,p,\\,\\text{xt}}{\\rightleftharpoons} 2\\text{NH}_3$ (xúc tác thường dùng là bột $\\text{Fe}$)."
+        },
+        {
+          "order": 2,
+          "title": "Phương trình (2) — 0,25 điểm",
+          "explanation": "$4\\text{NH}_3 + 5\\text{O}_2 \\xrightarrow{\\text{Pt},\\,t^\\circ} 4\\text{NO} + 6\\text{H}_2\\text{O}$."
+        },
+        {
+          "order": 3,
+          "title": "Phương trình (3) — 0,25 điểm",
+          "explanation": "$2\\text{NO} + \\text{O}_2 \\to 2\\text{NO}_2$ (xảy ra ở điều kiện thường)."
+        },
+        {
+          "order": 4,
+          "title": "Phương trình (4) — 0,25 điểm",
+          "explanation": "$4\\text{NO}_2 + \\text{O}_2 + 2\\text{H}_2\\text{O} \\to 4\\text{HNO}_3$ (hoặc chấp nhận $3\\text{NO}_2 + \\text{H}_2\\text{O} \\to 2\\text{HNO}_3 + \\text{NO}$)."
+        }
+      ],
+      "finalAnswer": "(1) $\\text{N}_2 + 3\\text{H}_2 \\overset{t^\\circ,\\,p,\\,\\text{xt}}{\\rightleftharpoons} 2\\text{NH}_3$; (2) $4\\text{NH}_3 + 5\\text{O}_2 \\xrightarrow{\\text{Pt},\\,t^\\circ} 4\\text{NO} + 6\\text{H}_2\\text{O}$; (3) $2\\text{NO} + \\text{O}_2 \\to 2\\text{NO}_2$; (4) $4\\text{NO}_2 + \\text{O}_2 + 2\\text{H}_2\\text{O} \\to 4\\text{HNO}_3$.",
+      "rubric": [
+        {
+          "id": "bntt2-27-19-1",
+          "description": "Viết, cân bằng đúng phương trình (1) và ghi đủ điều kiện (t°, p, xt)",
+          "points": 0.25,
+          "evidence": [
+            "N2 + 3H2",
+            "2NH3",
+            "xt"
+          ]
+        },
+        {
+          "id": "bntt2-27-19-2",
+          "description": "Viết, cân bằng đúng phương trình (2) và ghi đủ điều kiện (Pt, t°)",
+          "points": 0.25,
+          "evidence": [
+            "4NH3 + 5O2",
+            "4NO + 6H2O",
+            "Pt"
+          ]
+        },
+        {
+          "id": "bntt2-27-19-3",
+          "description": "Viết, cân bằng đúng phương trình (3): 2NO + O2 → 2NO2",
+          "points": 0.25,
+          "evidence": [
+            "2NO + O2",
+            "2NO2"
+          ]
+        },
+        {
+          "id": "bntt2-27-19-4",
+          "description": "Viết, cân bằng đúng phương trình (4): 4NO2 + O2 + 2H2O → 4HNO3 (hoặc 3NO2 + H2O → 2HNO3 + NO)",
+          "points": 0.25,
+          "evidence": [
+            "HNO3",
+            "NO2",
+            "H2O"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sol-chem11-bn-tt2-2027-gk1-q20",
+      "questionId": "chem11-bn-tt2-2027-gk1-q20",
+      "recognition": "Phân biệt chất điện li yếu ($\\text{HNO}_2$, mũi tên $\\rightleftharpoons$) và chất điện li mạnh ($\\text{Fe}_2(\\text{SO}_4)_3$, mũi tên $\\to$).",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Phương trình điện li của HNO₂ — 0,50 điểm",
+          "explanation": "$\\text{HNO}_2$ là acid yếu (chất điện li yếu) nên phân li không hoàn toàn:\n$$\\text{HNO}_2 \\rightleftharpoons \\text{H}^+ + \\text{NO}_2^-$$"
+        },
+        {
+          "order": 2,
+          "title": "Phương trình điện li của Fe₂(SO₄)₃ — 0,50 điểm",
+          "explanation": "$\\text{Fe}_2(\\text{SO}_4)_3$ là muối tan (chất điện li mạnh) nên phân li hoàn toàn:\n$$\\text{Fe}_2(\\text{SO}_4)_3 \\to 2\\text{Fe}^{3+} + 3\\text{SO}_4^{2-}$$"
+        }
+      ],
+      "finalAnswer": "$\\text{HNO}_2 \\rightleftharpoons \\text{H}^+ + \\text{NO}_2^-$; $\\text{Fe}_2(\\text{SO}_4)_3 \\to 2\\text{Fe}^{3+} + 3\\text{SO}_4^{2-}$.",
+      "rubric": [
+        {
+          "id": "bntt2-27-20-1",
+          "description": "Viết đúng phương trình điện li của HNO₂ (dùng mũi tên hai chiều ⇌)",
+          "points": 0.5,
+          "evidence": [
+            "HNO2",
+            "H+",
+            "NO2-"
+          ]
+        },
+        {
+          "id": "bntt2-27-20-2",
+          "description": "Viết đúng và cân bằng điện tích phương trình điện li của Fe₂(SO₄)₃ (dùng mũi tên một chiều →)",
+          "points": 0.5,
+          "evidence": [
+            "Fe2(SO4)3",
+            "2Fe3+",
+            "3SO4"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sol-chem11-bn-tt2-2027-gk1-q21",
+      "questionId": "chem11-bn-tt2-2027-gk1-q21",
+      "recognition": "Tính số mol $\\text{H}^+$ cần trung hòa để nâng $\\text{pH}$ từ $4$ lên $7,0$ rồi tính khối lượng vôi sống $\\text{CaO}$. (Lưu ý đề gốc có dấu nháy ngược dư ở cụm \"vôi `sống\".)",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Tính số mol H⁺ và viết phương trình phản ứng — 0,50 điểm",
+          "explanation": "Đổi thể tích nước thải: $V = 40\\text{ m}^3 = 40\\,000\\text{ L}$.\nỞ $\\text{pH} = 4 \\Rightarrow [\\text{H}^+] = 10^{-4}\\text{ M}$, suy ra $n_{\\text{H}^+} = 40\\,000 \\times 10^{-4} = 4\\text{ mol}$ (tính chính xác đến $\\text{pH} = 7,0$ là $40\\,000 \\times (10^{-4} - 10^{-7}) = 3,996\\text{ mol} \\approx 4\\text{ mol}$).\nCác phương trình phản ứng:\n$$\\text{CaO} + \\text{H}_2\\text{O} \\to \\text{Ca(OH)}_2$$\n$$\\text{Ca(OH)}_2 + 2\\text{H}^+ \\to \\text{Ca}^{2+} + 2\\text{H}_2\\text{O}$$"
+        },
+        {
+          "order": 2,
+          "title": "Tính khối lượng vôi sống m — 0,50 điểm",
+          "explanation": "Theo phương trình phản ứng: $n_{\\text{CaO}} = n_{\\text{Ca(OH)}_2} = \\dfrac{1}{2}n_{\\text{H}^+} = \\dfrac{4}{2} = 2\\text{ mol}$.\nKhối lượng vôi sống cần dùng (theo đáp án chính thức Mã 3003): $m = 2 \\times (40 + 16) = 112\\text{ gam}$."
+        }
+      ],
+      "finalAnswer": "$m = 112\\text{ gam}$.",
+      "rubric": [
+        {
+          "id": "bntt2-27-21-1",
+          "description": "Tính đúng n(H⁺) = 4 mol và viết đúng hai phương trình CaO + H₂O → Ca(OH)₂; Ca(OH)₂ + 2H⁺ → Ca²⁺ + 2H₂O",
+          "points": 0.5,
+          "evidence": [
+            "4 mol",
+            "CaO + H2O",
+            "Ca(OH)2",
+            "2H+"
+          ]
+        },
+        {
+          "id": "bntt2-27-21-2",
+          "description": "Tính đúng khối lượng vôi sống m = 112 gam",
+          "points": 0.5,
+          "evidence": [
+            "112 gam",
+            "112 g",
+            "112"
+          ]
+        }
+      ]
+    }
+  ]
+}

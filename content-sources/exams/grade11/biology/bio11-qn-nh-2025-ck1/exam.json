@@ -1,0 +1,1270 @@
+{
+  "schemaVersion": "1.0.0",
+  "exam": {
+    "id": "bio11-qn-nh-2025-ck1",
+    "title": "Đề kiểm tra cuối Học kỳ I",
+    "duration": 45,
+    "kind": "final",
+    "focus": "mixed",
+    "semester": 1,
+    "province": "Quảng Nam",
+    "sourceOrganization": "Trường THPT Nguyễn Huệ",
+    "academicYear": "2024–2025",
+    "formCode": "401",
+    "seriesOrder": 8,
+    "blueprintId": "bio11-blueprint-qn-nh-2025-ck1",
+    "instructions": [
+      "Đề kiểm tra cuối Học kỳ I năm học 2024–2025 – Trường THPT Nguyễn Huệ, Quảng Nam (Mã đề 401).",
+      "Phần I.1 (4,0 điểm): 12 câu trắc nghiệm nhiều lựa chọn (1/3 điểm/câu).",
+      "Phần I.2 (2,0 điểm): 2 câu Đúng/Sai (1,0đ/câu; theo ma trận gốc: 1 ý 0,1đ – 2 ý 0,25đ – 3 ý 0,5đ – 4 ý 1,0đ).",
+      "Phần I.3 (1,0 điểm): 4 câu trả lời ngắn (0,25đ/câu).",
+      "Phần II (3,0 điểm): 3 câu tự luận (1,0đ/câu) kèm thang điểm chấm chi tiết (HDC chính thức)."
+    ],
+    "subjectId": "biology",
+    "scopeTopicIds": [
+      "bio11-t01"
+    ],
+    "totalPoints": 10,
+    "resultReleasePolicy": "after_submit",
+    "assessmentVersion": "1.0.0",
+    "examOrigin": "official_reference",
+    "sourceDocuments": [
+      {
+        "id": "page-1",
+        "label": "Trang 1",
+        "path": "exams/grade11/biology/bio11-qn-nh-2025-ck1/page-1.webp",
+        "kind": "exam_page",
+        "pageNumber": 1
+      },
+      {
+        "id": "page-2",
+        "label": "Trang 2",
+        "path": "exams/grade11/biology/bio11-qn-nh-2025-ck1/page-2.webp",
+        "kind": "exam_page",
+        "pageNumber": 2
+      }
+    ],
+    "questionIds": [
+      "bio11-qn-nh-2025-ck1-q01",
+      "bio11-qn-nh-2025-ck1-q02",
+      "bio11-qn-nh-2025-ck1-q03",
+      "bio11-qn-nh-2025-ck1-q04",
+      "bio11-qn-nh-2025-ck1-q05",
+      "bio11-qn-nh-2025-ck1-q06",
+      "bio11-qn-nh-2025-ck1-q07",
+      "bio11-qn-nh-2025-ck1-q08",
+      "bio11-qn-nh-2025-ck1-q09",
+      "bio11-qn-nh-2025-ck1-q10",
+      "bio11-qn-nh-2025-ck1-q11",
+      "bio11-qn-nh-2025-ck1-q12",
+      "bio11-qn-nh-2025-ck1-q13",
+      "bio11-qn-nh-2025-ck1-q14",
+      "bio11-qn-nh-2025-ck1-q15",
+      "bio11-qn-nh-2025-ck1-q16",
+      "bio11-qn-nh-2025-ck1-q17",
+      "bio11-qn-nh-2025-ck1-q18",
+      "bio11-qn-nh-2025-ck1-q19",
+      "bio11-qn-nh-2025-ck1-q20",
+      "bio11-qn-nh-2025-ck1-q21"
+    ],
+    "dataSource": "r2",
+    "externalDataPath": "exams/grade11/biology/bio11-qn-nh-2025-ck1/exam.json",
+    "createdAt": "2026-12-29T14:30:00.000Z"
+  },
+  "blueprint": {
+    "id": "bio11-blueprint-qn-nh-2025-ck1",
+    "subjectId": "biology",
+    "title": "Đề kiểm tra cuối Học kỳ I – Trường THPT Nguyễn Huệ, Quảng Nam (2024–2025)",
+    "kind": "final",
+    "focus": "mixed",
+    "semester": 1,
+    "duration": 45,
+    "totalPoints": 10,
+    "scopeTopicIds": [
+      "bio11-t01"
+    ],
+    "topicWeights": {
+      "bio11-t01": 1
+    },
+    "outcomeIds": [
+      "out-bio11-11",
+      "out-bio11-13",
+      "out-bio11-14",
+      "out-bio11-15",
+      "out-bio11-17",
+      "out-bio11-18",
+      "out-bio11-19"
+    ],
+    "competencyWeights": {
+      "biological_cognition": 0.675,
+      "biological_inquiry": 0.025,
+      "biological_application": 0.3
+    },
+    "difficultyWeights": {
+      "easy": 0.4,
+      "medium": 0.5,
+      "hard": 0.1
+    },
+    "sections": [
+      {
+        "id": "mcq",
+        "title": "Phần I.1. Trắc nghiệm nhiều lựa chọn",
+        "itemCount": 12,
+        "points": 4,
+        "responseType": "multiple_choice"
+      },
+      {
+        "id": "tf",
+        "title": "Phần I.2. Trắc nghiệm Đúng/Sai",
+        "itemCount": 2,
+        "points": 2,
+        "responseType": "true_false_cluster"
+      },
+      {
+        "id": "short",
+        "title": "Phần I.3. Trả lời ngắn",
+        "itemCount": 4,
+        "points": 1,
+        "responseType": "short_answer"
+      },
+      {
+        "id": "essay",
+        "title": "Phần II. Tự luận",
+        "itemCount": 3,
+        "points": 3,
+        "responseType": "constructed_response"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "bio11-qn-nh-2025-ck1-q01",
+      "subjectId": "biology",
+      "topicId": "bio11-t01",
+      "questionTypeId": "bio11-qt15",
+      "content": "Chức năng chính của mao mạch trong hệ tuần hoàn động vật là gì?",
+      "options": [
+        "A. Vận chuyển máu về tim.",
+        "B. Tránh mất nhiệt khi máu lưu thông.",
+        "C. Trao đổi chất và khí giữa máu và tế bào.",
+        "D. Tăng áp lực máu để đẩy máu đi xa."
+      ],
+      "responseType": "single_choice",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Quảng Nam",
+      "year": 2024,
+      "correctAnswer": "C",
+      "acceptedAnswers": [
+        "C"
+      ],
+      "validatorType": "exact",
+      "points": 0.3333333333333333,
+      "outcomeIds": [
+        "out-bio11-15"
+      ],
+      "competency": "biological_cognition",
+      "cognitiveLevel": "recognition",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "bio11-qn-nh-2025-ck1-q02",
+      "subjectId": "biology",
+      "topicId": "bio11-t01",
+      "questionTypeId": "bio11-qt17",
+      "content": "Miễn dịch đặc hiệu thực chất là",
+      "options": [
+        "A. phản ứng giữa bạch cầu với kháng nguyên.",
+        "B. phản ứng sinh ra các protein ức chế sự sinh sản của mầm bệnh.",
+        "C. phản ứng giữa tế bào miễn dịch, kháng thể với kháng nguyên.",
+        "D. phản ứng viêm khi một vùng nào đó của cơ thể bị thương."
+      ],
+      "responseType": "single_choice",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Quảng Nam",
+      "year": 2024,
+      "correctAnswer": "C",
+      "acceptedAnswers": [
+        "C"
+      ],
+      "validatorType": "exact",
+      "points": 0.3333333333333333,
+      "outcomeIds": [
+        "out-bio11-17"
+      ],
+      "competency": "biological_cognition",
+      "cognitiveLevel": "recognition",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "bio11-qn-nh-2025-ck1-q03",
+      "subjectId": "biology",
+      "topicId": "bio11-t01",
+      "questionTypeId": "bio11-qt13",
+      "content": "Trong hệ tiêu hóa của người, dưới tác động của enzyme tiêu hóa, protein được biến đổi thành chất nào sau đây?",
+      "options": [
+        "A. Amino acid.",
+        "B. Acid béo.",
+        "C. Glycerol.",
+        "D. Glucose."
+      ],
+      "responseType": "single_choice",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Quảng Nam",
+      "year": 2024,
+      "correctAnswer": "A",
+      "acceptedAnswers": [
+        "A"
+      ],
+      "validatorType": "exact",
+      "points": 0.3333333333333333,
+      "outcomeIds": [
+        "out-bio11-13"
+      ],
+      "competency": "biological_cognition",
+      "cognitiveLevel": "recognition",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "bio11-qn-nh-2025-ck1-q04",
+      "subjectId": "biology",
+      "topicId": "bio11-t01",
+      "questionTypeId": "bio11-qt14",
+      "content": "Ở chim, quá trình trao đổi khí diễn ra hiệu quả nhờ cấu trúc nào?",
+      "options": [
+        "A. Hệ thống ống khí.",
+        "B. Da và phổi.",
+        "C. Phổi.",
+        "D. Túi khí và phổi."
+      ],
+      "responseType": "single_choice",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Quảng Nam",
+      "year": 2024,
+      "correctAnswer": "D",
+      "acceptedAnswers": [
+        "D"
+      ],
+      "validatorType": "exact",
+      "points": 0.3333333333333333,
+      "outcomeIds": [
+        "out-bio11-14"
+      ],
+      "competency": "biological_cognition",
+      "cognitiveLevel": "recognition",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "bio11-qn-nh-2025-ck1-q05",
+      "subjectId": "biology",
+      "topicId": "bio11-t01",
+      "questionTypeId": "bio11-qt11",
+      "content": "Cường độ hô hấp cao nhất ở cơ quan nào sau đây?",
+      "options": [
+        "A. Cành cây trưởng thành.",
+        "B. Lá già.",
+        "C. Hạt đang nảy mầm.",
+        "D. Hạt khô."
+      ],
+      "responseType": "single_choice",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Quảng Nam",
+      "year": 2024,
+      "correctAnswer": "C",
+      "acceptedAnswers": [
+        "C"
+      ],
+      "validatorType": "exact",
+      "points": 0.3333333333333333,
+      "outcomeIds": [
+        "out-bio11-11"
+      ],
+      "competency": "biological_cognition",
+      "cognitiveLevel": "recognition",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "bio11-qn-nh-2025-ck1-q06",
+      "subjectId": "biology",
+      "topicId": "bio11-t01",
+      "questionTypeId": "bio11-qt14",
+      "content": "Loại động vật nào sau đây hô hấp qua hệ thống ống khí?",
+      "options": [
+        "A. Lưỡng cư.",
+        "B. Chim.",
+        "C. Cá.",
+        "D. Côn trùng."
+      ],
+      "responseType": "single_choice",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Quảng Nam",
+      "year": 2024,
+      "correctAnswer": "D",
+      "acceptedAnswers": [
+        "D"
+      ],
+      "validatorType": "exact",
+      "points": 0.3333333333333333,
+      "outcomeIds": [
+        "out-bio11-14"
+      ],
+      "competency": "biological_cognition",
+      "cognitiveLevel": "recognition",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "bio11-qn-nh-2025-ck1-q07",
+      "subjectId": "biology",
+      "topicId": "bio11-t01",
+      "questionTypeId": "bio11-qt15",
+      "content": "Tim của loài nào dưới đây có cấu tạo 4 ngăn hoàn chỉnh?",
+      "options": [
+        "A. Bò sát (trừ cá sấu).",
+        "B. Thú.",
+        "C. Cá chép.",
+        "D. Lưỡng cư."
+      ],
+      "responseType": "single_choice",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Quảng Nam",
+      "year": 2024,
+      "correctAnswer": "B",
+      "acceptedAnswers": [
+        "B"
+      ],
+      "validatorType": "exact",
+      "points": 0.3333333333333333,
+      "outcomeIds": [
+        "out-bio11-15"
+      ],
+      "competency": "biological_cognition",
+      "cognitiveLevel": "recognition",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "bio11-qn-nh-2025-ck1-q08",
+      "subjectId": "biology",
+      "topicId": "bio11-t01",
+      "questionTypeId": "bio11-qt13",
+      "content": "Động vật nào sau đây có hệ tiêu hóa dạng túi?",
+      "options": [
+        "A. Thủy tức.",
+        "B. Giun đất.",
+        "C. Cào cào.",
+        "D. Chuột túi."
+      ],
+      "responseType": "single_choice",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Quảng Nam",
+      "year": 2024,
+      "correctAnswer": "A",
+      "acceptedAnswers": [
+        "A"
+      ],
+      "validatorType": "exact",
+      "points": 0.3333333333333333,
+      "outcomeIds": [
+        "out-bio11-13"
+      ],
+      "competency": "biological_cognition",
+      "cognitiveLevel": "recognition",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "bio11-qn-nh-2025-ck1-q09",
+      "subjectId": "biology",
+      "topicId": "bio11-t01",
+      "questionTypeId": "bio11-qt15",
+      "content": "Trong hệ mạch của thú, vận tốc máu lớn nhất ở",
+      "options": [
+        "A. mao mạch.",
+        "B. động mạch chủ.",
+        "C. tiểu tĩnh mạch.",
+        "D. tiểu động mạch."
+      ],
+      "responseType": "single_choice",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Quảng Nam",
+      "year": 2024,
+      "correctAnswer": "B",
+      "acceptedAnswers": [
+        "B"
+      ],
+      "validatorType": "exact",
+      "points": 0.3333333333333333,
+      "outcomeIds": [
+        "out-bio11-15"
+      ],
+      "competency": "biological_cognition",
+      "cognitiveLevel": "recognition",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "bio11-qn-nh-2025-ck1-q10",
+      "subjectId": "biology",
+      "topicId": "bio11-t01",
+      "questionTypeId": "bio11-qt11",
+      "content": "Giai đoạn đường phân diễn ra ở đâu?",
+      "options": [
+        "A. Ti thể.",
+        "B. Nhân.",
+        "C. Lục lạp.",
+        "D. Tế bào chất."
+      ],
+      "responseType": "single_choice",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Quảng Nam",
+      "year": 2024,
+      "correctAnswer": "D",
+      "acceptedAnswers": [
+        "D"
+      ],
+      "validatorType": "exact",
+      "points": 0.3333333333333333,
+      "outcomeIds": [
+        "out-bio11-11"
+      ],
+      "competency": "biological_cognition",
+      "cognitiveLevel": "recognition",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "bio11-qn-nh-2025-ck1-q11",
+      "subjectId": "biology",
+      "topicId": "bio11-t01",
+      "questionTypeId": "bio11-qt15",
+      "content": "Đặc điểm nổi bật của hệ tuần hoàn kín là gì?",
+      "options": [
+        "A. Máu chảy trong hệ thống mạch kín và không trộn lẫn với dịch mô.",
+        "B. Máu chảy lẫn với dịch mô trong toàn bộ cơ thể.",
+        "C. Máu di chuyển nhờ sự co bóp của cơ bắp, không có tim.",
+        "D. Máu chảy tự do trong khoang cơ thể và tiếp xúc trực tiếp với các tế bào."
+      ],
+      "responseType": "single_choice",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Quảng Nam",
+      "year": 2024,
+      "correctAnswer": "A",
+      "acceptedAnswers": [
+        "A"
+      ],
+      "validatorType": "exact",
+      "points": 0.3333333333333333,
+      "outcomeIds": [
+        "out-bio11-15"
+      ],
+      "competency": "biological_cognition",
+      "cognitiveLevel": "recognition",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "bio11-qn-nh-2025-ck1-q12",
+      "subjectId": "biology",
+      "topicId": "bio11-t01",
+      "questionTypeId": "bio11-qt13",
+      "content": "Enzyme nào dưới đây có trong nước bọt giúp thủy phân tinh bột trong thức ăn thành đường maltose?",
+      "options": [
+        "A. Enzyme amylase.",
+        "B. Enzyme pepsin.",
+        "C. Enzyme lactase.",
+        "D. Enzyme sucrase."
+      ],
+      "responseType": "single_choice",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Quảng Nam",
+      "year": 2024,
+      "correctAnswer": "A",
+      "acceptedAnswers": [
+        "A"
+      ],
+      "validatorType": "exact",
+      "points": 0.3333333333333333,
+      "outcomeIds": [
+        "out-bio11-13"
+      ],
+      "competency": "biological_cognition",
+      "cognitiveLevel": "recognition",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "bio11-qn-nh-2025-ck1-q13",
+      "subjectId": "biology",
+      "topicId": "bio11-t01",
+      "questionTypeId": "bio11-qt11",
+      "content": "Khi nói về mối quan hệ giữa hô hấp và các yếu tố môi trường, nhận định nào sau đây là Đúng hay Sai?",
+      "responseType": "true_false_cluster",
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "Quảng Nam",
+      "year": 2024,
+      "correctAnswer": "ĐĐSS",
+      "acceptedAnswers": [
+        "ĐĐSS",
+        "DDSS"
+      ],
+      "validatorType": "exact",
+      "points": 1,
+      "outcomeIds": [
+        "out-bio11-11"
+      ],
+      "competency": "biological_cognition",
+      "cognitiveLevel": "understanding",
+      "estimatedSeconds": 120,
+      "answerSchema": {
+        "type": "true-false-cluster",
+        "proofImageRequired": false,
+        "autoCheckMode": "exact",
+        "scoringMode": "per_field",
+        "fields": [
+          {
+            "key": "a",
+            "label": "a) Nhiệt độ tăng đến nhiệt độ tối ưu thì cường độ hô hấp tăng.",
+            "valueType": "choice",
+            "required": true
+          },
+          {
+            "key": "b",
+            "label": "b) Trong giới hạn nhất định, cường độ hô hấp tỉ lệ thuận với hàm lượng nước.",
+            "valueType": "choice",
+            "required": true
+          },
+          {
+            "key": "c",
+            "label": "c) Cường độ hô hấp tỉ lệ thuận với nồng độ $\\text{CO}_2$.",
+            "valueType": "choice",
+            "required": true
+          },
+          {
+            "key": "d",
+            "label": "d) Cường độ hô hấp tỉ lệ nghịch với nồng độ $\\text{O}_2$.",
+            "valueType": "choice",
+            "required": true
+          }
+        ],
+        "fieldWeights": {
+          "a": 1,
+          "b": 1,
+          "c": 1,
+          "d": 1
+        }
+      },
+      "correctFinalAnswer": {
+        "a": "Đ",
+        "b": "Đ",
+        "c": "S",
+        "d": "S"
+      },
+      "acceptedFinalAnswers": [
+        {
+          "a": "Đ",
+          "b": "Đ",
+          "c": "S",
+          "d": "S"
+        },
+        {
+          "a": "D",
+          "b": "D",
+          "c": "S",
+          "d": "S"
+        }
+      ]
+    },
+    {
+      "id": "bio11-qn-nh-2025-ck1-q14",
+      "subjectId": "biology",
+      "topicId": "bio11-t01",
+      "questionTypeId": "bio11-qt13",
+      "content": "Để phòng tránh các bệnh về tiêu hóa, nhận định nào dưới đây là Đúng hay Sai?",
+      "responseType": "true_false_cluster",
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "Quảng Nam",
+      "year": 2024,
+      "correctAnswer": "ĐSSĐ",
+      "acceptedAnswers": [
+        "ĐSSĐ",
+        "DSSD"
+      ],
+      "validatorType": "exact",
+      "points": 1,
+      "outcomeIds": [
+        "out-bio11-13"
+      ],
+      "competency": "biological_application",
+      "cognitiveLevel": "understanding",
+      "estimatedSeconds": 120,
+      "answerSchema": {
+        "type": "true-false-cluster",
+        "proofImageRequired": false,
+        "autoCheckMode": "exact",
+        "scoringMode": "per_field",
+        "fields": [
+          {
+            "key": "a",
+            "label": "a) Tăng cường vận động thể chất đều đặn mỗi ngày.",
+            "valueType": "choice",
+            "required": true
+          },
+          {
+            "key": "b",
+            "label": "b) Vận động ngay sau khi ăn để hạn chế hấp thụ chất béo.",
+            "valueType": "choice",
+            "required": true
+          },
+          {
+            "key": "c",
+            "label": "c) Ngủ ít hơn 6 tiếng mỗi đêm để tăng cường tuần hoàn máu.",
+            "valueType": "choice",
+            "required": true
+          },
+          {
+            "key": "d",
+            "label": "d) Hạn chế thực phẩm chứa nhiều chất béo bão hòa và cholesterol.",
+            "valueType": "choice",
+            "required": true
+          }
+        ],
+        "fieldWeights": {
+          "a": 1,
+          "b": 1,
+          "c": 1,
+          "d": 1
+        }
+      },
+      "correctFinalAnswer": {
+        "a": "Đ",
+        "b": "S",
+        "c": "S",
+        "d": "Đ"
+      },
+      "acceptedFinalAnswers": [
+        {
+          "a": "Đ",
+          "b": "S",
+          "c": "S",
+          "d": "Đ"
+        },
+        {
+          "a": "D",
+          "b": "S",
+          "c": "S",
+          "d": "D"
+        }
+      ]
+    },
+    {
+      "id": "bio11-qn-nh-2025-ck1-q15",
+      "subjectId": "biology",
+      "topicId": "bio11-t01",
+      "questionTypeId": "bio11-qt15",
+      "content": "Khi nói về cấu tạo của hệ tuần hoàn ở một số động vật, có bao nhiêu phát biểu sau đây đúng?\nI. Tim của cá xương có 2 ngăn.\nII. Tim của bò sát (trừ cá sấu) có 4 ngăn hoàn chỉnh.\nIII. Ở lưỡng cư, máu đi nuôi cơ thể là máu pha.\nIV. Chim có 2 vòng tuần hoàn.",
+      "responseType": "short_answer",
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "Quảng Nam",
+      "year": 2024,
+      "correctAnswer": "3",
+      "acceptedAnswers": [
+        "3"
+      ],
+      "validatorType": "number",
+      "points": 0.25,
+      "outcomeIds": [
+        "out-bio11-15"
+      ],
+      "competency": "biological_cognition",
+      "cognitiveLevel": "application",
+      "estimatedSeconds": 90
+    },
+    {
+      "id": "bio11-qn-nh-2025-ck1-q16",
+      "subjectId": "biology",
+      "topicId": "bio11-t01",
+      "questionTypeId": "bio11-qt14",
+      "content": "Cho các nhóm động vật: thủy tức, giun đất, châu chấu, cá voi, cá mập, ếch. Có bao nhiêu nhóm trao đổi khí qua phổi?",
+      "responseType": "short_answer",
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "Quảng Nam",
+      "year": 2024,
+      "correctAnswer": "2",
+      "acceptedAnswers": [
+        "2"
+      ],
+      "validatorType": "number",
+      "points": 0.25,
+      "outcomeIds": [
+        "out-bio11-14"
+      ],
+      "competency": "biological_cognition",
+      "cognitiveLevel": "application",
+      "estimatedSeconds": 90
+    },
+    {
+      "id": "bio11-qn-nh-2025-ck1-q17",
+      "subjectId": "biology",
+      "topicId": "bio11-t01",
+      "questionTypeId": "bio11-qt13",
+      "content": "Cho các bộ phận của ống tiêu hóa ở người: khoang miệng, thực quản, dạ dày, ruột non, ruột già, trực tràng. Có bao nhiêu bộ phận có xảy ra tiêu hóa hóa học?",
+      "responseType": "short_answer",
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "Quảng Nam",
+      "year": 2024,
+      "correctAnswer": "3",
+      "acceptedAnswers": [
+        "3"
+      ],
+      "validatorType": "number",
+      "points": 0.25,
+      "outcomeIds": [
+        "out-bio11-13"
+      ],
+      "competency": "biological_cognition",
+      "cognitiveLevel": "application",
+      "estimatedSeconds": 90
+    },
+    {
+      "id": "bio11-qn-nh-2025-ck1-q18",
+      "subjectId": "biology",
+      "topicId": "bio11-t01",
+      "questionTypeId": "bio11-qt15",
+      "content": "Một người trưởng thành có nhịp tim lúc nghỉ ngơi là 80 lần/phút. Hãy tính chu kì tim của người đó khi nghỉ ngơi.",
+      "responseType": "short_answer",
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "Quảng Nam",
+      "year": 2024,
+      "correctAnswer": "0,75",
+      "acceptedAnswers": [
+        "0,75",
+        "0.75"
+      ],
+      "validatorType": "number",
+      "points": 0.25,
+      "outcomeIds": [
+        "out-bio11-15"
+      ],
+      "competency": "biological_inquiry",
+      "cognitiveLevel": "application",
+      "estimatedSeconds": 90
+    },
+    {
+      "id": "bio11-qn-nh-2025-ck1-q19",
+      "subjectId": "biology",
+      "topicId": "bio11-t01",
+      "questionTypeId": "bio11-qt18",
+      "content": "Khi nói về vai trò của thận trong cân bằng nước và các chất trong cơ thể, em hãy nối cột A (tình huống) tương ứng với cột B (ảnh hưởng đến hệ bài tiết) sao cho phù hợp?\n\n| Cột A | Cột B |\n| --- | --- |\n| 1. Uống lượng nước vượt quá nhu cầu của cơ thể. | a. Tăng lượng nước tiểu, thận làm việc nhiều hơn để thải nước, lâu ngày có thể dẫn đến suy giảm chức năng thận. |\n| 2. Chế độ ăn nhiều muối hoặc thực phẩm chế biến sẵn. | b. Nước tiểu đậm đặc, tăng nguy cơ hình thành sỏi thận và các chất độc hại tích tụ trong cơ thể. |\n| 3. Cơ thể bị mất nước do hoạt động nhiều hoặc thời tiết nóng. | c. Thận phải giữ lại nhiều nước hơn, nước tiểu đậm đặc, nồng độ chất thải cao. |\n| 4. Uống lượng nước ít hơn nhu cầu của cơ thể. | d. Tăng áp lực lọc của thận do cơ thể cần đào thải muối dư thừa qua nước tiểu, dẫn đến nguy cơ cao mắc các bệnh thận mạn tính. |",
+      "responseType": "constructed_response",
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "Quảng Nam",
+      "year": 2024,
+      "correctAnswer": "1 – a; 2 – d; 3 – c; 4 – b",
+      "acceptedAnswers": [
+        "1 – a; 2 – d; 3 – c; 4 – b",
+        "1-a, 2-d, 3-c, 4-b"
+      ],
+      "validatorType": "manual",
+      "points": 1,
+      "outcomeIds": [
+        "out-bio11-18",
+        "out-bio11-19"
+      ],
+      "competency": "biological_application",
+      "cognitiveLevel": "application",
+      "estimatedSeconds": 300
+    },
+    {
+      "id": "bio11-qn-nh-2025-ck1-q20",
+      "subjectId": "biology",
+      "topicId": "bio11-t01",
+      "questionTypeId": "bio11-qt17",
+      "content": "Tại sao hiệu quả bảo vệ cơ thể của đáp ứng miễn dịch thứ phát cao hơn nhiều so với đáp ứng miễn dịch nguyên phát?",
+      "responseType": "constructed_response",
+      "difficulty": "hard",
+      "sourceType": "official_exam",
+      "province": "Quảng Nam",
+      "year": 2024,
+      "correctAnswer": "Đáp ứng miễn dịch thứ phát diễn ra nhanh hơn (2–3 ngày so với 7–10 ngày); số lượng tế bào miễn dịch (tế bào T, tế bào B) và kháng thể nhiều hơn, đồng thời duy trì ở mức cao lâu hơn.",
+      "acceptedAnswers": [
+        "Đáp ứng miễn dịch thứ phát diễn ra nhanh hơn (2–3 ngày so với 7–10 ngày); số lượng tế bào miễn dịch (tế bào T, tế bào B) và kháng thể nhiều hơn, đồng thời duy trì ở mức cao lâu hơn."
+      ],
+      "validatorType": "manual",
+      "points": 1,
+      "outcomeIds": [
+        "out-bio11-17"
+      ],
+      "competency": "biological_application",
+      "cognitiveLevel": "application",
+      "estimatedSeconds": 300
+    },
+    {
+      "id": "bio11-qn-nh-2025-ck1-q21",
+      "subjectId": "biology",
+      "topicId": "bio11-t01",
+      "questionTypeId": "bio11-qt15",
+      "content": "Hãy trình bày các đặc điểm của huyết áp trong hệ mạch, dựa trên khung gợi ý sau:\n\n| Tiêu chí | Nội dung |\n| --- | --- |\n| 1. Sự biến thiên của huyết áp trong hệ mạch: | ... |\n| 2. Các yếu tố ảnh hưởng đến huyết áp: | ... |\n| 3. Các trị số của huyết áp (huyết áp tâm trương và huyết áp tâm thu): | ... |",
+      "responseType": "constructed_response",
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "Quảng Nam",
+      "year": 2024,
+      "correctAnswer": "1. Cao nhất ở động mạch, giảm mạnh ở mao mạch, thấp nhất ở tĩnh mạch, gần bằng 0 ở tĩnh mạch lớn đổ về tim. 2. Lực co bóp của tim; độ đàn hồi của mạch máu; lưu lượng máu... 3. Huyết áp tâm thu khoảng 110–120 mmHg; huyết áp tâm trương khoảng 70–80 mmHg.",
+      "acceptedAnswers": [
+        "1. Cao nhất ở động mạch, giảm mạnh ở mao mạch, thấp nhất ở tĩnh mạch, gần bằng 0 ở tĩnh mạch lớn đổ về tim. 2. Lực co bóp của tim; độ đàn hồi của mạch máu; lưu lượng máu... 3. Huyết áp tâm thu khoảng 110–120 mmHg; huyết áp tâm trương khoảng 70–80 mmHg."
+      ],
+      "validatorType": "manual",
+      "points": 1,
+      "outcomeIds": [
+        "out-bio11-15"
+      ],
+      "competency": "biological_cognition",
+      "cognitiveLevel": "application",
+      "estimatedSeconds": 300
+    }
+  ],
+  "solutions": [
+    {
+      "id": "sol-bio11-qn-nh-2025-ck1-q01",
+      "questionId": "bio11-qn-nh-2025-ck1-q01",
+      "recognition": "Nhận biết đúng khái niệm, cấu tạo và cơ chế sinh học trọng tâm.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Chọn đáp án C",
+          "explanation": "Mao mạch có thành rất mỏng (chỉ một lớp tế bào nội mô) và tổng tiết diện lớn, giúp máu chảy chậm để thực hiện trao đổi chất dinh dưỡng, chất thải và khí giữa máu với tế bào. Vận chuyển máu về tim là chức năng của tĩnh mạch."
+        }
+      ],
+      "finalAnswer": "C"
+    },
+    {
+      "id": "sol-bio11-qn-nh-2025-ck1-q02",
+      "questionId": "bio11-qn-nh-2025-ck1-q02",
+      "recognition": "Nhận biết đúng khái niệm, cấu tạo và cơ chế sinh học trọng tâm.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Chọn đáp án C",
+          "explanation": "Miễn dịch đặc hiệu (miễn dịch thích ứng) là phản ứng đặc hiệu của cơ thể chống lại từng kháng nguyên cụ thể nhờ sự tham gia của các tế bào miễn dịch (tế bào lympho T, tế bào lympho B) và kháng thể."
+        }
+      ],
+      "finalAnswer": "C"
+    },
+    {
+      "id": "sol-bio11-qn-nh-2025-ck1-q03",
+      "questionId": "bio11-qn-nh-2025-ck1-q03",
+      "recognition": "Nhận biết đúng khái niệm, cấu tạo và cơ chế sinh học trọng tâm.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Chọn đáp án A",
+          "explanation": "Dưới tác dụng của các enzyme tiêu hóa protein (protease, peptidase), protein được thủy phân dần thành các chuỗi peptide ngắn rồi thành **amino acid**. Acid béo và glycerol là sản phẩm tiêu hóa lipid; glucose là sản phẩm tiêu hóa tinh bột/đường."
+        }
+      ],
+      "finalAnswer": "A"
+    },
+    {
+      "id": "sol-bio11-qn-nh-2025-ck1-q04",
+      "questionId": "bio11-qn-nh-2025-ck1-q04",
+      "recognition": "Nhận biết đúng khái niệm, cấu tạo và cơ chế sinh học trọng tâm.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Chọn đáp án D",
+          "explanation": "Chim có hệ thống **túi khí** thông với **phổi** giúp dòng khí giàu $\\text{O}_2$ đi qua các ống khí trong phổi theo một chiều liên tục cả khi hít vào lẫn khi thở ra (không có khí đọng), nên trao đổi khí đạt hiệu quả cao nhất trong các lớp động vật có xương sống."
+        }
+      ],
+      "finalAnswer": "D"
+    },
+    {
+      "id": "sol-bio11-qn-nh-2025-ck1-q05",
+      "questionId": "bio11-qn-nh-2025-ck1-q05",
+      "recognition": "Nhận biết đúng khái niệm, cấu tạo và cơ chế sinh học trọng tâm.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Chọn đáp án C",
+          "explanation": "Hạt đang nảy mầm diễn ra quá trình phân chia tế bào, sinh trưởng và chuyển hóa vật chất rất mạnh mẽ nên cần cung cấp nhiều năng lượng ATP, do đó có cường độ hô hấp cao nhất. Ngược lại, hạt khô có hàm lượng nước rất thấp nên cường độ hô hấp rất yếu."
+        }
+      ],
+      "finalAnswer": "C"
+    },
+    {
+      "id": "sol-bio11-qn-nh-2025-ck1-q06",
+      "questionId": "bio11-qn-nh-2025-ck1-q06",
+      "recognition": "Nhận biết đúng khái niệm, cấu tạo và cơ chế sinh học trọng tâm.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Chọn đáp án D",
+          "explanation": "Côn trùng trao đổi khí qua hệ thống ống khí phân nhánh trực tiếp đến từng tế bào cơ thể. Lưỡng cư hô hấp qua da và phổi; chim hô hấp qua phổi và hệ thống túi khí; cá hô hấp qua mang."
+        }
+      ],
+      "finalAnswer": "D"
+    },
+    {
+      "id": "sol-bio11-qn-nh-2025-ck1-q07",
+      "questionId": "bio11-qn-nh-2025-ck1-q07",
+      "recognition": "Nhận biết đúng khái niệm, cấu tạo và cơ chế sinh học trọng tâm.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Chọn đáp án B",
+          "explanation": "Thú (và chim, cá sấu) có tim 4 ngăn hoàn chỉnh (2 tâm nhĩ, 2 tâm thất tách biệt hoàn toàn) nên máu giàu $\\text{O}_2$ và máu giàu $\\text{CO}_2$ không bị pha trộn. Cá chép có tim 2 ngăn; lưỡng cư và đa số bò sát (trừ cá sấu) có tim 3 ngăn (vách ngăn tâm thất ở bò sát chưa hoàn chỉnh)."
+        }
+      ],
+      "finalAnswer": "B"
+    },
+    {
+      "id": "sol-bio11-qn-nh-2025-ck1-q08",
+      "questionId": "bio11-qn-nh-2025-ck1-q08",
+      "recognition": "Nhận biết đúng khái niệm, cấu tạo và cơ chế sinh học trọng tâm.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Chọn đáp án A",
+          "explanation": "Thủy tức (thuộc ngành Ruột khoang) có cơ quan tiêu hóa dạng túi với một lỗ thông duy nhất vừa lấy thức ăn vừa thải chất bã. Giun đất, cào cào và chuột túi đều có ống tiêu hóa."
+        }
+      ],
+      "finalAnswer": "A"
+    },
+    {
+      "id": "sol-bio11-qn-nh-2025-ck1-q09",
+      "questionId": "bio11-qn-nh-2025-ck1-q09",
+      "recognition": "Nhận biết đúng khái niệm, cấu tạo và cơ chế sinh học trọng tâm.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Chọn đáp án B",
+          "explanation": "Vận tốc máu tỉ lệ nghịch với tổng tiết diện của mạch. Động mạch chủ có tổng tiết diện nhỏ nhất trong hệ mạch nên vận tốc máu chảy ở đây là lớn nhất; ngược lại, mao mạch có tổng tiết diện lớn nhất nên vận tốc máu chậm nhất."
+        }
+      ],
+      "finalAnswer": "B"
+    },
+    {
+      "id": "sol-bio11-qn-nh-2025-ck1-q10",
+      "questionId": "bio11-qn-nh-2025-ck1-q10",
+      "recognition": "Nhận biết đúng khái niệm, cấu tạo và cơ chế sinh học trọng tâm.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Chọn đáp án D",
+          "explanation": "Đường phân là giai đoạn đầu của quá trình hô hấp tế bào (phân giải glucose thành pyruvate), diễn ra ở **tế bào chất**. Chu trình Krebs và chuỗi chuyền electron hô hấp diễn ra ở ti thể."
+        }
+      ],
+      "finalAnswer": "D"
+    },
+    {
+      "id": "sol-bio11-qn-nh-2025-ck1-q11",
+      "questionId": "bio11-qn-nh-2025-ck1-q11",
+      "recognition": "Nhận biết đúng khái niệm, cấu tạo và cơ chế sinh học trọng tâm.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Chọn đáp án A",
+          "explanation": "Ở hệ tuần hoàn kín, máu lưu thông liên tục trong hệ mạch kín (động mạch → mao mạch → tĩnh mạch) dưới áp lực cao hoặc trung bình, không trộn lẫn với dịch mô; trao đổi chất diễn ra qua thành mao mạch. Các phương án B, D mô tả hệ tuần hoàn hở."
+        }
+      ],
+      "finalAnswer": "A"
+    },
+    {
+      "id": "sol-bio11-qn-nh-2025-ck1-q12",
+      "questionId": "bio11-qn-nh-2025-ck1-q12",
+      "recognition": "Nhận biết đúng khái niệm, cấu tạo và cơ chế sinh học trọng tâm.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Chọn đáp án A",
+          "explanation": "Nước bọt chứa **enzyme amylase**, xúc tác thủy phân một phần tinh bột thành đường đôi maltose ngay tại khoang miệng. Pepsin phân giải protein ở dạ dày; lactase và sucrase phân giải đường đôi ở ruột non."
+        }
+      ],
+      "finalAnswer": "A"
+    },
+    {
+      "id": "sol-bio11-qn-nh-2025-ck1-q13",
+      "questionId": "bio11-qn-nh-2025-ck1-q13",
+      "recognition": "Đánh giá ảnh hưởng của nhiệt độ, nước, nồng độ $\\text{CO}_2$ và $\\text{O}_2$ đến cường độ hô hấp ở thực vật.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "a) Đúng",
+          "explanation": "Khi nhiệt độ tăng dần tới nhiệt độ tối ưu, hoạt tính của các enzyme hô hấp tăng làm cường độ hô hấp tăng theo. Nếu vượt quá nhiệt độ tối ưu, enzyme bị biến tính nên hô hấp giảm."
+        },
+        {
+          "order": 2,
+          "title": "b) Đúng",
+          "explanation": "Nước là dung môi, môi trường diễn ra các phản ứng và trực tiếp tham gia hô hấp. Trong giới hạn nhất định, hàm lượng nước càng tăng thì cường độ hô hấp càng tăng (tỉ lệ thuận)."
+        },
+        {
+          "order": 3,
+          "title": "c) Sai",
+          "explanation": "$\\text{CO}_2$ là sản phẩm của hô hấp; khi nồng độ $\\text{CO}_2$ trong môi trường cao sẽ **ức chế** hô hấp hiếu khí (không tỉ lệ thuận)."
+        },
+        {
+          "order": 4,
+          "title": "d) Sai",
+          "explanation": "$\\text{O}_2$ là chất nhận electron cuối cùng trong hô hấp hiếu khí. Khi nồng độ $\\text{O}_2$ giảm, cường độ hô hấp giảm; trong giới hạn dưới ngưỡng bão hòa, cường độ hô hấp **tỉ lệ thuận** (không tỉ lệ nghịch) với nồng độ $\\text{O}_2$."
+        }
+      ],
+      "finalAnswer": "a: Đ; b: Đ; c: S; d: S"
+    },
+    {
+      "id": "sol-bio11-qn-nh-2025-ck1-q14",
+      "questionId": "bio11-qn-nh-2025-ck1-q14",
+      "recognition": "Vận dụng kiến thức vệ sinh và phòng tránh bệnh đường tiêu hóa vào thói quen sống hằng ngày.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "a) Đúng",
+          "explanation": "Vận động thể chất đều đặn giúp tăng cường nhu động ruột, kích thích tiêu hóa và giảm nguy cơ táo bón, rối loạn tiêu hóa."
+        },
+        {
+          "order": 2,
+          "title": "b) Sai",
+          "explanation": "Vận động mạnh ngay sau khi ăn khiến máu bị phân phối ưu tiên tới cơ xương thay vì ống tiêu hóa, làm giảm tiết dịch và cản trở quá trình tiêu hóa, dễ gây đau bụng, khó tiêu."
+        },
+        {
+          "order": 3,
+          "title": "c) Sai",
+          "explanation": "Ngủ ít hơn 6 tiếng mỗi đêm gây căng thẳng, rối loạn điều hòa thần kinh – nội tiết, suy giảm chức năng tiêu hóa và tuần hoàn chứ không tăng cường tuần hoàn máu."
+        },
+        {
+          "order": 4,
+          "title": "d) Đúng",
+          "explanation": "Hạn chế chất béo bão hòa và cholesterol giúp giảm gánh nặng cho gan, mật và ống tiêu hóa, đồng thời phòng ngừa các bệnh rối loạn chuyển hóa."
+        }
+      ],
+      "finalAnswer": "a: Đ; b: S; c: S; d: Đ"
+    },
+    {
+      "id": "sol-bio11-qn-nh-2025-ck1-q15",
+      "questionId": "bio11-qn-nh-2025-ck1-q15",
+      "recognition": "Phân tích số ngăn tim, số vòng tuần hoàn và tính chất máu ở các lớp động vật có xương sống.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Xét từng phát biểu",
+          "explanation": "- **I. Đúng:** Tim cá xương có 2 ngăn (1 tâm nhĩ và 1 tâm thất).\n- **II. Sai:** Tim của bò sát (trừ cá sấu) có 3 ngăn (2 tâm nhĩ, 1 tâm thất có vách ngăn chưa hoàn chỉnh), chưa phải 4 ngăn hoàn chỉnh.\n- **III. Đúng:** Lưỡng cư có tim 3 ngăn với 1 tâm thất chung nên máu giàu $\\text{O}_2$ và máu giàu $\\text{CO}_2$ pha trộn nhau, do đó máu đi nuôi cơ thể là máu pha.\n- **IV. Đúng:** Chim có hệ tuần hoàn kép gồm 2 vòng tuần hoàn (vòng tuần hoàn phổi và vòng tuần hoàn hệ thống)."
+        },
+        {
+          "order": 2,
+          "title": "Kết luận",
+          "explanation": "Có **3** phát biểu đúng (I, III, IV)."
+        }
+      ],
+      "finalAnswer": "3"
+    },
+    {
+      "id": "sol-bio11-qn-nh-2025-ck1-q16",
+      "questionId": "bio11-qn-nh-2025-ck1-q16",
+      "recognition": "Phân loại cơ quan trao đổi khí ở các đại diện động vật.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Xác định hình thức hô hấp của từng đại diện",
+          "explanation": "- Thủy tức: qua bề mặt cơ thể.\n- Giun đất: qua bề mặt cơ thể (da).\n- Châu chấu: qua hệ thống ống khí.\n- **Cá voi** (lớp Thú): qua **phổi**.\n- Cá mập (lớp Cá): qua mang.\n- **Ếch** (lớp Lưỡng cư): qua da và **phổi**.\n(Lưu ý đối chiếu tài liệu gốc: Bản đặc tả trong PDF ghi nhầm mục này là \"tiêu hóa\", nhưng câu hỏi thực tế và HDC kiểm tra hình thức hô hấp.)"
+        },
+        {
+          "order": 2,
+          "title": "Kết luận",
+          "explanation": "Có **2** nhóm động vật trao đổi khí qua phổi là cá voi và ếch."
+        }
+      ],
+      "finalAnswer": "2"
+    },
+    {
+      "id": "sol-bio11-qn-nh-2025-ck1-q17",
+      "questionId": "bio11-qn-nh-2025-ck1-q17",
+      "recognition": "Xác định các cơ quan trong ống tiêu hóa ở người có tiết/chứa enzyme thực hiện tiêu hóa hóa học.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Xét từng bộ phận",
+          "explanation": "- **Khoang miệng:** có tiêu hóa hóa học (enzyme amylase trong nước bọt thủy phân tinh bột thành maltose).\n- Thực quản: không có tiêu hóa hóa học (chỉ vận chuyển thức ăn xuống dạ dày).\n- **Dạ dày:** có tiêu hóa hóa học (enzyme pepsin trong dịch vị thủy phân protein thành peptide ngắn).\n- **Ruột non:** có tiêu hóa hóa học (các enzyme từ tụy và ruột non phân giải tinh bột, protein, lipid, nucleic acid thành chất đơn giản).\n- Ruột già: không có tiêu hóa hóa học nhờ enzyme tiêu hóa (chủ yếu tái hấp thu nước, tạo phân).\n- Trực tràng: không có tiêu hóa hóa học (chứa phân trước khi thải ra ngoài)."
+        },
+        {
+          "order": 2,
+          "title": "Kết luận",
+          "explanation": "Có **3** bộ phận xảy ra tiêu hóa hóa học là khoang miệng, dạ dày và ruột non."
+        }
+      ],
+      "finalAnswer": "3"
+    },
+    {
+      "id": "sol-bio11-qn-nh-2025-ck1-q18",
+      "questionId": "bio11-qn-nh-2025-ck1-q18",
+      "recognition": "Áp dụng công thức liên hệ giữa nhịp tim (lần/phút) và thời gian một chu kì tim (giây).",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Tính chu kì tim",
+          "explanation": "Thời gian 1 phút bằng $60$ giây. Chu kì tim được tính bằng:\n$$T = \\frac{60}{80} = 0{,}75 \\text{ (giây)}.$$"
+        },
+        {
+          "order": 2,
+          "title": "Kết luận",
+          "explanation": "Đáp án theo HDC là **0,75** (đơn vị: giây; đề gốc không ghi rõ đơn vị ở câu hỏi)."
+        }
+      ],
+      "finalAnswer": "0,75"
+    },
+    {
+      "id": "sol-bio11-qn-nh-2025-ck1-q19",
+      "questionId": "bio11-qn-nh-2025-ck1-q19",
+      "recognition": "Áp dụng Hướng dẫn chấm chính thức (Mã đề 401, 403, 405, 407) về mối liên hệ giữa thói quen uống nước, ăn mặn với hoạt động của thận.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Ghép cặp theo HDC chính thức (mỗi cặp đúng 0,25đ)",
+          "explanation": "- **1 – a (0,25đ):** Uống quá nhiều nước → tăng lượng nước tiểu, thận làm việc nhiều hơn để đào thải nước dư thừa.\n- **2 – d (0,25đ):** Ăn nhiều muối/thực phẩm chế biến sẵn → tăng áp lực lọc ở thận để đào thải muối dư, tăng nguy cơ bệnh thận mạn tính.\n- **3 – c (0,25đ):** Mất nước do vận động mạnh hoặc trời nóng → thận tăng giữ nước, nước tiểu đậm đặc với nồng độ chất thải cao.\n- **4 – b (0,25đ):** Uống ít nước hơn nhu cầu → nước tiểu đậm đặc, dễ tích tụ chất độc và hình thành sỏi thận.\n(Lưu ý nhỏ: bản in đề gốc ở mục d cột B thiếu khoảng trắng sau dấu chấm: `d.Tăng áp lực...`, đã chuẩn hóa thành `d. Tăng áp lực...`.)"
+        }
+      ],
+      "finalAnswer": "1 – a; 2 – d; 3 – c; 4 – b",
+      "rubric": [
+        {
+          "id": "qn-nh-tl1-1a",
+          "description": "Ghép đúng 1 – a (uống vượt nhu cầu nước → tăng lượng nước tiểu, thận làm việc nhiều hơn).",
+          "points": 0.25,
+          "evidence": [
+            "1 - a",
+            "1 – a"
+          ]
+        },
+        {
+          "id": "qn-nh-tl1-2d",
+          "description": "Ghép đúng 2 – d (ăn nhiều muối → tăng áp lực lọc của thận để đào thải muối dư).",
+          "points": 0.25,
+          "evidence": [
+            "2 - d",
+            "2 – d"
+          ]
+        },
+        {
+          "id": "qn-nh-tl1-3c",
+          "description": "Ghép đúng 3 – c (mất nước → thận giữ lại nhiều nước hơn, nước tiểu đậm đặc).",
+          "points": 0.25,
+          "evidence": [
+            "3 - c",
+            "3 – c"
+          ]
+        },
+        {
+          "id": "qn-nh-tl1-4b",
+          "description": "Ghép đúng 4 – b (uống ít nước → tăng nguy cơ hình thành sỏi thận và tích tụ chất độc).",
+          "points": 0.25,
+          "evidence": [
+            "4 - b",
+            "4 – b"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sol-bio11-qn-nh-2025-ck1-q20",
+      "questionId": "bio11-qn-nh-2025-ck1-q20",
+      "recognition": "So sánh đáp ứng miễn dịch thứ phát với đáp ứng miễn dịch nguyên phát dựa vào trí nhớ miễn dịch (tế bào T nhớ, tế bào B nhớ).",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Tốc độ đáp ứng (0,5đ)",
+          "explanation": "Đáp ứng miễn dịch thứ phát diễn ra **nhanh hơn** nhiều (khoảng 2–3 ngày so với 7–10 ngày ở đáp ứng nguyên phát) vì cơ thể đã có sẵn tế bào nhớ (T nhớ, B nhớ) từ lần tiếp xúc đầu tiên với kháng nguyên."
+        },
+        {
+          "order": 2,
+          "title": "Cường độ và thời gian duy trì (0,5đ)",
+          "explanation": "Số lượng tế bào miễn dịch (tế bào T, tế bào B) và kháng thể tạo ra **nhiều hơn**, đồng thời **duy trì ở mức cao lâu hơn**, giúp tiêu diệt mầm bệnh hiệu quả và ngăn ngừa tái nhiễm."
+        }
+      ],
+      "finalAnswer": "Đáp ứng miễn dịch thứ phát diễn ra nhanh hơn (2–3 ngày so với 7–10 ngày); số lượng tế bào miễn dịch (tế bào T, tế bào B) và kháng thể nhiều hơn, đồng thời duy trì ở mức cao lâu hơn.",
+      "rubric": [
+        {
+          "id": "qn-nh-tl2-a",
+          "description": "Nêu được đáp ứng miễn dịch thứ phát diễn ra nhanh hơn (2–3 ngày so với 7–10 ngày).",
+          "points": 0.5,
+          "evidence": [
+            "nhanh hơn",
+            "2–3 ngày",
+            "7–10 ngày"
+          ]
+        },
+        {
+          "id": "qn-nh-tl2-b",
+          "description": "Nêu được số lượng tế bào miễn dịch (tế bào T, tế bào B) và kháng thể nhiều hơn, đồng thời duy trì ở mức cao lâu hơn.",
+          "points": 0.5,
+          "evidence": [
+            "tế bào T",
+            "tế bào B",
+            "kháng thể",
+            "lâu hơn"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sol-bio11-qn-nh-2025-ck1-q21",
+      "questionId": "bio11-qn-nh-2025-ck1-q21",
+      "recognition": "Áp dụng Hướng dẫn chấm chính thức (Mã đề 401, 403, 405, 407) về đặc điểm huyết áp trong hệ mạch của người.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "1. Sự biến thiên của huyết áp trong hệ mạch (0,5đ)",
+          "explanation": "Huyết áp cao nhất ở động mạch và giảm mạnh ở mao mạch, huyết áp thấp nhất ở tĩnh mạch, gần như bằng không ở tĩnh mạch lớn đổ về tim."
+        },
+        {
+          "order": 2,
+          "title": "2. Các yếu tố ảnh hưởng đến huyết áp (0,25đ)",
+          "explanation": "Lực co bóp của tim; độ đàn hồi của mạch máu; lưu lượng máu..."
+        },
+        {
+          "order": 3,
+          "title": "3. Các trị số của huyết áp (0,25đ)",
+          "explanation": "- Huyết áp tâm thu: khoảng $110\\text{–}120\\text{ mmHg}$.\n- Huyết áp tâm trương: khoảng $70\\text{–}80\\text{ mmHg}$.\n(Lưu ý lỗi đánh số trong đề gốc: bảng khung gợi ý của trang 2/2 in lặp số mục `1., 1., 2.` thay vì `1., 2., 3.`; ở đây đã chuẩn hóa theo đúng thứ tự `1., 2., 3.` của HDC chính thức.)"
+        }
+      ],
+      "finalAnswer": "1. Cao nhất ở động mạch, giảm mạnh ở mao mạch, thấp nhất ở tĩnh mạch, gần bằng 0 ở tĩnh mạch lớn đổ về tim. 2. Lực co bóp của tim; độ đàn hồi của mạch máu; lưu lượng máu... 3. Huyết áp tâm thu khoảng 110–120 mmHg; huyết áp tâm trương khoảng 70–80 mmHg.",
+      "rubric": [
+        {
+          "id": "qn-nh-tl3-1",
+          "description": "1. Huyết áp cao nhất ở động mạch, giảm mạnh ở mao mạch, thấp nhất ở tĩnh mạch, gần như bằng không ở tĩnh mạch lớn đổ về tim.",
+          "points": 0.5,
+          "evidence": [
+            "động mạch",
+            "mao mạch",
+            "tĩnh mạch"
+          ]
+        },
+        {
+          "id": "qn-nh-tl3-2",
+          "description": "2. Nêu được các yếu tố ảnh hưởng: lực co bóp của tim; độ đàn hồi của mạch máu; lưu lượng máu...",
+          "points": 0.25,
+          "evidence": [
+            "lực co bóp của tim",
+            "độ đàn hồi",
+            "lưu lượng máu"
+          ]
+        },
+        {
+          "id": "qn-nh-tl3-3",
+          "description": "3. Huyết áp tâm thu khoảng 110–120 mmHg; huyết áp tâm trương khoảng 70–80 mmHg.",
+          "points": 0.25,
+          "evidence": [
+            "110–120 mmHg",
+            "70–80 mmHg"
+          ]
+        }
+      ]
+    }
+  ]
+}

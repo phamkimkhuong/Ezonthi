@@ -1,0 +1,1394 @@
+{
+  "schemaVersion": "1.0.0",
+  "exam": {
+    "id": "chem11-dng-nt-2026-ck1",
+    "subjectId": "chemistry",
+    "title": "Kiểm tra Cuối học kỳ I",
+    "duration": 45,
+    "kind": "final",
+    "semester": 1,
+    "focus": "mixed",
+    "province": "Đà Nẵng",
+    "sourceOrganization": "Trường THPT Nguyễn Trãi - Hội An",
+    "academicYear": "2025–2026",
+    "examOrigin": "official_reference",
+    "seriesOrder": 8,
+    "scopeTopicIds": [
+      "chem11-t1",
+      "chem11-t2",
+      "chem11-t3"
+    ],
+    "totalPoints": 10,
+    "formCode": "1111",
+    "blueprintId": "chem11-blueprint-dng-nt-2026-ck1",
+    "assessmentVersion": "1.0.0",
+    "resultReleasePolicy": "after_submit",
+    "sourceDocuments": [
+      {
+        "id": "page-1",
+        "label": "Trang 1",
+        "path": "exams/grade11/chemistry/chem11-dng-nt-2026-ck1/page-1.webp",
+        "kind": "exam_page",
+        "pageNumber": 1
+      },
+      {
+        "id": "page-2",
+        "label": "Trang 2",
+        "path": "exams/grade11/chemistry/chem11-dng-nt-2026-ck1/page-2.webp",
+        "kind": "exam_page",
+        "pageNumber": 2
+      },
+      {
+        "id": "page-3",
+        "label": "Trang 3",
+        "path": "exams/grade11/chemistry/chem11-dng-nt-2026-ck1/page-3.webp",
+        "kind": "exam_page",
+        "pageNumber": 3
+      },
+      {
+        "id": "page-4",
+        "label": "Trang 4",
+        "path": "exams/grade11/chemistry/chem11-dng-nt-2026-ck1/page-4.webp",
+        "kind": "exam_page",
+        "pageNumber": 4
+      }
+    ],
+    "instructions": [
+      "Đề kiểm tra cuối học kì I Trường THPT Nguyễn Trãi – Hội An (Sở GD&ĐT TP Đà Nẵng), năm học 2025–2026 – Mã đề 1111.",
+      "Cấu trúc gồm: Phần I. Trắc nghiệm nhiều phương án lựa chọn (3,0đ — 12 câu); Phần II. Trắc nghiệm Đúng/Sai (2,0đ — 2 câu); Phần III. Trả lời ngắn (2,0đ — 4 câu); Phần IV. Tự luận (3,0đ — 3 câu).",
+      "Cho biết nguyên tử khối: C = 12; H = 1; O = 16; N = 14.",
+      "Thời gian làm bài: 45 phút (không kể thời gian giao đề)."
+    ],
+    "questionIds": [
+      "chem11-dng-nt-2026-ck1-q01",
+      "chem11-dng-nt-2026-ck1-q02",
+      "chem11-dng-nt-2026-ck1-q03",
+      "chem11-dng-nt-2026-ck1-q04",
+      "chem11-dng-nt-2026-ck1-q05",
+      "chem11-dng-nt-2026-ck1-q06",
+      "chem11-dng-nt-2026-ck1-q07",
+      "chem11-dng-nt-2026-ck1-q08",
+      "chem11-dng-nt-2026-ck1-q09",
+      "chem11-dng-nt-2026-ck1-q10",
+      "chem11-dng-nt-2026-ck1-q11",
+      "chem11-dng-nt-2026-ck1-q12",
+      "chem11-dng-nt-2026-ck1-q13",
+      "chem11-dng-nt-2026-ck1-q14",
+      "chem11-dng-nt-2026-ck1-q15",
+      "chem11-dng-nt-2026-ck1-q16",
+      "chem11-dng-nt-2026-ck1-q17",
+      "chem11-dng-nt-2026-ck1-q18",
+      "chem11-dng-nt-2026-ck1-q19",
+      "chem11-dng-nt-2026-ck1-q20",
+      "chem11-dng-nt-2026-ck1-q21"
+    ],
+    "createdAt": "2026-12-29T13:45:00.000Z",
+    "dataSource": "r2",
+    "externalDataPath": "exams/grade11/chemistry/chem11-dng-nt-2026-ck1/exam.json"
+  },
+  "blueprint": {
+    "id": "chem11-blueprint-dng-nt-2026-ck1",
+    "subjectId": "chemistry",
+    "title": "Kiểm tra Cuối học kỳ I – Trường THPT Nguyễn Trãi - Hội An (2025–2026)",
+    "kind": "final",
+    "focus": "mixed",
+    "duration": 45,
+    "totalPoints": 10,
+    "scopeTopicIds": [
+      "chem11-t1",
+      "chem11-t2",
+      "chem11-t3"
+    ],
+    "topicWeights": {
+      "chem11-t2": 0.375,
+      "chem11-t3": 0.55,
+      "chem11-t1": 0.075
+    },
+    "outcomeIds": [
+      "chem11-aq-ph-context",
+      "chem11-eq-dynamic",
+      "chem11-eq-experiment-temperature",
+      "chem11-eq-shift-pressure",
+      "chem11-ns-ammonium-thermal",
+      "chem11-ns-eutrophication-data-mitigation",
+      "chem11-ns-h2so4-concentrated-oxidizing",
+      "chem11-ns-h2so4-dehydrating",
+      "chem11-ns-h2so4-dilute-acid",
+      "chem11-ns-h2so4-dilution-first-aid",
+      "chem11-ns-n2-high-temperature-reactions",
+      "chem11-ns-nox-acid-rain",
+      "chem11-ns-so2-environment-control",
+      "chem11-ns-sulfur-oxidizing",
+      "chem11-org-classify-derivative",
+      "chem11-org-distillation-principle",
+      "chem11-org-element-percent-from-formula",
+      "chem11-org-functional-group",
+      "chem11-org-isomer-identification",
+      "chem11-org-molecular-formula-determination",
+      "chem11-org-separation-method-selection",
+      "chem11-org-structural-formula-representations",
+      "chem11-org-structure-property-relation"
+    ],
+    "competencyWeights": {
+      "chemical_cognition": 0.35,
+      "chemical_inquiry": 0.3,
+      "chemical_application": 0.35
+    },
+    "difficultyWeights": {
+      "easy": 0.35,
+      "medium": 0.4,
+      "hard": 0.25
+    },
+    "sections": [
+      {
+        "id": "mcq",
+        "title": "Phần I. Trắc nghiệm nhiều phương án lựa chọn",
+        "itemCount": 12,
+        "points": 3,
+        "responseType": "multiple_choice"
+      },
+      {
+        "id": "tf",
+        "title": "Phần II. Trắc nghiệm Đúng/Sai",
+        "itemCount": 2,
+        "points": 2,
+        "responseType": "true_false_cluster"
+      },
+      {
+        "id": "short",
+        "title": "Phần III. Trả lời ngắn",
+        "itemCount": 4,
+        "points": 2,
+        "responseType": "short_answer"
+      },
+      {
+        "id": "essay",
+        "title": "Phần IV. Tự luận",
+        "itemCount": 3,
+        "points": 3,
+        "responseType": "constructed_response"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "subjectId": "chemistry",
+      "sourceType": "official_exam",
+      "province": "Đà Nẵng",
+      "year": 2026,
+      "id": "chem11-dng-nt-2026-ck1-q01",
+      "topicId": "chem11-t2",
+      "questionTypeId": "chem11-qt16",
+      "content": "Khi có sấm chớp, nitrogen phản ứng với oxygen trong khí quyển sinh ra khí",
+      "difficulty": "easy",
+      "responseType": "single_choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "chem11-ns-n2-high-temperature-reactions"
+      ],
+      "competency": "chemical_cognition",
+      "cognitiveLevel": "remembering",
+      "estimatedSeconds": 30,
+      "options": [
+        "A. $\\text{CO}$",
+        "B. $\\text{NO}$.",
+        "C. $\\text{SO}_2$.",
+        "D. $\\text{CO}_2$."
+      ],
+      "correctAnswer": "B",
+      "acceptedAnswers": [
+        "B"
+      ],
+      "validatorType": "exact"
+    },
+    {
+      "subjectId": "chemistry",
+      "sourceType": "official_exam",
+      "province": "Đà Nẵng",
+      "year": 2026,
+      "id": "chem11-dng-nt-2026-ck1-q02",
+      "topicId": "chem11-t3",
+      "questionTypeId": "chem11-qt35",
+      "content": "Hợp chất có chứa nhóm chức ketone là",
+      "difficulty": "easy",
+      "responseType": "single_choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "chem11-org-functional-group"
+      ],
+      "competency": "chemical_cognition",
+      "cognitiveLevel": "remembering",
+      "estimatedSeconds": 30,
+      "options": [
+        "A. $\\text{CH}_3\\text{COOCH}_3$",
+        "B. $\\text{CH}_3\\text{COCH}_3$",
+        "C. $\\text{CH}_3\\text{COOH}$.",
+        "D. $\\text{C}_2\\text{H}_5\\text{OH}$."
+      ],
+      "correctAnswer": "B",
+      "acceptedAnswers": [
+        "B"
+      ],
+      "validatorType": "exact"
+    },
+    {
+      "subjectId": "chemistry",
+      "sourceType": "official_exam",
+      "province": "Đà Nẵng",
+      "year": 2026,
+      "id": "chem11-dng-nt-2026-ck1-q03",
+      "topicId": "chem11-t2",
+      "questionTypeId": "chem11-qt26",
+      "content": "Trong phản ứng: $\\text{S} + \\text{H}_2 \\xrightarrow{t^\\circ} \\text{H}_2\\text{S}$. Sulfur đóng vai trò là",
+      "difficulty": "easy",
+      "responseType": "single_choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "chem11-ns-sulfur-oxidizing"
+      ],
+      "competency": "chemical_cognition",
+      "cognitiveLevel": "remembering",
+      "estimatedSeconds": 35,
+      "options": [
+        "A. chất khử.",
+        "B. chất bị oxi hóa.",
+        "C. chất oxi hóa.",
+        "D. vừa là chất khử, vừa là chất oxi hóa."
+      ],
+      "correctAnswer": "C",
+      "acceptedAnswers": [
+        "C"
+      ],
+      "validatorType": "exact"
+    },
+    {
+      "subjectId": "chemistry",
+      "sourceType": "official_exam",
+      "province": "Đà Nẵng",
+      "year": 2026,
+      "id": "chem11-dng-nt-2026-ck1-q04",
+      "topicId": "chem11-t2",
+      "questionTypeId": "chem11-qt19",
+      "content": "Muối ammonium đều được tạo bởi cation ammonium và anion gốc acid. Tính chất nào sau đây không phải tính chất của hầu hết các muối ammonium?",
+      "difficulty": "easy",
+      "responseType": "single_choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "chem11-ns-ammonium-thermal"
+      ],
+      "competency": "chemical_cognition",
+      "cognitiveLevel": "remembering",
+      "estimatedSeconds": 35,
+      "options": [
+        "A. Khó bị nhiệt phân.",
+        "B. Dễ bị nhiệt phân.",
+        "C. Tác dụng với dung dịch kiềm.",
+        "D. Dễ tan trong nước."
+      ],
+      "correctAnswer": "A",
+      "acceptedAnswers": [
+        "A"
+      ],
+      "validatorType": "exact"
+    },
+    {
+      "subjectId": "chemistry",
+      "sourceType": "official_exam",
+      "province": "Đà Nẵng",
+      "year": 2026,
+      "id": "chem11-dng-nt-2026-ck1-q05",
+      "topicId": "chem11-t1",
+      "questionTypeId": "chem11-qt06",
+      "content": "Cho cân bằng sau trong bình kín:\n$$2\\text{NO}_2\\text{ (g)} \\rightleftharpoons \\text{N}_2\\text{O}_4\\text{ (g)}$$\n(màu nâu đỏ) $\\quad$ (không màu)\nBiết khi hạ nhiệt độ của bình thì màu nâu đỏ nhạt dần. Phản ứng thuận có:",
+      "difficulty": "medium",
+      "responseType": "single_choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "chem11-eq-experiment-temperature"
+      ],
+      "competency": "chemical_inquiry",
+      "cognitiveLevel": "application",
+      "estimatedSeconds": 60,
+      "options": [
+        "A. $\\Delta_r H_{298}^\\circ > 0$, phản ứng thu nhiệt.",
+        "B. $\\Delta_r H_{298}^\\circ < 0$, phản ứng tỏa nhiệt.",
+        "C. $\\Delta_r H_{298}^\\circ > 0$, phản ứng tỏa nhiệt.",
+        "D. $\\Delta_r H_{298}^\\circ < 0$, phản ứng thu nhiệt."
+      ],
+      "correctAnswer": "B",
+      "acceptedAnswers": [
+        "B"
+      ],
+      "validatorType": "exact"
+    },
+    {
+      "subjectId": "chemistry",
+      "sourceType": "official_exam",
+      "province": "Đà Nẵng",
+      "year": 2026,
+      "id": "chem11-dng-nt-2026-ck1-q06",
+      "topicId": "chem11-t2",
+      "questionTypeId": "chem11-qt24",
+      "content": "Biện pháp nào sau đây không dùng để hạn chế hiện tượng phú dưỡng?",
+      "difficulty": "easy",
+      "responseType": "single_choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "chem11-ns-eutrophication-data-mitigation"
+      ],
+      "competency": "chemical_application",
+      "cognitiveLevel": "understanding",
+      "estimatedSeconds": 45,
+      "options": [
+        "A. Tạo điều kiện để nước trong kênh rạch, ao, hồ được lưu thông.",
+        "B. Cho nước thải (nông nghiệp, công nghiệp và sinh hoạt) được đưa đến ao, hồ thông qua các cống dẫn nước cố định.",
+        "C. Sử dụng phân bón đúng liều lượng, đúng cách, đúng thời điểm trong năm để hạn chế sự rửa trôi của ion nitrate và phosphate từ nguồn phân bón dư thừa vào kênh rạch, ao, hồ.",
+        "D. Xử lí nước thải trước khi cho vào kênh rạch, ao, hồ."
+      ],
+      "correctAnswer": "B",
+      "acceptedAnswers": [
+        "B"
+      ],
+      "validatorType": "exact"
+    },
+    {
+      "subjectId": "chemistry",
+      "sourceType": "official_exam",
+      "province": "Đà Nẵng",
+      "year": 2026,
+      "id": "chem11-dng-nt-2026-ck1-q07",
+      "topicId": "chem11-t2",
+      "questionTypeId": "chem11-qt21",
+      "content": "Mưa acid là hiện tượng nước mưa có $\\text{pH} < 5,6$ gây nhiều thiệt hại đối với môi trường và đời sống. Hai acid chính gây nên tính acid trong hiện tượng trên là",
+      "difficulty": "easy",
+      "responseType": "single_choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "chem11-ns-nox-acid-rain"
+      ],
+      "competency": "chemical_cognition",
+      "cognitiveLevel": "remembering",
+      "estimatedSeconds": 30,
+      "options": [
+        "A. $\\text{HNO}_3$ và $\\text{H}_3\\text{PO}_4$.",
+        "B. $\\text{H}_2\\text{CO}_3$ và $\\text{H}_2\\text{SO}_3$.",
+        "C. $\\text{H}_2\\text{SO}_3$ và $\\text{HNO}_3$.",
+        "D. $\\text{H}_2\\text{SO}_4$ và $\\text{HNO}_3$."
+      ],
+      "correctAnswer": "D",
+      "acceptedAnswers": [
+        "D"
+      ],
+      "validatorType": "exact"
+    },
+    {
+      "subjectId": "chemistry",
+      "sourceType": "official_exam",
+      "province": "Đà Nẵng",
+      "year": 2026,
+      "id": "chem11-dng-nt-2026-ck1-q08",
+      "topicId": "chem11-t1",
+      "questionTypeId": "chem11-qt10",
+      "content": "Dịch vị dạ dày thường có pH trong khoảng từ $1,5$–$3,5$. Những người bị viêm dạ dày, do thừa acid thường có $\\text{pH} < 1,5$ gây cảm giác đau rát. Để giảm triệu chứng này, người bệnh thường được khuyên sử dụng trước bữa ăn chất nào sau đây?",
+      "difficulty": "easy",
+      "responseType": "single_choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "chem11-aq-ph-context"
+      ],
+      "competency": "chemical_application",
+      "cognitiveLevel": "understanding",
+      "estimatedSeconds": 45,
+      "options": [
+        "A. Dung dịch $\\text{NaHCO}_3$ hoặc thuốc kháng acid chứa $\\text{Mg(OH)}_2$, $\\text{Al(OH)}_3$,...",
+        "B. Một ít giấm ăn.",
+        "C. Nước đường saccarose.",
+        "D. Nước đun sôi để nguội."
+      ],
+      "correctAnswer": "A",
+      "acceptedAnswers": [
+        "A"
+      ],
+      "validatorType": "exact"
+    },
+    {
+      "subjectId": "chemistry",
+      "sourceType": "official_exam",
+      "province": "Đà Nẵng",
+      "year": 2026,
+      "id": "chem11-dng-nt-2026-ck1-q09",
+      "topicId": "chem11-t3",
+      "questionTypeId": "chem11-qt42",
+      "content": "Ethanol và dimethyl ether đều có cùng công thức phân tử $\\text{C}_2\\text{H}_6\\text{O}$, nhưng tính chất vật lý khác nhau rõ rệt: Ethanol tan vô hạn trong nước, còn dimethyl ether tan ít hơn. Nguyên nhân chính là do",
+      "difficulty": "medium",
+      "responseType": "single_choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "chem11-org-structure-property-relation"
+      ],
+      "competency": "chemical_cognition",
+      "cognitiveLevel": "understanding",
+      "estimatedSeconds": 45,
+      "options": [
+        "A. Cả ethanol và dimethyl ether đều không tạo liên kết hydrogen nên độ tan khác nhau do tỉ khối.",
+        "B. Ethanol có thể tạo liên kết hydrogen với nước, còn dimethyl ether hầu như không tạo được.",
+        "C. Do ethanol có cấu tạo mạch thẳng, còn dimethyl ether có cấu tạo mạch nhánh nên tan kém hơn.",
+        "D. Ethanol có khối lượng mol lớn hơn dimethyl ether."
+      ],
+      "correctAnswer": "B",
+      "acceptedAnswers": [
+        "B"
+      ],
+      "validatorType": "exact"
+    },
+    {
+      "subjectId": "chemistry",
+      "sourceType": "official_exam",
+      "province": "Đà Nẵng",
+      "year": 2026,
+      "id": "chem11-dng-nt-2026-ck1-q10",
+      "topicId": "chem11-t3",
+      "questionTypeId": "chem11-qt44",
+      "content": "Cặp chất nào sau đây là đồng phân của nhau?",
+      "difficulty": "easy",
+      "responseType": "single_choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "chem11-org-isomer-identification"
+      ],
+      "competency": "chemical_cognition",
+      "cognitiveLevel": "understanding",
+      "estimatedSeconds": 35,
+      "options": [
+        "A. $\\text{C}_2\\text{H}_5\\text{OH}$, $\\text{CH}_3\\text{OCH}_3$.",
+        "B. $\\text{CH}_3\\text{OCH}_3$, $\\text{CH}_3\\text{CH=O}$.",
+        "C. $\\text{CH}_4$, $\\text{CH}_3\\text{CH}_3$.",
+        "D. $\\text{CH}_3\\text{OH}$, $\\text{C}_2\\text{H}_5\\text{OH}$."
+      ],
+      "correctAnswer": "A",
+      "acceptedAnswers": [
+        "A"
+      ],
+      "validatorType": "exact"
+    },
+    {
+      "subjectId": "chemistry",
+      "sourceType": "official_exam",
+      "province": "Đà Nẵng",
+      "year": 2026,
+      "id": "chem11-dng-nt-2026-ck1-q11",
+      "topicId": "chem11-t3",
+      "questionTypeId": "chem11-qt41",
+      "content": "Phổ khối lượng (MS) của hợp chất hữu cơ X được cho ở bên dưới. Phân tử khối của X được xác định thông qua kết quả phổ khối lượng với peak ion phân tử có giá trị $m/z$ lớn nhất. Phân tử khối của X có giá trị là",
+      "difficulty": "easy",
+      "responseType": "single_choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "chem11-org-molecular-formula-determination"
+      ],
+      "competency": "chemical_inquiry",
+      "cognitiveLevel": "remembering",
+      "estimatedSeconds": 40,
+      "options": [
+        "A. $128$.",
+        "B. $64$.",
+        "C. $117$.",
+        "D. $102$."
+      ],
+      "correctAnswer": "A",
+      "acceptedAnswers": [
+        "A"
+      ],
+      "validatorType": "exact",
+      "media": [
+        {
+          "id": "chem11-dng-nt-2026-ck1-q11-ms",
+          "type": "diagram",
+          "src": "exams/grade11/chemistry/chem11-dng-nt-2026-ck1/diagrams/dng-nt-2026-q11-ms.webp",
+          "alt": "Phổ khối lượng MS của hợp chất hữu cơ X (naphthalene) với các peak m/z tại 51, 64, 102, 117 và 128",
+          "caption": "Phổ khối lượng (MS) của hợp chất hữu cơ X (Phần I, Câu 11)",
+          "width": 630,
+          "height": 284
+        }
+      ]
+    },
+    {
+      "subjectId": "chemistry",
+      "sourceType": "official_exam",
+      "province": "Đà Nẵng",
+      "year": 2026,
+      "id": "chem11-dng-nt-2026-ck1-q12",
+      "topicId": "chem11-t1",
+      "questionTypeId": "chem11-qt01",
+      "content": "Trong các phát biểu sau đây về phản ứng thuận nghịch, phát biểu nào đúng khi một hệ ở trạng thái cân bằng?",
+      "difficulty": "easy",
+      "responseType": "single_choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "chem11-eq-dynamic"
+      ],
+      "competency": "chemical_cognition",
+      "cognitiveLevel": "remembering",
+      "estimatedSeconds": 30,
+      "options": [
+        "A. Phản ứng thuận đã dừng.",
+        "B. Phản ứng nghịch đã dừng.",
+        "C. Nồng độ chất tham gia và sản phẩm bằng nhau.",
+        "D. Tốc độ phản ứng thuận bằng tốc độ phản ứng nghịch."
+      ],
+      "correctAnswer": "D",
+      "acceptedAnswers": [
+        "D"
+      ],
+      "validatorType": "exact"
+    },
+    {
+      "subjectId": "chemistry",
+      "sourceType": "official_exam",
+      "province": "Đà Nẵng",
+      "year": 2026,
+      "id": "chem11-dng-nt-2026-ck1-q13",
+      "topicId": "chem11-t2",
+      "questionTypeId": "chem11-qt29",
+      "content": "Học sinh A tiến hành thí nghiệm pha loãng $10\\text{ mL}$ dung dịch $\\text{H}_2\\text{SO}_4$ $98\\%$ ($d = 1,84\\text{ g/mL}$) bằng $60\\text{ mL}$ $\\text{H}_2\\text{O}$ ($d = 1\\text{ g/mL}$) với các dụng cụ và hóa chất như hình bên.",
+      "difficulty": "medium",
+      "responseType": "true_false_cluster",
+      "points": 1,
+      "outcomeIds": [
+        "chem11-ns-h2so4-dilution-first-aid",
+        "chem11-ns-h2so4-dehydrating"
+      ],
+      "competency": "chemical_inquiry",
+      "cognitiveLevel": "application",
+      "estimatedSeconds": 180,
+      "correctAnswer": "a: S; b: Đ; c: S; d: S",
+      "acceptedAnswers": [
+        "a: S; b: Đ; c: S; d: S",
+        "SĐSS",
+        "SDSS"
+      ],
+      "validatorType": "exact",
+      "answerSchema": {
+        "type": "true-false-cluster",
+        "proofImageRequired": false,
+        "autoCheckMode": "exact",
+        "scoringMode": "per_field",
+        "fieldWeights": {
+          "a": 1,
+          "b": 1,
+          "c": 1,
+          "d": 1
+        },
+        "fields": [
+          {
+            "key": "a",
+            "label": "a) Để đảm bảo an toàn, học sinh A rót từ từ nước vào acid và dùng đũa thủy tinh khuấy đều.",
+            "valueType": "choice",
+            "required": true
+          },
+          {
+            "key": "b",
+            "label": "b) Quá trình pha loãng sulfuric acid tỏa nhiều nhiệt.",
+            "valueType": "choice",
+            "required": true
+          },
+          {
+            "key": "c",
+            "label": "c) Nồng độ phần trăm của dung dịch $\\text{H}_2\\text{SO}_4$ sau khi pha loãng là $25,76\\%$.",
+            "valueType": "choice",
+            "required": true
+          },
+          {
+            "key": "d",
+            "label": "d) Sulfuric acid đặc dễ gây bỏng khi rơi vào da, nguyên nhân chủ yếu là do nó có tính acid mạnh.",
+            "valueType": "choice",
+            "required": true
+          }
+        ]
+      },
+      "correctFinalAnswer": {
+        "a": "S",
+        "b": "Đ",
+        "c": "S",
+        "d": "S"
+      },
+      "acceptedFinalAnswers": [
+        {
+          "a": "S",
+          "b": "Đ",
+          "c": "S",
+          "d": "S"
+        },
+        {
+          "a": "S",
+          "b": "D",
+          "c": "S",
+          "d": "S"
+        }
+      ],
+      "media": [
+        {
+          "id": "chem11-dng-nt-2026-ck1-p2-c1-dilution",
+          "type": "diagram",
+          "src": "exams/grade11/chemistry/chem11-dng-nt-2026-ck1/diagrams/dng-nt-2026-p2-c1-dilution.webp",
+          "alt": "Dụng cụ và hóa chất pha loãng sulfuric acid đặc gồm đũa thủy tinh, cốc 60 ml H2O và cốc 10 ml dung dịch H2SO4 98%",
+          "caption": "Dụng cụ và hóa chất thí nghiệm pha loãng H₂SO₄ đặc (Phần II, Câu 1)",
+          "width": 579,
+          "height": 207
+        }
+      ]
+    },
+    {
+      "subjectId": "chemistry",
+      "sourceType": "official_exam",
+      "province": "Đà Nẵng",
+      "year": 2026,
+      "id": "chem11-dng-nt-2026-ck1-q14",
+      "topicId": "chem11-t3",
+      "questionTypeId": "chem11-qt41",
+      "content": "Trong y tế, một loại dung dịch được dùng phổ biến để sát khuẩn vết thương chính là dung dịch chứa chất hữu cơ E với nồng độ $70\\%$. Kết quả phân tích nguyên tố của chất hữu cơ E có $52,17\\%$ carbon; $13,04\\%$ hydrogen, còn lại là oxygen. Phổ MS và phổ IR của E được mô tả qua hai hình dưới đây.",
+      "difficulty": "medium",
+      "responseType": "true_false_cluster",
+      "points": 1,
+      "outcomeIds": [
+        "chem11-org-molecular-formula-determination",
+        "chem11-org-distillation-principle",
+        "chem11-org-isomer-identification"
+      ],
+      "competency": "chemical_inquiry",
+      "cognitiveLevel": "understanding",
+      "estimatedSeconds": 180,
+      "correctAnswer": "a: S; b: Đ; c: Đ; d: Đ",
+      "acceptedAnswers": [
+        "a: S; b: Đ; c: Đ; d: Đ",
+        "SĐĐĐ",
+        "SDDD"
+      ],
+      "validatorType": "exact",
+      "answerSchema": {
+        "type": "true-false-cluster",
+        "proofImageRequired": false,
+        "autoCheckMode": "exact",
+        "scoringMode": "per_field",
+        "fieldWeights": {
+          "a": 1,
+          "b": 1,
+          "c": 1,
+          "d": 1
+        },
+        "fields": [
+          {
+            "key": "a",
+            "label": "a) Công thức phân tử của hợp chất hữu cơ E là $\\text{CH}_4\\text{O}$.",
+            "valueType": "choice",
+            "required": true
+          },
+          {
+            "key": "b",
+            "label": "b) Dựa vào phổ IR có thể dự đoán được E có chứa nhóm chức $-\\text{OH}$.",
+            "valueType": "choice",
+            "required": true
+          },
+          {
+            "key": "c",
+            "label": "c) Biết E có nhiệt độ sôi là $78,3^\\circ\\text{C}$ và nước là $100^\\circ\\text{C}$. Để tách E ra khỏi hỗn hợp với nước, sử dụng phương pháp chưng cất.",
+            "valueType": "choice",
+            "required": true
+          },
+          {
+            "key": "d",
+            "label": "d) $\\text{CH}_3\\text{OCH}_3$ là đồng phân với E.",
+            "valueType": "choice",
+            "required": true
+          }
+        ]
+      },
+      "correctFinalAnswer": {
+        "a": "S",
+        "b": "Đ",
+        "c": "Đ",
+        "d": "Đ"
+      },
+      "acceptedFinalAnswers": [
+        {
+          "a": "S",
+          "b": "Đ",
+          "c": "Đ",
+          "d": "Đ"
+        },
+        {
+          "a": "S",
+          "b": "D",
+          "c": "D",
+          "d": "D"
+        }
+      ],
+      "media": [
+        {
+          "id": "chem11-dng-nt-2026-ck1-p2-c2-ms",
+          "type": "diagram",
+          "src": "exams/grade11/chemistry/chem11-dng-nt-2026-ck1/diagrams/dng-nt-2026-p2-c2-ms.webp",
+          "alt": "Phổ khối lượng MS của hợp chất hữu cơ E (ethanol) có các peak tại m/z 15, 26, 27, 29, 31, 45 và peak ion phân tử M+ bằng 46",
+          "caption": "Phổ khối lượng (MS) của chất hữu cơ E (Phần II, Câu 2)",
+          "width": 605,
+          "height": 289
+        },
+        {
+          "id": "chem11-dng-nt-2026-ck1-p2-c2-ir",
+          "type": "diagram",
+          "src": "exams/grade11/chemistry/chem11-dng-nt-2026-ck1/diagrams/dng-nt-2026-p2-c2-ir.webp",
+          "alt": "Phổ hồng ngoại IR của hợp chất hữu cơ E (ethanol) với dải hấp thụ rộng O-H quanh 3350 cm-1, tín hiệu C-H khoảng 2970 cm-1 và C-O khoảng 1050 cm-1",
+          "caption": "Phổ hồng ngoại (IR) của chất hữu cơ E (Phần II, Câu 2)",
+          "width": 804,
+          "height": 368
+        }
+      ]
+    },
+    {
+      "subjectId": "chemistry",
+      "sourceType": "official_exam",
+      "province": "Đà Nẵng",
+      "year": 2026,
+      "id": "chem11-dng-nt-2026-ck1-q15",
+      "topicId": "chem11-t3",
+      "questionTypeId": "chem11-qt38",
+      "content": "Để nghiên cứu thành phần hoá học của một loại cây thuốc người ta làm như sau: Ngâm mẫu cây trong dung môi thích hợp (thường là ethanol) một thời gian, sau đó gạn lấy chất lỏng. Đun sôi hỗn hợp để thu hồi bớt dung môi, được hỗn hợp sền sệt gọi là cao tổng. Cho cao tổng vào cột sắc kí, sau đó đổ dung môi thích hợp vào trên lớp cao tổng. Dùng các lọ nhỏ hứng lấy các phân đoạn chất lỏng chảy ra khỏi cột sắc kí, sau đó đem xác định chất có trong mỗi phân đoạn. Trong quá trình trên người ta đã sử dụng tất cả bao nhiêu phương pháp để tách và tinh chế chất?",
+      "difficulty": "medium",
+      "responseType": "short_answer",
+      "points": 0.5,
+      "outcomeIds": [
+        "chem11-org-separation-method-selection"
+      ],
+      "competency": "chemical_inquiry",
+      "cognitiveLevel": "understanding",
+      "estimatedSeconds": 90,
+      "correctAnswer": "3",
+      "acceptedAnswers": [
+        "3"
+      ],
+      "validatorType": "number"
+    },
+    {
+      "subjectId": "chemistry",
+      "sourceType": "official_exam",
+      "province": "Đà Nẵng",
+      "year": 2026,
+      "id": "chem11-dng-nt-2026-ck1-q16",
+      "topicId": "chem11-t3",
+      "questionTypeId": "chem11-qt34",
+      "content": "Trong các hợp chất hữu cơ sau: (1) $\\text{CH}_4$, (2) $\\text{C}_2\\text{H}_5\\text{OH}$, (3) $\\text{C}_3\\text{H}_6$, (4) $\\text{CH}_3\\text{COOH}$. Liệt kê các chất thuộc nhóm dẫn xuất hydrocarbon theo thứ tự số tăng dần.",
+      "difficulty": "easy",
+      "responseType": "short_answer",
+      "points": 0.5,
+      "outcomeIds": [
+        "chem11-org-classify-derivative"
+      ],
+      "competency": "chemical_cognition",
+      "cognitiveLevel": "remembering",
+      "estimatedSeconds": 45,
+      "correctAnswer": "24",
+      "acceptedAnswers": [
+        "24"
+      ],
+      "validatorType": "exact"
+    },
+    {
+      "subjectId": "chemistry",
+      "sourceType": "official_exam",
+      "province": "Đà Nẵng",
+      "year": 2026,
+      "id": "chem11-dng-nt-2026-ck1-q17",
+      "topicId": "chem11-t2",
+      "questionTypeId": "chem11-qt30",
+      "content": "Cho các chất: (1) $\\text{NaOH}$, (2) $\\text{Al}$, (3) $\\text{BaCl}_2$, (4) $\\text{C}$. Số chất tác dụng được với dung dịch sulfuric acid nguội đặc theo thứ tự tăng dần (ví dụ: 124, 34,...).",
+      "difficulty": "medium",
+      "responseType": "short_answer",
+      "points": 0.5,
+      "outcomeIds": [
+        "chem11-ns-h2so4-concentrated-oxidizing"
+      ],
+      "competency": "chemical_cognition",
+      "cognitiveLevel": "understanding",
+      "estimatedSeconds": 60,
+      "correctAnswer": "134",
+      "acceptedAnswers": [
+        "134"
+      ],
+      "validatorType": "exact"
+    },
+    {
+      "subjectId": "chemistry",
+      "sourceType": "official_exam",
+      "province": "Đà Nẵng",
+      "year": 2026,
+      "id": "chem11-dng-nt-2026-ck1-q18",
+      "topicId": "chem11-t3",
+      "questionTypeId": "chem11-qt39",
+      "content": "Vanilin là hợp chất thiên nhiên, được sử dụng rộng rãi với chức năng phụ gia bổ sung hương thơm trong các loại đồ ăn, đồ uống, bánh kẹo, nước hoa,... Vanilin có công thức cấu tạo như hình bên.\nPhần trăm khối lượng nguyên tố oxygen có trong phân tử vanilin là bao nhiêu phần trăm? *(Kết quả làm tròn đến hàng phần mười).*",
+      "difficulty": "medium",
+      "responseType": "short_answer",
+      "points": 0.5,
+      "outcomeIds": [
+        "chem11-org-element-percent-from-formula"
+      ],
+      "competency": "chemical_application",
+      "cognitiveLevel": "application",
+      "estimatedSeconds": 120,
+      "correctAnswer": "31,6",
+      "acceptedAnswers": [
+        "31,6",
+        "31.6"
+      ],
+      "validatorType": "number",
+      "media": [
+        {
+          "id": "chem11-dng-nt-2026-ck1-p3-c4-vanillin",
+          "type": "diagram",
+          "src": "exams/grade11/chemistry/chem11-dng-nt-2026-ck1/diagrams/dng-nt-2026-p3-c4-vanillin.webp",
+          "alt": "Công thức cấu tạo khung của vanilin gồm vòng benzene gắn nhóm -CHO, -OH và -OCH3",
+          "caption": "Công thức cấu tạo của vanilin (Phần III, Câu 4)",
+          "width": 185,
+          "height": 165
+        }
+      ]
+    },
+    {
+      "subjectId": "chemistry",
+      "sourceType": "official_exam",
+      "province": "Đà Nẵng",
+      "year": 2026,
+      "id": "chem11-dng-nt-2026-ck1-q19",
+      "topicId": "chem11-t3",
+      "questionTypeId": "chem11-qt42",
+      "content": "**Câu 1 (0,5 điểm).** Viết công thức cấu tạo dạng thu gọn của hợp chất hữu cơ X có cấu tạo khung như hình bên.",
+      "difficulty": "easy",
+      "responseType": "constructed_response",
+      "points": 0.5,
+      "outcomeIds": [
+        "chem11-org-structural-formula-representations"
+      ],
+      "competency": "chemical_cognition",
+      "cognitiveLevel": "remembering",
+      "estimatedSeconds": 90,
+      "correctAnswer": "$\\text{CH}_3-\\text{CH}_2-\\text{CH(CH}_3)-\\text{CH}=\\text{CH}_2$",
+      "acceptedAnswers": [
+        "CH3-CH2-CH(CH3)-CH=CH2",
+        "$\\text{CH}_3-\\text{CH}_2-\\text{CH(CH}_3)-\\text{CH}=\\text{CH}_2$"
+      ],
+      "validatorType": "manual",
+      "media": [
+        {
+          "id": "chem11-dng-nt-2026-ck1-p4-c1-skeletal",
+          "type": "diagram",
+          "src": "exams/grade11/chemistry/chem11-dng-nt-2026-ck1/diagrams/dng-nt-2026-p4-c1-skeletal.webp",
+          "alt": "Công thức khung của hợp chất hữu cơ X mạch 5 carbon có 1 nối đôi đầu mạch và 1 nhánh methyl tại C3 (3-methylpent-1-ene)",
+          "caption": "Công thức khung của hợp chất hữu cơ X (Phần IV, Câu 1)",
+          "width": 210,
+          "height": 88
+        }
+      ]
+    },
+    {
+      "subjectId": "chemistry",
+      "sourceType": "official_exam",
+      "province": "Đà Nẵng",
+      "year": 2026,
+      "id": "chem11-dng-nt-2026-ck1-q20",
+      "topicId": "chem11-t2",
+      "questionTypeId": "chem11-qt28",
+      "content": "**Câu 2 (1,0 điểm).** Hoàn thành các nhiệm vụ sau:\n**a.** Cho hơi nước đi qua than nung nóng, thu được hỗn hợp khí $\\text{CO}$ và $\\text{H}_2$ (gọi là khí than ướt):\n$$\\text{C(s)} + \\text{H}_2\\text{O(g)} \\rightleftharpoons \\text{CO(g)} + \\text{H}_2\\text{(g)} \\qquad \\Delta_r H_{298}^\\circ = 130\\text{ kJ} \\quad (1)$$\nHãy vận dụng nguyên lí Le Chatelier và cho biết nếu tăng áp suất thì cân bằng $(1)$ chuyển dịch theo chiều nào? Giải thích.\n**b.** Viết phương trình phản ứng xảy ra khi cho kim loại $\\text{Mg}$ vào dung dịch $\\text{H}_2\\text{SO}_4$ loãng.\n**c.** Khí $\\text{SO}_2$ do các nhà máy sinh ra là nguyên nhân quan trọng nhất gây ô nhiễm môi trường. Theo quy chuẩn kĩ thuật quốc gia về chất lượng không khí xung quanh (QCVN 05:2013/BTNMT), nếu lượng $\\text{SO}_2$ vượt quá $0,35\\text{ mg/m}^3$ không khí đo trong $1$ giờ thì coi như không khí bị ô nhiễm. Nếu người ta lấy $200$ lít không khí ở thành phố Y trong $1$ giờ và phân tích thì thấy thể tích $\\text{SO}_2$ chiếm $1,4719 \\cdot 10^{-5}\\%$ thể tích không khí.\n- Hãy cho biết không khí ở đó có bị ô nhiễm không? Biết các khí được đo ở điều kiện chuẩn.\n- Đề xuất $2$ giải pháp nhằm giảm thiểu lượng sulfur dioxide thải vào không khí.",
+      "difficulty": "hard",
+      "responseType": "constructed_response",
+      "points": 1,
+      "outcomeIds": [
+        "chem11-ns-so2-environment-control",
+        "chem11-ns-h2so4-dilute-acid",
+        "chem11-eq-shift-pressure"
+      ],
+      "competency": "chemical_application",
+      "cognitiveLevel": "application",
+      "estimatedSeconds": 300,
+      "correctAnswer": "a) Cân bằng chuyển dịch theo chiều nghịch (giảm số mol khí). b) $\\text{Mg} + \\text{H}_2\\text{SO}_4\\text{ (loãng)} \\rightarrow \\text{MgSO}_4 + \\text{H}_2\\uparrow$. c) Hàm lượng $\\text{SO}_2 = 0,38\\text{ mg/m}^3 > 0,35\\text{ mg/m}^3$, không khí bị ô nhiễm; nêu 2 giải pháp hợp lí.",
+      "acceptedAnswers": [
+        "a) Chiều nghịch; b) Mg + H2SO4 (loãng) -> MgSO4 + H2; c) 0,38 mg/m³ > 0,35 mg/m³ (bị ô nhiễm) và 2 giải pháp"
+      ],
+      "validatorType": "manual"
+    },
+    {
+      "subjectId": "chemistry",
+      "sourceType": "official_exam",
+      "province": "Đà Nẵng",
+      "year": 2026,
+      "id": "chem11-dng-nt-2026-ck1-q21",
+      "topicId": "chem11-t3",
+      "questionTypeId": "chem11-qt41",
+      "content": "**Câu 3 (1,5 điểm).** Kết quả phân tích nguyên tố cho thấy thành phần phần trăm khối lượng các nguyên tố có trong hợp chất X như sau: carbon là $48,65\\%$; hydrogen là $8,11\\%$; còn lại là oxygen. Từ phổ MS người ta xác định được phân tử khối của X là $74$.\n**a.** Xác định công thức phân tử của X.\n**b.** Dựa vào kết quả đo phổ IR như hình dưới đây và bảng tín hiệu phổ hồng ngoại cơ bản, hãy cho biết hợp chất X trên chứa nhóm chức nào? Viết công thức cấu tạo thu gọn của chất X.\n\n**Tín hiệu phổ hồng ngoại của một số nhóm chức cơ bản**\n\n| Hợp chất | Liên kết | Số sóng ($\\text{cm}^{-1}$) |\n| :--- | :---: | :---: |\n| Alcohol | $\\text{O}-\\text{H}$ | $3500 - 3200$ |\n| Amine | $\\text{N}-\\text{H}$ | $3300 - 3000$ |\n| Aldehyde | $\\text{C}-\\text{H}$ | $2830 - 2695$ |\n| Aldehyde | $\\text{C}=\\text{O}$ | $1740 - 1685$ |\n| Ketone | $\\text{C}=\\text{O}$ | $1715 - 1666$ |\n| Carboxylic acid | $\\text{C}=\\text{O}$ | $1760 - 1690$ |\n| Carboxylic acid | $\\text{O}-\\text{H}$ | $3300 - 2500$ |\n| Ester | $\\text{C}=\\text{O}$ | $1750 - 1715$ |\n| Ester | $\\text{C}-\\text{O}$ | $1300 - 1000$ |",
+      "difficulty": "hard",
+      "responseType": "constructed_response",
+      "points": 1.5,
+      "outcomeIds": [
+        "chem11-org-molecular-formula-determination",
+        "chem11-org-functional-group"
+      ],
+      "competency": "chemical_application",
+      "cognitiveLevel": "application",
+      "estimatedSeconds": 300,
+      "correctAnswer": "a) $\\text{C}_3\\text{H}_6\\text{O}_2$. b) Nhóm chức carboxylic acid ($-\\text{COOH}$); công thức cấu tạo thu gọn: $\\text{CH}_3-\\text{CH}_2-\\text{COOH}$.",
+      "acceptedAnswers": [
+        "a) C3H6O2; b) nhóm chức -COOH; CH3-CH2-COOH"
+      ],
+      "validatorType": "manual",
+      "media": [
+        {
+          "id": "chem11-dng-nt-2026-ck1-p4-c3-ir",
+          "type": "diagram",
+          "src": "exams/grade11/chemistry/chem11-dng-nt-2026-ck1/diagrams/dng-nt-2026-p4-c3-ir.webp",
+          "alt": "Phổ hồng ngoại IR (liquid film) của hợp chất hữu cơ X với dải hấp thụ rộng 3500-2500 cm-1 và đỉnh nhọn mạnh tại 1715 cm-1",
+          "caption": "Phổ hồng ngoại (IR) của hợp chất hữu cơ X (Phần IV, Câu 3)",
+          "width": 764,
+          "height": 374
+        }
+      ]
+    }
+  ],
+  "solutions": [
+    {
+      "id": "sol-chem11-dng-nt-2026-ck1-q01",
+      "questionId": "chem11-dng-nt-2026-ck1-q01",
+      "recognition": "Phản ứng của nitrogen với oxygen ở nhiệt độ cao (tia lửa điện / sấm chớp).",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Lời giải",
+          "explanation": "Khi có sấm chớp (nhiệt độ rất cao khoảng $3000^\\circ\\text{C}$), xảy ra phản ứng: $\\text{N}_2 + \\text{O}_2 \\rightleftharpoons 2\\text{NO}$. Khí sinh ra là **$\\text{NO}$**. (Lưu ý: đề gốc in lỗi chính tả *oxyen* thay vì *oxygen*.)"
+        }
+      ],
+      "finalAnswer": "B"
+    },
+    {
+      "id": "sol-chem11-dng-nt-2026-ck1-q02",
+      "questionId": "chem11-dng-nt-2026-ck1-q02",
+      "recognition": "Nhận diện nhóm chức ketone ($-\\text{CO}-$ liên kết với hai nguyên tử carbon).",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Lời giải",
+          "explanation": "$\\text{CH}_3\\text{COCH}_3$ (acetone/propanone) chứa nhóm chức ketone. Các chất còn lại là ester ($\\text{CH}_3\\text{COOCH}_3$), carboxylic acid ($\\text{CH}_3\\text{COOH}$) và alcohol ($\\text{C}_2\\text{H}_5\\text{OH}$)."
+        }
+      ],
+      "finalAnswer": "B"
+    },
+    {
+      "id": "sol-chem11-dng-nt-2026-ck1-q03",
+      "questionId": "chem11-dng-nt-2026-ck1-q03",
+      "recognition": "Xác định vai trò của sulfur qua sự thay đổi số oxi hóa.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Lời giải",
+          "explanation": "Trong phản ứng $\\overset{0}{\\text{S}} + \\text{H}_2 \\xrightarrow{t^\\circ} \\text{H}_2\\overset{-2}{\\text{S}}$, số oxi hóa của S giảm từ $0$ xuống $-2$ (nhận electron) nên sulfur đóng vai trò là **chất oxi hóa**."
+        }
+      ],
+      "finalAnswer": "C"
+    },
+    {
+      "id": "sol-chem11-dng-nt-2026-ck1-q04",
+      "questionId": "chem11-dng-nt-2026-ck1-q04",
+      "recognition": "Tính chất hóa học và vật lí chung của muối ammonium.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Lời giải",
+          "explanation": "Các muối ammonium đều dễ tan trong nước, tác dụng với dung dịch kiềm giải phóng khí $\\text{NH}_3$ và **dễ bị nhiệt phân** (không bền nhiệt). Do đó phát biểu **A. Khó bị nhiệt phân** là không đúng. (Lưu ý: đề gốc in *amonium* thiếu một chữ *m*.)"
+        }
+      ],
+      "finalAnswer": "A"
+    },
+    {
+      "id": "sol-chem11-dng-nt-2026-ck1-q05",
+      "questionId": "chem11-dng-nt-2026-ck1-q05",
+      "recognition": "Vận dụng nguyên lí Le Chatelier khi thay đổi nhiệt độ.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Lời giải",
+          "explanation": "Khi hạ nhiệt độ, màu nâu đỏ của $\\text{NO}_2$ nhạt dần $\\Rightarrow$ cân bằng chuyển dịch theo **chiều thuận**. Theo nguyên lí Le Chatelier, khi giảm nhiệt độ cân bằng chuyển dịch theo chiều **tỏa nhiệt**. Vậy phản ứng thuận là phản ứng tỏa nhiệt ($\\Delta_r H_{298}^\\circ < 0$)."
+        }
+      ],
+      "finalAnswer": "B"
+    },
+    {
+      "id": "sol-chem11-dng-nt-2026-ck1-q06",
+      "questionId": "chem11-dng-nt-2026-ck1-q06",
+      "recognition": "Nguyên nhân và biện pháp hạn chế hiện tượng phú dưỡng hóa.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Lời giải",
+          "explanation": "Đưa trực tiếp nước thải nông nghiệp, công nghiệp và sinh hoạt vào ao, hồ qua cống cố định sẽ làm tăng hàm lượng ion nitrate, phosphate, gây ra hiện tượng phú dưỡng chứ không hạn chế được. Các phương án A, C, D đều là biện pháp phòng chống phú dưỡng đúng."
+        }
+      ],
+      "finalAnswer": "B"
+    },
+    {
+      "id": "sol-chem11-dng-nt-2026-ck1-q07",
+      "questionId": "chem11-dng-nt-2026-ck1-q07",
+      "recognition": "Thành phần hai acid chính trong nước mưa acid.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Lời giải",
+          "explanation": "Khí $\\text{SO}_2$ và các oxide của nitrogen ($\\text{NO}_x$) trong không khí bị oxi hóa và hòa tan trong nước mưa tạo ra hai acid chính là **$\\text{H}_2\\text{SO}_4$ và $\\text{HNO}_3$**."
+        }
+      ],
+      "finalAnswer": "D"
+    },
+    {
+      "id": "sol-chem11-dng-nt-2026-ck1-q08",
+      "questionId": "chem11-dng-nt-2026-ck1-q08",
+      "recognition": "Ứng dụng cân bằng pH trong y học: trung hòa acid dư trong dịch vị dạ dày.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Lời giải",
+          "explanation": "Để trung hòa bớt acid $\\text{HCl}$ dư trong dạ dày, dùng dung dịch muối có tính base yếu ($\\text{NaHCO}_3$) hoặc thuốc kháng acid chứa base yếu không tan ($\\text{Mg(OH)}_2$, $\\text{Al(OH)}_3$). (Lưu ý: đề gốc in thiếu chỉ số, viết thành *Mg(OH), Al(OH)* thay vì $\\text{Mg(OH)}_2$, $\\text{Al(OH)}_3$.)"
+        }
+      ],
+      "finalAnswer": "A"
+    },
+    {
+      "id": "sol-chem11-dng-nt-2026-ck1-q09",
+      "questionId": "chem11-dng-nt-2026-ck1-q09",
+      "recognition": "Ảnh hưởng của cấu tạo phân tử và liên kết hydrogen đến độ tan trong nước.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Lời giải",
+          "explanation": "Ethanol ($\\text{C}_2\\text{H}_5\\text{OH}$) có nhóm $-\\text{OH}$ nên tạo được liên kết hydrogen bền với phân tử nước (vừa cho vừa nhận liên kết H), do đó tan vô hạn trong nước; trong khi dimethyl ether ($\\text{CH}_3\\text{OCH}_3$) không có nguyên tử H linh động nên tạo liên kết hydrogen với nước rất yếu và tan ít hơn."
+        }
+      ],
+      "finalAnswer": "B"
+    },
+    {
+      "id": "sol-chem11-dng-nt-2026-ck1-q10",
+      "questionId": "chem11-dng-nt-2026-ck1-q10",
+      "recognition": "Đồng phân là các hợp chất khác nhau nhưng có cùng công thức phân tử.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Lời giải",
+          "explanation": "$\\text{C}_2\\text{H}_5\\text{OH}$ và $\\text{CH}_3\\text{OCH}_3$ đều có công thức phân tử là $\\text{C}_2\\text{H}_6\\text{O}$ nhưng khác cấu tạo nên là đồng phân của nhau. B khác số H ($\\text{C}_2\\text{H}_6\\text{O}$ và $\\text{C}_2\\text{H}_4\\text{O}$); C và D là các cặp đồng đẳng."
+        }
+      ],
+      "finalAnswer": "A"
+    },
+    {
+      "id": "sol-chem11-dng-nt-2026-ck1-q11",
+      "questionId": "chem11-dng-nt-2026-ck1-q11",
+      "recognition": "Đọc giá trị phân tử khối từ peak ion phân tử $[\\text{M}]^+$ trên phổ khối lượng MS.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Lời giải",
+          "explanation": "Trên phổ MS đã cho, peak ion phân tử có giá trị $m/z$ lớn nhất là **$128$** (phù hợp với phân tử naphthalene $\\text{C}_{10}\\text{H}_8$ có $M = 10 \\times 12 + 8 = 128$). (Lưu ý: hình gốc từ tài liệu nguồn ghi nhãn peak mảnh bên cạnh là $117$ thay vì peak phổ biến $127$ của naphthalene, nhưng không ảnh hưởng đến đáp án $m/z_{\\max} = 128$.)"
+        }
+      ],
+      "finalAnswer": "A"
+    },
+    {
+      "id": "sol-chem11-dng-nt-2026-ck1-q12",
+      "questionId": "chem11-dng-nt-2026-ck1-q12",
+      "recognition": "Định nghĩa trạng thái cân bằng động của phản ứng thuận nghịch.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Lời giải",
+          "explanation": "Ở trạng thái cân bằng, phản ứng thuận và nghịch vẫn tiếp diễn nhưng với **tốc độ phản ứng thuận bằng tốc độ phản ứng nghịch** ($v_\\text{t} = v_\\text{n} \\ne 0$). (Lưu ý: đề gốc in thiếu chữ *phản* trong cụm *về phản ứng thuận nghịch*.)"
+        }
+      ],
+      "finalAnswer": "D"
+    },
+    {
+      "id": "sol-chem11-dng-nt-2026-ck1-q13",
+      "questionId": "chem11-dng-nt-2026-ck1-q13",
+      "recognition": "Quy tắc an toàn, hiệu ứng nhiệt, tính nồng độ khi pha loãng $\\text{H}_2\\text{SO}_4$ đặc và nguyên nhân gây bỏng.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Ý a) — Sai",
+          "explanation": "Để đảm bảo an toàn khi pha loãng $\\text{H}_2\\text{SO}_4$ đặc, phải rót từ từ **acid vào nước** và khuấy đều, tuyệt đối không rót nước vào acid."
+        },
+        {
+          "order": 2,
+          "title": "Ý b) — Đúng",
+          "explanation": "Quá trình hydrate hóa ion của sulfuric acid đặc giải phóng một lượng nhiệt rất lớn."
+        },
+        {
+          "order": 3,
+          "title": "Ý c) — Sai",
+          "explanation": "$m_{\\text{dd }\\text{H}_2\\text{SO}_4\\text{ ban đầu}} = 10 \\times 1,84 = 18,4\\text{ g}$; $m_{\\text{H}_2\\text{SO}_4} = 18,4 \\times 98\\% = 18,032\\text{ g}$; $m_{\\text{H}_2\\text{O}} = 60 \\times 1 = 60\\text{ g}$. Sau pha loãng: $m_{\\text{dd sau}} = 18,4 + 60 = 78,4\\text{ g}$ $\\Rightarrow C\\% = \\frac{18,032}{78,4} \\times 100\\% = 23\\% \\ne 25,76\\%$. (Con số $25,76\\%$ phát sinh khi nhầm mẫu số thành $10 + 60 = 70$.)"
+        },
+        {
+          "order": 4,
+          "title": "Ý d) — Sai",
+          "explanation": "$\\text{H}_2\\text{SO}_4$ đặc gây bỏng nặng khi rơi vào da chủ yếu do **tính háo nước mạnh** và **tỏa nhiều nhiệt** khi hút nước của tế bào, kết hợp với tính oxi hóa mạnh (không phải chủ yếu do tính acid mạnh)."
+        }
+      ],
+      "finalAnswer": "a: S; b: Đ; c: S; d: S"
+    },
+    {
+      "id": "sol-chem11-dng-nt-2026-ck1-q14",
+      "questionId": "chem11-dng-nt-2026-ck1-q14",
+      "recognition": "Xác định CTPT từ % khối lượng và phổ MS, nhận diện nhóm chức trên phổ IR, phương pháp chưng cất và đồng phân.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Ý a) — Sai",
+          "explanation": "Từ phổ MS, peak ion phân tử $M^+ = 46 \\Rightarrow M_E = 46$. Với $\\%\\text{O} = 100\\% - 52,17\\% - 13,04\\% = 34,79\\%$, ta có $x = \\frac{46 \\times 52,17}{12 \\times 100} \\approx 2$; $y = \\frac{46 \\times 13,04}{1 \\times 100} \\approx 6$; $z = \\frac{46 \\times 34,79}{16 \\times 100} \\approx 1$. Vậy CTPT của E là $\\text{C}_2\\text{H}_6\\text{O}$ (không phải $\\text{CH}_4\\text{O}$)."
+        },
+        {
+          "order": 2,
+          "title": "Ý b) — Đúng",
+          "explanation": "Trên phổ IR của E có dải hấp thụ mạnh, tù và rộng trong vùng $3500$–$3200\\text{ cm}^{-1}$ (đỉnh quanh $3350\\text{ cm}^{-1}$), đặc trưng cho dao động hóa trị của liên kết $\\text{O}-\\text{H}$ trong nhóm alcohol."
+        },
+        {
+          "order": 3,
+          "title": "Ý c) — Đúng",
+          "explanation": "Ethanol ($78,3^\\circ\\text{C}$) và nước ($100^\\circ\\text{C}$) tan lẫn hoàn toàn và có nhiệt độ sôi chênh lệch đáng kể nên có thể tách bằng phương pháp **chưng cất**."
+        },
+        {
+          "order": 4,
+          "title": "Ý d) — Đúng",
+          "explanation": "$\\text{CH}_3\\text{OCH}_3$ và ethanol ($\\text{C}_2\\text{H}_5\\text{OH}$) đều có CTPT $\\text{C}_2\\text{H}_6\\text{O}$ nhưng khác cấu tạo nên là đồng phân của nhau."
+        }
+      ],
+      "finalAnswer": "a: S; b: Đ; c: Đ; d: Đ"
+    },
+    {
+      "id": "sol-chem11-dng-nt-2026-ck1-q15",
+      "questionId": "chem11-dng-nt-2026-ck1-q15",
+      "recognition": "Nhận diện các phương pháp tách và tinh chế hợp chất hữu cơ trong quy trình thực tế.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Lời giải",
+          "explanation": "Quy trình sử dụng **$3$ phương pháp**: (1) **Chiết** (ngâm mẫu cây trong ethanol để hòa tan hợp chất rồi gạn lấy dịch chiết — chiết lỏng–rắn); (2) **Chưng cất** (đun sôi thu hồi bớt dung môi để thu cao tổng); (3) **Sắc kí cột** (tách các phân đoạn chất lỏng qua cột sắc kí). Đáp án HDC: **3**. (Lưu ý: tiêu đề Phần III của đề và HDC ghi $2,0$ điểm cho $4$ câu tức $0,5$ điểm/câu, khớp Ma trận; bảng điểm HDC in nhầm $0,25$ điểm mỗi câu.)"
+        }
+      ],
+      "finalAnswer": "3"
+    },
+    {
+      "id": "sol-chem11-dng-nt-2026-ck1-q16",
+      "questionId": "chem11-dng-nt-2026-ck1-q16",
+      "recognition": "Phân biệt hydrocarbon (chỉ chứa C, H) và dẫn xuất hydrocarbon (chứa thêm O, N, halogen,...).",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Lời giải",
+          "explanation": "(1) $\\text{CH}_4$ và (3) $\\text{C}_3\\text{H}_6$ chỉ chứa C và H nên là hydrocarbon. (2) $\\text{C}_2\\text{H}_5\\text{OH}$ và (4) $\\text{CH}_3\\text{COOH}$ chứa thêm nguyên tố O nên là dẫn xuất hydrocarbon. Sắp xếp theo thứ tự tăng dần: **24**."
+        }
+      ],
+      "finalAnswer": "24"
+    },
+    {
+      "id": "sol-chem11-dng-nt-2026-ck1-q17",
+      "questionId": "chem11-dng-nt-2026-ck1-q17",
+      "recognition": "Tính chất hóa học của dung dịch $\\text{H}_2\\text{SO}_4$ đặc.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Lời giải",
+          "explanation": "Theo đáp án chính thức (HDC Trường THPT Nguyễn Trãi – Hội An): **134**, gồm (1) $\\text{NaOH}$ (phản ứng trung hòa), (3) $\\text{BaCl}_2$ (tạo kết tủa trắng $\\text{BaSO}_4$), (4) $\\text{C}$; còn (2) $\\text{Al}$ bị thụ động hóa trong $\\text{H}_2\\text{SO}_4$ đặc nguội.\n\n*Lưu ý lỗi đề/HDC:* (i) Câu hỏi ghi *\"Số chất tác dụng được...\"* nhưng ví dụ `(ví dụ: 124, 34,...)` và đáp án là liệt kê chỉ số các chất. (ii) Về mặt thực nghiệm, phản ứng oxi hóa $\\text{C}$ bởi $\\text{H}_2\\text{SO}_4$ đặc ($\\text{C} + 2\\text{H}_2\\text{SO}_4\\text{ (đặc)} \\xrightarrow{t^\\circ} \\text{CO}_2\\uparrow + 2\\text{SO}_2\\uparrow + 2\\text{H}_2\\text{O}$) cần **đun nóng**, không xảy ra rõ rệt ở trạng thái nguội đặc như đề bài nêu."
+        }
+      ],
+      "finalAnswer": "134"
+    },
+    {
+      "id": "sol-chem11-dng-nt-2026-ck1-q18",
+      "questionId": "chem11-dng-nt-2026-ck1-q18",
+      "recognition": "Đọc công thức phân tử từ công thức cấu tạo khung và tính phần trăm khối lượng nguyên tố.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Lời giải",
+          "explanation": "Từ công thức cấu tạo, vanilin có công thức phân tử $\\text{C}_8\\text{H}_8\\text{O}_3$. Phân tử khối: $M = 8 \\times 12 + 8 \\times 1 + 3 \\times 16 = 152$. Phần trăm khối lượng oxygen: $\\%m_\\text{O} = \\frac{3 \\times 16}{152} \\times 100\\% = \\frac{48}{152} \\times 100\\% \\approx 31,5789\\% \\approx 31,6\\%$. Đáp án: **31,6**."
+        }
+      ],
+      "finalAnswer": "31,6"
+    },
+    {
+      "id": "sol-chem11-dng-nt-2026-ck1-q19",
+      "questionId": "chem11-dng-nt-2026-ck1-q19",
+      "recognition": "Chuyển từ công thức khung phân tử sang công thức cấu tạo thu gọn.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Lời giải",
+          "explanation": "Mạch chính gồm $5$ nguyên tử carbon có $1$ liên kết đôi $\\text{C=C}$ ở đầu mạch phải ($\\text{C}_1=\\text{C}_2$) và $1$ nhánh $-\\text{CH}_3$ tại vị trí $\\text{C}_3$. Công thức cấu tạo thu gọn: **$\\text{CH}_3-\\text{CH}_2-\\text{CH(CH}_3)-\\text{CH}=\\text{CH}_2$** (3-methylpent-1-ene)."
+        }
+      ],
+      "finalAnswer": "$\\text{CH}_3-\\text{CH}_2-\\text{CH(CH}_3)-\\text{CH}=\\text{CH}_2$",
+      "rubric": [
+        {
+          "id": "dngnt26-q19-1",
+          "description": "Viết đúng công thức cấu tạo thu gọn CH3-CH2-CH(CH3)-CH=CH2",
+          "points": 0.5,
+          "evidence": [
+            "CH3-CH2-CH(CH3)-CH=CH2",
+            "CH2=CH-CH(CH3)-CH2-CH3"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sol-chem11-dng-nt-2026-ck1-q20",
+      "questionId": "chem11-dng-nt-2026-ck1-q20",
+      "recognition": "Nguyên lí Le Chatelier theo áp suất, phản ứng kim loại với $\\text{H}_2\\text{SO}_4$ loãng và tính hàm lượng $\\text{SO}_2$ theo QCVN 05:2013/BTNMT.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Ý a) (0,25 điểm)",
+          "explanation": "Vế trái có $1\\text{ mol}$ khí ($\\text{H}_2\\text{O(g)}$; $\\text{C(s)}$ là chất rắn không tính vào số mol khí), vế phải có $2\\text{ mol}$ khí ($\\text{CO}$ và $\\text{H}_2$). Khi tăng áp suất, cân bằng chuyển dịch theo chiều làm giảm áp suất (giảm số mol khí), tức là **chiều nghịch**."
+        },
+        {
+          "order": 2,
+          "title": "Ý b) (0,25 điểm)",
+          "explanation": "$\\text{Mg} + \\text{H}_2\\text{SO}_4\\text{ (loãng)} \\rightarrow \\text{MgSO}_4 + \\text{H}_2\\uparrow$. (Lưu ý: bản PDF HDC bị lỗi phông ký hiệu mũi tên phản ứng.)"
+        },
+        {
+          "order": 3,
+          "title": "Ý c) (0,50 điểm)",
+          "explanation": "Đổi $200\\text{ L} = 0,2\\text{ m}^3$. Thể tích khí $\\text{SO}_2$: $V_{\\text{SO}_2} = \\frac{200 \\times 1,4719 \\times 10^{-5}}{100} = 2,9438 \\times 10^{-5}\\text{ L}$. Ở điều kiện chuẩn ($24,79\\text{ L/mol}$): $n_{\\text{SO}_2} = \\frac{2,9438 \\times 10^{-5}}{24,79} = 1,1875 \\times 10^{-6}\\text{ mol}$. Khối lượng: $m_{\\text{SO}_2} = 1,1875 \\times 10^{-6} \\times 64 = 76 \\times 10^{-6}\\text{ g} = 76 \\times 10^{-3}\\text{ mg}$ (lấy $M_{\\text{SO}_2} = 64\\text{ g/mol}$, đề gốc không ghi kèm $S = 32$ ở dòng nguyên tử khối). Hàm lượng $\\text{SO}_2$: $\\frac{76 \\times 10^{-3}}{0,2} = 0,38\\text{ mg/m}^3 > 0,35\\text{ mg/m}^3 \\Rightarrow$ **không khí của thành phố Y bị ô nhiễm**.\n\n*Hai giải pháp giảm thiểu $\\text{SO}_2$:* (ví dụ) sử dụng nhiên liệu sinh học hoặc năng lượng tái tạo (mặt trời, gió) thay thế nhiên liệu hóa thạch; xử lí khí thải công nghiệp trước khi thải ra môi trường; khuyến khích xe điện/công nghệ sạch; không đốt rác thải nhựa; giảm rác thải, phân loại và tái chế."
+        }
+      ],
+      "finalAnswer": "a) Cân bằng chuyển dịch theo chiều nghịch (giảm số mol khí). b) $\\text{Mg} + \\text{H}_2\\text{SO}_4\\text{ (loãng)} \\rightarrow \\text{MgSO}_4 + \\text{H}_2\\uparrow$. c) Hàm lượng $\\text{SO}_2 = 0,38\\text{ mg/m}^3 > 0,35\\text{ mg/m}^3$, không khí bị ô nhiễm; nêu 2 giải pháp hợp lí.",
+      "rubric": [
+        {
+          "id": "dngnt26-q20-a1",
+          "description": "Giải thích được khi tăng áp suất cân bằng chuyển dịch theo chiều giảm áp suất (giảm số mol khí)",
+          "points": 0.125,
+          "evidence": [
+            "giảm áp suất",
+            "giảm số mol khí"
+          ]
+        },
+        {
+          "id": "dngnt26-q20-a2",
+          "description": "Kết luận cân bằng (1) chuyển dịch theo chiều nghịch",
+          "points": 0.125,
+          "evidence": [
+            "chiều nghịch"
+          ]
+        },
+        {
+          "id": "dngnt26-q20-b",
+          "description": "Viết đúng phương trình Mg + H2SO4 (loãng) -> MgSO4 + H2",
+          "points": 0.25,
+          "evidence": [
+            "MgSO4",
+            "H2"
+          ]
+        },
+        {
+          "id": "dngnt26-q20-c1",
+          "description": "Tính đúng hàm lượng SO2 trong không khí bằng 0,38 mg/m³",
+          "points": 0.125,
+          "evidence": [
+            "0,38 mg/m³",
+            "0.38 mg/m³",
+            "0,38"
+          ]
+        },
+        {
+          "id": "dngnt26-q20-c2",
+          "description": "So sánh 0,38 > 0,35 mg/m³ và kết luận không khí bị ô nhiễm",
+          "points": 0.125,
+          "evidence": [
+            "bị ô nhiễm",
+            "0,38 > 0,35"
+          ]
+        },
+        {
+          "id": "dngnt26-q20-c3",
+          "description": "Đề xuất hợp lí giải pháp thứ nhất nhằm giảm thiểu khí SO2 thải ra không khí",
+          "points": 0.125,
+          "evidence": [
+            "năng lượng tái tạo",
+            "nhiên liệu sinh học",
+            "xử lí khí thải",
+            "xe điện"
+          ]
+        },
+        {
+          "id": "dngnt26-q20-c4",
+          "description": "Đề xuất hợp lí giải pháp thứ hai nhằm giảm thiểu khí SO2 thải ra không khí",
+          "points": 0.125,
+          "evidence": [
+            "không đốt rác",
+            "tái chế",
+            "công nghệ sạch",
+            "tiết kiệm năng lượng"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sol-chem11-dng-nt-2026-ck1-q21",
+      "questionId": "chem11-dng-nt-2026-ck1-q21",
+      "recognition": "Lập CTPT từ phân tích nguyên tố và phổ MS; xác định nhóm chức carboxylic acid qua phổ IR.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Ý a) (0,75 điểm)",
+          "explanation": "Phần trăm khối lượng oxygen: $\\%\\text{O} = 100\\% - 48,65\\% - 8,11\\% = 43,24\\%$. Đặt công thức phân tử của X là $\\text{C}_x\\text{H}_y\\text{O}_z$. Với $M_X = 74$:\n$$x = \\frac{74 \\times 48,65}{12 \\times 100} \\approx 3; \\qquad y = \\frac{74 \\times 8,11}{1 \\times 100} \\approx 6; \\qquad z = \\frac{74 \\times 43,24}{16 \\times 100} \\approx 2$$\nVậy công thức phân tử của X là **$\\text{C}_3\\text{H}_6\\text{O}_2$**."
+        },
+        {
+          "order": 2,
+          "title": "Ý b) (0,75 điểm)",
+          "explanation": "Từ phổ IR của X:\n- Có peak hấp thụ mạnh ở số sóng **$1715\\text{ cm}^{-1}$** ứng với dao động hóa trị của liên kết $\\text{C=O}$. *(Lưu ý đối chiếu HDC: bản đáp án gốc ghi $1721\\text{ cm}^{-1}$, hơi lệch so với nhãn $1715$ in trực tiếp trên hình phổ IR.)*\n- Có dải hấp thụ rộng ở vùng **$3300$–$2500\\text{ cm}^{-1}$** (trên hình khoanh vùng $3500$–$2500\\text{ cm}^{-1}$) đặc trưng cho liên kết $\\text{O}-\\text{H}$ của carboxylic acid.\n\nDo đó X chứa nhóm chức carboxylic acid (**$-\\text{COOH}$**). Với CTPT $\\text{C}_3\\text{H}_6\\text{O}_2$, công thức cấu tạo thu gọn của X là **$\\text{CH}_3-\\text{CH}_2-\\text{COOH}$** (propanoic acid)."
+        }
+      ],
+      "finalAnswer": "a) $\\text{C}_3\\text{H}_6\\text{O}_2$. b) Nhóm chức carboxylic acid ($-\\text{COOH}$); công thức cấu tạo thu gọn: $\\text{CH}_3-\\text{CH}_2-\\text{COOH}$.",
+      "rubric": [
+        {
+          "id": "dngnt26-q21-a",
+          "description": "Xác định đúng công thức phân tử của X là C3H6O2",
+          "points": 0.75,
+          "evidence": [
+            "C3H6O2"
+          ]
+        },
+        {
+          "id": "dngnt26-q21-b1",
+          "description": "Xác định peak C=O tại 1715 cm⁻¹ (HDC ghi 1721 cm⁻¹) phù hợp nhóm carboxylic acid",
+          "points": 0.125,
+          "evidence": [
+            "1715",
+            "1721",
+            "C=O"
+          ]
+        },
+        {
+          "id": "dngnt26-q21-b2",
+          "description": "Xác định dải hấp thụ rộng vùng 3300–2500 cm⁻¹ ứng với liên kết O-H của carboxylic acid và kết luận nhóm chức -COOH",
+          "points": 0.125,
+          "evidence": [
+            "3300–2500",
+            "3500–2500",
+            "O-H",
+            "-COOH"
+          ]
+        },
+        {
+          "id": "dngnt26-q21-b3",
+          "description": "Viết đúng công thức cấu tạo thu gọn CH3-CH2-COOH",
+          "points": 0.5,
+          "evidence": [
+            "CH3-CH2-COOH",
+            "C2H5COOH"
+          ]
+        }
+      ]
+    }
+  ]
+}

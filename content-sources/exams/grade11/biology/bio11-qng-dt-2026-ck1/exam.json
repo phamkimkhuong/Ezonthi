@@ -1,0 +1,1409 @@
+{
+  "schemaVersion": "1.0.0",
+  "exam": {
+    "id": "bio11-qng-dt-2026-ck1",
+    "title": "Đề kiểm tra cuối Học kỳ I",
+    "duration": 45,
+    "kind": "final",
+    "focus": "mixed",
+    "semester": 1,
+    "province": "Quảng Ngãi",
+    "sourceOrganization": "Trường THPT Duy Tân",
+    "academicYear": "2025–2026",
+    "formCode": "111",
+    "seriesOrder": 7,
+    "blueprintId": "bio11-blueprint-qng-dt-2026-ck1",
+    "instructions": [
+      "Đề kiểm tra, đánh giá cuối kì I năm học 2025–2026 – Trường THPT Duy Tân, Sở GDĐT Quảng Ngãi (Mã đề 111).",
+      "Phần I.1 (3,0 điểm): 12 câu trắc nghiệm nhiều lựa chọn (0,25đ/câu).",
+      "Phần I.2 (3,0 điểm): 3 câu trắc nghiệm Đúng/Sai (tối đa 1,0đ/câu; theo HDC chính thức: đúng 1 ý 0,1đ; 2 ý 0,25đ; 3 ý 0,50đ; 4 ý 1,0đ).",
+      "Phần I.3 (1,0 điểm): 4 câu trắc nghiệm trả lời ngắn (0,25đ/câu).",
+      "Phần II (3,0 điểm): 2 câu tự luận (1,5đ/câu) kèm thang điểm chấm chi tiết (HDC chính thức)."
+    ],
+    "subjectId": "biology",
+    "scopeTopicIds": [
+      "bio11-t01"
+    ],
+    "totalPoints": 10,
+    "resultReleasePolicy": "after_submit",
+    "assessmentVersion": "1.0.0",
+    "examOrigin": "official_reference",
+    "sourceDocuments": [
+      {
+        "id": "page-1",
+        "label": "Trang 1",
+        "path": "exams/grade11/biology/bio11-qng-dt-2026-ck1/page-1.webp",
+        "kind": "exam_page",
+        "pageNumber": 1
+      },
+      {
+        "id": "page-2",
+        "label": "Trang 2",
+        "path": "exams/grade11/biology/bio11-qng-dt-2026-ck1/page-2.webp",
+        "kind": "exam_page",
+        "pageNumber": 2
+      },
+      {
+        "id": "page-3",
+        "label": "Trang 3",
+        "path": "exams/grade11/biology/bio11-qng-dt-2026-ck1/page-3.webp",
+        "kind": "exam_page",
+        "pageNumber": 3
+      }
+    ],
+    "questionIds": [
+      "bio11-qng-dt-2026-ck1-q01",
+      "bio11-qng-dt-2026-ck1-q02",
+      "bio11-qng-dt-2026-ck1-q03",
+      "bio11-qng-dt-2026-ck1-q04",
+      "bio11-qng-dt-2026-ck1-q05",
+      "bio11-qng-dt-2026-ck1-q06",
+      "bio11-qng-dt-2026-ck1-q07",
+      "bio11-qng-dt-2026-ck1-q08",
+      "bio11-qng-dt-2026-ck1-q09",
+      "bio11-qng-dt-2026-ck1-q10",
+      "bio11-qng-dt-2026-ck1-q11",
+      "bio11-qng-dt-2026-ck1-q12",
+      "bio11-qng-dt-2026-ck1-q13",
+      "bio11-qng-dt-2026-ck1-q14",
+      "bio11-qng-dt-2026-ck1-q15",
+      "bio11-qng-dt-2026-ck1-q16",
+      "bio11-qng-dt-2026-ck1-q17",
+      "bio11-qng-dt-2026-ck1-q18",
+      "bio11-qng-dt-2026-ck1-q19",
+      "bio11-qng-dt-2026-ck1-q20",
+      "bio11-qng-dt-2026-ck1-q21"
+    ],
+    "dataSource": "r2",
+    "externalDataPath": "exams/grade11/biology/bio11-qng-dt-2026-ck1/exam.json",
+    "createdAt": "2026-12-29T14:25:00.000Z"
+  },
+  "blueprint": {
+    "id": "bio11-blueprint-qng-dt-2026-ck1",
+    "subjectId": "biology",
+    "title": "Đề kiểm tra cuối Học kỳ I – Trường THPT Duy Tân (2025–2026)",
+    "kind": "final",
+    "focus": "mixed",
+    "semester": 1,
+    "duration": 45,
+    "totalPoints": 10,
+    "scopeTopicIds": [
+      "bio11-t01"
+    ],
+    "topicWeights": {
+      "bio11-t01": 1
+    },
+    "outcomeIds": [
+      "out-bio11-01",
+      "out-bio11-03",
+      "out-bio11-04",
+      "out-bio11-07",
+      "out-bio11-11",
+      "out-bio11-13",
+      "out-bio11-14",
+      "out-bio11-15",
+      "out-bio11-17",
+      "out-bio11-18",
+      "out-bio11-19"
+    ],
+    "competencyWeights": {
+      "biological_cognition": 0.675,
+      "biological_inquiry": 0.1,
+      "biological_application": 0.225
+    },
+    "difficultyWeights": {
+      "easy": 0.275,
+      "medium": 0.725
+    },
+    "sections": [
+      {
+        "id": "mcq",
+        "title": "Phần I.1. Trắc nghiệm nhiều lựa chọn",
+        "itemCount": 12,
+        "points": 3,
+        "responseType": "multiple_choice"
+      },
+      {
+        "id": "tf",
+        "title": "Phần I.2. Trắc nghiệm Đúng/Sai",
+        "itemCount": 3,
+        "points": 3,
+        "responseType": "true_false_cluster"
+      },
+      {
+        "id": "short",
+        "title": "Phần I.3. Trả lời ngắn",
+        "itemCount": 4,
+        "points": 1,
+        "responseType": "short_answer"
+      },
+      {
+        "id": "essay",
+        "title": "Phần II. Tự luận",
+        "itemCount": 2,
+        "points": 3,
+        "responseType": "constructed_response"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "bio11-qng-dt-2026-ck1-q01",
+      "subjectId": "biology",
+      "topicId": "bio11-t01",
+      "questionTypeId": "bio11-qt15",
+      "content": "Hệ tuần hoàn của động vật được cấu tạo từ những bộ phận nào?",
+      "options": [
+        "A. Tim, hệ mạch, dịch tuần hoàn.",
+        "B. Hồng cầu, bạch cầu, tiểu cầu.",
+        "C. Máu và dịch mô.",
+        "D. Tim, động mạch, tĩnh mạch, mao mạch."
+      ],
+      "responseType": "single_choice",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Quảng Ngãi",
+      "year": 2026,
+      "correctAnswer": "A",
+      "acceptedAnswers": [
+        "A"
+      ],
+      "validatorType": "exact",
+      "points": 0.25,
+      "outcomeIds": [
+        "out-bio11-15"
+      ],
+      "competency": "biological_cognition",
+      "cognitiveLevel": "recognition",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "bio11-qng-dt-2026-ck1-q02",
+      "subjectId": "biology",
+      "topicId": "bio11-t01",
+      "questionTypeId": "bio11-qt15",
+      "content": "Hệ dẫn truyền tim hoạt động theo thứ tự nào sau đây?",
+      "options": [
+        "A. Nút xoang nhĩ → mạng Purkinje → nút nhĩ thất → bó His.",
+        "B. Nút xoang nhĩ → bó His → nút nhĩ thất → mạng Purkinje.",
+        "C. Nút xoang nhĩ → nút nhĩ thất → bó His → mạng Purkinje.",
+        "D. Nút xoang nhĩ → nút nhĩ thất → mạng Purkinje → bó His."
+      ],
+      "responseType": "single_choice",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Quảng Ngãi",
+      "year": 2026,
+      "correctAnswer": "C",
+      "acceptedAnswers": [
+        "C"
+      ],
+      "validatorType": "exact",
+      "points": 0.25,
+      "outcomeIds": [
+        "out-bio11-15"
+      ],
+      "competency": "biological_cognition",
+      "cognitiveLevel": "recognition",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "bio11-qng-dt-2026-ck1-q03",
+      "subjectId": "biology",
+      "topicId": "bio11-t01",
+      "questionTypeId": "bio11-qt07",
+      "content": "Nhóm sắc tố nào tham gia trực tiếp chuyển hóa năng lượng ánh sáng hấp thụ được thành ATP, NADPH trong quá trình quang hợp?",
+      "options": [
+        "A. Clorophill b.",
+        "B. Clorophill a.",
+        "C. Carotenoid.",
+        "D. Clorophill a, b."
+      ],
+      "responseType": "single_choice",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Quảng Ngãi",
+      "year": 2026,
+      "correctAnswer": "B",
+      "acceptedAnswers": [
+        "B"
+      ],
+      "validatorType": "exact",
+      "points": 0.25,
+      "outcomeIds": [
+        "out-bio11-07"
+      ],
+      "competency": "biological_cognition",
+      "cognitiveLevel": "recognition",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "bio11-qng-dt-2026-ck1-q04",
+      "subjectId": "biology",
+      "topicId": "bio11-t01",
+      "questionTypeId": "bio11-qt11",
+      "content": "Hô hấp ở thực vật là",
+      "options": [
+        "A. quá trình tổng hợp các hợp chất hữu cơ từ các chất vô cơ đơn giản ($\\text{CO}_2$ và $\\text{H}_2\\text{O}$), đồng thời giải phóng năng lượng dưới dạng ATP và nhiệt.",
+        "B. quá trình phân giải các hợp chất hữu cơ thành các chất vô cơ đơn giản ($\\text{CO}_2$ và $\\text{H}_2\\text{O}$), đồng thời giải phóng năng lượng dưới dạng nhiệt.",
+        "C. quá trình phân giải các hợp chất hữu cơ thành các chất vô cơ đơn giản ($\\text{CO}_2$ và $\\text{H}_2\\text{O}$), đồng thời giải phóng năng lượng dưới dạng ATP.",
+        "D. quá trình phân giải các hợp chất hữu cơ thành các chất vô cơ đơn giản ($\\text{CO}_2$ và $\\text{H}_2\\text{O}$), đồng thời giải phóng năng lượng dưới dạng ATP và nhiệt."
+      ],
+      "responseType": "single_choice",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Quảng Ngãi",
+      "year": 2026,
+      "correctAnswer": "D",
+      "acceptedAnswers": [
+        "D"
+      ],
+      "validatorType": "exact",
+      "points": 0.25,
+      "outcomeIds": [
+        "out-bio11-11"
+      ],
+      "competency": "biological_cognition",
+      "cognitiveLevel": "recognition",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "bio11-qng-dt-2026-ck1-q05",
+      "subjectId": "biology",
+      "topicId": "bio11-t01",
+      "questionTypeId": "bio11-qt17",
+      "content": "Khả năng cơ thể sinh vật chống lại các tác nhân gây bệnh, giữ cho cơ thể được khỏe mạnh và đảm bảo sự tồn tại của sinh vật là",
+      "options": [
+        "A. miễn dịch dịch thể.",
+        "B. miễn dịch không đặc hiệu.",
+        "C. hệ miễn dịch.",
+        "D. miễn dịch tế bào."
+      ],
+      "responseType": "single_choice",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Quảng Ngãi",
+      "year": 2026,
+      "correctAnswer": "C",
+      "acceptedAnswers": [
+        "C"
+      ],
+      "validatorType": "exact",
+      "points": 0.25,
+      "outcomeIds": [
+        "out-bio11-17"
+      ],
+      "competency": "biological_cognition",
+      "cognitiveLevel": "recognition",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "bio11-qng-dt-2026-ck1-q06",
+      "subjectId": "biology",
+      "topicId": "bio11-t01",
+      "questionTypeId": "bio11-qt03",
+      "content": "Dinh dưỡng ở thực vật là",
+      "options": [
+        "A. quá trình hấp thụ tất cả các chất dinh dưỡng mà cây lấy được.",
+        "B. quá trình chuyển hoá năng lượng trong cơ thể thực vật để duy trì sự sống.",
+        "C. quá trình hấp thụ và sử dụng chất dinh dưỡng trong cây.",
+        "D. quá trình sử dụng các chất dinh dưỡng mà rễ cây hấp thụ được."
+      ],
+      "responseType": "single_choice",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Quảng Ngãi",
+      "year": 2026,
+      "correctAnswer": "C",
+      "acceptedAnswers": [
+        "C"
+      ],
+      "validatorType": "exact",
+      "points": 0.25,
+      "outcomeIds": [
+        "out-bio11-03"
+      ],
+      "competency": "biological_cognition",
+      "cognitiveLevel": "recognition",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "bio11-qng-dt-2026-ck1-q07",
+      "subjectId": "biology",
+      "topicId": "bio11-t01",
+      "questionTypeId": "bio11-qt04",
+      "content": "Nước được vận chuyển ở thân chủ yếu",
+      "options": [
+        "A. qua mạch gỗ.",
+        "B. từ mạch gỗ sang mạch rây.",
+        "C. từ mạch rây sang mạch gỗ.",
+        "D. qua mạch rây theo chiều từ trên xuống."
+      ],
+      "responseType": "single_choice",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Quảng Ngãi",
+      "year": 2026,
+      "correctAnswer": "A",
+      "acceptedAnswers": [
+        "A"
+      ],
+      "validatorType": "exact",
+      "points": 0.25,
+      "outcomeIds": [
+        "out-bio11-04"
+      ],
+      "competency": "biological_cognition",
+      "cognitiveLevel": "recognition",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "bio11-qng-dt-2026-ck1-q08",
+      "subjectId": "biology",
+      "topicId": "bio11-t01",
+      "questionTypeId": "bio11-qt01",
+      "content": "Ý nào sau đây **không** phải là dấu hiệu đặc trưng của trao đổi chất và chuyển hoá năng lượng ở sinh vật?",
+      "options": [
+        "A. Khả năng hoạt động giảm dần theo thời gian.",
+        "B. Thu nhận các chất từ môi trường và vận chuyển các chất trong cơ thể.",
+        "C. Thải các chất ra môi trường.",
+        "D. Biến đổi các chất và chuyển hoá năng lượng."
+      ],
+      "responseType": "single_choice",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Quảng Ngãi",
+      "year": 2026,
+      "correctAnswer": "A",
+      "acceptedAnswers": [
+        "A"
+      ],
+      "validatorType": "exact",
+      "points": 0.25,
+      "outcomeIds": [
+        "out-bio11-01"
+      ],
+      "competency": "biological_cognition",
+      "cognitiveLevel": "recognition",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "bio11-qng-dt-2026-ck1-q09",
+      "subjectId": "biology",
+      "topicId": "bio11-t01",
+      "questionTypeId": "bio11-qt19",
+      "content": "Cơ quan nào trong số sau tham gia vào điều hòa cân bằng nội môi bằng cách điều hoà muối và nước trong cơ thể?",
+      "options": [
+        "A. Thận.",
+        "B. Gan.",
+        "C. Phổi.",
+        "D. Tim."
+      ],
+      "responseType": "single_choice",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Quảng Ngãi",
+      "year": 2026,
+      "correctAnswer": "A",
+      "acceptedAnswers": [
+        "A"
+      ],
+      "validatorType": "exact",
+      "points": 0.25,
+      "outcomeIds": [
+        "out-bio11-19"
+      ],
+      "competency": "biological_cognition",
+      "cognitiveLevel": "recognition",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "bio11-qng-dt-2026-ck1-q10",
+      "subjectId": "biology",
+      "topicId": "bio11-t01",
+      "questionTypeId": "bio11-qt07",
+      "content": "Quang hợp ở thực vật là",
+      "options": [
+        "A. quá trình thực vật hấp thụ và sử dụng năng lượng hóa học để tổng hợp chất hữu cơ ($\\text{C}_6\\text{H}_{12}\\text{O}_6$) từ $\\text{O}_2$ và $\\text{H}_2\\text{O}$ đồng thời giải phóng $\\text{CO}_2$.",
+        "B. quá trình thực vật hấp thụ và sử dụng năng lượng hóa học để tổng hợp chất hữu cơ ($\\text{C}_6\\text{H}_{12}\\text{O}_6$) từ $\\text{CO}_2$ và $\\text{H}_2\\text{O}$ đồng thời giải phóng $\\text{O}_2$.",
+        "C. quá trình thực vật hấp thụ và sử dụng năng lượng ánh sáng để tổng hợp chất hữu cơ ($\\text{C}_6\\text{H}_{12}\\text{O}_6$) từ $\\text{O}_2$ và $\\text{H}_2\\text{O}$ đồng thời giải phóng $\\text{CO}_2$.",
+        "D. quá trình thực vật hấp thụ và sử dụng năng lượng ánh sáng để tổng hợp chất hữu cơ ($\\text{C}_6\\text{H}_{12}\\text{O}_6$) từ $\\text{CO}_2$ và $\\text{H}_2\\text{O}$ đồng thời giải phóng $\\text{O}_2$."
+      ],
+      "responseType": "single_choice",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Quảng Ngãi",
+      "year": 2026,
+      "correctAnswer": "D",
+      "acceptedAnswers": [
+        "D"
+      ],
+      "validatorType": "exact",
+      "points": 0.25,
+      "outcomeIds": [
+        "out-bio11-07"
+      ],
+      "competency": "biological_cognition",
+      "cognitiveLevel": "recognition",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "bio11-qng-dt-2026-ck1-q11",
+      "subjectId": "biology",
+      "topicId": "bio11-t01",
+      "questionTypeId": "bio11-qt01",
+      "content": "Phương thức sinh vật lấy chất hữu cơ từ sinh vật tự dưỡng hoặc từ sinh vật dị dưỡng khác để tiến hành trao đổi chất và chuyển hoá năng lượng là phương thức",
+      "options": [
+        "A. quang tự dưỡng.",
+        "B. tự dưỡng.",
+        "C. hoá tự dưỡng.",
+        "D. dị dưỡng."
+      ],
+      "responseType": "single_choice",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Quảng Ngãi",
+      "year": 2026,
+      "correctAnswer": "D",
+      "acceptedAnswers": [
+        "D"
+      ],
+      "validatorType": "exact",
+      "points": 0.25,
+      "outcomeIds": [
+        "out-bio11-01"
+      ],
+      "competency": "biological_cognition",
+      "cognitiveLevel": "recognition",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "bio11-qng-dt-2026-ck1-q12",
+      "subjectId": "biology",
+      "topicId": "bio11-t01",
+      "questionTypeId": "bio11-qt14",
+      "content": "Có bao nhiêu nguyên nhân sau đây dẫn đến khói thuốc lá có hại đối với hệ hô hấp ở người?\nI. Khói thuốc lá làm tê liệt lớp lông rung của phế quản.\nII. Khói thuốc lá có thể gây ung thư phổi.\nIII. Khói thuốc lá chứa CO làm giảm hiệu quả hô hấp.\nIV. Khói thuốc lá làm nhiệt độ trong phổi tăng lên.",
+      "options": [
+        "A. 2.",
+        "B. 4.",
+        "C. 1.",
+        "D. 3."
+      ],
+      "responseType": "single_choice",
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "Quảng Ngãi",
+      "year": 2026,
+      "correctAnswer": "D",
+      "acceptedAnswers": [
+        "D"
+      ],
+      "validatorType": "exact",
+      "points": 0.25,
+      "outcomeIds": [
+        "out-bio11-14"
+      ],
+      "competency": "biological_application",
+      "cognitiveLevel": "understanding",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "bio11-qng-dt-2026-ck1-q13",
+      "subjectId": "biology",
+      "topicId": "bio11-t01",
+      "questionTypeId": "bio11-qt14",
+      "content": "Hình minh họa quá trình hô hấp ở động vật sau đây:\nMỗi nhận định sau đây là Đúng hay Sai về hình này?",
+      "responseType": "true_false_cluster",
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "Quảng Ngãi",
+      "year": 2026,
+      "correctAnswer": "SĐĐS",
+      "acceptedAnswers": [
+        "SĐĐS",
+        "SDDS"
+      ],
+      "validatorType": "exact",
+      "points": 1,
+      "outcomeIds": [
+        "out-bio11-14"
+      ],
+      "competency": "biological_inquiry",
+      "cognitiveLevel": "understanding",
+      "estimatedSeconds": 120,
+      "answerSchema": {
+        "type": "true-false-cluster",
+        "scoringMode": "per_field",
+        "proofImageRequired": false,
+        "autoCheckMode": "exact",
+        "fieldWeights": {
+          "a": 1,
+          "b": 1,
+          "c": 1,
+          "d": 1
+        },
+        "fields": [
+          {
+            "key": "a",
+            "label": "a) Mô tả hô hấp bằng da ở động vật có xương sống.",
+            "valueType": "choice",
+            "required": true,
+            "placeholder": "Đ hoặc S",
+            "hint": "Chọn Đúng hoặc Sai"
+          },
+          {
+            "key": "b",
+            "label": "b) Bề mặt hô hấp có nhiều mạch máu và ẩm ướt.",
+            "valueType": "choice",
+            "required": true,
+            "placeholder": "Đ hoặc S",
+            "hint": "Chọn Đúng hoặc Sai"
+          },
+          {
+            "key": "c",
+            "label": "c) Khí $\\text{O}_2$ và $\\text{CO}_2$ được trao đổi trực tiếp qua bề mặt cơ thể ẩm ướt.",
+            "valueType": "choice",
+            "required": true,
+            "placeholder": "Đ hoặc S",
+            "hint": "Chọn Đúng hoặc Sai"
+          },
+          {
+            "key": "d",
+            "label": "d) Thải $\\text{O}_2$ sinh ra từ quá trình chuyển hóa trong tế bào ra môi trường, đảm bảo cân bằng nội môi.",
+            "valueType": "choice",
+            "required": true,
+            "placeholder": "Đ hoặc S",
+            "hint": "Chọn Đúng hoặc Sai"
+          }
+        ]
+      },
+      "correctFinalAnswer": {
+        "a": "S",
+        "b": "Đ",
+        "c": "Đ",
+        "d": "S"
+      },
+      "acceptedFinalAnswers": [
+        {
+          "a": "S",
+          "b": "Đ",
+          "c": "Đ",
+          "d": "S"
+        },
+        {
+          "a": "S",
+          "b": "D",
+          "c": "D",
+          "d": "S"
+        }
+      ],
+      "media": [
+        {
+          "id": "bio11-qng-dt-2026-ck1-p2-q01-skin-respiration",
+          "type": "diagram",
+          "src": "exams/grade11/biology/bio11-qng-dt-2026-ck1/diagrams/qng-dt-2026-ck1-p2-q01-skin-respiration.webp",
+          "alt": "Sơ đồ minh họa quá trình trao đổi khí qua bề mặt da ẩm ở giun đất với tế bào biểu bì, chất nhầy và mạng mạch máu dày đặc",
+          "width": 662,
+          "height": 193
+        }
+      ]
+    },
+    {
+      "id": "bio11-qng-dt-2026-ck1-q14",
+      "subjectId": "biology",
+      "topicId": "bio11-t01",
+      "questionTypeId": "bio11-qt11",
+      "content": "Mỗi nhận định sau đây là Đúng hay Sai?",
+      "responseType": "true_false_cluster",
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "Quảng Ngãi",
+      "year": 2026,
+      "correctAnswer": "SSĐĐ",
+      "acceptedAnswers": [
+        "SSĐĐ",
+        "SSDD"
+      ],
+      "validatorType": "exact",
+      "points": 1,
+      "outcomeIds": [
+        "out-bio11-11"
+      ],
+      "competency": "biological_cognition",
+      "cognitiveLevel": "understanding",
+      "estimatedSeconds": 120,
+      "answerSchema": {
+        "type": "true-false-cluster",
+        "scoringMode": "per_field",
+        "proofImageRequired": false,
+        "autoCheckMode": "exact",
+        "fieldWeights": {
+          "a": 1,
+          "b": 1,
+          "c": 1,
+          "d": 1
+        },
+        "fields": [
+          {
+            "key": "a",
+            "label": "a) Chuỗi chuyền electron hô hấp diễn ra ở màng trong ty thể, tạo ra lactic acid hoặc rượu ethanol.",
+            "valueType": "choice",
+            "required": true,
+            "placeholder": "Đ hoặc S",
+            "hint": "Chọn Đúng hoặc Sai"
+          },
+          {
+            "key": "b",
+            "label": "b) Hô hấp quá trình phân giải các hợp chất vô cơ đơn giản thành các chất hữu cơ phức tạp đồng thời giải phóng năng lượng dưới dạng ATP và nhiệt.",
+            "valueType": "choice",
+            "required": true,
+            "placeholder": "Đ hoặc S",
+            "hint": "Chọn Đúng hoặc Sai"
+          },
+          {
+            "key": "c",
+            "label": "c) Giai đoạn đường phân xảy ra tế bào chất của tế bào.",
+            "valueType": "choice",
+            "required": true,
+            "placeholder": "Đ hoặc S",
+            "hint": "Chọn Đúng hoặc Sai"
+          },
+          {
+            "key": "d",
+            "label": "d) Chu trình Krebs diễn ra nhiều phản ứng biến đổi từ Acetyl-CoA thành $\\text{CO}_2$, ATP, NADH, $\\text{FADH}_2$ và sản phẩm trung gian khác.",
+            "valueType": "choice",
+            "required": true,
+            "placeholder": "Đ hoặc S",
+            "hint": "Chọn Đúng hoặc Sai"
+          }
+        ]
+      },
+      "correctFinalAnswer": {
+        "a": "S",
+        "b": "S",
+        "c": "Đ",
+        "d": "Đ"
+      },
+      "acceptedFinalAnswers": [
+        {
+          "a": "S",
+          "b": "S",
+          "c": "Đ",
+          "d": "Đ"
+        },
+        {
+          "a": "S",
+          "b": "S",
+          "c": "D",
+          "d": "D"
+        }
+      ]
+    },
+    {
+      "id": "bio11-qng-dt-2026-ck1-q15",
+      "subjectId": "biology",
+      "topicId": "bio11-t01",
+      "questionTypeId": "bio11-qt15",
+      "content": "Mỗi nhận định sau đây là Đúng hay Sai?",
+      "responseType": "true_false_cluster",
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "Quảng Ngãi",
+      "year": 2026,
+      "correctAnswer": "SĐSĐ",
+      "acceptedAnswers": [
+        "SĐSĐ",
+        "SDSD"
+      ],
+      "validatorType": "exact",
+      "points": 1,
+      "outcomeIds": [
+        "out-bio11-15"
+      ],
+      "competency": "biological_cognition",
+      "cognitiveLevel": "understanding",
+      "estimatedSeconds": 120,
+      "answerSchema": {
+        "type": "true-false-cluster",
+        "scoringMode": "per_field",
+        "proofImageRequired": false,
+        "autoCheckMode": "exact",
+        "fieldWeights": {
+          "a": 1,
+          "b": 1,
+          "c": 1,
+          "d": 1
+        },
+        "fields": [
+          {
+            "key": "a",
+            "label": "a) Tổng tiết diện mạch nhỏ, chênh lệch huyết áp lớn, máu sẽ chảy chậm.",
+            "valueType": "choice",
+            "required": true,
+            "placeholder": "Đ hoặc S",
+            "hint": "Chọn Đúng hoặc Sai"
+          },
+          {
+            "key": "b",
+            "label": "b) Hệ mạch gồm các động mạch, tĩnh mạch nối với nhau thông qua các mao mạch.",
+            "valueType": "choice",
+            "required": true,
+            "placeholder": "Đ hoặc S",
+            "hint": "Chọn Đúng hoặc Sai"
+          },
+          {
+            "key": "c",
+            "label": "c) Càng xa tim, huyết áp càng tăng, nên huyết áp cao nhất ở tĩnh mạch chủ.",
+            "valueType": "choice",
+            "required": true,
+            "placeholder": "Đ hoặc S",
+            "hint": "Chọn Đúng hoặc Sai"
+          },
+          {
+            "key": "d",
+            "label": "d) Tim có vách ngăn để chia tim làm hai nửa, mỗi nửa chia làm hai phần gồm tâm nhĩ ở trên và tâm thất ở dưới.",
+            "valueType": "choice",
+            "required": true,
+            "placeholder": "Đ hoặc S",
+            "hint": "Chọn Đúng hoặc Sai"
+          }
+        ]
+      },
+      "correctFinalAnswer": {
+        "a": "S",
+        "b": "Đ",
+        "c": "S",
+        "d": "Đ"
+      },
+      "acceptedFinalAnswers": [
+        {
+          "a": "S",
+          "b": "Đ",
+          "c": "S",
+          "d": "Đ"
+        },
+        {
+          "a": "S",
+          "b": "D",
+          "c": "S",
+          "d": "D"
+        }
+      ]
+    },
+    {
+      "id": "bio11-qng-dt-2026-ck1-q16",
+      "subjectId": "biology",
+      "topicId": "bio11-t01",
+      "questionTypeId": "bio11-qt18",
+      "content": "Khi nói đến biện pháp bảo vệ thận cho cơ thể tốt. Có bao nhiêu biện pháp sau đây đúng?\n(1) Ăn nhiều muối để điều hòa áp suất thẩm thấu tốt hơn.\n(2) Không lạm dụng các loại thuốc.\n(3) Kiểm soát hàm lượng đường, cholesterol...trong máu.\n(4) Hạn chế uống nước.",
+      "responseType": "short_answer",
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "Quảng Ngãi",
+      "year": 2026,
+      "correctAnswer": "2",
+      "acceptedAnswers": [
+        "2"
+      ],
+      "validatorType": "number",
+      "points": 0.25,
+      "outcomeIds": [
+        "out-bio11-18"
+      ],
+      "competency": "biological_application",
+      "cognitiveLevel": "understanding",
+      "estimatedSeconds": 75
+    },
+    {
+      "id": "bio11-qng-dt-2026-ck1-q17",
+      "subjectId": "biology",
+      "topicId": "bio11-t01",
+      "questionTypeId": "bio11-qt14",
+      "content": "Khi tìm hiểu về bệnh hô hấp do thuốc lá. Có bao nhiêu nhận định sau đây đúng?\n(1) Chứa nhiều chất gây tác động xấu đến đường hô hấp như nicotine, CO, Tar (Hắc ín),...\n(2) Chỉ gây ảnh hưởng trực tiếp đối với những người sử dụng thuốc lá.\n(3) Là tác nhân sinh học gây ra các bệnh về hô hấp như viêm khí quản, phế quản, ung thư phổi...\n(4) Các chất chứa trong khói thuốc lá là các chất không có khả năng gây nghiện.",
+      "responseType": "short_answer",
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "Quảng Ngãi",
+      "year": 2026,
+      "correctAnswer": "1",
+      "acceptedAnswers": [
+        "1"
+      ],
+      "validatorType": "number",
+      "points": 0.25,
+      "outcomeIds": [
+        "out-bio11-14"
+      ],
+      "competency": "biological_application",
+      "cognitiveLevel": "understanding",
+      "estimatedSeconds": 75
+    },
+    {
+      "id": "bio11-qng-dt-2026-ck1-q18",
+      "subjectId": "biology",
+      "topicId": "bio11-t01",
+      "questionTypeId": "bio11-qt17",
+      "content": "Có bao nhiêu phát biểu sau đây đúng về nguyên nhân bên ngoài gây bệnh ở người?\n(1) Tác nhân sinh học: vi khuẩn, virus, vi nấm, giun sán,...\n(2) Tác nhân vật lí: cơ học, nhiệt độ, dòng điện, ánh sáng mạnh, âm thanh lớn,...\n(3) Yếu tố di truyền: đột biến gene, đột biến NST gây bạch tạng, mù màu,...\n(4) Tác nhân hóa học: acid, kiềm, chất cyanide trong nấm, măng, tetrodoxin trong cá nóc,...",
+      "responseType": "short_answer",
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "Quảng Ngãi",
+      "year": 2026,
+      "correctAnswer": "3",
+      "acceptedAnswers": [
+        "3"
+      ],
+      "validatorType": "number",
+      "points": 0.25,
+      "outcomeIds": [
+        "out-bio11-17"
+      ],
+      "competency": "biological_cognition",
+      "cognitiveLevel": "understanding",
+      "estimatedSeconds": 75
+    },
+    {
+      "id": "bio11-qng-dt-2026-ck1-q19",
+      "subjectId": "biology",
+      "topicId": "bio11-t01",
+      "questionTypeId": "bio11-qt07",
+      "content": "Có bao nhiêu nhận định sau đây đúng về vai trò quang hợp đối với cây và đối với sinh giới?\n(1) Quang hợp tổng hợp chất hữu cơ cung cấp cho toàn bộ sinh vật sống trên trái đất.\n(2) Quang hợp hấp thụ oxygen và thải $\\text{CO}_2$ nhằm cân bằng lượng khí trong môi trường.\n(3) Biến đổi hợp chất hữu cơ thành nguồn năng lượng cung cấp cho mọi sinh vật trên trái đất.\n(4) Sản phẩm của quá trình quang hợp cung cấp nguồn nguyên liệu cho công nghiệp, xây dựng...",
+      "responseType": "short_answer",
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "Quảng Ngãi",
+      "year": 2026,
+      "correctAnswer": "2",
+      "acceptedAnswers": [
+        "2"
+      ],
+      "validatorType": "number",
+      "points": 0.25,
+      "outcomeIds": [
+        "out-bio11-07"
+      ],
+      "competency": "biological_cognition",
+      "cognitiveLevel": "understanding",
+      "estimatedSeconds": 75
+    },
+    {
+      "id": "bio11-qng-dt-2026-ck1-q20",
+      "subjectId": "biology",
+      "topicId": "bio11-t01",
+      "questionTypeId": "bio11-qt13",
+      "content": "**Câu 1 (1,5 điểm):**\na. Trình bày quá trình dinh dưỡng của động vật.\nb. Hãy giải thích vai trò của thực phẩm sạch đối với đời sống con người.",
+      "responseType": "constructed_response",
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "Quảng Ngãi",
+      "year": 2026,
+      "correctAnswer": "a) 4 giai đoạn: lấy thức ăn, tiêu hóa thức ăn, hấp thụ, đồng hóa. b) Thực phẩm sạch không chứa chất độc hại, tạp chất, vi sinh vật gây bệnh và cung cấp dinh dưỡng thiết yếu giúp cơ thể phát triển, tăng sức đề kháng, phòng bệnh.",
+      "acceptedAnswers": [
+        "a) 4 giai đoạn: lấy thức ăn, tiêu hóa thức ăn, hấp thụ, đồng hóa. b) Thực phẩm sạch không chứa chất độc hại, tạp chất, vi sinh vật gây bệnh và cung cấp dinh dưỡng thiết yếu giúp cơ thể phát triển, tăng sức đề kháng, phòng bệnh."
+      ],
+      "validatorType": "manual",
+      "points": 1.5,
+      "outcomeIds": [
+        "out-bio11-13"
+      ],
+      "competency": "biological_application",
+      "cognitiveLevel": "application",
+      "estimatedSeconds": 300
+    },
+    {
+      "id": "bio11-qng-dt-2026-ck1-q21",
+      "subjectId": "biology",
+      "topicId": "bio11-t01",
+      "questionTypeId": "bio11-qt15",
+      "content": "**Câu 2 (1,5 điểm):**\na. Trình bày khái quát hệ vận chuyển trong cơ thể động vật bậc cao.\nb. Phân biệt hệ tuần hoàn kín và tuần hoàn hở ở động vật.",
+      "responseType": "constructed_response",
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "Quảng Ngãi",
+      "year": 2026,
+      "correctAnswer": "a) Hệ vận chuyển gọi là hệ tuần hoàn, gồm dịch tuần hoàn, tim và hệ thống mạch máu. b) Phân biệt hệ tuần hoàn hở và kín theo 4 tiêu chí: thành phần cấu tạo, đường di chuyển của máu, áp lực máu và vận tốc máu chảy trong mạch.",
+      "acceptedAnswers": [
+        "a) Hệ vận chuyển gọi là hệ tuần hoàn, gồm dịch tuần hoàn, tim và hệ thống mạch máu. b) Phân biệt hệ tuần hoàn hở và kín theo 4 tiêu chí: thành phần cấu tạo, đường di chuyển của máu, áp lực máu và vận tốc máu chảy trong mạch."
+      ],
+      "validatorType": "manual",
+      "points": 1.5,
+      "outcomeIds": [
+        "out-bio11-15"
+      ],
+      "competency": "biological_cognition",
+      "cognitiveLevel": "understanding",
+      "estimatedSeconds": 300
+    }
+  ],
+  "solutions": [
+    {
+      "id": "sol-bio11-qng-dt-2026-ck1-q01",
+      "questionId": "bio11-qng-dt-2026-ck1-q01",
+      "recognition": "Xác định cấu tạo chung của hệ tuần hoàn ở động vật.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Chọn đáp án A",
+          "explanation": "Hệ tuần hoàn ở động vật được cấu tạo từ 3 bộ phận chính: **tim** (tạo lực đẩy), **hệ mạch** (động mạch, mao mạch, tĩnh mạch) và **dịch tuần hoàn** (máu hoặc hỗn hợp máu – dịch mô)."
+        }
+      ],
+      "finalAnswer": "A"
+    },
+    {
+      "id": "sol-bio11-qng-dt-2026-ck1-q02",
+      "questionId": "bio11-qng-dt-2026-ck1-q02",
+      "recognition": "Nhớ đúng thứ tự truyền xung điện trong hệ dẫn truyền tim.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Chọn đáp án C",
+          "explanation": "Xung điện tự phát từ **nút xoang nhĩ** → truyền đến **nút nhĩ thất** → theo **bó His** → lan ra **mạng Purkinje**, làm cơ tâm thất co theo trình tự."
+        }
+      ],
+      "finalAnswer": "C"
+    },
+    {
+      "id": "sol-bio11-qng-dt-2026-ck1-q03",
+      "questionId": "bio11-qng-dt-2026-ck1-q03",
+      "recognition": "Phân biệt vai trò sắc tố chính và sắc tố phụ trong pha sáng quang hợp.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Chọn đáp án B",
+          "explanation": "**Chlorophyll a** (trong đề ghi Clorophill a) là sắc tố trung tâm trực tiếp chuyển hóa năng lượng ánh sáng thành năng lượng hóa học trong ATP và NADPH. Chlorophyll b và carotenoid là sắc tố phụ chỉ hấp thụ rồi truyền năng lượng cho chlorophyll a."
+        }
+      ],
+      "finalAnswer": "B"
+    },
+    {
+      "id": "sol-bio11-qng-dt-2026-ck1-q04",
+      "questionId": "bio11-qng-dt-2026-ck1-q04",
+      "recognition": "Nhận diện khái niệm hô hấp ở thực vật.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Chọn đáp án D",
+          "explanation": "Hô hấp ở thực vật là quá trình **phân giải** các hợp chất hữu cơ thành các chất vô cơ đơn giản ($\\text{CO}_2$ và $\\text{H}_2\\text{O}$), đồng thời giải phóng năng lượng dưới dạng **ATP và nhiệt**."
+        }
+      ],
+      "finalAnswer": "D"
+    },
+    {
+      "id": "sol-bio11-qng-dt-2026-ck1-q05",
+      "questionId": "bio11-qng-dt-2026-ck1-q05",
+      "recognition": "Xác định khái niệm miễn dịch (đối chiếu đáp án chính thức HDC).",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Chọn đáp án C",
+          "explanation": "Theo đáp án chính thức (HDC mã đề 111): chọn **C**. (Lưu ý thuật ngữ trong đề gốc: chuẩn SGK định nghĩa đây là khái niệm *miễn dịch*, còn *hệ miễn dịch* là tập hợp các mô, tế bào và phân tử thực hiện chức năng miễn dịch; tuy nhiên A, B, D đều là các phân loại/hình thức cụ thể nên C là đáp án được chọn)."
+        }
+      ],
+      "finalAnswer": "C"
+    },
+    {
+      "id": "sol-bio11-qng-dt-2026-ck1-q06",
+      "questionId": "bio11-qng-dt-2026-ck1-q06",
+      "recognition": "Nhận diện khái niệm dinh dưỡng ở thực vật.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Chọn đáp án C",
+          "explanation": "Dinh dưỡng ở thực vật là quá trình **hấp thụ** và **sử dụng** chất dinh dưỡng để sinh trưởng, phát triển và duy trì các hoạt động sống của cây."
+        }
+      ],
+      "finalAnswer": "C"
+    },
+    {
+      "id": "sol-bio11-qng-dt-2026-ck1-q07",
+      "questionId": "bio11-qng-dt-2026-ck1-q07",
+      "recognition": "Xác định con đường vận chuyển nước chủ yếu trong thân cây.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Chọn đáp án A",
+          "explanation": "Nước và các ion khoáng hòa tan được vận chuyển từ rễ lên thân và lá chủ yếu qua **mạch gỗ** (xylem) theo chiều từ dưới lên."
+        }
+      ],
+      "finalAnswer": "A"
+    },
+    {
+      "id": "sol-bio11-qng-dt-2026-ck1-q08",
+      "questionId": "bio11-qng-dt-2026-ck1-q08",
+      "recognition": "Loại trừ ý không phải dấu hiệu đặc trưng của trao đổi chất và chuyển hóa năng lượng.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Chọn đáp án A",
+          "explanation": "Các dấu hiệu đặc trưng gồm: thu nhận và vận chuyển các chất, biến đổi các chất và chuyển hóa năng lượng, thải các chất ra môi trường, và điều hòa. *Khả năng hoạt động giảm dần theo thời gian* (A) không phải dấu hiệu đặc trưng."
+        }
+      ],
+      "finalAnswer": "A"
+    },
+    {
+      "id": "sol-bio11-qng-dt-2026-ck1-q09",
+      "questionId": "bio11-qng-dt-2026-ck1-q09",
+      "recognition": "Xác định cơ quan điều hòa muối và nước trong cân bằng nội môi.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Chọn đáp án A",
+          "explanation": "**Thận** lọc máu tạo nước tiểu, trực tiếp điều chỉnh lượng nước và nồng độ các ion muối khoáng thải ra ngoài, qua đó duy trì áp suất thẩm thấu và thể tích dịch cơ thể."
+        }
+      ],
+      "finalAnswer": "A"
+    },
+    {
+      "id": "sol-bio11-qng-dt-2026-ck1-q10",
+      "questionId": "bio11-qng-dt-2026-ck1-q10",
+      "recognition": "Nhận diện bản chất năng lượng, nguyên liệu và sản phẩm của quang hợp ở thực vật.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Chọn đáp án D",
+          "explanation": "Quang hợp là quá trình thực vật sử dụng **năng lượng ánh sáng** để tổng hợp chất hữu cơ ($\\text{C}_6\\text{H}_{12}\\text{O}_6$) từ $\\text{CO}_2$ và $\\text{H}_2\\text{O}$, đồng thời giải phóng $\\text{O}_2$. (Lưu ý lỗi đánh máy nhỏ trong PDF gốc: các phương án in chữ số 0 thay cho chữ O trong công thức nước, đã chuẩn hóa thành $\\text{H}_2\\text{O}$)."
+        }
+      ],
+      "finalAnswer": "D"
+    },
+    {
+      "id": "sol-bio11-qng-dt-2026-ck1-q11",
+      "questionId": "bio11-qng-dt-2026-ck1-q11",
+      "recognition": "Phân biệt phương thức tự dưỡng và dị dưỡng.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Chọn đáp án D",
+          "explanation": "Sinh vật lấy chất hữu cơ có sẵn từ sinh vật tự dưỡng hoặc sinh vật dị dưỡng khác thuộc phương thức **dị dưỡng**."
+        }
+      ],
+      "finalAnswer": "D"
+    },
+    {
+      "id": "sol-bio11-qng-dt-2026-ck1-q12",
+      "questionId": "bio11-qng-dt-2026-ck1-q12",
+      "recognition": "Đánh giá từng tác hại của khói thuốc lá đối với hệ hô hấp ở người.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Phân tích từng ý",
+          "explanation": "- **I đúng:** Khói thuốc lá làm tê liệt lớp lông rung ở đường dẫn khí, giảm khả năng đẩy bụi và mầm bệnh.\n- **II đúng:** Nhiều chất độc (hắc ín/tar, chất gây ung thư) trong khói thuốc lá có thể gây ung thư phổi.\n- **III đúng:** CO gắn chặt vào hemoglobin làm giảm khả năng vận chuyển $\\text{O}_2$, giảm hiệu quả hô hấp.\n- **IV sai:** Tác hại đặc trưng của khói thuốc lá không phải do làm tăng nhiệt độ trong phổi."
+        },
+        {
+          "order": 2,
+          "title": "Chọn đáp án D",
+          "explanation": "Có **3** ý đúng (I, II, III). (Lưu ý diễn đạt đề gốc dùng từ *nguyên nhân* để chỉ các tác hại/cơ chế gây hại)."
+        }
+      ],
+      "finalAnswer": "D"
+    },
+    {
+      "id": "sol-bio11-qng-dt-2026-ck1-q13",
+      "questionId": "bio11-qng-dt-2026-ck1-q13",
+      "recognition": "Đọc sơ đồ trao đổi khí qua bề mặt da ở giun đất và đánh giá độc lập từng mệnh đề a, b, c, d.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "a) Sai",
+          "explanation": "Hình minh họa quá trình hô hấp qua da ở **giun đất**, là động vật **không xương sống** (ngành Giun đốt), không phải động vật có xương sống."
+        },
+        {
+          "order": 2,
+          "title": "b) Đúng",
+          "explanation": "Trên hình thể hiện rõ lớp **chất nhầy** giữ ẩm cho bề mặt biểu bì và **hệ thống mạch máu** dày đặc ngay dưới da."
+        },
+        {
+          "order": 3,
+          "title": "c) Đúng",
+          "explanation": "Khí $\\text{O}_2$ khuếch tán từ môi trường vào máu và $\\text{CO}_2$ khuếch tán từ máu ra môi trường trực tiếp qua bề mặt da ẩm ướt."
+        },
+        {
+          "order": 4,
+          "title": "d) Sai",
+          "explanation": "Quá trình chuyển hóa (hô hấp tế bào) tiêu thụ $\\text{O}_2$ và sinh ra **$\\text{CO}_2$** để thải ra ngoài môi trường, không phải thải $\\text{O}_2$."
+        }
+      ],
+      "finalAnswer": "a: S; b: Đ; c: Đ; d: S"
+    },
+    {
+      "id": "sol-bio11-qng-dt-2026-ck1-q14",
+      "questionId": "bio11-qng-dt-2026-ck1-q14",
+      "recognition": "Kiểm tra kiến thức về vị trí, diễn biến và sản phẩm của các giai đoạn hô hấp tế bào.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "a) Sai",
+          "explanation": "Chuỗi chuyền electron hô hấp diễn ra ở màng trong ti thể và tạo ra nhiều **ATP cùng $\\text{H}_2\\text{O}$**. Lactic acid và ethanol là sản phẩm của quá trình **lên men** (hô hấp kị khí), không phải chuỗi chuyền electron."
+        },
+        {
+          "order": 2,
+          "title": "b) Sai",
+          "explanation": "Hô hấp là quá trình phân giải các **hợp chất hữu cơ** phức tạp thành các **chất vô cơ** đơn giản ($\\text{CO}_2, \\text{H}_2\\text{O}$), ngược với nhận định đề bài. (Lưu ý đề gốc khuyết từ *là*: \"Hô hấp [là] quá trình...\")."
+        },
+        {
+          "order": 3,
+          "title": "c) Đúng",
+          "explanation": "Đường phân xảy ra trong **tế bào chất** (bào tương) của tế bào. (Lưu ý đề gốc khuyết từ *ở*: \"xảy ra [ở] tế bào chất...\")."
+        },
+        {
+          "order": 4,
+          "title": "d) Đúng",
+          "explanation": "Chu trình Krebs diễn ra trong chất nền ti thể, biến đổi Acetyl-CoA qua nhiều phản ứng thành $\\text{CO}_2$, ATP, NADH, $\\text{FADH}_2$ và các sản phẩm trung gian."
+        }
+      ],
+      "finalAnswer": "a: S; b: S; c: Đ; d: Đ"
+    },
+    {
+      "id": "sol-bio11-qng-dt-2026-ck1-q15",
+      "questionId": "bio11-qng-dt-2026-ck1-q15",
+      "recognition": "Đánh giá mối liên hệ giữa huyết áp, tiết diện mạch, vận tốc máu và cấu tạo tim.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "a) Sai",
+          "explanation": "Khi tổng tiết diện mạch nhỏ và chênh lệch huyết áp lớn thì máu chảy **nhanh**, không phải chậm (ví dụ ở động mạch chủ)."
+        },
+        {
+          "order": 2,
+          "title": "b) Đúng",
+          "explanation": "Trong hệ tuần hoàn kín, hệ mạch gồm động mạch, tĩnh mạch nối với nhau thông qua mạng lưới mao mạch."
+        },
+        {
+          "order": 3,
+          "title": "c) Sai",
+          "explanation": "Càng xa tim, ma sát càng lớn nên huyết áp càng **giảm**: cao nhất ở động mạch chủ và thấp nhất ở tĩnh mạch chủ."
+        },
+        {
+          "order": 4,
+          "title": "d) Đúng",
+          "explanation": "Ở động vật có tim 4 ngăn (như chim, thú), vách ngăn chia tim thành hai nửa trái – phải, mỗi nửa gồm tâm nhĩ ở trên và tâm thất ở dưới."
+        }
+      ],
+      "finalAnswer": "a: S; b: Đ; c: S; d: Đ"
+    },
+    {
+      "id": "sol-bio11-qng-dt-2026-ck1-q16",
+      "questionId": "bio11-qng-dt-2026-ck1-q16",
+      "recognition": "Xác định các biện pháp bảo vệ thận và hệ bài tiết.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Phân tích từng biện pháp",
+          "explanation": "- **(1) Sai:** Ăn nhiều muối làm tăng gánh nặng lọc cho thận và dễ gây tăng huyết áp, sỏi thận.\n- **(2) Đúng:** Không lạm dụng thuốc giúp hạn chế tổn thương tế bào thận do độc tính thuốc.\n- **(3) Đúng:** Kiểm soát đường huyết, cholesterol giúp ngăn biến chứng mạch máu thận và bệnh lí thận.\n- **(4) Sai:** Cần uống đủ nước hằng ngày để hỗ trợ lọc máu và tránh lắng đọng tạo sỏi."
+        },
+        {
+          "order": 2,
+          "title": "Kết luận",
+          "explanation": "Có **2** biện pháp đúng là (2) và (3) → đáp án **2** (khớp HDC mã đề 111)."
+        }
+      ],
+      "finalAnswer": "2"
+    },
+    {
+      "id": "sol-bio11-qng-dt-2026-ck1-q17",
+      "questionId": "bio11-qng-dt-2026-ck1-q17",
+      "recognition": "Phân tích các nhận định đúng về tác hại của khói thuốc lá đối với hô hấp.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Phân tích từng nhận định",
+          "explanation": "- **(1) Đúng:** Khói thuốc lá chứa nicotine, CO, tar (hắc ín)... gây hại trực tiếp cho đường hô hấp.\n- **(2) Sai:** Còn ảnh hưởng nghiêm trọng đến người xung quanh hít phải khói thuốc lá thụ động.\n- **(3) Sai:** Các chất trong khói thuốc lá là tác nhân **hóa học**, không phải tác nhân sinh học.\n- **(4) Sai:** Nicotine trong thuốc lá là chất **có khả năng gây nghiện** mạnh."
+        },
+        {
+          "order": 2,
+          "title": "Kết luận",
+          "explanation": "Chỉ có **1** nhận định đúng là (1) → đáp án **1** (khớp HDC mã đề 111)."
+        }
+      ],
+      "finalAnswer": "1"
+    },
+    {
+      "id": "sol-bio11-qng-dt-2026-ck1-q18",
+      "questionId": "bio11-qng-dt-2026-ck1-q18",
+      "recognition": "Phân biệt nguyên nhân bên ngoài và nguyên nhân bên trong gây bệnh ở người.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Phân tích từng phát biểu",
+          "explanation": "- **(1) Đúng:** Vi khuẩn, virus, vi nấm, giun sán là tác nhân sinh học (bên ngoài).\n- **(2) Đúng:** Yếu tố cơ học, nhiệt độ, dòng điện, ánh sáng mạnh, âm thanh lớn là tác nhân vật lí (bên ngoài).\n- **(3) Sai:** Đột biến gene, đột biến NST là yếu tố di truyền — nguyên nhân **bên trong**.\n- **(4) Đúng:** Acid, kiềm, cyanide, tetrodotoxin (đề gốc ghi *tetrodoxin*) là tác nhân hóa học (bên ngoài)."
+        },
+        {
+          "order": 2,
+          "title": "Kết luận",
+          "explanation": "Có **3** phát biểu đúng là (1), (2), (4) → đáp án **3** (khớp HDC mã đề 111)."
+        }
+      ],
+      "finalAnswer": "3"
+    },
+    {
+      "id": "sol-bio11-qng-dt-2026-ck1-q19",
+      "questionId": "bio11-qng-dt-2026-ck1-q19",
+      "recognition": "Đánh giá vai trò của quang hợp đối với thực vật và sinh giới.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Phân tích từng nhận định",
+          "explanation": "- **(1) Đúng:** Quang hợp tổng hợp chất hữu cơ làm nguồn thức ăn cho sinh vật tự dưỡng và gián tiếp cho toàn bộ sinh giới.\n- **(2) Sai:** Quang hợp hấp thụ **$\\text{CO}_2$** và thải **$\\text{O}_2$**, ngược với nhận định đề bài.\n- **(3) Sai:** Quang hợp chuyển hóa **năng lượng ánh sáng** thành năng lượng hóa học tích lũy trong hợp chất hữu cơ (còn biến đổi chất hữu cơ thành ATP là hô hấp tế bào).\n- **(4) Đúng:** Sản phẩm quang hợp (gỗ, sợi, tinh bột, cao su...) cung cấp nguyên liệu cho công nghiệp và xây dựng."
+        },
+        {
+          "order": 2,
+          "title": "Kết luận",
+          "explanation": "Có **2** nhận định đúng là (1) và (4) → đáp án **2** (khớp HDC mã đề 111)."
+        }
+      ],
+      "finalAnswer": "2"
+    },
+    {
+      "id": "sol-bio11-qng-dt-2026-ck1-q20",
+      "questionId": "bio11-qng-dt-2026-ck1-q20",
+      "recognition": "Trình bày đầy đủ theo đúng Hướng dẫn chấm chính thức (1,5 điểm).",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "a. Quá trình dinh dưỡng của động vật (1,0đ)",
+          "explanation": "- **Lấy thức ăn (0,25đ):** Động vật lấy thức ăn từ môi trường sống theo kiểu lọc, hút và ăn thức ăn rắn.\n- **Tiêu hóa thức ăn (0,25đ):** Là quá trình biến đổi các chất dinh dưỡng có kích thước lớn, cấu tạo phức tạp thành các phân tử nhỏ, đơn giản mà cơ thể hấp thụ được.\n- **Hấp thụ (0,25đ):** Là quá trình các chất dinh dưỡng từ cơ quan tiêu hóa di chuyển vào cơ thể.\n- **Đồng hóa (0,25đ):** Sau khi được hấp thụ, các chất dinh dưỡng được hệ tuần hoàn vận chuyển đến các tế bào trong cơ thể và được đồng hóa thành các chất hữu cơ phức tạp, tạo nên mô, cơ quan của cơ thể, tích lũy năng lượng cần thiết cho các hoạt động sống.\n(Ghi chú: HDC chính thức của trường chia 4 giai đoạn trên; một số SGK còn tách thêm giai đoạn thứ 5 là thải chất cặn bã)."
+        },
+        {
+          "order": 2,
+          "title": "b. Vai trò của thực phẩm sạch đối với đời sống con người (0,5đ)",
+          "explanation": "- **An toàn sức khỏe (0,25đ):** Thực phẩm sạch là thực phẩm không chứa chất độc hại, tạp chất, vi sinh vật gây bệnh, đảm bảo an toàn, tốt cho sức khỏe con người.\n- **Dinh dưỡng và phòng bệnh (0,25đ):** Thực phẩm sạch cung cấp chất dinh dưỡng quan trọng, cần thiết cho cơ thể, giúp cơ thể phát triển, tăng sức đề kháng, tránh bệnh tật."
+        }
+      ],
+      "finalAnswer": "a) 4 giai đoạn: lấy thức ăn, tiêu hóa thức ăn, hấp thụ, đồng hóa. b) Thực phẩm sạch không chứa chất độc hại, tạp chất, vi sinh vật gây bệnh và cung cấp dinh dưỡng thiết yếu giúp cơ thể phát triển, tăng sức đề kháng, phòng bệnh.",
+      "rubric": [
+        {
+          "id": "qng-tl1-a1",
+          "description": "a) Lấy thức ăn: động vật lấy thức ăn từ môi trường theo kiểu lọc, hút và ăn thức ăn rắn.",
+          "points": 0.25,
+          "evidence": [
+            "Lấy thức ăn",
+            "lọc, hút và ăn thức ăn rắn"
+          ]
+        },
+        {
+          "id": "qng-tl1-a2",
+          "description": "a) Tiêu hóa thức ăn: biến đổi chất dinh dưỡng kích thước lớn, phức tạp thành phân tử nhỏ, đơn giản dễ hấp thụ.",
+          "points": 0.25,
+          "evidence": [
+            "Tiêu hóa thức ăn",
+            "phân tử nhỏ, đơn giản"
+          ]
+        },
+        {
+          "id": "qng-tl1-a3",
+          "description": "a) Hấp thụ: các chất dinh dưỡng từ cơ quan tiêu hóa di chuyển vào cơ thể.",
+          "points": 0.25,
+          "evidence": [
+            "Hấp thụ",
+            "di chuyển vào cơ thể"
+          ]
+        },
+        {
+          "id": "qng-tl1-a4",
+          "description": "a) Đồng hóa: vận chuyển đến tế bào, tổng hợp chất hữu cơ phức tạp tạo mô, cơ quan và tích lũy năng lượng.",
+          "points": 0.25,
+          "evidence": [
+            "Đồng hóa",
+            "mô, cơ quan",
+            "tích lũy năng lượng"
+          ]
+        },
+        {
+          "id": "qng-tl1-b1",
+          "description": "b) Thực phẩm sạch không chứa chất độc hại, tạp chất, vi sinh vật gây bệnh, đảm bảo an toàn sức khỏe.",
+          "points": 0.25,
+          "evidence": [
+            "không chứa chất độc hại",
+            "vi sinh vật gây bệnh",
+            "đảm bảo an toàn"
+          ]
+        },
+        {
+          "id": "qng-tl1-b2",
+          "description": "b) Cung cấp chất dinh dưỡng thiết yếu, giúp cơ thể phát triển, tăng sức đề kháng, tránh bệnh tật.",
+          "points": 0.25,
+          "evidence": [
+            "chất dinh dưỡng",
+            "tăng sức đề kháng",
+            "tránh bệnh tật"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sol-bio11-qng-dt-2026-ck1-q21",
+      "questionId": "bio11-qng-dt-2026-ck1-q21",
+      "recognition": "Trình bày khái quát hệ vận chuyển và lập bảng phân biệt hệ tuần hoàn hở – kín theo HDC chính thức (1,5 điểm).",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "a. Khái quát hệ vận chuyển trong cơ thể động vật bậc cao (0,5đ)",
+          "explanation": "- **Tên gọi và vai trò (0,25đ):** Ở động vật bậc cao, hệ vận chuyển được gọi là **hệ tuần hoàn** có vai trò vận chuyển các chất trong cơ thể.\n- **Thành phần cấu tạo (0,25đ):** Hệ tuần hoàn gồm các thành phần: dịch tuần hoàn, tim và hệ thống mạch máu."
+        },
+        {
+          "order": 2,
+          "title": "b. Phân biệt hệ tuần hoàn hở và hệ tuần hoàn kín (1,0đ)",
+          "explanation": "- **Thành phần cấu tạo (0,25đ):**\n  + Hở: Tim, hệ mạch (động mạch, tĩnh mạch), dịch tuần hoàn (máu lẫn dịch mô).\n  + Kín: Tim, hệ mạch (động mạch, mao mạch, tĩnh mạch), dịch tuần hoàn (máu).\n- **Đường di chuyển của máu (0,25đ):**\n  + Hở: Tim → Động mạch → Khoang cơ thể → Tĩnh mạch → Tim.\n  + Kín: Tim → Động mạch → Mao mạch → Tĩnh mạch → Tim.\n- **Áp lực máu trong mạch (0,25đ):** Hở: Thấp; Kín: Cao hơn.\n- **Vận tốc máu chảy trong mạch (0,25đ):** Hở: Chậm; Kín: Nhanh hơn."
+        }
+      ],
+      "finalAnswer": "a) Hệ vận chuyển gọi là hệ tuần hoàn, gồm dịch tuần hoàn, tim và hệ thống mạch máu. b) Phân biệt hệ tuần hoàn hở và kín theo 4 tiêu chí: thành phần cấu tạo, đường di chuyển của máu, áp lực máu và vận tốc máu chảy trong mạch.",
+      "rubric": [
+        {
+          "id": "qng-tl2-a1",
+          "description": "a) Nêu được hệ vận chuyển gọi là hệ tuần hoàn có vai trò vận chuyển các chất trong cơ thể.",
+          "points": 0.25,
+          "evidence": [
+            "hệ tuần hoàn",
+            "vận chuyển các chất"
+          ]
+        },
+        {
+          "id": "qng-tl2-a2",
+          "description": "a) Nêu đủ thành phần: dịch tuần hoàn, tim và hệ thống mạch máu.",
+          "points": 0.25,
+          "evidence": [
+            "dịch tuần hoàn",
+            "tim",
+            "hệ thống mạch máu"
+          ]
+        },
+        {
+          "id": "qng-tl2-b1",
+          "description": "b) Thành phần cấu tạo: hở không có mao mạch (máu lẫn dịch mô); kín có động mạch, mao mạch, tĩnh mạch (máu).",
+          "points": 0.25,
+          "evidence": [
+            "máu lẫn dịch mô",
+            "mao mạch"
+          ]
+        },
+        {
+          "id": "qng-tl2-b2",
+          "description": "b) Đường di chuyển của máu: hở qua khoang cơ thể; kín khép kín qua mao mạch.",
+          "points": 0.25,
+          "evidence": [
+            "Khoang cơ thể",
+            "Mao mạch"
+          ]
+        },
+        {
+          "id": "qng-tl2-b3",
+          "description": "b) Áp lực máu trong mạch: hở thấp; kín cao hơn.",
+          "points": 0.25,
+          "evidence": [
+            "Thấp",
+            "Cao hơn"
+          ]
+        },
+        {
+          "id": "qng-tl2-b4",
+          "description": "b) Vận tốc máu chảy trong mạch: hở chậm; kín nhanh hơn.",
+          "points": 0.25,
+          "evidence": [
+            "Chậm",
+            "Nhanh hơn"
+          ]
+        }
+      ]
+    }
+  ]
+}

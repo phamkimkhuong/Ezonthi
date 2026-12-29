@@ -1,0 +1,1326 @@
+{
+  "schemaVersion": "1.0.0",
+  "exam": {
+    "id": "bio11-dng-ddt-2027-gk1",
+    "title": "Đề kiểm tra giữa Học kỳ I",
+    "duration": 45,
+    "kind": "midterm",
+    "focus": "mixed",
+    "semester": 1,
+    "province": "Đà Nẵng",
+    "sourceOrganization": "THPT Đỗ Đăng Tuyển",
+    "academicYear": "2026–2027",
+    "formCode": "1 GỐC",
+    "seriesOrder": 3,
+    "blueprintId": "bio11-blueprint-dng-ddt-2027-gk1",
+    "instructions": [
+      "Đề kiểm tra giữa Học kỳ I năm học 2026–2027 – Trường THPT Đỗ Đăng Tuyển, TP Đà Nẵng (Mã đề 1 GỐC).",
+      "Phần I (3,0 điểm): 12 câu trắc nghiệm nhiều phương án lựa chọn (0,25đ/câu).",
+      "Phần II (2,0 điểm): 2 câu Đúng/Sai (1,0đ/câu; 0,25đ/ý).",
+      "Phần III (2,0 điểm): 4 câu trắc nghiệm trả lời ngắn (0,5đ/câu).",
+      "Phần IV (3,0 điểm): 3 câu tự luận kèm thang điểm chấm chi tiết (HDC chính thức)."
+    ],
+    "subjectId": "biology",
+    "scopeTopicIds": [
+      "bio11-t01"
+    ],
+    "totalPoints": 10,
+    "resultReleasePolicy": "after_submit",
+    "assessmentVersion": "1.0.0",
+    "examOrigin": "official_reference",
+    "sourceDocuments": [
+      {
+        "id": "page-1",
+        "label": "Trang 1",
+        "path": "exams/grade11/biology/bio11-dng-ddt-2027-gk1/page-1.webp",
+        "kind": "exam_page",
+        "pageNumber": 1
+      },
+      {
+        "id": "page-2",
+        "label": "Trang 2",
+        "path": "exams/grade11/biology/bio11-dng-ddt-2027-gk1/page-2.webp",
+        "kind": "exam_page",
+        "pageNumber": 2
+      },
+      {
+        "id": "page-3",
+        "label": "Trang 3",
+        "path": "exams/grade11/biology/bio11-dng-ddt-2027-gk1/page-3.webp",
+        "kind": "exam_page",
+        "pageNumber": 3
+      },
+      {
+        "id": "page-4",
+        "label": "Trang 4",
+        "path": "exams/grade11/biology/bio11-dng-ddt-2027-gk1/page-4.webp",
+        "kind": "exam_page",
+        "pageNumber": 4
+      }
+    ],
+    "questionIds": [
+      "bio11-dng-ddt-2027-gk1-q01",
+      "bio11-dng-ddt-2027-gk1-q02",
+      "bio11-dng-ddt-2027-gk1-q03",
+      "bio11-dng-ddt-2027-gk1-q04",
+      "bio11-dng-ddt-2027-gk1-q05",
+      "bio11-dng-ddt-2027-gk1-q06",
+      "bio11-dng-ddt-2027-gk1-q07",
+      "bio11-dng-ddt-2027-gk1-q08",
+      "bio11-dng-ddt-2027-gk1-q09",
+      "bio11-dng-ddt-2027-gk1-q10",
+      "bio11-dng-ddt-2027-gk1-q11",
+      "bio11-dng-ddt-2027-gk1-q12",
+      "bio11-dng-ddt-2027-gk1-q13",
+      "bio11-dng-ddt-2027-gk1-q14",
+      "bio11-dng-ddt-2027-gk1-q15",
+      "bio11-dng-ddt-2027-gk1-q16",
+      "bio11-dng-ddt-2027-gk1-q17",
+      "bio11-dng-ddt-2027-gk1-q18",
+      "bio11-dng-ddt-2027-gk1-q19",
+      "bio11-dng-ddt-2027-gk1-q20",
+      "bio11-dng-ddt-2027-gk1-q21"
+    ],
+    "dataSource": "r2",
+    "externalDataPath": "exams/grade11/biology/bio11-dng-ddt-2027-gk1/exam.json",
+    "createdAt": "2026-12-29T14:25:00.000Z"
+  },
+  "blueprint": {
+    "id": "bio11-blueprint-dng-ddt-2027-gk1",
+    "subjectId": "biology",
+    "title": "Đề kiểm tra giữa Học kỳ I – THPT Đỗ Đăng Tuyển (2026–2027)",
+    "kind": "midterm",
+    "focus": "mixed",
+    "semester": 1,
+    "duration": 45,
+    "totalPoints": 10,
+    "scopeTopicIds": [
+      "bio11-t01"
+    ],
+    "topicWeights": {
+      "bio11-t01": 1
+    },
+    "outcomeIds": [
+      "out-bio11-01",
+      "out-bio11-02",
+      "out-bio11-03",
+      "out-bio11-04",
+      "out-bio11-05",
+      "out-bio11-06",
+      "out-bio11-07",
+      "out-bio11-08",
+      "out-bio11-09",
+      "out-bio11-10",
+      "out-bio11-11",
+      "out-bio11-12"
+    ],
+    "competencyWeights": {
+      "biological_cognition": 0.5,
+      "biological_inquiry": 0.05,
+      "biological_application": 0.45
+    },
+    "difficultyWeights": {
+      "easy": 0.3,
+      "medium": 0.45,
+      "hard": 0.25
+    },
+    "sections": [
+      {
+        "id": "mcq",
+        "title": "Phần I. Trắc nghiệm nhiều phương án lựa chọn",
+        "itemCount": 12,
+        "points": 3,
+        "responseType": "multiple_choice"
+      },
+      {
+        "id": "tf",
+        "title": "Phần II. Trắc nghiệm Đúng/Sai",
+        "itemCount": 2,
+        "points": 2,
+        "responseType": "true_false_cluster"
+      },
+      {
+        "id": "short",
+        "title": "Phần III. Trắc nghiệm trả lời ngắn",
+        "itemCount": 4,
+        "points": 2,
+        "responseType": "short_answer"
+      },
+      {
+        "id": "essay",
+        "title": "Phần IV. Tự luận",
+        "itemCount": 3,
+        "points": 3,
+        "responseType": "constructed_response"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "bio11-dng-ddt-2027-gk1-q01",
+      "subjectId": "biology",
+      "topicId": "bio11-t01",
+      "questionTypeId": "bio11-qt01",
+      "content": "Quá trình đồng hóa có đặc điểm nào sau đây?",
+      "options": [
+        "A. Phân giải các chất và giải phóng năng lượng.",
+        "B. Tổng hợp các chất và tích lũy năng lượng.",
+        "C. Thải các chất dinh dưỡng ra ngoài cơ thể.",
+        "D. Phá vỡ cấu trúc tế bào và tổng hợp các chất."
+      ],
+      "responseType": "single_choice",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Đà Nẵng",
+      "year": 2026,
+      "correctAnswer": "B",
+      "acceptedAnswers": [
+        "B"
+      ],
+      "validatorType": "exact",
+      "points": 0.25,
+      "outcomeIds": [
+        "out-bio11-01"
+      ],
+      "competency": "biological_cognition",
+      "cognitiveLevel": "recognition",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "bio11-dng-ddt-2027-gk1-q02",
+      "subjectId": "biology",
+      "topicId": "bio11-t01",
+      "questionTypeId": "bio11-qt01",
+      "content": "Sinh vật tự dưỡng **không** có vai trò nào sau đây?",
+      "options": [
+        "A. Cung cấp $\\text{O}_2$, đảm bảo cho các hoạt động sống của hầu hết sinh vật.",
+        "B. Cung cấp thức ăn, nơi ở và nơi sinh sản cho động vật.",
+        "C. Điều hòa khí hậu, tạo điều kiện thuận lợi cho sinh vật phát triển.",
+        "D. Giải phóng năng lượng cho các hoạt động sống của sinh giới."
+      ],
+      "responseType": "single_choice",
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "Đà Nẵng",
+      "year": 2026,
+      "correctAnswer": "D",
+      "acceptedAnswers": [
+        "D"
+      ],
+      "validatorType": "exact",
+      "points": 0.25,
+      "outcomeIds": [
+        "out-bio11-01"
+      ],
+      "competency": "biological_cognition",
+      "cognitiveLevel": "understanding",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "bio11-dng-ddt-2027-gk1-q03",
+      "subjectId": "biology",
+      "topicId": "bio11-t01",
+      "questionTypeId": "bio11-qt02",
+      "content": "Quá trình trao đổi nước và khoáng ở thực vật diễn ra theo trình tự nào sau đây?\n\n1. Vận chuyển nước ở thân.\n2. Thoát hơi nước ở lá.\n3. Hấp thụ nước ở rễ.",
+      "options": [
+        "A. 1,2,3.",
+        "B. 1,3,2.",
+        "C. 3,2,1.",
+        "D. 3,1,2."
+      ],
+      "responseType": "single_choice",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Đà Nẵng",
+      "year": 2026,
+      "correctAnswer": "D",
+      "acceptedAnswers": [
+        "D"
+      ],
+      "validatorType": "exact",
+      "points": 0.25,
+      "outcomeIds": [
+        "out-bio11-02"
+      ],
+      "competency": "biological_cognition",
+      "cognitiveLevel": "recognition",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "bio11-dng-ddt-2027-gk1-q04",
+      "subjectId": "biology",
+      "topicId": "bio11-t01",
+      "questionTypeId": "bio11-qt03",
+      "content": "Thực vật có thể hấp thụ nitrogen ở dạng nào dưới đây?",
+      "options": [
+        "A. $\\text{N}_2$.",
+        "B. $\\text{NO}_2$.",
+        "C. Nitrogen hữu cơ.",
+        "D. $\\text{NH}_4^+$."
+      ],
+      "responseType": "single_choice",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Đà Nẵng",
+      "year": 2026,
+      "correctAnswer": "D",
+      "acceptedAnswers": [
+        "D"
+      ],
+      "validatorType": "exact",
+      "points": 0.25,
+      "outcomeIds": [
+        "out-bio11-03"
+      ],
+      "competency": "biological_cognition",
+      "cognitiveLevel": "recognition",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "bio11-dng-ddt-2027-gk1-q05",
+      "subjectId": "biology",
+      "topicId": "bio11-t01",
+      "questionTypeId": "bio11-qt06",
+      "content": "Đâu là hóa chất dùng cho thí nghiệm chứng minh quá trình vận chuyển nước ở thân?",
+      "options": [
+        "A. Dung dịch màu thực phẩm.",
+        "B. Acetone.",
+        "C. Dung dịch cobalt chloride.",
+        "D. Dung dịch phenol."
+      ],
+      "responseType": "single_choice",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Đà Nẵng",
+      "year": 2026,
+      "correctAnswer": "A",
+      "acceptedAnswers": [
+        "A"
+      ],
+      "validatorType": "exact",
+      "points": 0.25,
+      "outcomeIds": [
+        "out-bio11-06"
+      ],
+      "competency": "biological_cognition",
+      "cognitiveLevel": "recognition",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "bio11-dng-ddt-2027-gk1-q06",
+      "subjectId": "biology",
+      "topicId": "bio11-t01",
+      "questionTypeId": "bio11-qt07",
+      "content": "Phát biểu nào sau đây đúng khi nói về vai trò của quang hợp?",
+      "options": [
+        "A. Tạo ra chất vô cơ cung cấp cho cây và các sinh vật trên Trái đất.",
+        "B. Cung cấp nguồn năng lượng lớn duy trì hoạt động của sinh giới.",
+        "C. Biến đổi chất hữu cơ thành chất vô cơ cung cấp cho mọi sinh vật.",
+        "D. Phân giải các hợp chất hữu cơ phức tạp tạo ra ATP và nhiệt năng."
+      ],
+      "responseType": "single_choice",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Đà Nẵng",
+      "year": 2026,
+      "correctAnswer": "B",
+      "acceptedAnswers": [
+        "B"
+      ],
+      "validatorType": "exact",
+      "points": 0.25,
+      "outcomeIds": [
+        "out-bio11-07"
+      ],
+      "competency": "biological_cognition",
+      "cognitiveLevel": "recognition",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "bio11-dng-ddt-2027-gk1-q07",
+      "subjectId": "biology",
+      "topicId": "bio11-t01",
+      "questionTypeId": "bio11-qt08",
+      "content": "Sản phẩm đầu tiên của quá trình cố định $\\text{CO}_2$ trong chu trình $\\text{C}_3$ là",
+      "options": [
+        "A. PEP.",
+        "B. RuBP.",
+        "C. 3-PGA.",
+        "D. OAA."
+      ],
+      "responseType": "single_choice",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Đà Nẵng",
+      "year": 2026,
+      "correctAnswer": "C",
+      "acceptedAnswers": [
+        "C"
+      ],
+      "validatorType": "exact",
+      "points": 0.25,
+      "outcomeIds": [
+        "out-bio11-08"
+      ],
+      "competency": "biological_cognition",
+      "cognitiveLevel": "recognition",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "bio11-dng-ddt-2027-gk1-q08",
+      "subjectId": "biology",
+      "topicId": "bio11-t01",
+      "questionTypeId": "bio11-qt09",
+      "content": "Cường độ ánh sáng mà tại đó cường độ quang hợp bằng cường độ hô hấp được gọi là",
+      "options": [
+        "A. điểm bão hòa ánh sáng.",
+        "B. điểm bù ánh sáng.",
+        "C. điểm bù $\\text{CO}_2$.",
+        "D. điểm bão hòa $\\text{CO}_2$."
+      ],
+      "responseType": "single_choice",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Đà Nẵng",
+      "year": 2026,
+      "correctAnswer": "B",
+      "acceptedAnswers": [
+        "B"
+      ],
+      "validatorType": "exact",
+      "points": 0.25,
+      "outcomeIds": [
+        "out-bio11-09"
+      ],
+      "competency": "biological_cognition",
+      "cognitiveLevel": "recognition",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "bio11-dng-ddt-2027-gk1-q09",
+      "subjectId": "biology",
+      "topicId": "bio11-t01",
+      "questionTypeId": "bio11-qt10",
+      "content": "Trong quang hợp, thuốc thử tinh bột dùng chất nào sau đây?",
+      "options": [
+        "A. Ethanol.",
+        "B. Iodine.",
+        "C. Benzen.",
+        "D. Betadine."
+      ],
+      "responseType": "single_choice",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Đà Nẵng",
+      "year": 2026,
+      "correctAnswer": "B",
+      "acceptedAnswers": [
+        "B"
+      ],
+      "validatorType": "exact",
+      "points": 0.25,
+      "outcomeIds": [
+        "out-bio11-10"
+      ],
+      "competency": "biological_cognition",
+      "cognitiveLevel": "recognition",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "bio11-dng-ddt-2027-gk1-q10",
+      "subjectId": "biology",
+      "topicId": "bio11-t01",
+      "questionTypeId": "bio11-qt11",
+      "content": "Quá trình phân giải các hợp chất hữu cơ phức tạp, phổ biến là carbohydrate thành các chất đơn giản, đồng thời tạo ra ATP và nhiệt năng được gọi là",
+      "options": [
+        "A. hô hấp.",
+        "B. trao đổi chất.",
+        "C. quang hợp.",
+        "D. đồng hóa."
+      ],
+      "responseType": "single_choice",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Đà Nẵng",
+      "year": 2026,
+      "correctAnswer": "A",
+      "acceptedAnswers": [
+        "A"
+      ],
+      "validatorType": "exact",
+      "points": 0.25,
+      "outcomeIds": [
+        "out-bio11-11"
+      ],
+      "competency": "biological_cognition",
+      "cognitiveLevel": "recognition",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "bio11-dng-ddt-2027-gk1-q11",
+      "subjectId": "biology",
+      "topicId": "bio11-t01",
+      "questionTypeId": "bio11-qt11",
+      "content": "Các giai đoạn của hô hấp hiếu khí ở thực vật diễn ra theo trật tự nào sau đây?\n\n1. Chu trình Krebs.\n2. Chuỗi truyền electron.\n3. Đường phân.",
+      "options": [
+        "A. 1,2,3.",
+        "B. 2,3,1.",
+        "C. 3,1,2.",
+        "D. 2,1,3."
+      ],
+      "responseType": "single_choice",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Đà Nẵng",
+      "year": 2026,
+      "correctAnswer": "C",
+      "acceptedAnswers": [
+        "C"
+      ],
+      "validatorType": "exact",
+      "points": 0.25,
+      "outcomeIds": [
+        "out-bio11-11"
+      ],
+      "competency": "biological_cognition",
+      "cognitiveLevel": "recognition",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "bio11-dng-ddt-2027-gk1-q12",
+      "subjectId": "biology",
+      "topicId": "bio11-t01",
+      "questionTypeId": "bio11-qt11",
+      "content": "Hô hấp ở thực vật **không** có vai trò nào sau đây?",
+      "options": [
+        "A. Tạo nước, $\\text{C}_6\\text{H}_{12}\\text{O}_6$ cung cấp cho quang hợp.",
+        "B. Tạo ra các sản phẩm trung gian (pyruvate, đường 3 carbon,...).",
+        "C. Tạo nhiệt năng để duy trì nhiệt độ cơ thể.",
+        "D. Tạo ATP cung cấp cho mọi hoạt động sống."
+      ],
+      "responseType": "single_choice",
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "Đà Nẵng",
+      "year": 2026,
+      "correctAnswer": "A",
+      "acceptedAnswers": [
+        "A"
+      ],
+      "validatorType": "exact",
+      "points": 0.25,
+      "outcomeIds": [
+        "out-bio11-11"
+      ],
+      "competency": "biological_cognition",
+      "cognitiveLevel": "understanding",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "bio11-dng-ddt-2027-gk1-q13",
+      "subjectId": "biology",
+      "topicId": "bio11-t01",
+      "questionTypeId": "bio11-qt04",
+      "content": "Hình bên mô tả sự vận chuyển nước và các chất trong thân, mỗi nhận định sau đây là đúng hay sai?",
+      "responseType": "true_false_cluster",
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "Đà Nẵng",
+      "year": 2026,
+      "correctAnswer": "SĐSĐ",
+      "acceptedAnswers": [
+        "SĐSĐ",
+        "SDSD",
+        "SĐSD",
+        "SDSĐ"
+      ],
+      "validatorType": "exact",
+      "points": 1,
+      "outcomeIds": [
+        "out-bio11-04"
+      ],
+      "competency": "biological_cognition",
+      "cognitiveLevel": "understanding",
+      "estimatedSeconds": 120,
+      "answerSchema": {
+        "type": "true-false-cluster",
+        "proofImageRequired": false,
+        "autoCheckMode": "exact",
+        "scoringMode": "per_field",
+        "fieldWeights": {
+          "a": 1,
+          "b": 1,
+          "c": 1,
+          "d": 1
+        },
+        "fields": [
+          {
+            "key": "a",
+            "label": "a) Mạch 1 được gọi là mạch rây, mạch 2 được gọi là mạch gỗ.",
+            "valueType": "choice",
+            "placeholder": "Đ hoặc S",
+            "hint": "Chọn Đúng hoặc Sai",
+            "required": true
+          },
+          {
+            "key": "b",
+            "label": "b) Mạch 1 có chức năng vận chuyển nước và chất khoáng từ rễ qua thân lên lá.",
+            "valueType": "choice",
+            "placeholder": "Đ hoặc S",
+            "hint": "Chọn Đúng hoặc Sai",
+            "required": true
+          },
+          {
+            "key": "c",
+            "label": "c) Mạch 2 được cấu tạo từ quản bào và mạch ống.",
+            "valueType": "choice",
+            "placeholder": "Đ hoặc S",
+            "hint": "Chọn Đúng hoặc Sai",
+            "required": true
+          },
+          {
+            "key": "d",
+            "label": "d) Để thu được mủ cao su, người ta thường cắt vào loại mạch như mạch 2.",
+            "valueType": "choice",
+            "placeholder": "Đ hoặc S",
+            "hint": "Chọn Đúng hoặc Sai",
+            "required": true
+          }
+        ]
+      },
+      "correctFinalAnswer": {
+        "a": "S",
+        "b": "Đ",
+        "c": "S",
+        "d": "Đ"
+      },
+      "acceptedFinalAnswers": [
+        {
+          "a": "S",
+          "b": "Đ",
+          "c": "S",
+          "d": "Đ"
+        },
+        {
+          "a": "S",
+          "b": "D",
+          "c": "S",
+          "d": "D"
+        }
+      ],
+      "media": [
+        {
+          "id": "bio11-dng-ddt-2027-gk1-p2-q01-xylem-phloem",
+          "type": "diagram",
+          "src": "exams/grade11/biology/bio11-dng-ddt-2027-gk1/diagrams/dng-ddt-2027-gk1-p2-q01-xylem-phloem.webp",
+          "alt": "Sơ đồ vận chuyển nước và các chất trong thân gồm Mạch 1 (dòng đi lên, cấp H2O sang Mạch 2) và Mạch 2 (dòng chất hữu cơ đi xuống từ Tế bào nguồn đến Tế bào chứa)",
+          "width": 402,
+          "height": 259
+        }
+      ]
+    },
+    {
+      "id": "bio11-dng-ddt-2027-gk1-q14",
+      "subjectId": "biology",
+      "topicId": "bio11-t01",
+      "questionTypeId": "bio11-qt08",
+      "content": "Một nhóm học sinh thảo luận về quang hợp ở thực vật, có một số nhận định sau:",
+      "responseType": "true_false_cluster",
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "Đà Nẵng",
+      "year": 2026,
+      "correctAnswer": "SĐĐĐ",
+      "acceptedAnswers": [
+        "SĐĐĐ",
+        "SDDD"
+      ],
+      "validatorType": "exact",
+      "points": 1,
+      "outcomeIds": [
+        "out-bio11-08",
+        "out-bio11-09"
+      ],
+      "competency": "biological_application",
+      "cognitiveLevel": "understanding",
+      "estimatedSeconds": 120,
+      "answerSchema": {
+        "type": "true-false-cluster",
+        "proofImageRequired": false,
+        "autoCheckMode": "exact",
+        "scoringMode": "per_field",
+        "fieldWeights": {
+          "a": 1,
+          "b": 1,
+          "c": 1,
+          "d": 1
+        },
+        "fields": [
+          {
+            "key": "a",
+            "label": "a) Có phương trình tổng quát là $\\text{C}_6\\text{H}_{12}\\text{O}_6 + 6\\text{O}_2 + 6\\text{H}_2\\text{O} \\rightarrow 6\\text{CO}_2 + 12\\text{H}_2\\text{O}$.",
+            "valueType": "choice",
+            "placeholder": "Đ hoặc S",
+            "hint": "Chọn Đúng hoặc Sai",
+            "required": true
+          },
+          {
+            "key": "b",
+            "label": "b) Oxygen được giải phóng trong quá trình quang hợp có nguồn gốc từ $\\text{H}_2\\text{O}$.",
+            "valueType": "choice",
+            "placeholder": "Đ hoặc S",
+            "hint": "Chọn Đúng hoặc Sai",
+            "required": true
+          },
+          {
+            "key": "c",
+            "label": "c) Chu trình Calvin có ở cả 3 nhóm thực vật $\\text{C}_3$, $\\text{C}_4$ và CAM.",
+            "valueType": "choice",
+            "placeholder": "Đ hoặc S",
+            "hint": "Chọn Đúng hoặc Sai",
+            "required": true
+          },
+          {
+            "key": "d",
+            "label": "d) Người ta thường trồng xen cây ưa sáng với cây ưa bóng nhằm mục đích tận dụng triệt để nguồn ánh sáng và chất dinh dưỡng trên một diện tích trồng trọt.",
+            "valueType": "choice",
+            "placeholder": "Đ hoặc S",
+            "hint": "Chọn Đúng hoặc Sai",
+            "required": true
+          }
+        ]
+      },
+      "correctFinalAnswer": {
+        "a": "S",
+        "b": "Đ",
+        "c": "Đ",
+        "d": "Đ"
+      },
+      "acceptedFinalAnswers": [
+        {
+          "a": "S",
+          "b": "Đ",
+          "c": "Đ",
+          "d": "Đ"
+        },
+        {
+          "a": "S",
+          "b": "D",
+          "c": "D",
+          "d": "D"
+        }
+      ]
+    },
+    {
+      "id": "bio11-dng-ddt-2027-gk1-q15",
+      "subjectId": "biology",
+      "topicId": "bio11-t01",
+      "questionTypeId": "bio11-qt01",
+      "content": "Quá trình chuyển hóa năng lượng trong sinh giới trải qua mấy giai đoạn?",
+      "responseType": "short_answer",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Đà Nẵng",
+      "year": 2026,
+      "correctAnswer": "3",
+      "acceptedAnswers": [
+        "3"
+      ],
+      "validatorType": "number",
+      "points": 0.5,
+      "outcomeIds": [
+        "out-bio11-01"
+      ],
+      "competency": "biological_cognition",
+      "cognitiveLevel": "recognition",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "bio11-dng-ddt-2027-gk1-q16",
+      "subjectId": "biology",
+      "topicId": "bio11-t01",
+      "questionTypeId": "bio11-qt05",
+      "content": "Khi nói về tưới nước hợp lí cho cây trồng, có bao nhiêu phát biểu sau đây đúng?\n\n(1) Tưới đúng thời điểm trong ngày, vừa đủ nhu cầu của cây.\n(2) Tưới đúng nhu cầu sinh lí của cây ở từng giai đoạn sinh trưởng.\n(3) Tưới khi trời nắng nóng, nhiệt độ đất và không khí cao.\n(4) Tưới đúng phương pháp.",
+      "responseType": "short_answer",
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "Đà Nẵng",
+      "year": 2026,
+      "correctAnswer": "3",
+      "acceptedAnswers": [
+        "3"
+      ],
+      "validatorType": "number",
+      "points": 0.5,
+      "outcomeIds": [
+        "out-bio11-05"
+      ],
+      "competency": "biological_application",
+      "cognitiveLevel": "understanding",
+      "estimatedSeconds": 90
+    },
+    {
+      "id": "bio11-dng-ddt-2027-gk1-q17",
+      "subjectId": "biology",
+      "topicId": "bio11-t01",
+      "questionTypeId": "bio11-qt11",
+      "content": "Khi nói về các yếu tố ảnh hưởng đến hô hấp ở thực vật, phát biểu nào sau đây đúng? (Hãy viết liền các ý đúng theo thứ tự từ bé đến lớn)\n\n(1) Trong giới hạn nhất định, cường độ hô hấp tỉ lệ thuận với hàm lượng nước.\n(2) Hàm lượng $\\text{CO}_2$ trong không khí càng cao thì cường độ hô hấp càng tăng.\n(3) Trong giới hạn nhất định, khi nhiệt độ tăng thì cường độ hô hấp cũng tăng.\n(4) Khí $\\text{O}_2$ là sản phẩm của hô hấp nên nồng độ $\\text{O}_2$ ảnh hưởng trực tiếp đến cường độ hô hấp.",
+      "responseType": "short_answer",
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "Đà Nẵng",
+      "year": 2026,
+      "correctAnswer": "13",
+      "acceptedAnswers": [
+        "13"
+      ],
+      "validatorType": "number",
+      "points": 0.5,
+      "outcomeIds": [
+        "out-bio11-11"
+      ],
+      "competency": "biological_cognition",
+      "cognitiveLevel": "understanding",
+      "estimatedSeconds": 90
+    },
+    {
+      "id": "bio11-dng-ddt-2027-gk1-q18",
+      "subjectId": "biology",
+      "topicId": "bio11-t01",
+      "questionTypeId": "bio11-qt12",
+      "content": "Để phát hiện hô hấp ở thực vật, một nhóm học sinh đã tiến hành thí nghiệm như sau: Dùng 4 bình cách nhiệt giống nhau đánh số thứ tự 1, 2, 3, 4. Cả 4 bình đều đựng hạt đỗ xanh (đậu xanh). Đậy kín nắp mỗi bình rồi để trong 2 giờ. Biết rằng các điều kiện khác ở 4 bình là như nhau và phù hợp với thí nghiệm.\n\n- Bình 1: chứa 1 kg hạt khô.\n- Bình 2: chứa 1 kg hạt mới nhú mầm đã luộc chín.\n- Bình 3: chứa 1 kg hạt mới nhú mầm.\n- Bình 4: chứa 0,5 kg hạt mới nhú mầm.\n\nBình nào có nồng độ $\\text{O}_2$ giảm nhiều nhất?",
+      "responseType": "short_answer",
+      "difficulty": "hard",
+      "sourceType": "official_exam",
+      "province": "Đà Nẵng",
+      "year": 2026,
+      "correctAnswer": "3",
+      "acceptedAnswers": [
+        "3"
+      ],
+      "validatorType": "number",
+      "points": 0.5,
+      "outcomeIds": [
+        "out-bio11-12"
+      ],
+      "competency": "biological_inquiry",
+      "cognitiveLevel": "application",
+      "estimatedSeconds": 90
+    },
+    {
+      "id": "bio11-dng-ddt-2027-gk1-q19",
+      "subjectId": "biology",
+      "topicId": "bio11-t01",
+      "questionTypeId": "bio11-qt03",
+      "content": "**Câu 1 (1,0 điểm):** Nêu rõ hậu quả của việc bón phân quá ít và bón phân quá nhiều (dư thừa) đối với cây trồng, môi trường đất/nước và sức khỏe con người.",
+      "responseType": "constructed_response",
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "Đà Nẵng",
+      "year": 2026,
+      "correctAnswer": "Bón quá ít làm cây thiếu dinh dưỡng, chậm lớn, giảm năng suất. Bón quá nhiều gây độc cho cây (héo/chết), tiêu diệt vi sinh vật có lợi và gây ô nhiễm đất/nước ngầm, đồng thời tồn dư phân bón trong mô thực vật gây hại sức khỏe người và vật nuôi.",
+      "acceptedAnswers": [
+        "Bón quá ít làm cây thiếu dinh dưỡng, chậm lớn, giảm năng suất. Bón quá nhiều gây độc cho cây (héo/chết), tiêu diệt vi sinh vật có lợi và gây ô nhiễm đất/nước ngầm, đồng thời tồn dư phân bón trong mô thực vật gây hại sức khỏe người và vật nuôi."
+      ],
+      "validatorType": "manual",
+      "points": 1,
+      "outcomeIds": [
+        "out-bio11-03"
+      ],
+      "competency": "biological_application",
+      "cognitiveLevel": "understanding",
+      "estimatedSeconds": 300
+    },
+    {
+      "id": "bio11-dng-ddt-2027-gk1-q20",
+      "subjectId": "biology",
+      "topicId": "bio11-t01",
+      "questionTypeId": "bio11-qt09",
+      "content": "**Câu 2 (1,0 điểm):** Dựa vào những hiểu biết về quang hợp ở thực vật, em hãy đề xuất và giải thích 02 biện pháp kĩ thuật nông học quan trọng nhằm nâng cao năng suất cây trồng.",
+      "responseType": "constructed_response",
+      "difficulty": "hard",
+      "sourceType": "official_exam",
+      "province": "Đà Nẵng",
+      "year": 2026,
+      "correctAnswer": "Chọn 2 trong 3 biện pháp theo HDC: (a) Bón phân hợp lí (Kali, Lân, Đạm giúp tăng diện tích lá và vận chuyển đường/tinh bột); (b) Cung cấp đầy đủ nước (nhất là giai đoạn ra hoa, làm hạt, tránh rụng hoa/hạt lép); (c) Gieo trồng đúng thời vụ (thích ứng nhiệt độ, ánh sáng; ví dụ khoai tây vụ đông miền Bắc 18–23°C).",
+      "acceptedAnswers": [
+        "Chọn 2 trong 3 biện pháp theo HDC: (a) Bón phân hợp lí (Kali, Lân, Đạm giúp tăng diện tích lá và vận chuyển đường/tinh bột); (b) Cung cấp đầy đủ nước (nhất là giai đoạn ra hoa, làm hạt, tránh rụng hoa/hạt lép); (c) Gieo trồng đúng thời vụ (thích ứng nhiệt độ, ánh sáng; ví dụ khoai tây vụ đông miền Bắc 18–23°C)."
+      ],
+      "validatorType": "manual",
+      "points": 1,
+      "outcomeIds": [
+        "out-bio11-09"
+      ],
+      "competency": "biological_application",
+      "cognitiveLevel": "application",
+      "estimatedSeconds": 300
+    },
+    {
+      "id": "bio11-dng-ddt-2027-gk1-q21",
+      "subjectId": "biology",
+      "topicId": "bio11-t01",
+      "questionTypeId": "bio11-qt11",
+      "content": "**Câu 3 (1,0 điểm):** Dựa vào những hiểu biết về hô hấp ở thực vật, hãy cho biết vì sao cây trên cạn bị ngập úng lâu ngày sẽ bị chết?",
+      "responseType": "constructed_response",
+      "difficulty": "hard",
+      "sourceType": "official_exam",
+      "province": "Đà Nẵng",
+      "year": 2026,
+      "correctAnswer": "Đất ngập nước làm oxygen trong không khí không khuếch tán được vào đất, rễ không lấy được oxygen để hô hấp. Ngập úng kéo dài khiến lông hút chết, rễ thối hỏng, không hấp thụ được nước và khoáng nên cây chết.",
+      "acceptedAnswers": [
+        "Đất ngập nước làm oxygen trong không khí không khuếch tán được vào đất, rễ không lấy được oxygen để hô hấp. Ngập úng kéo dài khiến lông hút chết, rễ thối hỏng, không hấp thụ được nước và khoáng nên cây chết."
+      ],
+      "validatorType": "manual",
+      "points": 1,
+      "outcomeIds": [
+        "out-bio11-11"
+      ],
+      "competency": "biological_application",
+      "cognitiveLevel": "application",
+      "estimatedSeconds": 300
+    }
+  ],
+  "solutions": [
+    {
+      "id": "sol-bio11-dng-ddt-2027-gk1-q01",
+      "questionId": "bio11-dng-ddt-2027-gk1-q01",
+      "recognition": "Xác định đặc điểm cơ bản của quá trình đồng hóa.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Chọn đáp án B",
+          "explanation": "**Đồng hóa** là quá trình tổng hợp các chất hữu cơ phức tạp từ các chất đơn giản và tích lũy năng lượng. (Phân giải các chất và giải phóng năng lượng là đặc điểm của **dị hóa**.)"
+        }
+      ],
+      "finalAnswer": "B"
+    },
+    {
+      "id": "sol-bio11-dng-ddt-2027-gk1-q02",
+      "questionId": "bio11-dng-ddt-2027-gk1-q02",
+      "recognition": "Phân biệt vai trò của sinh vật tự dưỡng với quá trình phân giải/hô hấp.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Chọn đáp án D",
+          "explanation": "Sinh vật tự dưỡng cung cấp $\\text{O}_2$, thức ăn, nơi ở/nơi sinh sản cho động vật và góp phần điều hòa khí hậu (A, B, C đều đúng). Chúng **tích lũy** quang năng/hóa năng thành hóa năng trong hợp chất hữu cơ, chứ không có vai trò trực tiếp giải phóng năng lượng cho các hoạt động sống của sinh giới (đó là vai trò của quá trình phân giải/hô hấp)."
+        }
+      ],
+      "finalAnswer": "D"
+    },
+    {
+      "id": "sol-bio11-dng-ddt-2027-gk1-q03",
+      "questionId": "bio11-dng-ddt-2027-gk1-q03",
+      "recognition": "Sắp xếp 3 giai đoạn của quá trình trao đổi nước và khoáng ở thực vật.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Chọn đáp án D",
+          "explanation": "Trình tự đúng là: **(3)** Hấp thụ nước ở rễ → **(1)** Vận chuyển nước ở thân → **(2)** Thoát hơi nước ở lá (`3,1,2`)."
+        }
+      ],
+      "finalAnswer": "D"
+    },
+    {
+      "id": "sol-bio11-dng-ddt-2027-gk1-q04",
+      "questionId": "bio11-dng-ddt-2027-gk1-q04",
+      "recognition": "Nhớ hai dạng ion nitrogen mà rễ cây có thể hấp thụ.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Chọn đáp án D",
+          "explanation": "Thực vật chỉ hấp thụ nitrogen vô cơ ở hai dạng ion khoáng là $\\text{NH}_4^+$ (ammonium) và $\\text{NO}_3^-$ (nitrate); không hấp thụ trực tiếp $\\text{N}_2$, $\\text{NO}_2$ hay nitrogen hữu cơ."
+        }
+      ],
+      "finalAnswer": "D"
+    },
+    {
+      "id": "sol-bio11-dng-ddt-2027-gk1-q05",
+      "questionId": "bio11-dng-ddt-2027-gk1-q05",
+      "recognition": "Xác định hóa chất dùng trong thí nghiệm chứng minh vận chuyển nước ở thân.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Chọn đáp án A",
+          "explanation": "**Dung dịch màu thực phẩm** (pha màu vào nước) giúp quan sát trực quan đường đi của nước trong mạch gỗ ở thân cây. Dung dịch cobalt chloride dùng để chứng minh sự thoát hơi nước ở lá; acetone/ethanol dùng tách sắc tố quang hợp."
+        }
+      ],
+      "finalAnswer": "A"
+    },
+    {
+      "id": "sol-bio11-dng-ddt-2027-gk1-q06",
+      "questionId": "bio11-dng-ddt-2027-gk1-q06",
+      "recognition": "Xác định vai trò cốt lõi của quang hợp đối với sinh giới.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Chọn đáp án B",
+          "explanation": "Quang hợp chuyển hóa quang năng thành hóa năng tích lũy trong hợp chất hữu cơ, cung cấp nguồn năng lượng lớn duy trì hoạt động của sinh giới. Các ý A, C, D sai (A và C ngược bản chất tổng hợp chất hữu cơ; D là mô tả của hô hấp)."
+        }
+      ],
+      "finalAnswer": "B"
+    },
+    {
+      "id": "sol-bio11-dng-ddt-2027-gk1-q07",
+      "questionId": "bio11-dng-ddt-2027-gk1-q07",
+      "recognition": "Xác định sản phẩm ổn định đầu tiên của chu trình $\\text{C}_3$.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Chọn đáp án C",
+          "explanation": "Trong chu trình $\\text{C}_3$ (Calvin), $\\text{CO}_2$ liên kết với RuBP tạo hợp chất 6C không bền, ngay sau đó tách thành hai phân tử **3-PGA** (3-phosphoglycerate) — sản phẩm ổn định đầu tiên. (PEP là chất nhận và OAA là sản phẩm đầu tiên ở thực vật $\\text{C}_4$/CAM.)"
+        }
+      ],
+      "finalAnswer": "C"
+    },
+    {
+      "id": "sol-bio11-dng-ddt-2027-gk1-q08",
+      "questionId": "bio11-dng-ddt-2027-gk1-q08",
+      "recognition": "Phân biệt khái niệm điểm bù và điểm bão hòa trong quang hợp.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Chọn đáp án B",
+          "explanation": "**Điểm bù ánh sáng** là cường độ ánh sáng mà tại đó cường độ quang hợp bằng cường độ hô hấp (lượng $\\text{CO}_2$ hấp thụ bằng lượng $\\text{CO}_2$ thải ra)."
+        }
+      ],
+      "finalAnswer": "B"
+    },
+    {
+      "id": "sol-bio11-dng-ddt-2027-gk1-q09",
+      "questionId": "bio11-dng-ddt-2027-gk1-q09",
+      "recognition": "Xác định thuốc thử nhận biết tinh bột trong thí nghiệm quang hợp.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Chọn đáp án B",
+          "explanation": "Theo chương trình SGK và đáp án chính thức, thuốc thử chuẩn để phát hiện tinh bột trong lá sau quang hợp là dung dịch **iodine** (tinh bột gặp iodine chuyển màu xanh tím). (Ghi chú: Betadine là dung dịch sát khuẩn thương mại có chứa povidone-iodine nên trong thực tế không phải tên thuốc thử chuẩn dùng trong SGK.)"
+        }
+      ],
+      "finalAnswer": "B"
+    },
+    {
+      "id": "sol-bio11-dng-ddt-2027-gk1-q10",
+      "questionId": "bio11-dng-ddt-2027-gk1-q10",
+      "recognition": "Nhận diện đúng khái niệm hô hấp ở thực vật.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Chọn đáp án A",
+          "explanation": "**Hô hấp** ở thực vật là quá trình phân giải các hợp chất hữu cơ phức tạp (phổ biến là carbohydrate) thành các chất đơn giản, đồng thời tạo ra ATP và nhiệt năng."
+        }
+      ],
+      "finalAnswer": "A"
+    },
+    {
+      "id": "sol-bio11-dng-ddt-2027-gk1-q11",
+      "questionId": "bio11-dng-ddt-2027-gk1-q11",
+      "recognition": "Sắp xếp đúng trình tự các giai đoạn của hô hấp hiếu khí.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Chọn đáp án C",
+          "explanation": "Trình tự các giai đoạn của hô hấp hiếu khí ở thực vật: **(3)** Đường phân → (Oxi hóa pyruvate) → **(1)** Chu trình Krebs → **(2)** Chuỗi truyền electron (`3,1,2`)."
+        }
+      ],
+      "finalAnswer": "C"
+    },
+    {
+      "id": "sol-bio11-dng-ddt-2027-gk1-q12",
+      "questionId": "bio11-dng-ddt-2027-gk1-q12",
+      "recognition": "Phân biệt vai trò của hô hấp và sản phẩm của quang hợp.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Chọn đáp án A",
+          "explanation": "Hô hấp **phân giải** $\\text{C}_6\\text{H}_{12}\\text{O}_6$ (tạo $\\text{CO}_2$, nước, ATP, nhiệt năng và các chất trung gian), không tạo ra $\\text{C}_6\\text{H}_{12}\\text{O}_6$ cung cấp cho quang hợp. Các ý B, C, D đều là vai trò đúng của hô hấp."
+        }
+      ],
+      "finalAnswer": "A"
+    },
+    {
+      "id": "sol-bio11-dng-ddt-2027-gk1-q13",
+      "questionId": "bio11-dng-ddt-2027-gk1-q13",
+      "recognition": "Đọc sơ đồ vận chuyển hai dòng mạch gỗ và mạch rây trong thân.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "a) Sai",
+          "explanation": "Quan sát hình: **Mạch 1** có dòng vận chuyển đi lên và cấp $\\text{H}_2\\text{O}$ sang mạch 2 ở vùng tế bào nguồn nên Mạch 1 là **mạch gỗ**; **Mạch 2** nhận chất hữu cơ từ tế bào nguồn và vận chuyển đi xuống đến tế bào chứa nên Mạch 2 là **mạch rây**."
+        },
+        {
+          "order": 2,
+          "title": "b) Đúng",
+          "explanation": "Mạch 1 là mạch gỗ, có chức năng vận chuyển nước và chất khoáng (dòng đi lên) từ rễ qua thân lên lá."
+        },
+        {
+          "order": 3,
+          "title": "c) Sai",
+          "explanation": "Quản bào và mạch ống là cấu tạo của **mạch gỗ** (mạch 1). Mạch 2 (mạch rây) được cấu tạo từ **tế bào ống rây** và **tế bào kèm**."
+        },
+        {
+          "order": 4,
+          "title": "d) Đúng",
+          "explanation": "Ống nhựa mủ ở cây cao su nằm ở vùng vỏ (gần mạch rây, tương ứng vùng mạch 2), không cạo sâu vào mạch gỗ bên trong để tránh làm tổn hại dòng vận chuyển nước và khoáng của cây. (Khớp đáp án HDC: `SĐSĐ`. Ghi chú: tiêu đề Phần II trên tờ HDC trang 13 in nhầm `(4,0 điểm)`, nhưng ngay bên cạnh ghi mỗi ý đúng 0,25 điểm → 2 câu × 4 ý = 2,0 điểm khớp đề thi và ma trận.)"
+        }
+      ],
+      "finalAnswer": "a: S; b: Đ; c: S; d: Đ"
+    },
+    {
+      "id": "sol-bio11-dng-ddt-2027-gk1-q14",
+      "questionId": "bio11-dng-ddt-2027-gk1-q14",
+      "recognition": "Đánh giá độc lập từng nhận định về phương trình, cơ chế và ứng dụng của quang hợp.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "a) Sai",
+          "explanation": "Phương trình $\\text{C}_6\\text{H}_{12}\\text{O}_6 + 6\\text{O}_2 + 6\\text{H}_2\\text{O} \\rightarrow 6\\text{CO}_2 + 12\\text{H}_2\\text{O}$ là phương trình tổng quát của **hô hấp hiếu khí** (ngược chiều với quang hợp). Phương trình tổng quát của quang hợp là $6\\text{CO}_2 + 12\\text{H}_2\\text{O} \\rightarrow \\text{C}_6\\text{H}_{12}\\text{O}_6 + 6\\text{O}_2 + 6\\text{H}_2\\text{O}$."
+        },
+        {
+          "order": 2,
+          "title": "b) Đúng",
+          "explanation": "Khí $\\text{O}_2$ giải phóng trong quang hợp có nguồn gốc từ quá trình quang phân li nước ($\\text{H}_2\\text{O}$) ở pha sáng."
+        },
+        {
+          "order": 3,
+          "title": "c) Đúng",
+          "explanation": "Cả 3 nhóm thực vật $\\text{C}_3$, $\\text{C}_4$ và CAM đều thực hiện chu trình Calvin để tổng hợp chất hữu cơ (chỉ khác nhau về không gian/thời gian diễn ra bước cố định $\\text{CO}_2$ sơ bộ)."
+        },
+        {
+          "order": 4,
+          "title": "d) Đúng",
+          "explanation": "Trồng xen cây ưa sáng (tầng trên) với cây ưa bóng (tầng dưới) giúp tận dụng hiệu quả nguồn ánh sáng và không gian dinh dưỡng trên cùng một diện tích canh tác."
+        }
+      ],
+      "finalAnswer": "a: S; b: Đ; c: Đ; d: Đ"
+    },
+    {
+      "id": "sol-bio11-dng-ddt-2027-gk1-q15",
+      "questionId": "bio11-dng-ddt-2027-gk1-q15",
+      "recognition": "Nhớ số giai đoạn chuyển hóa năng lượng trong sinh giới.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Lời giải",
+          "explanation": "Quá trình chuyển hóa năng lượng trong sinh giới gồm **3** giai đoạn: (1) Tổng hợp, (2) Phân giải, (3) Huy động năng lượng. Đáp án: **3**."
+        }
+      ],
+      "finalAnswer": "3"
+    },
+    {
+      "id": "sol-bio11-dng-ddt-2027-gk1-q16",
+      "questionId": "bio11-dng-ddt-2027-gk1-q16",
+      "recognition": "Đánh giá các nguyên tắc tưới nước hợp lí cho cây trồng.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Lời giải",
+          "explanation": "Các phát biểu đúng là **(1)**, **(2)**, **(4)** → tổng cộng **3** phát biểu đúng. Phát biểu (3) sai vì không nên tưới nước khi trời đang nắng nóng gay gắt (dễ gây bốc hơi nhanh, sốc nhiệt rễ và cháy lá)."
+        }
+      ],
+      "finalAnswer": "3"
+    },
+    {
+      "id": "sol-bio11-dng-ddt-2027-gk1-q17",
+      "questionId": "bio11-dng-ddt-2027-gk1-q17",
+      "recognition": "Phân tích ảnh hưởng của nước, $\\text{CO}_2$, nhiệt độ và $\\text{O}_2$ đến hô hấp thực vật.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Lời giải",
+          "explanation": "- **(1) Đúng:** Trong giới hạn nhất định, cường độ hô hấp tỉ lệ thuận với hàm lượng nước.\n- **(2) Sai:** Hàm lượng $\\text{CO}_2$ cao trong không khí sẽ **ức chế** hô hấp hiếu khí.\n- **(3) Đúng:** Trong giới hạn nhất định, nhiệt độ tăng làm tăng hoạt tính enzyme nên cường độ hô hấp tăng.\n- **(4) Sai:** $\\text{O}_2$ là **nguyên liệu** của hô hấp hiếu khí, không phải sản phẩm.\nViết liền các ý đúng theo thứ tự từ bé đến lớn: **13**."
+        }
+      ],
+      "finalAnswer": "13"
+    },
+    {
+      "id": "sol-bio11-dng-ddt-2027-gk1-q18",
+      "questionId": "bio11-dng-ddt-2027-gk1-q18",
+      "recognition": "So sánh cường độ hô hấp giữa 4 bình thí nghiệm để xác định bình tiêu thụ $\\text{O}_2$ nhiều nhất.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Lời giải",
+          "explanation": "- Bình 1 (hạt khô): hàm lượng nước thấp nên hô hấp rất yếu.\n- Bình 2 (hạt đã luộc chín): tế bào đã chết nên không hô hấp.\n- Bình 3 (1 kg hạt mới nhú mầm): hô hấp mạnh với khối lượng lớn nhất (1 kg > 0,5 kg ở bình 4).\nDo đó **bình 3** tiêu thụ $\\text{O}_2$ nhiều nhất nên nồng độ $\\text{O}_2$ giảm nhiều nhất. Đáp án: **3**."
+        }
+      ],
+      "finalAnswer": "3"
+    },
+    {
+      "id": "sol-bio11-dng-ddt-2027-gk1-q19",
+      "questionId": "bio11-dng-ddt-2027-gk1-q19",
+      "recognition": "Áp dụng đúng Hướng dẫn chấm chính thức của đề thi (Câu 1 Tự luận – Đề 1 gốc).",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Bón phân quá ít (0,25đ)",
+          "explanation": "Cây thiếu dinh dưỡng, chậm lớn dẫn đến giảm năng suất cây trồng."
+        },
+        {
+          "order": 2,
+          "title": "Bón phân quá nhiều (0,75đ)",
+          "explanation": "- Đối với cây (0,25đ): Gây độc cho cây làm cây héo hoặc chết.\n- Đối với đất/nước (0,25đ): Có thể tiêu diệt các vi sinh vật có lợi trong đất, làm ô nhiễm đất và nước ngầm.\n- Đối với sức khỏe con người (0,25đ): Tồn dư phân bón trong mô thực vật gây ảnh hưởng xấu đến sức khỏe của người và vật nuôi khi sử dụng chúng làm thức ăn."
+        }
+      ],
+      "finalAnswer": "Bón quá ít làm cây thiếu dinh dưỡng, chậm lớn, giảm năng suất. Bón quá nhiều gây độc cho cây (héo/chết), tiêu diệt vi sinh vật có lợi và gây ô nhiễm đất/nước ngầm, đồng thời tồn dư phân bón trong mô thực vật gây hại sức khỏe người và vật nuôi.",
+      "rubric": [
+        {
+          "id": "dng1-tl1-a",
+          "description": "Bón quá ít: Cây thiếu dinh dưỡng, chậm lớn dẫn đến giảm năng suất cây trồng.",
+          "points": 0.25,
+          "evidence": [
+            "thiếu dinh dưỡng",
+            "giảm năng suất"
+          ]
+        },
+        {
+          "id": "dng1-tl1-b",
+          "description": "Bón quá nhiều đối với cây: Gây độc cho cây làm cây héo hoặc chết.",
+          "points": 0.25,
+          "evidence": [
+            "gây độc",
+            "héo hoặc chết"
+          ]
+        },
+        {
+          "id": "dng1-tl1-c",
+          "description": "Bón quá nhiều đối với đất và nước: Tiêu diệt vi sinh vật có lợi, làm ô nhiễm đất và nước ngầm.",
+          "points": 0.25,
+          "evidence": [
+            "vi sinh vật có lợi",
+            "ô nhiễm đất",
+            "nước ngầm"
+          ]
+        },
+        {
+          "id": "dng1-tl1-d",
+          "description": "Bón quá nhiều đối với sức khỏe: Tồn dư phân bón trong mô thực vật gây hại sức khỏe người và vật nuôi.",
+          "points": 0.25,
+          "evidence": [
+            "tồn dư",
+            "sức khỏe"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sol-bio11-dng-ddt-2027-gk1-q20",
+      "questionId": "bio11-dng-ddt-2027-gk1-q20",
+      "recognition": "Áp dụng đúng Hướng dẫn chấm chính thức của đề thi (Câu 2 Tự luận – Đề 1 gốc; HS trả lời 2 trong 3 ý).",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Phương án a) Bón phân hợp lí (0,5đ)",
+          "explanation": "- Biện pháp (0,25đ): Bón phân hợp lí (đặc biệt phân Kali, Lân, Đạm).\n- Giải thích (0,25đ): Bón Kali cho cây lấy củ (khoai tây, sắn) giúp tăng vận chuyển đường/tinh bột về củ; bón Đạm (N) giúp phát triển bộ lá, tăng diện tích quang hợp."
+        },
+        {
+          "order": 2,
+          "title": "Phương án b) Cung cấp đầy đủ nước (0,5đ)",
+          "explanation": "- Biện pháp (0,25đ): Cung cấp đầy đủ nước (nhất là giai đoạn sinh sản ra hoa, làm hạt).\n- Giải thích (0,25đ): Nước là nguyên liệu trực tiếp cho quang hợp. Cung cấp đủ nước giúp vận chuyển sản phẩm quang hợp về cơ quan dự trữ, tránh tình trạng hoa rụng, hạt lép."
+        },
+        {
+          "order": 3,
+          "title": "Phương án c) Gieo trồng đúng thời vụ (0,5đ)",
+          "explanation": "- Biện pháp (0,25đ): Gieo trồng đúng thời vụ.\n- Giải thích (0,25đ): Thích ứng với các yếu tố thời tiết (nhiệt độ, ánh sáng). Ví dụ: Trồng khoai tây vào vụ đông ở miền Bắc ($18$–$23^\\circ\\text{C}$), nhiệt độ tối ưu cho sự hình thành củ, cho năng suất rất cao.\n(Theo HDC: học sinh trả lời đúng 2 trong 3 ý trên đạt tối đa 1,0 điểm.)"
+        }
+      ],
+      "finalAnswer": "Chọn 2 trong 3 biện pháp theo HDC: (a) Bón phân hợp lí (Kali, Lân, Đạm giúp tăng diện tích lá và vận chuyển đường/tinh bột); (b) Cung cấp đầy đủ nước (nhất là giai đoạn ra hoa, làm hạt, tránh rụng hoa/hạt lép); (c) Gieo trồng đúng thời vụ (thích ứng nhiệt độ, ánh sáng; ví dụ khoai tây vụ đông miền Bắc 18–23°C).",
+      "rubric": [
+        {
+          "id": "dng1-tl2-bp1",
+          "description": "Đề xuất đúng biện pháp 1 (1 trong 3 ý theo HDC: bón phân hợp lí / cung cấp đầy đủ nước / gieo trồng đúng thời vụ).",
+          "points": 0.25,
+          "evidence": [
+            "bón phân hợp lí",
+            "cung cấp đầy đủ nước",
+            "gieo trồng đúng thời vụ"
+          ]
+        },
+        {
+          "id": "dng1-tl2-gt1",
+          "description": "Giải thích đúng cơ sở quang hợp cho biện pháp 1.",
+          "points": 0.25,
+          "evidence": [
+            "diện tích quang hợp",
+            "nguyên liệu",
+            "thời tiết"
+          ]
+        },
+        {
+          "id": "dng1-tl2-bp2",
+          "description": "Đề xuất đúng biện pháp 2 (khác biện pháp 1, trong 3 ý theo HDC).",
+          "points": 0.25,
+          "evidence": [
+            "bón phân hợp lí",
+            "cung cấp đầy đủ nước",
+            "gieo trồng đúng thời vụ"
+          ]
+        },
+        {
+          "id": "dng1-tl2-gt2",
+          "description": "Giải thích đúng cơ sở quang hợp cho biện pháp 2.",
+          "points": 0.25,
+          "evidence": [
+            "tinh bột",
+            "vận chuyển",
+            "nhiệt độ"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sol-bio11-dng-ddt-2027-gk1-q21",
+      "questionId": "bio11-dng-ddt-2027-gk1-q21",
+      "recognition": "Áp dụng đúng Hướng dẫn chấm chính thức của đề thi (Câu 3 Tự luận – Đề 1 gốc).",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Nguyên nhân thiếu oxygen ở đất ngập nước (0,5đ)",
+          "explanation": "- Khi đất bị ngập nước, oxygen (oxi) trong không khí không thể khuếch tán vào đất (0,25đ).\n- Rễ cây không thể lấy oxygen (oxi) để hô hấp (0,25đ)."
+        },
+        {
+          "order": 2,
+          "title": "Hậu quả đối với rễ và toàn cây (0,5đ)",
+          "explanation": "- Nếu quá trình ngập úng kéo dài, các lông hút trên rễ sẽ bị chết, rễ bị thối hỏng (0,25đ).\n- Rễ không còn lấy được nước và các chất dinh dưỡng cho cây, làm cho cây bị chết (0,25đ)."
+        }
+      ],
+      "finalAnswer": "Đất ngập nước làm oxygen trong không khí không khuếch tán được vào đất, rễ không lấy được oxygen để hô hấp. Ngập úng kéo dài khiến lông hút chết, rễ thối hỏng, không hấp thụ được nước và khoáng nên cây chết.",
+      "rubric": [
+        {
+          "id": "dng1-tl3-a",
+          "description": "Khi đất bị ngập nước, oxygen (oxi) trong không khí không thể khuếch tán vào đất.",
+          "points": 0.25,
+          "evidence": [
+            "không thể khuếch tán vào đất"
+          ]
+        },
+        {
+          "id": "dng1-tl3-b",
+          "description": "Rễ cây không thể lấy oxygen (oxi) để hô hấp.",
+          "points": 0.25,
+          "evidence": [
+            "không thể lấy oxi",
+            "hô hấp"
+          ]
+        },
+        {
+          "id": "dng1-tl3-c",
+          "description": "Ngập úng kéo dài làm các lông hút trên rễ bị chết, rễ bị thối hỏng.",
+          "points": 0.25,
+          "evidence": [
+            "lông hút",
+            "thối hỏng"
+          ]
+        },
+        {
+          "id": "dng1-tl3-d",
+          "description": "Rễ không còn lấy được nước và các chất dinh dưỡng cho cây, làm cây bị chết.",
+          "points": 0.25,
+          "evidence": [
+            "nước và các chất dinh dưỡng",
+            "cây bị chết"
+          ]
+        }
+      ]
+    }
+  ]
+}
