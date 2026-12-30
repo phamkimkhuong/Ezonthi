@@ -1,0 +1,1382 @@
+{
+  "schemaVersion": "1.0.0",
+  "exam": {
+    "id": "phy12-ddt-dn-2026-ck2",
+    "subjectId": "physics",
+    "title": "Kiểm tra Cuối học kỳ II",
+    "duration": 45,
+    "kind": "final",
+    "focus": "mixed",
+    "semester": 2,
+    "province": "Đà Nẵng",
+    "sourceOrganization": "Trường THPT Đỗ Đăng Tuyển",
+    "academicYear": "2025–2026",
+    "examOrigin": "official_reference",
+    "seriesOrder": 2,
+    "scopeTopicIds": [
+      "phy12-t03",
+      "phy12-t04"
+    ],
+    "totalPoints": 10,
+    "formCode": "1201",
+    "blueprintId": "phy12-blueprint-ddt-dn-2026-ck2",
+    "assessmentVersion": "1.0.0",
+    "resultReleasePolicy": "after_submit",
+    "sourceDocuments": [
+      {
+        "id": "page-1",
+        "label": "Trang 1",
+        "path": "exams/grade12/physics/phy12-ddt-dn-2026-ck2/page-1.webp",
+        "kind": "exam_page",
+        "pageNumber": 1
+      },
+      {
+        "id": "page-2",
+        "label": "Trang 2",
+        "path": "exams/grade12/physics/phy12-ddt-dn-2026-ck2/page-2.webp",
+        "kind": "exam_page",
+        "pageNumber": 2
+      },
+      {
+        "id": "page-3",
+        "label": "Trang 3",
+        "path": "exams/grade12/physics/phy12-ddt-dn-2026-ck2/page-3.webp",
+        "kind": "exam_page",
+        "pageNumber": 3
+      }
+    ],
+    "instructions": [
+      "Đề chính thức Trường THPT Đỗ Đăng Tuyển (Sở GD&ĐT TP. Đà Nẵng) năm học 2025–2026 – Mã đề 1201.",
+      "Cấu trúc đề gồm 2 phần lớn: Phần A Trắc nghiệm (7,0đ) gồm Phần I (12 câu nhiều lựa chọn, 3,0đ), Phần II (2 câu Đúng/Sai, 2,0đ; mỗi ý đúng được 0,25đ), Phần III (4 câu trả lời ngắn, 2,0đ); Phần B Tự luận (2 câu, 3,0đ).",
+      "Thời gian làm bài: 45 phút (không kể thời gian giao đề)."
+    ],
+    "questionIds": [
+      "phy12-ddt-dn-2026-ck2-q01",
+      "phy12-ddt-dn-2026-ck2-q02",
+      "phy12-ddt-dn-2026-ck2-q03",
+      "phy12-ddt-dn-2026-ck2-q04",
+      "phy12-ddt-dn-2026-ck2-q05",
+      "phy12-ddt-dn-2026-ck2-q06",
+      "phy12-ddt-dn-2026-ck2-q07",
+      "phy12-ddt-dn-2026-ck2-q08",
+      "phy12-ddt-dn-2026-ck2-q09",
+      "phy12-ddt-dn-2026-ck2-q10",
+      "phy12-ddt-dn-2026-ck2-q11",
+      "phy12-ddt-dn-2026-ck2-q12",
+      "phy12-ddt-dn-2026-ck2-q13",
+      "phy12-ddt-dn-2026-ck2-q14",
+      "phy12-ddt-dn-2026-ck2-q15",
+      "phy12-ddt-dn-2026-ck2-q16",
+      "phy12-ddt-dn-2026-ck2-q17",
+      "phy12-ddt-dn-2026-ck2-q18",
+      "phy12-ddt-dn-2026-ck2-q19",
+      "phy12-ddt-dn-2026-ck2-q20"
+    ],
+    "createdAt": "2026-12-30T07:15:00.000Z",
+    "dataSource": "r2",
+    "externalDataPath": "exams/grade12/physics/phy12-ddt-dn-2026-ck2/exam.json"
+  },
+  "blueprint": {
+    "id": "phy12-blueprint-ddt-dn-2026-ck2",
+    "subjectId": "physics",
+    "title": "Kiểm tra Cuối học kỳ II – Trường THPT Đỗ Đăng Tuyển, Đà Nẵng (2025–2026)",
+    "kind": "final",
+    "focus": "mixed",
+    "semester": 2,
+    "duration": 45,
+    "totalPoints": 10,
+    "scopeTopicIds": [
+      "phy12-t03",
+      "phy12-t04"
+    ],
+    "topicWeights": {
+      "phy12-t03": 0.525,
+      "phy12-t04": 0.475
+    },
+    "outcomeIds": [
+      "out-phy12-m3-01",
+      "out-phy12-m3-02",
+      "out-phy12-m3-03",
+      "out-phy12-m3-04",
+      "out-phy12-m3-05",
+      "out-phy12-m3-06",
+      "out-phy12-m4-01",
+      "out-phy12-m4-02",
+      "out-phy12-m4-03"
+    ],
+    "competencyWeights": {
+      "physical_cognition": 0.28,
+      "physical_application": 0.73
+    },
+    "difficultyWeights": {
+      "easy": 0.65,
+      "medium": 0.35,
+      "hard": 0
+    },
+    "sections": [
+      {
+        "id": "mcq",
+        "title": "Phần I. Câu trắc nghiệm nhiều phương án lựa chọn",
+        "itemCount": 12,
+        "points": 3,
+        "responseType": "multiple_choice"
+      },
+      {
+        "id": "tf",
+        "title": "Phần II. Câu trắc nghiệm đúng sai",
+        "itemCount": 2,
+        "points": 2,
+        "responseType": "true_false_cluster"
+      },
+      {
+        "id": "short",
+        "title": "Phần III. Câu trắc nghiệm trả lời ngắn",
+        "itemCount": 4,
+        "points": 2,
+        "responseType": "short_answer"
+      },
+      {
+        "id": "essay",
+        "title": "Phần B. Tự luận",
+        "itemCount": 2,
+        "points": 3,
+        "responseType": "constructed_response"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "phy12-ddt-dn-2026-ck2-q01",
+      "subjectId": "physics",
+      "topicId": "phy12-t03",
+      "questionTypeId": "phy12-qt15",
+      "content": "Dòng điện xoay chiều chạy trong một đoạn mạch có cường độ $i = I_0\\cos(\\omega t + \\varphi)$. Đại lượng $I_0$ được gọi là",
+      "options": [
+        "A. cường độ dòng điện cực đại.",
+        "B. tần số góc của dòng điện.",
+        "C. pha ban đầu của dòng điện.",
+        "D. cường độ dòng điện hiệu dụng."
+      ],
+      "responseType": "single_choice",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Đà Nẵng",
+      "year": 2026,
+      "correctAnswer": "A",
+      "acceptedAnswers": [
+        "A",
+        "a"
+      ],
+      "validatorType": "choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "out-phy12-m3-04"
+      ],
+      "competency": "physical_cognition",
+      "cognitiveLevel": "remembering",
+      "estimatedSeconds": 30
+    },
+    {
+      "id": "phy12-ddt-dn-2026-ck2-q02",
+      "subjectId": "physics",
+      "topicId": "phy12-t03",
+      "questionTypeId": "phy12-qt14",
+      "content": "Trong một mạch điện kín có dòng điện cảm ứng xuất hiện khi",
+      "options": [
+        "A. trong mạch điện kín có một điện trở.",
+        "B. mạch điện kín được đặt trong một từ trường đều.",
+        "C. mạch điện kín được đặt trong một từ trường không đều.",
+        "D. từ thông qua mạch điện kín biến thiên theo thời gian."
+      ],
+      "responseType": "single_choice",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Đà Nẵng",
+      "year": 2026,
+      "correctAnswer": "D",
+      "acceptedAnswers": [
+        "D",
+        "d"
+      ],
+      "validatorType": "choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "out-phy12-m3-03"
+      ],
+      "competency": "physical_cognition",
+      "cognitiveLevel": "remembering",
+      "estimatedSeconds": 35
+    },
+    {
+      "id": "phy12-ddt-dn-2026-ck2-q03",
+      "subjectId": "physics",
+      "topicId": "phy12-t04",
+      "questionTypeId": "phy12-qt18",
+      "content": "Hạt nhân của nguyên tử được cấu tạo từ",
+      "options": [
+        "A. các hạt neutron.",
+        "B. các hạt proton.",
+        "C. các hạt nucleon.",
+        "D. các hạt electron."
+      ],
+      "responseType": "single_choice",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Đà Nẵng",
+      "year": 2026,
+      "correctAnswer": "C",
+      "acceptedAnswers": [
+        "C",
+        "c"
+      ],
+      "validatorType": "choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "out-phy12-m4-01"
+      ],
+      "competency": "physical_cognition",
+      "cognitiveLevel": "remembering",
+      "estimatedSeconds": 30
+    },
+    {
+      "id": "phy12-ddt-dn-2026-ck2-q04",
+      "subjectId": "physics",
+      "topicId": "phy12-t04",
+      "questionTypeId": "phy12-qt18",
+      "content": "Trong hạt nhân nguyên tử ${}^{210}_{84}\\text{Po}$ có",
+      "options": [
+        "A. $84$ proton và $210$ neutron.",
+        "B. $126$ proton và $84$ neutron.",
+        "C. $84$ proton và $126$ neutron.",
+        "D. $210$ proton và $84$ neutron."
+      ],
+      "responseType": "single_choice",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Đà Nẵng",
+      "year": 2026,
+      "correctAnswer": "C",
+      "acceptedAnswers": [
+        "C",
+        "c"
+      ],
+      "validatorType": "choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "out-phy12-m4-01"
+      ],
+      "competency": "physical_cognition",
+      "cognitiveLevel": "understanding",
+      "estimatedSeconds": 40
+    },
+    {
+      "id": "phy12-ddt-dn-2026-ck2-q05",
+      "subjectId": "physics",
+      "topicId": "phy12-t04",
+      "questionTypeId": "phy12-qt19",
+      "content": "Hạt nhân càng bền vững nếu",
+      "options": [
+        "A. có năng lượng liên kết riêng càng lớn.",
+        "B. có năng lượng liên kết càng lớn.",
+        "C. có số khối càng lớn.",
+        "D. có độ hụt khối càng nhỏ."
+      ],
+      "responseType": "single_choice",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Đà Nẵng",
+      "year": 2026,
+      "correctAnswer": "A",
+      "acceptedAnswers": [
+        "A",
+        "a"
+      ],
+      "validatorType": "choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "out-phy12-m4-02"
+      ],
+      "competency": "physical_cognition",
+      "cognitiveLevel": "remembering",
+      "estimatedSeconds": 30
+    },
+    {
+      "id": "phy12-ddt-dn-2026-ck2-q06",
+      "subjectId": "physics",
+      "topicId": "phy12-t04",
+      "questionTypeId": "phy12-qt19",
+      "content": "Hạt nhân có độ hụt khối càng lớn thì có",
+      "options": [
+        "A. năng lượng liên kết riêng càng nhỏ.",
+        "B. năng lượng liên kết riêng càng lớn.",
+        "C. năng lượng liên kết càng nhỏ.",
+        "D. năng lượng liên kết càng lớn."
+      ],
+      "responseType": "single_choice",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Đà Nẵng",
+      "year": 2026,
+      "correctAnswer": "D",
+      "acceptedAnswers": [
+        "D",
+        "d"
+      ],
+      "validatorType": "choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "out-phy12-m4-02"
+      ],
+      "competency": "physical_cognition",
+      "cognitiveLevel": "understanding",
+      "estimatedSeconds": 35
+    },
+    {
+      "id": "phy12-ddt-dn-2026-ck2-q07",
+      "subjectId": "physics",
+      "topicId": "phy12-t04",
+      "questionTypeId": "phy12-qt20",
+      "content": "Phóng xạ là hiện tượng",
+      "options": [
+        "A. một hạt nhân không bền vững phát ra tia phóng xạ và biến đổi thành hạt nhân khác.",
+        "B. các hạt nhân tự động kết hợp với nhau và tạo thành hạt nhân khác.",
+        "C. một hạt nhân không bền vững khi hấp thu một neutron sẽ biến đổi thành hạt nhân khác.",
+        "D. các hạt nhân tự động phóng ra những hạt nhân nhỏ hơn và biến đổi thành hạt nhân khác."
+      ],
+      "responseType": "single_choice",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Đà Nẵng",
+      "year": 2026,
+      "correctAnswer": "A",
+      "acceptedAnswers": [
+        "A",
+        "a"
+      ],
+      "validatorType": "choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "out-phy12-m4-03"
+      ],
+      "competency": "physical_cognition",
+      "cognitiveLevel": "remembering",
+      "estimatedSeconds": 35
+    },
+    {
+      "id": "phy12-ddt-dn-2026-ck2-q08",
+      "subjectId": "physics",
+      "topicId": "phy12-t03",
+      "questionTypeId": "phy12-qt12",
+      "content": "Từ trường là trường lực",
+      "options": [
+        "A. gây ra bởi điện tích dương.",
+        "B. gây ra bởi dòng điện hoặc nam châm.",
+        "C. gây ra bởi điện tích âm.",
+        "D. chỉ được gây ra bởi dòng điện."
+      ],
+      "responseType": "single_choice",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Đà Nẵng",
+      "year": 2026,
+      "correctAnswer": "B",
+      "acceptedAnswers": [
+        "B",
+        "b"
+      ],
+      "validatorType": "choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "out-phy12-m3-01"
+      ],
+      "competency": "physical_cognition",
+      "cognitiveLevel": "remembering",
+      "estimatedSeconds": 30
+    },
+    {
+      "id": "phy12-ddt-dn-2026-ck2-q09",
+      "subjectId": "physics",
+      "topicId": "phy12-t03",
+      "questionTypeId": "phy12-qt13",
+      "content": "Trong hệ SI, cảm ứng từ có đơn vị là",
+      "options": [
+        "A. niu tơn ($\\text{N}$).",
+        "B. tesla ($\\text{T}$).",
+        "C. vê-be ($\\text{Wb}$).",
+        "D. ampe ($\\text{A}$)."
+      ],
+      "responseType": "single_choice",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Đà Nẵng",
+      "year": 2026,
+      "correctAnswer": "B",
+      "acceptedAnswers": [
+        "B",
+        "b"
+      ],
+      "validatorType": "choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "out-phy12-m3-02"
+      ],
+      "competency": "physical_cognition",
+      "cognitiveLevel": "remembering",
+      "estimatedSeconds": 30
+    },
+    {
+      "id": "phy12-ddt-dn-2026-ck2-q10",
+      "subjectId": "physics",
+      "topicId": "phy12-t03",
+      "questionTypeId": "phy12-qt13",
+      "content": "Xét đoạn dây dẫn thẳng, dài mang dòng điện được đặt trong từ trường đều theo phương vuông góc với đường sức từ. Những hình vẽ nào sau đây biểu diễn đúng phương, chiều của lực từ tác dụng lên dây dẫn mang dòng điện?",
+      "media": [
+        {
+          "id": "phy12-ddt-dn-2026-ck2-q10-p1-q10-forces",
+          "type": "diagram",
+          "src": "exams/grade12/physics/phy12-ddt-dn-2026-ck2/diagrams/p1-q10-forces.webp",
+          "alt": "Bốn hình biểu diễn hướng dòng điện I, cảm ứng từ B và vectơ lực từ F tác dụng lên đoạn dây dẫn thẳng",
+          "width": 713,
+          "height": 228
+        }
+      ],
+      "options": [
+        "A. Hình 1 và hình 2.",
+        "B. Hình 3 và hình 4.",
+        "C. Hình 2 và hình 4.",
+        "D. Hình 1 và hình 3."
+      ],
+      "responseType": "single_choice",
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "Đà Nẵng",
+      "year": 2026,
+      "correctAnswer": "D",
+      "acceptedAnswers": [
+        "D",
+        "d"
+      ],
+      "validatorType": "choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "out-phy12-m3-02"
+      ],
+      "competency": "physical_application",
+      "cognitiveLevel": "applying",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "phy12-ddt-dn-2026-ck2-q11",
+      "subjectId": "physics",
+      "topicId": "phy12-t03",
+      "questionTypeId": "phy12-qt14",
+      "content": "Một khung dây dẫn kín có diện tích $S$ đặt trong từ trường đều có cảm ứng từ $\\vec{B}$, góc hợp bởi vectơ cảm ứng từ và vectơ pháp tuyến $\\vec{n}$ của diện tích $S$ là $\\alpha$. Công thức tính từ thông qua khung dây là",
+      "options": [
+        "A. $\\Phi = BS\\sin\\alpha$.",
+        "B. $\\Phi = BS\\cos\\alpha$.",
+        "C. $\\Phi = BS\\alpha$.",
+        "D. $\\Phi = BS\\tan\\alpha$."
+      ],
+      "responseType": "single_choice",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Đà Nẵng",
+      "year": 2026,
+      "correctAnswer": "B",
+      "acceptedAnswers": [
+        "B",
+        "b"
+      ],
+      "validatorType": "choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "out-phy12-m3-03"
+      ],
+      "competency": "physical_cognition",
+      "cognitiveLevel": "remembering",
+      "estimatedSeconds": 30
+    },
+    {
+      "id": "phy12-ddt-dn-2026-ck2-q12",
+      "subjectId": "physics",
+      "topicId": "phy12-t03",
+      "questionTypeId": "phy12-qt16",
+      "content": "Hình vẽ bên mô tả nguyên lý hoạt động của sạc điện thoại không dây dựa trên hiện tượng cảm ứng điện từ như máy biến áp. Đế sạc trang bị cuộn dây $N_A$, pin điện thoại tích hợp với cuộn dây $N_B$. Cuộn dây $N_A$ và $N_B$ đóng vai trò lần lượt như",
+      "media": [
+        {
+          "id": "phy12-ddt-dn-2026-ck2-q12-p1-q12-charger",
+          "type": "diagram",
+          "src": "exams/grade12/physics/phy12-ddt-dn-2026-ck2/diagrams/p1-q12-charger.webp",
+          "alt": "Sơ đồ nguyên lý sạc điện thoại không dây gồm cuộn dây N_A ở đế sạc và cuộn dây N_B ở điện thoại truyền từ thông cảm ứng",
+          "width": 263,
+          "height": 197
+        }
+      ],
+      "options": [
+        "A. cuộn dây sơ cấp và cuộn dây thứ cấp.",
+        "B. cuộn dây stato và cuộn dây roto.",
+        "C. cuộn dây thứ cấp và cuộn dây sơ cấp.",
+        "D. cuộn dây roto và cuộn dây stato."
+      ],
+      "responseType": "single_choice",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Đà Nẵng",
+      "year": 2026,
+      "correctAnswer": "A",
+      "acceptedAnswers": [
+        "A",
+        "a"
+      ],
+      "validatorType": "choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "out-phy12-m3-05"
+      ],
+      "competency": "physical_cognition",
+      "cognitiveLevel": "understanding",
+      "estimatedSeconds": 40
+    },
+    {
+      "id": "phy12-ddt-dn-2026-ck2-q13",
+      "subjectId": "physics",
+      "topicId": "phy12-t03",
+      "questionTypeId": "phy12-qt13",
+      "content": "Một đoạn dây cáp bằng kim loại thẳng có chiều dài $L = 0{,}5\\text{ m}$ mang dòng điện có cường độ $I = 2\\text{ A}$ được đặt trong một từ trường đều có độ lớn cảm ứng từ $B = 0{,}5\\text{ T}$.",
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "Đà Nẵng",
+      "year": 2026,
+      "responseType": "true_false_cluster",
+      "points": 1,
+      "outcomeIds": [
+        "out-phy12-m3-02"
+      ],
+      "competency": "physical_application",
+      "cognitiveLevel": "applying",
+      "estimatedSeconds": 180,
+      "correctAnswer": "a: S; b: Đ; c: Đ; d: S",
+      "acceptedAnswers": [
+        "a: S; b: Đ; c: Đ; d: S",
+        "SĐĐS",
+        "SDDS"
+      ],
+      "validatorType": "exact",
+      "answerSchema": {
+        "type": "true-false-cluster",
+        "proofImageRequired": false,
+        "autoCheckMode": "exact",
+        "scoringMode": "per_field",
+        "fieldWeights": {
+          "a": 1,
+          "b": 1,
+          "c": 1,
+          "d": 1
+        },
+        "fields": [
+          {
+            "key": "a",
+            "label": "a) Lực từ tác dụng lên đoạn dây cáp là lớn nhất khi nó định hướng song song với các đường sức từ.",
+            "valueType": "choice",
+            "required": true
+          },
+          {
+            "key": "b",
+            "label": "b) Không có lực từ tác dụng lên đoạn dây cáp nếu nó định hướng song song với các đường sức từ.",
+            "valueType": "choice",
+            "required": true
+          },
+          {
+            "key": "c",
+            "label": "c) Khi đoạn dây cáp định hướng sao cho chiều dòng điện hợp một góc $30^\\circ$ với các đường sức từ thì lực từ tác dụng lên đoạn dây cáp có độ lớn $0{,}25\\text{ N}$.",
+            "valueType": "choice",
+            "required": true
+          },
+          {
+            "key": "d",
+            "label": "d) Khi đoạn dây cáp quay sao cho góc hợp giữa chiều dòng điện và các đường sức từ tăng dần thì lực từ tác dụng lên nó có độ lớn giảm dần.",
+            "valueType": "choice",
+            "required": true
+          }
+        ]
+      },
+      "correctFinalAnswer": {
+        "a": "S",
+        "b": "Đ",
+        "c": "Đ",
+        "d": "S"
+      },
+      "acceptedFinalAnswers": [
+        {
+          "a": "S",
+          "b": "Đ",
+          "c": "Đ",
+          "d": "S"
+        },
+        {
+          "a": "S",
+          "b": "D",
+          "c": "D",
+          "d": "S"
+        }
+      ]
+    },
+    {
+      "id": "phy12-ddt-dn-2026-ck2-q14",
+      "subjectId": "physics",
+      "topicId": "phy12-t04",
+      "questionTypeId": "phy12-qt19",
+      "content": "Cho biết khối lượng của proton, ${}^{55}_{25}\\text{Mn}$, ${}^{56}_{26}\\text{Fe}$, ${}^{59}_{27}\\text{Co}$ và neutron lần lượt là: $1{,}00783\\text{ amu}$; $54{,}93804\\text{ amu}$; $55{,}93494\\text{ amu}$; $58{,}93319\\text{ amu}$; $1{,}00866\\text{ amu}$. Cho $1\\text{ amu} = 931{,}5\\text{ MeV}/c^2$.",
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "Đà Nẵng",
+      "year": 2026,
+      "responseType": "true_false_cluster",
+      "points": 1,
+      "outcomeIds": [
+        "out-phy12-m4-02"
+      ],
+      "competency": "physical_application",
+      "cognitiveLevel": "applying",
+      "estimatedSeconds": 210,
+      "correctAnswer": "a: S; b: Đ; c: Đ; d: S",
+      "acceptedAnswers": [
+        "a: S; b: Đ; c: Đ; d: S",
+        "SĐĐS",
+        "SDDS"
+      ],
+      "validatorType": "exact",
+      "answerSchema": {
+        "type": "true-false-cluster",
+        "proofImageRequired": false,
+        "autoCheckMode": "exact",
+        "scoringMode": "per_field",
+        "fieldWeights": {
+          "a": 1,
+          "b": 1,
+          "c": 1,
+          "d": 1
+        },
+        "fields": [
+          {
+            "key": "a",
+            "label": "a) Hạt nhân ${}^{55}_{25}\\text{Mn}$ có $25$ hạt proton và $30$ hạt electron.",
+            "valueType": "choice",
+            "required": true
+          },
+          {
+            "key": "b",
+            "label": "b) Độ hụt khối của hạt nhân ${}^{56}_{26}\\text{Fe}$ bằng $0{,}52844\\text{ amu}$.",
+            "valueType": "choice",
+            "required": true
+          },
+          {
+            "key": "c",
+            "label": "c) Hạt nhân ${}^{59}_{27}\\text{Co}$ có năng lượng liên kết xấp xỉ là $517{,}3\\text{ MeV}$.",
+            "valueType": "choice",
+            "required": true
+          },
+          {
+            "key": "d",
+            "label": "d) Các hạt nhân sắp xếp theo thứ tự độ bền vững tăng dần là ${}^{55}_{25}\\text{Mn}$, ${}^{56}_{26}\\text{Fe}$, ${}^{59}_{27}\\text{Co}$.",
+            "valueType": "choice",
+            "required": true
+          }
+        ]
+      },
+      "correctFinalAnswer": {
+        "a": "S",
+        "b": "Đ",
+        "c": "Đ",
+        "d": "S"
+      },
+      "acceptedFinalAnswers": [
+        {
+          "a": "S",
+          "b": "Đ",
+          "c": "Đ",
+          "d": "S"
+        },
+        {
+          "a": "S",
+          "b": "D",
+          "c": "D",
+          "d": "S"
+        }
+      ]
+    },
+    {
+      "id": "phy12-ddt-dn-2026-ck2-q15",
+      "subjectId": "physics",
+      "topicId": "phy12-t03",
+      "questionTypeId": "phy12-qt14",
+      "content": "Khung dây phẳng có diện tích $S = 0{,}01\\text{ m}^2$ đặt trong từ trường đều có cảm ứng từ $B = 0{,}2\\text{ T}$. Khi pháp tuyến của mặt phẳng khung dây hợp với $\\vec{B}$ một góc $60^\\circ$ thì từ thông qua diện tích $S$ có độ lớn là bao nhiêu mili Weber? (làm tròn kết quả đến chữ số hàng đơn vị).",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Đà Nẵng",
+      "year": 2026,
+      "responseType": "short_answer",
+      "points": 0.5,
+      "outcomeIds": [
+        "out-phy12-m3-03"
+      ],
+      "competency": "physical_application",
+      "cognitiveLevel": "applying",
+      "estimatedSeconds": 75,
+      "correctAnswer": "1",
+      "acceptedAnswers": [
+        "1"
+      ],
+      "validatorType": "number"
+    },
+    {
+      "id": "phy12-ddt-dn-2026-ck2-q16",
+      "subjectId": "physics",
+      "topicId": "phy12-t03",
+      "questionTypeId": "phy12-qt17",
+      "content": "Hình dưới mô tả sự lan truyền của một sóng vô tuyến (sóng điện từ sử dụng trong truyền thông tin) trong chân không với tốc độ $c = 3\\cdot 10^8\\text{ m/s}$. Giá trị tần số $f$ của sóng này bằng bao nhiêu MHz? (làm tròn kết quả đến chữ số hàng đơn vị).",
+      "media": [
+        {
+          "id": "phy12-ddt-dn-2026-ck2-q16-p3-q02-em-wave",
+          "type": "diagram",
+          "src": "exams/grade12/physics/phy12-ddt-dn-2026-ck2/diagrams/p3-q02-em-wave.webp",
+          "alt": "Đồ thị lan truyền sóng điện từ gồm điện trường E, từ trường B vuông góc với nhau và vuông góc phương truyền sóng, khoảng cách hai đỉnh liên tiếp là bước sóng lambda bằng 5 m",
+          "width": 558,
+          "height": 337
+        }
+      ],
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Đà Nẵng",
+      "year": 2026,
+      "responseType": "short_answer",
+      "points": 0.5,
+      "outcomeIds": [
+        "out-phy12-m3-06"
+      ],
+      "competency": "physical_application",
+      "cognitiveLevel": "applying",
+      "estimatedSeconds": 75,
+      "correctAnswer": "60",
+      "acceptedAnswers": [
+        "60"
+      ],
+      "validatorType": "number"
+    },
+    {
+      "id": "phy12-ddt-dn-2026-ck2-q17",
+      "subjectId": "physics",
+      "topicId": "phy12-t04",
+      "questionTypeId": "phy12-qt19",
+      "content": "Khối lượng của hạt nhân urani ${}^{235}_{92}\\text{U}$ là $235{,}0439\\text{ amu}$; khối lượng của proton $m_p = 1{,}00728\\text{ amu}$, của neutron $m_n = 1{,}00866\\text{ amu}$; $1\\text{ amu} = 931{,}5\\text{ MeV}/c^2$. Năng lượng liên kết của hạt nhân ${}^{235}_{92}\\text{U}$ bằng bao nhiêu MeV (làm tròn kết quả đến chữ số hàng đơn vị)?",
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "Đà Nẵng",
+      "year": 2026,
+      "responseType": "short_answer",
+      "points": 0.5,
+      "outcomeIds": [
+        "out-phy12-m4-02"
+      ],
+      "competency": "physical_application",
+      "cognitiveLevel": "applying",
+      "estimatedSeconds": 120,
+      "correctAnswer": "1737",
+      "acceptedAnswers": [
+        "1737"
+      ],
+      "validatorType": "number"
+    },
+    {
+      "id": "phy12-ddt-dn-2026-ck2-q18",
+      "subjectId": "physics",
+      "topicId": "phy12-t04",
+      "questionTypeId": "phy12-qt18",
+      "content": "Biết số Avôgađrô là $6{,}02\\cdot 10^{23}\\text{ mol}^{-1}$, khối lượng mol của hạt nhân urani ${}^{238}_{92}\\text{U}$ là $238\\text{ gam/mol}$. Số neutron trong $97\\text{ gam}$ urani ${}^{238}_{92}\\text{U}$ là $X\\cdot 10^{25}$ hạt. Giá trị của $X$ bằng bao nhiêu (Kết quả làm tròn đến chữ số hàng phần mười).",
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "Đà Nẵng",
+      "year": 2026,
+      "responseType": "short_answer",
+      "points": 0.5,
+      "outcomeIds": [
+        "out-phy12-m4-01"
+      ],
+      "competency": "physical_application",
+      "cognitiveLevel": "applying",
+      "estimatedSeconds": 120,
+      "correctAnswer": "3,6",
+      "acceptedAnswers": [
+        "3,6",
+        "3.6"
+      ],
+      "validatorType": "number"
+    },
+    {
+      "id": "phy12-ddt-dn-2026-ck2-q19",
+      "subjectId": "physics",
+      "topicId": "phy12-t03",
+      "questionTypeId": "phy12-qt14",
+      "content": "Cho một khung dây dẫn kín đồng chất, cứng, hình chữ nhật $ABCD$ có diện tích $0{,}02\\text{ m}^2$. Biết khung dây có điện trở là $R = 0{,}5\\ \\Omega$, khung dây dẫn được đặt trong từ trường đều sao cho cảm ứng từ $\\vec{B}$ vuông góc với mặt phẳng khung dây. Ban đầu cảm ứng từ có độ lớn $0{,}9\\text{ T}$, cho độ lớn cảm ứng từ giảm đều về $0{,}3\\text{ T}$ trong khoảng thời gian $\\Delta t = 0{,}02\\text{ (s)}$.\n\na) Tính từ thông ban đầu qua khung dây.\nb) Tính độ lớn cường độ dòng điện cảm ứng và nêu chiều dòng điện cảm ứng chạy trong khung dây trong khoảng thời gian $\\Delta t$.",
+      "media": [
+        {
+          "id": "phy12-ddt-dn-2026-ck2-q19-essay-q01-loop",
+          "type": "diagram",
+          "src": "exams/grade12/physics/phy12-ddt-dn-2026-ck2/diagrams/essay-q01-loop.webp",
+          "alt": "Khung dây hình chữ nhật ABCD với đỉnh A góc trên trái, B góc trên phải, C góc dưới phải, D góc dưới trái, đặt trong từ trường đều B hướng vào trong mặt phẳng hình vẽ",
+          "width": 199,
+          "height": 135
+        }
+      ],
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "Đà Nẵng",
+      "year": 2026,
+      "responseType": "constructed_response",
+      "points": 1.5,
+      "outcomeIds": [
+        "out-phy12-m3-03"
+      ],
+      "competency": "physical_application",
+      "cognitiveLevel": "applying",
+      "estimatedSeconds": 300,
+      "correctAnswer": "a) $\\Phi_0 = 0{,}018\\text{ Wb}$. b) $i_c = 1{,}2\\text{ A}$; dòng điện cảm ứng chạy theo chiều $A - B - C - D$.",
+      "acceptedAnswers": [
+        "a) 0,018 Wb; b) 1,2 A, chiều A-B-C-D."
+      ],
+      "validatorType": "manual"
+    },
+    {
+      "id": "phy12-ddt-dn-2026-ck2-q20",
+      "subjectId": "physics",
+      "topicId": "phy12-t04",
+      "questionTypeId": "phy12-qt19",
+      "content": "Hạt nhân ${}^{20}_{10}\\text{Ne}$ có khối lượng $m_{\\text{Ne}} = 19{,}986950\\text{ amu}$. Biết khối lượng của proton $m_p = 1{,}007260\\text{ amu}$, khối lượng của neutron $m_n = 1{,}008665\\text{ amu}$, $1\\text{ amu} = 931{,}5\\text{ MeV}/c^2$.\n\na) Tìm độ hụt khối của hạt nhân ${}^{20}_{10}\\text{Ne}$.\nb) Tính năng lượng liên kết riêng của hạt nhân ${}^{20}_{10}\\text{Ne}$?",
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "Đà Nẵng",
+      "year": 2026,
+      "responseType": "constructed_response",
+      "points": 1.5,
+      "outcomeIds": [
+        "out-phy12-m4-02"
+      ],
+      "competency": "physical_application",
+      "cognitiveLevel": "applying",
+      "estimatedSeconds": 300,
+      "correctAnswer": "a) $\\Delta m = 0{,}1723\\text{ amu}$. b) $E_{\\text{lkr}} \\approx 8{,}025\\text{ MeV/nucleon}$.",
+      "acceptedAnswers": [
+        "a) 0,1723 amu; b) 8,025 MeV/nucleon."
+      ],
+      "validatorType": "manual"
+    }
+  ],
+  "solutions": [
+    {
+      "id": "sol-phy12-ddt-dn-2026-ck2-q01",
+      "questionId": "phy12-ddt-dn-2026-ck2-q01",
+      "recognition": "Nhận diện các đại lượng trong phương trình cường độ dòng điện xoay chiều $i = I_0\\cos(\\omega t + \\varphi)$.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Đối chiếu phương trình",
+          "explanation": "Trong biểu thức $i = I_0\\cos(\\omega t + \\varphi)$, $I_0$ là biên độ hay **cường độ dòng điện cực đại**, $\\omega$ là tần số góc và $\\varphi$ là pha ban đầu."
+        }
+      ],
+      "finalAnswer": "A",
+      "commonMistakes": [
+        "Nhầm $I_0$ với cường độ dòng điện hiệu dụng $I = I_0/\\sqrt{2}$."
+      ],
+      "reviewSuggestions": [
+        "Phân biệt rõ giá trị tức thời ($i$), cực đại ($I_0$) và hiệu dụng ($I$)."
+      ]
+    },
+    {
+      "id": "sol-phy12-ddt-dn-2026-ck2-q02",
+      "questionId": "phy12-ddt-dn-2026-ck2-q02",
+      "recognition": "Điều kiện xuất hiện dòng điện cảm ứng trong mạch điện kín.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Áp dụng định nghĩa hiện tượng cảm ứng điện từ",
+          "explanation": "Trong một mạch điện kín, dòng điện cảm ứng chỉ xuất hiện khi **từ thông qua mạch điện kín biến thiên theo thời gian**."
+        }
+      ],
+      "finalAnswer": "D",
+      "commonMistakes": [
+        "Cho rằng chỉ cần đặt mạch trong từ trường không đều là luôn có dòng điện cảm ứng (từ thông không đổi thì không sinh dòng cảm ứng)."
+      ],
+      "reviewSuggestions": [
+        "Ôn lại khái niệm từ thông và điều kiện sinh dòng điện cảm ứng."
+      ]
+    },
+    {
+      "id": "sol-phy12-ddt-dn-2026-ck2-q03",
+      "questionId": "phy12-ddt-dn-2026-ck2-q03",
+      "recognition": "Cấu tạo của hạt nhân nguyên tử.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Xác định thành phần cấu tạo",
+          "explanation": "Hạt nhân nguyên tử được cấu tạo từ hai loại hạt là proton và neutron; hai loại hạt này được gọi chung là **nucleon**."
+        }
+      ],
+      "finalAnswer": "C",
+      "commonMistakes": [
+        "Chỉ chọn proton hoặc neutron mà quên cả hai loại hạt tạo nên nucleon."
+      ],
+      "reviewSuggestions": [
+        "Ghi nhớ: nucleon gồm proton và neutron; electron nằm ở lớp vỏ nguyên tử."
+      ]
+    },
+    {
+      "id": "sol-phy12-ddt-dn-2026-ck2-q04",
+      "questionId": "phy12-ddt-dn-2026-ck2-q04",
+      "recognition": "Đọc số proton $Z$ và tính số neutron $N = A - Z$ từ kí hiệu ${}^A_Z X$.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Xác định $Z$, $A$ và $N$",
+          "explanation": "Từ kí hiệu ${}^{210}_{84}\\text{Po}$ ta có:\n- Số proton: $Z = 84$.\n- Số khối (số nucleon): $A = 210$.\n- Số neutron: $N = A - Z = 210 - 84 = 126$."
+        }
+      ],
+      "finalAnswer": "C",
+      "commonMistakes": [
+        "Nhầm số khối $A = 210$ là số neutron."
+      ],
+      "reviewSuggestions": [
+        "Luôn tính $N = A - Z$ trước khi chọn đáp án."
+      ]
+    },
+    {
+      "id": "sol-phy12-ddt-dn-2026-ck2-q05",
+      "questionId": "phy12-ddt-dn-2026-ck2-q05",
+      "recognition": "Đại lượng đặc trưng cho mức độ bền vững của hạt nhân.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "So sánh tiêu chí bền vững",
+          "explanation": "Mức độ bền vững của hạt nhân được đánh giá bằng **năng lượng liên kết riêng** ($E_{\\text{lk}}/A$). Hạt nhân có năng lượng liên kết riêng càng lớn thì càng bền vững."
+        }
+      ],
+      "finalAnswer": "A",
+      "commonMistakes": [
+        "Nhầm lẫn giữa năng lượng liên kết (tổng) và năng lượng liên kết riêng (tính trên một nucleon)."
+      ],
+      "reviewSuggestions": [
+        "Ôn lại đồ thị năng lượng liên kết riêng theo số khối $A$."
+      ]
+    },
+    {
+      "id": "sol-phy12-ddt-dn-2026-ck2-q06",
+      "questionId": "phy12-ddt-dn-2026-ck2-q06",
+      "recognition": "Mối liên hệ giữa độ hụt khối $\\Delta m$ và năng lượng liên kết $E_{\\text{lk}} = \\Delta m c^2$.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Áp dụng công thức năng lượng liên kết",
+          "explanation": "Ta có $E_{\\text{lk}} = \\Delta m c^2$. Do đó, hạt nhân có độ hụt khối $\\Delta m$ càng lớn thì có **năng lượng liên kết** $E_{\\text{lk}}$ càng lớn (không chắc năng lượng liên kết riêng $E_{\\text{lk}}/A$ lớn hơn vì còn phụ thuộc vào số khối $A$)."
+        }
+      ],
+      "finalAnswer": "D",
+      "commonMistakes": [
+        "Nhầm độ hụt khối lớn dẫn tới năng lượng liên kết riêng lớn (cần chia thêm cho $A$)."
+      ],
+      "reviewSuggestions": [
+        "Lưu ý đề gốc in phương án B trùng lặp khái niệm \"năng lượng liên kết riêng càng lớn\"; theo công thức $E_{\\text{lk}} = \\Delta m c^2$, đáp án chính xác là D."
+      ]
+    },
+    {
+      "id": "sol-phy12-ddt-dn-2026-ck2-q07",
+      "questionId": "phy12-ddt-dn-2026-ck2-q07",
+      "recognition": "Định nghĩa hiện tượng phóng xạ.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Đối chiếu đặc điểm phóng xạ",
+          "explanation": "Phóng xạ là quá trình **một hạt nhân không bền vững tự phát ra tia phóng xạ và biến đổi thành hạt nhân khác**, không phụ thuộc vào các tác động bên ngoài."
+        }
+      ],
+      "finalAnswer": "A",
+      "commonMistakes": [
+        "Nhầm phóng xạ với phản ứng phân hạch kích thích (cần hấp thụ neutron) hoặc phản ứng nhiệt hạch (kết hợp hạt nhân nhẹ)."
+      ],
+      "reviewSuggestions": [
+        "Phân biệt rõ phóng xạ, phân hạch và nhiệt hạch."
+      ]
+    },
+    {
+      "id": "sol-phy12-ddt-dn-2026-ck2-q08",
+      "questionId": "phy12-ddt-dn-2026-ck2-q08",
+      "recognition": "Khái niệm và nguồn gốc sinh ra từ trường.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Xác định nguồn tạo từ trường",
+          "explanation": "Từ trường là một dạng vật chất tồn tại xung quanh **dòng điện hoặc nam châm**, biểu hiện qua tác dụng lực từ lên nam châm hay dòng điện khác đặt trong nó."
+        }
+      ],
+      "finalAnswer": "B",
+      "commonMistakes": [
+        "Cho rằng điện tích đứng yên (dương hoặc âm) gây ra từ trường (điện tích đứng yên chỉ gây điện trường)."
+      ],
+      "reviewSuggestions": [
+        "Phân biệt điện trường (gây bởi điện tích) và từ trường (gây bởi dòng điện/điện tích chuyển động hoặc nam châm)."
+      ]
+    },
+    {
+      "id": "sol-phy12-ddt-dn-2026-ck2-q09",
+      "questionId": "phy12-ddt-dn-2026-ck2-q09",
+      "recognition": "Đơn vị chuẩn SI của cảm ứng từ $B$.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Nhắc lại đơn vị SI",
+          "explanation": "Trong hệ SI:\n- Lực: niu tơn ($\\text{N}$).\n- Cảm ứng từ: **tesla ($\\text{T}$)**.\n- Từ thông: vê-be ($\\text{Wb}$).\n- Cường độ dòng điện: ampe ($\\text{A}$)."
+        }
+      ],
+      "finalAnswer": "B",
+      "commonMistakes": [
+        "Nhầm đơn vị cảm ứng từ (tesla) với đơn vị từ thông (vê-be)."
+      ],
+      "reviewSuggestions": [
+        "Ghi nhớ mối liên hệ $1\\text{ T} = 1\\text{ Wb/m}^2 = 1\\text{ N/(A}\\cdot\\text{m)}$."
+      ]
+    },
+    {
+      "id": "sol-phy12-ddt-dn-2026-ck2-q10",
+      "questionId": "phy12-ddt-dn-2026-ck2-q10",
+      "recognition": "Vận dụng quy tắc bàn tay trái xác định hướng lực từ $\\vec{F}$ trên đoạn dây dẫn mang dòng điện đặt vuông góc với $\\vec{B}$.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Kiểm tra từng hình vẽ bằng quy tắc bàn tay trái",
+          "explanation": "Đặt bàn tay trái sao cho các đường sức từ $\\vec{B}$ đâm vào lòng bàn tay, chiều từ cổ tay đến bốn ngón tay chỉ chiều dòng điện $I$, khi đó ngón cái choãi ra $90^\\circ$ chỉ chiều lực từ $\\vec{F}$:\n- **Hình 1:** $\\vec{B}$ hướng vào trong ($\\otimes$), $I$ sang phải $\\Rightarrow$ theo quy tắc chuẩn $\\vec{F}$ hướng **lên trên** (hình gốc vẽ hướng xuống).\n- **Hình 2:** $\\vec{B}$ hướng sang trái, $I$ hướng ra ngoài ($\\odot$) $\\Rightarrow$ $\\vec{F}$ hướng **xuống dưới** (hình vẽ hướng lên $\\rightarrow$ sai).\n- **Hình 3:** $\\vec{B}$ hướng lên trên, $I$ hướng ra ngoài ($\\odot$) $\\Rightarrow$ $\\vec{F}$ hướng **sang trái** (**đúng**).\n- **Hình 4:** $\\vec{B}$ hướng ra ngoài ($\\odot$), $I$ hướng lên trên $\\Rightarrow$ $\\vec{F}$ hướng **sang phải** (hình vẽ hướng trái $\\rightarrow$ sai)."
+        },
+        {
+          "order": 2,
+          "title": "Đối chiếu đáp án chính thức của đề",
+          "explanation": "Theo **hướng dẫn chấm chính thức** của Trường THPT Đỗ Đăng Tuyển (Mã đề 1201), đáp án được chọn là **D. Hình 1 và hình 3**."
+        }
+      ],
+      "finalAnswer": "D",
+      "commonMistakes": [
+        "Khi $\\vec{B}$ có kí hiệu dấu $\\times$ (đi vào mặt phẳng trang giấy), dễ đặt nhầm lòng bàn tay úp xuống mặt giấy thay vì ngửa về phía người nhìn để đường sức đâm vào lòng bàn tay."
+      ],
+      "reviewSuggestions": [
+        "Lưu ý học thuật: xét chặt chẽ theo quy tắc bàn tay trái ($\\vec{F} = I\\vec{L} \\times \\vec{B}$), chỉ có **Hình 3** đúng; ở Hình 1 vectơ $\\vec{F}$ phải hướng lên trên. Đáp án hệ thống giữ **D** theo đúng bảng đáp án chính thức của đề thi."
+      ]
+    },
+    {
+      "id": "sol-phy12-ddt-dn-2026-ck2-q11",
+      "questionId": "phy12-ddt-dn-2026-ck2-q11",
+      "recognition": "Công thức định nghĩa từ thông qua một khung dây kín có $1$ vòng.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Viết công thức từ thông",
+          "explanation": "Với góc $\\alpha$ hợp bởi vectơ cảm ứng từ $\\vec{B}$ và vectơ pháp tuyến $\\vec{n}$ của mặt phẳng khung dây:\n$$\\Phi = BS\\cos\\alpha.$$"
+        }
+      ],
+      "finalAnswer": "B",
+      "commonMistakes": [
+        "Nhầm hàm $\\cos\\alpha$ sang $\\sin\\alpha$ (chỉ dùng $\\sin\\beta$ khi $\\beta$ là góc hợp bởi $\\vec{B}$ và **mặt phẳng** khung dây)."
+      ],
+      "reviewSuggestions": [
+        "Đọc kỹ đề xác định góc cho là với pháp tuyến hay với mặt phẳng khung dây."
+      ]
+    },
+    {
+      "id": "sol-phy12-ddt-dn-2026-ck2-q12",
+      "questionId": "phy12-ddt-dn-2026-ck2-q12",
+      "recognition": "Liên hệ nguyên lý máy biến áp với sạc điện thoại không dây.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Xác định vai trò từng cuộn dây",
+          "explanation": "Cuộn dây $N_A$ ở đế sạc được nối với nguồn điện xoay chiều để tạo từ trường biến thiên $\\Rightarrow$ đóng vai trò **cuộn dây sơ cấp**. Cuộn dây $N_B$ tích hợp trong pin điện thoại nhận từ thông biến thiên sinh ra dòng điện cảm ứng nạp cho pin $\\Rightarrow$ đóng vai trò **cuộn dây thứ cấp**."
+        }
+      ],
+      "finalAnswer": "A",
+      "commonMistakes": [
+        "Đảo ngược thứ tự sơ cấp – thứ cấp hoặc nhầm với bộ phận của động cơ điện (stato – roto)."
+      ],
+      "reviewSuggestions": [
+        "Cuộn nối nguồn phát từ trường là sơ cấp; cuộn nhận từ thông cấp ra tải là thứ cấp."
+      ]
+    },
+    {
+      "id": "sol-phy12-ddt-dn-2026-ck2-q13",
+      "questionId": "phy12-ddt-dn-2026-ck2-q13",
+      "recognition": "Phân tích sự phụ thuộc của lực từ $F = BIL\\sin\\alpha$ theo góc $\\alpha$ giữa dòng điện và $\\vec{B}$.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Ý a) – Sai",
+          "explanation": "Ta có $F = BIL\\sin\\alpha$. Khi dây song song với đường sức từ thì $\\alpha = 0^\\circ$ hoặc $180^\\circ \\Rightarrow \\sin\\alpha = 0 \\Rightarrow F = 0$ (nhỏ nhất, không phải lớn nhất). Lực từ cực đại khi $\\alpha = 90^\\circ$."
+        },
+        {
+          "order": 2,
+          "title": "Ý b) – Đúng",
+          "explanation": "Khi dây định hướng song song với các đường sức từ ($\\alpha = 0^\\circ$ hoặc $180^\\circ$), $\\sin\\alpha = 0$ nên $F = 0$ (không có lực từ tác dụng)."
+        },
+        {
+          "order": 3,
+          "title": "Ý c) – Đúng",
+          "explanation": "Với $B = 0{,}5\\text{ T}$, $I = 2\\text{ A}$, $L = 0{,}5\\text{ m}$ và $\\alpha = 30^\\circ$:\n$$F = BIL\\sin 30^\\circ = 0{,}5 \\cdot 2 \\cdot 0{,}5 \\cdot 0{,}5 = 0{,}25\\text{ N}.$$"
+        },
+        {
+          "order": 4,
+          "title": "Ý d) – Sai",
+          "explanation": "Khi góc $\\alpha$ tăng dần trong khoảng $(0^\\circ; 90^\\circ)$, giá trị $\\sin\\alpha$ tăng nên độ lớn lực từ **tăng dần** (chỉ giảm khi $\\alpha$ tăng từ $90^\\circ$ đến $180^\\circ$). Do đó khẳng định luôn giảm dần là sai."
+        }
+      ],
+      "finalAnswer": "a: S; b: Đ; c: Đ; d: S",
+      "commonMistakes": [
+        "Nhầm $F = BIL\\sin\\alpha$ với $F = BIL\\cos\\alpha$.",
+        "Quên xét khoảng tăng góc từ $0^\\circ$ đến $90^\\circ$ khi khảo sát $\\sin\\alpha$."
+      ],
+      "reviewSuggestions": [
+        "Nhớ hàm $\\sin\\alpha$ tăng trên $[0^\\circ; 90^\\circ]$ và giảm trên $[90^\\circ; 180^\\circ]$."
+      ]
+    },
+    {
+      "id": "sol-phy12-ddt-dn-2026-ck2-q14",
+      "questionId": "phy12-ddt-dn-2026-ck2-q14",
+      "recognition": "Tính số hạt cấu tạo, độ hụt khối $\\Delta m$, năng lượng liên kết $E_{\\text{lk}}$ và năng lượng liên kết riêng $E_{\\text{lk}}/A$ để so sánh độ bền vững.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Ý a) – Sai",
+          "explanation": "Hạt nhân ${}^{55}_{25}\\text{Mn}$ gồm $Z = 25$ **proton** và $N = 55 - 25 = 30$ **neutron** (không phải electron; electron nằm ở vỏ nguyên tử)."
+        },
+        {
+          "order": 2,
+          "title": "Ý b) – Đúng",
+          "explanation": "Hạt nhân ${}^{56}_{26}\\text{Fe}$ có $Z = 26$, $N = 56 - 26 = 30$. Độ hụt khối:\n$$\\Delta m_{\\text{Fe}} = 26\\cdot 1{,}00783 + 30\\cdot 1{,}00866 - 55{,}93494 = 0{,}52844\\text{ amu}.$$"
+        },
+        {
+          "order": 3,
+          "title": "Ý c) – Đúng",
+          "explanation": "Hạt nhân ${}^{59}_{27}\\text{Co}$ có $Z = 27$, $N = 59 - 27 = 32$.\n$$\\Delta m_{\\text{Co}} = 27\\cdot 1{,}00783 + 32\\cdot 1{,}00866 - 58{,}93319 = 0{,}55534\\text{ amu}.$$\n$$E_{\\text{lk}}(\\text{Co}) = 0{,}55534 \\cdot 931{,}5 \\approx 517{,}3\\text{ MeV}.$$"
+        },
+        {
+          "order": 4,
+          "title": "Ý d) – Sai",
+          "explanation": "Độ bền vững phụ thuộc vào năng lượng liên kết riêng $\\varepsilon = E_{\\text{lk}}/A$:\n- ${}^{55}_{25}\\text{Mn}$: $\\Delta m = 25\\cdot 1{,}00783 + 30\\cdot 1{,}00866 - 54{,}93804 = 0{,}51751\\text{ amu} \\Rightarrow E_{\\text{lk}} \\approx 482{,}06\\text{ MeV} \\Rightarrow \\varepsilon_{\\text{Mn}} \\approx 8{,}765\\text{ MeV/nucleon}$.\n- ${}^{56}_{26}\\text{Fe}$: $E_{\\text{lk}} = 0{,}52844 \\cdot 931{,}5 \\approx 492{,}24\\text{ MeV} \\Rightarrow \\varepsilon_{\\text{Fe}} \\approx 8{,}790\\text{ MeV/nucleon}$.\n- ${}^{59}_{27}\\text{Co}$: $E_{\\text{lk}} \\approx 517{,}30\\text{ MeV} \\Rightarrow \\varepsilon_{\\text{Co}} \\approx 8{,}768\\text{ MeV/nucleon}$.\nThứ tự độ bền vững tăng dần đúng là ${}^{55}_{25}\\text{Mn}$, ${}^{59}_{27}\\text{Co}$, ${}^{56}_{26}\\text{Fe}$ (bền nhất là ${}^{56}_{26}\\text{Fe}$)."
+        }
+      ],
+      "finalAnswer": "a: S; b: Đ; c: Đ; d: S",
+      "commonMistakes": [
+        "So sánh độ bền vững bằng năng lượng liên kết tổng $E_{\\text{lk}}$ thay vì năng lượng liên kết riêng $E_{\\text{lk}}/A$.",
+        "Đọc lướt chữ \"electron\" thành \"neutron\" ở ý a)."
+      ],
+      "reviewSuggestions": [
+        "Kiểm tra kỹ từ khóa \"electron/neutron\" và nhớ ${}^{56}_{26}\\text{Fe}$ nằm gần đỉnh bền vững nhất."
+      ]
+    },
+    {
+      "id": "sol-phy12-ddt-dn-2026-ck2-q15",
+      "questionId": "phy12-ddt-dn-2026-ck2-q15",
+      "recognition": "Áp dụng công thức $\\Phi = BS\\cos\\alpha$ và đổi từ $\\text{Wb}$ sang $\\text{mWb}$.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Tính từ thông qua khung dây",
+          "explanation": "Vì $\\alpha = 60^\\circ$ là góc giữa pháp tuyến $\\vec{n}$ và $\\vec{B}$:\n$$\\Phi = BS\\cos 60^\\circ = 0{,}2 \\cdot 0{,}01 \\cdot 0{,}5 = 0{,}001\\text{ Wb} = 1\\text{ mWb}.$$"
+        }
+      ],
+      "finalAnswer": "1",
+      "commonMistakes": [
+        "Quên đổi $1\\text{ Wb} = 10^3\\text{ mWb}$ nên điền $0{,}001$."
+      ],
+      "reviewSuggestions": [
+        "Chú ý đơn vị đề bài yêu cầu (mili Weber) trước khi làm tròn."
+      ]
+    },
+    {
+      "id": "sol-phy12-ddt-dn-2026-ck2-q16",
+      "questionId": "phy12-ddt-dn-2026-ck2-q16",
+      "recognition": "Đọc bước sóng $\\lambda$ từ hình vẽ sóng điện từ và áp dụng $f = c/\\lambda$.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Đọc bước sóng và tính tần số",
+          "explanation": "Từ hình vẽ, bước sóng của sóng vô tuyến là $\\lambda = 5\\text{ m}$.\nTần số của sóng:\n$$f = \\frac{c}{\\lambda} = \\frac{3\\cdot 10^8}{5} = 60\\cdot 10^6\\text{ Hz} = 60\\text{ MHz}.$$"
+        }
+      ],
+      "finalAnswer": "60",
+      "commonMistakes": [
+        "Quên đổi $\\text{Hz}$ sang $\\text{MHz}$ ($1\\text{ MHz} = 10^6\\text{ Hz}$)."
+      ],
+      "reviewSuggestions": [
+        "Nhớ rõ các tiền tố $\\text{kHz} = 10^3\\text{ Hz}$, $\\text{MHz} = 10^6\\text{ Hz}$, $\\text{GHz} = 10^9\\text{ Hz}$."
+      ]
+    },
+    {
+      "id": "sol-phy12-ddt-dn-2026-ck2-q17",
+      "questionId": "phy12-ddt-dn-2026-ck2-q17",
+      "recognition": "Tính độ hụt khối $\\Delta m$ và năng lượng liên kết $E_{\\text{lk}} = \\Delta m\\cdot 931{,}5$ (MeV).",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Tính độ hụt khối của ${}^{235}_{92}\\text{U}$",
+          "explanation": "Hạt nhân ${}^{235}_{92}\\text{U}$ có $Z = 92$ proton và $N = 235 - 92 = 143$ neutron.\n$$\\Delta m = Zm_p + Nm_n - m_{\\text{U}} = 92\\cdot 1{,}00728 + 143\\cdot 1{,}00866 - 235{,}0439 = 1{,}86424\\text{ amu}.$$"
+        },
+        {
+          "order": 2,
+          "title": "Tính năng lượng liên kết và làm tròn",
+          "explanation": "$$E_{\\text{lk}} = \\Delta m \\cdot 931{,}5 = 1{,}86424 \\cdot 931{,}5 \\approx 1736{,}54\\text{ MeV} \\approx 1737\\text{ MeV}.$$"
+        }
+      ],
+      "finalAnswer": "1737",
+      "commonMistakes": [
+        "Nhầm $N = 235$ thay vì $N = 235 - 92 = 143$.",
+        "Làm tròn quá sớm ở bước độ hụt khối $\\Delta m$."
+      ],
+      "reviewSuggestions": [
+        "Giữ nguyên đầy đủ chữ số thập phân ở bước trung gian trước khi nhân $931{,}5$."
+      ]
+    },
+    {
+      "id": "sol-phy12-ddt-dn-2026-ck2-q18",
+      "questionId": "phy12-ddt-dn-2026-ck2-q18",
+      "recognition": "Tính số hạt nhân $N = \\frac{m}{M}N_A$ rồi nhân số neutron mỗi hạt nhân $(A - Z)$.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Tính số hạt nhân ${}^{238}_{92}\\text{U}$",
+          "explanation": "$$N = \\frac{m}{M}N_A = \\frac{97}{238} \\cdot 6{,}02\\cdot 10^{23} \\approx 2{,}45353\\cdot 10^{23}\\text{ hạt nhân}.$$"
+        },
+        {
+          "order": 2,
+          "title": "Tính tổng số neutron và suy ra $X$",
+          "explanation": "Mỗi hạt nhân ${}^{238}_{92}\\text{U}$ chứa $238 - 92 = 146$ neutron. Do đó tổng số neutron là:\n$$N_n = 146 \\cdot N = 146 \\cdot \\frac{97}{238} \\cdot 6{,}02\\cdot 10^{23} \\approx 3{,}5822\\cdot 10^{25} \\approx 3{,}6\\cdot 10^{25}\\text{ hạt}.$$\nVậy $X = 3{,}6$."
+        }
+      ],
+      "finalAnswer": "3,6",
+      "commonMistakes": [
+        "Tính nhầm số hạt nhân hoặc số proton thay vì số neutron.",
+        "Quên quy đổi lũy thừa $10^{25}$."
+      ],
+      "reviewSuggestions": [
+        "Kiểm tra lại lũy thừa của $10$ khi đề viết $X\\cdot 10^{25}$."
+      ]
+    },
+    {
+      "id": "sol-phy12-ddt-dn-2026-ck2-q19",
+      "questionId": "phy12-ddt-dn-2026-ck2-q19",
+      "recognition": "Áp dụng công thức từ thông $\\Phi = BS\\cos\\alpha$, định luật Faraday $|e_c| = \\left|\\frac{\\Delta\\Phi}{\\Delta t}\\right|$, định luật Ohm $i_c = |e_c|/R$ và định luật Lenz.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "a) Tính từ thông ban đầu qua khung dây",
+          "explanation": "Chọn vectơ pháp tuyến $\\vec{n}$ của khung dây cùng chiều $\\vec{B}$ (hướng vào trong mặt phẳng hình vẽ), khi đó góc hợp bởi $\\vec{n}$ và $\\vec{B}$ là $\\alpha = 0^\\circ$ ($\\cos 0^\\circ = 1$). Từ thông ban đầu:\n$$\\Phi_0 = B_0 S\\cos\\alpha = 0{,}9 \\cdot 0{,}02 \\cdot \\cos 0^\\circ = 0{,}018\\text{ Wb}.$$"
+        },
+        {
+          "order": 2,
+          "title": "b) Tính độ lớn cường độ dòng điện cảm ứng",
+          "explanation": "Độ lớn suất điện động cảm ứng xuất hiện trong khung dây:\n$$|e_c| = \\left|\\frac{\\Delta\\Phi}{\\Delta t}\\right| = \\left|\\frac{(B - B_0)S\\cos 0^\\circ}{\\Delta t}\\right| = \\left|\\frac{(0{,}3 - 0{,}9)\\cdot 0{,}02\\cdot 1}{0{,}02}\\right| = 0{,}6\\text{ V}.$$\nĐộ lớn cường độ dòng điện cảm ứng:\n$$i_c = \\frac{|e_c|}{R} = \\frac{0{,}6}{0{,}5} = 1{,}2\\text{ A}.$$"
+        },
+        {
+          "order": 3,
+          "title": "Xác định chiều dòng điện cảm ứng",
+          "explanation": "Trong khoảng thời gian $\\Delta t$, cảm ứng từ $B$ giảm nên từ thông qua khung dây giảm. Theo định luật Lenz, dòng điện cảm ứng sinh ra từ trường $\\vec{B}_c$ **cùng chiều** với $\\vec{B}$ (tức hướng **vào trong** mặt phẳng hình vẽ). Áp dụng quy tắc nắm tay phải, dòng điện cảm ứng chạy theo chiều kim đồng hồ, tức theo thứ tự **$A - B - C - D$**."
+        }
+      ],
+      "finalAnswer": "a) $\\Phi_0 = 0{,}018\\text{ Wb}$. b) $i_c = 1{,}2\\text{ A}$; dòng điện cảm ứng có chiều theo thứ tự $A - B - C - D$.",
+      "rubric": [
+        {
+          "id": "ddt-tl1-a",
+          "description": "Tính đúng từ thông ban đầu: $\\Phi = BS\\cos\\alpha = 0{,}9\\cdot 0{,}02 = 0{,}018\\text{ Wb}$",
+          "points": 0.5,
+          "evidence": [
+            "Φ = 0,018 Wb"
+          ]
+        },
+        {
+          "id": "ddt-tl1-b1",
+          "description": "Tính đúng độ lớn suất điện động cảm ứng: $|e| = \\left|\\frac{\\Delta\\Phi}{\\Delta t}\\right| = \\left|\\frac{(0{,}3 - 0{,}9)\\cdot 0{,}02\\cos 0^\\circ}{0{,}02}\\right| = 0{,}6\\text{ V}$",
+          "points": 0.5,
+          "evidence": [
+            "|e| = 0,6 V"
+          ]
+        },
+        {
+          "id": "ddt-tl1-b2",
+          "description": "Tính đúng độ lớn cường độ dòng điện cảm ứng: $i_c = \\frac{|e_c|}{R} = \\frac{0{,}6}{0{,}5} = 1{,}2\\text{ A}$",
+          "points": 0.25,
+          "evidence": [
+            "ic = 1,2 A"
+          ]
+        },
+        {
+          "id": "ddt-tl1-b3",
+          "description": "Xác định đúng chiều dòng điện cảm ứng theo thứ tự $A - B - C - D$",
+          "points": 0.25,
+          "evidence": [
+            "Dòng điện có chiều theo thứ tự A - B - C - D"
+          ]
+        }
+      ],
+      "commonMistakes": [
+        "Nhầm góc $\\alpha = 90^\\circ$ khi đề nói $\\vec{B}$ vuông góc với mặt phẳng khung dây (pháp tuyến vuông góc mặt phẳng nên $\\alpha = 0^\\circ$).",
+        "Xác định ngược chiều dòng điện cảm ứng (cho rằng $\\vec{B}_c$ luôn ngược chiều $\\vec{B}$ ngay cả khi từ thông giảm)."
+      ],
+      "reviewSuggestions": [
+        "Nhớ định luật Lenz: từ thông giảm thì $\\vec{B}_c \\uparrow\\uparrow \\vec{B}$; từ thông tăng thì $\\vec{B}_c \\uparrow\\downarrow \\vec{B}$."
+      ]
+    },
+    {
+      "id": "sol-phy12-ddt-dn-2026-ck2-q20",
+      "questionId": "phy12-ddt-dn-2026-ck2-q20",
+      "recognition": "Áp dụng công thức độ hụt khối $\\Delta m = Zm_p + (A - Z)m_n - m_{\\text{hn}}$ và năng lượng liên kết riêng $E = \\frac{\\Delta m c^2}{A}$.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "a) Tìm độ hụt khối của hạt nhân ${}^{20}_{10}\\text{Ne}$",
+          "explanation": "Hạt nhân ${}^{20}_{10}\\text{Ne}$ có $Z = 10$ proton và $N = 20 - 10 = 10$ neutron.\nTổng khối lượng các nucleon riêng rẽ:\n$$m_0 = 10m_p + 10m_n = 10\\cdot 1{,}007260 + 10\\cdot 1{,}008665 = 20{,}15925\\text{ amu}.$$\nĐộ hụt khối của hạt nhân ${}^{20}_{10}\\text{Ne}$:\n$$\\Delta m = m_0 - m_{\\text{Ne}} = 20{,}15925 - 19{,}98695 = 0{,}1723\\text{ amu}.$$"
+        },
+        {
+          "order": 2,
+          "title": "b) Tính năng lượng liên kết riêng của hạt nhân ${}^{20}_{10}\\text{Ne}$",
+          "explanation": "Công thức năng lượng liên kết riêng:\n$$E = \\frac{W_{\\text{lk}}}{A} = \\frac{(10m_n + 10m_p - m_{\\text{Ne}})c^2}{A}.$$\nThay số với $1\\text{ amu} = 931{,}5\\text{ MeV}/c^2$ và $A = 20$:\n$$E = \\frac{10\\cdot 1{,}008665 + 10\\cdot 1{,}007260 - 19{,}986950}{20}\\cdot 931{,}5 = \\frac{0{,}1723\\cdot 931{,}5}{20} \\approx 8{,}025\\text{ MeV/nucleon}.$$"
+        }
+      ],
+      "finalAnswer": "a) $\\Delta m = 0{,}1723\\text{ amu}$. b) $E \\approx 8{,}025\\text{ MeV/nucleon}$.",
+      "rubric": [
+        {
+          "id": "ddt-tl2-a",
+          "description": "Tính đúng độ hụt khối: $\\Delta m = m_0 - m = 20{,}15925 - 19{,}98695 = 0{,}1723\\text{ amu}$",
+          "points": 0.5,
+          "evidence": [
+            "Δm = 0,1723 amu"
+          ]
+        },
+        {
+          "id": "ddt-tl2-b1",
+          "description": "Viết đúng công thức năng lượng liên kết riêng: $E = \\frac{W_{\\text{lk}}}{A} = \\frac{(10m_n + 10m_p - m_{\\text{Ne}})c^2}{A}$",
+          "points": 0.5,
+          "evidence": [
+            "E = W_lk / A"
+          ]
+        },
+        {
+          "id": "ddt-tl2-b2",
+          "description": "Thay số và tính đúng: $E = \\frac{(10\\cdot 1{,}008665 + 10\\cdot 1{,}007260 - 19{,}986950)}{20}\\cdot 931{,}5 \\approx 8{,}025\\text{ MeV/nucleon}$",
+          "points": 0.5,
+          "evidence": [
+            "E ≈ 8,025 MeV/Nucleon"
+          ]
+        }
+      ],
+      "commonMistakes": [
+        "Quên chia cho số khối $A = 20$ (chỉ tính năng lượng liên kết tổng $160{,}5\\text{ MeV}$).",
+        "Thiếu đơn vị `amu` hoặc `MeV/nucleon`."
+      ],
+      "reviewSuggestions": [
+        "Phân biệt rõ năng lượng liên kết ($\\text{MeV}$) và năng lượng liên kết riêng ($\\text{MeV/nucleon}$)."
+      ]
+    }
+  ]
+}

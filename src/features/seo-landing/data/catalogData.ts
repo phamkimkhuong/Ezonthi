@@ -34,16 +34,16 @@ export interface GradeCatalogEntry {
 
 /** Số liệu thật kiểm chứng trực tiếp từ registry & validate:exams (12/2026). */
 export const REAL_PLATFORM_STATS = {
-  totalOfficialExams: 190,
-  totalOfficialQuestions: 4859,
-  totalDiagrams: 563,
+  totalOfficialExams: 203,
+  totalOfficialQuestions: 5201,
+  totalDiagrams: 645,
   totalQuestionTypes: 658,
   grade10Exams: 90,
   grade10Questions: 2219,
   grade11Exams: 77,
   grade11Questions: 1980,
-  grade12Exams: 23,
-  grade12Questions: 660,
+  grade12Exams: 36,
+  grade12Questions: 1002,
 } as const;
 
 export const GRADE_CATALOG: GradeCatalogEntry[] = [
@@ -52,13 +52,13 @@ export const GRADE_CATALOG: GradeCatalogEntry[] = [
     grade: 'grade12',
     shortLabel: 'Lớp 12',
     label: 'Lớp 12 – TN THPT',
-    badge: '23 đề thật',
+    badge: '36 đề thật',
     hubHref: '/lop-12/',
     examCatalogHref: '/de-thi-that-lop-12/',
     defaultSubject: 'math',
-    totalRealExams: 23,
-    totalRealQuestions: 660,
-    summary: '5 môn chuẩn GDPT 2018 (36 chương/Units, 116 dạng bài, 1.856 câu luyện tập) và 23 đề thi thật TN THPT.',
+    totalRealExams: 36,
+    totalRealQuestions: 1002,
+    summary: '5 môn chuẩn GDPT 2018 (36 chương/Units, 116 dạng bài, 1.856 câu luyện tập) và 36 đề thi thật TN THPT.',
     subjects: [
       {
         id: 'math-12',
@@ -84,11 +84,11 @@ export const GRADE_CATALOG: GradeCatalogEntry[] = [
         href: '/lop-12/vat-ly/',
         roadmapHref: '/app/grade12/physics/roadmap/',
         examHref: '/app/grade12/physics/exam/',
-        badge: '4 đề thi thật',
+        badge: '17 đề thi thật',
         sgkBadge: 'Kết Nối Tri Thức GDPT 2018',
         curriculumDepth: '4 Chương · 21 Dạng bài · 336 câu luyện',
-        realExamCount: 4,
-        realQuestionCount: 112,
+        realExamCount: 17,
+        realQuestionCount: 454,
         description: 'Vật lí nhiệt, khí lí tưởng, từ trường, cảm ứng điện từ và vật lí hạt nhân.',
         colorClass: 'bg-cyan-500/10 text-cyan-600 dark:text-cyan-400 border-cyan-500/20',
       },

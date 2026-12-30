@@ -1,0 +1,1411 @@
+{
+  "schemaVersion": "1.0.0",
+  "exam": {
+    "id": "phy12-hv-dn-2026-gk2",
+    "subjectId": "physics",
+    "title": "Kiểm tra Giữa học kỳ II",
+    "duration": 45,
+    "kind": "midterm",
+    "focus": "mixed",
+    "semester": 2,
+    "province": "Đà Nẵng",
+    "sourceOrganization": "Trường THPT Hùng Vương",
+    "academicYear": "2025–2026",
+    "examOrigin": "official_reference",
+    "seriesOrder": 3,
+    "scopeTopicIds": [
+      "phy12-t03"
+    ],
+    "totalPoints": 10,
+    "formCode": "1201",
+    "blueprintId": "phy12-blueprint-hv-dn-2026-gk2",
+    "assessmentVersion": "1.0.0",
+    "resultReleasePolicy": "after_submit",
+    "sourceDocuments": [
+      {
+        "id": "page-1",
+        "label": "Trang 1",
+        "path": "exams/grade12/physics/phy12-hv-dn-2026-gk2/page-1.webp",
+        "kind": "exam_page",
+        "pageNumber": 1
+      },
+      {
+        "id": "page-2",
+        "label": "Trang 2",
+        "path": "exams/grade12/physics/phy12-hv-dn-2026-gk2/page-2.webp",
+        "kind": "exam_page",
+        "pageNumber": 2
+      },
+      {
+        "id": "page-3",
+        "label": "Trang 3",
+        "path": "exams/grade12/physics/phy12-hv-dn-2026-gk2/page-3.webp",
+        "kind": "exam_page",
+        "pageNumber": 3
+      },
+      {
+        "id": "page-4",
+        "label": "Trang 4",
+        "path": "exams/grade12/physics/phy12-hv-dn-2026-gk2/page-4.webp",
+        "kind": "exam_page",
+        "pageNumber": 4
+      }
+    ],
+    "instructions": [
+      "Đề chính thức Trường THPT Hùng Vương (Sở GD&ĐT TP. Đà Nẵng) năm học 2025–2026 – Mã đề 1201.",
+      "Cấu trúc đề gồm 4 phần: Phần I gồm 12 câu nhiều lựa chọn (3,0đ); Phần II gồm 2 câu Đúng/Sai (2,0đ); Phần III gồm 4 câu trả lời ngắn (2,0đ); Phần IV gồm 2 câu tự luận (3,0đ).",
+      "Thời gian làm bài: 45 phút, không kể thời gian phát đề."
+    ],
+    "questionIds": [
+      "phy12-hv-dn-2026-gk2-q01",
+      "phy12-hv-dn-2026-gk2-q02",
+      "phy12-hv-dn-2026-gk2-q03",
+      "phy12-hv-dn-2026-gk2-q04",
+      "phy12-hv-dn-2026-gk2-q05",
+      "phy12-hv-dn-2026-gk2-q06",
+      "phy12-hv-dn-2026-gk2-q07",
+      "phy12-hv-dn-2026-gk2-q08",
+      "phy12-hv-dn-2026-gk2-q09",
+      "phy12-hv-dn-2026-gk2-q10",
+      "phy12-hv-dn-2026-gk2-q11",
+      "phy12-hv-dn-2026-gk2-q12",
+      "phy12-hv-dn-2026-gk2-q13",
+      "phy12-hv-dn-2026-gk2-q14",
+      "phy12-hv-dn-2026-gk2-q15",
+      "phy12-hv-dn-2026-gk2-q16",
+      "phy12-hv-dn-2026-gk2-q17",
+      "phy12-hv-dn-2026-gk2-q18",
+      "phy12-hv-dn-2026-gk2-q19",
+      "phy12-hv-dn-2026-gk2-q20"
+    ],
+    "createdAt": "2026-12-30T07:08:00.000Z",
+    "dataSource": "r2",
+    "externalDataPath": "exams/grade12/physics/phy12-hv-dn-2026-gk2/exam.json"
+  },
+  "blueprint": {
+    "id": "phy12-blueprint-hv-dn-2026-gk2",
+    "subjectId": "physics",
+    "title": "Kiểm tra Giữa học kỳ II – Trường THPT Hùng Vương, Đà Nẵng (2025–2026)",
+    "kind": "midterm",
+    "focus": "mixed",
+    "semester": 2,
+    "duration": 45,
+    "totalPoints": 10,
+    "scopeTopicIds": [
+      "phy12-t03"
+    ],
+    "topicWeights": {
+      "phy12-t03": 1
+    },
+    "outcomeIds": [
+      "out-phy12-m3-01",
+      "out-phy12-m3-02",
+      "out-phy12-m3-03",
+      "out-phy12-m3-04",
+      "out-phy12-m3-05",
+      "out-phy12-m3-06"
+    ],
+    "competencyWeights": {
+      "physical_cognition": 0.375,
+      "physical_application": 0.625
+    },
+    "difficultyWeights": {
+      "easy": 0.4,
+      "medium": 0.45,
+      "hard": 0.15
+    },
+    "sections": [
+      {
+        "id": "mcq",
+        "title": "Phần I. Câu trắc nghiệm nhiều phương án lựa chọn",
+        "itemCount": 12,
+        "points": 3,
+        "responseType": "multiple_choice"
+      },
+      {
+        "id": "tf",
+        "title": "Phần II. Câu trắc nghiệm đúng sai",
+        "itemCount": 2,
+        "points": 2,
+        "responseType": "true_false_cluster"
+      },
+      {
+        "id": "short",
+        "title": "Phần III. Câu trắc nghiệm trả lời ngắn",
+        "itemCount": 4,
+        "points": 2,
+        "responseType": "short_answer"
+      },
+      {
+        "id": "essay",
+        "title": "Phần IV. Tự luận",
+        "itemCount": 2,
+        "points": 3,
+        "responseType": "constructed_response"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "phy12-hv-dn-2026-gk2-q01",
+      "subjectId": "physics",
+      "topicId": "phy12-t03",
+      "questionTypeId": "phy12-qt13",
+      "content": "Hình nào biểu diễn đúng hướng lực từ tác dụng lên một đoạn dây dẫn thẳng mang dòng điện $I$ có chiều như hình đặt trong từ trường đều, đường sức từ có hướng được biểu diễn bằng dấu chấm ($\\cdot$) hoặc dấu ($\\times$) như hình vẽ?",
+      "media": [
+        {
+          "id": "phy12-hv-dn-2026-gk2-q01-q01-forces",
+          "type": "diagram",
+          "src": "exams/grade12/physics/phy12-hv-dn-2026-gk2/diagrams/q01-forces.webp",
+          "alt": "Bốn hình biểu diễn đoạn dây mang dòng điện I đặt trong từ trường đều B (dấu chấm hoặc dấu nhân) và vectơ lực từ F",
+          "width": 720,
+          "height": 165
+        }
+      ],
+      "options": [
+        "A. Hình 2.",
+        "B. Hình 1.",
+        "C. Hình 4.",
+        "D. Hình 3."
+      ],
+      "responseType": "single_choice",
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "Đà Nẵng",
+      "year": 2026,
+      "correctAnswer": "B",
+      "acceptedAnswers": [
+        "B",
+        "b"
+      ],
+      "validatorType": "choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "out-phy12-m3-02"
+      ],
+      "competency": "physical_cognition",
+      "cognitiveLevel": "understanding",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "phy12-hv-dn-2026-gk2-q02",
+      "subjectId": "physics",
+      "topicId": "phy12-t03",
+      "questionTypeId": "phy12-qt12",
+      "content": "Các đường sức từ là các đường vẽ trong không gian có từ trường sao cho tiếp tuyến với nó tại mỗi điểm",
+      "options": [
+        "A. trùng với hướng của lực từ tác dụng lên dòng điện tại điểm đó.",
+        "B. vuông góc với hướng của lực từ tác dụng lên dòng điện tại điểm đó.",
+        "C. trùng với hướng của từ trường tại điểm đó.",
+        "D. vuông góc với từ trường tại điểm đó."
+      ],
+      "responseType": "single_choice",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Đà Nẵng",
+      "year": 2026,
+      "correctAnswer": "C",
+      "acceptedAnswers": [
+        "C",
+        "c"
+      ],
+      "validatorType": "choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "out-phy12-m3-01"
+      ],
+      "competency": "physical_cognition",
+      "cognitiveLevel": "remembering",
+      "estimatedSeconds": 40
+    },
+    {
+      "id": "phy12-hv-dn-2026-gk2-q03",
+      "subjectId": "physics",
+      "topicId": "phy12-t03",
+      "questionTypeId": "phy12-qt14",
+      "content": "Trong hệ đơn vị SI, $1\\text{ Weber}$ được định nghĩa bằng",
+      "options": [
+        "A. $1\\text{ T}\\cdot\\text{m}$.",
+        "B. $1\\text{ T}\\cdot\\text{m}^2$.",
+        "C. $1\\text{ T/m}$.",
+        "D. $1\\text{ T/m}^2$."
+      ],
+      "responseType": "single_choice",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Đà Nẵng",
+      "year": 2026,
+      "correctAnswer": "B",
+      "acceptedAnswers": [
+        "B",
+        "b"
+      ],
+      "validatorType": "choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "out-phy12-m3-03"
+      ],
+      "competency": "physical_cognition",
+      "cognitiveLevel": "remembering",
+      "estimatedSeconds": 40
+    },
+    {
+      "id": "phy12-hv-dn-2026-gk2-q04",
+      "subjectId": "physics",
+      "topicId": "phy12-t03",
+      "questionTypeId": "phy12-qt17",
+      "content": "Một máy phát sóng điện từ đang phát sóng theo phương thẳng đứng hướng lên. Biết tại điểm $M$ trên phương truyền vào thời điểm $t$, vectơ cảm ứng từ đang cực đại và hướng về phía Bắc. Vào thời điểm $t$ thì vectơ cường độ điện trường đang có",
+      "options": [
+        "A. độ lớn cực đại và hướng về phía Bắc.",
+        "B. độ lớn cực đại và hướng về phía Nam.",
+        "C. độ lớn cực đại và hướng về phía Đông.",
+        "D. độ lớn bằng không."
+      ],
+      "responseType": "single_choice",
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "Đà Nẵng",
+      "year": 2026,
+      "correctAnswer": "C",
+      "acceptedAnswers": [
+        "C",
+        "c"
+      ],
+      "validatorType": "choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "out-phy12-m3-06"
+      ],
+      "competency": "physical_cognition",
+      "cognitiveLevel": "understanding",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "phy12-hv-dn-2026-gk2-q05",
+      "subjectId": "physics",
+      "topicId": "phy12-t03",
+      "questionTypeId": "phy12-qt13",
+      "content": "Biểu thức tính lực từ tác dụng lên đoạn dây dẫn có chiều dài $L$, dòng điện $I$, đặt trong từ trường đều $B$, hợp với $\\vec{B}$ góc $\\alpha$ là",
+      "options": [
+        "A. $F = BIL\\cos\\alpha$.",
+        "B. $F = BIL/\\sin\\alpha$.",
+        "C. $F = BIL\\sin\\alpha$.",
+        "D. $F = BIL/\\cos\\alpha$."
+      ],
+      "responseType": "single_choice",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Đà Nẵng",
+      "year": 2026,
+      "correctAnswer": "C",
+      "acceptedAnswers": [
+        "C",
+        "c"
+      ],
+      "validatorType": "choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "out-phy12-m3-02"
+      ],
+      "competency": "physical_cognition",
+      "cognitiveLevel": "remembering",
+      "estimatedSeconds": 40
+    },
+    {
+      "id": "phy12-hv-dn-2026-gk2-q06",
+      "subjectId": "physics",
+      "topicId": "phy12-t03",
+      "questionTypeId": "phy12-qt15",
+      "content": "Dòng điện chạy qua một đoạn mạch có cường độ $i = 4\\cos\\frac{2\\pi t}{T}\\text{ (A)}$ ($T > 0$). Đại lượng $T$ được gọi là",
+      "options": [
+        "A. tần số góc của dòng điện.",
+        "B. chu kì của dòng điện.",
+        "C. tần số của dòng điện.",
+        "D. pha ban đầu của dòng điện."
+      ],
+      "responseType": "single_choice",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Đà Nẵng",
+      "year": 2026,
+      "correctAnswer": "B",
+      "acceptedAnswers": [
+        "B",
+        "b"
+      ],
+      "validatorType": "choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "out-phy12-m3-04"
+      ],
+      "competency": "physical_cognition",
+      "cognitiveLevel": "remembering",
+      "estimatedSeconds": 40
+    },
+    {
+      "id": "phy12-hv-dn-2026-gk2-q07",
+      "subjectId": "physics",
+      "topicId": "phy12-t03",
+      "questionTypeId": "phy12-qt13",
+      "content": "Thành phần nằm ngang của từ trường Trái Đất bằng $3\\cdot 10^{-5}\\text{ T}$, còn thành phần thẳng đứng rất nhỏ. Một đoạn dây dài $100\\text{ m}$ mang dòng điện $1400\\text{ A}$ đặt vuông góc với từ trường Trái Đất thì chịu tác dụng của lực từ có độ lớn bằng",
+      "options": [
+        "A. $4{,}2\\text{ N}$.",
+        "B. $2{,}2\\text{ N}$.",
+        "C. $3{,}2\\text{ N}$.",
+        "D. $5{,}2\\text{ N}$."
+      ],
+      "responseType": "single_choice",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Đà Nẵng",
+      "year": 2026,
+      "correctAnswer": "A",
+      "acceptedAnswers": [
+        "A",
+        "a"
+      ],
+      "validatorType": "choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "out-phy12-m3-02"
+      ],
+      "competency": "physical_application",
+      "cognitiveLevel": "applying",
+      "estimatedSeconds": 40
+    },
+    {
+      "id": "phy12-hv-dn-2026-gk2-q08",
+      "subjectId": "physics",
+      "topicId": "phy12-t03",
+      "questionTypeId": "phy12-qt16",
+      "content": "Sạc không dây được ứng dụng để sạc pin điện thoại có nguyên tắc hoạt động dựa trên hiện tượng cảm ứng điện từ. Khi sạc pin chỉ cần đặt điện thoại lên đĩa sạc đã kết nối nguồn điện như hình. Tương tự như máy biến áp, loại sạc này cũng có cuộn dây sơ cấp và cuộn dây thứ cấp. Hai cuộn dây này",
+      "media": [
+        {
+          "id": "phy12-hv-dn-2026-gk2-q08-q08-charger",
+          "type": "diagram",
+          "src": "exams/grade12/physics/phy12-hv-dn-2026-gk2/diagrams/q08-charger.webp",
+          "alt": "Điện thoại thông minh đặt trên đĩa sạc không dây",
+          "width": 258,
+          "height": 225
+        }
+      ],
+      "options": [
+        "A. cùng nằm ở trong đĩa sạc.",
+        "B. theo thứ tự nằm ở trong đĩa sạc và điện thoại.",
+        "C. cùng nằm ở trong điện thoại.",
+        "D. theo thứ tự nằm ở trong điện thoại và đĩa sạc."
+      ],
+      "responseType": "single_choice",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Đà Nẵng",
+      "year": 2026,
+      "correctAnswer": "B",
+      "acceptedAnswers": [
+        "B",
+        "b"
+      ],
+      "validatorType": "choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "out-phy12-m3-05"
+      ],
+      "competency": "physical_cognition",
+      "cognitiveLevel": "remembering",
+      "estimatedSeconds": 40
+    },
+    {
+      "id": "phy12-hv-dn-2026-gk2-q09",
+      "subjectId": "physics",
+      "topicId": "phy12-t03",
+      "questionTypeId": "phy12-qt12",
+      "content": "Phát biểu nào sau đây **sai**? Tính chất cơ bản của từ trường là tác dụng lực từ lên",
+      "options": [
+        "A. điện tích đứng yên đặt trong nó.",
+        "B. dòng điện đặt trong nó.",
+        "C. nam châm đặt trong nó.",
+        "D. điện tích chuyển động trong nó."
+      ],
+      "responseType": "single_choice",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Đà Nẵng",
+      "year": 2026,
+      "correctAnswer": "A",
+      "acceptedAnswers": [
+        "A",
+        "a"
+      ],
+      "validatorType": "choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "out-phy12-m3-01"
+      ],
+      "competency": "physical_cognition",
+      "cognitiveLevel": "remembering",
+      "estimatedSeconds": 40
+    },
+    {
+      "id": "phy12-hv-dn-2026-gk2-q10",
+      "subjectId": "physics",
+      "topicId": "phy12-t03",
+      "questionTypeId": "phy12-qt15",
+      "content": "Một dòng điện xoay chiều hình sin có cường độ cực đại là $I_0$ và cường độ hiệu dụng là $I$. Công thức nào sau đây đúng?",
+      "options": [
+        "A. $I = \\frac{I_0}{\\sqrt{2}}$.",
+        "B. $I = I_0\\sqrt{2}$.",
+        "C. $I = 2I_0$.",
+        "D. $\\frac{I_0}{2}$."
+      ],
+      "responseType": "single_choice",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Đà Nẵng",
+      "year": 2026,
+      "correctAnswer": "A",
+      "acceptedAnswers": [
+        "A",
+        "a"
+      ],
+      "validatorType": "choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "out-phy12-m3-04"
+      ],
+      "competency": "physical_cognition",
+      "cognitiveLevel": "remembering",
+      "estimatedSeconds": 40
+    },
+    {
+      "id": "phy12-hv-dn-2026-gk2-q11",
+      "subjectId": "physics",
+      "topicId": "phy12-t03",
+      "questionTypeId": "phy12-qt12",
+      "content": "Vật không sinh ra từ trường là",
+      "options": [
+        "A. nam châm.",
+        "B. dòng điện.",
+        "C. điện tích chuyển động.",
+        "D. thanh gỗ."
+      ],
+      "responseType": "single_choice",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Đà Nẵng",
+      "year": 2026,
+      "correctAnswer": "D",
+      "acceptedAnswers": [
+        "D",
+        "d"
+      ],
+      "validatorType": "choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "out-phy12-m3-01"
+      ],
+      "competency": "physical_cognition",
+      "cognitiveLevel": "remembering",
+      "estimatedSeconds": 40
+    },
+    {
+      "id": "phy12-hv-dn-2026-gk2-q12",
+      "subjectId": "physics",
+      "topicId": "phy12-t03",
+      "questionTypeId": "phy12-qt13",
+      "content": "Đơn vị của cảm ứng từ là",
+      "options": [
+        "A. $\\text{kg}\\cdot\\text{A}$",
+        "B. $\\text{T}$",
+        "C. $\\text{N/A}$",
+        "D. $\\text{N}\\cdot\\text{A}$"
+      ],
+      "responseType": "single_choice",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Đà Nẵng",
+      "year": 2026,
+      "correctAnswer": "B",
+      "acceptedAnswers": [
+        "B",
+        "b"
+      ],
+      "validatorType": "choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "out-phy12-m3-02"
+      ],
+      "competency": "physical_cognition",
+      "cognitiveLevel": "remembering",
+      "estimatedSeconds": 40
+    },
+    {
+      "id": "phy12-hv-dn-2026-gk2-q13",
+      "subjectId": "physics",
+      "topicId": "phy12-t03",
+      "questionTypeId": "phy12-qt14",
+      "content": "Vòng dây tròn có diện tích $0{,}01\\pi\\text{ m}^2$, điện trở $0{,}2\\ \\Omega$ đặt nghiêng góc $30^\\circ$ với $\\vec{B}$ (với $B = 0{,}02\\text{ T}$) như hình. Biết rằng trong khoảng thời gian $0{,}01\\text{ s}$ từ trường giảm đều từ $B$ xuống đến không.",
+      "media": [
+        {
+          "id": "phy12-hv-dn-2026-gk2-q13-p2-q01-loop",
+          "type": "diagram",
+          "src": "exams/grade12/physics/phy12-hv-dn-2026-gk2/diagrams/p2-q01-loop.webp",
+          "alt": "Vòng dây tròn đặt nghiêng trên mặt phẳng sao cho vectơ cảm ứng từ B hợp với mặt phẳng vòng dây góc 30 độ",
+          "width": 340,
+          "height": 200
+        }
+      ],
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "Đà Nẵng",
+      "year": 2026,
+      "responseType": "true_false_cluster",
+      "points": 1,
+      "outcomeIds": [
+        "out-phy12-m3-03"
+      ],
+      "competency": "physical_application",
+      "cognitiveLevel": "applying",
+      "estimatedSeconds": 180,
+      "correctAnswer": "a: S; b: S; c: Đ; d: Đ",
+      "acceptedAnswers": [
+        "a: S; b: S; c: Đ; d: Đ",
+        "SSĐĐ",
+        "SSDD"
+      ],
+      "validatorType": "exact",
+      "answerSchema": {
+        "type": "true-false-cluster",
+        "proofImageRequired": false,
+        "autoCheckMode": "exact",
+        "scoringMode": "per_field",
+        "fieldWeights": {
+          "a": 1,
+          "b": 1,
+          "c": 1,
+          "d": 1
+        },
+        "fields": [
+          {
+            "key": "a",
+            "label": "a) Chiều của dòng điện cảm ứng xuất hiện cùng chiều kim đồng hồ.",
+            "valueType": "choice",
+            "required": true
+          },
+          {
+            "key": "b",
+            "label": "b) Độ lớn suất điện động cảm ứng tỉ lệ với độ lớn của từ thông qua mạch kín.",
+            "valueType": "choice",
+            "required": true
+          },
+          {
+            "key": "c",
+            "label": "c) Độ lớn suất điện động cảm ứng được tính bằng biểu thức: $|e_c| = \\left|\\frac{\\Delta\\Phi}{\\Delta t}\\right|$.",
+            "valueType": "choice",
+            "required": true
+          },
+          {
+            "key": "d",
+            "label": "d) Cường độ dòng điện cảm ứng gần bằng $0{,}157\\text{ A}$.",
+            "valueType": "choice",
+            "required": true
+          }
+        ]
+      },
+      "correctFinalAnswer": {
+        "a": "S",
+        "b": "S",
+        "c": "Đ",
+        "d": "Đ"
+      },
+      "acceptedFinalAnswers": [
+        {
+          "a": "S",
+          "b": "S",
+          "c": "Đ",
+          "d": "Đ"
+        },
+        {
+          "a": "S",
+          "b": "S",
+          "c": "D",
+          "d": "D"
+        }
+      ]
+    },
+    {
+      "id": "phy12-hv-dn-2026-gk2-q14",
+      "subjectId": "physics",
+      "topicId": "phy12-t03",
+      "questionTypeId": "phy12-qt13",
+      "content": "Một nhóm học sinh thực hiện thí nghiệm xác định độ lớn cảm ứng từ. Bộ dụng cụ bao gồm: dây dẫn $CD$ mang dòng điện không đổi $(1)$, nam châm hình chữ $U$ tạo từ trường đều $(2)$, cân điện tử $(3)$. Nhóm lắp đặt các dụng cụ như hình vẽ, dây $CD$ được cố định theo phương ngang giữa hai cực của nam châm, dòng điện chạy qua đoạn dây có gắn ampe kế. Ban đầu nhóm ngắt công tắc điện $k$, điều chỉnh cân về số chỉ $0$. Sau đó đóng công tắc $k$ để có dòng điện chạy qua dây $CD$, đọc giá trị cường độ dòng điện và số chỉ của cân. Lặp lại thí nghiệm với $5$ lần đo và ghi số liệu vào bảng.\n\nLấy $g = 9{,}80\\text{ m/s}^2$. Chiều dài phần dây trong từ trường là $10\\text{ cm}$. Học sinh đã tính được giá trị trung bình của cảm ứng từ là $B = 0{,}16\\text{ T}$.",
+      "media": [
+        {
+          "id": "phy12-hv-dn-2026-gk2-q14-p2-q02-experiment",
+          "type": "diagram",
+          "src": "exams/grade12/physics/phy12-hv-dn-2026-gk2/diagrams/p2-q02-experiment.webp",
+          "alt": "Sơ đồ thí nghiệm đo cảm ứng từ gồm dây dẫn CD cố định giữa hai cực N và S của nam châm chữ U đặt trên cân điện tử, nối nối tiếp với ampe kế A, biến trở R, khóa k và nguồn điện một chiều",
+          "width": 292,
+          "height": 260
+        }
+      ],
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "Đà Nẵng",
+      "year": 2026,
+      "responseType": "true_false_cluster",
+      "points": 1,
+      "outcomeIds": [
+        "out-phy12-m3-02"
+      ],
+      "competency": "physical_application",
+      "cognitiveLevel": "applying",
+      "estimatedSeconds": 180,
+      "correctAnswer": "a: S; b: S; c: Đ; d: Đ",
+      "acceptedAnswers": [
+        "a: S; b: S; c: Đ; d: Đ",
+        "SSĐĐ",
+        "SSDD"
+      ],
+      "validatorType": "exact",
+      "answerSchema": {
+        "type": "true-false-cluster",
+        "proofImageRequired": false,
+        "autoCheckMode": "exact",
+        "scoringMode": "per_field",
+        "fieldWeights": {
+          "a": 1,
+          "b": 1,
+          "c": 1,
+          "d": 1
+        },
+        "fields": [
+          {
+            "key": "a",
+            "label": "a) Đường sức từ giữa hai cực của nam châm là những đường thẳng song song cách đều nhau và có chiều từ cực S sang N.",
+            "valueType": "choice",
+            "required": true
+          },
+          {
+            "key": "b",
+            "label": "b) Khi có dòng điện chạy qua đoạn dây thì số chỉ của cân tăng lên, chứng tỏ lực từ tác dụng lên đoạn dây có chiều thẳng đứng hướng xuống.",
+            "valueType": "choice",
+            "required": true
+          },
+          {
+            "key": "c",
+            "label": "c) Chiều dòng điện là chiều từ $C$ đến $D$.",
+            "valueType": "choice",
+            "required": true
+          },
+          {
+            "key": "d",
+            "label": "d) Khi cho dòng điện có cường độ $2{,}5\\text{ A}$ chạy qua dây dẫn thì lực từ tác dụng lên dây có độ lớn là $0{,}04\\text{ N}$.",
+            "valueType": "choice",
+            "required": true
+          }
+        ]
+      },
+      "correctFinalAnswer": {
+        "a": "S",
+        "b": "S",
+        "c": "Đ",
+        "d": "Đ"
+      },
+      "acceptedFinalAnswers": [
+        {
+          "a": "S",
+          "b": "S",
+          "c": "Đ",
+          "d": "Đ"
+        },
+        {
+          "a": "S",
+          "b": "S",
+          "c": "D",
+          "d": "D"
+        }
+      ]
+    },
+    {
+      "id": "phy12-hv-dn-2026-gk2-q15",
+      "subjectId": "physics",
+      "topicId": "phy12-t03",
+      "questionTypeId": "phy12-qt13",
+      "content": "Một đoạn dây $15\\text{ cm}$ được đặt vuông góc với một từ trường đều. Khi có dòng điện $2\\text{ A}$ chạy qua thì có lực từ tác dụng lên đoạn dây. Biết lực từ có độ lớn là $0{,}015\\text{ N}$. Xác định cảm ứng từ của từ trường đều (đơn vị $\\text{T}$).",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Đà Nẵng",
+      "year": 2026,
+      "responseType": "short_answer",
+      "points": 0.5,
+      "outcomeIds": [
+        "out-phy12-m3-02"
+      ],
+      "competency": "physical_application",
+      "cognitiveLevel": "applying",
+      "estimatedSeconds": 90,
+      "correctAnswer": "0,05",
+      "acceptedAnswers": [
+        "0,05",
+        "0.05"
+      ],
+      "validatorType": "number"
+    },
+    {
+      "id": "phy12-hv-dn-2026-gk2-q16",
+      "subjectId": "physics",
+      "topicId": "phy12-t03",
+      "questionTypeId": "phy12-qt14",
+      "content": "Một vòng dây kín có diện tích $50\\text{ dm}^2$ đặt trong từ trường đều sao cho vectơ cảm ứng từ song song và cùng chiều với vectơ đơn vị pháp tuyến của mặt phẳng vòng dây. Độ lớn cảm ứng từ biến thiên theo thời gian như đồ thị trong hình dưới. Độ lớn suất điện động cảm ứng sinh ra trong vòng dây là bao nhiêu $\\text{V}$?",
+      "media": [
+        {
+          "id": "phy12-hv-dn-2026-gk2-q16-p3-q02-graph",
+          "type": "diagram",
+          "src": "exams/grade12/physics/phy12-hv-dn-2026-gk2/diagrams/p3-q02-graph.webp",
+          "alt": "Đồ thị đường thẳng biểu diễn cảm ứng từ B (T) tăng đều từ 0 đến 0,5 T khi thời gian t (s) tăng từ 0 đến 0,10 s",
+          "width": 398,
+          "height": 298
+        }
+      ],
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "Đà Nẵng",
+      "year": 2026,
+      "responseType": "short_answer",
+      "points": 0.5,
+      "outcomeIds": [
+        "out-phy12-m3-03"
+      ],
+      "competency": "physical_application",
+      "cognitiveLevel": "applying",
+      "estimatedSeconds": 120,
+      "correctAnswer": "2,5",
+      "acceptedAnswers": [
+        "2,5",
+        "2.5"
+      ],
+      "validatorType": "number"
+    },
+    {
+      "id": "phy12-hv-dn-2026-gk2-q17",
+      "subjectId": "physics",
+      "topicId": "phy12-t03",
+      "questionTypeId": "phy12-qt14",
+      "content": "Một khung dây hình chữ nhật kích thước $3\\text{ cm} \\times 4\\text{ cm}$ có $50$ vòng đặt trong từ trường đều có cảm ứng từ $0{,}02\\text{ T}$. Từ thông sẽ tăng bao nhiêu lần so với ban đầu nếu số vòng dây tăng lên gấp đôi?",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Đà Nẵng",
+      "year": 2026,
+      "responseType": "short_answer",
+      "points": 0.5,
+      "outcomeIds": [
+        "out-phy12-m3-03"
+      ],
+      "competency": "physical_cognition",
+      "cognitiveLevel": "understanding",
+      "estimatedSeconds": 60,
+      "correctAnswer": "2",
+      "acceptedAnswers": [
+        "2"
+      ],
+      "validatorType": "number"
+    },
+    {
+      "id": "phy12-hv-dn-2026-gk2-q18",
+      "subjectId": "physics",
+      "topicId": "phy12-t03",
+      "questionTypeId": "phy12-qt15",
+      "content": "Có mấy cách chính tạo ra dòng điện xoay chiều?",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Đà Nẵng",
+      "year": 2026,
+      "responseType": "short_answer",
+      "points": 0.5,
+      "outcomeIds": [
+        "out-phy12-m3-04"
+      ],
+      "competency": "physical_cognition",
+      "cognitiveLevel": "remembering",
+      "estimatedSeconds": 45,
+      "correctAnswer": "2",
+      "acceptedAnswers": [
+        "2"
+      ],
+      "validatorType": "number"
+    },
+    {
+      "id": "phy12-hv-dn-2026-gk2-q19",
+      "subjectId": "physics",
+      "topicId": "phy12-t03",
+      "questionTypeId": "phy12-qt13",
+      "content": "Hai thanh ray nằm ngang, song song và cách nhau $20\\text{ cm}$ đặt trong từ trường đều, thẳng đứng, hướng xuống, $B = 0{,}4\\text{ T}$. Một thanh kim loại $CD$ đặt trên ray và vuông góc với ray. Cho dòng điện có cường độ $I = 2{,}5\\text{ A}$ đi qua thanh kim loại và có chiều từ $D$ đến $C$.\n\na) Biểu diễn vectơ lực từ tác dụng lên thanh $CD$?\nb) Xác định vectơ lực từ tác dụng lên thanh $CD$?",
+      "media": [
+        {
+          "id": "phy12-hv-dn-2026-gk2-q19-p4-q01-rails",
+          "type": "diagram",
+          "src": "exams/grade12/physics/phy12-hv-dn-2026-gk2/diagrams/p4-q01-rails.webp",
+          "alt": "Hai thanh ray nằm ngang song song, thanh kim loại CD đặt vuông góc lên hai ray với C ở ray sau và D ở ray trước, vectơ cảm ứng từ B thẳng đứng hướng xuống",
+          "width": 325,
+          "height": 165
+        }
+      ],
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "Đà Nẵng",
+      "year": 2026,
+      "responseType": "constructed_response",
+      "points": 1.5,
+      "outcomeIds": [
+        "out-phy12-m3-02"
+      ],
+      "competency": "physical_application",
+      "cognitiveLevel": "applying",
+      "estimatedSeconds": 300,
+      "correctAnswer": "a) Vectơ lực từ $\\vec{F}$ có điểm đặt tại trung điểm $CD$, nằm ngang vuông góc với $CD$ và hướng sang trái. b) Điểm đặt: trung điểm $CD$; phương: vuông góc với mặt phẳng chứa $\\vec{B}$ và thanh $CD$ (phương ngang); chiều: hướng sang trái; độ lớn: $F = 0{,}2\\text{ N}$.",
+      "acceptedAnswers": [
+        "a) Vectơ lực từ $\\vec{F}$ hướng sang trái tại trung điểm $CD$; b) $F = 0{,}2\\text{ N}$."
+      ],
+      "validatorType": "manual"
+    },
+    {
+      "id": "phy12-hv-dn-2026-gk2-q20",
+      "subjectId": "physics",
+      "topicId": "phy12-t03",
+      "questionTypeId": "phy12-qt14",
+      "content": "Dòng điện cảm ứng $I_c$ xuất hiện trong vòng dây đứng yên có chiều như hình vẽ.\n\na) Theo em để dòng điện $I_c$ có chiều như vậy người ta phải tịnh tiến nam châm lại gần hay ra xa vòng dây? Vì sao?\nb) Biết trong khoảng thời gian $0{,}2\\text{ s}$ người ta dùng vôn kế đo được suất điện động trung bình là $2{,}4\\text{ V}$. Tính độ biến thiên từ thông qua vòng dây?",
+      "media": [
+        {
+          "id": "phy12-hv-dn-2026-gk2-q20-p4-q02-lenz",
+          "type": "diagram",
+          "src": "exams/grade12/physics/phy12-hv-dn-2026-gk2/diagrams/p4-q02-lenz.webp",
+          "alt": "Nam châm thẳng có cực S bên trái, cực N bên phải tạo từ trường B hướng sang phải xuyên qua vòng dây kín nối điện trở R, trên cung trước vòng dây có mũi tên dòng điện cảm ứng Ic hướng xuống",
+          "width": 328,
+          "height": 205
+        }
+      ],
+      "difficulty": "hard",
+      "sourceType": "official_exam",
+      "province": "Đà Nẵng",
+      "year": 2026,
+      "responseType": "constructed_response",
+      "points": 1.5,
+      "outcomeIds": [
+        "out-phy12-m3-03"
+      ],
+      "competency": "physical_application",
+      "cognitiveLevel": "applying",
+      "estimatedSeconds": 360,
+      "correctAnswer": "a) Phải tịnh tiến nam châm ra xa vòng dây vì từ trường cảm ứng $\\vec{B}_c$ cùng chiều với từ trường ban đầu $\\vec{B}$ chứng tỏ từ thông giảm. b) $|\\Delta\\Phi| = 0{,}48\\text{ Wb}$, do từ thông giảm nên $\\Delta\\Phi = -0{,}48\\text{ Wb}$.",
+      "acceptedAnswers": [
+        "a) Tịnh tiến nam châm ra xa vòng dây; b) $\\Delta\\Phi = -0{,}48\\text{ Wb}$."
+      ],
+      "validatorType": "manual"
+    }
+  ],
+  "solutions": [
+    {
+      "id": "sol-phy12-hv-dn-2026-gk2-q01",
+      "questionId": "phy12-hv-dn-2026-gk2-q01",
+      "recognition": "Áp dụng quy tắc bàn tay trái cho cả bốn hình vẽ để đối chiếu chiều $\\vec{F}$.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Phát biểu quy tắc bàn tay trái",
+          "explanation": "Đặt bàn tay trái sao cho các đường sức từ hướng vào lòng bàn tay, chiều từ cổ tay đến bốn ngón tay trùng chiều dòng điện $I$, khi đó ngón cái choãi ra $90^\\circ$ chỉ chiều lực từ $\\vec{F}$."
+        },
+        {
+          "order": 2,
+          "title": "Kiểm tra từng hình",
+          "explanation": "- **Hình 1:** Dấu chấm ($\\cdot$) nên $\\vec{B}$ hướng từ trong ra ngoài (lòng bàn tay úp xuống mặt giấy); $I$ hướng chéo lên sang phải $\\Rightarrow$ ngón cái chỉ chéo xuống sang phải, **trùng** vectơ $\\vec{F}$ vẽ trong hình.\n- **Hình 2:** Dấu ($\\times$) nên $\\vec{B}$ đi vào mặt giấy; $I$ hướng chéo xuống sang trái $\\Rightarrow \\vec{F}$ phải hướng chéo xuống sang phải (hình vẽ hướng lên sang trái, sai).\n- **Hình 3:** Dấu chấm ($\\cdot$); $I$ hướng chéo lên sang trái $\\Rightarrow \\vec{F}$ phải hướng chéo lên sang phải (hình vẽ hướng xuống sang trái, sai).\n- **Hình 4:** Dấu ($\\times$); $I$ hướng chéo xuống sang phải $\\Rightarrow \\vec{F}$ phải hướng chéo lên sang phải (hình vẽ hướng xuống sang trái, sai)."
+        }
+      ],
+      "finalAnswer": "B",
+      "commonMistakes": [
+        "Dùng nhầm tay phải thay vì tay trái khi xác định chiều lực từ.",
+        "Nhầm quy ước dấu chấm ($\\cdot$, đi ra) và dấu nhân ($\\times$, đi vào)."
+      ],
+      "reviewSuggestions": [
+        "Ôn lại quy tắc bàn tay trái và phân biệt với quy tắc nắm tay phải."
+      ]
+    },
+    {
+      "id": "sol-phy12-hv-dn-2026-gk2-q02",
+      "questionId": "phy12-hv-dn-2026-gk2-q02",
+      "recognition": "Nhớ định nghĩa đường sức từ.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Đối chiếu định nghĩa",
+          "explanation": "Đường sức từ là những đường vẽ trong không gian có từ trường sao cho tiếp tuyến với nó tại mỗi điểm trùng với hướng của từ trường (hướng của vectơ cảm ứng từ $\\vec{B}$) tại điểm đó."
+        }
+      ],
+      "finalAnswer": "C",
+      "commonMistakes": [
+        "Nhầm hướng của từ trường với hướng của lực từ tác dụng lên dòng điện."
+      ],
+      "reviewSuggestions": [
+        "Ôn lại khái niệm và các tính chất cơ bản của đường sức từ."
+      ]
+    },
+    {
+      "id": "sol-phy12-hv-dn-2026-gk2-q03",
+      "questionId": "phy12-hv-dn-2026-gk2-q03",
+      "recognition": "Dựa vào công thức định nghĩa từ thông $\\Phi = BS\\cos\\alpha$.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Suy ra đơn vị của từ thông",
+          "explanation": "Trong hệ SI, $B$ có đơn vị tesla ($\\text{T}$), diện tích $S$ có đơn vị $\\text{m}^2$, $\\cos\\alpha$ không có đơn vị nên $1\\text{ Wb} = 1\\text{ T}\\cdot\\text{m}^2$."
+        }
+      ],
+      "finalAnswer": "B",
+      "commonMistakes": [
+        "Nhầm đơn vị của $\\Phi$ thành $\\text{T/m}^2$ hoặc $\\text{T}\\cdot\\text{m}$."
+      ],
+      "reviewSuggestions": [
+        "Ghi nhớ mối liên hệ giữa đơn vị $\\text{Wb}$, $\\text{T}$ và $\\text{m}^2$."
+      ]
+    },
+    {
+      "id": "sol-phy12-hv-dn-2026-gk2-q04",
+      "questionId": "phy12-hv-dn-2026-gk2-q04",
+      "recognition": "Trong sóng điện từ, $\\vec{E}$ và $\\vec{B}$ dao động cùng pha và $(\\vec{E}, \\vec{B}, \\vec{v})$ lập thành tam diện thuận.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Xác định độ lớn",
+          "explanation": "Vì $\\vec{E}$ và $\\vec{B}$ luôn dao động cùng pha tại mọi điểm nên khi $\\vec{B}$ cực đại thì $\\vec{E}$ cũng đạt độ lớn cực đại."
+        },
+        {
+          "order": 2,
+          "title": "Xác định hướng theo tam diện thuận",
+          "explanation": "Gọi trục $Ox$ hướng Đông, $Oy$ hướng Bắc, $Oz$ thẳng đứng hướng lên. Ta có $\\vec{B}$ hướng theo $+Oy$ và $\\vec{v}$ hướng theo $+Oz$. Để $\\vec{E} \\times \\vec{B}$ cùng hướng $\\vec{v}$ ($+Oz$) thì $\\vec{E}$ phải hướng theo $+Ox$, tức là **hướng về phía Đông**."
+        }
+      ],
+      "finalAnswer": "C",
+      "commonMistakes": [
+        "Nghĩ $\\vec{E}$ và $\\vec{B}$ vuông pha nhau nên chọn độ lớn bằng $0$.",
+        "Đảo thứ tự $(\\vec{E}, \\vec{B}, \\vec{v})$ khiến chọn nhầm hướng Tây."
+      ],
+      "reviewSuggestions": [
+        "Luyện quy tắc bàn tay phải cho tam diện thuận $(\\vec{E}, \\vec{B}, \\vec{v})$ trong sóng điện từ."
+      ]
+    },
+    {
+      "id": "sol-phy12-hv-dn-2026-gk2-q05",
+      "questionId": "phy12-hv-dn-2026-gk2-q05",
+      "recognition": "Công thức chuẩn của độ lớn lực từ tác dụng lên đoạn dây dẫn thẳng mang dòng điện.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Ghi công thức",
+          "explanation": "Độ lớn lực từ tác dụng lên đoạn dây dài $L$ mang dòng điện $I$ hợp với $\\vec{B}$ góc $\\alpha$ là $F = BIL\\sin\\alpha$."
+        }
+      ],
+      "finalAnswer": "C",
+      "commonMistakes": [
+        "Nhầm hàm $\\sin\\alpha$ với $\\cos\\alpha$ (thường lẫn với công thức từ thông)."
+      ],
+      "reviewSuggestions": [
+        "Phân biệt rõ góc $\\alpha$ và hàm lượng giác trong công thức $F = BIL\\sin\\alpha$ với $\\Phi = BS\\cos\\alpha$."
+      ]
+    },
+    {
+      "id": "sol-phy12-hv-dn-2026-gk2-q06",
+      "questionId": "phy12-hv-dn-2026-gk2-q06",
+      "recognition": "Đối chiếu dạng phương trình dao động điều hòa $i = I_0\\cos(\\omega t + \\varphi)$ với $\\omega = \\frac{2\\pi}{T}$.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Nhận diện đại lượng",
+          "explanation": "Trong biểu thức $i = 4\\cos\\frac{2\\pi t}{T}\\text{ (A)}$, tần số góc là $\\omega = \\frac{2\\pi}{T}$, do đó $T$ là **chu kì của dòng điện**."
+        }
+      ],
+      "finalAnswer": "B",
+      "commonMistakes": [
+        "Nhầm chu kì $T$ với tần số $f = 1/T$ hoặc tần số góc $\\omega = 2\\pi/T$."
+      ],
+      "reviewSuggestions": [
+        "Ôn lại các đại lượng đặc trưng của dòng điện xoay chiều hình sin."
+      ]
+    },
+    {
+      "id": "sol-phy12-hv-dn-2026-gk2-q07",
+      "questionId": "phy12-hv-dn-2026-gk2-q07",
+      "recognition": "Áp dụng trực tiếp công thức $F = BIL\\sin\\alpha$ với $\\alpha = 90^\\circ$.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Thay số vào công thức",
+          "explanation": "Vì dây dẫn vuông góc với từ trường nên $\\sin 90^\\circ = 1$:\n$$F = BIL = 3\\cdot 10^{-5} \\cdot 1400 \\cdot 100 = 4{,}2\\text{ N}.$$"
+        }
+      ],
+      "finalAnswer": "A",
+      "commonMistakes": [
+        "Bấm máy sai số mũ $10^{-5}$ hoặc nhân thiếu $100\\text{ m}$."
+      ],
+      "reviewSuggestions": [
+        "Kiểm tra lại lũy thừa của $10$ khi nhân các số lớn và số rất nhỏ."
+      ]
+    },
+    {
+      "id": "sol-phy12-hv-dn-2026-gk2-q08",
+      "questionId": "phy12-hv-dn-2026-gk2-q08",
+      "recognition": "Liên hệ nguyên lí truyền năng lượng giữa cuộn phát (sơ cấp) và cuộn thu (thứ cấp) ở sạc không dây.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Xác định vị trí hai cuộn dây",
+          "explanation": "Đĩa sạc nối với nguồn điện tạo ra từ trường biến thiên nên chứa **cuộn dây sơ cấp**. Điện thoại nhận từ trường biến thiên đó để sinh dòng điện cảm ứng nạp pin nên chứa **cuộn dây thứ cấp**."
+        }
+      ],
+      "finalAnswer": "B",
+      "commonMistakes": [
+        "Đảo ngược thứ tự đĩa sạc và điện thoại so với đề bài hỏi."
+      ],
+      "reviewSuggestions": [
+        "Đọc kĩ thứ tự nêu trong câu hỏi: sơ cấp trước, thứ cấp sau."
+      ]
+    },
+    {
+      "id": "sol-phy12-hv-dn-2026-gk2-q09",
+      "questionId": "phy12-hv-dn-2026-gk2-q09",
+      "recognition": "Lưu ý từ khóa **sai**; lực từ chỉ tác dụng lên dòng điện, nam châm và điện tích **chuyển động**.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Xét từng phương án",
+          "explanation": "Tính chất cơ bản của từ trường là tác dụng lực từ lên nam châm, dòng điện và điện tích chuyển động đặt trong nó. Từ trường **không** tác dụng lực từ lên điện tích đứng yên."
+        }
+      ],
+      "finalAnswer": "A",
+      "commonMistakes": [
+        "Bỏ sót từ khóa phủ định \"sai\".",
+        "Nhầm tác dụng của điện trường (tác dụng lên cả điện tích đứng yên) với từ trường."
+      ],
+      "reviewSuggestions": [
+        "Phân biệt tính chất cơ bản của điện trường và từ trường."
+      ]
+    },
+    {
+      "id": "sol-phy12-hv-dn-2026-gk2-q10",
+      "questionId": "phy12-hv-dn-2026-gk2-q10",
+      "recognition": "Công thức liên hệ giữa giá trị hiệu dụng và cực đại của dòng điện xoay chiều hình sin.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Ghi công thức",
+          "explanation": "Đối với dòng điện xoay chiều hình sin, cường độ hiệu dụng là $I = \\frac{I_0}{\\sqrt{2}}$."
+        }
+      ],
+      "finalAnswer": "A",
+      "commonMistakes": [
+        "Nhầm $I = I_0\\sqrt{2}$ (ngược với $I_0 = I\\sqrt{2}$)."
+      ],
+      "reviewSuggestions": [
+        "Luôn nhớ giá trị hiệu dụng nhỏ hơn giá trị cực đại $\\sqrt{2}$ lần."
+      ]
+    },
+    {
+      "id": "sol-phy12-hv-dn-2026-gk2-q11",
+      "questionId": "phy12-hv-dn-2026-gk2-q11",
+      "recognition": "Nguồn sinh từ trường là nam châm, dòng điện và điện tích chuyển động.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Loại trừ các nguồn từ trường",
+          "explanation": "Nam châm, dòng điện và điện tích chuyển động đều sinh ra từ trường xung quanh chúng. **Thanh gỗ** là vật không có từ tính và không có dòng điện nên không sinh ra từ trường."
+        }
+      ],
+      "finalAnswer": "D",
+      "commonMistakes": [
+        "Đọc lướt bỏ qua chữ \"không\"."
+      ],
+      "reviewSuggestions": [
+        "Nắm chắc các nguồn sinh ra từ trường."
+      ]
+    },
+    {
+      "id": "sol-phy12-hv-dn-2026-gk2-q12",
+      "questionId": "phy12-hv-dn-2026-gk2-q12",
+      "recognition": "Nhớ đơn vị SI của cảm ứng từ $B$.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Đối chiếu đơn vị",
+          "explanation": "Trong hệ SI, đơn vị của cảm ứng từ $B$ là **tesla**, kí hiệu là $\\text{T}$ ($1\\text{ T} = 1\\text{ N/(A}\\cdot\\text{m)}$)."
+        }
+      ],
+      "finalAnswer": "B",
+      "commonMistakes": [
+        "Nhầm đơn vị $\\text{T}$ với các tổ hợp sai như $\\text{N/A}$ hay $\\text{N}\\cdot\\text{A}$."
+      ],
+      "reviewSuggestions": [
+        "Hệ thống hóa bảng đơn vị SI của chương Từ trường: $B\\text{ (T)}$, $\\Phi\\text{ (Wb)}$, $F\\text{ (N)}$, $e_c\\text{ (V)}$."
+      ]
+    },
+    {
+      "id": "sol-phy12-hv-dn-2026-gk2-q13",
+      "questionId": "phy12-hv-dn-2026-gk2-q13",
+      "recognition": "Chú ý góc $30^\\circ$ là góc giữa $\\vec{B}$ và **mặt phẳng vòng dây**, nên góc với pháp tuyến $\\vec{n}$ là $\\alpha = 90^\\circ - 30^\\circ = 60^\\circ$.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Ý a) – Sai",
+          "explanation": "Nhìn từ phía trên xuống mặt vòng dây, thành phần cảm ứng từ xuyên qua vòng hướng lên và đang **giảm** về $0$. Theo định luật Lenz, từ trường cảm ứng $\\vec{B}_c$ cùng chiều với $\\vec{B}$ (hướng lên). Áp dụng quy tắc nắm tay phải (ngón cái chỉ lên), bốn ngón tay khum **ngược chiều kim đồng hồ**, không phải cùng chiều kim đồng hồ."
+        },
+        {
+          "order": 2,
+          "title": "Ý b) – Sai",
+          "explanation": "Theo định luật Faraday, độ lớn suất điện động cảm ứng tỉ lệ với **tốc độ biến thiên** của từ thông $\\left|\\frac{\\Delta\\Phi}{\\Delta t}\\right|$, không tỉ lệ với độ lớn của từ thông $\\Phi$."
+        },
+        {
+          "order": 3,
+          "title": "Ý c) – Đúng",
+          "explanation": "Với một vòng dây kín ($N = 1$), độ lớn suất điện động cảm ứng được tính bằng $|e_c| = \\left|\\frac{\\Delta\\Phi}{\\Delta t}\\right|$."
+        },
+        {
+          "order": 4,
+          "title": "Ý d) – Đúng",
+          "explanation": "Góc giữa $\\vec{n}$ và $\\vec{B}$ là $\\alpha = 90^\\circ - 30^\\circ = 60^\\circ$. Từ thông ban đầu:\n$$\\Phi_1 = BS\\cos 60^\\circ = 0{,}02 \\cdot 0{,}01\\pi \\cdot 0{,}5 = 10^{-4}\\pi\\text{ Wb}.$$\nVì $B$ giảm đều về $0$ trong $\\Delta t = 0{,}01\\text{ s}$ nên $|\\Delta\\Phi| = 10^{-4}\\pi\\text{ Wb}$. Suy ra:\n$$|e_c| = \\frac{|\\Delta\\Phi|}{\\Delta t} = \\frac{10^{-4}\\pi}{0{,}01} = 0{,}01\\pi\\text{ V},$$ $$I_c = \\frac{|e_c|}{R} = \\frac{0{,}01\\pi}{0{,}2} = 0{,}05\\pi \\approx 0{,}157\\text{ A}.$$"
+        }
+      ],
+      "finalAnswer": "a: S; b: S; c: Đ; d: Đ",
+      "commonMistakes": [
+        "Dùng nhầm $\\cos 30^\\circ$ thay vì $\\cos 60^\\circ = \\sin 30^\\circ$.",
+        "Nhầm từ thông với tốc độ biến thiên từ thông."
+      ],
+      "reviewSuggestions": [
+        "Luôn xác định góc giữa $\\vec{B}$ và vectơ pháp tuyến $\\vec{n}$ trước khi tính $\\Phi$."
+      ]
+    },
+    {
+      "id": "sol-phy12-hv-dn-2026-gk2-q14",
+      "questionId": "phy12-hv-dn-2026-gk2-q14",
+      "recognition": "Kết hợp chiều đường sức từ ngoài nam châm ($N \\to S$), định luật III Newton giữa nam châm với dây $CD$ và quy tắc bàn tay trái.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Ý a) – Sai",
+          "explanation": "Trong lòng giữa hai cực nam châm chữ $U$, các đường sức từ là những đường thẳng song song cách đều nhau nhưng có chiều từ **cực N sang cực S** (không phải từ S sang N)."
+        },
+        {
+          "order": 2,
+          "title": "Ý b) – Sai",
+          "explanation": "Số chỉ của cân tăng lên chứng tỏ **nam châm** đặt trên cân chịu lực đẩy thẳng đứng **hướng xuống**. Theo định luật III Newton, lực từ do nam châm tác dụng ngược lại lên **đoạn dây dẫn $CD$** phải có chiều thẳng đứng **hướng lên**."
+        },
+        {
+          "order": 3,
+          "title": "Ý c) – Đúng",
+          "explanation": "Vectơ $\\vec{B}$ đi từ cực $N$ (bên trái) sang cực $S$ (bên phải). Đặt bàn tay trái sao cho đường sức từ đâm vào lòng bàn tay (lòng bàn tay hướng sang trái), ngón cái chỉ **lên trên** theo lực từ $\\vec{F}$ tác dụng lên dây $CD$; khi đó bốn ngón tay hướng ra phía trước (từ $C$ đến $D$). Vậy chiều dòng điện là từ $C$ đến $D$."
+        },
+        {
+          "order": 4,
+          "title": "Ý d) – Đúng",
+          "explanation": "Với $L = 10\\text{ cm} = 0{,}10\\text{ m}$, $B = 0{,}16\\text{ T}$, $I = 2{,}5\\text{ A}$ và dây vuông góc với $\\vec{B}$:\n$$F = BIL = 0{,}16 \\cdot 2{,}5 \\cdot 0{,}10 = 0{,}04\\text{ N}.$$"
+        }
+      ],
+      "finalAnswer": "a: S; b: S; c: Đ; d: Đ",
+      "commonMistakes": [
+        "Nhầm lực đẩy nam châm xuống đĩa cân thành lực từ tác dụng lên dây dẫn $CD$.",
+        "Quên đổi $10\\text{ cm} = 0{,}10\\text{ m}$."
+      ],
+      "reviewSuggestions": [
+        "Phân biệt rõ cặp lực trực đối (lực lên nam châm và lực lên đoạn dây $CD$) trong thí nghiệm cân từ."
+      ]
+    },
+    {
+      "id": "sol-phy12-hv-dn-2026-gk2-q15",
+      "questionId": "phy12-hv-dn-2026-gk2-q15",
+      "recognition": "Áp dụng công thức $F = BIL$ khi dây dẫn vuông góc với từ trường đều.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Đổi đơn vị và tính cảm ứng từ",
+          "explanation": "Đổi $L = 15\\text{ cm} = 0{,}15\\text{ m}$. Do dây vuông góc với từ trường ($\\alpha = 90^\\circ$, $\\sin 90^\\circ = 1$):\n$$B = \\frac{F}{IL} = \\frac{0{,}015}{2 \\cdot 0{,}15} = 0{,}05\\text{ T}.$$"
+        }
+      ],
+      "finalAnswer": "0,05",
+      "commonMistakes": [
+        "Quên đổi $15\\text{ cm}$ sang mét."
+      ],
+      "reviewSuggestions": [
+        "Luôn đổi các đại lượng về đơn vị chuẩn SI trước khi thay số."
+      ]
+    },
+    {
+      "id": "sol-phy12-hv-dn-2026-gk2-q16",
+      "questionId": "phy12-hv-dn-2026-gk2-q16",
+      "recognition": "Đọc độ biến thiên $\\Delta B / \\Delta t$ từ đồ thị tuyến tính và đổi $\\text{dm}^2 \\to \\text{m}^2$.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Đổi diện tích và xác định góc",
+          "explanation": "$S = 50\\text{ dm}^2 = 0{,}5\\text{ m}^2$. Do $\\vec{B}$ song song cùng chiều pháp tuyến $\\vec{n}$ nên $\\alpha = 0^\\circ \\Rightarrow \\cos\\alpha = 1$."
+        },
+        {
+          "order": 2,
+          "title": "Đọc đồ thị và tính suất điện động cảm ứng",
+          "explanation": "Từ đồ thị, khi $t$ tăng từ $0$ đến $0{,}10\\text{ s}$, cảm ứng từ $B$ tăng đều từ $0$ đến $0{,}5\\text{ T}$. Áp dụng định luật Faraday:\n$$|e_c| = \\left|\\frac{\\Delta\\Phi}{\\Delta t}\\right| = S\\left|\\frac{\\Delta B}{\\Delta t}\\right| = 0{,}5 \\cdot \\frac{0{,}5 - 0}{0{,}10 - 0} = 2{,}5\\text{ V}.$$"
+        }
+      ],
+      "finalAnswer": "2,5",
+      "commonMistakes": [
+        "Đổi sai $1\\text{ dm}^2 = 10^{-2}\\text{ m}^2$ thành $10^{-1}\\text{ m}^2$."
+      ],
+      "reviewSuggestions": [
+        "Ôn lại cách đổi đơn vị diện tích ($\\text{dm}^2$, $\\text{cm}^2$) và đọc hệ số góc đồ thị $B(t)$."
+      ]
+    },
+    {
+      "id": "sol-phy12-hv-dn-2026-gk2-q17",
+      "questionId": "phy12-hv-dn-2026-gk2-q17",
+      "recognition": "Từ thông $\\Phi = NBS\\cos\\alpha$ tỉ lệ thuận với số vòng dây $N$.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "So sánh từ thông lúc sau và lúc đầu",
+          "explanation": "Ta có $\\Phi = NBS\\cos\\alpha$. Khi giữ nguyên $B$, $S$, $\\alpha$ và tăng số vòng dây lên gấp đôi ($N' = 2N$) thì:\n$$\\frac{\\Phi'}{\\Phi} = \\frac{N'}{N} = 2.$$\nVậy từ thông tăng $2$ lần so với ban đầu."
+        }
+      ],
+      "finalAnswer": "2",
+      "commonMistakes": [
+        "Tính dài dòng và nhầm đơn vị $\\text{cm}^2$ trong khi đề chỉ hỏi tỉ số."
+      ],
+      "reviewSuggestions": [
+        "Nhận diện đại lượng tỉ lệ thuận để rút gọn bài toán nhanh và chính xác."
+      ]
+    },
+    {
+      "id": "sol-phy12-hv-dn-2026-gk2-q18",
+      "questionId": "phy12-hv-dn-2026-gk2-q18",
+      "recognition": "Nhớ hai cách chính tạo ra dòng điện xoay chiều bằng hiện tượng cảm ứng điện từ.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Liệt kê hai cách chính",
+          "explanation": "Có **2 cách chính** để tạo ra dòng điện xoay chiều (dựa trên việc làm biến thiên từ thông qua cuộn dây):\n1. Từ trường cố định, cho khung dây quay đều trong từ trường.\n2. Khung dây (phần ứng) cố định, cho nam châm (phần cảm) quay đều."
+        }
+      ],
+      "finalAnswer": "2",
+      "commonMistakes": [
+        "Nhầm với số bộ phận cấu tạo của máy phát điện xoay chiều."
+      ],
+      "reviewSuggestions": [
+        "Ôn lại phần nguyên tắc tạo ra dòng điện xoay chiều trong bài Máy phát điện xoay chiều."
+      ]
+    },
+    {
+      "id": "sol-phy12-hv-dn-2026-gk2-q19",
+      "questionId": "phy12-hv-dn-2026-gk2-q19",
+      "recognition": "Dùng quy tắc bàn tay trái xác định hướng vectơ $\\vec{F}$ trên thanh $CD$, sau đó tính $F = BIL\\sin 90^\\circ$.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "a) Biểu diễn vectơ lực từ tác dụng lên thanh $CD$",
+          "explanation": "Đặt bàn tay trái sao cho cảm ứng từ $\\vec{B}$ thẳng đứng hướng xuống đâm vào lòng bàn tay (lòng bàn tay ngửa lên), chiều từ cổ tay đến bốn ngón tay hướng từ $D$ đến $C$ (đi từ trước ra sau), khi đó ngón cái choãi ra $90^\\circ$ chỉ **sang trái**. Vẽ vectơ $\\vec{F}$ có gốc tại trung điểm thanh $CD$, nằm ngang, vuông góc với $CD$ và hướng sang trái."
+        },
+        {
+          "order": 2,
+          "title": "b) Xác định vectơ lực từ tác dụng lên thanh $CD$",
+          "explanation": "- **Điểm đặt:** tại trung điểm thanh $CD$.\n- **Phương:** vuông góc với mặt phẳng chứa $\\vec{B}$ và thanh $CD$ (phương nằm ngang, vuông góc với $CD$).\n- **Chiều:** hướng sang trái (theo quy tắc bàn tay trái).\n- **Độ lớn:** đổi $L = 20\\text{ cm} = 0{,}2\\text{ m}$, vì $CD \\perp \\vec{B}$ ($\\alpha = 90^\\circ$):\n$$F = BIL\\sin 90^\\circ = 0{,}4 \\cdot 2{,}5 \\cdot 0{,}2 \\cdot 1 = 0{,}2\\text{ N}.$$"
+        }
+      ],
+      "finalAnswer": "a) Vectơ $\\vec{F}$ đặt tại trung điểm $CD$, nằm ngang vuông góc $CD$, hướng sang trái; b) Điểm đặt: trung điểm $CD$; phương: vuông góc với mặt phẳng chứa $\\vec{B}$ và thanh $CD$; chiều: hướng sang trái; độ lớn: $F = 0{,}2\\text{ N}$.",
+      "rubric": [
+        {
+          "id": "hv-tl1-a",
+          "description": "Vẽ đúng vectơ lực từ $\\vec{F}$ (đặt tại trung điểm $CD$, nằm ngang vuông góc với $CD$, hướng sang trái)",
+          "points": 0.5,
+          "evidence": [
+            "Vẽ đúng véc tơ lực F"
+          ]
+        },
+        {
+          "id": "hv-tl1-b1",
+          "description": "Điểm đặt: tại trung điểm $CD$",
+          "points": 0.25,
+          "evidence": [
+            "Điểm đặt: tại trung điểm CD"
+          ]
+        },
+        {
+          "id": "hv-tl1-b2",
+          "description": "Phương: vuông góc với mặt phẳng (chứa $\\vec{B}$ và thanh $CD$)",
+          "points": 0.25,
+          "evidence": [
+            "Phương: vuông góc với mặt phẳng (chứa B và thanh CD)"
+          ]
+        },
+        {
+          "id": "hv-tl1-b3",
+          "description": "Độ lớn: $F = BIL\\sin 90^\\circ = 0{,}4 \\cdot 2{,}5 \\cdot 0{,}2 \\cdot 1 = 0{,}2\\text{ N}$",
+          "points": 0.5,
+          "evidence": [
+            "F = 0,2 N"
+          ]
+        }
+      ],
+      "commonMistakes": [
+        "Quên đổi $20\\text{ cm} = 0{,}2\\text{ m}$.",
+        "Khi xác định vectơ lực từ chỉ ghi độ lớn mà bỏ sót điểm đặt, phương, chiều."
+      ],
+      "reviewSuggestions": [
+        "Lưu ý: HDC gốc phần b tách điểm cho điểm đặt, phương và độ lớn; học sinh vẫn nên nêu đủ chiều (hướng sang trái) để trọn vẹn đặc trưng của vectơ lực."
+      ]
+    },
+    {
+      "id": "sol-phy12-hv-dn-2026-gk2-q20",
+      "questionId": "phy12-hv-dn-2026-gk2-q20",
+      "recognition": "Dùng quy tắc nắm tay phải (hoặc quy tắc mặt Nam – Bắc) tìm $\\vec{B}_c$, so sánh với $\\vec{B}$ để suy ra từ thông tăng hay giảm, rồi áp dụng định luật Faraday.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "a) Xác định chiều chuyển động của nam châm",
+          "explanation": "Ban đầu, vòng dây nằm trong từ trường của nam châm thẳng có đường sức $\\vec{B}$ đi ra từ cực Bắc ($N$) hướng sang phải xuyên qua vòng dây.\nTheo hình vẽ, trên cung phía trước vòng dây, dòng điện cảm ứng $I_c$ hướng xuống. Áp dụng quy tắc nắm tay phải (hoặc quy tắc mặt Nam – mặt Bắc: mặt vòng dây quay về cực $N$ có dòng điện chạy cùng chiều kim đồng hồ nên là mặt Nam $S$), từ trường cảm ứng $\\vec{B}_c$ do $I_c$ sinh ra hướng **sang phải**, tức **cùng chiều** với từ trường ban đầu $\\vec{B}$.\nTheo định luật Lenz, $\\vec{B}_c$ cùng chiều $\\vec{B}$ chứng tỏ từ thông qua vòng dây đang **giảm**. Do đó, người ta phải **tịnh tiến nam châm ra xa vòng dây**."
+        },
+        {
+          "order": 2,
+          "title": "b) Tính độ biến thiên từ thông qua vòng dây",
+          "explanation": "Áp dụng định luật Faraday cho $1$ vòng dây:\n$$|e_c| = \\left|\\frac{\\Delta\\Phi}{\\Delta t}\\right| \\Rightarrow |\\Delta\\Phi| = |e_c|\\cdot\\Delta t = 2{,}4 \\cdot 0{,}2 = 0{,}48\\text{ Wb}.$$\nVì từ thông qua vòng dây **giảm** (theo kết quả câu a) nên $\\Delta\\Phi < 0$, tức:\n$$\\Delta\\Phi = -0{,}48\\text{ Wb}.$$"
+        }
+      ],
+      "finalAnswer": "a) Phải tịnh tiến nam châm ra xa vòng dây; b) $|\\Delta\\Phi| = 0{,}48\\text{ Wb}$, vì từ thông giảm nên $\\Delta\\Phi = -0{,}48\\text{ Wb}$.",
+      "rubric": [
+        {
+          "id": "hv-tl2-a",
+          "description": "Giải thích đúng: dùng quy tắc nắm tay phải hoặc quy tắc mặt Nam – Bắc xác định $\\vec{B}_c$ cùng chiều $\\vec{B}$ ban đầu nên từ thông qua khung dây giảm $\\Rightarrow$ nam châm phải tịnh tiến ra xa vòng dây",
+          "points": 0.5,
+          "evidence": [
+            "từ trường cảm ứng sinh ra cùng chiều với từ trường ban đầu",
+            "tịnh tiến ra xa vòng dây"
+          ]
+        },
+        {
+          "id": "hv-tl2-b1",
+          "description": "Áp dụng $|e_c| = \\left|\\frac{\\Delta\\Phi}{\\Delta t}\\right| \\Rightarrow |\\Delta\\Phi| = 0{,}48\\text{ Wb}$",
+          "points": 0.5,
+          "evidence": [
+            "|ΔΦ| = 0,48 Wb"
+          ]
+        },
+        {
+          "id": "hv-tl2-b2",
+          "description": "Vì từ thông giảm nên $\\Delta\\Phi = -0{,}48\\text{ Wb}$",
+          "points": 0.5,
+          "evidence": [
+            "ΔΦ = -0,48 Wb"
+          ]
+        }
+      ],
+      "commonMistakes": [
+        "Quên dấu âm khi đề hỏi độ biến thiên từ thông $\\Delta\\Phi$ trong trường hợp từ thông giảm.",
+        "Nhầm cung trước và cung sau của vòng dây dẫn trên hình vẽ phối cảnh."
+      ],
+      "reviewSuggestions": [
+        "Phân biệt độ lớn biến thiên $|\\Delta\\Phi|$ với độ biến thiên đại số $\\Delta\\Phi = \\Phi_2 - \\Phi_1$."
+      ]
+    }
+  ]
+}

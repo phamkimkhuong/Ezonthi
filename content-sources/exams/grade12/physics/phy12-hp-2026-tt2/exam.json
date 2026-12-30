@@ -1,0 +1,2160 @@
+{
+  "schemaVersion": "1.0.0",
+  "exam": {
+    "id": "phy12-hp-2026-tt2",
+    "subjectId": "physics",
+    "title": "Thi thử TN THPT Lần 2",
+    "duration": 50,
+    "kind": "mock",
+    "focus": "mixed",
+    "semester": 2,
+    "province": "Hải Phòng",
+    "sourceOrganization": "Sở GD&ĐT Hải Phòng",
+    "academicYear": "2025–2026",
+    "examOrigin": "official_reference",
+    "seriesOrder": 3,
+    "scopeTopicIds": [
+      "phy12-t01",
+      "phy12-t02",
+      "phy12-t03",
+      "phy12-t04"
+    ],
+    "totalPoints": 10,
+    "formCode": "0201",
+    "blueprintId": "phy12-blueprint-hp-2026-tt2",
+    "assessmentVersion": "1.0.0",
+    "resultReleasePolicy": "after_submit",
+    "sourceDocuments": [
+      {
+        "id": "page-1",
+        "label": "Trang 1",
+        "path": "exams/grade12/physics/phy12-hp-2026-tt2/page-1.webp",
+        "kind": "exam_page",
+        "pageNumber": 1
+      },
+      {
+        "id": "page-2",
+        "label": "Trang 2",
+        "path": "exams/grade12/physics/phy12-hp-2026-tt2/page-2.webp",
+        "kind": "exam_page",
+        "pageNumber": 2
+      },
+      {
+        "id": "page-3",
+        "label": "Trang 3",
+        "path": "exams/grade12/physics/phy12-hp-2026-tt2/page-3.webp",
+        "kind": "exam_page",
+        "pageNumber": 3
+      },
+      {
+        "id": "page-4",
+        "label": "Trang 4",
+        "path": "exams/grade12/physics/phy12-hp-2026-tt2/page-4.webp",
+        "kind": "exam_page",
+        "pageNumber": 4
+      },
+      {
+        "id": "page-5",
+        "label": "Trang 5",
+        "path": "exams/grade12/physics/phy12-hp-2026-tt2/page-5.webp",
+        "kind": "exam_page",
+        "pageNumber": 5
+      },
+      {
+        "id": "page-6",
+        "label": "Trang 6",
+        "path": "exams/grade12/physics/phy12-hp-2026-tt2/page-6.webp",
+        "kind": "exam_page",
+        "pageNumber": 6
+      }
+    ],
+    "instructions": "Đề khảo sát kỳ thi tốt nghiệp THPT năm học 2025–2026 (mã đề 0201, Sở GD&ĐT Hải Phòng, 6 trang đề thi, thời gian làm bài 50 phút). Cho biết: $\\pi = 3{,}14$; $T(\\text{K}) = t(^\\circ\\text{C}) + 273$; $R = 8{,}31\\text{ J/(mol}\\cdot\\text{K)}$ (đề gốc in thiếu $\\text{K}^{-1}$); $N_A = 6{,}02\\cdot 10^{23}\\text{ hạt/mol}$; $1\\text{ eV} = 1{,}6\\cdot 10^{-19}\\text{ J}$. Các phép tính không làm tròn kết quả trung gian. Toàn bộ 28 câu đã được đối chiếu và khớp 100% với bảng đáp án gốc cột 0201. Lưu ý nhỏ ở đề gốc: Phần I Câu 6 phương án C in dư chỉ số phụ ở số mũ ($e^{\\lambda t_t}$), đã chuẩn hóa thành $e^{\\lambda t}$; Phần II Câu 1 dùng độ tăng nội năng $\\Delta U = 100\\text{ J}$ do đề cho và tính theo tỉ lệ $\\Delta U \\propto \\Delta T$ cho kết quả nhất quán với đáp án gốc.",
+    "questionIds": [
+      "phy12-hp-2026-tt2-q01",
+      "phy12-hp-2026-tt2-q02",
+      "phy12-hp-2026-tt2-q03",
+      "phy12-hp-2026-tt2-q04",
+      "phy12-hp-2026-tt2-q05",
+      "phy12-hp-2026-tt2-q06",
+      "phy12-hp-2026-tt2-q07",
+      "phy12-hp-2026-tt2-q08",
+      "phy12-hp-2026-tt2-q09",
+      "phy12-hp-2026-tt2-q10",
+      "phy12-hp-2026-tt2-q11",
+      "phy12-hp-2026-tt2-q12",
+      "phy12-hp-2026-tt2-q13",
+      "phy12-hp-2026-tt2-q14",
+      "phy12-hp-2026-tt2-q15",
+      "phy12-hp-2026-tt2-q16",
+      "phy12-hp-2026-tt2-q17",
+      "phy12-hp-2026-tt2-q18",
+      "phy12-hp-2026-tt2-q19",
+      "phy12-hp-2026-tt2-q20",
+      "phy12-hp-2026-tt2-q21",
+      "phy12-hp-2026-tt2-q22",
+      "phy12-hp-2026-tt2-q23",
+      "phy12-hp-2026-tt2-q24",
+      "phy12-hp-2026-tt2-q25",
+      "phy12-hp-2026-tt2-q26",
+      "phy12-hp-2026-tt2-q27",
+      "phy12-hp-2026-tt2-q28"
+    ],
+    "createdAt": "2026-12-19T13:00:00.000Z",
+    "dataSource": "r2",
+    "externalDataPath": "exams/grade12/physics/phy12-hp-2026-tt2/exam.json"
+  },
+  "blueprint": {
+    "id": "phy12-blueprint-hp-2026-tt2",
+    "subjectId": "physics",
+    "title": "Thi thử TN THPT Lần 2 – Sở GD&ĐT Hải Phòng (2025–2026)",
+    "kind": "mock",
+    "focus": "mixed",
+    "semester": 2,
+    "duration": 50,
+    "totalPoints": 10,
+    "scopeTopicIds": [
+      "phy12-t01",
+      "phy12-t02",
+      "phy12-t03",
+      "phy12-t04"
+    ],
+    "topicWeights": {
+      "phy12-t02": 0.15,
+      "phy12-t04": 0.25,
+      "phy12-t01": 0.225,
+      "phy12-t03": 0.375
+    },
+    "outcomeIds": [
+      "out-phy12-m1-01",
+      "out-phy12-m1-02",
+      "out-phy12-m1-05",
+      "out-phy12-m2-02",
+      "out-phy12-m2-04",
+      "out-phy12-m2-05",
+      "out-phy12-m3-02",
+      "out-phy12-m3-03",
+      "out-phy12-m3-04",
+      "out-phy12-m3-05",
+      "out-phy12-m3-06",
+      "out-phy12-m4-01",
+      "out-phy12-m4-02",
+      "out-phy12-m4-03",
+      "out-phy12-m4-04"
+    ],
+    "competencyWeights": {
+      "physical_cognition": 0.35,
+      "physical_application": 0.65
+    },
+    "difficultyWeights": {
+      "easy": 0.3,
+      "medium": 0.45,
+      "hard": 0.25
+    },
+    "sections": [
+      {
+        "id": "mcq",
+        "title": "Phần I. Trắc nghiệm nhiều lựa chọn",
+        "itemCount": 18,
+        "points": 4.5,
+        "responseType": "multiple_choice"
+      },
+      {
+        "id": "tf",
+        "title": "Phần II. Trắc nghiệm Đúng/Sai",
+        "itemCount": 4,
+        "points": 4,
+        "responseType": "true_false_cluster"
+      },
+      {
+        "id": "short",
+        "title": "Phần III. Trả lời ngắn",
+        "itemCount": 6,
+        "points": 1.5,
+        "responseType": "short_answer"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "phy12-hp-2026-tt2-q01",
+      "subjectId": "physics",
+      "topicId": "phy12-t02",
+      "questionTypeId": "phy12-qt10",
+      "content": "Để quả trứng đã luộc chín và bóc vỏ lọt được vào miệng một chiếc bình thuỷ tinh nhỏ, bạn An đã tráng qua bình bằng nước nóng rồi đổ ra ngoài và đặt quả trứng thật khít miệng bình để ngăn không cho không khí ra, vào bình. Bỏ qua sự dãn nở vì nhiệt của bình, sau một khoảng thời gian ngắn quả trứng tự chui vào bình. Quá trình biến đổi trạng thái của khí trong bình từ khi đặt trứng lên miệng bình (đã tráng nước nóng) đến khi trứng bắt đầu di chuyển có thể coi là quá trình",
+      "options": [
+        "A. đẳng áp.",
+        "B. đẳng tích.",
+        "C. không phải là đẳng quá trình.",
+        "D. đẳng nhiệt."
+      ],
+      "responseType": "single_choice",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Hải Phòng",
+      "year": 2026,
+      "correctAnswer": "B",
+      "acceptedAnswers": [
+        "B",
+        "b"
+      ],
+      "validatorType": "choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "out-phy12-m2-04"
+      ],
+      "competency": "physical_cognition",
+      "cognitiveLevel": "remembering",
+      "estimatedSeconds": 40
+    },
+    {
+      "id": "phy12-hp-2026-tt2-q02",
+      "subjectId": "physics",
+      "topicId": "phy12-t04",
+      "questionTypeId": "phy12-qt21",
+      "content": "Vật liệu nào sau đây là hiệu quả nhất khi được sử dụng để che chắn phóng xạ $\\gamma$?",
+      "options": [
+        "A. Nhôm.",
+        "B. Chì.",
+        "C. Gỗ.",
+        "D. Giấy."
+      ],
+      "responseType": "single_choice",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Hải Phòng",
+      "year": 2026,
+      "correctAnswer": "B",
+      "acceptedAnswers": [
+        "B",
+        "b"
+      ],
+      "validatorType": "choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "out-phy12-m4-04"
+      ],
+      "competency": "physical_cognition",
+      "cognitiveLevel": "remembering",
+      "estimatedSeconds": 40
+    },
+    {
+      "id": "phy12-hp-2026-tt2-q03",
+      "subjectId": "physics",
+      "topicId": "phy12-t01",
+      "questionTypeId": "phy12-qt01",
+      "content": "Đá khô (dry ice) là tên gọi của carbon dioxide ở dạng đóng băng (thể rắn). Ở điều kiện áp suất khí quyển, đá khô gặp nước sẽ chuyển sang thể khí. Người ta ứng dụng hiện tượng này của đá khô để tạo khói trong tổ chức sự kiện, giải trí, ăn uống,… Quá trình đá khô biến mất không để lại chất lỏng gọi là sự chuyển thể nào sau đây?",
+      "options": [
+        "A. Sự thăng hoa.",
+        "B. Sự ngưng kết.",
+        "C. Sự nóng chảy.",
+        "D. Sự hóa hơi."
+      ],
+      "responseType": "single_choice",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Hải Phòng",
+      "year": 2026,
+      "correctAnswer": "A",
+      "acceptedAnswers": [
+        "A",
+        "a"
+      ],
+      "validatorType": "choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "out-phy12-m1-01"
+      ],
+      "competency": "physical_cognition",
+      "cognitiveLevel": "remembering",
+      "estimatedSeconds": 40
+    },
+    {
+      "id": "phy12-hp-2026-tt2-q04",
+      "subjectId": "physics",
+      "topicId": "phy12-t02",
+      "questionTypeId": "phy12-qt08",
+      "content": "Trong quá trình hít vào, để không khí có thể tràn từ môi trường vào phổi, cơ thể người phải thực hiện một bước trung gian là hạ thấp áp suất khí trong phổi xuống dưới áp suất khí quyển. Giả sử tại một thời điểm, phổi đang chứa $6000\\text{ ml}$ khí ở áp suất $1\\text{ atm}$. Nếu người giữ mũi và miệng đóng lại, các cơ hô hấp giãn ra làm thể tích khoang ngực tăng thêm $500\\text{ ml}$ thì áp suất trong phổi lúc đó là bao nhiêu? Xem nhiệt độ không khí không đổi.",
+      "options": [
+        "A. $0{,}92\\text{ atm}$",
+        "B. $1{,}2\\text{ atm}$",
+        "C. $1{,}08\\text{ atm}$",
+        "D. $0{,}85\\text{ atm}$"
+      ],
+      "responseType": "single_choice",
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "Hải Phòng",
+      "year": 2026,
+      "correctAnswer": "A",
+      "acceptedAnswers": [
+        "A",
+        "a"
+      ],
+      "validatorType": "choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "out-phy12-m2-02"
+      ],
+      "competency": "physical_application",
+      "cognitiveLevel": "understanding",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "phy12-hp-2026-tt2-q05",
+      "subjectId": "physics",
+      "topicId": "phy12-t03",
+      "questionTypeId": "phy12-qt17",
+      "content": "Trong hình vẽ bên cho biết một cảnh sát giao thông đang dùng súng bắn tốc độ Rađa để kiểm tra tốc độ của các phương tiện giao thông trên đường. Sóng phát ra từ súng truyền đi theo hướng Bắc sang Nam. Ở thời điểm $t$, tại một điểm $M$ trên đường truyền sóng vectơ cảm ứng từ $\\vec{B}$ có hướng thẳng đứng từ dưới lên trên thì vectơ cường độ điện trường $\\vec{E}$ có hướng",
+      "media": [
+        {
+          "id": "phy12-hp-2026-tt2-q05-q05-radar-gun",
+          "type": "diagram",
+          "src": "exams/grade12/physics/phy12-hp-2026-tt2/diagrams/q05-radar-gun.webp",
+          "alt": "Cảnh sát giao thông sử dụng súng bắn tốc độ Rađa trên đường",
+          "caption": "Súng bắn tốc độ Rađa phát sóng điện từ",
+          "width": 222,
+          "height": 147
+        }
+      ],
+      "options": [
+        "A. từ đông sang tây.",
+        "B. từ trên xuống dưới.",
+        "C. từ dưới lên trên.",
+        "D. từ tây sang đông."
+      ],
+      "responseType": "single_choice",
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "Hải Phòng",
+      "year": 2026,
+      "correctAnswer": "D",
+      "acceptedAnswers": [
+        "D",
+        "d"
+      ],
+      "validatorType": "choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "out-phy12-m3-06"
+      ],
+      "competency": "physical_application",
+      "cognitiveLevel": "understanding",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "phy12-hp-2026-tt2-q06",
+      "subjectId": "physics",
+      "topicId": "phy12-t04",
+      "questionTypeId": "phy12-qt20",
+      "content": "Chất phóng xạ $X$ có hằng số phóng xạ $\\lambda$. Ban đầu ($t = 0$), một mẫu có $N_0$ hạt nhân $X$. Tại thời điểm $t$, số hạt nhân $X$ còn lại trong mẫu là",
+      "options": [
+        "A. $N = N_0 \\lambda^{-et}$.",
+        "B. $N = N_0 e^{-\\lambda t}$.",
+        "C. $N = N_0 e^{\\lambda t}$.",
+        "D. $N = N_0 \\lambda^{et}$."
+      ],
+      "responseType": "single_choice",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Hải Phòng",
+      "year": 2026,
+      "correctAnswer": "B",
+      "acceptedAnswers": [
+        "B",
+        "b"
+      ],
+      "validatorType": "choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "out-phy12-m4-03"
+      ],
+      "competency": "physical_cognition",
+      "cognitiveLevel": "remembering",
+      "estimatedSeconds": 40
+    },
+    {
+      "id": "phy12-hp-2026-tt2-q07",
+      "subjectId": "physics",
+      "topicId": "phy12-t01",
+      "questionTypeId": "phy12-qt01",
+      "content": "Vào mùa hè, nước trong hồ thường lạnh hơn không khí. Ví dụ, nước trong hồ bơi có thể ở $23^\\circ\\text{C}$ trong khi nhiệt độ không khí là $27^\\circ\\text{C}$. Mặc dù không khí ấm hơn nhưng bạn vẫn cảm thấy lạnh khi ra khỏi nước. Điều này được giải thích là do",
+      "options": [
+        "A. nước trên da bạn đã bay hơi.",
+        "B. trong không khí có hơi nước.",
+        "C. hơi nước trong không khí bị ngưng tụ trên da bạn.",
+        "D. nước cách nhiệt tốt hơn không khí."
+      ],
+      "responseType": "single_choice",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Hải Phòng",
+      "year": 2026,
+      "correctAnswer": "A",
+      "acceptedAnswers": [
+        "A",
+        "a"
+      ],
+      "validatorType": "choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "out-phy12-m1-01"
+      ],
+      "competency": "physical_cognition",
+      "cognitiveLevel": "remembering",
+      "estimatedSeconds": 40
+    },
+    {
+      "id": "phy12-hp-2026-tt2-q08",
+      "subjectId": "physics",
+      "topicId": "phy12-t02",
+      "questionTypeId": "phy12-qt10",
+      "content": "Một lượng khí lí tưởng có khối lượng $m$, số mol $n$, khối lượng mol $M$, áp suất $p$, thể tích $V$ và nhiệt độ tuyệt đối $T$. Phương trình Clapeyron viết cho khối lượng khí này là",
+      "options": [
+        "A. $pV = \\dfrac{n}{M}RT$",
+        "B. $pV = MRT$",
+        "C. $pV = nRT$",
+        "D. $pV = mRT$"
+      ],
+      "responseType": "single_choice",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Hải Phòng",
+      "year": 2026,
+      "correctAnswer": "C",
+      "acceptedAnswers": [
+        "C",
+        "c"
+      ],
+      "validatorType": "choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "out-phy12-m2-04"
+      ],
+      "competency": "physical_cognition",
+      "cognitiveLevel": "remembering",
+      "estimatedSeconds": 40
+    },
+    {
+      "id": "phy12-hp-2026-tt2-q09",
+      "subjectId": "physics",
+      "topicId": "phy12-t03",
+      "questionTypeId": "phy12-qt13",
+      "content": "Kích thích từ trường xuyên sọ (Transcranial Magnetic Stimulation, viết tắt là TMS) là một phương pháp điều trị kích thích não bộ không xâm lấn, sử dụng từ trường để tác động lên một số vùng nhất định trong não có liên quan đến các tình trạng như trầm cảm và điều chỉnh cảm xúc. Trong phương pháp điều trị TMS, cuộn dây từ trường được sử dụng để tạo ra một từ trường mạnh mẽ và ngắn hạn, xuyên qua da và sọ mà không gây ra sự suy giảm đáng kể. Khi cuộn dây này được kích hoạt, nó sẽ tạo ra một dòng điện trong các mô thần kinh, kích thích các tế bào thần kinh tại các vùng cụ thể của não. Khi một vòng dây TMS được kích hoạt, nó tạo ra từ trường có độ lớn cảm ứng từ $1{,}8\\text{ T}$, từ trường này gây ra cho dây thần kinh có chiều dài $2\\text{ mm}$ một dòng điện cảm ứng $2{,}5\\text{ mA}$. Độ lớn lực từ lớn nhất do từ trường của vòng dây TMS tác dụng lên dây thần kinh trên là",
+      "options": [
+        "A. $9\\text{ N}$.",
+        "B. $9\\cdot 10^{-3}\\text{ N}$.",
+        "C. $9\\cdot 10^{-6}\\text{ N}$.",
+        "D. $0{,}09\\text{ N}$."
+      ],
+      "responseType": "single_choice",
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "Hải Phòng",
+      "year": 2026,
+      "correctAnswer": "C",
+      "acceptedAnswers": [
+        "C",
+        "c"
+      ],
+      "validatorType": "choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "out-phy12-m3-02"
+      ],
+      "competency": "physical_application",
+      "cognitiveLevel": "understanding",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "phy12-hp-2026-tt2-q10",
+      "subjectId": "physics",
+      "topicId": "phy12-t04",
+      "questionTypeId": "phy12-qt19",
+      "content": "Hình bên là đồ thị đơn giản hoá phân bố năng lượng liên kết riêng $E_{\\text{lkr}}$ theo số khối $A$ của hạt nhân. Từ đồ thị cho biết hạt nhân nào bền vững nhất trong các hạt nhân sau: $^{63}_{29}\\text{Cu}$, $^{238}_{92}\\text{U}$, $^{206}_{82}\\text{Pb}$, $^{4}_{2}\\text{He}$.",
+      "media": [
+        {
+          "id": "phy12-hp-2026-tt2-q10-q10-binding-energy-graph",
+          "type": "diagram",
+          "src": "exams/grade12/physics/phy12-hp-2026-tt2/diagrams/q10-binding-energy-graph.webp",
+          "alt": "Đồ thị phân bố năng lượng liên kết riêng E_lkr theo số khối A của hạt nhân",
+          "caption": "Đồ thị E_lkr(A) đạt cực đại quanh vùng số khối trung bình 50–80",
+          "width": 266,
+          "height": 170
+        }
+      ],
+      "options": [
+        "A. $^{206}_{82}\\text{Pb}$.",
+        "B. $^{238}_{92}\\text{U}$.",
+        "C. $^{4}_{2}\\text{He}$.",
+        "D. $^{63}_{29}\\text{Cu}$."
+      ],
+      "responseType": "single_choice",
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "Hải Phòng",
+      "year": 2026,
+      "correctAnswer": "D",
+      "acceptedAnswers": [
+        "D",
+        "d"
+      ],
+      "validatorType": "choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "out-phy12-m4-02"
+      ],
+      "competency": "physical_cognition",
+      "cognitiveLevel": "understanding",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "phy12-hp-2026-tt2-q11",
+      "subjectId": "physics",
+      "topicId": "phy12-t04",
+      "questionTypeId": "phy12-qt18",
+      "content": "Trong hạt nhân nguyên tử sắt $^{56}_{26}\\text{Fe}$ có bao nhiêu neutron?",
+      "options": [
+        "A. $56$ neutron.",
+        "B. $82$ neutron.",
+        "C. $26$ neutron.",
+        "D. $30$ neutron."
+      ],
+      "responseType": "single_choice",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Hải Phòng",
+      "year": 2026,
+      "correctAnswer": "D",
+      "acceptedAnswers": [
+        "D",
+        "d"
+      ],
+      "validatorType": "choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "out-phy12-m4-01"
+      ],
+      "competency": "physical_cognition",
+      "cognitiveLevel": "remembering",
+      "estimatedSeconds": 40
+    },
+    {
+      "id": "phy12-hp-2026-tt2-q12",
+      "subjectId": "physics",
+      "topicId": "phy12-t01",
+      "questionTypeId": "phy12-qt01",
+      "content": "Sương muối là hiện tượng thời tiết cực đoan, gây ảnh hưởng đến quá trình sinh trưởng và phát triển của cây trồng. Khi nhiệt độ của hơi nước trong không khí giảm đột ngột xuống dưới $0^\\circ\\text{C}$, hơi nước chuyển từ thể khí sang thể rắn mà không qua thể lỏng. Quá trình chuyển thể này gọi là",
+      "options": [
+        "A. sự ngưng tụ.",
+        "B. sự thăng hoa.",
+        "C. sự nóng chảy.",
+        "D. sự ngưng kết."
+      ],
+      "responseType": "single_choice",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Hải Phòng",
+      "year": 2026,
+      "correctAnswer": "D",
+      "acceptedAnswers": [
+        "D",
+        "d"
+      ],
+      "validatorType": "choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "out-phy12-m1-01"
+      ],
+      "competency": "physical_cognition",
+      "cognitiveLevel": "remembering",
+      "estimatedSeconds": 40
+    },
+    {
+      "id": "phy12-hp-2026-tt2-q13",
+      "subjectId": "physics",
+      "topicId": "phy12-t04",
+      "questionTypeId": "phy12-qt21",
+      "content": "Phát biểu nào sau đây về phản ứng nhiệt hạch là **sai**?",
+      "options": [
+        "A. Phản ứng nhiệt hạch toả năng lượng.",
+        "B. Phản ứng nhiệt hạch xảy ra ở nhiệt độ rất cao, cỡ hàng trăm triệu độ.",
+        "C. Phản ứng nhiệt hạch là quá trình tổng hợp các hạt nhân trung bình thành các hạt nhân nặng hơn.",
+        "D. Phản ứng nhiệt hạch là nguồn gốc năng lượng của Mặt Trời và các ngôi sao."
+      ],
+      "responseType": "single_choice",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Hải Phòng",
+      "year": 2026,
+      "correctAnswer": "C",
+      "acceptedAnswers": [
+        "C",
+        "c"
+      ],
+      "validatorType": "choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "out-phy12-m4-04"
+      ],
+      "competency": "physical_cognition",
+      "cognitiveLevel": "remembering",
+      "estimatedSeconds": 40
+    },
+    {
+      "id": "phy12-hp-2026-tt2-q14",
+      "subjectId": "physics",
+      "topicId": "phy12-t03",
+      "questionTypeId": "phy12-qt16",
+      "content": "Sạc không dây được ứng dụng để sạc pin điện thoại có nguyên tắc hoạt động dựa trên hiện tượng cảm ứng điện từ. Khi sạc pin chỉ cần đặt điện thoại lên đĩa sạc đã kết nối nguồn điện như hình. Tương tự như máy biến áp, loại sạc này cũng có cuộn dây sơ cấp và cuộn dây thứ cấp. Hai cuộn dây này gồm",
+      "media": [
+        {
+          "id": "phy12-hp-2026-tt2-q14-q14-wireless-charger",
+          "type": "diagram",
+          "src": "exams/grade12/physics/phy12-hp-2026-tt2/diagrams/q14-wireless-charger.webp",
+          "alt": "Điện thoại đặt lên đĩa sạc không dây",
+          "caption": "Truyền năng lượng cảm ứng giữa đĩa sạc và điện thoại",
+          "width": 200,
+          "height": 177
+        }
+      ],
+      "options": [
+        "A. cuộn sơ cấp ở trong đĩa sạc và thứ cấp ở trong điện thoại.",
+        "B. cuộn sơ cấp và thứ cấp cùng ở trong điện thoại.",
+        "C. cuộn sơ cấp và thứ cấp cùng ở trong đĩa sạc.",
+        "D. cuộn sơ cấp ở trong điện thoại và thứ cấp trong đĩa sạc."
+      ],
+      "responseType": "single_choice",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Hải Phòng",
+      "year": 2026,
+      "correctAnswer": "A",
+      "acceptedAnswers": [
+        "A",
+        "a"
+      ],
+      "validatorType": "choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "out-phy12-m3-05"
+      ],
+      "competency": "physical_cognition",
+      "cognitiveLevel": "remembering",
+      "estimatedSeconds": 40
+    },
+    {
+      "id": "phy12-hp-2026-tt2-q15",
+      "subjectId": "physics",
+      "topicId": "phy12-t03",
+      "questionTypeId": "phy12-qt16",
+      "content": "Máy biến áp là thiết bị",
+      "options": [
+        "A. biến đổi điện áp xoay chiều cả về độ lớn và tần số dòng điện.",
+        "B. biến đổi điện áp xoay chiều nhưng không làm thay đổi tần số dòng điện.",
+        "C. biến đổi hiệu điện thế của dòng điện không đổi.",
+        "D. không tiêu thụ điện năng chỉ chuyển hóa điện áp của dòng điện xoay chiều."
+      ],
+      "responseType": "single_choice",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Hải Phòng",
+      "year": 2026,
+      "correctAnswer": "B",
+      "acceptedAnswers": [
+        "B",
+        "b"
+      ],
+      "validatorType": "choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "out-phy12-m3-05"
+      ],
+      "competency": "physical_cognition",
+      "cognitiveLevel": "remembering",
+      "estimatedSeconds": 40
+    },
+    {
+      "id": "phy12-hp-2026-tt2-q16",
+      "subjectId": "physics",
+      "topicId": "phy12-t02",
+      "questionTypeId": "phy12-qt11",
+      "content": "Nếu cùng một lượng khí nitrogen và oxygen được giữ ở cùng một nhiệt độ, so sánh tốc độ căn quân phương của các phân tử khí, ta thấy",
+      "options": [
+        "A. tốc độ căn quân phương của chúng bằng nhau vì động năng tịnh tiến trung bình của chúng bằng nhau.",
+        "B. tốc độ căn quân phương của oxygen lớn hơn vì khối lượng phân tử của oxygen lớn hơn.",
+        "C. không thể so sánh được vì chưa biết áp suất của mỗi khí.",
+        "D. tốc độ căn quân phương của nitrogen lớn hơn vì khối lượng phân tử của nitrogen nhỏ hơn."
+      ],
+      "responseType": "single_choice",
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "Hải Phòng",
+      "year": 2026,
+      "correctAnswer": "D",
+      "acceptedAnswers": [
+        "D",
+        "d"
+      ],
+      "validatorType": "choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "out-phy12-m2-05"
+      ],
+      "competency": "physical_cognition",
+      "cognitiveLevel": "understanding",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "phy12-hp-2026-tt2-q17",
+      "subjectId": "physics",
+      "topicId": "phy12-t01",
+      "questionTypeId": "phy12-qt02",
+      "content": "Ngày xưa để tạo ra lửa, người xưa thường dùng hai vật liệu khô, thường là gỗ, để tạo ma sát mạnh, làm nóng lên đến mức làm cháy các mẫu gỗ nhỏ tạo thành các tàn lửa. Có hai kỹ thuật chính:\n− Dùi xoay tay: Dùng một que gỗ cứng xoay nhanh trong một lỗ trên miếng gỗ mềm hơn.\n− Cách thứ hai dùng cung khoan lửa: Dùng một cây cung nhỏ buộc dây cung quanh que gỗ, rồi kéo qua lại để que xoay nhanh và ổn định hơn.\nSau khi có tàn lửa, họ thổi nhẹ vào bùi nhùi (cỏ khô, vỏ cây, mùn cưa) để nhóm thành lửa thật. Cách tạo ra lửa bằng cách này là quá trình",
+      "options": [
+        "A. thực hiện công làm toả nhiệt và biến đổi nội năng.",
+        "B. thực hiện công làm biến đổi nội năng và phát ra điện năng.",
+        "C. truyền nhiệt và thực hiện công để biến đổi nội năng.",
+        "D. truyền nhiệt làm sinh công và biến đổi nội năng."
+      ],
+      "responseType": "single_choice",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Hải Phòng",
+      "year": 2026,
+      "correctAnswer": "A",
+      "acceptedAnswers": [
+        "A",
+        "a"
+      ],
+      "validatorType": "choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "out-phy12-m1-02"
+      ],
+      "competency": "physical_cognition",
+      "cognitiveLevel": "remembering",
+      "estimatedSeconds": 40
+    },
+    {
+      "id": "phy12-hp-2026-tt2-q18",
+      "subjectId": "physics",
+      "topicId": "phy12-t03",
+      "questionTypeId": "phy12-qt15",
+      "content": "Trong đàn guitar điện, pickup là một thiết bị cảm biến âm thanh được lắp đặt trên cây đàn guitar, giúp chuyển đổi các dao động của dây đàn thành tín hiệu điện. Tín hiệu này sau đó được truyền đến ampli hoặc hệ thống âm thanh để phát ra âm thanh từ đàn guitar. Xét một cuộn dây của bộ thu có $310$ vòng và diện tích mỗi vòng là $5\\text{ cm}^2$. Khi dây đàn dao động, từ trường biến thiên với tần số $440\\text{ Hz}$ và cảm ứng từ có độ lớn $0{,}02\\text{ T}$. Suất điện động cảm ứng cực đại trong cuộn dây của bộ thu khi dây đàn dao động có độ lớn bằng:",
+      "media": [
+        {
+          "id": "phy12-hp-2026-tt2-q18-q18-guitar-pickup",
+          "type": "diagram",
+          "src": "exams/grade12/physics/phy12-hp-2026-tt2/diagrams/q18-guitar-pickup.webp",
+          "alt": "Thiết bị thu tín hiệu pickup lắp trên đàn guitar",
+          "caption": "Bộ thu pickup chuyển dao động dây đàn thành tín hiệu điện",
+          "width": 185,
+          "height": 150
+        }
+      ],
+      "options": [
+        "A. $8{,}57\\text{ V}$",
+        "B. $4{,}29\\text{ V}$",
+        "C. $2{,}73\\text{ V}$",
+        "D. $6{,}06\\text{ V}$"
+      ],
+      "responseType": "single_choice",
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "Hải Phòng",
+      "year": 2026,
+      "correctAnswer": "A",
+      "acceptedAnswers": [
+        "A",
+        "a"
+      ],
+      "validatorType": "choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "out-phy12-m3-04"
+      ],
+      "competency": "physical_application",
+      "cognitiveLevel": "understanding",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "phy12-hp-2026-tt2-q19",
+      "subjectId": "physics",
+      "topicId": "phy12-t03",
+      "questionTypeId": "phy12-qt14",
+      "content": "Khung dây gồm $200$ vòng, có điện trở $r = 1\\ \\Omega$, phần diện tích khung dây được đặt trong từ trường vuông góc với mặt phẳng trang giấy và hướng vào trong (như hình vẽ bên) là $0{,}3\\text{ m}^2$. Độ lớn cảm ứng từ thay đổi theo thời gian theo biểu thức: $B = 0{,}05t$ ($B$ tính theo T; $t$ tính theo s). Khung dây mắc với điện trở $R = 5\\ \\Omega$ nằm trong bình cách nhiệt nằm ngang có thể tích bình là $2{,}0$ lít (ở miệng bình có vòng chặn). Piston nhẹ bịt kín một khối khí lí tưởng trong bình và có thể chuyển động không ma sát với thành bình. Bỏ qua thể tích của điện trở và dây dẫn bên trong bình.\nLúc đầu $t = 0$, piston đứng yên ở vị trí chính giữa của bình, áp suất khí quyển là $10^5\\text{ Pa}$ và nhiệt độ khí là $280\\text{ K}$.\nKể từ $t = 0$, khí được làm nóng từ từ và piston chuyển động chậm. Tại $t = \\tau$, piston dừng lại khi vừa chạm vào vòng chặn, nội năng của khí trong bình tăng thêm $100\\text{ J}$ và nhiệt độ khí trong bình là $T$. Coi toàn bộ nhiệt lượng do $R$ tỏa ra được khí hấp thụ.",
+      "media": [
+        {
+          "id": "phy12-hp-2026-tt2-q19-tf01-coil-piston",
+          "type": "diagram",
+          "src": "exams/grade12/physics/phy12-hp-2026-tt2/diagrams/tf01-coil-piston.webp",
+          "alt": "Khung dây tròn đặt trong từ trường B hướng vào trong nối với điện trở R trong xilanh có khí lý tưởng, piston và vòng chặn",
+          "caption": "Hệ khung dây cảm ứng cấp nhiệt cho khí lí tưởng qua điện trở R",
+          "width": 492,
+          "height": 248
+        }
+      ],
+      "difficulty": "hard",
+      "sourceType": "official_exam",
+      "province": "Hải Phòng",
+      "year": 2026,
+      "responseType": "true_false_cluster",
+      "points": 1,
+      "outcomeIds": [
+        "out-phy12-m3-03"
+      ],
+      "competency": "physical_application",
+      "cognitiveLevel": "applying",
+      "estimatedSeconds": 180,
+      "correctAnswer": "a: Đ; b: S; c: Đ; d: S",
+      "acceptedAnswers": [
+        "a: Đ; b: S; c: Đ; d: S",
+        "ĐSĐS",
+        "DSDS"
+      ],
+      "validatorType": "exact",
+      "answerSchema": {
+        "type": "true-false-cluster",
+        "proofImageRequired": false,
+        "autoCheckMode": "exact",
+        "scoringMode": "per_field",
+        "fieldWeights": {
+          "a": 1,
+          "b": 1,
+          "c": 1,
+          "d": 1
+        },
+        "fields": [
+          {
+            "key": "a",
+            "label": "a) Tại $t = 200\\text{ s}$, áp suất của khí trong bình là $P' = 1{,}25\\cdot 10^5\\text{ Pa}$.",
+            "valueType": "choice",
+            "required": true
+          },
+          {
+            "key": "b",
+            "label": "b) Giá trị $T = 500\\text{ K}$.",
+            "valueType": "choice",
+            "required": true
+          },
+          {
+            "key": "c",
+            "label": "c) Độ lớn cường độ dòng điện cảm ứng chạy qua mạch là $0{,}5\\text{ A}$.",
+            "valueType": "choice",
+            "required": true
+          },
+          {
+            "key": "d",
+            "label": "d) Dòng điện cảm ứng chạy trong phần vòng dây tròn cùng chiều kim đồng hồ.",
+            "valueType": "choice",
+            "required": true
+          }
+        ]
+      },
+      "correctFinalAnswer": {
+        "a": "Đ",
+        "b": "S",
+        "c": "Đ",
+        "d": "S"
+      },
+      "acceptedFinalAnswers": [
+        {
+          "a": "Đ",
+          "b": "S",
+          "c": "Đ",
+          "d": "S"
+        },
+        {
+          "a": "D",
+          "b": "S",
+          "c": "D",
+          "d": "S"
+        }
+      ]
+    },
+    {
+      "id": "phy12-hp-2026-tt2-q20",
+      "subjectId": "physics",
+      "topicId": "phy12-t01",
+      "questionTypeId": "phy12-qt05",
+      "content": "Ở Việt Nam, tại một số thành phố, trà đá vỉa hè là một thói quen trong đời sống thường ngày của nhiều người. Người bán thường pha trà bằng cách cho trà vào ấm, rót nước sôi vào, để trà ngấm trong vài phút rồi đặt ấm vào bình giữ nhiệt. Khi có khách, họ sẽ rót trà vào cốc, thêm nước đá, mang đến một cốc trà thơm ngon để khách thưởng thức.",
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "Hải Phòng",
+      "year": 2026,
+      "responseType": "true_false_cluster",
+      "points": 1,
+      "outcomeIds": [
+        "out-phy12-m1-05"
+      ],
+      "competency": "physical_application",
+      "cognitiveLevel": "understanding",
+      "estimatedSeconds": 180,
+      "correctAnswer": "a: Đ; b: S; c: Đ; d: S",
+      "acceptedAnswers": [
+        "a: Đ; b: S; c: Đ; d: S",
+        "ĐSĐS",
+        "DSDS"
+      ],
+      "validatorType": "exact",
+      "answerSchema": {
+        "type": "true-false-cluster",
+        "proofImageRequired": false,
+        "autoCheckMode": "exact",
+        "scoringMode": "per_field",
+        "fieldWeights": {
+          "a": 1,
+          "b": 1,
+          "c": 1,
+          "d": 1
+        },
+        "fields": [
+          {
+            "key": "a",
+            "label": "a) Nước đá nổi trong cốc trà chứng tỏ nước đá có khối lượng riêng nhỏ hơn nước.",
+            "valueType": "choice",
+            "required": true
+          },
+          {
+            "key": "b",
+            "label": "b) Sau một thời gian thả nước đá vào cốc, ta thấy bên ngoài cốc có nước bám vào thành cốc. Hiện tượng này là do nước thẩm thấu từ bên trong ra bên ngoài thành cốc.",
+            "valueType": "choice",
+            "required": true
+          },
+          {
+            "key": "c",
+            "label": "c) Một viên nước đá trước khi bỏ vào cốc trà có khối lượng $35\\text{ g}$, nhiệt độ $-5^\\circ\\text{C}$. Cho biết nhiệt dung riêng của nước đá là $1800\\text{ J/(kg}\\cdot\\text{K)}$; nhiệt nóng chảy riêng của nước đá là $3{,}4\\cdot 10^5\\text{ J/kg}$. Nhiệt lượng cần cung cấp cho một viên nước đá nóng chảy hoàn toàn ở nhiệt độ nóng chảy $0^\\circ\\text{C}$ là $12215\\text{ J}$.",
+            "valueType": "choice",
+            "required": true
+          },
+          {
+            "key": "d",
+            "label": "d) Nước đá truyền nhiệt lượng cho nước trà làm nước trà mát lạnh.",
+            "valueType": "choice",
+            "required": true
+          }
+        ]
+      },
+      "correctFinalAnswer": {
+        "a": "Đ",
+        "b": "S",
+        "c": "Đ",
+        "d": "S"
+      },
+      "acceptedFinalAnswers": [
+        {
+          "a": "Đ",
+          "b": "S",
+          "c": "Đ",
+          "d": "S"
+        },
+        {
+          "a": "D",
+          "b": "S",
+          "c": "D",
+          "d": "S"
+        }
+      ]
+    },
+    {
+      "id": "phy12-hp-2026-tt2-q21",
+      "subjectId": "physics",
+      "topicId": "phy12-t03",
+      "questionTypeId": "phy12-qt13",
+      "content": "Trong y học, để chẩn đoán các bệnh lý về mạch máu như: phát hiện tắc nghẽn hoặc hẹp động mạch, người ta sử dụng máy đo lưu lượng máu điện từ (Electromagnetic Blood Flowmeter). Cấu tạo của máy gồm hai thành phần chính: cuộn dây tạo ra từ trường đều vuông góc với dòng chảy của mạch máu; hai điện cực được gắn ở hai vị trí tiếp xúc với mô xung quanh mạch máu để đo hiệu điện thế cảm ứng. Trong máu chứa nhiều ion và các hạt tích điện, nên khi máu chảy, các ion này di chuyển trong từ trường đều chịu tác dụng của lực từ có độ lớn $F = |q|vB$, có phương vuông góc với cảm ứng từ $\\vec{B}$ và với vận tốc $\\vec{v}$ của các hạt. Lực này làm cho các hạt điện tích dương và âm bị lệch về hai phía đối diện của thành mạch máu.\nĐiều này tạo ra một hiệu điện thế cảm ứng giữa hai điện cực đặt tại thành mạch và được xác định nhờ biểu thức $U = B\\cdot v\\cdot d$, với $d$ là đường kính của mạch máu.",
+      "media": [
+        {
+          "id": "phy12-hp-2026-tt2-q21-tf03-blood-flowmeter",
+          "type": "diagram",
+          "src": "exams/grade12/physics/phy12-hp-2026-tt2/diagrams/tf03-blood-flowmeter.webp",
+          "alt": "Sơ đồ nguyên lí máy đo lưu lượng máu điện từ gồm mạch máu đặt trong từ trường B, hai điện cực và vôn kế",
+          "caption": "Nguyên lí tạo hiệu điện thế cảm ứng của máy đo lưu lượng máu điện từ",
+          "width": 369,
+          "height": 137
+        }
+      ],
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "Hải Phòng",
+      "year": 2026,
+      "responseType": "true_false_cluster",
+      "points": 1,
+      "outcomeIds": [
+        "out-phy12-m3-02"
+      ],
+      "competency": "physical_application",
+      "cognitiveLevel": "understanding",
+      "estimatedSeconds": 180,
+      "correctAnswer": "a: Đ; b: S; c: Đ; d: S",
+      "acceptedAnswers": [
+        "a: Đ; b: S; c: Đ; d: S",
+        "ĐSĐS",
+        "DSDS"
+      ],
+      "validatorType": "exact",
+      "answerSchema": {
+        "type": "true-false-cluster",
+        "proofImageRequired": false,
+        "autoCheckMode": "exact",
+        "scoringMode": "per_field",
+        "fieldWeights": {
+          "a": 1,
+          "b": 1,
+          "c": 1,
+          "d": 1
+        },
+        "fields": [
+          {
+            "key": "a",
+            "label": "a) Ưu điểm của máy đo lưu lượng máu điện từ là không xâm lấn, không can thiệp trực tiếp vào mạch máu.",
+            "valueType": "choice",
+            "required": true
+          },
+          {
+            "key": "b",
+            "label": "b) Dưới tác dụng của từ trường, các hạt điện tích trong mạch máu không bị đổi hướng chỉ bị tăng tốc.",
+            "valueType": "choice",
+            "required": true
+          },
+          {
+            "key": "c",
+            "label": "c) Nếu mạch máu ở động mạch chủ của một bệnh nhân có đường kính $d = 20\\text{ mm}$ được đặt vào một từ trường có cảm ứng từ $B = 0{,}04\\text{ T}$ khi đó hiệu điện thế giữa hai điện cực đo được là $0{,}22\\text{ mV}$. Lưu lượng máu qua động mạch này của bệnh nhân gần đúng bằng $86{,}4\\text{ ml/s}$.",
+            "valueType": "choice",
+            "required": true
+          },
+          {
+            "key": "d",
+            "label": "d) Nếu một người bị tắc nghẽn mạch thì tốc độ dòng máu di chuyển trong từ trường giảm, các ion cắt đường sức từ một khoảng thời gian nhất định giảm, dẫn đến điện áp cảm ứng tăng.",
+            "valueType": "choice",
+            "required": true
+          }
+        ]
+      },
+      "correctFinalAnswer": {
+        "a": "Đ",
+        "b": "S",
+        "c": "Đ",
+        "d": "S"
+      },
+      "acceptedFinalAnswers": [
+        {
+          "a": "Đ",
+          "b": "S",
+          "c": "Đ",
+          "d": "S"
+        },
+        {
+          "a": "D",
+          "b": "S",
+          "c": "D",
+          "d": "S"
+        }
+      ]
+    },
+    {
+      "id": "phy12-hp-2026-tt2-q22",
+      "subjectId": "physics",
+      "topicId": "phy12-t04",
+      "questionTypeId": "phy12-qt20",
+      "content": "Tàu thăm dò không gian Galileo được phóng lên trong hành trình dài qua Sao Kim và Trái Đất vào năm 1989, với mục tiêu cuối cùng là Sao Mộc. Nguồn năng lượng của nó là $11{,}0\\text{ kg}$ đồng vị $^{238}\\text{Pu}$ (một sản phẩm phụ của quá trình sản xuất vũ khí hạt nhân). Năng lượng điện sử dụng trên tàu được tạo ra theo phương pháp nhiệt điện, mỗi hạt nhân $^{238}\\text{Pu}$ khi phân rã phóng ra hạt $\\alpha$ có động năng $5{,}59\\text{ MeV}$. Toàn bộ động năng của hạt $\\alpha$ được chuyển hóa thành nhiệt trong quá trình nó va chạm và dừng lại bên trong khối plutonium và lớp vỏ bảo vệ. Biết $^{238}\\text{Pu}$ có khối lượng mol là $238\\text{ g/mol}$ và chu kì bán rã là $87{,}7$ năm. Bỏ qua bất kì sự bổ sung năng lượng nào từ hạt nhân con. Một năm có $365$ ngày.",
+      "difficulty": "hard",
+      "sourceType": "official_exam",
+      "province": "Hải Phòng",
+      "year": 2026,
+      "responseType": "true_false_cluster",
+      "points": 1,
+      "outcomeIds": [
+        "out-phy12-m4-03"
+      ],
+      "competency": "physical_application",
+      "cognitiveLevel": "applying",
+      "estimatedSeconds": 180,
+      "correctAnswer": "a: Đ; b: S; c: S; d: Đ",
+      "acceptedAnswers": [
+        "a: Đ; b: S; c: S; d: Đ",
+        "ĐSSĐ",
+        "DSSD"
+      ],
+      "validatorType": "exact",
+      "answerSchema": {
+        "type": "true-false-cluster",
+        "proofImageRequired": false,
+        "autoCheckMode": "exact",
+        "scoringMode": "per_field",
+        "fieldWeights": {
+          "a": 1,
+          "b": 1,
+          "c": 1,
+          "d": 1
+        },
+        "fields": [
+          {
+            "key": "a",
+            "label": "a) Sau $12$ năm hoạt động, nguồn năng lượng của tàu có công suất phát nhiệt là $5{,}7\\text{ kW}$.",
+            "valueType": "choice",
+            "required": true
+          },
+          {
+            "key": "b",
+            "label": "b) Vì cùng phát ra tia phóng xạ $\\alpha$ nên để tạo ra cùng một công suất phát điện ta có thể thay thế nguồn phóng xạ $^{238}\\text{Pu}$ trên bằng nguồn phóng xạ $^{232}\\text{Th}$ (với khối lượng ban đầu như nhau) có chu kì bán rã $14{,}05$ tỷ năm.",
+            "valueType": "choice",
+            "required": true
+          },
+          {
+            "key": "c",
+            "label": "c) Tại thời điểm ban đầu, nguồn năng lượng của tàu có công suất phát nhiệt là $6{,}5\\text{ kW}$.",
+            "valueType": "choice",
+            "required": true
+          },
+          {
+            "key": "d",
+            "label": "d) Hằng số phóng xạ của $^{238}\\text{Pu}$ là $2{,}5\\cdot 10^{-10}\\text{ s}^{-1}$.",
+            "valueType": "choice",
+            "required": true
+          }
+        ]
+      },
+      "correctFinalAnswer": {
+        "a": "Đ",
+        "b": "S",
+        "c": "S",
+        "d": "Đ"
+      },
+      "acceptedFinalAnswers": [
+        {
+          "a": "Đ",
+          "b": "S",
+          "c": "S",
+          "d": "Đ"
+        },
+        {
+          "a": "D",
+          "b": "S",
+          "c": "S",
+          "d": "D"
+        }
+      ]
+    },
+    {
+      "id": "phy12-hp-2026-tt2-q23",
+      "subjectId": "physics",
+      "topicId": "phy12-t03",
+      "questionTypeId": "phy12-qt13",
+      "content": "Một đoạn dây dẫn $MN$, chiều dài $\\ell = 25{,}0\\text{ cm}$, khối lượng $m = 20{,}0\\text{ g}$, được treo bằng hai sợi dây mảnh, nhẹ, không dãn, trong một từ trường đều, sao cho đoạn dây nằm ngang. Vectơ cảm ứng từ $\\vec{B}$ thẳng đứng, hướng lên, có độ lớn là $B = 0{,}10\\text{ T}$. Lấy $g = 9{,}8\\text{ m/s}^2$. Khi có dòng điện cường độ $I = 10{,}0\\text{ A}$ chạy qua đoạn dây theo chiều từ $M$ đến $N$, ở trạng thái cân bằng, độ lớn lực căng của mỗi dây treo bằng bao nhiêu mili-niutơn ($\\text{mN}$)? (Kết quả làm tròn đến chữ số hàng đơn vị). Bỏ qua ảnh hưởng cơ học và lực từ tác dụng lên các dây nối cấp điện cho hệ thống.",
+      "media": [
+        {
+          "id": "phy12-hp-2026-tt2-q23-sa01-wire-mn",
+          "type": "diagram",
+          "src": "exams/grade12/physics/phy12-hp-2026-tt2/diagrams/sa01-wire-mn.webp",
+          "alt": "Đoạn dây dẫn MN nằm ngang treo bằng hai sợi dây trong từ trường đều B hướng thẳng đứng lên trên",
+          "caption": "Cân bằng lực tác dụng lên đoạn dây dẫn MN mang dòng điện I",
+          "width": 257,
+          "height": 196
+        }
+      ],
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "Hải Phòng",
+      "year": 2026,
+      "responseType": "short_answer",
+      "points": 0.25,
+      "outcomeIds": [
+        "out-phy12-m3-02"
+      ],
+      "competency": "physical_application",
+      "cognitiveLevel": "applying",
+      "estimatedSeconds": 120,
+      "correctAnswer": "159",
+      "acceptedAnswers": [
+        "159"
+      ],
+      "validatorType": "number"
+    },
+    {
+      "id": "phy12-hp-2026-tt2-q24",
+      "subjectId": "physics",
+      "topicId": "phy12-t01",
+      "questionTypeId": "phy12-qt05",
+      "content": "Một nhóm học sinh thực hiện thí nghiệm xác định nhiệt nóng chảy riêng của nước đá. Các bạn bố trí thí nghiệm như hình bên và tiến hành thí nghiệm qua các bước sau:\n**Bước 1**\n− Cho nước đá vào nhiệt lượng kế và hứng nước chảy ra bằng một chiếc cốc đặt trên cân, cho đến khi nước chảy ổn định đọc số chỉ của cân được giá trị $m_0$.\n− Bật đồng hồ đo thời gian, sau thời gian $t$ (giây), đọc số chỉ của cân được giá trị $m_1$.\n**Bước 2**\n− Bật biến áp nguồn.\n− Đọc số chỉ $P$ của oát kế.\n− Cho nước chảy thêm vào cốc khi đồng hồ chỉ $2t$ (giây), đọc số chỉ của cân được giá trị $m_2$.\nKết quả thí nghiệm được nhóm ghi lại ở bảng sau:\n| Đại lượng | $m_0\\text{ (kg)}$ | $m_1\\text{ (kg)}$ | $m_2\\text{ (kg)}$ | $t\\text{ (s)}$ | $P\\text{ (W)}$ |\n|---|---|---|---|---|---|\n| Kết quả đo | $5{,}00\\cdot 10^{-3}$ | $8{,}00\\cdot 10^{-3}$ | $25{,}0\\cdot 10^{-3}$ | $165$ | $30{,}0$ |\nXem điều kiện môi trường (nhiệt độ, áp suất, …) không đổi trong suốt thời gian làm thí nghiệm và điện năng tiêu thụ chuyển hóa hoàn toàn thành nhiệt lượng cung cấp cho nước đá. Bỏ qua sự bay hơi của nước. Giá trị nhiệt nóng chảy riêng của nước đá dùng trong thí nghiệm này là bao nhiêu $\\text{kJ/kg}$? (Kết quả làm tròn đến hàng đơn vị).",
+      "media": [
+        {
+          "id": "phy12-hp-2026-tt2-q24-sa02-calorimeter",
+          "type": "diagram",
+          "src": "exams/grade12/physics/phy12-hp-2026-tt2/diagrams/sa02-calorimeter.webp",
+          "alt": "Bộ thí nghiệm đo nhiệt nóng chảy riêng của nước đá gồm biến áp nguồn, oát kế, nhiệt lượng kế có dây nung, cốc hứng nước đặt trên cân và đồng hồ bấm giờ",
+          "caption": "Bố trí thí nghiệm đo nhiệt nóng chảy riêng của nước đá",
+          "width": 301,
+          "height": 178
+        }
+      ],
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "Hải Phòng",
+      "year": 2026,
+      "responseType": "short_answer",
+      "points": 0.25,
+      "outcomeIds": [
+        "out-phy12-m1-05"
+      ],
+      "competency": "physical_application",
+      "cognitiveLevel": "applying",
+      "estimatedSeconds": 120,
+      "correctAnswer": "354",
+      "acceptedAnswers": [
+        "354"
+      ],
+      "validatorType": "number"
+    },
+    {
+      "id": "phy12-hp-2026-tt2-q25",
+      "subjectId": "physics",
+      "topicId": "phy12-t03",
+      "questionTypeId": "phy12-qt14",
+      "content": "Một dây dẫn có tiết diện ngang $1{,}2\\text{ mm}^2$, điện trở suất $1{,}7\\cdot 10^{-8}\\ \\Omega\\cdot\\text{m}$ được uốn thành nửa vòng tròn tâm $O$ có bán kính $24\\text{ cm}$ như hình vẽ. Hai đoạn dây dẫn $OM$ và $OP$ cùng loại với dây trên. Dây $OM$ cố định, dây $OP$ quay quanh $O$ sao cho $P$ luôn tiếp xúc với cung tròn. Hệ thống đặt trong từ trường đều có độ lớn cảm ứng từ $0{,}15\\text{ T}$ có hướng vuông góc với mặt phẳng chứa nửa vòng tròn. Tại thời điểm ban đầu $OP$ trùng với $OM$ và tốc độ góc tăng đều theo thời gian. Góc $\\alpha = \\widehat{POM}$ mà bán kính $OP$ quét được trong khoảng thời gian $t$ được tính theo biểu thức $\\alpha = \\sigma t^2$ với $\\sigma$ là hằng số. Biết rằng sau $0{,}2$ giây thì dòng điện cảm ứng trong mạch có giá trị cực đại. Bỏ qua điện trở tiếp xúc giữa $OP$ và vòng tròn. Giá trị cực đại của dòng điện là bao nhiêu ampe? (Kết quả làm tròn đến chữ số hàng phần mười).",
+      "media": [
+        {
+          "id": "phy12-hp-2026-tt2-q25-sa03-semicircle-opm",
+          "type": "diagram",
+          "src": "exams/grade12/physics/phy12-hp-2026-tt2/diagrams/sa03-semicircle-opm.webp",
+          "alt": "Nửa vòng tròn dẫn điện MPN tâm O bán kính OM đặt trong từ trường đều B vuông góc hướng vào trong mặt phẳng, thanh OP quay quanh O",
+          "caption": "Mạch kín hình quạt OMP khi bán kính OP quay trong từ trường đều",
+          "width": 259,
+          "height": 182
+        }
+      ],
+      "difficulty": "hard",
+      "sourceType": "official_exam",
+      "province": "Hải Phòng",
+      "year": 2026,
+      "responseType": "short_answer",
+      "points": 0.25,
+      "outcomeIds": [
+        "out-phy12-m3-03"
+      ],
+      "competency": "physical_application",
+      "cognitiveLevel": "applying",
+      "estimatedSeconds": 120,
+      "correctAnswer": "6,4",
+      "acceptedAnswers": [
+        "6,4",
+        "6.4"
+      ],
+      "validatorType": "number"
+    },
+    {
+      "id": "phy12-hp-2026-tt2-q26",
+      "subjectId": "physics",
+      "topicId": "phy12-t04",
+      "questionTypeId": "phy12-qt20",
+      "content": "Trong điều trị ung thư bằng phương pháp xạ trị áp sát liều cao (HDR), một nguồn phóng xạ Iridium-192 ($^{192}\\text{Ir}$) có chu kỳ bán rã là $73{,}8$ ngày được sử dụng để phát tia. Do nguồn phóng xạ suy giảm theo thời gian, các bác sĩ vật lý y khoa phải điều chỉnh thời gian chiếu ở mỗi phân liều.\nMột bệnh nhân có liệu trình điều trị gồm nhiều phân liều, mỗi phân liều cách nhau $1$ tuần ($7$ ngày). Ở lần chiếu đầu tiên, thời gian chiếu được chỉ định là $5{,}0$ phút. Hỏi ở lần chiếu thứ $5$, để bệnh nhân nhận được cùng một liều lượng bức xạ như lần đầu, thời gian chiếu phải là bao nhiêu phút? (Coi nguồn phóng xạ dùng trong liệu trình không bị thay thế và kết quả làm tròn đến chữ số hàng phần mười).",
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "Hải Phòng",
+      "year": 2026,
+      "responseType": "short_answer",
+      "points": 0.25,
+      "outcomeIds": [
+        "out-phy12-m4-03"
+      ],
+      "competency": "physical_application",
+      "cognitiveLevel": "applying",
+      "estimatedSeconds": 120,
+      "correctAnswer": "6,5",
+      "acceptedAnswers": [
+        "6,5",
+        "6.5"
+      ],
+      "validatorType": "number"
+    },
+    {
+      "id": "phy12-hp-2026-tt2-q27",
+      "subjectId": "physics",
+      "topicId": "phy12-t02",
+      "questionTypeId": "phy12-qt08",
+      "content": "Một xilanh nằm ngang kín hai đầu, có thể tích $V = 1{,}2$ lít, ban đầu chứa không khí ở áp suất $p_0 = 10^5\\text{ N/m}^2$. Xilanh được chia thành $2$ phần bằng nhau bởi một pittông mỏng có khối lượng $m = 100\\text{ g}$ đặt thẳng đứng. Chiều dài của xilanh là $2L = 0{,}4\\text{ m}$. Cho xilanh quay quanh một trục thẳng đứng đi qua điểm giữa của xilanh với tốc độ góc $\\omega$ không đổi. Tính $\\omega$ (theo đơn vị $\\text{rad/s}$) biết rằng khi ở trạng thái cân bằng tương đối, pittông nằm cách trục quay một đoạn $r = 0{,}1\\text{ m}$. Bỏ qua ma sát giữa pittông và xilanh, bỏ qua khối lượng của khối khí và coi nhiệt độ khí là không đổi trong suốt quá trình quay (Kết quả làm tròn đến chữ số hàng đơn vị).",
+      "difficulty": "hard",
+      "sourceType": "official_exam",
+      "province": "Hải Phòng",
+      "year": 2026,
+      "responseType": "short_answer",
+      "points": 0.25,
+      "outcomeIds": [
+        "out-phy12-m2-02"
+      ],
+      "competency": "physical_application",
+      "cognitiveLevel": "applying",
+      "estimatedSeconds": 120,
+      "correctAnswer": "200",
+      "acceptedAnswers": [
+        "200"
+      ],
+      "validatorType": "number"
+    },
+    {
+      "id": "phy12-hp-2026-tt2-q28",
+      "subjectId": "physics",
+      "topicId": "phy12-t02",
+      "questionTypeId": "phy12-qt10",
+      "content": "Ngày nay, trong ngành khí tượng, người ta dùng bóng thám không vô tuyến có mang các thiết bị cảm biến khí tượng, thiết bị vô tuyến điện và định vị toàn cầu để thu thập và gửi về các trung tâm khí tượng ở mặt đất số liệu về nhiệt độ, áp suất, độ ẩm của khí quyển, tốc độ gió; tốc độ di chuyển của các đám mây,... Vỏ bóng được làm bằng cao su tự nhiên hoặc cao su tổng hợp từ hợp chất polychloroprene. Bóng được bơm khí $\\text{H}_2$, hoặc $\\text{He}$. Tại một trạm khí tượng trên bề mặt trái đất, một bóng thám không được bơm đầy khí helium đến thể tích $30\\text{ m}^3$. Tại đây điều kiện môi trường đo được là áp suất $76\\text{ cmHg}$ và nhiệt độ $27^\\circ\\text{C}$. Sau khi thả, bóng bay lên đến độ cao mà tại đó áp suất khí quyển giảm xuống còn $7{,}6\\text{ cmHg}$ và nhiệt độ là $-54^\\circ\\text{C}$. Coi khí heli trong bóng như một khí lí tưởng. Hỏi thể tích của khí trong bóng tăng thêm bao nhiêu mét khối khi bay đến độ cao trên? (Kết quả làm tròn đến chữ số hàng đơn vị).",
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "Hải Phòng",
+      "year": 2026,
+      "responseType": "short_answer",
+      "points": 0.25,
+      "outcomeIds": [
+        "out-phy12-m2-04"
+      ],
+      "competency": "physical_application",
+      "cognitiveLevel": "applying",
+      "estimatedSeconds": 120,
+      "correctAnswer": "189",
+      "acceptedAnswers": [
+        "189"
+      ],
+      "validatorType": "number"
+    }
+  ],
+  "solutions": [
+    {
+      "id": "sol-phy12-hp-2026-tt2-q01",
+      "questionId": "phy12-hp-2026-tt2-q01",
+      "recognition": "Nhận biết đẳng quá trình của lượng khí kín khi thể tích bình không đổi.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Phân tích điều kiện biên",
+          "explanation": "Bình thuỷ tinh kín miệng nhờ quả trứng và bỏ qua sự dãn nở vì nhiệt của bình."
+        },
+        {
+          "order": 2,
+          "title": "Xác định thông số không đổi",
+          "explanation": "Từ lúc đặt trứng cho đến ngay trước khi trứng bắt đầu di chuyển, thể tích khí trong bình không đổi ($V = \\text{const}$), còn nhiệt độ và áp suất cùng giảm."
+        },
+        {
+          "order": 3,
+          "title": "Kết luận",
+          "explanation": "Đây là quá trình đẳng tích. Chọn B."
+        }
+      ],
+      "finalAnswer": "B",
+      "commonMistakes": [
+        "Nhầm với quá trình đẳng áp do trứng nằm dưới áp suất khí quyển; khi trứng chưa di chuyển thì ma sát/thành bình giữ thể tích không đổi nên áp suất trong bình giảm."
+      ],
+      "reviewSuggestions": [
+        "Ôn lại công thức và khái niệm cốt lõi tương ứng trong Lộ trình học."
+      ]
+    },
+    {
+      "id": "sol-phy12-hp-2026-tt2-q02",
+      "questionId": "phy12-hp-2026-tt2-q02",
+      "recognition": "Đặc điểm đâm xuyên mạnh của tia $\\gamma$ và vật liệu che chắn bức xạ.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Nhớ tính chất tia $\\gamma$",
+          "explanation": "Tia $\\gamma$ là sóng điện từ có bước sóng rất ngắn, không mang điện nên có khả năng đâm xuyên rất mạnh."
+        },
+        {
+          "order": 2,
+          "title": "So sánh khả năng che chắn",
+          "explanation": "Để hấp thụ tia $\\gamma$ hiệu quả cần vật liệu có khối lượng riêng và số hiệu nguyên tử $Z$ lớn. Trong các phương án đã cho, chì (Pb, $Z = 82$) che chắn tốt nhất."
+        },
+        {
+          "order": 3,
+          "title": "Kết luận",
+          "explanation": "Chọn B."
+        }
+      ],
+      "finalAnswer": "B",
+      "commonMistakes": [
+        "Đọc kỹ đơn vị SI và từ khóa phủ định (nếu có)."
+      ],
+      "reviewSuggestions": [
+        "Ôn lại công thức và khái niệm cốt lõi tương ứng trong Lộ trình học."
+      ]
+    },
+    {
+      "id": "sol-phy12-hp-2026-tt2-q03",
+      "questionId": "phy12-hp-2026-tt2-q03",
+      "recognition": "Tên gọi các quá trình chuyển thể trực tiếp giữa rắn và khí.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Xác định thể đầu và thể cuối",
+          "explanation": "Đá khô chuyển trực tiếp từ thể rắn sang thể khí mà không qua thể lỏng."
+        },
+        {
+          "order": 2,
+          "title": "Đối chiếu định nghĩa",
+          "explanation": "Quá trình chuyển trực tiếp từ thể rắn sang thể khí gọi là sự thăng hoa (ngược lại từ khí sang rắn gọi là sự ngưng kết)."
+        },
+        {
+          "order": 3,
+          "title": "Kết luận",
+          "explanation": "Chọn A."
+        }
+      ],
+      "finalAnswer": "A",
+      "commonMistakes": [
+        "Nhầm sự thăng hoa (rắn $\\to$ khí) với sự ngưng kết (khí $\\to$ rắn)."
+      ],
+      "reviewSuggestions": [
+        "Ôn lại công thức và khái niệm cốt lõi tương ứng trong Lộ trình học."
+      ]
+    },
+    {
+      "id": "sol-phy12-hp-2026-tt2-q04",
+      "questionId": "phy12-hp-2026-tt2-q04",
+      "recognition": "Quá trình đẳng nhiệt (định luật Boyle): $p_1V_1 = p_2V_2$.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Xác định trạng thái đầu và cuối",
+          "explanation": "Mũi và miệng đóng kín nên lượng khí bảo toàn; nhiệt độ không đổi. $V_1 = 6000\\text{ ml}$, $p_1 = 1\\text{ atm}$, $V_2 = 6000 + 500 = 6500\\text{ ml}$."
+        },
+        {
+          "order": 2,
+          "title": "Áp dụng định luật Boyle",
+          "explanation": "$p_2 = \\dfrac{p_1 V_1}{V_2} = \\dfrac{1 \\cdot 6000}{6500} \\approx 0{,}923\\text{ atm} \\approx 0{,}92\\text{ atm}$."
+        },
+        {
+          "order": 3,
+          "title": "Kết luận",
+          "explanation": "Chọn A."
+        }
+      ],
+      "finalAnswer": "A",
+      "commonMistakes": [
+        "Thay nhầm $V_2 = 500\\text{ ml}$ thay vì cộng thêm vào thể tích ban đầu $6000 + 500 = 6500\\text{ ml}$."
+      ],
+      "reviewSuggestions": [
+        "Ôn lại công thức và khái niệm cốt lõi tương ứng trong Lộ trình học."
+      ]
+    },
+    {
+      "id": "sol-phy12-hp-2026-tt2-q05",
+      "questionId": "phy12-hp-2026-tt2-q05",
+      "recognition": "Quy tắc tam diện thuận $(\\vec{E}, \\vec{B}, \\vec{v})$ của sóng điện từ.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Thiết lập hệ trục tọa độ",
+          "explanation": "Chọn chiều $+x$ hướng từ Tây sang Đông, $+y$ hướng từ Nam lên Bắc, $+z$ hướng thẳng đứng từ dưới lên trên."
+        },
+        {
+          "order": 2,
+          "title": "Biểu diễn hướng các vectơ",
+          "explanation": "Sóng truyền từ Bắc sang Nam nên $\\vec{v}$ cùng hướng $-\\vec{j}$; $\\vec{B}$ hướng lên trên nên $\\vec{B}$ cùng hướng $+\\vec{k}$."
+        },
+        {
+          "order": 3,
+          "title": "Áp dụng quy tắc tam diện thuận",
+          "explanation": "Cặp $(\\vec{E}, \\vec{B}, \\vec{v})$ tạo thành tam diện thuận nên hướng của $\\vec{E} \\times \\vec{B}$ trùng với hướng của $\\vec{v}$: $\\vec{E} \\times \\vec{k} = -\\vec{j}$. Vì $\\vec{i} \\times \\vec{k} = -\\vec{j}$, suy ra $\\vec{E}$ hướng theo $+\\vec{i}$, tức từ tây sang đông."
+        },
+        {
+          "order": 4,
+          "title": "Kết luận",
+          "explanation": "Chọn D."
+        }
+      ],
+      "finalAnswer": "D",
+      "commonMistakes": [
+        "Đảo ngược thứ tự $(\\vec{B}, \\vec{E}, \\vec{v})$ dẫn đến chọn nhầm hướng ngược lại (đông sang tây)."
+      ],
+      "reviewSuggestions": [
+        "Ôn lại công thức và khái niệm cốt lõi tương ứng trong Lộ trình học."
+      ]
+    },
+    {
+      "id": "sol-phy12-hp-2026-tt2-q06",
+      "questionId": "phy12-hp-2026-tt2-q06",
+      "recognition": "Biểu thức định luật phóng xạ theo hằng số phóng xạ $\\lambda$.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Nhắc lại định luật phóng xạ",
+          "explanation": "Số hạt nhân phóng xạ còn lại giảm theo hàm mũ thời gian: $N(t) = N_0 e^{-\\lambda t} = N_0 2^{-t/T}$, với $\\lambda = \\dfrac{\\ln 2}{T}$."
+        },
+        {
+          "order": 2,
+          "title": "Kết luận",
+          "explanation": "Chọn B."
+        }
+      ],
+      "finalAnswer": "B",
+      "commonMistakes": [
+        "Đọc kỹ đơn vị SI và từ khóa phủ định (nếu có)."
+      ],
+      "reviewSuggestions": [
+        "Ôn lại công thức và khái niệm cốt lõi tương ứng trong Lộ trình học."
+      ]
+    },
+    {
+      "id": "sol-phy12-hp-2026-tt2-q07",
+      "questionId": "phy12-hp-2026-tt2-q07",
+      "recognition": "Hiện tượng bay hơi là quá trình thu nhiệt từ môi trường tiếp xúc.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Phân tích hiện tượng",
+          "explanation": "Khi vừa bước ra khỏi hồ, trên da còn phủ một lớp nước mỏng."
+        },
+        {
+          "order": 2,
+          "title": "Giải thích cơ chế nhiệt",
+          "explanation": "Nước trên da bay hơi vào không khí và thu nhiệt lượng từ chính cơ thể (da) để chuyển thể lỏng sang hơi, làm nhiệt độ bề mặt da giảm khiến ta cảm thấy lạnh."
+        },
+        {
+          "order": 3,
+          "title": "Kết luận",
+          "explanation": "Chọn A."
+        }
+      ],
+      "finalAnswer": "A",
+      "commonMistakes": [
+        "Đọc kỹ đơn vị SI và từ khóa phủ định (nếu có)."
+      ],
+      "reviewSuggestions": [
+        "Ôn lại công thức và khái niệm cốt lõi tương ứng trong Lộ trình học."
+      ]
+    },
+    {
+      "id": "sol-phy12-hp-2026-tt2-q08",
+      "questionId": "phy12-hp-2026-tt2-q08",
+      "recognition": "Phương trình Clapeyron (Clapeyron–Mendeleev) cho khí lí tưởng.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Nhắc lại công thức",
+          "explanation": "Phương trình Clapeyron liên hệ các thông số trạng thái của $n$ mol khí lí tưởng là $pV = nRT = \\dfrac{m}{M}RT$."
+        },
+        {
+          "order": 2,
+          "title": "Kết luận",
+          "explanation": "Chọn C."
+        }
+      ],
+      "finalAnswer": "C",
+      "commonMistakes": [
+        "Đọc kỹ đơn vị SI và từ khóa phủ định (nếu có)."
+      ],
+      "reviewSuggestions": [
+        "Ôn lại công thức và khái niệm cốt lõi tương ứng trong Lộ trình học."
+      ]
+    },
+    {
+      "id": "sol-phy12-hp-2026-tt2-q09",
+      "questionId": "phy12-hp-2026-tt2-q09",
+      "recognition": "Độ lớn lực từ tác dụng lên đoạn dây dẫn mang dòng điện: $F = BIL\\sin\\alpha$.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Đổi đơn vị về chuẩn SI",
+          "explanation": "$B = 1{,}8\\text{ T}$; $I = 2{,}5\\text{ mA} = 2{,}5\\cdot 10^{-3}\\text{ A}$; $L = 2\\text{ mm} = 2\\cdot 10^{-3}\\text{ m}$."
+        },
+        {
+          "order": 2,
+          "title": "Tính lực từ cực đại",
+          "explanation": "Lực từ đạt cực đại khi dây vuông góc với $\\vec{B}$ ($\\sin\\alpha = 1$): $F_{\\max} = BIL = 1{,}8 \\cdot 2{,}5\\cdot 10^{-3} \\cdot 2\\cdot 10^{-3} = 9\\cdot 10^{-6}\\text{ N}$."
+        },
+        {
+          "order": 3,
+          "title": "Kết luận",
+          "explanation": "Chọn C."
+        }
+      ],
+      "finalAnswer": "C",
+      "commonMistakes": [
+        "Quên đổi một hoặc cả hai đơn vị $\\text{mA}$ và $\\text{mm}$ sang $\\text{A}$ và $\\text{m}$."
+      ],
+      "reviewSuggestions": [
+        "Ôn lại công thức và khái niệm cốt lõi tương ứng trong Lộ trình học."
+      ]
+    },
+    {
+      "id": "sol-phy12-hp-2026-tt2-q10",
+      "questionId": "phy12-hp-2026-tt2-q10",
+      "recognition": "Hạt nhân càng bền vững khi năng lượng liên kết riêng $E_{\\text{lkr}}$ càng lớn.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Đọc đồ thị",
+          "explanation": "Đồ thị $E_{\\text{lkr}}(A)$ đạt giá trị lớn nhất (khoảng $8{,}5\\text{–}8{,}8\\text{ MeV/nucleon}$) ở vùng hạt nhân có số khối trung bình $50 \\lesssim A \\lesssim 80$, sau đó giảm dần khi $A$ lớn hơn."
+        },
+        {
+          "order": 2,
+          "title": "So sánh các hạt nhân đã cho",
+          "explanation": "Trong bốn hạt nhân ($A = 63, 238, 206, 4$), hạt nhân $^{63}_{29}\\text{Cu}$ nằm ngay vùng đỉnh đồ thị nên có $E_{\\text{lkr}}$ lớn nhất và bền vững nhất."
+        },
+        {
+          "order": 3,
+          "title": "Kết luận",
+          "explanation": "Chọn D."
+        }
+      ],
+      "finalAnswer": "D",
+      "commonMistakes": [
+        "Chọn nhầm $^{4}_{2}\\text{He}$ vì chỉ nhớ đó là đỉnh cục bộ ở vùng hạt nhân nhẹ (nhưng vẫn thấp hơn vùng $A \\approx 56\\text{–}63$)."
+      ],
+      "reviewSuggestions": [
+        "Ôn lại công thức và khái niệm cốt lõi tương ứng trong Lộ trình học."
+      ]
+    },
+    {
+      "id": "sol-phy12-hp-2026-tt2-q11",
+      "questionId": "phy12-hp-2026-tt2-q11",
+      "recognition": "Số neutron trong hạt nhân ${}_Z^A X$ là $N = A - Z$.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Đọc số khối và số proton",
+          "explanation": "Từ kí hiệu $^{56}_{26}\\text{Fe}$, ta có $A = 56$ và $Z = 26$."
+        },
+        {
+          "order": 2,
+          "title": "Tính số neutron",
+          "explanation": "$N = A - Z = 56 - 26 = 30$ neutron."
+        },
+        {
+          "order": 3,
+          "title": "Kết luận",
+          "explanation": "Chọn D."
+        }
+      ],
+      "finalAnswer": "D",
+      "commonMistakes": [
+        "Đọc kỹ đơn vị SI và từ khóa phủ định (nếu có)."
+      ],
+      "reviewSuggestions": [
+        "Ôn lại công thức và khái niệm cốt lõi tương ứng trong Lộ trình học."
+      ]
+    },
+    {
+      "id": "sol-phy12-hp-2026-tt2-q12",
+      "questionId": "phy12-hp-2026-tt2-q12",
+      "recognition": "Chuyển trực tiếp từ thể khí sang thể rắn gọi là sự ngưng kết.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Xác định thể đầu và thể cuối",
+          "explanation": "Hơi nước (thể khí) chuyển trực tiếp thành tinh thể băng/sương muối (thể rắn) không qua thể lỏng."
+        },
+        {
+          "order": 2,
+          "title": "Đối chiếu tên quá trình",
+          "explanation": "Quá trình chuyển trực tiếp từ thể khí sang thể rắn được gọi là sự ngưng kết."
+        },
+        {
+          "order": 3,
+          "title": "Kết luận",
+          "explanation": "Chọn D."
+        }
+      ],
+      "finalAnswer": "D",
+      "commonMistakes": [
+        "Nhầm với sự ngưng tụ (khí $\\to$ lỏng) hoặc sự thăng hoa (rắn $\\to$ khí)."
+      ],
+      "reviewSuggestions": [
+        "Ôn lại công thức và khái niệm cốt lõi tương ứng trong Lộ trình học."
+      ]
+    },
+    {
+      "id": "sol-phy12-hp-2026-tt2-q13",
+      "questionId": "phy12-hp-2026-tt2-q13",
+      "recognition": "Định nghĩa và điều kiện xảy ra phản ứng nhiệt hạch.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Kiểm tra từng phát biểu",
+          "explanation": "Phản ứng nhiệt hạch tỏa năng lượng (A đúng), cần nhiệt độ rất cao cỡ $10^8\\text{ K}$ để thắng lực đẩy Coulomb (B đúng) và là nguồn năng lượng của Mặt Trời, các ngôi sao (D đúng)."
+        },
+        {
+          "order": 2,
+          "title": "Phát hiện phát biểu sai",
+          "explanation": "Phản ứng nhiệt hạch là quá trình tổng hợp các hạt nhân **rất nhẹ** (như đồng vị của hydro) thành hạt nhân nặng hơn, không phải tổng hợp các hạt nhân trung bình. Do đó C sai."
+        },
+        {
+          "order": 3,
+          "title": "Kết luận",
+          "explanation": "Chọn C."
+        }
+      ],
+      "finalAnswer": "C",
+      "commonMistakes": [
+        "Đọc kỹ đơn vị SI và từ khóa phủ định (nếu có)."
+      ],
+      "reviewSuggestions": [
+        "Ôn lại công thức và khái niệm cốt lõi tương ứng trong Lộ trình học."
+      ]
+    },
+    {
+      "id": "sol-phy12-hp-2026-tt2-q14",
+      "questionId": "phy12-hp-2026-tt2-q14",
+      "recognition": "Phân biệt cuộn sơ cấp (nhận năng lượng từ nguồn) và thứ cấp (tạo dòng điện cảm ứng nạp pin).",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Xác định nguồn cấp và tải",
+          "explanation": "Đĩa sạc được nối với nguồn điện nên chứa cuộn dây sơ cấp (tạo từ trường biến thiên)."
+        },
+        {
+          "order": 2,
+          "title": "Xác định cuộn thu",
+          "explanation": "Cuộn dây bên trong điện thoại nằm trong vùng từ trường biến thiên đó nên xuất hiện suất điện động cảm ứng để sạc pin — đó là cuộn thứ cấp."
+        },
+        {
+          "order": 3,
+          "title": "Kết luận",
+          "explanation": "Chọn A."
+        }
+      ],
+      "finalAnswer": "A",
+      "commonMistakes": [
+        "Đọc kỹ đơn vị SI và từ khóa phủ định (nếu có)."
+      ],
+      "reviewSuggestions": [
+        "Ôn lại công thức và khái niệm cốt lõi tương ứng trong Lộ trình học."
+      ]
+    },
+    {
+      "id": "sol-phy12-hp-2026-tt2-q15",
+      "questionId": "phy12-hp-2026-tt2-q15",
+      "recognition": "Nguyên tắc hoạt động và đặc trưng cơ bản của máy biến áp.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Nhớ đặc điểm máy biến áp",
+          "explanation": "Máy biến áp hoạt động dựa trên hiện tượng cảm ứng điện từ nên chỉ làm việc với điện áp xoay chiều (không biến đổi dòng điện một chiều không đổi)."
+        },
+        {
+          "order": 2,
+          "title": "Kiểm tra tần số",
+          "explanation": "Dòng điện cảm ứng ở cuộn thứ cấp luôn cùng tần số với dòng xoay chiều ở cuộn sơ cấp; máy biến áp chỉ làm thay đổi độ lớn điện áp (và cường độ dòng điện). Ngoài ra, máy biến áp thực tế vẫn có hao phí điện năng nhỏ (dòng Foucault, điện trở dây)."
+        },
+        {
+          "order": 3,
+          "title": "Kết luận",
+          "explanation": "Chọn B."
+        }
+      ],
+      "finalAnswer": "B",
+      "commonMistakes": [
+        "Đọc kỹ đơn vị SI và từ khóa phủ định (nếu có)."
+      ],
+      "reviewSuggestions": [
+        "Ôn lại công thức và khái niệm cốt lõi tương ứng trong Lộ trình học."
+      ]
+    },
+    {
+      "id": "sol-phy12-hp-2026-tt2-q16",
+      "questionId": "phy12-hp-2026-tt2-q16",
+      "recognition": "Công thức tốc độ căn quân phương $v_{\\text{rms}} = \\sqrt{\\dfrac{3RT}{M}}$.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Viết biểu thức liên hệ",
+          "explanation": "Tốc độ căn quân phương phụ thuộc vào nhiệt độ tuyệt đối và khối lượng mol: $v_{\\text{rms}} = \\sqrt{\\dfrac{3RT}{M}}$."
+        },
+        {
+          "order": 2,
+          "title": "So sánh hai khí ở cùng nhiệt độ",
+          "explanation": "Khối lượng mol của nitrogen ($\\text{N}_2$: $M = 28\\text{ g/mol}$) nhỏ hơn oxygen ($\\text{O}_2$: $M = 32\\text{ g/mol}$). Do $v_{\\text{rms}} \\propto \\dfrac{1}{\\sqrt{M}}$ khi $T$ không đổi, nên $v_{\\text{rms}}(\\text{N}_2) > v_{\\text{rms}}(\\text{O}_2)$."
+        },
+        {
+          "order": 3,
+          "title": "Kết luận",
+          "explanation": "Chọn D."
+        }
+      ],
+      "finalAnswer": "D",
+      "commonMistakes": [
+        "Nhầm rằng động năng tịnh tiến trung bình bằng nhau ($\\frac{3}{2}kT$) thì tốc độ cũng bằng nhau; thực tế khối lượng khác nhau nên tốc độ khác nhau."
+      ],
+      "reviewSuggestions": [
+        "Ôn lại công thức và khái niệm cốt lõi tương ứng trong Lộ trình học."
+      ]
+    },
+    {
+      "id": "sol-phy12-hp-2026-tt2-q17",
+      "questionId": "phy12-hp-2026-tt2-q17",
+      "recognition": "Phân biệt hai cách làm biến đổi nội năng: thực hiện công và truyền nhiệt.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Phân tích bản chất cơ học – nhiệt",
+          "explanation": "Khi xoay nhanh que gỗ ép sát vào miếng gỗ mềm, lực ma sát sinh công làm tăng nội năng của gỗ khiến nhiệt độ tăng mạnh và tỏa nhiệt ra bùi nhùi đến khi bốc cháy."
+        },
+        {
+          "order": 2,
+          "title": "Loại trừ các phương án sai",
+          "explanation": "Quá trình này không phát ra điện năng (loại B) và không phải truyền nhiệt từ vật nóng sẵn (loại C, D)."
+        },
+        {
+          "order": 3,
+          "title": "Kết luận",
+          "explanation": "Chọn A."
+        }
+      ],
+      "finalAnswer": "A",
+      "commonMistakes": [
+        "Đọc kỹ đơn vị SI và từ khóa phủ định (nếu có)."
+      ],
+      "reviewSuggestions": [
+        "Ôn lại công thức và khái niệm cốt lõi tương ứng trong Lộ trình học."
+      ]
+    },
+    {
+      "id": "sol-phy12-hp-2026-tt2-q18",
+      "questionId": "phy12-hp-2026-tt2-q18",
+      "recognition": "Suất điện động cảm ứng cực đại khi từ thông biến thiên điều hòa: $E_0 = NBS\\omega$.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Đổi đơn vị về SI",
+          "explanation": "$N = 310$; $S = 5\\text{ cm}^2 = 5\\cdot 10^{-4}\\text{ m}^2$; $B = 0{,}02\\text{ T}$; $f = 440\\text{ Hz}$."
+        },
+        {
+          "order": 2,
+          "title": "Tính suất điện động cực đại",
+          "explanation": "$\\omega = 2\\pi f = 2 \\cdot 3{,}14 \\cdot 440 = 2763{,}2\\text{ rad/s}$.\n$E_0 = NBS\\omega = 310 \\cdot 0{,}02 \\cdot 5\\cdot 10^{-4} \\cdot 2763{,}2 \\approx 8{,}566\\text{ V} \\approx 8{,}57\\text{ V}$ (với $\\pi$ chính xác cho $8{,}570\\text{ V}$)."
+        },
+        {
+          "order": 3,
+          "title": "Kết luận",
+          "explanation": "Chọn A."
+        }
+      ],
+      "finalAnswer": "A",
+      "commonMistakes": [
+        "Quên đổi $\\text{cm}^2$ sang $\\text{m}^2$ hoặc dùng $\\omega = \\pi f$ / quên nhân $2\\pi$ (sẽ ra $4{,}29\\text{ V}$ ở phương án B hoặc $2{,}73\\text{ V}$ ở C)."
+      ],
+      "reviewSuggestions": [
+        "Ôn lại công thức và khái niệm cốt lõi tương ứng trong Lộ trình học."
+      ]
+    },
+    {
+      "id": "sol-phy12-hp-2026-tt2-q19",
+      "questionId": "phy12-hp-2026-tt2-q19",
+      "recognition": "Kết hợp định luật Faraday – Lenz với định luật I nhiệt động lực học và quá trình đẳng áp/đẳng tích của khí lí tưởng.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Xét ý c) – Đúng",
+          "explanation": "Suất điện động cảm ứng trong khung dây: $|e_{\\text{c}}| = N S \\left|\\dfrac{\\Delta B}{\\Delta t}\\right| = 200 \\cdot 0{,}3 \\cdot 0{,}05 = 3\\text{ V}$. Cường độ dòng điện cảm ứng: $I = \\dfrac{|e_{\\text{c}}|}{R + r} = \\dfrac{3}{5 + 1} = 0{,}5\\text{ A}$."
+        },
+        {
+          "order": 2,
+          "title": "Xét ý d) – Sai",
+          "explanation": "Từ trường $\\vec{B}$ hướng vào trong trang giấy và có độ lớn tăng dần theo thời gian ($B = 0{,}05t$), nên từ thông qua khung tăng. Theo định luật Lenz, từ trường cảm ứng $\\vec{B}_{\\text{c}}$ phải hướng ngược lại $\\vec{B}$, tức hướng ra ngoài trang giấy. Áp dụng quy tắc nắm tay phải, dòng điện cảm ứng trên vòng dây tròn chạy **ngược chiều kim đồng hồ**."
+        },
+        {
+          "order": 3,
+          "title": "Xét ý b) – Sai",
+          "explanation": "Từ $t = 0$ đến $t = \\tau$, piston nhẹ trượt không ma sát dưới áp suất khí quyển nên khí dãn nở đẳng áp từ $V_0 = 1{,}0\\text{ lít} = 10^{-3}\\text{ m}^3$ đến $V_1 = 2{,}0\\text{ lít} = 2\\cdot 10^{-3}\\text{ m}^3$. Áp dụng định luật Charles: $T = T_0 \\dfrac{V_1}{V_0} = 280 \\cdot \\dfrac{2{,}0}{1{,}0} = 560\\text{ K} \\ne 500\\text{ K}$."
+        },
+        {
+          "order": 4,
+          "title": "Xét ý a) – Đúng",
+          "explanation": "Công khí thực hiện trong giai đoạn đẳng áp: $A' = p_0(V_1 - V_0) = 10^5(2 - 1)\\cdot 10^{-3} = 100\\text{ J}$. Theo đề bài $\\Delta U_1 = 100\\text{ J}$, nên nhiệt lượng khí hấp thụ để piston chạm vòng chặn là $Q_1 = \\Delta U_1 + A' = 200\\text{ J}$. Công suất tỏa nhiệt trên $R$: $P_R = I^2 R = 0{,}5^2 \\cdot 5 = 1{,}25\\text{ W}$, suy ra $\\tau = \\dfrac{Q_1}{P_R} = \\dfrac{200}{1{,}25} = 160\\text{ s}$.\nTừ $t = 160\\text{ s}$ đến $t = 200\\text{ s}$, piston bị vòng chặn giữ nên khí biến đổi đẳng tích ($A = 0$), nhận thêm $Q_2 = \\Delta U_2 = P_R(200 - 160) = 1{,}25 \\cdot 40 = 50\\text{ J}$. Do với cùng một khối khí lí tưởng $\\Delta U \\propto \\Delta T$, ta có $\\dfrac{\\Delta T_2}{\\Delta T_1} = \\dfrac{\\Delta U_2}{\\Delta U_1} = \\dfrac{50}{100} = \\dfrac{1}{2} \\Rightarrow \\Delta T_2 = \\dfrac{560 - 280}{2} = 140\\text{ K}$, suy ra $T' = 560 + 140 = 700\\text{ K}$. Quá trình đẳng tích cho $P' = p_0 \\dfrac{T'}{T} = 10^5 \\cdot \\dfrac{700}{560} = 1{,}25\\cdot 10^5\\text{ Pa}$."
+        }
+      ],
+      "finalAnswer": "a: Đ; b: S; c: Đ; d: S",
+      "commonMistakes": [
+        "Quên tính điện trở trong $r = 1\\ \\Omega$ của khung dây khi tìm $I$.",
+        "Nhầm $V_0 = 2{,}0$ lít thay vì $1{,}0$ lít (piston ban đầu ở chính giữa bình).",
+        "Dùng $P_R$ là $I^2(R+r)$ thay vì chỉ $I^2 R$ (đề nói nhiệt lượng do $R$ tỏa ra)."
+      ],
+      "reviewSuggestions": [
+        "Đọc độc lập từng ý a, b, c, d theo giả thiết chung của đề bài."
+      ]
+    },
+    {
+      "id": "sol-phy12-hp-2026-tt2-q20",
+      "questionId": "phy12-hp-2026-tt2-q20",
+      "recognition": "Tính chất vật lí của nước đá, hiện tượng ngưng tụ, chiều truyền nhiệt và công thức $Q = mc\\Delta t + \\lambda m$.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Xét ý a) – Đúng",
+          "explanation": "Vật rắn nổi trên chất lỏng khi khối lượng riêng của nó nhỏ hơn khối lượng riêng chất lỏng ($\\rho_{\\text{đá}} \\approx 917\\text{ kg/m}^3 < \\rho_{\\text{nước}} \\approx 1000\\text{ kg/m}^3$)."
+        },
+        {
+          "order": 2,
+          "title": "Xét ý b) – Sai",
+          "explanation": "Nước bám bên ngoài thành cốc là do hơi nước trong không khí xung quanh gặp thành cốc lạnh bị **ngưng tụ** thành giọt nước, không phải thẩm thấu qua thành thủy tinh/nhựa."
+        },
+        {
+          "order": 3,
+          "title": "Xét ý c) – Đúng",
+          "explanation": "Đổi $m = 35\\text{ g} = 0{,}035\\text{ kg}$. Tổng nhiệt lượng gồm giai đoạn tăng từ $-5^\\circ\\text{C}$ lên $0^\\circ\\text{C}$ và giai đoạn nóng chảy hoàn toàn ở $0^\\circ\\text{C}$:\n$Q = m c_{\\text{đá}} \\Delta t + \\lambda m = 0{,}035 \\cdot 1800 \\cdot (0 - (-5)) + 0{,}035 \\cdot 3{,}4\\cdot 10^5 = 315 + 11900 = 12215\\text{ J}$."
+        },
+        {
+          "order": 4,
+          "title": "Xét ý d) – Sai",
+          "explanation": "Nhiệt năng luôn tự truyền từ vật có nhiệt độ cao hơn (nước trà) sang vật có nhiệt độ thấp hơn (nước đá). Nước trà truyền nhiệt lượng cho nước đá khiến nước trà nguội đi."
+        }
+      ],
+      "finalAnswer": "a: Đ; b: S; c: Đ; d: S",
+      "commonMistakes": [
+        "Bỏ sót giai đoạn làm nóng nước đá từ $-5^\\circ\\text{C}$ lên $0^\\circ\\text{C}$ khi tính $Q$ ở ý c)."
+      ],
+      "reviewSuggestions": [
+        "Đọc độc lập từng ý a, b, c, d theo giả thiết chung của đề bài."
+      ]
+    },
+    {
+      "id": "sol-phy12-hp-2026-tt2-q21",
+      "questionId": "phy12-hp-2026-tt2-q21",
+      "recognition": "Lực từ tác dụng lên hạt tích điện chuyển động (lực Lorentz) và công thức lưu lượng $Q = vS$.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Xét ý a) – Đúng",
+          "explanation": "Hai điện cực chỉ đặt tiếp xúc với mô bên ngoài xung quanh thành mạch, kết hợp từ trường xuyên qua nên không cần chích hay đưa đầu dò vào trong lòng mạch máu."
+        },
+        {
+          "order": 2,
+          "title": "Xét ý b) – Sai",
+          "explanation": "Lực từ luôn vuông góc với vận tốc $\\vec{v}$ nên chỉ làm **đổi hướng** chuyển động của các ion (dương và âm lệch về hai phía thành mạch), không sinh công và không làm tăng tốc độ của hạt."
+        },
+        {
+          "order": 3,
+          "title": "Xét ý c) – Đúng",
+          "explanation": "Đổi $d = 20\\text{ mm} = 0{,}02\\text{ m}$; $U = 0{,}22\\text{ mV} = 2{,}2\\cdot 10^{-4}\\text{ V}$. Tốc độ dòng máu: $v = \\dfrac{U}{Bd} = \\dfrac{2{,}2\\cdot 10^{-4}}{0{,}04 \\cdot 0{,}02} = 0{,}275\\text{ m/s}$.\nTiết diện lòng mạch: $S = \\dfrac{\\pi d^2}{4}$. Lưu lượng máu: $Q = vS = 0{,}275 \\cdot \\dfrac{\\pi \\cdot 0{,}02^2}{4} \\approx 8{,}639\\cdot 10^{-5}\\text{ m}^3/\\text{s} \\approx 86{,}4\\text{ ml/s}$ (dùng $\\pi = 3{,}14$ cho $86{,}35\\text{ ml/s} \\approx 86{,}4\\text{ ml/s}$)."
+        },
+        {
+          "order": 4,
+          "title": "Xét ý d) – Sai",
+          "explanation": "Từ biểu thức $U = Bvd$, khi tốc độ dòng máu $v$ giảm (trong khi $B, d$ không đổi) thì hiệu điện thế cảm ứng $U$ **giảm**, không phải tăng."
+        }
+      ],
+      "finalAnswer": "a: Đ; b: S; c: Đ; d: S",
+      "commonMistakes": [
+        "Quên đổi đơn vị thể tích $1\\text{ m}^3 = 10^6\\text{ ml}$ khi tính lưu lượng máu theo $\\text{ml/s}$."
+      ],
+      "reviewSuggestions": [
+        "Đọc độc lập từng ý a, b, c, d theo giả thiết chung của đề bài."
+      ]
+    },
+    {
+      "id": "sol-phy12-hp-2026-tt2-q22",
+      "questionId": "phy12-hp-2026-tt2-q22",
+      "recognition": "Định luật phóng xạ, độ phóng xạ $H = \\lambda N$ và công suất phát nhiệt $P = H E_\\alpha$.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Xét ý d) – Đúng",
+          "explanation": "Chu kì bán rã: $T = 87{,}7 \\cdot 365 \\cdot 86400 \\approx 2{,}7657\\cdot 10^9\\text{ s}$. Hằng số phóng xạ: $\\lambda = \\dfrac{\\ln 2}{T} \\approx 2{,}506\\cdot 10^{-10}\\text{ s}^{-1} \\approx 2{,}5\\cdot 10^{-10}\\text{ s}^{-1}$."
+        },
+        {
+          "order": 2,
+          "title": "Xét ý c) – Sai",
+          "explanation": "Số hạt nhân $^{238}\\text{Pu}$ ban đầu: $N_0 = \\dfrac{m_0}{M} N_A = \\dfrac{11000}{238} \\cdot 6{,}02\\cdot 10^{23} \\approx 2{,}7824\\cdot 10^{25}$ hạt.\nĐộ phóng xạ ban đầu: $H_0 = \\lambda N_0 \\approx 6{,}973\\cdot 10^{15}\\text{ Bq}$.\nCông suất phát nhiệt ban đầu: $P_0 = H_0 E_\\alpha = 6{,}973\\cdot 10^{15} \\cdot (5{,}59 \\cdot 1{,}6\\cdot 10^{-13}) \\approx 6237\\text{ W} \\approx 6{,}24\\text{ kW} \\ne 6{,}5\\text{ kW}$."
+        },
+        {
+          "order": 3,
+          "title": "Xét ý a) – Đúng",
+          "explanation": "Sau $t = 12$ năm, công suất phát nhiệt còn lại: $P = P_0 \\cdot 2^{-t/T} \\approx 6{,}237 \\cdot 2^{-12/87{,}7} \\approx 5{,}672\\text{ kW} \\approx 5{,}7\\text{ kW}$."
+        },
+        {
+          "order": 4,
+          "title": "Xét ý b) – Sai",
+          "explanation": "Công suất phát nhiệt tỉ lệ thuận với độ phóng xạ $H = \\dfrac{\\ln 2}{T} N$, tức tỉ lệ nghịch với chu kì bán rã $T$. Vì $^{232}\\text{Th}$ có chu kì bán rã $14{,}05$ tỷ năm (lớn gấp hơn $1{,}6\\cdot 10^8$ lần chu kì bán rã của $^{238}\\text{Pu}$) nên với cùng khối lượng ban đầu, tốc độ phân rã và công suất phát nhiệt của $^{232}\\text{Th}$ vô cùng nhỏ, không thể thay thế $^{238}\\text{Pu}$."
+        }
+      ],
+      "finalAnswer": "a: Đ; b: S; c: S; d: Đ",
+      "commonMistakes": [
+        "Quên đổi $1\\text{ MeV} = 1{,}6\\cdot 10^{-13}\\text{ J}$ hoặc quên đổi $11{,}0\\text{ kg}$ sang $11000\\text{ g}$ khi tính $n = m/M$.",
+        "Làm tròn $\\lambda = 2{,}5\\cdot 10^{-10}\\text{ s}^{-1}$ quá sớm trước khi nhân với $N_0 E_\\alpha$ gây sai số đáng kể."
+      ],
+      "reviewSuggestions": [
+        "Đọc độc lập từng ý a, b, c, d theo giả thiết chung của đề bài."
+      ]
+    },
+    {
+      "id": "sol-phy12-hp-2026-tt2-q23",
+      "questionId": "phy12-hp-2026-tt2-q23",
+      "recognition": "Điều kiện cân bằng của đoạn dây treo dưới trọng lực $\\vec{P}$, lực từ $\\vec{F}_{\\text{t}}$ và hai lực căng dây $\\vec{T}$.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Tính trọng lực và lực từ",
+          "explanation": "Đổi $\\ell = 0{,}25\\text{ m}$, $m = 0{,}02\\text{ kg}$. Trọng lực: $P = mg = 0{,}02 \\cdot 9{,}8 = 0{,}196\\text{ N}$ (hướng thẳng đứng xuống dưới). Vì $\\vec{B}$ thẳng đứng và dây $MN$ nằm ngang nên góc hợp bởi dòng điện và $\\vec{B}$ là $90^\\circ$, lực từ: $F_{\\text{t}} = BI\\ell = 0{,}10 \\cdot 10{,}0 \\cdot 0{,}25 = 0{,}25\\text{ N}$ (phương ngang, vuông góc với $MN$)."
+        },
+        {
+          "order": 2,
+          "title": "Áp dụng điều kiện cân bằng",
+          "explanation": "Hai sợi dây chịu lực căng như nhau nên tổng lực căng cân bằng với hợp lực của $\\vec{P}$ và $\\vec{F}_{\\text{t}}$. Do $\\vec{P} \\perp \\vec{F}_{\\text{t}}$:\n$2T = \\sqrt{P^2 + F_{\\text{t}}^2} = \\sqrt{0{,}196^2 + 0{,}25^2} \\approx 0{,}31767\\text{ N}$."
+        },
+        {
+          "order": 3,
+          "title": "Tính lực căng mỗi dây",
+          "explanation": "$T \\approx 0{,}15884\\text{ N} = 158{,}84\\text{ mN} \\approx 159\\text{ mN}$."
+        }
+      ],
+      "finalAnswer": "159",
+      "commonMistakes": [
+        "Quên chia đôi cho $2$ sợi dây treo (ra $318\\text{ mN}$ thay vì $159\\text{ mN}$).",
+        "Cộng đại số $P + F_{\\text{t}}$ thay vì tổng hợp vectơ vuông góc."
+      ],
+      "reviewSuggestions": [
+        "Không làm tròn các phép tính trung gian; kiểm tra dấu thập phân."
+      ]
+    },
+    {
+      "id": "sol-phy12-hp-2026-tt2-q24",
+      "questionId": "phy12-hp-2026-tt2-q24",
+      "recognition": "Khử lượng nước đá tan tự nhiên do môi trường trong thí nghiệm đo $\\lambda$.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Xác định lượng đá tan do môi trường trong thời gian $t$",
+          "explanation": "Ở Bước 1 (chưa bật điện), trong khoảng thời gian $t = 165\\text{ s}$, lượng nước đá tan tự nhiên là:\n$\\Delta m_{\\text{mt}} = m_1 - m_0 = (8{,}00 - 5{,}00)\\cdot 10^{-3} = 3{,}00\\cdot 10^{-3}\\text{ kg}$."
+        },
+        {
+          "order": 2,
+          "title": "Xác định lượng đá tan do dây nung điện trong thời gian $t$ tiếp theo",
+          "explanation": "Ở Bước 2 (từ $t$ đến $2t$, khoảng thời gian cũng bằng $t = 165\\text{ s}$), tổng lượng nước đá tan là $m_2 - m_1 = (25{,}0 - 8{,}00)\\cdot 10^{-3} = 17{,}0\\cdot 10^{-3}\\text{ kg}$.\nVì điều kiện môi trường không đổi nên lượng đá tan riêng do nhiệt lượng điện là:\n$\\Delta m_{\\text{điện}} = (m_2 - m_1) - \\Delta m_{\\text{mt}} = (17{,}0 - 3{,}00)\\cdot 10^{-3} = 14{,}0\\cdot 10^{-3}\\text{ kg}$."
+        },
+        {
+          "order": 3,
+          "title": "Tính nhiệt nóng chảy riêng $\\lambda$",
+          "explanation": "$\\lambda = \\dfrac{P t}{\\Delta m_{\\text{điện}}} = \\dfrac{30{,}0 \\cdot 165}{14{,}0\\cdot 10^{-3}} \\approx 353\\,571\\text{ J/kg} \\approx 354\\text{ kJ/kg}$."
+        }
+      ],
+      "finalAnswer": "354",
+      "commonMistakes": [
+        "Không trừ lượng đá tan tự nhiên do môi trường (dùng nhầm $m_2 - m_1 = 17\\text{ g}$).",
+        "Dùng nhầm thời gian $2t = 330\\text{ s}$ thay vì khoảng thời gian bật điện $2t - t = t = 165\\text{ s}$."
+      ],
+      "reviewSuggestions": [
+        "Không làm tròn các phép tính trung gian; kiểm tra dấu thập phân."
+      ]
+    },
+    {
+      "id": "sol-phy12-hp-2026-tt2-q25",
+      "questionId": "phy12-hp-2026-tt2-q25",
+      "recognition": "Cực trị dòng điện cảm ứng $I(t) = \\dfrac{|e_{\\text{c}}(t)|}{\\mathcal{R}(t)}$ với mạch kín biến thiên diện tích và chu vi.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Thiết lập suất điện động cảm ứng",
+          "explanation": "Tại thời điểm $t$, diện tích hình quạt $OMP$ là $S_q = \\dfrac{1}{2} R^2 \\alpha = \\dfrac{1}{2} R^2 \\sigma t^2$. Từ thông: $\\Phi = B S_q = \\dfrac{1}{2} B R^2 \\sigma t^2$.\nĐộ lớn suất điện động cảm ứng: $|e_{\\text{c}}| = \\left|\\dfrac{d\\Phi}{dt}\\right| = B R^2 \\sigma t$."
+        },
+        {
+          "order": 2,
+          "title": "Thiết lập điện trở mạch kín $OMP$",
+          "explanation": "Tổng chiều dài mạch kín $OM$ – cung $MP$ – $PO$ là $\\ell = R + R\\alpha + R = R(2 + \\sigma t^2)$. Điện trở: $\\mathcal{R}(t) = \\dfrac{\\rho R}{S}(2 + \\sigma t^2)$."
+        },
+        {
+          "order": 3,
+          "title": "Tìm điều kiện cực đại theo bất đẳng thức AM–GM",
+          "explanation": "$I(t) = \\dfrac{|e_{\\text{c}}|}{\\mathcal{R}(t)} = \\dfrac{BRS}{\\rho} \\cdot \\dfrac{\\sigma t}{2 + \\sigma t^2}$. Theo AM–GM: $2 + \\sigma t^2 \\ge 2\\sqrt{2\\sigma}\\,t$, dấu bằng xảy ra khi $\\sigma t^2 = 2$.\nVì $I$ đạt cực đại lúc $t = 0{,}2\\text{ s}$: $\\sigma = \\dfrac{2}{0{,}2^2} = 50\\text{ rad/s}^2$ (khi đó $\\alpha = 2\\text{ rad} < \\pi$, hợp lệ trong nửa vòng tròn)."
+        },
+        {
+          "order": 4,
+          "title": "Tính giá trị $I_{\\max}$",
+          "explanation": "Đổi $R = 0{,}24\\text{ m}$, $S = 1{,}2\\cdot 10^{-6}\\text{ m}^2$:\n$I_{\\max} = \\dfrac{0{,}15 \\cdot 0{,}24 \\cdot 1{,}2\\cdot 10^{-6}}{1{,}7\\cdot 10^{-8}} \\cdot \\dfrac{50 \\cdot 0{,}2}{4} = \\dfrac{108}{17} \\approx 6{,}353\\text{ A} \\approx 6{,}4\\text{ A}$."
+        }
+      ],
+      "finalAnswer": "6,4",
+      "commonMistakes": [
+        "Quên cộng điện trở của cung tròn $MP = R\\alpha$ (mạch không có điện trở cố định).",
+        "Bỏ qua bán kính $OP$ hoặc $OM$ khi viết tổng chiều dài mạch kín."
+      ],
+      "reviewSuggestions": [
+        "Không làm tròn các phép tính trung gian; kiểm tra dấu thập phân."
+      ]
+    },
+    {
+      "id": "sol-phy12-hp-2026-tt2-q26",
+      "questionId": "phy12-hp-2026-tt2-q26",
+      "recognition": "Giữ nguyên liều lượng bức xạ $D \\propto H\\cdot\\Delta t$ khi độ phóng xạ suy giảm theo $H = H_0 2^{-t/T}$.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Xác định khoảng thời gian từ lần chiếu 1 đến lần chiếu 5",
+          "explanation": "Lần chiếu thứ 1 ở $t_1 = 0$, mỗi lần cách nhau $7$ ngày nên lần chiếu thứ 5 ở $t = (5 - 1) \\cdot 7 = 28$ ngày."
+        },
+        {
+          "order": 2,
+          "title": "Áp dụng điều kiện bằng liều lượng",
+          "explanation": "Vì thời gian chiếu rất nhỏ so với chu kì bán rã ($\\Delta t \\ll T$), số hạt phân rã trong mỗi lần chiếu xấp xỉ $H\\Delta t$. Để cùng liều lượng: $H_1 \\Delta t_1 = H_5 \\Delta t_5$, với $H_5 = H_1 \\cdot 2^{-t/T}$."
+        },
+        {
+          "order": 3,
+          "title": "Tính thời gian chiếu lần 5",
+          "explanation": "$\\Delta t_5 = \\Delta t_1 \\cdot 2^{t/T} = 5{,}0 \\cdot 2^{28 / 73{,}8} \\approx 6{,}504\\text{ phút} \\approx 6{,}5\\text{ phút}$."
+        }
+      ],
+      "finalAnswer": "6,5",
+      "commonMistakes": [
+        "Tính nhầm số khoảng thời gian giữa lần 1 và lần 5 là $5$ tuần ($35$ ngày) thay vì $4$ tuần ($28$ ngày)."
+      ],
+      "reviewSuggestions": [
+        "Không làm tròn các phép tính trung gian; kiểm tra dấu thập phân."
+      ]
+    },
+    {
+      "id": "sol-phy12-hp-2026-tt2-q27",
+      "questionId": "phy12-hp-2026-tt2-q27",
+      "recognition": "Định luật Boyle cho hai ngăn khí kết hợp phương trình động lực học chuyển động tròn đều của pittông.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Tính tiết diện xilanh và áp suất hai ngăn khi cân bằng",
+          "explanation": "Đổi $V = 1{,}2\\text{ lít} = 1{,}2\\cdot 10^{-3}\\text{ m}^3$, $L = 0{,}2\\text{ m}$, $m = 0{,}1\\text{ kg}$. Tiết diện: $S = \\dfrac{V}{2L} = \\dfrac{1{,}2\\cdot 10^{-3}}{0{,}4} = 3\\cdot 10^{-3}\\text{ m}^2$.\nKhi pittông lệch xa trục một đoạn $r = 0{,}1\\text{ m}$, ngăn giãn có chiều dài $L + r = 0{,}3\\text{ m}$, ngăn nén có chiều dài $L - r = 0{,}1\\text{ m}$. Theo định luật Boyle ($T = \\text{const}$):\n$p_1 = p_0 \\dfrac{L}{L + r} = 10^5 \\cdot \\dfrac{0{,}2}{0{,}3} = \\dfrac{2}{3}\\cdot 10^5\\text{ Pa}$; $\\quad p_2 = p_0 \\dfrac{L}{L - r} = 10^5 \\cdot \\dfrac{0{,}2}{0{,}1} = 2\\cdot 10^5\\text{ Pa}$."
+        },
+        {
+          "order": 2,
+          "title": "Áp dụng lực hướng tâm tác dụng lên pittông",
+          "explanation": "Hợp lực của áp suất hai ngăn đóng vai trò lực hướng tâm kéo pittông hướng về trục quay:\n$(p_2 - p_1) S = m \\omega^2 r \\Rightarrow \\left(2 - \\dfrac{2}{3}\\right)\\cdot 10^5 \\cdot 3\\cdot 10^{-3} = 0{,}1 \\cdot \\omega^2 \\cdot 0{,}1$."
+        },
+        {
+          "order": 3,
+          "title": "Giải tìm $\\omega$",
+          "explanation": "$400 = 0{,}01\\omega^2 \\Rightarrow \\omega^2 = 40\\,000 \\Rightarrow \\omega = 200\\text{ rad/s}$."
+        }
+      ],
+      "finalAnswer": "200",
+      "commonMistakes": [
+        "Quên đổi $V$ sang $\\text{m}^3$ hoặc $m$ sang $\\text{kg}$.",
+        "Lấy nhầm nửa chiều dài $L = 0{,}4\\text{ m}$ thay vì $2L = 0{,}4\\text{ m} \\Rightarrow L = 0{,}2\\text{ m}$."
+      ],
+      "reviewSuggestions": [
+        "Không làm tròn các phép tính trung gian; kiểm tra dấu thập phân."
+      ]
+    },
+    {
+      "id": "sol-phy12-hp-2026-tt2-q28",
+      "questionId": "phy12-hp-2026-tt2-q28",
+      "recognition": "Phương trình trạng thái khí lí tưởng $\\dfrac{p_1 V_1}{T_1} = \\dfrac{p_2 V_2}{T_2}$.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Đổi nhiệt độ sang kelvin",
+          "explanation": "Trạng thái 1: $p_1 = 76\\text{ cmHg}$, $V_1 = 30\\text{ m}^3$, $T_1 = 27 + 273 = 300\\text{ K}$.\nTrạng thái 2: $p_2 = 7{,}6\\text{ cmHg}$, $T_2 = -54 + 273 = 219\\text{ K}$."
+        },
+        {
+          "order": 2,
+          "title": "Tính thể tích lúc sau",
+          "explanation": "Vì áp suất hai vế cùng đơn vị $\\text{cmHg}$ nên áp dụng trực tiếp:\n$V_2 = V_1 \\cdot \\dfrac{p_1}{p_2} \\cdot \\dfrac{T_2}{T_1} = 30 \\cdot \\dfrac{76}{7{,}6} \\cdot \\dfrac{219}{300} = 219\\text{ m}^3$."
+        },
+        {
+          "order": 3,
+          "title": "Tính độ tăng thể tích",
+          "explanation": "$\\Delta V = V_2 - V_1 = 219 - 30 = 189\\text{ m}^3$."
+        }
+      ],
+      "finalAnswer": "189",
+      "commonMistakes": [
+        "Trả lời luôn thể tích lúc sau $V_2 = 219\\text{ m}^3$ mà quên trừ $V_1 = 30\\text{ m}^3$ (đề hỏi **tăng thêm bao nhiêu**).",
+        "Thay trực tiếp nhiệt độ Celsius vào phương trình trạng thái thay vì đổi sang kelvin."
+      ],
+      "reviewSuggestions": [
+        "Không làm tròn các phép tính trung gian; kiểm tra dấu thập phân."
+      ]
+    }
+  ]
+}
