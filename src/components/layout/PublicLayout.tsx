@@ -52,7 +52,7 @@ const PublicLayout: React.FC = () => {
   }, [programsOpen]);
 
   const gradeLinks = [
-    { label: 'Lớp 12 – TN THPT', meta: '5 môn · 36 đề thật', href: '/lop-12/' },
+    { label: 'Lớp 12 – TN THPT', meta: '5 môn · 51 đề thật', href: '/lop-12/' },
     { label: 'Lớp 11 – GDPT 2018', meta: '5 môn · 77 đề thật', href: '/lop-11/' },
     { label: 'Lớp 10 – GDPT 2018', meta: '6 môn · 90 đề thật', href: '/lop-10/' },
     { label: 'Lớp 9 – Ôn thi vào 10', meta: 'Toán & Tiếng Anh', href: '/on-thi-vao-10/' },
@@ -205,7 +205,7 @@ const PublicLayout: React.FC = () => {
                 to="/de-thi-that-lop-12/"
                 className="flex items-center justify-between px-3 py-2 rounded-lg text-sm font-medium text-foreground hover:bg-secondary transition-colors"
               >
-                <span>Kho đề thi thật (203 đề)</span>
+                <span>Kho đề thi thật (218 đề)</span>
                 <ArrowRight size={14} className="text-muted-foreground" />
               </Link>
               <Link
@@ -306,7 +306,7 @@ const PublicLayout: React.FC = () => {
                   <Link to="/luyen-thi-thpt-2026-2027/" className="hover:text-primary transition-colors">Luyện thi THPT 2026/2027</Link>
                 </li>
                 <li>
-                  <Link to="/de-thi-that-lop-12/" className="hover:text-primary transition-colors">Đề thi thật Lớp 12 (36 đề)</Link>
+                  <Link to="/de-thi-that-lop-12/" className="hover:text-primary transition-colors">Đề thi thật Lớp 12 (51 đề)</Link>
                 </li>
                 <li>
                   <Link to="/lop-12/" className="hover:text-primary transition-colors">Chương trình Lớp 12 (5 môn)</Link>

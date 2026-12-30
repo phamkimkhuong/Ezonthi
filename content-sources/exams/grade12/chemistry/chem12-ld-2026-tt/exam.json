@@ -1,0 +1,1859 @@
+{
+  "schemaVersion": "1.0.0",
+  "exam": {
+    "id": "chem12-ld-2026-tt",
+    "subjectId": "chemistry",
+    "title": "Thi thử TN THPT 2026",
+    "duration": 50,
+    "kind": "mock_graduation",
+    "focus": "mixed",
+    "semester": 2,
+    "province": "Lâm Đồng",
+    "sourceOrganization": "Sở GD&ĐT Lâm Đồng",
+    "academicYear": "2025–2026",
+    "examOrigin": "official_reference",
+    "seriesOrder": 3,
+    "scopeTopicIds": [
+      "chem12-t01",
+      "chem12-t02",
+      "chem12-t03",
+      "chem12-t04",
+      "chem12-t05",
+      "chem12-t06",
+      "chem12-t07",
+      "chem12-t08"
+    ],
+    "totalPoints": 10,
+    "formCode": "0301",
+    "blueprintId": "chem12-blueprint-ld-2026-tt",
+    "assessmentVersion": "1.0.0",
+    "resultReleasePolicy": "after_submit",
+    "sourceDocuments": [
+      {
+        "id": "page-1",
+        "label": "Trang 1",
+        "path": "exams/grade12/chemistry/chem12-ld-2026-tt/page-1.webp",
+        "kind": "exam_page",
+        "pageNumber": 1
+      },
+      {
+        "id": "page-2",
+        "label": "Trang 2",
+        "path": "exams/grade12/chemistry/chem12-ld-2026-tt/page-2.webp",
+        "kind": "exam_page",
+        "pageNumber": 2
+      },
+      {
+        "id": "page-3",
+        "label": "Trang 3",
+        "path": "exams/grade12/chemistry/chem12-ld-2026-tt/page-3.webp",
+        "kind": "exam_page",
+        "pageNumber": 3
+      },
+      {
+        "id": "page-4",
+        "label": "Trang 4",
+        "path": "exams/grade12/chemistry/chem12-ld-2026-tt/page-4.webp",
+        "kind": "exam_page",
+        "pageNumber": 4
+      }
+    ],
+    "instructions": [
+      "Đề thi thử tốt nghiệp THPT Sở GD&ĐT Lâm Đồng năm 2026 – Mã đề 0301.",
+      "Cấu trúc chuẩn mới: Phần I gồm 18 câu nhiều lựa chọn (4,5đ); Phần II gồm 4 câu Đúng/Sai (4,0đ); Phần III gồm 6 câu trả lời ngắn (1,5đ).",
+      "Cho nguyên tử khối: $\\text{H}=1$; $\\text{C}=12$; $\\text{N}=14$; $\\text{O}=16$; $\\text{Cl}=35{,}5$; $\\text{Na}=23$; $\\text{Ca}=40$; $\\text{Fe}=56$; $\\text{Ni}=59$.",
+      "Thời gian làm bài: 50 phút (không kể thời gian phát đề)."
+    ],
+    "questionIds": [
+      "chem12-ld-2026-tt-q01",
+      "chem12-ld-2026-tt-q02",
+      "chem12-ld-2026-tt-q03",
+      "chem12-ld-2026-tt-q04",
+      "chem12-ld-2026-tt-q05",
+      "chem12-ld-2026-tt-q06",
+      "chem12-ld-2026-tt-q07",
+      "chem12-ld-2026-tt-q08",
+      "chem12-ld-2026-tt-q09",
+      "chem12-ld-2026-tt-q10",
+      "chem12-ld-2026-tt-q11",
+      "chem12-ld-2026-tt-q12",
+      "chem12-ld-2026-tt-q13",
+      "chem12-ld-2026-tt-q14",
+      "chem12-ld-2026-tt-q15",
+      "chem12-ld-2026-tt-q16",
+      "chem12-ld-2026-tt-q17",
+      "chem12-ld-2026-tt-q18",
+      "chem12-ld-2026-tt-q19",
+      "chem12-ld-2026-tt-q20",
+      "chem12-ld-2026-tt-q21",
+      "chem12-ld-2026-tt-q22",
+      "chem12-ld-2026-tt-q23",
+      "chem12-ld-2026-tt-q24",
+      "chem12-ld-2026-tt-q25",
+      "chem12-ld-2026-tt-q26",
+      "chem12-ld-2026-tt-q27",
+      "chem12-ld-2026-tt-q28"
+    ],
+    "createdAt": "2026-12-30T08:00:00.000Z",
+    "dataSource": "r2",
+    "externalDataPath": "exams/grade12/chemistry/chem12-ld-2026-tt/exam.json"
+  },
+  "blueprint": {
+    "id": "chem12-blueprint-ld-2026-tt",
+    "subjectId": "chemistry",
+    "title": "Thi thử TN THPT 2026 – Sở GD&ĐT Lâm Đồng (2025–2026)",
+    "kind": "mock_graduation",
+    "focus": "mixed",
+    "semester": 2,
+    "duration": 50,
+    "totalPoints": 10,
+    "scopeTopicIds": [
+      "chem12-t01",
+      "chem12-t02",
+      "chem12-t03",
+      "chem12-t04",
+      "chem12-t05",
+      "chem12-t06",
+      "chem12-t07",
+      "chem12-t08"
+    ],
+    "topicWeights": {
+      "chem12-t02": 0.05,
+      "chem12-t04": 0.125,
+      "chem12-t01": 0.125,
+      "chem12-t07": 0.275,
+      "chem12-t05": 0.1,
+      "chem12-t03": 0.125,
+      "chem12-t08": 0.125,
+      "chem12-t06": 0.075
+    },
+    "outcomeIds": [
+      "out-chem12-m1-01",
+      "out-chem12-m2-01",
+      "out-chem12-m2-03",
+      "out-chem12-m3-01",
+      "out-chem12-m3-03",
+      "out-chem12-m4-02",
+      "out-chem12-m5-01",
+      "out-chem12-m5-02",
+      "out-chem12-m6-02",
+      "out-chem12-m6-03",
+      "out-chem12-m7-01",
+      "out-chem12-m7-02",
+      "out-chem12-m8-01",
+      "out-chem12-m8-02"
+    ],
+    "competencyWeights": {
+      "chemical_cognition": 0.4,
+      "chemical_inquiry": 0.35,
+      "chemical_application": 0.25
+    },
+    "difficultyWeights": {
+      "easy": 0.325,
+      "medium": 0.3,
+      "hard": 0.375
+    },
+    "sections": [
+      {
+        "id": "mcq",
+        "title": "Phần I. Trắc nghiệm nhiều lựa chọn",
+        "itemCount": 18,
+        "points": 4.5,
+        "responseType": "multiple_choice"
+      },
+      {
+        "id": "tf",
+        "title": "Phần II. Trắc nghiệm Đúng/Sai",
+        "itemCount": 4,
+        "points": 4,
+        "responseType": "true_false_cluster"
+      },
+      {
+        "id": "short",
+        "title": "Phần III. Trả lời ngắn",
+        "itemCount": 6,
+        "points": 1.5,
+        "responseType": "short_answer"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "chem12-ld-2026-tt-q01",
+      "subjectId": "chemistry",
+      "topicId": "chem12-t02",
+      "questionTypeId": "chem12-qt03",
+      "content": "Đặc điểm giúp giải thích khả năng hòa tan $\\text{Cu(OH)}_2$ trong môi trường kiềm tạo thành dung dịch màu xanh lam của glucose là do phân tử này",
+      "options": [
+        "A. có nhóm chức $-\\text{CHO}$.",
+        "B. có nhiều nhóm $-\\text{OH}$ liền kề.",
+        "C. có liên kết $\\text{C}=\\text{O}$ phân cực.",
+        "D. có $6$ nguyên tử carbon."
+      ],
+      "responseType": "single_choice",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Lâm Đồng",
+      "year": 2026,
+      "correctAnswer": "B",
+      "acceptedAnswers": [
+        "B",
+        "b"
+      ],
+      "validatorType": "choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "out-chem12-m2-01"
+      ],
+      "competency": "chemical_cognition",
+      "cognitiveLevel": "remembering",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "chem12-ld-2026-tt-q02",
+      "subjectId": "chemistry",
+      "topicId": "chem12-t04",
+      "questionTypeId": "chem12-qt10",
+      "content": "Polymer nào sau đây được dùng để sản xuất chất dẻo?",
+      "options": [
+        "A. Polyacrylonitrile",
+        "B. Polybuta-1,3-diene.",
+        "C. Polycaproamide.",
+        "D. Poly(vinyl chloride)."
+      ],
+      "responseType": "single_choice",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Lâm Đồng",
+      "year": 2026,
+      "correctAnswer": "D",
+      "acceptedAnswers": [
+        "D",
+        "d"
+      ],
+      "validatorType": "choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "out-chem12-m4-02"
+      ],
+      "competency": "chemical_cognition",
+      "cognitiveLevel": "remembering",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "chem12-ld-2026-tt-q03",
+      "subjectId": "chemistry",
+      "topicId": "chem12-t01",
+      "questionTypeId": "chem12-qt01",
+      "content": "“Khi thay nhóm ...(1)... trong nhóm carboxyl của carboxylic acid bằng nhóm $-\\text{OR}$ ($\\text{R}$ là gốc hydrocarbon) thu được ...(2)...”. Cụm từ phù hợp điền vào chỗ trống (1), (2) lần lượt là",
+      "options": [
+        "A. $\\text{CO}$, ester.",
+        "B. $\\text{CO}$, peptide.",
+        "C. $\\text{OH}$, ether.",
+        "D. $\\text{OH}$, ester."
+      ],
+      "responseType": "single_choice",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Lâm Đồng",
+      "year": 2026,
+      "correctAnswer": "D",
+      "acceptedAnswers": [
+        "D",
+        "d"
+      ],
+      "validatorType": "choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "out-chem12-m1-01"
+      ],
+      "competency": "chemical_cognition",
+      "cognitiveLevel": "remembering",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "chem12-ld-2026-tt-q04",
+      "subjectId": "chemistry",
+      "topicId": "chem12-t01",
+      "questionTypeId": "chem12-qt01",
+      "content": "Thành phần chính của khí biogas là $\\text{CH}_4$. Tên gọi của $\\text{CH}_4$ là",
+      "options": [
+        "A. methane.",
+        "B. methanol.",
+        "C. methanal.",
+        "D. ethane."
+      ],
+      "responseType": "single_choice",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Lâm Đồng",
+      "year": 2026,
+      "correctAnswer": "A",
+      "acceptedAnswers": [
+        "A",
+        "a"
+      ],
+      "validatorType": "choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "out-chem12-m1-01"
+      ],
+      "competency": "chemical_cognition",
+      "cognitiveLevel": "remembering",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "chem12-ld-2026-tt-q05",
+      "subjectId": "chemistry",
+      "topicId": "chem12-t07",
+      "questionTypeId": "chem12-qt18",
+      "content": "Phân đạm là phân bón vô cơ cung cấp nitrogen cho cây trồng, thúc đẩy quá trình tăng trưởng của cây, tăng năng suất. Chất nào sau đây là thành phần chính của một loại phân đạm?",
+      "options": [
+        "A. $\\text{Ca(H}_2\\text{PO}_4)_2$.",
+        "B. $\\text{K}_2\\text{CO}_3$.",
+        "C. $\\text{NH}_4\\text{NO}_3$.",
+        "D. $\\text{NaCl}$."
+      ],
+      "responseType": "single_choice",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Lâm Đồng",
+      "year": 2026,
+      "correctAnswer": "C",
+      "acceptedAnswers": [
+        "C",
+        "c"
+      ],
+      "validatorType": "choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "out-chem12-m7-01"
+      ],
+      "competency": "chemical_cognition",
+      "cognitiveLevel": "remembering",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "chem12-ld-2026-tt-q06",
+      "subjectId": "chemistry",
+      "topicId": "chem12-t05",
+      "questionTypeId": "chem12-qt11",
+      "content": "Cho bảng giá trị thế điện cực chuẩn của một số cặp oxi hóa – khử: $\\text{Al}^{3+}/\\text{Al}$: $E^0 = -1{,}68\\text{ V}$; $\\text{Fe}^{2+}/\\text{Fe}$: $E^0 = -0{,}44\\text{ V}$; $\\text{Cu}^{2+}/\\text{Cu}$: $E^0 = +0{,}34\\text{ V}$; $\\text{Ag}^+/\\text{Ag}$: $E^0 = +0{,}80\\text{ V}$. Dựa vào bảng thế điện cực chuẩn ở trên, kim loại có tính khử mạnh nhất là",
+      "options": [
+        "A. $\\text{Fe}$.",
+        "B. $\\text{Al}$.",
+        "C. $\\text{Cu}$.",
+        "D. $\\text{Ag}$."
+      ],
+      "responseType": "single_choice",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Lâm Đồng",
+      "year": 2026,
+      "correctAnswer": "B",
+      "acceptedAnswers": [
+        "B",
+        "b"
+      ],
+      "validatorType": "choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "out-chem12-m5-01"
+      ],
+      "competency": "chemical_inquiry",
+      "cognitiveLevel": "understanding",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "chem12-ld-2026-tt-q07",
+      "subjectId": "chemistry",
+      "topicId": "chem12-t03",
+      "questionTypeId": "chem12-qt08",
+      "content": "Phản ứng giữa albumin (có trong lòng trắng trứng) với $\\text{Cu(OH)}_2$ trong môi trường kiềm được gọi là phản ứng",
+      "options": [
+        "A. màu biuret.",
+        "B. thủy phân.",
+        "C. thủy luyện.",
+        "D. đông tụ."
+      ],
+      "responseType": "single_choice",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Lâm Đồng",
+      "year": 2026,
+      "correctAnswer": "A",
+      "acceptedAnswers": [
+        "A",
+        "a"
+      ],
+      "validatorType": "choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "out-chem12-m3-03"
+      ],
+      "competency": "chemical_cognition",
+      "cognitiveLevel": "remembering",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "chem12-ld-2026-tt-q08",
+      "subjectId": "chemistry",
+      "topicId": "chem12-t07",
+      "questionTypeId": "chem12-qt18",
+      "content": "$\\text{NaHCO}_3$ được sử dụng trong viên sủi nhờ phản ứng với acid hữu cơ để tạo bọt khí. Vai trò của $\\text{NaHCO}_3$ trong phản ứng tạo bọt khí là",
+      "options": [
+        "A. chất khử.",
+        "B. chất oxi hoá.",
+        "C. một acid.",
+        "D. một base."
+      ],
+      "responseType": "single_choice",
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "Lâm Đồng",
+      "year": 2026,
+      "correctAnswer": "D",
+      "acceptedAnswers": [
+        "D",
+        "d"
+      ],
+      "validatorType": "choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "out-chem12-m7-01"
+      ],
+      "competency": "chemical_cognition",
+      "cognitiveLevel": "understanding",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "chem12-ld-2026-tt-q09",
+      "subjectId": "chemistry",
+      "topicId": "chem12-t07",
+      "questionTypeId": "chem12-qt19",
+      "content": "Hợp chất nào sau đây của kim loại nhóm IIA khi đốt trên ngọn lửa đèn khí cho ngọn lửa màu lục?",
+      "options": [
+        "A. $\\text{Sr(NO}_3)_2$.",
+        "B. $\\text{CaSO}_4$.",
+        "C. $\\text{MgSO}_4$.",
+        "D. $\\text{BaCl}_2$."
+      ],
+      "responseType": "single_choice",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Lâm Đồng",
+      "year": 2026,
+      "correctAnswer": "D",
+      "acceptedAnswers": [
+        "D",
+        "d"
+      ],
+      "validatorType": "choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "out-chem12-m7-02"
+      ],
+      "competency": "chemical_cognition",
+      "cognitiveLevel": "remembering",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "chem12-ld-2026-tt-q10",
+      "subjectId": "chemistry",
+      "topicId": "chem12-t02",
+      "questionTypeId": "chem12-qt05",
+      "content": "Khi nhỏ dung dịch iodine vào mặt cắt của củ khoai lang tươi, thấy xuất hiện",
+      "options": [
+        "A. màu xanh tím.",
+        "B. màu tím.",
+        "C. màu xanh lam.",
+        "D. màu đỏ nâu."
+      ],
+      "responseType": "single_choice",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Lâm Đồng",
+      "year": 2026,
+      "correctAnswer": "A",
+      "acceptedAnswers": [
+        "A",
+        "a"
+      ],
+      "validatorType": "choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "out-chem12-m2-03"
+      ],
+      "competency": "chemical_cognition",
+      "cognitiveLevel": "remembering",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "chem12-ld-2026-tt-q11",
+      "subjectId": "chemistry",
+      "topicId": "chem12-t08",
+      "questionTypeId": "chem12-qt20",
+      "content": "Chromium thường được dùng mạ lên các thiết bị để chống mài mòn do có",
+      "options": [
+        "A. khối lượng riêng lớn.",
+        "B. độ cứng cao.",
+        "C. tính khử mạnh.",
+        "D. nhiệt độ nóng chảy cao."
+      ],
+      "responseType": "single_choice",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Lâm Đồng",
+      "year": 2026,
+      "correctAnswer": "B",
+      "acceptedAnswers": [
+        "B",
+        "b"
+      ],
+      "validatorType": "choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "out-chem12-m8-01"
+      ],
+      "competency": "chemical_cognition",
+      "cognitiveLevel": "remembering",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "chem12-ld-2026-tt-q12",
+      "subjectId": "chemistry",
+      "topicId": "chem12-t01",
+      "questionTypeId": "chem12-qt01",
+      "content": "Sự phân cắt đồng li là sự phân cắt một cách đồng đều liên kết cộng hóa trị, mỗi nguyên tử tham gia liên kết nhận một electron từ cặp electron chung và trở thành các gốc tự do. Quá trình nào dưới đây xảy ra sự phân cắt đồng li?",
+      "options": [
+        "A. $(\\text{CH}_3)_2\\text{CH}-\\text{OH}_2^+ \\to (\\text{CH}_3)_2\\text{CH}^+ + \\text{H}_2\\text{O}$.",
+        "B. $\\text{CH}_3-\\text{C}\\equiv\\text{C}-\\text{H} \\xrightarrow{\\text{tác nhân}} \\text{CH}_3-\\text{C}\\equiv\\text{C}^- + \\text{H}^+$.",
+        "C. $\\text{Cl}_2 \\xrightarrow{h\\nu} \\text{Cl}^\\bullet + {}^\\bullet\\text{Cl}$.",
+        "D. $(\\text{CH}_3)_3\\text{C}-\\text{Br} \\to (\\text{CH}_3)_3\\text{C}^+ + \\text{Br}^-$."
+      ],
+      "responseType": "single_choice",
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "Lâm Đồng",
+      "year": 2026,
+      "correctAnswer": "C",
+      "acceptedAnswers": [
+        "C",
+        "c"
+      ],
+      "validatorType": "choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "out-chem12-m1-01"
+      ],
+      "competency": "chemical_cognition",
+      "cognitiveLevel": "understanding",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "chem12-ld-2026-tt-q13",
+      "subjectId": "chemistry",
+      "topicId": "chem12-t06",
+      "questionTypeId": "chem12-qt14",
+      "content": "Phản ứng nổ là phản ứng xảy ra với tốc độ rất nhanh, mạnh, tỏa nhiều nhiệt, phát sáng, tăng thể tích đột ngột sinh ra tiếng nổ mạnh. Các vụ nổ được phân làm ba loại: nổ vật lí, nổ hóa học và nổ hạt nhân. Trường hợp nào sau đây thuộc loại nổ vật lí, không xảy ra phản ứng hóa học?",
+      "options": [
+        "A. Nổ thuốc súng.",
+        "B. Nổ thuốc pháo.",
+        "C. Nổ bụi bột mì.",
+        "D. Nổ săm (ruột) xe."
+      ],
+      "responseType": "single_choice",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Lâm Đồng",
+      "year": 2026,
+      "correctAnswer": "D",
+      "acceptedAnswers": [
+        "D",
+        "d"
+      ],
+      "validatorType": "choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "out-chem12-m6-02"
+      ],
+      "competency": "chemical_application",
+      "cognitiveLevel": "understanding",
+      "estimatedSeconds": 45
+    },
+    {
+      "id": "chem12-ld-2026-tt-q14",
+      "subjectId": "chemistry",
+      "topicId": "chem12-t08",
+      "questionTypeId": "chem12-qt20",
+      "content": "Để xác định hàm lượng sắt có trong quặng, người ta cân $1{,}20\\text{ g}$ mẫu quặng rồi xử lí theo quy trình thích hợp thu được $100{,}00\\text{ mL}$ dung dịch $\\text{FeSO}_4$ trong môi trường $\\text{H}_2\\text{SO}_4$ loãng (dung dịch không chứa tạp chất tác dụng với $\\text{KMnO}_4$). Chuẩn độ $10{,}00\\text{ mL}$ dung dịch trên bằng $\\text{KMnO}_4\\ 0{,}02\\text{ M}$, thể tích $\\text{KMnO}_4$ sử dụng trung bình sau $3$ lần chuẩn độ là $12{,}5\\text{ mL}$. Phần trăm khối lượng sắt có trong loại quặng trên là",
+      "options": [
+        "A. $80{,}5\\%$.",
+        "B. $48{,}3\\%$.",
+        "C. $58{,}3\\%$.",
+        "D. $24{,}3\\%$."
+      ],
+      "responseType": "single_choice",
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "Lâm Đồng",
+      "year": 2026,
+      "correctAnswer": "C",
+      "acceptedAnswers": [
+        "C",
+        "c"
+      ],
+      "validatorType": "choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "out-chem12-m8-01"
+      ],
+      "competency": "chemical_inquiry",
+      "cognitiveLevel": "applying",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "chem12-ld-2026-tt-q15",
+      "subjectId": "chemistry",
+      "topicId": "chem12-t01",
+      "questionTypeId": "chem12-qt01",
+      "content": "Chất béo bão hòa thường có nhiệt độ nóng chảy cao hơn so với chất béo không bão hòa. Cho các chất béo sau: tristearin ($(\\text{C}_{17}\\text{H}_{35}\\text{COO})_3\\text{C}_3\\text{H}_5$), tripalmitin ($(\\text{C}_{15}\\text{H}_{31}\\text{COO})_3\\text{C}_3\\text{H}_5$), triolein ($(\\text{C}_{17}\\text{H}_{33}\\text{COO})_3\\text{C}_3\\text{H}_5$) và trilinolein ($(\\text{C}_{17}\\text{H}_{31}\\text{COO})_3\\text{C}_3\\text{H}_5$). Chất có nhiệt độ nóng chảy cao nhất là",
+      "options": [
+        "A. triolein.",
+        "B. tripalmitin.",
+        "C. tristearin.",
+        "D. trilinolein."
+      ],
+      "responseType": "single_choice",
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "Lâm Đồng",
+      "year": 2026,
+      "correctAnswer": "C",
+      "acceptedAnswers": [
+        "C",
+        "c"
+      ],
+      "validatorType": "choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "out-chem12-m1-01"
+      ],
+      "competency": "chemical_cognition",
+      "cognitiveLevel": "understanding",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "chem12-ld-2026-tt-q16",
+      "subjectId": "chemistry",
+      "topicId": "chem12-t05",
+      "questionTypeId": "chem12-qt12",
+      "content": "Để mạ đồng cho một tấm huy chương bằng sắt người ta gắn tấm huy chương vào điện cực âm rồi nhúng vào dung dịch $\\text{CuSO}_4$ và tiến hành điện phân dung dịch này với cực dương là một thanh kim loại đồng tinh khiết. Tấm huy chương được gắn vào cực âm là vì",
+      "options": [
+        "A. tại cực âm xảy ra quá trình oxi hóa $\\text{Cu}^{2+}$ tạo ra kim loại $\\text{Cu}$ mạ lên bề mặt huy chương.",
+        "B. tại cực âm xảy ra quá trình khử $\\text{Cu}^{2+}$ tạo ra kim loại $\\text{Cu}$ mạ lên bề mặt huy chương.",
+        "C. tại cực âm xảy ra phản ứng sắt khử $\\text{Cu}^{2+}$ thành kim loại $\\text{Cu}$ mạ lên bề mặt huy chương.",
+        "D. tại cực âm xảy ra quá trình oxi hóa đồng thời sắt và $\\text{Cu}^{2+}$ giúp mạ đồng lên bề mặt huy chương."
+      ],
+      "responseType": "single_choice",
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "Lâm Đồng",
+      "year": 2026,
+      "correctAnswer": "B",
+      "acceptedAnswers": [
+        "B",
+        "b"
+      ],
+      "validatorType": "choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "out-chem12-m5-02"
+      ],
+      "competency": "chemical_application",
+      "cognitiveLevel": "understanding",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "chem12-ld-2026-tt-q17",
+      "subjectId": "chemistry",
+      "topicId": "chem12-t08",
+      "questionTypeId": "chem12-qt21",
+      "content": "*(Sử dụng thông tin dưới đây để trả lời các câu 17 – 18)* Ở nước ta, nguồn nước ngầm ở một số khu vực, đặc biệt là vùng Đồng bằng sông Cửu Long thường bị nhiễm phèn nặng. Nước nhiễm phèn là tình trạng nước bị ô nhiễm chủ yếu bởi hàm lượng ion sắt trong nước ngầm quá cao làm nước có mùi tanh và vị chua nhẹ. Khi nước ngầm tiếp xúc với không khí, một phần $\\text{Fe}^{2+}$ trong nước bị oxi hóa thành $\\text{Fe}^{3+}$ sau đó tạo thành các cặn bẩn màu vàng nâu gây ảnh hưởng xấu đến chất lượng nước.\n\nCặn bẩn màu vàng nâu xuất hiện trong nước nhiễm phèn là",
+      "options": [
+        "A. phức aqua $[\\text{Fe(OH}_2)_6]^{2+}$ của $\\text{Fe}^{2+}$.",
+        "B. phức aqua $[\\text{Fe(OH}_2)_6]^{3+}$ của $\\text{Fe}^{3+}$.",
+        "C. kết tủa $[\\text{Fe(OH)}_3(\\text{OH}_2)_3]$.",
+        "D. kết tủa $[\\text{Fe(OH)}_2(\\text{OH}_2)_4]$."
+      ],
+      "responseType": "single_choice",
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "Lâm Đồng",
+      "year": 2026,
+      "correctAnswer": "C",
+      "acceptedAnswers": [
+        "C",
+        "c"
+      ],
+      "validatorType": "choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "out-chem12-m8-02"
+      ],
+      "competency": "chemical_cognition",
+      "cognitiveLevel": "understanding",
+      "estimatedSeconds": 60
+    },
+    {
+      "id": "chem12-ld-2026-tt-q18",
+      "subjectId": "chemistry",
+      "topicId": "chem12-t08",
+      "questionTypeId": "chem12-qt20",
+      "content": "*(Sử dụng thông tin chung về nước nhiễm phèn ở câu 17)* Khi thảo luận về cách xử lí lượng nhỏ nước nhiễm phèn sử dụng cho sinh hoạt, một học sinh đề xuất: “Có thể sử dụng tro bếp (chứa chủ yếu $\\text{CaCO}_3$, $\\text{CaO}$, $\\text{K}_2\\text{CO}_3$) hoặc lượng nhỏ vôi sống $\\text{CaO}$ để xử lí nước rồi lọc lại”. Một số nhận định đồng tình và không đồng tình với đề xuất này được đưa ra như sau:\n(1) Có thể sử dụng tro bếp hoặc $\\text{CaO}$ do các chất này khi tan vào nước tạo môi trường kiềm, làm kết tủa ion sắt ở dạng hydroxide.\n(2) Có thể sử dụng tro bếp hoặc $\\text{CaO}$ do các chất này tạo môi trường kiềm, giúp trung hòa ion $\\text{H}^+$ gây ra vị chua của nước.\n(3) Không thể sử dụng tro bếp hoặc $\\text{CaO}$ do các chất này có tạp chất nên khi tan vào nước làm cho nước bị nhiễm bẩn.\n(4) Không thể sử dụng tro bếp hoặc $\\text{CaO}$ do các chất này làm cho nước từ nhiễm phèn trở thành nước cứng do bổ sung thêm $\\text{Ca}^{2+}$ hoặc $\\text{K}^+$ vào nước.\nNhận định đúng là",
+      "options": [
+        "A. nhận định (1).",
+        "B. nhận định (2).",
+        "C. nhận định (3).",
+        "D. nhận định (4)."
+      ],
+      "responseType": "single_choice",
+      "difficulty": "hard",
+      "sourceType": "official_exam",
+      "province": "Lâm Đồng",
+      "year": 2026,
+      "correctAnswer": "A",
+      "acceptedAnswers": [
+        "A",
+        "a"
+      ],
+      "validatorType": "choice",
+      "points": 0.25,
+      "outcomeIds": [
+        "out-chem12-m8-01"
+      ],
+      "competency": "chemical_application",
+      "cognitiveLevel": "applying",
+      "estimatedSeconds": 75
+    },
+    {
+      "id": "chem12-ld-2026-tt-q19",
+      "subjectId": "chemistry",
+      "topicId": "chem12-t04",
+      "questionTypeId": "chem12-qt10",
+      "content": "Keo dán poly(urea-formaldehyde) được điều chế từ urea và formaldehyde theo phương trình hóa học (II) như hình bên. Loại keo dán này được dùng làm chất kết dính các lớp ván mỏng tạo ra gỗ ván ép, chất dẻo,… Khi sử dụng keo dán này cần bổ sung thêm các chất đóng rắn như ammonium chloride để kết nối các mạch polymer tạo ra polymer mạng không gian.",
+      "media": [
+        {
+          "id": "chem12-ld-2026-tt-q19-urea-formaldehyde-eq",
+          "type": "diagram",
+          "src": "exams/grade12/chemistry/chem12-ld-2026-tt/diagrams/urea-formaldehyde-eq.webp",
+          "alt": "Phương trình (II) điều chế poly(urea-formaldehyde) từ urea và formaldehyde tạo thêm n phân tử H2O",
+          "width": 757,
+          "height": 85
+        }
+      ],
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "Lâm Đồng",
+      "year": 2026,
+      "responseType": "true_false_cluster",
+      "points": 1,
+      "outcomeIds": [
+        "out-chem12-m4-02"
+      ],
+      "competency": "chemical_inquiry",
+      "cognitiveLevel": "understanding",
+      "estimatedSeconds": 180,
+      "correctAnswer": "a: S; b: S; c: Đ; d: Đ",
+      "acceptedAnswers": [
+        "a: S; b: S; c: Đ; d: Đ",
+        "SSĐĐ",
+        "SSDD"
+      ],
+      "validatorType": "exact",
+      "answerSchema": {
+        "type": "true-false-cluster",
+        "proofImageRequired": false,
+        "autoCheckMode": "exact",
+        "scoringMode": "per_field",
+        "fieldWeights": {
+          "a": 1,
+          "b": 1,
+          "c": 1,
+          "d": 1
+        },
+        "fields": [
+          {
+            "key": "a",
+            "label": "a) Phản ứng tạo ra poly(urea-formaldehyde) theo phương trình (II) là phản ứng trùng hợp.",
+            "valueType": "choice",
+            "required": true
+          },
+          {
+            "key": "b",
+            "label": "b) Do trong phân tử có các nhóm $-\\text{CO}-\\text{NH}-$, keo dán poly(urea-formaldehyde) cũng là các peptide.",
+            "valueType": "choice",
+            "required": true
+          },
+          {
+            "key": "c",
+            "label": "c) Khi bổ sung thêm chất đóng rắn đã xảy ra phản ứng tăng mạch polymer trong keo dán poly(urea-formaldehyde) để tạo ra polymer dạng không gian.",
+            "valueType": "choice",
+            "required": true
+          },
+          {
+            "key": "d",
+            "label": "d) Gỗ ván ép sử dụng poly(urea-formaldehyde) làm chất kết dính là một loại vật liệu composite.",
+            "valueType": "choice",
+            "required": true
+          }
+        ]
+      },
+      "correctFinalAnswer": {
+        "a": "S",
+        "b": "S",
+        "c": "Đ",
+        "d": "Đ"
+      },
+      "acceptedFinalAnswers": [
+        {
+          "a": "S",
+          "b": "S",
+          "c": "Đ",
+          "d": "Đ"
+        },
+        {
+          "a": "S",
+          "b": "S",
+          "c": "D",
+          "d": "D"
+        }
+      ]
+    },
+    {
+      "id": "chem12-ld-2026-tt-q20",
+      "subjectId": "chemistry",
+      "topicId": "chem12-t07",
+      "questionTypeId": "chem12-qt19",
+      "content": "Trong các nồi hơi công nghiệp thường có đóng cặn $\\text{CaSO}_4$. Lớp cặn này thường được tẩy bỏ bằng soda theo phương trình hóa học:\n$$\\text{CaSO}_4(s) + \\text{Na}_2\\text{CO}_3(aq) \\rightleftharpoons \\text{CaCO}_3(s) + \\text{Na}_2\\text{SO}_4(aq) \\quad (\\text{I})$$\nMột nhóm học sinh kiểm chứng phản ứng này trong phòng thí nghiệm:\n- *Bước 1:* Thêm $1{,}00\\text{ g CaSO}_4$ vào $100{,}0\\text{ mL}$ dung dịch $\\text{Na}_2\\text{CO}_3\\ 0{,}10\\text{ M}$ ở $25^\\circ\\text{C}$.\n- *Bước 2:* Khuấy đều hỗn hợp đồng thời đo pH của dung dịch bằng máy đo pH. Kết quả sự thay đổi pH được thể hiện như đồ thị bên.\nDựa trên thực tế là pH không thay đổi sau thời gian $t_1$, học sinh A đưa ra giả thuyết: phản ứng (I) đã đạt đến cân bằng. Học sinh B đưa ra hai giả thuyết: *Giả thuyết 1:* Chất rắn $\\text{CaSO}_4$ đã được chuyển đổi hoàn toàn; *Giả thuyết 2:* Chất rắn $\\text{CaSO}_4$ vẫn còn, nhưng được bao quanh bởi kết tủa $\\text{CaCO}_3$.\nĐể kiểm chứng giả thuyết của học sinh B, nhóm tiếp tục làm thí nghiệm:\n- *Bước 3:* Tách lấy kết tủa, rửa sạch, làm khô (—).\n- *Bước 4:* Thêm lượng dư dung dịch $\\text{HCl}\\ 0{,}1\\text{ M}$ → Có bọt khí, kết tủa tan hoàn toàn.\n- *Bước 5:* Thêm dung dịch $\\text{BaCl}_2\\ 0{,}1\\text{ M}$ → Không xuất hiện kết tủa trắng.",
+      "media": [
+        {
+          "id": "chem12-ld-2026-tt-q20-caso4-ph-curve",
+          "type": "diagram",
+          "src": "exams/grade12/chemistry/chem12-ld-2026-tt/diagrams/caso4-ph-curve.webp",
+          "alt": "Đồ thị pH theo thời gian t (phút): pH giảm dần từ 0 đến t1 rồi giữ nguyên không đổi",
+          "width": 249,
+          "height": 189
+        }
+      ],
+      "difficulty": "hard",
+      "sourceType": "official_exam",
+      "province": "Lâm Đồng",
+      "year": 2026,
+      "responseType": "true_false_cluster",
+      "points": 1,
+      "outcomeIds": [
+        "out-chem12-m7-02"
+      ],
+      "competency": "chemical_inquiry",
+      "cognitiveLevel": "applying",
+      "estimatedSeconds": 180,
+      "correctAnswer": "a: Đ; b: Đ; c: S; d: Đ",
+      "acceptedAnswers": [
+        "a: Đ; b: Đ; c: S; d: Đ",
+        "ĐĐSĐ",
+        "DDSD"
+      ],
+      "validatorType": "exact",
+      "answerSchema": {
+        "type": "true-false-cluster",
+        "proofImageRequired": false,
+        "autoCheckMode": "exact",
+        "scoringMode": "per_field",
+        "fieldWeights": {
+          "a": 1,
+          "b": 1,
+          "c": 1,
+          "d": 1
+        },
+        "fields": [
+          {
+            "key": "a",
+            "label": "a) Cặn $\\text{CaSO}_4$ được tẩy bỏ nhờ vào độ tan của $\\text{CaSO}_4$ cao hơn so với $\\text{CaCO}_3$.",
+            "valueType": "choice",
+            "required": true
+          },
+          {
+            "key": "b",
+            "label": "b) pH trong thí nghiệm giảm dần do nồng độ của $\\text{Na}_2\\text{CO}_3$ trong dung dịch giảm dần.",
+            "valueType": "choice",
+            "required": true
+          },
+          {
+            "key": "c",
+            "label": "c) Kết quả của thí nghiệm ở bước 2 cho thấy hiệu suất của quá trình tẩy cặn $\\text{CaSO}_4$ phụ thuộc vào pH của dung dịch.",
+            "valueType": "choice",
+            "required": true
+          },
+          {
+            "key": "d",
+            "label": "d) Từ kết quả thí nghiệm ở bước 4 và 5 kết luận được giả thuyết 1 là đúng, giả thuyết 2 là sai.",
+            "valueType": "choice",
+            "required": true
+          }
+        ]
+      },
+      "correctFinalAnswer": {
+        "a": "Đ",
+        "b": "Đ",
+        "c": "S",
+        "d": "Đ"
+      },
+      "acceptedFinalAnswers": [
+        {
+          "a": "Đ",
+          "b": "Đ",
+          "c": "S",
+          "d": "Đ"
+        },
+        {
+          "a": "D",
+          "b": "D",
+          "c": "S",
+          "d": "D"
+        }
+      ]
+    },
+    {
+      "id": "chem12-ld-2026-tt-q21",
+      "subjectId": "chemistry",
+      "topicId": "chem12-t03",
+      "questionTypeId": "chem12-qt06",
+      "content": "Trong phòng thí nghiệm, aniline được điều chế từ nitrobenzene qua hai giai đoạn chính:\n$$\\text{C}_6\\text{H}_5\\text{NO}_2 \\xrightarrow[(1)]{\\text{+ Sn + HCl, } t^\\circ} \\text{C}_6\\text{H}_5\\text{NH}_3\\text{Cl} \\xrightarrow[(2)]{\\text{+ NaOH}} \\text{C}_6\\text{H}_5\\text{NH}_2$$\nAniline sau khi được điều chế từ giai đoạn (2) sẽ tiếp tục được tinh chế như mô tả trong hình bên. Từ $10\\text{ mL}$ nitrobenzene ($D = 1{,}20\\text{ g mL}^{-1}$) ban đầu và các hóa chất khác lấy dư, cuối cùng thu được $5{,}93\\text{ g}$ aniline. Hiệu suất của quá trình tổng hợp aniline là $h\\%$.",
+      "media": [
+        {
+          "id": "chem12-ld-2026-tt-q21-aniline-distillation",
+          "type": "diagram",
+          "src": "exams/grade12/chemistry/chem12-ld-2026-tt/diagrams/aniline-distillation.webp",
+          "alt": "Sơ đồ chưng cất lôi cuốn hơi nước tinh chế aniline với bình cấp hơi nước, bình chứa aniline chưa tinh khiết, dụng cụ X làm lạnh có nước vào/ra và bình thu",
+          "width": 386,
+          "height": 185
+        }
+      ],
+      "difficulty": "hard",
+      "sourceType": "official_exam",
+      "province": "Lâm Đồng",
+      "year": 2026,
+      "responseType": "true_false_cluster",
+      "points": 1,
+      "outcomeIds": [
+        "out-chem12-m3-01"
+      ],
+      "competency": "chemical_inquiry",
+      "cognitiveLevel": "applying",
+      "estimatedSeconds": 180,
+      "correctAnswer": "a: S; b: S; c: Đ; d: Đ",
+      "acceptedAnswers": [
+        "a: S; b: S; c: Đ; d: Đ",
+        "SSĐĐ",
+        "SSDD"
+      ],
+      "validatorType": "exact",
+      "answerSchema": {
+        "type": "true-false-cluster",
+        "proofImageRequired": false,
+        "autoCheckMode": "exact",
+        "scoringMode": "per_field",
+        "fieldWeights": {
+          "a": 1,
+          "b": 1,
+          "c": 1,
+          "d": 1
+        },
+        "fields": [
+          {
+            "key": "a",
+            "label": "a) Dụng cụ $\\text{X}$ trong hình bên có tên gọi là ống dẫn khí.",
+            "valueType": "choice",
+            "required": true
+          },
+          {
+            "key": "b",
+            "label": "b) Trong giai đoạn (1), nitrobenzene đóng vai trò là chất khử.",
+            "valueType": "choice",
+            "required": true
+          },
+          {
+            "key": "c",
+            "label": "c) Trong giai đoạn (2), cation $\\text{C}_6\\text{H}_5\\text{NH}_3^+$ đóng vai trò là một acid Brønsted do chất này nhường $\\text{H}^+$ để trở thành aniline.",
+            "valueType": "choice",
+            "required": true
+          },
+          {
+            "key": "d",
+            "label": "d) Giá trị của $h$ là $65{,}4\\%$ *(không làm tròn kết quả các phép tính trung gian, chỉ làm tròn kết quả cuối cùng đến hàng phần mười)*.",
+            "valueType": "choice",
+            "required": true
+          }
+        ]
+      },
+      "correctFinalAnswer": {
+        "a": "S",
+        "b": "S",
+        "c": "Đ",
+        "d": "Đ"
+      },
+      "acceptedFinalAnswers": [
+        {
+          "a": "S",
+          "b": "S",
+          "c": "Đ",
+          "d": "Đ"
+        },
+        {
+          "a": "S",
+          "b": "S",
+          "c": "D",
+          "d": "D"
+        }
+      ]
+    },
+    {
+      "id": "chem12-ld-2026-tt-q22",
+      "subjectId": "chemistry",
+      "topicId": "chem12-t07",
+      "questionTypeId": "chem12-qt18",
+      "content": "Phương pháp Solvay sản xuất soda ($\\text{Na}_2\\text{CO}_3$) có phương trình hóa học của giai đoạn chính như sau:\n$$\\text{NaCl}(aq) + \\text{CO}_2(aq) + \\text{NH}_3(aq) + \\text{H}_2\\text{O}(l) \\rightleftharpoons \\text{NaHCO}_3(s) + \\text{NH}_4\\text{Cl}(aq),\\quad \\Delta_r H^\\circ_{298} = -78\\text{ kJ}$$\nCác giai đoạn chuyển hóa của phương pháp này được mô tả trong sơ đồ bên dưới. Trong điều kiện vận hành thực tế, người ta sử dụng $1{,}5$ tấn $\\text{NaCl}$ (dùng dư) để sản xuất được $1$ tấn $\\text{Na}_2\\text{CO}_3$. Hiệu suất nung ở (3) và hiệu suất thu hồi $\\text{NH}_3$ đều đạt $100\\%$.",
+      "media": [
+        {
+          "id": "chem12-ld-2026-tt-q22-solvay-process",
+          "type": "diagram",
+          "src": "exams/grade12/chemistry/chem12-ld-2026-tt/diagrams/solvay-process.webp",
+          "alt": "Sơ đồ quy trình Solvay gồm (1) nung đá vôi CaCO3, (2) tháp carbonate hóa, làm lạnh lọc tách NaHCO3 và dung dịch NH4Cl, (3) nung ở 300 độ C thu Na2CO3 và hồi lưu CO2, (4) lọc chưng cất thu hồi NH3 và tạo CaCl2",
+          "width": 817,
+          "height": 305
+        }
+      ],
+      "difficulty": "hard",
+      "sourceType": "official_exam",
+      "province": "Lâm Đồng",
+      "year": 2026,
+      "responseType": "true_false_cluster",
+      "points": 1,
+      "outcomeIds": [
+        "out-chem12-m7-01"
+      ],
+      "competency": "chemical_application",
+      "cognitiveLevel": "applying",
+      "estimatedSeconds": 180,
+      "correctAnswer": "a: S; b: Đ; c: S; d: Đ",
+      "acceptedAnswers": [
+        "a: S; b: Đ; c: S; d: Đ",
+        "SĐSĐ",
+        "SDSD"
+      ],
+      "validatorType": "exact",
+      "answerSchema": {
+        "type": "true-false-cluster",
+        "proofImageRequired": false,
+        "autoCheckMode": "exact",
+        "scoringMode": "per_field",
+        "fieldWeights": {
+          "a": 1,
+          "b": 1,
+          "c": 1,
+          "d": 1
+        },
+        "fields": [
+          {
+            "key": "a",
+            "label": "a) Phản ứng xảy ra ở tháp carbonate (2) là phản ứng thu nhiệt.",
+            "valueType": "choice",
+            "required": true
+          },
+          {
+            "key": "b",
+            "label": "b) Dựa vào số liệu trên, với mỗi tấn $\\text{Na}_2\\text{CO}_3$ sản xuất được đồng thời sẽ tạo ra $1{,}0$ tấn $\\text{CaCl}_2$ *(không làm tròn kết quả các phép tính trung gian, chỉ làm tròn kết quả cuối cùng đến hàng phần mười)*.",
+            "valueType": "choice",
+            "required": true
+          },
+          {
+            "key": "c",
+            "label": "c) Theo sơ đồ trên, khí $\\text{CO}_2$ liên tục được thu hồi từ (3) và tái sử dụng nên ngoài lượng ban đầu cung cấp cho phản ứng, không cần phải nung thêm đá vôi từ (1).",
+            "valueType": "choice",
+            "required": true
+          },
+          {
+            "key": "d",
+            "label": "d) Lượng $\\text{NaCl}$ được sử dụng dư so với lượng cần thiết nhằm mục đích làm chuyển dịch cân bằng của giai đoạn chính theo chiều thuận, tạo ra nhiều $\\text{NaHCO}_3$ hơn.",
+            "valueType": "choice",
+            "required": true
+          }
+        ]
+      },
+      "correctFinalAnswer": {
+        "a": "S",
+        "b": "Đ",
+        "c": "S",
+        "d": "Đ"
+      },
+      "acceptedFinalAnswers": [
+        {
+          "a": "S",
+          "b": "Đ",
+          "c": "S",
+          "d": "Đ"
+        },
+        {
+          "a": "S",
+          "b": "D",
+          "c": "S",
+          "d": "D"
+        }
+      ]
+    },
+    {
+      "id": "chem12-ld-2026-tt-q23",
+      "subjectId": "chemistry",
+      "topicId": "chem12-t05",
+      "questionTypeId": "chem12-qt12",
+      "content": "Tiến hành điện phân dung dịch có chứa các ion: $\\text{Fe}^{2+}$ (1); $\\text{Zn}^{2+}$ (2); $\\text{Cu}^{2+}$ (3); $\\text{Ni}^{2+}$ (4). Cho biết: $E^\\circ_{\\text{Fe}^{2+}/\\text{Fe}} = -0{,}44\\text{ V}$; $E^\\circ_{\\text{Zn}^{2+}/\\text{Zn}} = -0{,}76\\text{ V}$; $E^\\circ_{\\text{Cu}^{2+}/\\text{Cu}} = +0{,}34\\text{ V}$; $E^\\circ_{\\text{Ni}^{2+}/\\text{Ni}} = -0{,}25\\text{ V}$. Cho biết số thứ tự của ion bị điện phân đầu tiên trong dung dịch trên?",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Lâm Đồng",
+      "year": 2026,
+      "responseType": "short_answer",
+      "points": 0.25,
+      "outcomeIds": [
+        "out-chem12-m5-02"
+      ],
+      "competency": "chemical_cognition",
+      "cognitiveLevel": "understanding",
+      "estimatedSeconds": 60,
+      "correctAnswer": "3",
+      "acceptedAnswers": [
+        "3"
+      ],
+      "validatorType": "number"
+    },
+    {
+      "id": "chem12-ld-2026-tt-q24",
+      "subjectId": "chemistry",
+      "topicId": "chem12-t08",
+      "questionTypeId": "chem12-qt21",
+      "content": "Trong phức chất $[\\text{PtCl}_2(\\text{NH}_3)_2]$ có bao nhiêu liên kết giữa phối tử và nguyên tử trung tâm?",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Lâm Đồng",
+      "year": 2026,
+      "responseType": "short_answer",
+      "points": 0.25,
+      "outcomeIds": [
+        "out-chem12-m8-02"
+      ],
+      "competency": "chemical_cognition",
+      "cognitiveLevel": "remembering",
+      "estimatedSeconds": 60,
+      "correctAnswer": "4",
+      "acceptedAnswers": [
+        "4"
+      ],
+      "validatorType": "number"
+    },
+    {
+      "id": "chem12-ld-2026-tt-q25",
+      "subjectId": "chemistry",
+      "topicId": "chem12-t05",
+      "questionTypeId": "chem12-qt11",
+      "content": "Tính thế điện cực chuẩn của pin được tạo thành từ hai điện cực chuẩn của cặp oxi hóa – khử $\\text{Pt}^{2+}/\\text{Pt}$ ($E^\\circ = +1{,}20\\text{ V}$) và $\\text{Ag}^+/\\text{Ag}$ ($E^\\circ = +0{,}80\\text{ V}$). *(Không làm tròn kết quả các phép tính trung gian, chỉ làm tròn kết quả cuối cùng đến hàng phần trăm).*",
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "Lâm Đồng",
+      "year": 2026,
+      "responseType": "short_answer",
+      "points": 0.25,
+      "outcomeIds": [
+        "out-chem12-m5-01"
+      ],
+      "competency": "chemical_application",
+      "cognitiveLevel": "applying",
+      "estimatedSeconds": 120,
+      "correctAnswer": "0,40",
+      "acceptedAnswers": [
+        "0,40",
+        "0.40",
+        "0,4",
+        "0.4"
+      ],
+      "validatorType": "number"
+    },
+    {
+      "id": "chem12-ld-2026-tt-q26",
+      "subjectId": "chemistry",
+      "topicId": "chem12-t01",
+      "questionTypeId": "chem12-qt01",
+      "content": "Có bao nhiêu ester có chứa gốc acetate có cùng công thức phân tử $\\text{C}_5\\text{H}_{10}\\text{O}_2$?",
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "Lâm Đồng",
+      "year": 2026,
+      "responseType": "short_answer",
+      "points": 0.25,
+      "outcomeIds": [
+        "out-chem12-m1-01"
+      ],
+      "competency": "chemical_cognition",
+      "cognitiveLevel": "understanding",
+      "estimatedSeconds": 120,
+      "correctAnswer": "2",
+      "acceptedAnswers": [
+        "2"
+      ],
+      "validatorType": "number"
+    },
+    {
+      "id": "chem12-ld-2026-tt-q27",
+      "subjectId": "chemistry",
+      "topicId": "chem12-t06",
+      "questionTypeId": "chem12-qt14",
+      "content": "Các nhà khoa học đã tạo ra được một hợp chất hữu cơ mới có công thức phân tử $\\text{C}_{29}\\text{H}_{38}\\text{O}_2$ có “mật độ năng lượng” tương tự của nhiên liệu tên lửa ($\\text{C}_{12}\\text{H}_{24}$). Biết rằng “mật độ năng lượng” kí hiệu $Q$ ($\\text{kJ g}^{-1}$) được tính bằng lượng nhiệt tỏa ra khi đốt cháy hoàn toàn $1{,}0\\text{ g}$ nhiên liệu ở điều kiện chuẩn. Tính giá trị $k = \\frac{Q_{\\text{C}_{29}\\text{H}_{38}\\text{O}_2}}{Q_{\\text{C}_{12}\\text{H}_{24}}}$. *(Không làm tròn kết quả các phép tính trung gian, chỉ làm tròn kết quả cuối cùng đến hàng phần trăm).* Cho biết nhiệt hình thành chuẩn ($\\Delta_f H^\\circ_{298}$, $\\text{kJ mol}^{-1}$) của các chất: $\\text{C}_{29}\\text{H}_{38}\\text{O}_2(l) = +125{,}0$; $\\text{C}_{12}\\text{H}_{24}(l) = -226{,}2$; $\\text{CO}_2(g) = -393{,}5$; $\\text{H}_2\\text{O}(l) = -285{,}8$; $\\text{O}_2(g) = 0{,}0$.",
+      "difficulty": "hard",
+      "sourceType": "official_exam",
+      "province": "Lâm Đồng",
+      "year": 2026,
+      "responseType": "short_answer",
+      "points": 0.25,
+      "outcomeIds": [
+        "out-chem12-m6-02"
+      ],
+      "competency": "chemical_application",
+      "cognitiveLevel": "applying",
+      "estimatedSeconds": 180,
+      "correctAnswer": "0,86",
+      "acceptedAnswers": [
+        "0,86",
+        "0.86"
+      ],
+      "validatorType": "number"
+    },
+    {
+      "id": "chem12-ld-2026-tt-q28",
+      "subjectId": "chemistry",
+      "topicId": "chem12-t06",
+      "questionTypeId": "chem12-qt15",
+      "content": "Trong công nghiệp sản xuất thép, $\\text{Ni}$ được thêm vào dưới dạng ferronickel, được điều chế từ quặng Saprolite. Trộn $100$ tấn quặng Saprolite khô với $5{,}0$ tấn than Anthracite (chứa $86\\%$ carbon về khối lượng) và nung, thu được ferronickel chứa $w\\%\\ \\text{Ni}$ và xỉ. Tính giá trị của $w$ *(không làm tròn kết quả các phép tính trung gian, chỉ làm tròn kết quả cuối cùng đến hàng phần mười)*. Cho biết:\n- Thành phần phần trăm về khối lượng các chất trong quặng: $\\text{NiO}$ ($2{,}29\\%$); $\\text{Fe}_2\\text{O}_3$ ($21{,}45\\%$); $\\text{SiO}_2$ ($42{,}5\\%$); $\\text{MgO}$ ($24{,}2\\%$); $\\text{Al}_2\\text{O}_3$ ($2{,}1\\%$), còn lại là tạp chất trơ.\n- Có $80\\%$ carbon trong than chuyển thành $\\text{CO}$.\n- Toàn bộ $\\text{Ni}$ trong quặng đã chuyển vào ferronickel; xỉ có $\\text{FeO}$, $\\text{SiO}_2$, $\\text{MgO}$, $\\text{Al}_2\\text{O}_3$ và tạp chất trơ.",
+      "difficulty": "hard",
+      "sourceType": "official_exam",
+      "province": "Lâm Đồng",
+      "year": 2026,
+      "responseType": "short_answer",
+      "points": 0.25,
+      "outcomeIds": [
+        "out-chem12-m6-03"
+      ],
+      "competency": "chemical_application",
+      "cognitiveLevel": "applying",
+      "estimatedSeconds": 180,
+      "correctAnswer": "20,9",
+      "acceptedAnswers": [
+        "20,9",
+        "20.9"
+      ],
+      "validatorType": "number"
+    }
+  ],
+  "solutions": [
+    {
+      "id": "sol-chem12-ld-2026-tt-q01",
+      "questionId": "chem12-ld-2026-tt-q01",
+      "recognition": "Phản ứng hòa tan $\\text{Cu(OH)}_2$ ở nhiệt độ thường đặc trưng cho polyalcohol có nhiều nhóm $-\\text{OH}$ liền kề.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Xác định nhóm chức quyết định",
+          "explanation": "Glucose là polyalcohol có nhiều nhóm $-\\text{OH}$ kề nhau nên hòa tan $\\text{Cu(OH)}_2$ tạo phức chất màu xanh lam. Chọn **B**."
+        }
+      ],
+      "finalAnswer": "B",
+      "commonMistakes": [
+        "Đọc kỹ yêu cầu câu hỏi, đơn vị và các từ khóa phủ định như “không”, “sai”."
+      ],
+      "reviewSuggestions": [
+        "Ôn lại khái niệm và phương trình cốt lõi tương ứng trong Lộ trình học."
+      ]
+    },
+    {
+      "id": "sol-chem12-ld-2026-tt-q02",
+      "questionId": "chem12-ld-2026-tt-q02",
+      "recognition": "Phân loại vật liệu polymer theo ứng dụng chính (chất dẻo, tơ, cao su).",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Phân loại vật liệu",
+          "explanation": "Polyacrylonitrile và polycaproamide (nilon-6) dùng làm tơ; polybuta-1,3-diene dùng làm cao su; **poly(vinyl chloride)** (PVC) dùng sản xuất chất dẻo. Chọn **D**."
+        }
+      ],
+      "finalAnswer": "D",
+      "commonMistakes": [
+        "Đọc kỹ yêu cầu câu hỏi, đơn vị và các từ khóa phủ định như “không”, “sai”."
+      ],
+      "reviewSuggestions": [
+        "Ôn lại khái niệm và phương trình cốt lõi tương ứng trong Lộ trình học."
+      ]
+    },
+    {
+      "id": "sol-chem12-ld-2026-tt-q03",
+      "questionId": "chem12-ld-2026-tt-q03",
+      "recognition": "Khái niệm ester trong sách giáo khoa Hóa học 12.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Điền từ theo định nghĩa",
+          "explanation": "Khi thay nhóm **$-\\text{OH}$** ở nhóm carboxyl ($-\\text{COOH}$) của carboxylic acid bằng nhóm $-\\text{OR}$, ta thu được **ester** ($\\text{R}^\\prime\\text{COOR}$). Chọn **D**."
+        }
+      ],
+      "finalAnswer": "D",
+      "commonMistakes": [
+        "Đọc kỹ yêu cầu câu hỏi, đơn vị và các từ khóa phủ định như “không”, “sai”."
+      ],
+      "reviewSuggestions": [
+        "Ôn lại khái niệm và phương trình cốt lõi tương ứng trong Lộ trình học."
+      ]
+    },
+    {
+      "id": "sol-chem12-ld-2026-tt-q04",
+      "questionId": "chem12-ld-2026-tt-q04",
+      "recognition": "Danh pháp IUPAC của alkane đơn giản nhất ($1$ nguyên tử C).",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Gọi tên hydrocarbon",
+          "explanation": "$\\text{CH}_4$ có tên gọi thay thế là **methane** (alkane có $1$ carbon). Chọn **A**."
+        }
+      ],
+      "finalAnswer": "A",
+      "commonMistakes": [
+        "Đọc kỹ yêu cầu câu hỏi, đơn vị và các từ khóa phủ định như “không”, “sai”."
+      ],
+      "reviewSuggestions": [
+        "Ôn lại khái niệm và phương trình cốt lõi tương ứng trong Lộ trình học."
+      ]
+    },
+    {
+      "id": "sol-chem12-ld-2026-tt-q05",
+      "questionId": "chem12-ld-2026-tt-q05",
+      "recognition": "Phân đạm cung cấp nguyên tố dinh dưỡng nitrogen ($\\text{N}$).",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Nhận diện muối cung cấp nitrogen",
+          "explanation": "$\\text{Ca(H}_2\\text{PO}_4)_2$ là phân lân (P); $\\text{K}_2\\text{CO}_3$ là phân kali (K); $\\text{NaCl}$ không phải phân bón chính; **$\\text{NH}_4\\text{NO}_3$** (đạm ammonium nitrate) cung cấp N. Chọn **C**."
+        }
+      ],
+      "finalAnswer": "C",
+      "commonMistakes": [
+        "Đọc kỹ yêu cầu câu hỏi, đơn vị và các từ khóa phủ định như “không”, “sai”."
+      ],
+      "reviewSuggestions": [
+        "Ôn lại khái niệm và phương trình cốt lõi tương ứng trong Lộ trình học."
+      ]
+    },
+    {
+      "id": "sol-chem12-ld-2026-tt-q06",
+      "questionId": "chem12-ld-2026-tt-q06",
+      "recognition": "Thế điện cực chuẩn $E^0$ càng nhỏ thì dạng khử (kim loại) có tính khử càng mạnh.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "So sánh $E^0$",
+          "explanation": "Vì $-1{,}68 < -0{,}44 < +0{,}34 < +0{,}80$, cặp $\\text{Al}^{3+}/\\text{Al}$ có $E^0$ nhỏ nhất nên **Al** có tính khử mạnh nhất. Chọn **B**."
+        }
+      ],
+      "finalAnswer": "B",
+      "commonMistakes": [
+        "Đọc kỹ yêu cầu câu hỏi, đơn vị và các từ khóa phủ định như “không”, “sai”."
+      ],
+      "reviewSuggestions": [
+        "Ôn lại khái niệm và phương trình cốt lõi tương ứng trong Lộ trình học."
+      ]
+    },
+    {
+      "id": "sol-chem12-ld-2026-tt-q07",
+      "questionId": "chem12-ld-2026-tt-q07",
+      "recognition": "Protein và peptide từ tripeptide trở lên tạo phức màu tím với $\\text{Cu(OH)}_2/\\text{OH}^-$.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Nhận diện phản ứng",
+          "explanation": "Phản ứng của albumin (protein) với $\\text{Cu(OH)}_2$ trong môi trường kiềm tạo hợp chất màu tím đặc trưng, gọi là **phản ứng màu biuret**. Chọn **A**."
+        }
+      ],
+      "finalAnswer": "A",
+      "commonMistakes": [
+        "Đọc kỹ yêu cầu câu hỏi, đơn vị và các từ khóa phủ định như “không”, “sai”."
+      ],
+      "reviewSuggestions": [
+        "Ôn lại khái niệm và phương trình cốt lõi tương ứng trong Lộ trình học."
+      ]
+    },
+    {
+      "id": "sol-chem12-ld-2026-tt-q08",
+      "questionId": "chem12-ld-2026-tt-q08",
+      "recognition": "Theo thuyết Brønsted – Lowry, chất nhận proton $\\text{H}^+$ là base.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Phân tích phương trình ion",
+          "explanation": "$\\text{HCO}_3^- + \\text{H}^+ \\to \\text{CO}_2\\uparrow + \\text{H}_2\\text{O}$. Ion $\\text{HCO}_3^-$ nhận $\\text{H}^+$ từ acid hữu cơ nên $\\text{NaHCO}_3$ đóng vai trò là **một base**. Chọn **D**."
+        }
+      ],
+      "finalAnswer": "D",
+      "commonMistakes": [
+        "Đọc kỹ yêu cầu câu hỏi, đơn vị và các từ khóa phủ định như “không”, “sai”."
+      ],
+      "reviewSuggestions": [
+        "Ôn lại khái niệm và phương trình cốt lõi tương ứng trong Lộ trình học."
+      ]
+    },
+    {
+      "id": "sol-chem12-ld-2026-tt-q09",
+      "questionId": "chem12-ld-2026-tt-q09",
+      "recognition": "Nhận biết màu ngọn lửa đặc trưng của kim loại nhóm IIA.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Đối chiếu màu ngọn lửa",
+          "explanation": "Hợp chất của Ca cho ngọn lửa màu đỏ cam, Sr cho màu đỏ son, Mg không tạo màu đặc trưng vùng khả kiến, còn **Ba ($\\text{BaCl}_2$)** cho ngọn lửa **màu lục** (xanh lá). Chọn **D**."
+        }
+      ],
+      "finalAnswer": "D",
+      "commonMistakes": [
+        "Đọc kỹ yêu cầu câu hỏi, đơn vị và các từ khóa phủ định như “không”, “sai”."
+      ],
+      "reviewSuggestions": [
+        "Ôn lại khái niệm và phương trình cốt lõi tương ứng trong Lộ trình học."
+      ]
+    },
+    {
+      "id": "sol-chem12-ld-2026-tt-q10",
+      "questionId": "chem12-ld-2026-tt-q10",
+      "recognition": "Phản ứng nhận biết tinh bột bằng dung dịch iodine ($\\text{I}_2$).",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Nêu hiện tượng",
+          "explanation": "Củ khoai lang tươi chứa nhiều tinh bột (amylose dạng xoắn). Khi nhỏ dung dịch iodine vào sẽ tạo hợp chất bọc có **màu xanh tím**. Chọn **A**."
+        }
+      ],
+      "finalAnswer": "A",
+      "commonMistakes": [
+        "Đọc kỹ yêu cầu câu hỏi, đơn vị và các từ khóa phủ định như “không”, “sai”."
+      ],
+      "reviewSuggestions": [
+        "Ôn lại khái niệm và phương trình cốt lõi tương ứng trong Lộ trình học."
+      ]
+    },
+    {
+      "id": "sol-chem12-ld-2026-tt-q11",
+      "questionId": "chem12-ld-2026-tt-q11",
+      "recognition": "Tính chất vật lí nổi bật của kim loại chuyển tiếp chromium (Cr).",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Chọn tính chất phù hợp",
+          "explanation": "Chromium là kim loại cứng nhất (chỉ sau kim cương trong các đơn chất phổ biến) và trơ ở nhiệt độ thường nên mạ Cr giúp tăng **độ cứng cao**, chống mài mòn. Chọn **B**."
+        }
+      ],
+      "finalAnswer": "B",
+      "commonMistakes": [
+        "Đọc kỹ yêu cầu câu hỏi, đơn vị và các từ khóa phủ định như “không”, “sai”."
+      ],
+      "reviewSuggestions": [
+        "Ôn lại khái niệm và phương trình cốt lõi tương ứng trong Lộ trình học."
+      ]
+    },
+    {
+      "id": "sol-chem12-ld-2026-tt-q12",
+      "questionId": "chem12-ld-2026-tt-q12",
+      "recognition": "Phân cắt đồng li tạo các gốc tự do mang electron độc thân (kí hiệu dấu chấm $\\bullet$).",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Phân biệt đồng li và dị li",
+          "explanation": "A, B, D tạo thành các ion (carbocation, carbanion, $\\text{Br}^-$, $\\text{H}^+$) nên đều là phân cắt dị li. Chỉ **C** tạo hai gốc tự do $\\text{Cl}^\\bullet$ dưới ánh sáng ($h\\nu$) là phân cắt đồng li. Chọn **C**."
+        }
+      ],
+      "finalAnswer": "C",
+      "commonMistakes": [
+        "Đọc kỹ yêu cầu câu hỏi, đơn vị và các từ khóa phủ định như “không”, “sai”."
+      ],
+      "reviewSuggestions": [
+        "Ôn lại khái niệm và phương trình cốt lõi tương ứng trong Lộ trình học."
+      ]
+    },
+    {
+      "id": "sol-chem12-ld-2026-tt-q13",
+      "questionId": "chem12-ld-2026-tt-q13",
+      "recognition": "Nổ vật lí chỉ do áp suất tăng đột ngột làm vỡ vật chứa, không có biến đổi hóa học.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Phân biệt bản chất vụ nổ",
+          "explanation": "Thuốc súng, thuốc pháo và bụi bột mì đều nổ do phản ứng cháy/oxi hóa – khử nhanh (nổ hóa học). **Nổ săm (ruột) xe** do áp suất khí vượt quá giới hạn bền của cao su (nổ vật lí). Chọn **D**."
+        }
+      ],
+      "finalAnswer": "D",
+      "commonMistakes": [
+        "Đọc kỹ yêu cầu câu hỏi, đơn vị và các từ khóa phủ định như “không”, “sai”."
+      ],
+      "reviewSuggestions": [
+        "Ôn lại khái niệm và phương trình cốt lõi tương ứng trong Lộ trình học."
+      ]
+    },
+    {
+      "id": "sol-chem12-ld-2026-tt-q14",
+      "questionId": "chem12-ld-2026-tt-q14",
+      "recognition": "Phản ứng chuẩn độ: $5\\text{Fe}^{2+} + \\text{MnO}_4^- + 8\\text{H}^+ \\to 5\\text{Fe}^{3+} + \\text{Mn}^{2+} + 4\\text{H}_2\\text{O}$.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Tính toán hàm lượng Fe",
+          "explanation": "$n_{\\text{KMnO}_4} = 0{,}02 \\times 0{,}0125 = 2{,}5\\times 10^{-4}\\text{ mol}$. Trong $10{,}00\\text{ mL}$: $n_{\\text{Fe}^{2+}} = 5 \\times 2{,}5\\times 10^{-4} = 1{,}25\\times 10^{-3}\\text{ mol}$. Trong $100{,}00\\text{ mL}$: $n_{\\text{Fe}} = 1{,}25\\times 10^{-2}\\text{ mol} \\Rightarrow m_{\\text{Fe}} = 1{,}25\\times 10^{-2}\\times 56 = 0{,}70\\text{ g} \\Rightarrow \\%\\text{Fe} = \\frac{0{,}70}{1{,}20}\\times 100\\% \\approx 58{,}3\\%$. Chọn **C**."
+        }
+      ],
+      "finalAnswer": "C",
+      "commonMistakes": [
+        "Đọc kỹ yêu cầu câu hỏi, đơn vị và các từ khóa phủ định như “không”, “sai”."
+      ],
+      "reviewSuggestions": [
+        "Ôn lại khái niệm và phương trình cốt lõi tương ứng trong Lộ trình học."
+      ]
+    },
+    {
+      "id": "sol-chem12-ld-2026-tt-q15",
+      "questionId": "chem12-ld-2026-tt-q15",
+      "recognition": "Chất béo no (bão hòa) có nhiệt độ nóng chảy cao hơn chất béo không no; giữa hai chất béo no, phân tử khối càng lớn thì $t^\\circ_{\\text{nc}}$ càng cao.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "So sánh các chất béo",
+          "explanation": "Triolein và trilinolein là chất béo không no (lỏng ở điều kiện thường). Tristearin và tripalmitin đều no nhưng tristearin có mạch carbon dài hơn ($M = 890 > 806$) nên tương tác van der Waals mạnh hơn và $t^\\circ_{\\text{nc}}$ cao nhất. Chọn **C**."
+        }
+      ],
+      "finalAnswer": "C",
+      "commonMistakes": [
+        "Đọc kỹ yêu cầu câu hỏi, đơn vị và các từ khóa phủ định như “không”, “sai”."
+      ],
+      "reviewSuggestions": [
+        "Ôn lại khái niệm và phương trình cốt lõi tương ứng trong Lộ trình học."
+      ]
+    },
+    {
+      "id": "sol-chem12-ld-2026-tt-q16",
+      "questionId": "chem12-ld-2026-tt-q16",
+      "recognition": "Trong bình điện phân, cực âm là cathode (nơi xảy ra quá trình khử).",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Xác định bán phản ứng ở cathode",
+          "explanation": "Tại cực âm (cathode) xảy ra sự **khử** cation kim loại: $\\text{Cu}^{2+} + 2e^- \\to \\text{Cu}\\downarrow$, nhờ đó lớp đồng bám đều lên bề mặt tấm huy chương. Chọn **B**."
+        }
+      ],
+      "finalAnswer": "B",
+      "commonMistakes": [
+        "Đọc kỹ yêu cầu câu hỏi, đơn vị và các từ khóa phủ định như “không”, “sai”."
+      ],
+      "reviewSuggestions": [
+        "Ôn lại khái niệm và phương trình cốt lõi tương ứng trong Lộ trình học."
+      ]
+    },
+    {
+      "id": "sol-chem12-ld-2026-tt-q17",
+      "questionId": "chem12-ld-2026-tt-q17",
+      "recognition": "$\\text{Fe}^{3+}$ bị thủy phân trong nước tạo kết tủa hydroxide màu nâu đỏ / vàng nâu.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Nhận diện dạng kết tủa",
+          "explanation": "Cặn màu vàng nâu chính là kết tủa iron(III) hydroxide ngậm nước có công thức dạng phức trung hòa **$[\\text{Fe(OH)}_3(\\text{OH}_2)_3]$** (hay $\\text{Fe(OH)}_3$). Chọn **C**."
+        }
+      ],
+      "finalAnswer": "C",
+      "commonMistakes": [
+        "Đọc kỹ yêu cầu câu hỏi, đơn vị và các từ khóa phủ định như “không”, “sai”."
+      ],
+      "reviewSuggestions": [
+        "Ôn lại khái niệm và phương trình cốt lõi tương ứng trong Lộ trình học."
+      ]
+    },
+    {
+      "id": "sol-chem12-ld-2026-tt-q18",
+      "questionId": "chem12-ld-2026-tt-q18",
+      "recognition": "Mục tiêu chính khi xử lí nước nhiễm phèn bằng kiềm yếu/vôi là kết tủa các ion sắt thành $\\text{Fe(OH)}_2, \\text{Fe(OH)}_3$ để lọc bỏ.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Đánh giá từng nhận định",
+          "explanation": "Nhận định **(1)** nêu đúng cơ chế xử lí chính: $\\text{CaO}$ tạo $\\text{OH}^-$ và $\\text{K}_2\\text{CO}_3$ thủy phân tạo môi trường kiềm giúp kết tủa ion sắt dưới dạng hydroxide rồi lọc bỏ (sau đó sục khí để oxi hóa hết $\\text{Fe}^{2+}$). (3) và (4) sai vì có thể lọc sạch tạp chất rắn và $\\text{K}^+$ không gây cứng nước (dùng lượng nhỏ vôi còn kết tủa cả $\\text{CaCO}_3$/ion gây cứng tạm thời); theo đáp án chính thức, (1) là nhận định được chọn. Chọn **A**."
+        }
+      ],
+      "finalAnswer": "A",
+      "commonMistakes": [
+        "Đọc kỹ yêu cầu câu hỏi, đơn vị và các từ khóa phủ định như “không”, “sai”."
+      ],
+      "reviewSuggestions": [
+        "Ôn lại khái niệm và phương trình cốt lõi tương ứng trong Lộ trình học."
+      ]
+    },
+    {
+      "id": "sol-chem12-ld-2026-tt-q19",
+      "questionId": "chem12-ld-2026-tt-q19",
+      "recognition": "Phân biệt phản ứng trùng ngưng với trùng hợp, peptide với polymer tổng hợp và nhận diện vật liệu composite.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Ý a — Sai",
+          "explanation": "Phương trình (II) giải phóng các phân tử nhỏ $\\text{H}_2\\text{O}$ nên là phản ứng **trùng ngưng**, không phải trùng hợp."
+        },
+        {
+          "order": 2,
+          "title": "Ý b — Sai",
+          "explanation": "Peptide được tạo nên từ các đơn vị $\\alpha$-amino acid liên kết với nhau qua liên kết peptide; poly(urea-formaldehyde) là nhựa tổng hợp tạo từ urea và formaldehyde nên **không phải** peptide."
+        },
+        {
+          "order": 3,
+          "title": "Ý c — Đúng",
+          "explanation": "Chất đóng rắn tạo liên kết ngang nối các mạch polymer thẳng thành mạng không gian, đây là phản ứng **tăng mạch polymer**."
+        },
+        {
+          "order": 4,
+          "title": "Ý d — Đúng",
+          "explanation": "Gỗ ván ép gồm vật liệu cốt (các lớp ván gỗ mỏng) và vật liệu nền kết dính (keo poly(urea-formaldehyde)) nên là một loại **vật liệu composite**."
+        }
+      ],
+      "finalAnswer": "a: S; b: S; c: Đ; d: Đ",
+      "commonMistakes": [
+        "Kiểm tra độc lập từng nhận định a, b, c, d và tránh suy diễn vượt giả thiết."
+      ],
+      "reviewSuggestions": [
+        "Đối chiếu lại bản chất thí nghiệm, dấu $\\Delta H$ và hệ số phản ứng."
+      ]
+    },
+    {
+      "id": "sol-chem12-ld-2026-tt-q20",
+      "questionId": "chem12-ld-2026-tt-q20",
+      "recognition": "Phân tích cân bằng chuyển hóa kết tủa $\\text{CaSO}_4 \\to \\text{CaCO}_3$ và đọc đồ thị pH theo thời gian.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Ý a — Đúng",
+          "explanation": "Ở $25^\\circ\\text{C}$, độ tan của $\\text{CaSO}_4$ lớn hơn nhiều so với $\\text{CaCO}_3$ nên $\\text{Ca}^{2+}$ kết hợp với $\\text{CO}_3^{2-}$ tạo kết tủa $\\text{CaCO}_3$ dễ hòa tan bằng acid."
+        },
+        {
+          "order": 2,
+          "title": "Ý b — Đúng",
+          "explanation": "$\\text{CO}_3^{2-}$ bị tiêu thụ theo phản ứng (I) làm cân bằng thủy phân $\\text{CO}_3^{2-} + \\text{H}_2\\text{O} \\rightleftharpoons \\text{HCO}_3^- + \\text{OH}^-$ dịch chuyển ngược lại nên $[\\text{OH}^-]$ giảm, pH giảm dần."
+        },
+        {
+          "order": 3,
+          "title": "Ý c — Sai",
+          "explanation": "Thí nghiệm bước 2 chỉ đo sự biến thiên pH theo thời gian để theo dõi tiến trình phản ứng chứ không khảo sát hay chứng minh hiệu suất tẩy cặn phụ thuộc vào pH."
+        },
+        {
+          "order": 4,
+          "title": "Ý d — Đúng",
+          "explanation": "Bước 4 tan hoàn toàn kèm bọt khí ($\\text{CaCO}_3$) và bước 5 thêm $\\text{BaCl}_2$ không thấy kết tủa trắng $\\text{BaSO}_4$ chứng tỏ không có $\\text{SO}_4^{2-}$ dư (không còn $\\text{CaSO}_4$ rắn bị bao bọc), nên giả thuyết 1 đúng và giả thuyết 2 sai."
+        }
+      ],
+      "finalAnswer": "a: Đ; b: Đ; c: S; d: Đ",
+      "commonMistakes": [
+        "Kiểm tra độc lập từng nhận định a, b, c, d và tránh suy diễn vượt giả thiết."
+      ],
+      "reviewSuggestions": [
+        "Đối chiếu lại bản chất thí nghiệm, dấu $\\Delta H$ và hệ số phản ứng."
+      ]
+    },
+    {
+      "id": "sol-chem12-ld-2026-tt-q21",
+      "questionId": "chem12-ld-2026-tt-q21",
+      "recognition": "Nhận diện dụng cụ chưng cất lôi cuốn hơi nước, vai trò oxi hóa – khử/acid – base và tính hiệu suất phản ứng.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Ý a — Sai",
+          "explanation": "Dụng cụ $\\text{X}$ có áo nước làm lạnh (nước vào dưới, nước ra trên) dùng để ngưng tụ hơi nên là **ống sinh hàn** (ống làm lạnh), không phải ống dẫn khí."
+        },
+        {
+          "order": 2,
+          "title": "Ý b — Sai",
+          "explanation": "Ở giai đoạn (1), nitrobenzene bị khử nhóm $-\\text{NO}_2$ thành $-\\text{NH}_3^+$ nên đóng vai trò là **chất oxi hóa** (Sn là chất khử)."
+        },
+        {
+          "order": 3,
+          "title": "Ý c — Đúng",
+          "explanation": "Phản ứng $\\text{C}_6\\text{H}_5\\text{NH}_3^+ + \\text{OH}^- \\to \\text{C}_6\\text{H}_5\\text{NH}_2 + \\text{H}_2\\text{O}$ cho thấy cation $\\text{C}_6\\text{H}_5\\text{NH}_3^+$ nhường $\\text{H}^+$ nên là acid Brønsted."
+        },
+        {
+          "order": 4,
+          "title": "Ý d — Đúng",
+          "explanation": "$n_{\\text{C}_6\\text{H}_5\\text{NO}_2} = \\frac{10 \\times 1{,}20}{123} = \\frac{12}{123}\\text{ mol}$; $n_{\\text{C}_6\\text{H}_5\\text{NH}_2} = \\frac{5{,}93}{93}\\text{ mol} \\Rightarrow h = \\frac{5{,}93/93}{12/123}\\times 100\\% \\approx 65{,}3575\\% \\approx 65{,}4\\%$."
+        }
+      ],
+      "finalAnswer": "a: S; b: S; c: Đ; d: Đ",
+      "commonMistakes": [
+        "Kiểm tra độc lập từng nhận định a, b, c, d và tránh suy diễn vượt giả thiết."
+      ],
+      "reviewSuggestions": [
+        "Đối chiếu lại bản chất thí nghiệm, dấu $\\Delta H$ và hệ số phản ứng."
+      ]
+    },
+    {
+      "id": "sol-chem12-ld-2026-tt-q22",
+      "questionId": "chem12-ld-2026-tt-q22",
+      "recognition": "Vận dụng dấu $\\Delta_r H^\\circ_{298}$, nguyên lí Le Chatelier và bảo toàn nguyên tố trong quy trình Solvay.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Ý a — Sai",
+          "explanation": "Do $\\Delta_r H^\\circ_{298} = -78\\text{ kJ} < 0$, phản ứng ở tháp carbonate (2) là phản ứng **tỏa nhiệt**, không phải thu nhiệt."
+        },
+        {
+          "order": 2,
+          "title": "Ý b — Đúng",
+          "explanation": "Theo các phương trình: $2\\text{NaHCO}_3 \\to \\text{Na}_2\\text{CO}_3 + \\text{CO}_2 + \\text{H}_2\\text{O}$ và $2\\text{NH}_4\\text{Cl} + \\text{CaO} \\to 2\\text{NH}_3 + \\text{CaCl}_2 + \\text{H}_2\\text{O}$ (với lượng $\\text{NaCl}$ tối thiểu phản ứng $= \\frac{2\\times 58{,}5}{106} \\approx 1{,}104 < 1{,}5$ tấn), ta có $n_{\\text{CaCl}_2} = \\frac{1}{2}n_{\\text{NH}_4\\text{Cl}} = \\frac{1}{2}n_{\\text{NaHCO}_3} = n_{\\text{Na}_2\\text{CO}_3} = \\frac{1}{106}\\text{ Mmol} \\Rightarrow m_{\\text{CaCl}_2} = \\frac{111}{106} \\approx 1{,}047 \\approx 1{,}0$ tấn."
+        },
+        {
+          "order": 3,
+          "title": "Ý c — Sai",
+          "explanation": "Ở (3), nung $2\\text{ mol NaHCO}_3$ chỉ thu hồi được $1\\text{ mol CO}_2$ (bằng một nửa lượng $\\text{CO}_2$ tiêu thụ ở tháp (2)); do đó vẫn phải liên tục nung đá vôi $\\text{CaCO}_3$ ở (1) để bù $\\text{CO}_2$ và cung cấp $\\text{CaO}$ cho giai đoạn (4)."
+        },
+        {
+          "order": 4,
+          "title": "Ý d — Đúng",
+          "explanation": "Theo nguyên lí Le Chatelier, dùng dư $\\text{NaCl}$ (tăng nồng độ chất tham gia) làm cân bằng chuyển dịch theo chiều thuận, kết tinh được nhiều $\\text{NaHCO}_3$ hơn."
+        }
+      ],
+      "finalAnswer": "a: S; b: Đ; c: S; d: Đ",
+      "commonMistakes": [
+        "Kiểm tra độc lập từng nhận định a, b, c, d và tránh suy diễn vượt giả thiết."
+      ],
+      "reviewSuggestions": [
+        "Đối chiếu lại bản chất thí nghiệm, dấu $\\Delta H$ và hệ số phản ứng."
+      ]
+    },
+    {
+      "id": "sol-chem12-ld-2026-tt-q23",
+      "questionId": "chem12-ld-2026-tt-q23",
+      "recognition": "Cation có thế điện cực chuẩn $E^\\circ$ càng lớn (tính oxi hóa càng mạnh) sẽ bị khử (điện phân) trước ở cathode.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "So sánh thế điện cực chuẩn",
+          "explanation": "Sắp xếp $E^\\circ$: $+0{,}34 > -0{,}25 > -0{,}44 > -0{,}76$. Do đó ion $\\text{Cu}^{2+}$ (số thứ tự **3**) bị điện phân đầu tiên."
+        }
+      ],
+      "finalAnswer": "3",
+      "commonMistakes": [
+        "Không làm tròn các bước trung gian và kiểm tra lại đơn vị kết quả đề hỏi."
+      ],
+      "reviewSuggestions": [
+        "Áp dụng bảo toàn khối lượng, nguyên tố hoặc electron để kiểm chứng kết quả."
+      ]
+    },
+    {
+      "id": "sol-chem12-ld-2026-tt-q24",
+      "questionId": "chem12-ld-2026-tt-q24",
+      "recognition": "Mỗi phối tử đơn càng ($\\text{Cl}^-$, $\\text{NH}_3$) tạo $1$ liên kết cho – nhận với nguyên tử trung tâm.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Đếm số liên kết phối trí",
+          "explanation": "Phức chất $[\\text{PtCl}_2(\\text{NH}_3)_2]$ chứa $2$ phối tử $\\text{Cl}^-$ và $2$ phối tử $\\text{NH}_3$ (đều đơn càng) nên có tất cả $2 + 2 = 4$ liên kết phối trí giữa phối tử và nguyên tử trung tâm Pt."
+        }
+      ],
+      "finalAnswer": "4",
+      "commonMistakes": [
+        "Không làm tròn các bước trung gian và kiểm tra lại đơn vị kết quả đề hỏi."
+      ],
+      "reviewSuggestions": [
+        "Áp dụng bảo toàn khối lượng, nguyên tố hoặc electron để kiểm chứng kết quả."
+      ]
+    },
+    {
+      "id": "sol-chem12-ld-2026-tt-q25",
+      "questionId": "chem12-ld-2026-tt-q25",
+      "recognition": "Đề bài hỏi sức điện động chuẩn của pin điện hóa: $E^\\circ_{\\text{pin}} = E^\\circ_{\\text{cathode}} - E^\\circ_{\\text{anode}}$.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Tính $E^\\circ_{\\text{pin}}$",
+          "explanation": "Vì $E^\\circ_{\\text{Pt}^{2+}/\\text{Pt}} = +1{,}20\\text{ V} > E^\\circ_{\\text{Ag}^+/\\text{Ag}} = +0{,}80\\text{ V}$, nên cathode là Pt và anode là Ag: $E^\\circ_{\\text{pin}} = 1{,}20 - 0{,}80 = 0{,}40\\text{ V}$. Đáp số: **0,40**."
+        }
+      ],
+      "finalAnswer": "0,40",
+      "commonMistakes": [
+        "Không làm tròn các bước trung gian và kiểm tra lại đơn vị kết quả đề hỏi."
+      ],
+      "reviewSuggestions": [
+        "Áp dụng bảo toàn khối lượng, nguyên tố hoặc electron để kiểm chứng kết quả."
+      ]
+    },
+    {
+      "id": "sol-chem12-ld-2026-tt-q26",
+      "questionId": "chem12-ld-2026-tt-q26",
+      "recognition": "Ester có gốc acetate có dạng $\\text{CH}_3\\text{COO}-\\text{R}$.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Viết các đồng phân cấu tạo",
+          "explanation": "Với công thức $\\text{C}_5\\text{H}_{10}\\text{O}_2$, gốc $\\text{R}$ là $-\\text{C}_3\\text{H}_7$ có $2$ đồng phân mạch carbon: propyl ($-\\text{CH}_2\\text{CH}_2\\text{CH}_3$) và isopropyl ($-\\text{CH(CH}_3)_2$). Vậy có **2** ester: $\\text{CH}_3\\text{COOCH}_2\\text{CH}_2\\text{CH}_3$ và $\\text{CH}_3\\text{COOCH(CH}_3)_2$."
+        }
+      ],
+      "finalAnswer": "2",
+      "commonMistakes": [
+        "Không làm tròn các bước trung gian và kiểm tra lại đơn vị kết quả đề hỏi."
+      ],
+      "reviewSuggestions": [
+        "Áp dụng bảo toàn khối lượng, nguyên tố hoặc electron để kiểm chứng kết quả."
+      ]
+    },
+    {
+      "id": "sol-chem12-ld-2026-tt-q27",
+      "questionId": "chem12-ld-2026-tt-q27",
+      "recognition": "Áp dụng công thức $\\Delta_r H^\\circ_{298} = \\sum \\Delta_f H^\\circ_{298}(\\text{sp}) - \\sum \\Delta_f H^\\circ_{298}(\\text{cđ})$ cho từng phản ứng đốt cháy.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Tính $Q$ của hai nhiên liệu và lập tỉ số $k$",
+          "explanation": "Với $\\text{C}_{29}\\text{H}_{38}\\text{O}_2$ ($M = 418\\text{ g/mol}$): $\\text{C}_{29}\\text{H}_{38}\\text{O}_2 + \\frac{75}{2}\\text{O}_2 \\to 29\\text{CO}_2 + 19\\text{H}_2\\text{O}$, nên $\\Delta_r H^\\circ = 29(-393{,}5) + 19(-285{,}8) - 125{,}0 = -16966{,}7\\text{ kJ/mol} \\Rightarrow Q_{\\text{C}_{29}\\text{H}_{38}\\text{O}_2} = \\frac{16966{,}7}{418} \\approx 40{,}590\\text{ kJ/g}$. Với $\\text{C}_{12}\\text{H}_{24}$ ($M = 168\\text{ g/mol}$): $\\text{C}_{12}\\text{H}_{24} + 18\\text{O}_2 \\to 12\\text{CO}_2 + 12\\text{H}_2\\text{O}$, nên $\\Delta_r H^\\circ = 12(-393{,}5) + 12(-285{,}8) - (-226{,}2) = -7925{,}4\\text{ kJ/mol} \\Rightarrow Q_{\\text{C}_{12}\\text{H}_{24}} = \\frac{7925{,}4}{168} = 47{,}175\\text{ kJ/g}$. Vậy $k = \\frac{16966{,}7/418}{7925{,}4/168} \\approx 0{,}8604 \\approx 0{,}86$."
+        }
+      ],
+      "finalAnswer": "0,86",
+      "commonMistakes": [
+        "Không làm tròn các bước trung gian và kiểm tra lại đơn vị kết quả đề hỏi."
+      ],
+      "reviewSuggestions": [
+        "Áp dụng bảo toàn khối lượng, nguyên tố hoặc electron để kiểm chứng kết quả."
+      ]
+    },
+    {
+      "id": "sol-chem12-ld-2026-tt-q28",
+      "questionId": "chem12-ld-2026-tt-q28",
+      "recognition": "Bảo toàn nguyên tử oxygen trong quá trình khử oxide bằng C tạo CO (mỗi nguyên tử C lấy đi $1$ nguyên tử O).",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Tính khối lượng Ni, Fe và giá trị $w$",
+          "explanation": "Xét $100$ tấn quặng: $n_{\\text{NiO}} = \\frac{2{,}29}{75} \\approx 0{,}030533\\text{ Mmol}$; $n_{\\text{Fe}_2\\text{O}_3} = \\frac{21{,}45}{160} \\approx 0{,}134063\\text{ Mmol}$. Số mol C chuyển thành CO: $n_{\\text{C}} = \\frac{5{,}0\\times 0{,}86\\times 0{,}80}{12} = \\frac{3{,}44}{12} \\approx 0{,}286667\\text{ Mmol}$. Xét các phản ứng khử tạo CO: $\\text{NiO} + \\text{C} \\to \\text{Ni} + \\text{CO}$, $\\text{Fe}_2\\text{O}_3 + \\text{C} \\to 2\\text{FeO} + \\text{CO}$, $\\text{FeO} + \\text{C} \\to \\text{Fe} + \\text{CO}$. Số mol Fe sinh ra: $n_{\\text{Fe}} = n_{\\text{C}} - n_{\\text{NiO}} - n_{\\text{Fe}_2\\text{O}_3} \\approx 0{,}122071\\text{ Mmol}$. Khối lượng kim loại: $m_{\\text{Ni}} = 0{,}030533\\times 59 \\approx 1{,}80147$ tấn; $m_{\\text{Fe}} = 0{,}122071\\times 56 \\approx 6{,}83597$ tấn. Vậy $w = \\frac{m_{\\text{Ni}}}{m_{\\text{Ni}} + m_{\\text{Fe}}}\\times 100\\% \\approx 20{,}8565\\% \\approx 20{,}9\\%$."
+        }
+      ],
+      "finalAnswer": "20,9",
+      "commonMistakes": [
+        "Không làm tròn các bước trung gian và kiểm tra lại đơn vị kết quả đề hỏi."
+      ],
+      "reviewSuggestions": [
+        "Áp dụng bảo toàn khối lượng, nguyên tố hoặc electron để kiểm chứng kết quả."
+      ]
+    }
+  ]
+}

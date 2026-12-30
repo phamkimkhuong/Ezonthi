@@ -25,7 +25,7 @@ export const seoLandingPages: SeoLandingPageConfig[] = [
   {
     route: '/',
     title: 'ezonthi | Luyện thi tốt nghiệp THPT 2026/2027, lớp 10–12 & vào 10',
-    description: 'Nền tảng luyện thi tốt nghiệp THPT 2026/2027 đủ 5 môn kèm 36 đề thi thật Lớp 12, lộ trình học tốt lớp 10, 11 và ôn thi vào 10 theo từng dạng bài có lời giải chi tiết.',
+    description: 'Nền tảng luyện thi tốt nghiệp THPT 2026/2027 đủ 5 môn kèm 51 đề thi thật Lớp 12, lộ trình học tốt lớp 10, 11 và ôn thi vào 10 theo từng dạng bài có lời giải chi tiết.',
     eyebrow: 'Học đúng trọng tâm, luyện đúng dạng',
     h1: 'Luyện thi tốt nghiệp THPT 2026/2027, đề thi thật Lớp 12 và ôn thi vào 10 cùng ezonthi',
     intro: 'Chọn đúng khối lớp và môn học để học lý thuyết, luyện dạng bài chuẩn GDPT 2018 và làm đề thi thật từ Bộ GD&ĐT, các Sở GD&ĐT ngay trên một nền tảng.',
@@ -34,7 +34,7 @@ export const seoLandingPages: SeoLandingPageConfig[] = [
         heading: 'Luyện thi tốt nghiệp THPT 2026/2027 & đề thi thật Lớp 12',
         paragraphs: [
           'Phủ đủ 5 môn Toán, Vật lí, Hóa học, Tiếng Anh và Sinh học theo SGK Kết nối tri thức (36 chương/Units, 116 dạng bài, 1.856 câu luyện tập).',
-          'Kho 36 đề thi thật Lớp 12 (1.002 câu hỏi có ảnh đề gốc và hình vẽ sắc nét) tuyển chọn từ Bộ GD&ĐT và các Sở GD&ĐT, trường THPT trên toàn quốc.'
+          'Kho 51 đề thi thật Lớp 12 (1.407 câu hỏi có ảnh đề gốc và hình vẽ sắc nét) tuyển chọn từ Bộ GD&ĐT và các Sở GD&ĐT, trường THPT trên toàn quốc.'
         ]
       },
       {
@@ -51,7 +51,7 @@ export const seoLandingPages: SeoLandingPageConfig[] = [
     ],
     links: [
       { label: 'Luyện thi TN THPT 2026/2027', href: '/luyen-thi-thpt-2026-2027/', description: 'Lộ trình 5 môn Lớp 12 chuẩn GDPT 2018 và đề thi thật.' },
-      { label: 'Kho 36 đề thi thật Lớp 12', href: '/de-thi-that-lop-12/', description: 'Đề chính thức Bộ GD&ĐT, đề khảo sát Sở và trường THPT.' },
+      { label: 'Kho 51 đề thi thật Lớp 12', href: '/de-thi-that-lop-12/', description: 'Đề chính thức Bộ GD&ĐT, đề khảo sát Sở và trường THPT.' },
       { label: 'Học tốt lớp 11', href: '/lop-11/', description: 'Đủ 5 môn GDPT 2018 với 265 dạng bài và 5.287 câu luyện.' },
       { label: 'Kho 77 đề thi thật Lớp 11', href: '/de-thi-that-lop-11/', description: '16 Vật lí, 16 Hóa, 16 Sinh, 15 Anh, 14 Toán từ các Sở & trường THPT.' },
       { label: 'Học tốt lớp 10', href: '/lop-10/', description: 'Đủ 6 môn kèm 90 đề thi thật GK1, CK1 và CK2.' },
@@ -345,11 +345,11 @@ export const seoLandingPages: SeoLandingPageConfig[] = [
   } satisfies SeoLandingPageConfig)),
   {
     route: '/luyen-thi-thpt-2026-2027/',
-    title: 'Luyện thi tốt nghiệp THPT 2026/2027 – 5 môn & 36 đề thật | ezonthi',
-    description: 'Lộ trình luyện thi tốt nghiệp THPT 2026/2027 chuẩn GDPT 2018 đủ 5 môn (Toán, Vật lí, Hóa học, Tiếng Anh, Sinh học) với 116 dạng bài, 1.856 câu luyện tập và 36 đề thi thật Lớp 12.',
+    title: 'Luyện thi tốt nghiệp THPT 2026/2027 – 5 môn & 51 đề thật | ezonthi',
+    description: 'Lộ trình luyện thi tốt nghiệp THPT 2026/2027 chuẩn GDPT 2018 đủ 5 môn (Toán, Vật lí, Hóa học, Tiếng Anh, Sinh học) với 116 dạng bài, 1.856 câu luyện tập và 51 đề thi thật Lớp 12.',
     eyebrow: 'Ôn thi TN THPT 2026/2027',
     h1: 'Luyện thi tốt nghiệp THPT 2026/2027 theo dạng bài và đề thi thật',
-    intro: 'Chinh phục cấu trúc đề mới GDPT 2018 (Trắc nghiệm nhiều lựa chọn, Đúng/Sai theo ý và Trả lời ngắn) qua 5 môn trọng tâm kèm 36 đề thi thật từ Bộ GD&ĐT và các Sở/trường.',
+    intro: 'Chinh phục cấu trúc đề mới GDPT 2018 (Trắc nghiệm nhiều lựa chọn, Đúng/Sai theo ý và Trả lời ngắn) qua 5 môn trọng tâm kèm 51 đề thi thật từ Bộ GD&ĐT và các Sở/trường.',
     sections: [
       {
         heading: 'Cấu trúc học liệu luyện thi TN THPT 2026/2027',
@@ -359,7 +359,7 @@ export const seoLandingPages: SeoLandingPageConfig[] = [
         bullets: [
           'Toán 12: 6 chương, 19 dạng bài, 304 câu luyện tập + 7 đề thi thật (154 câu).',
           'Vật lí 12: 4 chương, 21 dạng bài, 336 câu luyện tập + 17 đề thi thật (454 câu).',
-          'Hóa học 12: 8 chương, 22 dạng bài, 352 câu luyện tập + 4 đề thi thật (112 câu).',
+          'Hóa học 12: 8 chương, 22 dạng bài, 352 câu luyện tập + 19 đề thi thật (517 câu).',
           'Tiếng Anh 12: 10 Units, 30 dạng bài, 480 câu luyện tập + 4 đề thi thật (170 câu).',
           'Sinh học 12: 8 chương, 24 dạng bài, 384 câu luyện tập + 4 đề thi thật (112 câu).'
         ]
@@ -377,32 +377,32 @@ export const seoLandingPages: SeoLandingPageConfig[] = [
       }
     ],
     links: [
-      { label: 'Kho 36 đề thi thật Lớp 12', href: '/de-thi-that-lop-12/', description: 'Xem danh sách đầy đủ đề Bộ GD&ĐT, Sở GD&ĐT và trường THPT.' },
+      { label: 'Kho 51 đề thi thật Lớp 12', href: '/de-thi-that-lop-12/', description: 'Xem danh sách đầy đủ đề Bộ GD&ĐT, Sở GD&ĐT và trường THPT.' },
       { label: 'Tổng quan chương trình Lớp 12', href: '/lop-12/', description: 'Chọn môn học và đi thẳng vào lộ trình từng chương.' },
       { label: 'Toán 12', href: '/lop-12/toan/', description: 'Hàm số, Oxyz, Tích phân, Xác suất có điều kiện & 7 đề thật.' },
       { label: 'Vật lí 12', href: '/lop-12/vat-ly/', description: 'Vật lí nhiệt, Khí lí tưởng, Từ trường, Hạt nhân & 17 đề thật.' },
-      { label: 'Hóa học 12', href: '/lop-12/hoa-hoc/', description: 'Ester, Carbohydrate, Amine, Polymer, Kim loại & 4 đề thật.' },
+      { label: 'Hóa học 12', href: '/lop-12/hoa-hoc/', description: 'Ester, Carbohydrate, Amine, Polymer, Kim loại & 19 đề thật.' },
       { label: 'Tiếng Anh 12', href: '/lop-12/tieng-anh/', description: '10 Units Global Success, đọc hiểu chuyên sâu & 4 đề thật.' },
       { label: 'Sinh học 12', href: '/lop-12/sinh-hoc/', description: 'Di truyền, Tiến hóa, Sinh thái học, Bảo tồn & 4 đề thật.' }
     ]
   },
   {
     route: '/de-thi-that-lop-12/',
-    title: 'Kho 36 đề thi thật Lớp 12 có đáp án & ảnh đề gốc | ezonthi',
-    description: 'Tổng hợp 36 đề thi thật Lớp 12 (1.002 câu hỏi) môn Toán, Vật lí, Hóa học, Tiếng Anh, Sinh học từ Bộ GD&ĐT và các Sở GD&ĐT, trường THPT năm 2024–2027, có ảnh đề gốc và lời giải chi tiết.',
+    title: 'Kho 51 đề thi thật Lớp 12 có đáp án & ảnh đề gốc | ezonthi',
+    description: 'Tổng hợp 51 đề thi thật Lớp 12 (1.407 câu hỏi) môn Toán, Vật lí, Hóa học, Tiếng Anh, Sinh học từ Bộ GD&ĐT và các Sở GD&ĐT, trường THPT năm 2024–2027, có ảnh đề gốc và lời giải chi tiết.',
     eyebrow: 'Ngân hàng đề kiểm chứng từ nguồn thật',
-    h1: 'Kho 36 đề thi thật Lớp 12 – Đầy đủ 5 môn TN THPT',
+    h1: 'Kho 51 đề thi thật Lớp 12 – Đầy đủ 5 môn TN THPT',
     intro: 'Toàn bộ đề được số hóa từ bản gốc của Bộ GD&ĐT, các Sở GD&ĐT và trường THPT, đính kèm ảnh từng trang đề gốc cùng hình vẽ/đồ thị tách nét để đối chiếu minh bạch.',
     sections: [
       {
-        heading: 'Nguồn đề thật theo từng môn học (1.002 câu hỏi)',
+        heading: 'Nguồn đề thật theo từng môn học (1.407 câu hỏi)',
         paragraphs: [
           'Dữ liệu chỉ thống kê đúng số đề đã xuất bản trong hệ thống thi thử trực tuyến của ezonthi.'
         ],
         bullets: [
           'Toán 12 (7 đề, 154 câu): Sở Bắc Ninh, Quảng Ninh, Hưng Yên, Hà Tĩnh, Sơn La, Bình Dương.',
           'Vật lí 12 (17 đề, 454 câu, đủ GK1/CK1/GK2/CK2 & Thi thử TN THPT): Sở Bắc Ninh, Hưng Yên, Ninh Bình, Thanh Hóa, Gia Lai, Hải Phòng, Lâm Đồng, Thái Nguyên; THPT Thuận Thành số 2 (Bắc Ninh), Kẻ Sặt (Hải Dương), Lê Quý Đôn (Quảng Trị), Hùng Vương & Đỗ Đăng Tuyển (Đà Nẵng), số 1 Lê Hồng Phong (Đắk Lắk), Lê Trọng Tấn & Xuyên Mộc (TP.HCM), Phan Ngọc Hiển (Cà Mau).',
-          'Hóa học 12 (4 đề, 112 câu): Sở Bắc Ninh, Hải Phòng, Ninh Bình, THPT Lê Trọng Tấn (TP.HCM).',
+          'Hóa học 12 (19 đề, 517 câu, đủ GK1/CK1/GK2/CK2 & Thi thử TN THPT): Sở Bắc Ninh (CK2 & TT2), Hải Phòng (TT1 & TT2), Ninh Bình, Nam Định, Lâm Đồng, Thái Nguyên; Cụm CM số 10 (Đắk Lắk); THPT Thuận Thành số 2 (Bắc Ninh), Bố Hạ (Bắc Giang), Kẻ Sặt (Hải Dương), Lê Quý Đôn (Quảng Trị), Nguyễn Trãi – Hội An (Đà Nẵng), Duy Tân (Quảng Ngãi), số 1 Lê Hồng Phong & số 1 Ngô Gia Tự (Đắk Lắk), Lê Trọng Tấn (TP.HCM), Phan Ngọc Hiển (Cà Mau).',
           'Tiếng Anh 12 (4 đề, 170 câu): Bộ GD&ĐT (TN THPT 2026), Sở Đồng Nai, Ninh Bình, THPT Marie Curie (TP.HCM).',
           'Sinh học 12 (4 đề, 112 câu): Bộ GD&ĐT (TN THPT 2026), Sở Ninh Bình, Phú Thọ, THPT Lê Trọng Tấn (TP.HCM).'
         ]
@@ -423,7 +423,7 @@ export const seoLandingPages: SeoLandingPageConfig[] = [
     links: [
       { label: 'Luyện đề thật Toán 12 (7 đề)', href: '/app/grade12/math/exam/', description: 'Vào phòng thi trực tuyến môn Toán 12.' },
       { label: 'Luyện đề thật Vật lí 12 (17 đề)', href: '/app/grade12/physics/exam/', description: 'Vào phòng thi trực tuyến môn Vật lí 12.' },
-      { label: 'Luyện đề thật Hóa học 12 (4 đề)', href: '/app/grade12/chemistry/exam/', description: 'Vào phòng thi trực tuyến môn Hóa học 12.' },
+      { label: 'Luyện đề thật Hóa học 12 (19 đề)', href: '/app/grade12/chemistry/exam/', description: 'Vào phòng thi trực tuyến môn Hóa học 12.' },
       { label: 'Luyện đề thật Tiếng Anh 12 (4 đề)', href: '/app/grade12/english/exam/', description: 'Vào phòng thi trực tuyến môn Tiếng Anh 12.' },
       { label: 'Luyện đề thật Sinh học 12 (4 đề)', href: '/app/grade12/biology/exam/', description: 'Vào phòng thi trực tuyến môn Sinh học 12.' },
       { label: 'Lộ trình luyện thi THPT 2026/2027', href: '/luyen-thi-thpt-2026-2027/', description: 'Ôn theo dạng bài trước khi vào làm đề tổng hợp.' }
@@ -432,10 +432,10 @@ export const seoLandingPages: SeoLandingPageConfig[] = [
   {
     route: '/lop-12/',
     title: 'Học tốt Lớp 12 & Luyện thi TN THPT 2026/2027 | ezonthi',
-    description: 'Ôn tập Lớp 12 theo chương và dạng bài đủ 5 môn Toán, Vật lí, Hóa học, Tiếng Anh, Sinh học kèm 36 đề thi thật Lớp 12 và lời giải chi tiết.',
+    description: 'Ôn tập Lớp 12 theo chương và dạng bài đủ 5 môn Toán, Vật lí, Hóa học, Tiếng Anh, Sinh học kèm 51 đề thi thật Lớp 12 và lời giải chi tiết.',
     eyebrow: 'Dành cho học sinh lớp 12',
     h1: 'Học tốt Lớp 12 và luyện thi tốt nghiệp THPT',
-    intro: 'Trọn bộ 5 môn THPT Lớp 12 theo chương trình GDPT 2018 (36 chương/Units, 116 dạng bài, 1.856 câu luyện tập và 36 đề thi thật từ Bộ & Sở GD&ĐT).',
+    intro: 'Trọn bộ 5 môn THPT Lớp 12 theo chương trình GDPT 2018 (36 chương/Units, 116 dạng bài, 1.856 câu luyện tập và 51 đề thi thật từ Bộ & Sở GD&ĐT).',
     sections: [
       {
         heading: 'Đủ 5 môn xét tốt nghiệp & tổ hợp đại học',
@@ -453,10 +453,10 @@ export const seoLandingPages: SeoLandingPageConfig[] = [
     links: [
       { label: 'Toán học 12', href: '/lop-12/toan/', description: '6 chương, 19 dạng bài & 7 đề thi thật.' },
       { label: 'Vật lí 12', href: '/lop-12/vat-ly/', description: '4 chương, 21 dạng bài & 17 đề thi thật.' },
-      { label: 'Hóa học 12', href: '/lop-12/hoa-hoc/', description: '8 chương, 22 dạng bài & 4 đề thi thật.' },
+      { label: 'Hóa học 12', href: '/lop-12/hoa-hoc/', description: '8 chương, 22 dạng bài & 19 đề thi thật.' },
       { label: 'Tiếng Anh 12', href: '/lop-12/tieng-anh/', description: '10 Units, 30 dạng bài & 4 đề thi thật.' },
       { label: 'Sinh học 12', href: '/lop-12/sinh-hoc/', description: '8 chương, 24 dạng bài & 4 đề thi thật.' },
-      { label: 'Kho 36 đề thi thật Lớp 12', href: '/de-thi-that-lop-12/', description: 'Tổng hợp đề chính thức Bộ GD&ĐT và các Sở/trường.' }
+      { label: 'Kho 51 đề thi thật Lớp 12', href: '/de-thi-that-lop-12/', description: 'Tổng hợp đề chính thức Bộ GD&ĐT và các Sở/trường.' }
     ]
   },
   ...(
@@ -481,9 +481,9 @@ export const seoLandingPages: SeoLandingPageConfig[] = [
         slug: 'hoa-hoc',
         subject: 'Hóa học',
         code: 'chemistry',
-        stats: '8 chương, 22 dạng bài, 352 câu luyện tập và 4 đề thi thật (112 câu)',
+        stats: '8 chương, 22 dạng bài, 352 câu luyện tập và 19 đề thi thật (517 câu)',
         focus: 'ester – lipid, carbohydrate, amine – amino acid – protein, polymer, pin điện – điện phân, đại cương kim loại, nhóm IA – IIA và kim loại chuyển tiếp – phức chất',
-        exams: 'Sở GD&ĐT Bắc Ninh, Hải Phòng, Ninh Bình và THPT Lê Trọng Tấn (TP.HCM)',
+        exams: 'Sở GD&ĐT Bắc Ninh, Hải Phòng, Ninh Bình, Nam Định, Lâm Đồng, Thái Nguyên, Cụm CM số 10 (Đắk Lắk) và các trường THPT trên 14 tỉnh/thành',
       },
       {
         slug: 'tieng-anh',
@@ -531,7 +531,7 @@ export const seoLandingPages: SeoLandingPageConfig[] = [
     links: [
       { label: `Lộ trình ${item.subject} 12`, href: `/app/grade12/${item.code}/roadmap/`, description: 'Vào học ngay theo từng chương Học kỳ I & II.' },
       { label: `Đề thi thật ${item.subject} 12`, href: `/app/grade12/${item.code}/exam/`, description: 'Làm đề chính thức Bộ/Sở/trường có bấm giờ.' },
-      { label: 'Kho 36 đề thi thật Lớp 12', href: '/de-thi-that-lop-12/', description: 'Xem toàn bộ đề thi thật của cả 5 môn Lớp 12.' },
+      { label: 'Kho 51 đề thi thật Lớp 12', href: '/de-thi-that-lop-12/', description: 'Xem toàn bộ đề thi thật của cả 5 môn Lớp 12.' },
       { label: 'Luyện thi TN THPT 2026/2027', href: '/luyen-thi-thpt-2026-2027/', description: 'Quay lại trang tổng hợp 5 môn ôn thi tốt nghiệp.' }
     ]
   } satisfies SeoLandingPageConfig))

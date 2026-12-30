@@ -34,16 +34,16 @@ export interface GradeCatalogEntry {
 
 /** Số liệu thật kiểm chứng trực tiếp từ registry & validate:exams (12/2026). */
 export const REAL_PLATFORM_STATS = {
-  totalOfficialExams: 203,
-  totalOfficialQuestions: 5201,
-  totalDiagrams: 645,
+  totalOfficialExams: 218,
+  totalOfficialQuestions: 5606,
+  totalDiagrams: 718,
   totalQuestionTypes: 658,
   grade10Exams: 90,
   grade10Questions: 2219,
   grade11Exams: 77,
   grade11Questions: 1980,
-  grade12Exams: 36,
-  grade12Questions: 1002,
+  grade12Exams: 51,
+  grade12Questions: 1407,
 } as const;
 
 export const GRADE_CATALOG: GradeCatalogEntry[] = [
@@ -52,13 +52,13 @@ export const GRADE_CATALOG: GradeCatalogEntry[] = [
     grade: 'grade12',
     shortLabel: 'Lớp 12',
     label: 'Lớp 12 – TN THPT',
-    badge: '36 đề thật',
+    badge: '51 đề thật',
     hubHref: '/lop-12/',
     examCatalogHref: '/de-thi-that-lop-12/',
     defaultSubject: 'math',
-    totalRealExams: 36,
-    totalRealQuestions: 1002,
-    summary: '5 môn chuẩn GDPT 2018 (36 chương/Units, 116 dạng bài, 1.856 câu luyện tập) và 36 đề thi thật TN THPT.',
+    totalRealExams: 51,
+    totalRealQuestions: 1407,
+    summary: '5 môn chuẩn GDPT 2018 (36 chương/Units, 116 dạng bài, 1.856 câu luyện tập) và 51 đề thi thật TN THPT.',
     subjects: [
       {
         id: 'math-12',
@@ -100,11 +100,11 @@ export const GRADE_CATALOG: GradeCatalogEntry[] = [
         href: '/lop-12/hoa-hoc/',
         roadmapHref: '/app/grade12/chemistry/roadmap/',
         examHref: '/app/grade12/chemistry/exam/',
-        badge: '4 đề thi thật',
+        badge: '19 đề thi thật',
         sgkBadge: 'Kết Nối Tri Thức GDPT 2018',
         curriculumDepth: '8 Chương · 22 Dạng bài · 352 câu luyện',
-        realExamCount: 4,
-        realQuestionCount: 112,
+        realExamCount: 19,
+        realQuestionCount: 517,
         description: 'Ester – lipid, carbohydrate, amine, polymer, điện hóa và kim loại chuyển tiếp.',
         colorClass: 'bg-emerald-500/10 text-emerald-600 dark:text-emerald-400 border-emerald-500/20',
       },

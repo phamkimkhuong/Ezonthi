@@ -239,9 +239,9 @@ function renderLandingShell({ route, eyebrow, h1, intro, primaryHref = '/dashboa
         <p class="ez-intro">${safeIntro}</p>
         <div class="ez-hero-actions">
           <a class="ez-btn-lg ez-btn-primary" href="/dashboard/">Bắt đầu học ngay →</a>
-          <a class="ez-btn-lg ez-btn-secondary" href="/de-thi-that-lop-12/">Duyệt 203 đề thi thật</a>
+          <a class="ez-btn-lg ez-btn-secondary" href="/de-thi-that-lop-12/">Duyệt 218 đề thi thật</a>
         </div>
-        <div class="ez-proof"><span>203 đề Sở &amp; trường thật · 5.201 câu hỏi kèm ảnh đề gốc · Chuẩn GDPT 2018</span></div>
+        <div class="ez-proof"><span>218 đề Sở &amp; trường thật · 5.606 câu hỏi kèm ảnh đề gốc · Chuẩn GDPT 2018</span></div>
       </div>
       <div class="ez-stage" aria-hidden="true">
         <div class="ez-stage-head">
@@ -387,7 +387,7 @@ const publicPages = [
     sections: [{ heading: 'Học theo tiến độ của chính em', paragraphs: ['Dữ liệu học tập được tổ chức theo lớp, môn, chương và dạng bài để học sinh biết mình cần học gì tiếp theo.'] }],
     links: [
       { label: 'Luyện thi TN THPT 2026/2027', href: '/luyen-thi-thpt-2026-2027/', description: 'Lộ trình 5 môn Lớp 12 chuẩn GDPT 2018.' },
-      { label: 'Đề thi thật Lớp 12', href: '/de-thi-that-lop-12/', description: '36 đề thi thật từ Bộ GD&ĐT và các Sở/trường.' },
+      { label: 'Đề thi thật Lớp 12', href: '/de-thi-that-lop-12/', description: '51 đề thi thật từ Bộ GD&ĐT và các Sở/trường.' },
       { label: 'Ôn thi vào 10', href: '/on-thi-vao-10/', description: 'Xem lộ trình dành cho học sinh lớp 9.' },
       { label: 'Ôn tập lớp 10', href: '/lop-10/', description: 'Xem các môn học lớp 10.' },
       { label: 'Đề thi thật Lớp 11', href: '/de-thi-that-lop-11/', description: '77 đề thi thật GK/CK từ các Sở/trường.' },
