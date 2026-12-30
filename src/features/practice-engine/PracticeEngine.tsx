@@ -1440,7 +1440,7 @@ export const PracticeEngine: React.FC = () => {
         <div className="mx-auto flex h-14 w-14 items-center justify-center rounded-2xl border border-amber-500/20 bg-amber-500/10 text-amber-600 dark:text-amber-400">
           <Crown size={28} className="animate-pulse" />
         </div>
-        <h3 className="text-lg font-black text-foreground">
+        <h3 className="text-lg font-bold text-foreground">
           Dạng bài đặc quyền Premium 👑
         </h3>
         <p className="text-xs font-semibold leading-relaxed text-muted-foreground">
@@ -1521,7 +1521,7 @@ export const PracticeEngine: React.FC = () => {
       {!user && (
         <div className="bg-primary/7 border border-primary/20 border-l-4 border-l-primary rounded-xl p-4 sm:p-5 flex flex-col md:flex-row items-center justify-between gap-4 w-full mx-auto">
           <div className="space-y-1 text-left">
-            <h3 className="text-sm font-black text-foreground">Bạn đang luyện tập ở chế độ xem thử</h3>
+            <h3 className="text-sm font-bold text-foreground">Bạn đang luyện tập ở chế độ xem thử</h3>
             <p className="text-[11px] text-muted-foreground font-semibold">
               Kết quả làm bài được lưu tạm trên máy. Đăng nhập tài khoản để đồng bộ điểm số lên đám mây, tích lũy XP và bảo toàn tiến trình học tập.
             </p>
@@ -1625,8 +1625,8 @@ export const PracticeEngine: React.FC = () => {
               </>
             )}
 
-            <span className="text-xs font-extrabold text-muted-foreground">
-              Câu <span className="text-foreground font-black">{safeIdx + 1}</span> / {questions.length}
+            <span className="text-xs font-semibold text-muted-foreground">
+              Câu <span className="text-foreground font-bold">{safeIdx + 1}</span> / {questions.length}
             </span>
           </div>
         </div>
@@ -1648,7 +1648,7 @@ export const PracticeEngine: React.FC = () => {
                 data-bubble-index={idx}
                 onClick={() => navigateToQuestion(idx)}
                 className={cn(
-                  "w-7.5 h-7.5 rounded-lg flex items-center justify-center text-[10px] font-extrabold transition-all duration-150 cursor-pointer border active:scale-95 shrink-0",
+                  "w-7.5 h-7.5 rounded-lg flex items-center justify-center text-[10px] font-semibold transition-all duration-150 cursor-pointer border active:scale-95 shrink-0",
                   isActive
                     ? isCompleted
                       ? isQuestionCorrect
@@ -1658,7 +1658,7 @@ export const PracticeEngine: React.FC = () => {
                     : isCompleted
                       ? isQuestionCorrect
                         ? "bg-emerald-500/10 dark:bg-emerald-500/20 border-emerald-500/30 text-emerald-700 dark:text-emerald-300 hover:bg-emerald-500/20"
-                        : "bg-rose-500/10 dark:bg-rose-500/20 border-rose-500/30 text-rose-700 dark:text-rose-300 hover:bg-rose-500/20 font-black"
+                        : "bg-rose-500/10 dark:bg-rose-500/20 border-rose-500/30 text-rose-700 dark:text-rose-300 hover:bg-rose-500/20 font-bold"
                       : "bg-background border-border text-muted-foreground hover:text-foreground hover:bg-secondary/40"
                 )}
                 title={
@@ -1685,13 +1685,13 @@ export const PracticeEngine: React.FC = () => {
                 <Award size={26} />
               </div>
               <div className="space-y-1">
-                <span className="inline-flex items-center gap-1 text-[10px] font-black uppercase tracking-wider text-emerald-700 dark:text-emerald-300">
+                <span className="inline-flex items-center gap-1 text-[10px] font-bold uppercase tracking-wider text-emerald-700 dark:text-emerald-300">
                   <CheckCircle2 size={12} />{' '}
                   {isQuickScanActive && quickScanSession
                     ? `Hoàn thành quét nhanh ${quickScanSession.scope.label} (${questions.length} câu)`
                     : `Hoàn thành hiệp luyện tập (${questions.length} câu)`}
                 </span>
-                <h3 className="text-lg sm:text-xl font-black text-foreground leading-snug">
+                <h3 className="text-lg sm:text-xl font-bold text-foreground leading-snug">
                   {isQuickScanActive && quickScanSession
                     ? quickScanSession.scope.title
                     : (requestedQuestionType?.name || 'Kết quả hiệp luyện tập')}
@@ -1709,7 +1709,7 @@ export const PracticeEngine: React.FC = () => {
             <div className="flex items-center gap-3 rounded-2xl border border-border/60 bg-secondary/35 px-4 py-3 shrink-0">
               <div className="text-center">
                 <p className="text-[10px] font-bold uppercase text-muted-foreground">Kết quả hiệp</p>
-                <p className="text-xl font-black text-foreground">
+                <p className="text-xl font-bold text-foreground">
                   {sprintCorrectCount}/{questions.length}
                 </p>
               </div>
@@ -1717,7 +1717,7 @@ export const PracticeEngine: React.FC = () => {
               <div className="text-center">
                 <p className="text-[10px] font-bold uppercase text-muted-foreground">Chính xác</p>
                 <p className={cn(
-                  'text-xl font-black',
+                  'text-xl font-bold',
                   sprintAccuracyPercent >= 70 ? 'text-emerald-600 dark:text-emerald-400' : 'text-amber-600 dark:text-amber-400'
                 )}>
                   {sprintAccuracyPercent}%
@@ -1732,7 +1732,7 @@ export const PracticeEngine: React.FC = () => {
                 {quickScanSession.scope.matchingExam ? (
                   <Button
                     onClick={() => navigate(`${buildCoursePath(effectiveGrade, routeSubject, 'exam')}?examId=${encodeURIComponent(quickScanSession.scope.matchingExam!.id)}`)}
-                    className="w-full h-auto py-3.5 px-4 rounded-2xl font-black text-xs sm:text-sm flex items-center justify-between gap-2 shadow-md cursor-pointer"
+                    className="w-full h-auto py-3.5 px-4 rounded-2xl font-bold text-xs sm:text-sm flex items-center justify-between gap-2 shadow-md cursor-pointer"
                   >
                     <span className="text-left min-w-0">
                       <span className="block text-[10px] font-bold opacity-85 uppercase tracking-wider">Sẵn sàng kiểm tra</span>
@@ -1743,7 +1743,7 @@ export const PracticeEngine: React.FC = () => {
                 ) : (
                   <Button
                     onClick={handleExitToRoadmapOrSubList}
-                    className="w-full h-auto py-3.5 px-4 rounded-2xl font-black text-xs sm:text-sm flex items-center justify-center gap-2 shadow-md cursor-pointer"
+                    className="w-full h-auto py-3.5 px-4 rounded-2xl font-bold text-xs sm:text-sm flex items-center justify-center gap-2 shadow-md cursor-pointer"
                   >
                     <span>Quay về {quickScanSession.scope.label} trên Lộ trình</span>
                     <ArrowRight size={17} />
@@ -1773,7 +1773,7 @@ export const PracticeEngine: React.FC = () => {
                 {nextPracticeQuestionType ? (
                   <Button
                     onClick={() => navigate(buildCoursePath(effectiveGrade, routeSubject, 'practice', nextPracticeQuestionType.id))}
-                    className="w-full h-auto py-3.5 px-4 rounded-2xl font-black text-xs sm:text-sm flex items-center justify-between gap-2 shadow-md cursor-pointer"
+                    className="w-full h-auto py-3.5 px-4 rounded-2xl font-bold text-xs sm:text-sm flex items-center justify-between gap-2 shadow-md cursor-pointer"
                   >
                     <span className="text-left min-w-0">
                       <span className="block text-[10px] font-bold opacity-85 uppercase tracking-wider">Dạng bài tiếp theo</span>
@@ -1784,7 +1784,7 @@ export const PracticeEngine: React.FC = () => {
                 ) : (
                   <Button
                     onClick={handleExitToRoadmapOrSubList}
-                    className="w-full h-auto py-3.5 px-4 rounded-2xl font-black text-xs sm:text-sm flex items-center justify-center gap-2 shadow-md cursor-pointer"
+                    className="w-full h-auto py-3.5 px-4 rounded-2xl font-bold text-xs sm:text-sm flex items-center justify-center gap-2 shadow-md cursor-pointer"
                   >
                     <span>Quay về lộ trình học</span>
                     <ArrowRight size={17} />

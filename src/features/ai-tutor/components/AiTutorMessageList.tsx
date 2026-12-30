@@ -69,10 +69,10 @@ export const AiTutorMessageList: React.FC<AiTutorMessageListProps> = ({
             </div>
 
             <div className="space-y-2">
-              <div className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-amber-500/10 border border-amber-500/20 text-amber-700 dark:text-amber-300 text-[10px] font-black uppercase tracking-wider">
+              <div className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-amber-500/10 border border-amber-500/20 text-amber-700 dark:text-amber-300 text-[10px] font-bold uppercase tracking-wider">
                 ✨ Trợ Lý Học Tập 24/7 · Phương Pháp Socratic
               </div>
-              <h2 className="text-xl sm:text-2xl font-black text-foreground tracking-tight">
+              <h2 className="text-xl sm:text-2xl font-bold text-foreground tracking-tight">
                 Gia Sư Socratic AI — {subjectName}
               </h2>
               <p className="text-xs font-semibold text-muted-foreground leading-relaxed max-w-lg mx-auto">
@@ -84,7 +84,7 @@ export const AiTutorMessageList: React.FC<AiTutorMessageListProps> = ({
             <div className="grid grid-cols-1 sm:grid-cols-3 gap-3 text-left">
               <div className="p-3.5 bg-card border border-border/70 rounded-2xl shadow-xs space-y-1 hover:border-amber-500/40 transition-all">
                 <div className="text-base mb-1">⚡</div>
-                <h4 className="text-[11px] font-black text-foreground">Gợi mở từng bước</h4>
+                <h4 className="text-[11px] font-bold text-foreground">Gợi mở từng bước</h4>
                 <p className="text-[10px] font-semibold text-muted-foreground leading-relaxed">
                   Hướng dẫn bạn từng bước tư duy, chỉ can thiệp khi bạn gặp bế tắc.
                 </p>
@@ -92,7 +92,7 @@ export const AiTutorMessageList: React.FC<AiTutorMessageListProps> = ({
 
               <div className="p-3.5 bg-card border border-border/70 rounded-2xl shadow-xs space-y-1 hover:border-amber-500/40 transition-all">
                 <div className="text-base mb-1">📐</div>
-                <h4 className="text-[11px] font-black text-foreground">Công thức KaTeX</h4>
+                <h4 className="text-[11px] font-bold text-foreground">Công thức KaTeX</h4>
                 <p className="text-[10px] font-semibold text-muted-foreground leading-relaxed">
                   Trình bày công thức Toán, Lý, Hóa chuẩn xác, rõ ràng và trực quan.
                 </p>
@@ -100,7 +100,7 @@ export const AiTutorMessageList: React.FC<AiTutorMessageListProps> = ({
 
               <div className="p-3.5 bg-card border border-border/70 rounded-2xl shadow-xs space-y-1 hover:border-amber-500/40 transition-all">
                 <div className="text-base mb-1">📸</div>
-                <h4 className="text-[11px] font-black text-foreground">Hỏi bài qua hình ảnh</h4>
+                <h4 className="text-[11px] font-bold text-foreground">Hỏi bài qua hình ảnh</h4>
                 <p className="text-[10px] font-semibold text-muted-foreground leading-relaxed">
                   Chụp ảnh bài tập trên vở hoặc sách giáo khoa để AI phân tích trực tiếp.
                 </p>
@@ -111,21 +111,21 @@ export const AiTutorMessageList: React.FC<AiTutorMessageListProps> = ({
             {!isLoggedIn && (
               <div className="p-4 rounded-2xl bg-gradient-to-r from-amber-500/10 via-orange-500/10 to-amber-500/5 border border-amber-500/30 flex flex-col sm:flex-row items-center justify-between gap-3 text-left">
                 <div>
-                  <h4 className="text-xs font-black text-foreground">Bắt đầu trò chuyện cùng Gia sư AI ngay</h4>
+                  <h4 className="text-xs font-bold text-foreground">Bắt đầu trò chuyện cùng Gia sư AI ngay</h4>
                   <p className="text-[10px] font-semibold text-muted-foreground mt-0.5">
                     Đăng nhập miễn phí bằng Google để gửi câu hỏi và lưu lại toàn bộ lịch sử học tập.
                   </p>
                 </div>
                 <button
                   onClick={onRequireLogin}
-                  className="px-4 py-2 rounded-xl bg-gradient-to-tr from-amber-500 to-orange-500 hover:opacity-95 text-white text-xs font-black shadow-md shadow-orange-500/20 transition-all cursor-pointer shrink-0"
+                  className="px-4 py-2 rounded-xl bg-gradient-to-tr from-amber-500 to-orange-500 hover:opacity-95 text-white text-xs font-bold shadow-md shadow-orange-500/20 transition-all cursor-pointer shrink-0"
                 >
                   Đăng nhập với Google
                 </button>
               </div>
             )}
 
-            <p className="text-[10px] font-extrabold text-muted-foreground/70 uppercase tracking-wider">
+            <p className="text-[10px] font-semibold text-muted-foreground/70 uppercase tracking-wider">
               👇 Chọn một câu hỏi mẫu bên dưới hoặc gõ câu hỏi để bắt đầu:
             </p>
           </div>
@@ -213,13 +213,13 @@ export const AiTutorMessageList: React.FC<AiTutorMessageListProps> = ({
           <div className="flex items-center gap-2">
             <Award className="text-amber-500 shrink-0" size={24} />
             <div className="text-left">
-              <h4 className="text-xs font-black text-amber-700 dark:text-amber-400">Nâng cấp Premium - Không giới hạn AI</h4>
+              <h4 className="text-xs font-bold text-amber-700 dark:text-amber-400">Nâng cấp Premium - Không giới hạn AI</h4>
               <p className="text-[10px] font-semibold text-muted-foreground mt-0.5">Mở khóa chặng 9-10 điểm và trò chuyện không giới hạn với Gia sư AI</p>
             </div>
           </div>
           <button
             onClick={onUpgradeClick}
-            className="px-4 py-2 bg-gradient-to-r from-amber-500 to-orange-500 hover:opacity-90 text-white font-black text-[10px] rounded-xl shadow-md transition-all cursor-pointer shrink-0"
+            className="px-4 py-2 bg-gradient-to-r from-amber-500 to-orange-500 hover:opacity-90 text-white font-bold text-[10px] rounded-xl shadow-md transition-all cursor-pointer shrink-0"
           >
             Nâng Cấp Ngay
           </button>

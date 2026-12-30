@@ -98,7 +98,7 @@ export const SubjectDetailLandingView: React.FC<SubjectDetailLandingViewProps> =
                 <SubjectIcon subject={subjectMeta.code} size={26} />
               </span>
               <div className="space-y-2">
-                <h1 className="text-3xl sm:text-4xl font-black tracking-[-0.03em] text-foreground leading-[1.15]">
+                <h1 className="text-3xl sm:text-4xl font-bold tracking-[-0.03em] text-foreground leading-[1.15]">
                   {page.h1}
                 </h1>
                 <p className="text-sm sm:text-base text-muted-foreground font-medium leading-relaxed">
@@ -113,7 +113,7 @@ export const SubjectDetailLandingView: React.FC<SubjectDetailLandingViewProps> =
             <div className="flex flex-wrap items-center gap-2.5 shrink-0">
               <Link
                 to={subjectMeta.roadmapHref}
-                className="btn-shimmer inline-flex items-center gap-2 rounded-full bg-primary px-6 py-3 text-sm font-black text-primary-foreground shadow-md shadow-primary/20"
+                className="inline-flex items-center gap-2 rounded-lg bg-primary hover:bg-primary/90 px-5 py-2.5 text-sm font-semibold text-primary-foreground transition-colors"
               >
                 <span>Vào lộ trình</span>
                 <ArrowRight size={16} />
@@ -121,7 +121,7 @@ export const SubjectDetailLandingView: React.FC<SubjectDetailLandingViewProps> =
               {subjectMeta.examHref && (
                 <Link
                   to={subjectMeta.examHref}
-                  className="inline-flex items-center gap-2 rounded-full border border-emerald-500/30 bg-emerald-500/10 hover:bg-emerald-500/15 px-5 py-3 text-sm font-bold text-emerald-700 dark:text-emerald-300 transition-colors"
+                  className="inline-flex items-center gap-2 rounded-lg border border-emerald-600/30 bg-emerald-50 dark:bg-emerald-950/30 hover:bg-emerald-100/70 dark:hover:bg-emerald-950/50 px-5 py-2.5 text-sm font-semibold text-emerald-700 dark:text-emerald-300 transition-colors"
                 >
                   <FileCheck2 size={16} />
                   <span>{subjectMeta.realExamCount > 0 ? `${subjectMeta.realExamCount} đề thi thật` : 'Phòng thi thử'}</span>
@@ -135,13 +135,13 @@ export const SubjectDetailLandingView: React.FC<SubjectDetailLandingViewProps> =
         {previewExams.length > 0 && (
           <section className="space-y-4" aria-label="Đề thi thật nổi bật">
             <div className="flex items-center justify-between gap-3">
-              <h2 className="text-xl sm:text-2xl font-black text-foreground">
+              <h2 className="text-xl sm:text-2xl font-bold text-foreground">
                 Đề thi thật mới nhất ({subjectMeta.realExamCount} đề)
               </h2>
               {subjectMeta.examHref && (
                 <Link
                   to={subjectMeta.examHref}
-                  className="inline-flex items-center gap-1 text-xs font-extrabold text-primary hover:underline"
+                  className="inline-flex items-center gap-1 text-xs font-semibold text-primary hover:underline"
                 >
                   Xem tất cả <ArrowRight size={13} />
                 </Link>
@@ -156,7 +156,7 @@ export const SubjectDetailLandingView: React.FC<SubjectDetailLandingViewProps> =
                 >
                   <div className="space-y-2">
                     <div className="flex flex-wrap items-center gap-1.5">
-                      <span className="rounded-md bg-indigo-500/10 text-indigo-700 dark:text-indigo-300 border border-indigo-500/20 px-2 py-0.5 text-[10px] font-bold uppercase tracking-wider">
+                      <span className="rounded-md bg-blue-500/10 text-blue-700 dark:text-blue-300 border border-blue-500/20 px-2 py-0.5 text-[10px] font-semibold uppercase tracking-wider">
                         {formatExamCategoryLabel(exam)}
                       </span>
                       {(exam.province || exam.academicYear) && (
@@ -166,7 +166,7 @@ export const SubjectDetailLandingView: React.FC<SubjectDetailLandingViewProps> =
                         </span>
                       )}
                     </div>
-                    <h3 className="text-sm sm:text-base font-black text-foreground group-hover:text-primary transition-colors line-clamp-2">
+                    <h3 className="text-sm sm:text-base font-bold text-foreground group-hover:text-primary transition-colors line-clamp-2">
                       {formatExamCardTitle(exam)}
                     </h3>
                   </div>
@@ -176,7 +176,7 @@ export const SubjectDetailLandingView: React.FC<SubjectDetailLandingViewProps> =
                       <span>·</span>
                       <span className="inline-flex items-center gap-1"><BookOpen size={12} /> {exam.questionIds.length} câu</span>
                     </span>
-                    <span className="font-extrabold text-primary inline-flex items-center gap-1">
+                    <span className="font-semibold text-primary inline-flex items-center gap-1">
                       Thi ngay <ArrowRight size={12} />
                     </span>
                   </div>
@@ -194,7 +194,7 @@ export const SubjectDetailLandingView: React.FC<SubjectDetailLandingViewProps> =
                 <ListOrdered size={14} className="text-primary" />
                 <span>Mục Lục Chương Trình</span>
               </div>
-              <h2 id="curriculum-outline-heading" className="text-xl sm:text-2xl font-black text-foreground">
+              <h2 id="curriculum-outline-heading" className="text-xl sm:text-2xl font-bold text-foreground">
                 {topics && topics.length > 0
                   ? `${topics.length} chương & chuyên đề (${totalQuestionTypes} dạng bài)`
                   : 'Các chương và dạng bài trong lộ trình'}
@@ -202,7 +202,7 @@ export const SubjectDetailLandingView: React.FC<SubjectDetailLandingViewProps> =
             </div>
             <Link
               to={subjectMeta.roadmapHref}
-              className="inline-flex items-center gap-1 text-xs font-extrabold text-primary hover:underline shrink-0"
+              className="inline-flex items-center gap-1 text-xs font-semibold text-primary hover:underline shrink-0"
             >
               Mở lộ trình tương tác <ArrowRight size={13} />
             </Link>
@@ -224,10 +224,10 @@ export const SubjectDetailLandingView: React.FC<SubjectDetailLandingViewProps> =
                 <li key={topic.id} className="bento-card p-5 flex flex-col gap-3">
                   <div className="flex items-start justify-between gap-3">
                     <div className="flex items-start gap-3 min-w-0">
-                      <span className="flex h-7 w-7 shrink-0 items-center justify-center rounded-lg bg-primary/10 text-primary text-xs font-black tabular-nums">
+                      <span className="flex h-7 w-7 shrink-0 items-center justify-center rounded-lg bg-primary/10 text-primary text-xs font-bold tabular-nums">
                         {String(index + 1).padStart(2, '0')}
                       </span>
-                      <h3 className="text-sm sm:text-base font-black text-foreground leading-snug">
+                      <h3 className="text-sm sm:text-base font-bold text-foreground leading-snug">
                         {topic.name}
                       </h3>
                     </div>

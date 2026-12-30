@@ -79,7 +79,7 @@ export const AiTutorInput: React.FC<AiTutorInputProps> = ({
           <button
             type="button"
             onClick={onRequireLogin}
-            className="text-[9px] font-black text-amber-600 dark:text-amber-400 hover:underline shrink-0 cursor-pointer"
+            className="text-[9px] font-bold text-amber-600 dark:text-amber-400 hover:underline shrink-0 cursor-pointer"
           >
             Đăng nhập ngay →
           </button>

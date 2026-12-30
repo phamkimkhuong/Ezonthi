@@ -36,7 +36,6 @@ import {
   Award,
   Timer,
   Play,
-  Sparkles,
   BookOpen,
   ShieldCheck,
   Layers,
@@ -275,10 +274,10 @@ export const ExamIntroView: React.FC<ExamIntroViewProps> = ({
       return 'bg-blue-500/10 text-blue-700 dark:text-blue-300 border border-blue-500/20';
     }
     if (exam.kind === 'final') {
-      return 'bg-indigo-500/10 text-indigo-700 dark:text-indigo-300 border border-indigo-500/20';
+      return 'bg-sky-500/10 text-sky-800 dark:text-sky-300 border border-sky-500/25';
     }
     if (exam.kind === 'diagnostic') {
-      return 'bg-purple-500/10 text-purple-700 dark:text-purple-300 border border-purple-500/20';
+      return 'bg-slate-500/10 text-slate-700 dark:text-slate-300 border border-slate-500/25';
     }
     return 'bg-emerald-500/10 text-emerald-700 dark:text-emerald-300 border border-emerald-500/20';
   };
@@ -300,7 +299,7 @@ export const ExamIntroView: React.FC<ExamIntroViewProps> = ({
               <Award className="w-3.5 h-3.5 text-primary" />
               Phòng Thi Thử Thực Chiến
             </div>
-            <h2 className="text-2xl sm:text-3xl font-black tracking-tight text-foreground">
+            <h2 className="text-2xl sm:text-3xl font-bold tracking-tight text-foreground">
               Thi thử & Kiểm tra {subjectLabel}
             </h2>
             <p className="text-xs sm:text-sm text-muted-foreground font-normal max-w-2xl leading-relaxed">
@@ -313,7 +312,7 @@ export const ExamIntroView: React.FC<ExamIntroViewProps> = ({
             <div className="bg-secondary/40 border border-border/70 rounded-xl p-3 sm:px-4 sm:py-2.5 flex items-center justify-between gap-3 shadow-2xs shrink-0 md:max-w-md">
               <div className="flex items-center gap-2.5">
                 <div className="w-8 h-8 rounded-lg bg-background border border-border/60 text-muted-foreground flex items-center justify-center shrink-0">
-                  <Sparkles className="w-4 h-4 text-primary" />
+                  <BookOpen className="w-4 h-4 text-primary" />
                 </div>
                 <div className="text-left">
                   <div className="flex items-center gap-1.5">
@@ -551,7 +550,7 @@ export const ExamIntroView: React.FC<ExamIntroViewProps> = ({
                                 >
                                   <span>Mã {exam.formCode}</span>
                                   {variantSummary && (
-                                    <span className="text-[9px] text-emerald-600 dark:text-emerald-400 font-extrabold">
+                                    <span className="text-[9px] text-emerald-600 dark:text-emerald-400 font-semibold">
                                       ({((variantSummary.bestScore / 10) * (exam.totalPoints ?? 10)).toFixed(1)}/{exam.totalPoints ?? 10})
                                     </span>
                                   )}
@@ -610,7 +609,7 @@ export const ExamIntroView: React.FC<ExamIntroViewProps> = ({
             <Card className="border-border shadow-md overflow-hidden rounded-2xl bg-card">
               <CardHeader className="p-5 pb-3.5 border-b border-border/50 flex flex-row items-start justify-between gap-3">
                 <div className="min-w-0 space-y-1">
-                  <CardTitle className="text-foreground text-sm sm:text-base font-extrabold leading-snug">
+                  <CardTitle className="text-foreground text-sm sm:text-base font-semibold leading-snug">
                     {formatExamCardTitle(currentExam)}
                   </CardTitle>
                   <p className="text-[11px] font-medium text-muted-foreground leading-relaxed">
@@ -667,13 +666,13 @@ export const ExamIntroView: React.FC<ExamIntroViewProps> = ({
                           <>
                             <div className="p-2.5 rounded-lg bg-card/80 border border-border/50">
                               <span className="text-[10px] text-muted-foreground block font-medium">Điểm cao nhất</span>
-                              <div className="text-base font-black text-emerald-600 dark:text-emerald-400">
+                              <div className="text-base font-bold text-emerald-600 dark:text-emerald-400">
                                 {displayBest} <span className="text-[10px] font-normal text-muted-foreground">/ {scaleMax}</span>
                               </div>
                             </div>
                             <div className="p-2.5 rounded-lg bg-card/80 border border-border/50">
                               <span className="text-[10px] text-muted-foreground block font-medium">Lần thi gần nhất</span>
-                              <div className="text-base font-black text-foreground">
+                              <div className="text-base font-bold text-foreground">
                                 {displayLast} <span className="text-[10px] font-normal text-muted-foreground">/ {scaleMax}</span>
                               </div>
                             </div>
@@ -722,7 +721,7 @@ export const ExamIntroView: React.FC<ExamIntroViewProps> = ({
 
                     <div className="h-2 w-full rounded-full bg-muted overflow-hidden flex gap-0.5">
                       {currentBlueprint.sections.map((section, idx) => {
-                        const spectrumShades = ['bg-blue-500', 'bg-indigo-500', 'bg-teal-500', 'bg-emerald-500'];
+                        const spectrumShades = ['bg-blue-700', 'bg-sky-600', 'bg-teal-600', 'bg-emerald-600'];
                         const pct = Math.max(10, Math.round((section.points / (currentBlueprint.totalPoints || 10)) * 100));
                         return (
                           <div
@@ -737,7 +736,7 @@ export const ExamIntroView: React.FC<ExamIntroViewProps> = ({
 
                     <div className="space-y-1.5 pt-0.5">
                       {currentBlueprint.sections.map((section, idx) => {
-                        const dotShades = ['bg-blue-500', 'bg-indigo-500', 'bg-teal-500', 'bg-emerald-500'];
+                        const dotShades = ['bg-blue-700', 'bg-sky-600', 'bg-teal-600', 'bg-emerald-600'];
                         return (
                           <div key={section.id} className="flex items-center justify-between text-[11px]">
                             <div className="flex items-center gap-2 min-w-0">
@@ -886,9 +885,9 @@ export const ExamIntroView: React.FC<ExamIntroViewProps> = ({
               </CardContent>
             </Card>
           ) : (
-            <div className="rounded-2xl border border-dashed border-border bg-card/50 p-8 text-center space-y-3">
-              <Sparkles className="text-muted-foreground mx-auto w-8 h-8 opacity-40 animate-pulse" />
-              <p className="text-xs font-extrabold text-muted-foreground">Vui lòng chọn đề thi để xem chi tiết</p>
+            <div className="rounded-xl border border-dashed border-border bg-card p-8 text-center space-y-3">
+              <FileText className="text-muted-foreground mx-auto w-8 h-8 opacity-40" />
+              <p className="text-xs font-semibold text-muted-foreground">Vui lòng chọn đề thi để xem chi tiết</p>
             </div>
           )}
         </div>

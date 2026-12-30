@@ -59,7 +59,7 @@ export const StudentMasteryTab: React.FC<StudentMasteryTabProps> = ({
             >
               <div className="flex items-center gap-1.5 mb-1 w-full overflow-hidden">
                 <span className="text-xs shrink-0">{group.info.icon}</span>
-                <span className="text-[9px] font-black truncate text-foreground flex-1 uppercase">
+                <span className="text-[9px] font-bold truncate text-foreground flex-1 uppercase">
                   {group.info.name.replace('Học', '').replace('học', '').trim()}
                 </span>
               </div>
@@ -67,7 +67,7 @@ export const StudentMasteryTab: React.FC<StudentMasteryTabProps> = ({
                 <span className="text-[8px] font-bold text-muted-foreground">
                   {group.masteredCount}/{group.items.length} dạng
                 </span>
-                <span className="text-[9px] font-black text-emerald-600 dark:text-emerald-400">
+                <span className="text-[9px] font-bold text-emerald-600 dark:text-emerald-400">
                   {Math.round((group.masteredCount / group.items.length) * 100)}%
                 </span>
               </div>
@@ -86,14 +86,14 @@ export const StudentMasteryTab: React.FC<StudentMasteryTabProps> = ({
       {activeGroup && (
         <div className="space-y-2.5 p-3 rounded-xl border border-border/30 bg-slate-50/20 dark:bg-slate-900/10">
           <div className="flex items-center justify-between">
-            <h5 className={cn("text-[11px] font-extrabold uppercase flex items-center gap-1.5", activeGroup.info.textClass)}>
+            <h5 className={cn("text-[11px] font-semibold uppercase flex items-center gap-1.5", activeGroup.info.textClass)}>
               <span>{activeGroup.info.icon}</span>
               <span>{activeGroup.info.name}</span>
               <span className="text-[9px] px-1.5 py-0.2 rounded border font-bold text-muted-foreground bg-card">
                 {activeGroup.info.grade}
               </span>
             </h5>
-            <span className="text-[9px] font-extrabold text-muted-foreground">
+            <span className="text-[9px] font-semibold text-muted-foreground">
               Đã master: <strong className="text-foreground">{activeGroup.masteredCount} / {activeGroup.items.length}</strong> dạng bài
             </span>
           </div>
@@ -101,7 +101,7 @@ export const StudentMasteryTab: React.FC<StudentMasteryTabProps> = ({
           <div className="space-y-1.5 max-h-[220px] overflow-y-auto pr-1">
             {activeGroup.items.map((type) => (
               <div key={type.typeId} className="flex items-center justify-between gap-4 p-2 border border-border/30 bg-card rounded-lg text-xs hover:border-border/80 transition-colors">
-                <span className="font-extrabold text-foreground flex-1 truncate">{type.name}</span>
+                <span className="font-semibold text-foreground flex-1 truncate">{type.name}</span>
                 <div className="flex items-center gap-3 shrink-0">
                   <div className="flex gap-0.5">
                     {[1, 2, 3].map((s) => (
@@ -112,7 +112,7 @@ export const StudentMasteryTab: React.FC<StudentMasteryTabProps> = ({
                       />
                     ))}
                   </div>
-                  <span className={cn("text-[10px] font-black w-10 text-right", activeGroup.info.textClass)}>{type.score}%</span>
+                  <span className={cn("text-[10px] font-bold w-10 text-right", activeGroup.info.textClass)}>{type.score}%</span>
                 </div>
               </div>
             ))}

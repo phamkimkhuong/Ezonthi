@@ -154,7 +154,7 @@ export const QuestionStimulusRenderer: React.FC<QuestionStimulusRendererProps> =
       >
         {!hideTextHeader && (stimulus?.title || stimulus?.content) && (
           <div className="space-y-2">
-            {stimulus.title && <h3 className="text-sm font-black text-foreground">{stimulus.title}</h3>}
+            {stimulus.title && <h3 className="text-sm font-bold text-foreground">{stimulus.title}</h3>}
             {stimulus.content && (
               <div className="text-sm font-semibold leading-relaxed text-muted-foreground">
                 <LatexRenderer text={stimulus.content} />
@@ -165,11 +165,11 @@ export const QuestionStimulusRenderer: React.FC<QuestionStimulusRendererProps> =
 
         {stimulus?.audioText && (
           <div className="space-y-2">
-            <div className="flex flex-wrap items-center gap-3 rounded-xl border border-indigo-500/20 bg-indigo-500/5 p-3">
+            <div className="flex flex-wrap items-center gap-3 rounded-xl border border-blue-500/20 bg-blue-500/5 p-3">
               <button
                 type="button"
                 onClick={isAudioPlaying ? stopAudio : playAudio}
-                className="inline-flex min-h-11 items-center gap-2 rounded-xl bg-indigo-600 px-4 py-2 text-xs font-black text-white shadow-sm transition-colors hover:bg-indigo-700 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-indigo-500/60 cursor-pointer"
+                className="inline-flex min-h-11 items-center gap-2 rounded-xl bg-blue-600 px-4 py-2 text-xs font-bold text-white shadow-sm transition-colors hover:bg-blue-700 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-blue-500/60 cursor-pointer"
               >
                 {isAudioPlaying ? <Pause size={17} aria-hidden="true" /> : <Play size={17} aria-hidden="true" />}
                 {isAudioPlaying ? 'Tạm dừng' : audioPlayCount > 0 ? 'Nghe lại' : 'Phát bài nghe'}
@@ -207,7 +207,7 @@ export const QuestionStimulusRenderer: React.FC<QuestionStimulusRendererProps> =
               <thead className="bg-secondary/60 text-foreground">
                 <tr>
                   {stimulus.dataTable.columns.map(column => (
-                    <th key={column.key} scope="col" className="px-4 py-3 font-black">
+                    <th key={column.key} scope="col" className="px-4 py-3 font-bold">
                       {column.label}{column.unit ? ` (${column.unit})` : ''}
                     </th>
                   ))}

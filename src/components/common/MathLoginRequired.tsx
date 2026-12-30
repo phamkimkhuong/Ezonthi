@@ -37,14 +37,14 @@ export const MathLoginRequired: React.FC<MathLoginRequiredProps> = ({
 
   return (
     <div className={cn('max-w-xl mx-auto py-8', className)}>
-      <Card className="border-indigo-500/10 shadow-md">
+      <Card className="border-blue-500/10 shadow-md">
         <CardContent className="p-6 md:p-8 text-center space-y-5">
-          <div className="mx-auto w-14 h-14 rounded-2xl bg-indigo-500/10 border border-indigo-500/20 text-primary flex items-center justify-center">
+          <div className="mx-auto w-14 h-14 rounded-2xl bg-blue-500/10 border border-blue-500/20 text-primary flex items-center justify-center">
             <LockKeyhole size={28} />
           </div>
 
           <div className="space-y-2">
-            <h2 className="text-xl font-black text-foreground tracking-tight">{title}</h2>
+            <h2 className="text-xl font-bold text-foreground tracking-tight">{title}</h2>
             <p className="text-xs font-semibold text-muted-foreground leading-relaxed max-w-md mx-auto">
               {description}
             </p>

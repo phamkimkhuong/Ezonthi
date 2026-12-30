@@ -91,7 +91,7 @@ export const TextbookDrawer: React.FC<TextbookDrawerProps> = ({
               <BookOpen size={18} />
             </div>
             <div>
-              <h3 className="text-xs font-black text-foreground">
+              <h3 className="text-xs font-bold text-foreground">
                 {bookName}
               </h3>
               <p className="text-[10px] font-bold text-muted-foreground">
@@ -113,7 +113,7 @@ export const TextbookDrawer: React.FC<TextbookDrawerProps> = ({
               >
                 <ZoomOut size={14} />
               </button>
-              <span className="text-[10px] font-black w-10 text-center text-muted-foreground select-none">
+              <span className="text-[10px] font-bold w-10 text-center text-muted-foreground select-none">
                 {Math.round(zoomScale * 100)}%
               </span>
               <button
@@ -159,7 +159,7 @@ export const TextbookDrawer: React.FC<TextbookDrawerProps> = ({
                 setZoomScale(1);
               }}
               className={cn(
-                "px-3 py-1.5 text-[10px] font-extrabold rounded-lg border transition-all cursor-pointer whitespace-nowrap",
+                "px-3 py-1.5 text-[10px] font-semibold rounded-lg border transition-all cursor-pointer whitespace-nowrap",
                 idx === activePageIndex
                   ? "bg-emerald-600 border-emerald-700 text-white shadow-xs"
                   : "bg-secondary/40 text-muted-foreground hover:bg-secondary border-border/10"
@@ -195,19 +195,19 @@ export const TextbookDrawer: React.FC<TextbookDrawerProps> = ({
           <button
             onClick={handlePrevPage}
             disabled={activePageIndex === 0}
-            className="inline-flex items-center gap-1 text-[10px] font-extrabold px-3 py-1.5 rounded-xl border border-border/50 hover:bg-secondary disabled:opacity-40 disabled:cursor-not-allowed cursor-pointer transition-all active:scale-95"
+            className="inline-flex items-center gap-1 text-[10px] font-semibold px-3 py-1.5 rounded-xl border border-border/50 hover:bg-secondary disabled:opacity-40 disabled:cursor-not-allowed cursor-pointer transition-all active:scale-95"
           >
             <ChevronLeft size={13} /> Trang trước
           </button>
 
-          <span className="text-[10px] font-black text-muted-foreground bg-secondary/60 border border-border/10 px-3 py-1.5 rounded-full uppercase tracking-wider">
+          <span className="text-[10px] font-bold text-muted-foreground bg-secondary/60 border border-border/10 px-3 py-1.5 rounded-full uppercase tracking-wider">
             {activePageIndex + 1} / {pages.length} trang đối chiếu
           </span>
 
           <button
             onClick={handleNextPage}
             disabled={activePageIndex === pages.length - 1}
-            className="inline-flex items-center gap-1 text-[10px] font-extrabold px-3 py-1.5 rounded-xl border border-border/50 hover:bg-secondary disabled:opacity-40 disabled:cursor-not-allowed cursor-pointer transition-all active:scale-95"
+            className="inline-flex items-center gap-1 text-[10px] font-semibold px-3 py-1.5 rounded-xl border border-border/50 hover:bg-secondary disabled:opacity-40 disabled:cursor-not-allowed cursor-pointer transition-all active:scale-95"
           >
             Trang tiếp <ChevronRight size={13} />
           </button>

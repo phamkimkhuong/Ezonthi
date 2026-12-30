@@ -115,7 +115,7 @@ export const TeacherNotificationManager: React.FC = () => {
       {/* Form Soạn & Phát Hành Thông Báo */}
       <Card className="rounded-3xl border-border/40 bg-card">
         <CardHeader>
-          <CardTitle className="text-base font-extrabold flex items-center justify-between gap-2">
+          <CardTitle className="text-base font-semibold flex items-center justify-between gap-2">
             <div className="flex items-center gap-2">
               <Bell className="w-5 h-5 text-emerald-500" />
               <span>Phát Hành Thông Báo & Bài Viết Bảng Tin (Broadcast Center)</span>
@@ -150,7 +150,7 @@ export const TeacherNotificationManager: React.FC = () => {
             <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
               {/* Phân loại thông báo / bài viết */}
               <div className="space-y-1.5 text-left">
-                <label className="text-[11px] font-black text-muted-foreground uppercase tracking-wider block">
+                <label className="text-[11px] font-bold text-muted-foreground uppercase tracking-wider block">
                   Chuyên mục / Phân loại
                 </label>
                 <select
@@ -168,7 +168,7 @@ export const TeacherNotificationManager: React.FC = () => {
 
               {/* Khối lớp mục tiêu */}
               <div className="space-y-1.5 text-left">
-                <label className="text-[11px] font-black text-muted-foreground uppercase tracking-wider block">
+                <label className="text-[11px] font-bold text-muted-foreground uppercase tracking-wider block">
                   Đối tượng nhận thông báo
                 </label>
                 <select
@@ -187,7 +187,7 @@ export const TeacherNotificationManager: React.FC = () => {
 
             {/* Tiêu đề */}
             <div className="space-y-1.5 text-left">
-              <label className="text-[11px] font-black text-muted-foreground uppercase tracking-wider block">
+              <label className="text-[11px] font-bold text-muted-foreground uppercase tracking-wider block">
                 Tiêu đề thông báo <span className="text-rose-500">*</span>
               </label>
               <input
@@ -202,7 +202,7 @@ export const TeacherNotificationManager: React.FC = () => {
 
             {/* Nội dung chi tiết */}
             <div className="space-y-1.5 text-left">
-              <label className="text-[11px] font-black text-muted-foreground uppercase tracking-wider block">
+              <label className="text-[11px] font-bold text-muted-foreground uppercase tracking-wider block">
                 Nội dung chi tiết thông báo (Hỗ trợ gạch đầu dòng `-`, emoji) <span className="text-rose-500">*</span>
               </label>
               <textarea
@@ -222,7 +222,7 @@ Vì sao bạn sẽ thích tính năng này?
             <button
               type="submit"
               disabled={isSending || !title.trim() || !content.trim()}
-              className="w-full sm:w-auto px-6 py-3 rounded-2xl bg-emerald-600 hover:bg-emerald-700 disabled:opacity-50 text-white font-black text-xs transition-all shadow-md active:scale-95 cursor-pointer flex items-center justify-center gap-2"
+              className="w-full sm:w-auto px-6 py-3 rounded-2xl bg-emerald-600 hover:bg-emerald-700 disabled:opacity-50 text-white font-bold text-xs transition-all shadow-md active:scale-95 cursor-pointer flex items-center justify-center gap-2"
             >
               {isSending ? <Loader className="w-4 h-4 animate-spin" /> : <Send className="w-4 h-4" />}
               <span>{isSending ? 'Đang phát hành...' : 'Phát Hành Thông Báo 🚀'}</span>
@@ -234,8 +234,8 @@ Vì sao bạn sẽ thích tính năng này?
       {/* Lịch sử các thông báo đã gửi */}
       <Card className="rounded-3xl border-border/40 bg-card">
         <CardHeader>
-          <CardTitle className="text-base font-extrabold flex items-center gap-2">
-            <Users className="w-5 h-5 text-indigo-500" />
+          <CardTitle className="text-base font-semibold flex items-center gap-2">
+            <Users className="w-5 h-5 text-blue-500" />
             Lịch Sử Thông Báo Đã Phát Hành
           </CardTitle>
           <CardDescription className="text-xs">Danh sách các thông báo mới nhất phát hành đến học sinh</CardDescription>
@@ -255,7 +255,7 @@ Vì sao bạn sẽ thích tính năng này?
               {recentSent.map((item) => (
                 <div key={item.id} className="py-3 space-y-1 first:pt-0 last:pb-0 text-left group">
                   <div className="flex items-center justify-between gap-2 flex-wrap text-xs">
-                    <span className="font-extrabold text-foreground">{item.title}</span>
+                    <span className="font-semibold text-foreground">{item.title}</span>
                     <div className="flex items-center gap-2 text-[10px] text-muted-foreground font-bold">
                       <span className="px-2 py-0.5 rounded-md bg-secondary text-foreground uppercase">
                         {item.targetGrade === 'all' ? 'Toàn trường' : item.targetGrade}

@@ -112,11 +112,11 @@ export const ExamCatalogView: React.FC<ExamCatalogViewProps> = ({ page, defaultG
         <section className="space-y-5">
           <div className="flex flex-col md:flex-row md:items-end justify-between gap-4">
             <div className="space-y-2.5 max-w-3xl">
-              <div className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-emerald-500/10 text-emerald-700 dark:text-emerald-300 border border-emerald-500/25 text-xs font-extrabold">
+              <div className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-emerald-500/10 text-emerald-700 dark:text-emerald-300 border border-emerald-500/25 text-xs font-semibold">
                 <FileCheck2 size={13} />
                 <span>{page.eyebrow}</span>
               </div>
-              <h1 className="text-3xl sm:text-4xl font-black tracking-[-0.03em] text-foreground leading-[1.15]">
+              <h1 className="text-3xl sm:text-4xl font-bold tracking-[-0.03em] text-foreground leading-[1.15]">
                 {activeGrade === defaultGrade
                   ? page.h1
                   : `Kho ${currentGradeEntry.totalRealExams} đề thi thật ${currentGradeEntry.shortLabel}`}
@@ -147,14 +147,14 @@ export const ExamCatalogView: React.FC<ExamCatalogViewProps> = ({ page, defaultG
                     role="tab"
                     aria-selected={active}
                     onClick={() => handleGradeChange(entry.grade)}
-                    className={`px-4 py-2 rounded-xl text-xs font-extrabold transition-all cursor-pointer inline-flex items-center gap-1.5 border ${
+                    className={`px-4 py-2 rounded-xl text-xs font-semibold transition-all cursor-pointer inline-flex items-center gap-1.5 border ${
                       active
                         ? 'bg-primary text-primary-foreground border-primary shadow-2xs'
                         : 'bg-card text-muted-foreground hover:text-foreground border-border/80'
                     }`}
                   >
                     <span>{entry.shortLabel}</span>
-                    <span className={`text-[10px] px-1.5 rounded-full font-black ${
+                    <span className={`text-[10px] px-1.5 rounded-full font-bold ${
                       active ? 'bg-white/20 text-white' : 'bg-secondary text-muted-foreground'
                     }`}>
                       {entry.totalRealExams}
@@ -229,11 +229,11 @@ export const ExamCatalogView: React.FC<ExamCatalogViewProps> = ({ page, defaultG
                   <div className="space-y-2.5">
                     <div className="flex flex-wrap items-center gap-1.5">
                       {activeSubject === 'all' && (
-                        <span className="rounded-md bg-primary/10 text-primary border border-primary/20 px-2 py-0.5 text-[10px] font-extrabold uppercase tracking-wider">
+                        <span className="rounded-md bg-primary/10 text-primary border border-primary/20 px-2 py-0.5 text-[10px] font-semibold uppercase tracking-wider">
                           {SUBJECT_LABELS[subject]}
                         </span>
                       )}
-                      <span className="rounded-md bg-indigo-500/10 text-indigo-700 dark:text-indigo-300 border border-indigo-500/20 px-2 py-0.5 text-[10px] font-bold uppercase tracking-wider">
+                      <span className="rounded-md bg-blue-500/10 text-blue-700 dark:text-blue-300 border border-blue-500/20 px-2 py-0.5 text-[10px] font-semibold uppercase tracking-wider">
                         {formatExamCategoryLabel(exam)}
                       </span>
                       {(exam.province || exam.academicYear) && (
@@ -244,7 +244,7 @@ export const ExamCatalogView: React.FC<ExamCatalogViewProps> = ({ page, defaultG
                       )}
                     </div>
 
-                    <h2 className="text-base font-black text-foreground group-hover:text-primary transition-colors line-clamp-2 leading-snug">
+                    <h2 className="text-base font-bold text-foreground group-hover:text-primary transition-colors line-clamp-2 leading-snug">
                       {formatExamCardTitle(exam)}
                     </h2>
                   </div>
@@ -259,7 +259,7 @@ export const ExamCatalogView: React.FC<ExamCatalogViewProps> = ({ page, defaultG
                         <BookOpen size={12} /> {exam.questionIds.length} câu
                       </span>
                     </div>
-                    <span className="inline-flex items-center gap-1 text-[11px] font-extrabold text-primary">
+                    <span className="inline-flex items-center gap-1 text-[11px] font-semibold text-primary">
                       Thi ngay <ArrowRight size={12} className="group-hover:translate-x-0.5 transition-transform" />
                     </span>
                   </div>
@@ -273,7 +273,7 @@ export const ExamCatalogView: React.FC<ExamCatalogViewProps> = ({ page, defaultG
               </p>
               <Link
                 to={`/app/${activeGrade}/${activeSubject === 'all' ? currentGradeEntry.defaultSubject : activeSubject}/exam/`}
-                className="inline-flex items-center gap-1.5 rounded-full bg-primary px-5 py-2.5 text-xs font-black text-primary-foreground"
+                className="inline-flex items-center gap-1.5 rounded-full bg-primary px-5 py-2.5 text-xs font-bold text-primary-foreground"
               >
                 Mở phòng thi trực tuyến <ArrowRight size={13} />
               </Link>

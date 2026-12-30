@@ -11,7 +11,6 @@ import {
   ChevronRight,
   Search,
   CheckCircle2,
-  Sparkles,
   Layers,
   ChevronDown,
   ChevronUp,
@@ -165,7 +164,7 @@ export const GrammarPage: React.FC = () => {
       lower.includes('s +') ||
       lower.includes('v +')
     ) {
-      return "bg-indigo-500/10 text-indigo-700 dark:text-indigo-300 border-indigo-500/25";
+      return "bg-blue-500/10 text-blue-700 dark:text-blue-300 border-blue-500/25";
     }
     // 4. Mặc định nhã nhặn theo ezonthi
     return "bg-secondary text-secondary-foreground border-border/80";
@@ -178,7 +177,7 @@ export const GrammarPage: React.FC = () => {
         return (
           <span
             key={sIdx}
-            className="inline-block bg-indigo-50/80 dark:bg-indigo-950/40 text-indigo-700 dark:text-indigo-300 font-semibold px-2 py-0.5 mx-0.5 rounded-md text-xs sm:text-[13px] border border-indigo-200/60 dark:border-indigo-800/40 shadow-2xs font-mono"
+            className="inline-block bg-blue-50/80 dark:bg-blue-950/40 text-blue-700 dark:text-blue-300 font-semibold px-2 py-0.5 mx-0.5 rounded-md text-xs sm:text-[13px] border border-blue-200/60 dark:border-blue-800/40 shadow-2xs font-mono"
           >
             {segment.content}
           </span>
@@ -206,10 +205,10 @@ export const GrammarPage: React.FC = () => {
         return (
           <span
             key={sIdx}
-            className="inline-flex items-center gap-1.5 bg-card border border-border/80 px-2.5 py-0.5 mx-1 rounded-lg text-xs font-semibold text-foreground shadow-2xs hover:border-indigo-500/40 transition-all"
+            className="inline-flex items-center gap-1.5 bg-card border border-border/80 px-2.5 py-0.5 mx-1 rounded-lg text-xs font-semibold text-foreground shadow-2xs hover:border-blue-500/40 transition-all"
           >
             <span className="text-muted-foreground">{segment.box.from}</span>
-            <span className="text-indigo-600 dark:text-indigo-400 font-bold">➔</span>
+            <span className="text-blue-600 dark:text-blue-400 font-bold">➔</span>
             <span className="text-foreground font-bold">{segment.box.to}</span>
           </span>
         );
@@ -227,7 +226,7 @@ export const GrammarPage: React.FC = () => {
       {/* Mobile Top Navigation & Drawer Toggle */}
       <div className="lg:hidden sticky top-0 z-30 bg-background/95 backdrop-blur-md border-b border-border/60 px-4 py-3 flex items-center justify-between gap-3 shadow-xs">
         <div className="flex items-center gap-2.5 min-w-0">
-          <div className="w-8 h-8 rounded-xl bg-indigo-500/10 flex items-center justify-center text-indigo-600 dark:text-indigo-400 shrink-0">
+          <div className="w-8 h-8 rounded-xl bg-blue-500/10 flex items-center justify-center text-blue-600 dark:text-blue-400 shrink-0">
             <BookText size={18} />
           </div>
           <div className="min-w-0">
@@ -265,7 +264,7 @@ export const GrammarPage: React.FC = () => {
             {/* Mobile Drawer Close Button */}
             <div className="lg:hidden flex items-center justify-between pb-3 border-b border-border/60 mb-2">
               <div className="flex items-center gap-2">
-                <div className="w-7 h-7 rounded-lg bg-indigo-500/10 flex items-center justify-center text-indigo-600 dark:text-indigo-400">
+                <div className="w-7 h-7 rounded-lg bg-blue-500/10 flex items-center justify-center text-blue-600 dark:text-blue-400">
                   <Layers size={16} />
                 </div>
                 <span className="text-xs font-bold uppercase text-foreground">Mục lục Ngữ pháp</span>
@@ -285,11 +284,11 @@ export const GrammarPage: React.FC = () => {
               
               {/* Header Card */}
               <div className="flex items-center gap-3">
-                <div className="w-10 h-10 rounded-xl bg-indigo-500/10 text-indigo-600 dark:text-indigo-400 flex items-center justify-center shrink-0">
+                <div className="w-10 h-10 rounded-xl bg-blue-500/10 text-blue-600 dark:text-blue-400 flex items-center justify-center shrink-0">
                   <BookText size={20} />
                 </div>
                 <div>
-                  <h2 className="text-xs sm:text-sm font-black text-foreground uppercase tracking-tight">
+                  <h2 className="text-xs sm:text-sm font-bold text-foreground uppercase tracking-tight">
                     CẨM NANG NGỮ PHÁP
                   </h2>
                   <p className="text-[11px] text-muted-foreground font-semibold">
@@ -309,7 +308,7 @@ export const GrammarPage: React.FC = () => {
                   placeholder="Tìm bài học..."
                   value={searchQuery}
                   onChange={(e) => setSearchQuery(e.target.value)}
-                  className="w-full pl-9 pr-8 py-2 rounded-xl bg-secondary/50 border border-border/70 text-xs font-semibold text-foreground placeholder:text-muted-foreground focus:outline-none focus:ring-2 focus:ring-indigo-500/30 focus:bg-card transition-all"
+                  className="w-full pl-9 pr-8 py-2 rounded-xl bg-secondary/50 border border-border/70 text-xs font-semibold text-foreground placeholder:text-muted-foreground focus:outline-none focus:ring-2 focus:ring-blue-500/30 focus:bg-card transition-all"
                 />
                 {searchQuery && (
                   <button
@@ -334,7 +333,7 @@ export const GrammarPage: React.FC = () => {
                         className={cn(
                           "border rounded-xl transition-all duration-200 overflow-hidden",
                           isTopicActive
-                            ? "border-indigo-500/30 bg-indigo-500/[0.02] dark:bg-indigo-950/20"
+                            ? "border-blue-500/30 bg-blue-500/[0.02] dark:bg-blue-950/20"
                             : "border-border/60 hover:border-border bg-card"
                         )}
                       >
@@ -349,7 +348,7 @@ export const GrammarPage: React.FC = () => {
                               className={cn(
                                 "w-6 h-6 rounded-lg flex items-center justify-center text-[11px] font-bold shrink-0 transition-colors",
                                 isTopicActive
-                                  ? "bg-indigo-600 text-white"
+                                  ? "bg-blue-600 text-white"
                                   : "bg-secondary text-muted-foreground"
                               )}
                             >
@@ -390,14 +389,14 @@ export const GrammarPage: React.FC = () => {
                                   className={cn(
                                     "w-full text-left px-3 py-2 rounded-xl text-xs transition-all flex items-start gap-2 cursor-pointer",
                                     isLessonActive
-                                      ? "bg-indigo-600 text-white font-bold shadow-xs"
+                                      ? "bg-blue-600 text-white font-bold shadow-xs"
                                       : "text-foreground/80 hover:bg-secondary/80 font-medium hover:text-foreground"
                                   )}
                                 >
                                   <span
                                     className={cn(
                                       "mt-0.5 shrink-0 text-[10px]",
-                                      isLessonActive ? "text-white" : "text-indigo-500 font-bold"
+                                      isLessonActive ? "text-white" : "text-blue-500 font-bold"
                                     )}
                                   >
                                     ★
@@ -444,16 +443,16 @@ export const GrammarPage: React.FC = () => {
                 size="sm"
                 onClick={handlePrevLesson}
                 disabled={!prevLessonItem}
-                className="w-full sm:w-auto font-bold text-xs py-2 px-4 rounded-xl border-border text-foreground hover:border-indigo-500/40 disabled:opacity-40 cursor-pointer flex items-center justify-center gap-1.5"
+                className="w-full sm:w-auto font-bold text-xs py-2 px-4 rounded-xl border-border text-foreground hover:border-blue-500/40 disabled:opacity-40 cursor-pointer flex items-center justify-center gap-1.5"
               >
                 <ChevronLeft size={15} /> Bài trước
               </Button>
 
               <div className="text-center space-y-0.5 min-w-0">
-                <span className="inline-block px-2.5 py-0.5 rounded-md bg-indigo-500/10 text-indigo-600 dark:text-indigo-400 text-[10px] font-bold uppercase tracking-wider">
+                <span className="inline-block px-2.5 py-0.5 rounded-md bg-blue-500/10 text-blue-600 dark:text-blue-400 text-[10px] font-bold uppercase tracking-wider">
                   Chủ điểm {currentTopic.topicNumber.replace(/^0/, '')}/20 · Bài {currentLessonIndexInTopic + 1}/{currentTopic.lessons.length}
                 </span>
-                <h1 className="text-sm sm:text-base font-black text-foreground truncate max-w-md sm:max-w-lg">
+                <h1 className="text-sm sm:text-base font-bold text-foreground truncate max-w-md sm:max-w-lg">
                   {currentLesson.title}
                 </h1>
                 <p className="text-[10px] text-muted-foreground font-semibold">
@@ -466,7 +465,7 @@ export const GrammarPage: React.FC = () => {
                 size="sm"
                 onClick={handleNextLesson}
                 disabled={!nextLessonItem}
-                className="w-full sm:w-auto font-bold text-xs py-2 px-4 rounded-xl border-border text-foreground hover:border-indigo-500/40 disabled:opacity-40 cursor-pointer flex items-center justify-center gap-1.5"
+                className="w-full sm:w-auto font-bold text-xs py-2 px-4 rounded-xl border-border text-foreground hover:border-blue-500/40 disabled:opacity-40 cursor-pointer flex items-center justify-center gap-1.5"
               >
                 Bài tiếp theo <ChevronRight size={15} />
               </Button>
@@ -480,7 +479,7 @@ export const GrammarPage: React.FC = () => {
                 className={cn(
                   "px-4 py-2 rounded-xl text-xs font-bold transition-all duration-200 cursor-pointer flex items-center gap-2 shrink-0 border shadow-2xs",
                   activeTab === 'theory'
-                    ? "bg-indigo-600 text-white border-indigo-600 shadow-xs"
+                    ? "bg-blue-600 text-white border-blue-600 shadow-xs"
                     : "bg-card text-muted-foreground hover:text-foreground border-border/60 hover:bg-secondary/50"
                 )}
               >
@@ -493,7 +492,7 @@ export const GrammarPage: React.FC = () => {
                 className={cn(
                   "px-4 py-2 rounded-xl text-xs font-bold transition-all duration-200 cursor-pointer flex items-center gap-2 shrink-0 border shadow-2xs",
                   activeTab === 'quiz'
-                    ? "bg-indigo-600 text-white border-indigo-600 shadow-xs"
+                    ? "bg-blue-600 text-white border-blue-600 shadow-xs"
                     : "bg-card text-muted-foreground hover:text-foreground border-border/60 hover:bg-secondary/50"
                 )}
               >
@@ -509,7 +508,7 @@ export const GrammarPage: React.FC = () => {
                 className={cn(
                   "px-4 py-2 rounded-xl text-xs font-bold transition-all duration-200 cursor-pointer flex items-center gap-2 shrink-0 border shadow-2xs",
                   activeTab === 'sentence_building'
-                    ? "bg-indigo-600 text-white border-indigo-600 shadow-xs"
+                    ? "bg-blue-600 text-white border-blue-600 shadow-xs"
                     : "bg-card text-muted-foreground hover:text-foreground border-border/60 hover:bg-secondary/50"
                 )}
               >
@@ -526,17 +525,17 @@ export const GrammarPage: React.FC = () => {
                 
                 {/* Hero Header Banner */}
                 <div className="bg-card border border-border/80 rounded-2xl p-5 sm:p-6 shadow-xs relative overflow-hidden space-y-2">
-                  <div className="absolute -right-10 -top-10 w-44 h-44 bg-indigo-500/10 rounded-full blur-3xl pointer-events-none" />
-                  <div className="absolute -left-10 -bottom-10 w-44 h-44 bg-purple-500/10 rounded-full blur-3xl pointer-events-none" />
+                  <div className="absolute -right-10 -top-10 w-44 h-44 bg-blue-500/10 rounded-full blur-3xl pointer-events-none" />
+                  <div className="absolute -left-10 -bottom-10 w-44 h-44 bg-teal-500/10 rounded-full blur-3xl pointer-events-none" />
                   
                   <div className="relative flex flex-wrap items-center gap-2">
-                    <span className="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-md bg-indigo-500/10 text-indigo-600 dark:text-indigo-400 text-xs font-bold uppercase tracking-wider">
-                      <Sparkles className="w-3.5 h-3.5 text-amber-500" />
+                    <span className="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-md bg-blue-500/10 text-blue-600 dark:text-blue-400 text-xs font-bold uppercase tracking-wider">
+                      <BookOpen className="w-3.5 h-3.5 text-primary" />
                       <span>{currentLesson.heroBadge || 'Cẩm nang Ngữ pháp Tiếng Anh · Lớp 9 - 12'}</span>
                     </span>
                   </div>
                   
-                  <h2 className="relative text-xl sm:text-2xl font-black text-foreground tracking-tight">
+                  <h2 className="relative text-xl sm:text-2xl font-bold text-foreground tracking-tight">
                     {currentLesson.title}
                   </h2>
                   <p className="relative text-xs sm:text-sm text-muted-foreground font-medium">
@@ -557,7 +556,7 @@ export const GrammarPage: React.FC = () => {
                           isException
                             ? "border-rose-200 dark:border-rose-900/30 bg-rose-500/[0.02]"
                             : isFormula
-                            ? "border-purple-200 dark:border-purple-900/30 bg-purple-500/[0.02]"
+                            ? "border-teal-200 dark:border-teal-900/30 bg-teal-500/[0.02]"
                             : "border-border/80"
                         )}
                       >
@@ -569,8 +568,8 @@ export const GrammarPage: React.FC = () => {
                               isException
                                 ? "bg-rose-500/15 text-rose-600 dark:text-rose-400 border-rose-500/20"
                                 : isFormula
-                                ? "bg-purple-500/15 text-purple-600 dark:text-purple-400 border-purple-500/20"
-                                : "bg-indigo-500/15 text-indigo-600 dark:text-indigo-400 border-indigo-500/20"
+                                ? "bg-teal-500/15 text-teal-600 dark:text-teal-400 border-teal-500/20"
+                                : "bg-blue-500/15 text-blue-600 dark:text-blue-400 border-blue-500/20"
                             )}
                           >
                             {block.blockNumber}
@@ -578,12 +577,12 @@ export const GrammarPage: React.FC = () => {
                           <div>
                             <span
                               className={cn(
-                                "text-[10px] font-black uppercase tracking-wider block",
+                                "text-[10px] font-bold uppercase tracking-wider block",
                                 isException
                                   ? "text-rose-600 dark:text-rose-400"
                                   : isFormula
-                                  ? "text-purple-600 dark:text-purple-400"
-                                  : "text-indigo-600 dark:text-indigo-400"
+                                  ? "text-teal-600 dark:text-teal-400"
+                                  : "text-blue-600 dark:text-blue-400"
                               )}
                             >
                               {block.badgeTitle}
@@ -602,7 +601,7 @@ export const GrammarPage: React.FC = () => {
                                 key={rIdx}
                                 className="bg-slate-50/70 dark:bg-slate-900/40 border border-slate-200/70 dark:border-slate-800/60 rounded-xl p-3 sm:p-3.5 flex items-start gap-2.5 text-xs sm:text-[13px] leading-relaxed hover:bg-slate-100/70 dark:hover:bg-slate-900/70 transition-colors"
                               >
-                                <span className="w-1.5 h-1.5 rounded-full bg-indigo-500 dark:bg-indigo-400 mt-2 shrink-0" />
+                                <span className="w-1.5 h-1.5 rounded-full bg-blue-500 dark:bg-blue-400 mt-2 shrink-0" />
                                 <div className="leading-relaxed flex flex-wrap items-center">
                                   {row.segments.map((seg, sIdx) => renderSegment(seg, sIdx))}
                                 </div>
@@ -632,7 +631,7 @@ export const GrammarPage: React.FC = () => {
                 </div>
 
                 {/* Sẵn sàng thực hành CTA Card */}
-                <div className="bg-card border border-indigo-500/20 rounded-2xl p-5 sm:p-6 flex flex-col sm:flex-row items-center justify-between gap-4 shadow-xs relative overflow-hidden">
+                <div className="bg-card border border-blue-500/20 rounded-2xl p-5 sm:p-6 flex flex-col sm:flex-row items-center justify-between gap-4 shadow-xs relative overflow-hidden">
                   <div className="space-y-1 text-center sm:text-left">
                     <h3 className="text-sm sm:text-base font-bold text-foreground">
                       Sẵn sàng thực hành kiến thức vừa học?
@@ -644,13 +643,13 @@ export const GrammarPage: React.FC = () => {
                   <div className="flex items-center gap-2.5 w-full sm:w-auto shrink-0">
                     <Button
                       onClick={() => setActiveTab('quiz')}
-                      className="flex-1 sm:flex-none font-bold text-xs py-2.5 px-4 bg-indigo-600 hover:bg-indigo-700 text-white rounded-xl shadow-xs cursor-pointer flex items-center justify-center gap-1.5"
+                      className="flex-1 sm:flex-none font-bold text-xs py-2.5 px-4 bg-blue-600 hover:bg-blue-700 text-white rounded-xl shadow-xs cursor-pointer flex items-center justify-center gap-1.5"
                     >
                       Làm trắc nghiệm <ArrowRight size={13} />
                     </Button>
                     <Button
                       onClick={() => setActiveTab('sentence_building')}
-                      className="flex-1 sm:flex-none font-bold text-xs py-2.5 px-4 bg-purple-600 hover:bg-purple-700 text-white rounded-xl shadow-xs cursor-pointer flex items-center justify-center gap-1.5"
+                      className="flex-1 sm:flex-none font-bold text-xs py-2.5 px-4 bg-teal-600 hover:bg-teal-700 text-white rounded-xl shadow-xs cursor-pointer flex items-center justify-center gap-1.5"
                     >
                       Luyện ghép câu <ArrowRight size={13} />
                     </Button>
@@ -663,9 +662,9 @@ export const GrammarPage: React.FC = () => {
                     <button
                       type="button"
                       onClick={handlePrevLesson}
-                      className="text-left bg-card border border-border/80 hover:border-indigo-500/50 p-4 rounded-xl transition-all hover:-translate-y-0.5 shadow-2xs group cursor-pointer space-y-1"
+                      className="text-left bg-card border border-border/80 hover:border-blue-500/50 p-4 rounded-xl transition-all hover:-translate-y-0.5 shadow-2xs group cursor-pointer space-y-1"
                     >
-                      <span className="text-[9px] font-bold text-muted-foreground uppercase tracking-wider flex items-center gap-1 group-hover:text-indigo-600 dark:group-hover:text-indigo-400">
+                      <span className="text-[9px] font-bold text-muted-foreground uppercase tracking-wider flex items-center gap-1 group-hover:text-blue-600 dark:group-hover:text-blue-400">
                         <ChevronLeft size={12} /> BÀI TRƯỚC
                       </span>
                       <h4 className="text-xs font-bold text-foreground line-clamp-1">
@@ -685,9 +684,9 @@ export const GrammarPage: React.FC = () => {
                     <button
                       type="button"
                       onClick={handleNextLesson}
-                      className="text-right bg-card border border-border/80 hover:border-indigo-500/50 p-4 rounded-xl transition-all hover:-translate-y-0.5 shadow-2xs group cursor-pointer space-y-1"
+                      className="text-right bg-card border border-border/80 hover:border-blue-500/50 p-4 rounded-xl transition-all hover:-translate-y-0.5 shadow-2xs group cursor-pointer space-y-1"
                     >
-                      <span className="text-[9px] font-bold text-muted-foreground uppercase tracking-wider flex items-center justify-end gap-1 group-hover:text-indigo-600 dark:group-hover:text-indigo-400">
+                      <span className="text-[9px] font-bold text-muted-foreground uppercase tracking-wider flex items-center justify-end gap-1 group-hover:text-blue-600 dark:group-hover:text-blue-400">
                         BÀI TIẾP THEO <ChevronRight size={12} />
                       </span>
                       <h4 className="text-xs font-bold text-foreground line-clamp-1">

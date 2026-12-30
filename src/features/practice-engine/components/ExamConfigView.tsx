@@ -67,7 +67,7 @@ export const ExamConfigView: React.FC<ExamConfigViewProps> = ({
         >
           <ArrowLeft className="w-4 h-4" />
         </button>
-        <h2 className="text-foreground text-sm sm:text-base font-black tracking-tight">
+        <h2 className="text-foreground text-sm sm:text-base font-bold tracking-tight">
           🏆 Thiết lập cấu hình Đề thi trắc nghiệm
         </h2>
       </div>
@@ -75,7 +75,7 @@ export const ExamConfigView: React.FC<ExamConfigViewProps> = ({
       <div className="space-y-6 border border-border bg-card p-4 sm:p-6 rounded-xl shadow-sm">
         {/* 1. Chọn các dạng bài */}
         <div className="space-y-2.5">
-          <h3 className="text-xs font-extrabold uppercase text-muted-foreground tracking-wider">
+          <h3 className="text-xs font-semibold uppercase text-muted-foreground tracking-wider">
             {usesTopicSelection
               ? "1. Chọn các Unit đưa vào đề:"
               : isGlobal
@@ -92,7 +92,7 @@ export const ExamConfigView: React.FC<ExamConfigViewProps> = ({
                   className={cn(
                     "flex items-center gap-2.5 p-3 rounded-xl border transition-all duration-150 cursor-pointer select-none text-xs font-bold",
                     isChecked
-                      ? "bg-indigo-500/5 border-indigo-500/30 text-indigo-900 dark:text-indigo-200"
+                      ? "bg-blue-500/5 border-blue-500/30 text-blue-900 dark:text-blue-200"
                       : "bg-card border-border hover:bg-slate-50/50 dark:hover:bg-slate-900/10 text-foreground"
                   )}
                 >
@@ -100,7 +100,7 @@ export const ExamConfigView: React.FC<ExamConfigViewProps> = ({
                     type="checkbox"
                     checked={isChecked}
                     onChange={() => {}}
-                    className="h-4 w-4 rounded border-gray-300 text-indigo-600 focus:ring-indigo-500 cursor-pointer"
+                    className="h-4 w-4 rounded border-gray-300 text-blue-600 focus:ring-blue-500 cursor-pointer"
                   />
                   <span>{tense.name}</span>
                 </div>
@@ -111,7 +111,7 @@ export const ExamConfigView: React.FC<ExamConfigViewProps> = ({
 
         {/* 2. Chọn số câu hỏi */}
         <div className="space-y-2.5">
-          <h3 className="text-xs font-extrabold uppercase text-muted-foreground tracking-wider">
+          <h3 className="text-xs font-semibold uppercase text-muted-foreground tracking-wider">
             2. Chọn số lượng câu hỏi:
           </h3>
           <div className="flex flex-wrap gap-2">
@@ -123,7 +123,7 @@ export const ExamConfigView: React.FC<ExamConfigViewProps> = ({
                 className={cn(
                   "px-4 py-2 rounded-xl text-xs font-bold border transition-all cursor-pointer",
                   examQuestionCount === count
-                    ? "bg-indigo-600 border-indigo-600 text-white shadow-sm"
+                    ? "bg-blue-600 border-blue-600 text-white shadow-sm"
                     : "bg-card border-border hover:bg-slate-50/50 dark:hover:bg-slate-900/10 text-foreground"
                 )}
               >
@@ -135,7 +135,7 @@ export const ExamConfigView: React.FC<ExamConfigViewProps> = ({
 
         {/* 3. Chọn thời gian làm bài */}
         <div className="space-y-2.5">
-          <h3 className="text-xs font-extrabold uppercase text-muted-foreground tracking-wider">
+          <h3 className="text-xs font-semibold uppercase text-muted-foreground tracking-wider">
             3. Chọn thời gian làm bài:
           </h3>
           <div className="flex flex-wrap gap-2">
@@ -154,7 +154,7 @@ export const ExamConfigView: React.FC<ExamConfigViewProps> = ({
                 className={cn(
                   "px-4 py-2 rounded-xl text-xs font-bold border transition-all cursor-pointer",
                   examTimeLimit === item.val
-                    ? "bg-indigo-600 border-indigo-600 text-white shadow-sm"
+                    ? "bg-blue-600 border-blue-600 text-white shadow-sm"
                     : "bg-card border-border hover:bg-slate-50/50 dark:hover:bg-slate-900/10 text-foreground"
                 )}
               >
@@ -173,7 +173,7 @@ export const ExamConfigView: React.FC<ExamConfigViewProps> = ({
         <Button
           onClick={startExamPractice}
           disabled={examTenses.length === 0}
-          className="w-full font-bold py-3 text-xs bg-indigo-600 hover:bg-indigo-700 text-white cursor-pointer h-11 rounded-xl"
+          className="w-full font-bold py-3 text-xs bg-blue-600 hover:bg-blue-700 text-white cursor-pointer h-11 rounded-xl"
         >
           🚀 Bắt đầu làm bài thi
         </Button>

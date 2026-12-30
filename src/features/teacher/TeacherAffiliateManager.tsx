@@ -112,7 +112,7 @@ export const TeacherAffiliateManager: React.FC = () => {
       {/* Header & Refresh */}
       <div className="flex justify-between items-center">
         <div>
-          <h2 className="text-xl font-black text-foreground flex items-center gap-2">
+          <h2 className="text-xl font-bold text-foreground flex items-center gap-2">
             <Wallet className="text-amber-500" size={22} /> Quản Lý Hệ Thống Affiliate (Giáo Viên / Admin)
           </h2>
           <p className="text-xs text-muted-foreground mt-0.5">
@@ -136,7 +136,7 @@ export const TeacherAffiliateManager: React.FC = () => {
               <Tag size={18} />
             </div>
           </div>
-          <div className="text-2xl font-black text-foreground">{codes.length} <span className="text-xs font-semibold text-muted-foreground">mã</span></div>
+          <div className="text-2xl font-bold text-foreground">{codes.length} <span className="text-xs font-semibold text-muted-foreground">mã</span></div>
         </div>
 
         <div className="bg-card rounded-2xl p-5 border border-border shadow-sm">
@@ -146,17 +146,17 @@ export const TeacherAffiliateManager: React.FC = () => {
               <TrendingUp size={18} />
             </div>
           </div>
-          <div className="text-2xl font-black text-emerald-600 dark:text-emerald-400">{totalRevenue.toLocaleString('vi-VN')}đ</div>
+          <div className="text-2xl font-bold text-emerald-600 dark:text-emerald-400">{totalRevenue.toLocaleString('vi-VN')}đ</div>
         </div>
 
         <div className="bg-card rounded-2xl p-5 border border-border shadow-sm">
           <div className="flex items-center justify-between text-muted-foreground text-xs font-bold mb-2">
             <span>Tổng Hoa Hồng Đã Ghi Nhận</span>
-            <div className="p-2 rounded-xl bg-indigo-500/10 text-indigo-500">
+            <div className="p-2 rounded-xl bg-blue-500/10 text-blue-500">
               <DollarSign size={18} />
             </div>
           </div>
-          <div className="text-2xl font-black text-indigo-600 dark:text-indigo-400">{totalCommission.toLocaleString('vi-VN')}đ</div>
+          <div className="text-2xl font-bold text-blue-600 dark:text-blue-400">{totalCommission.toLocaleString('vi-VN')}đ</div>
         </div>
 
         <div className="bg-card rounded-2xl p-5 border border-border shadow-sm">
@@ -166,13 +166,13 @@ export const TeacherAffiliateManager: React.FC = () => {
               <Building size={18} />
             </div>
           </div>
-          <div className="text-2xl font-black text-rose-600 dark:text-rose-400">{pendingRequests.length} <span className="text-xs font-semibold text-muted-foreground">yêu cầu</span></div>
+          <div className="text-2xl font-bold text-rose-600 dark:text-rose-400">{pendingRequests.length} <span className="text-xs font-semibold text-muted-foreground">yêu cầu</span></div>
         </div>
       </div>
 
       {/* 1. Danh sách Yêu Cầu Rút Tiền (Payout Requests) */}
       <div className="bg-card rounded-3xl p-6 border border-border shadow-sm space-y-4">
-        <h3 className="text-base font-black text-foreground flex items-center gap-2">
+        <h3 className="text-base font-bold text-foreground flex items-center gap-2">
           <Building size={18} className="text-amber-500" /> Danh Sách Yêu Cầu Rút Tiền Ngân Hàng ({payoutRequests.length})
         </h3>
 
@@ -181,7 +181,7 @@ export const TeacherAffiliateManager: React.FC = () => {
         ) : (
           <div className="overflow-x-auto">
             <table className="w-full text-left text-xs">
-              <thead className="bg-secondary/40 text-muted-foreground uppercase text-[10px] font-black">
+              <thead className="bg-secondary/40 text-muted-foreground uppercase text-[10px] font-bold">
                 <tr>
                   <th className="p-3 rounded-l-xl">Seller UID</th>
                   <th className="p-3">Ngân Hàng</th>
@@ -198,15 +198,15 @@ export const TeacherAffiliateManager: React.FC = () => {
                     <td className="p-3 font-mono text-[11px] text-muted-foreground">{req.sellerUid.slice(0, 10)}...</td>
                     <td className="p-3 font-bold text-foreground">{req.bankAccount?.bankName}</td>
                     <td className="p-3 font-mono text-foreground font-bold">{req.bankAccount?.accountNumber}</td>
-                    <td className="p-3 uppercase font-black text-amber-600 dark:text-amber-400">{req.bankAccount?.accountHolder}</td>
-                    <td className="p-3 font-black text-emerald-600 dark:text-emerald-400">{req.amount.toLocaleString('vi-VN')}đ</td>
+                    <td className="p-3 uppercase font-bold text-amber-600 dark:text-amber-400">{req.bankAccount?.accountHolder}</td>
+                    <td className="p-3 font-bold text-emerald-600 dark:text-emerald-400">{req.amount.toLocaleString('vi-VN')}đ</td>
                     <td className="p-3">
                       {req.status === 'approved' ? (
-                        <span className="px-2 py-0.5 text-[10px] font-black bg-emerald-500/10 text-emerald-600 rounded-md">Đã Chuyển Khoản</span>
+                        <span className="px-2 py-0.5 text-[10px] font-bold bg-emerald-500/10 text-emerald-600 rounded-md">Đã Chuyển Khoản</span>
                       ) : req.status === 'rejected' ? (
-                        <span className="px-2 py-0.5 text-[10px] font-black bg-rose-500/10 text-rose-600 rounded-md">Đã Từ Chối</span>
+                        <span className="px-2 py-0.5 text-[10px] font-bold bg-rose-500/10 text-rose-600 rounded-md">Đã Từ Chối</span>
                       ) : (
-                        <span className="px-2 py-0.5 text-[10px] font-black bg-amber-500/10 text-amber-600 rounded-md animate-pulse">Chờ Chuyển Tiền</span>
+                        <span className="px-2 py-0.5 text-[10px] font-bold bg-amber-500/10 text-amber-600 rounded-md animate-pulse">Chờ Chuyển Tiền</span>
                       )}
                     </td>
                     <td className="p-3 text-right">
@@ -243,7 +243,7 @@ export const TeacherAffiliateManager: React.FC = () => {
 
       {/* 2. Tất Cả Mã Giới Thiệu Trên Hệ Thống */}
       <div className="bg-card rounded-3xl p-6 border border-border shadow-sm space-y-4">
-        <h3 className="text-base font-black text-foreground flex items-center gap-2">
+        <h3 className="text-base font-bold text-foreground flex items-center gap-2">
           <Tag size={18} className="text-amber-500" /> Tất Cả Mã Giới Thiệu Toàn Hệ Thống ({codes.length})
         </h3>
 
@@ -255,11 +255,11 @@ export const TeacherAffiliateManager: React.FC = () => {
               <div key={c.code} className="p-4 bg-secondary/20 border border-border rounded-2xl flex flex-col justify-between gap-3">
                 <div>
                   <div className="flex justify-between items-start mb-1">
-                    <span className="text-lg font-black text-amber-600 dark:text-amber-400">{c.code}</span>
+                    <span className="text-lg font-bold text-amber-600 dark:text-amber-400">{c.code}</span>
                     {c.isActive !== false ? (
-                      <span className="px-2 py-0.5 text-[10px] font-black bg-emerald-500/10 text-emerald-600 rounded">Hoạt Động</span>
+                      <span className="px-2 py-0.5 text-[10px] font-bold bg-emerald-500/10 text-emerald-600 rounded">Hoạt Động</span>
                     ) : (
-                      <span className="px-2 py-0.5 text-[10px] font-black bg-slate-500/10 text-slate-500 rounded">Đã Tạm Dừng</span>
+                      <span className="px-2 py-0.5 text-[10px] font-bold bg-slate-500/10 text-slate-500 rounded">Đã Tạm Dừng</span>
                     )}
                   </div>
                   <p className="text-xs text-muted-foreground font-medium">Seller: <strong className="text-foreground">{c.sellerName}</strong></p>
@@ -298,7 +298,7 @@ export const TeacherAffiliateManager: React.FC = () => {
 
       {/* 3. Lịch Sử Giao Dịch Affiliate Toàn Hệ Thống */}
       <div className="bg-card rounded-3xl p-6 border border-border shadow-sm space-y-4">
-        <h3 className="text-base font-black text-foreground flex items-center gap-2">
+        <h3 className="text-base font-bold text-foreground flex items-center gap-2">
           <TrendingUp size={18} className="text-amber-500" /> Tất Cả Đơn Hàng Qua Affiliate ({transactions.length})
         </h3>
 
@@ -307,7 +307,7 @@ export const TeacherAffiliateManager: React.FC = () => {
         ) : (
           <div className="overflow-x-auto">
             <table className="w-full text-left text-xs">
-              <thead className="bg-secondary/40 text-muted-foreground uppercase text-[10px] font-black">
+              <thead className="bg-secondary/40 text-muted-foreground uppercase text-[10px] font-bold">
                 <tr>
                   <th className="p-3 rounded-l-xl">Mã Đơn</th>
                   <th className="p-3">Học Sinh</th>
@@ -322,14 +322,14 @@ export const TeacherAffiliateManager: React.FC = () => {
                   <tr key={tx.id || tx.orderCode} className="hover:bg-secondary/20 font-semibold">
                     <td className="p-3 font-mono text-[11px] text-amber-600 dark:text-amber-400">#{tx.orderCode}</td>
                     <td className="p-3 text-foreground">{tx.email || tx.userId?.slice(0, 10)}</td>
-                    <td className="p-3 font-bold uppercase text-indigo-600 dark:text-indigo-400">{tx.affiliateCode || 'N/A'}</td>
-                    <td className="p-3 font-black text-foreground">{(tx.amount || 0).toLocaleString('vi-VN')}đ</td>
-                    <td className="p-3 font-black text-emerald-600 dark:text-emerald-400">{(tx.commissionAmount || 0).toLocaleString('vi-VN')}đ</td>
+                    <td className="p-3 font-bold uppercase text-blue-600 dark:text-blue-400">{tx.affiliateCode || 'N/A'}</td>
+                    <td className="p-3 font-bold text-foreground">{(tx.amount || 0).toLocaleString('vi-VN')}đ</td>
+                    <td className="p-3 font-bold text-emerald-600 dark:text-emerald-400">{(tx.commissionAmount || 0).toLocaleString('vi-VN')}đ</td>
                     <td className="p-3 text-right">
                       {tx.status === 'completed' ? (
-                        <span className="px-2 py-0.5 text-[10px] font-black bg-emerald-500/10 text-emerald-600 rounded">Thành Công</span>
+                        <span className="px-2 py-0.5 text-[10px] font-bold bg-emerald-500/10 text-emerald-600 rounded">Thành Công</span>
                       ) : (
-                        <span className="px-2 py-0.5 text-[10px] font-black bg-amber-500/10 text-amber-600 rounded">Chờ Thanh Toán</span>
+                        <span className="px-2 py-0.5 text-[10px] font-bold bg-amber-500/10 text-amber-600 rounded">Chờ Thanh Toán</span>
                       )}
                     </td>
                   </tr>

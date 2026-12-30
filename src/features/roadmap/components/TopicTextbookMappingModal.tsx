@@ -1,5 +1,5 @@
 import React from 'react';
-import { X, BookOpen, ExternalLink, Sparkles } from 'lucide-react';
+import { X, BookOpen, ExternalLink, Info } from 'lucide-react';
 import type { LearningOutcome, QuestionType } from '../../../types';
 import type { RoadmapQuestionType } from '@/types/roadmapContract';
 
@@ -48,14 +48,14 @@ export const TopicTextbookMappingModal: React.FC<TopicTextbookMappingModalProps>
               </div>
               <div>
                 <div className="flex items-center gap-2">
-                  <span className="text-[10px] font-black uppercase tracking-wider px-2 py-0.5 rounded-md bg-emerald-500/10 text-emerald-600 dark:text-emerald-400 border border-emerald-500/20">
+                  <span className="text-[10px] font-bold uppercase tracking-wider px-2 py-0.5 rounded-md bg-emerald-500/10 text-emerald-600 dark:text-emerald-400 border border-emerald-500/20">
                     Ma trận ánh xạ SGK
                   </span>
                   <span className="text-[10px] font-bold text-muted-foreground">
                     {sampleBookName}
                   </span>
                 </div>
-                <h3 className="text-sm sm:text-base font-black text-foreground mt-0.5 font-sans">
+                <h3 className="text-sm sm:text-base font-bold text-foreground mt-0.5 font-sans">
                   {topicName}
                 </h3>
               </div>
@@ -74,9 +74,9 @@ export const TopicTextbookMappingModal: React.FC<TopicTextbookMappingModalProps>
           <div className="p-4 sm:p-6 overflow-y-auto space-y-4 flex-1">
             {/* Note banner */}
             <div className="p-3.5 rounded-xl bg-emerald-500/5 border border-emerald-500/15 text-xs text-muted-foreground flex items-start gap-2.5">
-              <Sparkles size={16} className="text-emerald-600 dark:text-emerald-400 shrink-0 mt-0.5" />
+              <Info size={16} className="text-emerald-600 dark:text-emerald-400 shrink-0 mt-0.5" />
               <div className="space-y-0.5">
-                <p className="font-extrabold text-foreground text-[11px]">
+                <p className="font-semibold text-foreground text-[11px]">
                   💡 Tại sao số lượng Dạng bài trên hệ thống nhiều hơn Bài học trong SGK?
                 </p>
                 <p className="text-[11px] leading-relaxed">
@@ -90,7 +90,7 @@ export const TopicTextbookMappingModal: React.FC<TopicTextbookMappingModalProps>
               <div className="overflow-x-auto">
                 <table className="w-full text-left border-collapse">
                   <thead>
-                    <tr className="bg-slate-100 dark:bg-slate-800/80 text-[11px] font-extrabold text-foreground border-b border-border uppercase tracking-wider">
+                    <tr className="bg-slate-100 dark:bg-slate-800/80 text-[11px] font-semibold text-foreground border-b border-border uppercase tracking-wider">
                       <th className="py-3 px-3.5 w-16 text-center">STT</th>
                       <th className="py-3 px-4 min-w-[200px]">Tên Dạng Bài Cốt Lõi</th>
                       <th className="py-3 px-4 min-w-[260px]">Bài Học & Mục Tương Ứng Trong SGK</th>
@@ -120,7 +120,7 @@ export const TopicTextbookMappingModal: React.FC<TopicTextbookMappingModalProps>
                             key={outcome.id}
                             className="hover:bg-slate-50/80 dark:hover:bg-slate-900/40 transition-colors"
                           >
-                            <td className="py-3.5 px-3.5 text-center font-black text-muted-foreground text-[11px]">
+                            <td className="py-3.5 px-3.5 text-center font-bold text-muted-foreground text-[11px]">
                               Dạng {idx + 1}
                             </td>
                             <td className="py-3.5 px-4 font-bold text-foreground">
@@ -134,7 +134,7 @@ export const TopicTextbookMappingModal: React.FC<TopicTextbookMappingModalProps>
                             <td className="py-3.5 px-4 text-muted-foreground space-y-1">
                               {lessonName ? (
                                 <div className="space-y-1">
-                                  <div className="font-extrabold text-foreground">
+                                  <div className="font-semibold text-foreground">
                                     {lessonName}
                                   </div>
                                   {sections.length > 0 && (
@@ -147,7 +147,7 @@ export const TopicTextbookMappingModal: React.FC<TopicTextbookMappingModalProps>
                                 </div>
                               ) : (
                                 <div className="space-y-1">
-                                  <div className="font-extrabold text-foreground">
+                                  <div className="font-semibold text-foreground">
                                     {outcome.title}
                                   </div>
                                   <div className="text-[11px] leading-relaxed line-clamp-2">
@@ -164,7 +164,7 @@ export const TopicTextbookMappingModal: React.FC<TopicTextbookMappingModalProps>
                                       onOpenTextbookPage(outcome.textbook.bookName, pages);
                                     }
                                   }}
-                                  className="inline-flex items-center gap-1.5 px-2.5 py-1.5 rounded-lg bg-emerald-500/10 hover:bg-emerald-500/20 text-emerald-700 dark:text-emerald-300 font-extrabold text-[11px] border border-emerald-500/30 transition-all cursor-pointer active:scale-95"
+                                  className="inline-flex items-center gap-1.5 px-2.5 py-1.5 rounded-lg bg-emerald-500/10 hover:bg-emerald-500/20 text-emerald-700 dark:text-emerald-300 font-semibold text-[11px] border border-emerald-500/30 transition-all cursor-pointer active:scale-95"
                                   title="Click để mở đọc trực tiếp trang sách này"
                                 >
                                   <span>{pagesStr}</span>

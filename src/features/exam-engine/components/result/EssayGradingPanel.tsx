@@ -1,6 +1,6 @@
 import React, { useState } from 'react';
 import type { User } from 'firebase/auth';
-import { CheckCircle2, AlertTriangle, Sparkles, CheckSquare, Square, ShieldCheck, XCircle } from 'lucide-react';
+import { CheckCircle2, AlertTriangle, Bot, CheckSquare, Square, ShieldCheck, XCircle } from 'lucide-react';
 import type { AiEvaluation, ExamResult, ProofImage, Question, Solution } from '@/types';
 import type { LocalProofImage } from '@/utils/proofImages';
 import { Button } from '@/components/ui/button';
@@ -197,12 +197,12 @@ export const EssayGradingPanel: React.FC<EssayGradingPanelProps> = ({
         <div className="flex flex-wrap items-center justify-between gap-2">
           <div className="flex items-center gap-2">
             <CheckSquare size={15} className="text-amber-600 dark:text-amber-400 shrink-0" />
-            <h5 className="text-xs font-black text-foreground">
+            <h5 className="text-xs font-bold text-foreground">
               Tự đối chiếu Barem & chấm điểm câu Tự luận (Tối đa {maxPoints} điểm)
             </h5>
           </div>
           {attempt?.gradingStatus === 'graded' ? (
-            <span className="text-[11px] font-black text-emerald-700 dark:text-emerald-300 bg-emerald-500/10 border border-emerald-500/25 px-2.5 py-0.5 rounded-full">
+            <span className="text-[11px] font-bold text-emerald-700 dark:text-emerald-300 bg-emerald-500/10 border border-emerald-500/25 px-2.5 py-0.5 rounded-full">
               Đã ghi nhận: {roundScore(attempt.earnedPoints ?? 0)} / {maxPoints}đ
             </span>
           ) : (
@@ -248,7 +248,7 @@ export const EssayGradingPanel: React.FC<EssayGradingPanelProps> = ({
                       <span className="text-xs font-bold">
                         Ý {idx + 1}: <LatexRenderer text={criterion.description} />
                       </span>
-                      <span className="text-[11px] font-black text-emerald-700 dark:text-emerald-400 shrink-0">
+                      <span className="text-[11px] font-bold text-emerald-700 dark:text-emerald-400 shrink-0">
                         +{criterion.points}đ
                       </span>
                     </div>
@@ -310,10 +310,10 @@ export const EssayGradingPanel: React.FC<EssayGradingPanelProps> = ({
       </div>
 
       {/* Tầng 2B: Nhờ AI chấm theo Barem (tùy chọn, hỗ trợ kiểm tra cách giải khác) */}
-      <div className="rounded-xl border border-purple-500/20 bg-purple-500/[0.04] p-4 space-y-3">
+      <div className="rounded-xl border border-primary/20 bg-primary/[0.04] p-4 space-y-3">
         <div className="flex flex-wrap items-center justify-between gap-2">
-          <div className="flex items-center gap-1.5 text-xs font-black text-purple-700 dark:text-purple-300">
-            <Sparkles size={15} />
+          <div className="flex items-center gap-1.5 text-xs font-semibold text-primary">
+            <Bot size={15} />
             <span>Hoặc nhờ AI đọc bài & chấm theo Barem (chấp nhận mọi cách giải đúng)</span>
           </div>
           {user && !savedAiEval && (
@@ -322,7 +322,7 @@ export const EssayGradingPanel: React.FC<EssayGradingPanelProps> = ({
               size="sm"
               onClick={handleRequestAiGrading}
               disabled={aiLoading || !hasAnyEvidenceForAi}
-              className="h-8 text-xs font-bold bg-purple-600 hover:bg-purple-700 text-white gap-1.5 px-3.5 rounded-lg cursor-pointer"
+              className="h-8 text-xs font-semibold bg-primary hover:bg-primary/90 text-primary-foreground gap-1.5 px-3.5 rounded-lg cursor-pointer"
             >
               {aiLoading ? (
                 <>
@@ -331,7 +331,7 @@ export const EssayGradingPanel: React.FC<EssayGradingPanelProps> = ({
                 </>
               ) : (
                 <>
-                  <Sparkles size={13} />
+                  <Bot size={13} />
                   Chấm bằng AI ({maxPoints}đ)
                 </>
               )}
@@ -342,7 +342,7 @@ export const EssayGradingPanel: React.FC<EssayGradingPanelProps> = ({
         {!user && (
           <div className="flex flex-wrap items-center justify-between gap-3 rounded-lg bg-background/80 border border-border/60 p-3">
             <div className="flex items-center gap-2 text-xs text-muted-foreground">
-              <ShieldCheck size={15} className="text-purple-600 dark:text-purple-400 shrink-0" />
+              <ShieldCheck size={15} className="text-primary shrink-0" />
               <span>
                 Nếu em giải theo cách khác và muốn AI kiểm tra chi tiết, hãy đăng nhập tài khoản Google (miễn phí).
               </span>
@@ -373,7 +373,7 @@ export const EssayGradingPanel: React.FC<EssayGradingPanelProps> = ({
                 value={postSubmitNote}
                 onChange={(event) => setPostSubmitNote(event.target.value)}
                 placeholder="Gõ tóm tắt bài giải của em tại đây (hoặc chụp / dán Ctrl+V ảnh tờ nháp ngay bên dưới để AI đọc)..."
-                className="w-full resize-y bg-background border border-border/70 rounded-xl px-3.5 py-2.5 text-xs focus:outline-none focus:ring-2 focus:ring-purple-500/40 text-foreground"
+                className="w-full resize-y bg-background border border-border/70 rounded-xl px-3.5 py-2.5 text-xs focus:outline-none focus:ring-2 focus:ring-primary/35 text-foreground"
               />
             )}
             {!hasRemoteImages && onAddProofImages && (
@@ -404,7 +404,7 @@ export const EssayGradingPanel: React.FC<EssayGradingPanelProps> = ({
         {savedAiEval && (
           <div className="space-y-2.5 animate-fade-in">
             <div className={cn(
-              'p-3 rounded-lg font-extrabold text-xs flex flex-wrap items-center justify-between gap-2',
+              'p-3 rounded-lg font-semibold text-xs flex flex-wrap items-center justify-between gap-2',
               savedAiEval.isCorrect
                 ? 'bg-emerald-500/10 text-emerald-700 dark:text-emerald-300 border border-emerald-500/20'
                 : 'bg-amber-500/10 text-amber-700 dark:text-amber-300 border border-amber-500/20'

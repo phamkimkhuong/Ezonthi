@@ -33,7 +33,7 @@ import {
   XCircle,
   X,
   AlertTriangle,
-  Sparkles,
+  Bot,
   ArrowRight,
   ArrowLeft,
   RotateCcw,
@@ -277,7 +277,7 @@ export const ExamResultView: React.FC<ExamResultViewProps> = ({
               <span>•</span>
               <span className="text-foreground truncate">{currentExam?.title || 'Đề thi thử'}</span>
             </div>
-            <h1 className="text-2xl sm:text-3xl font-black text-foreground tracking-tight flex items-center gap-2">
+            <h1 className="text-2xl sm:text-3xl font-bold text-foreground tracking-tight flex items-center gap-2">
               <Award className="w-6 h-6 text-primary shrink-0" />
               Báo cáo kết quả bài thi
             </h1>
@@ -344,10 +344,10 @@ export const ExamResultView: React.FC<ExamResultViewProps> = ({
 
           <div className="space-y-4 relative z-10">
             <div className="flex items-center justify-between gap-2">
-              <span className="text-[10px] font-extrabold uppercase tracking-wider text-muted-foreground bg-secondary px-2.5 py-1 rounded-md">
+              <span className="text-[10px] font-semibold uppercase tracking-wider text-muted-foreground bg-secondary px-2.5 py-1 rounded-md">
                 {currentExam?.focus === 'theory' ? 'Báo cáo Lý thuyết' : 'Thi thử Chuẩn định dạng'}
               </span>
-              <span className={cn("text-[11px] font-extrabold px-2.5 py-1 rounded-full border flex items-center gap-1.5", performance.badgeClass)}>
+              <span className={cn("text-[11px] font-semibold px-2.5 py-1 rounded-full border flex items-center gap-1.5", performance.badgeClass)}>
                 <span className={cn("w-1.5 h-1.5 rounded-full", performance.dotColor)} />
                 {performance.label}
               </span>
@@ -358,7 +358,7 @@ export const ExamResultView: React.FC<ExamResultViewProps> = ({
                 Điểm tổng kết
               </span>
               <div className="flex items-baseline gap-2">
-                <span className="text-5xl sm:text-6xl font-black text-foreground tracking-tight">
+                <span className="text-5xl sm:text-6xl font-bold text-foreground tracking-tight">
                   {hasPending || isCustomScale ? earnedClean : finalScore}
                 </span>
                 <span className="text-base sm:text-lg font-bold text-muted-foreground">
@@ -382,7 +382,7 @@ export const ExamResultView: React.FC<ExamResultViewProps> = ({
                       setResultActiveTab('review');
                       setReviewFilter('pending');
                     }}
-                    className="text-[11px] font-black text-amber-900 dark:text-amber-200 underline cursor-pointer shrink-0"
+                    className="text-[11px] font-bold text-amber-900 dark:text-amber-200 underline cursor-pointer shrink-0"
                   >
                     Chấm tự luận ngay →
                   </button>
@@ -412,7 +412,7 @@ export const ExamResultView: React.FC<ExamResultViewProps> = ({
               </div>
             </div>
             <div className="my-2">
-              <span className="text-3xl sm:text-4xl font-black text-foreground tracking-tight">{accuracyPercent}%</span>
+              <span className="text-3xl sm:text-4xl font-bold text-foreground tracking-tight">{accuracyPercent}%</span>
               <div className="mt-2 h-2 rounded-full bg-secondary overflow-hidden">
                 <div
                   className={cn(
@@ -438,10 +438,10 @@ export const ExamResultView: React.FC<ExamResultViewProps> = ({
             </div>
             <div className="my-2">
               <div className="flex items-baseline gap-2">
-                <span className="text-2xl sm:text-3xl font-black text-emerald-600 dark:text-emerald-400">{examResult.correctCount}</span>
+                <span className="text-2xl sm:text-3xl font-bold text-emerald-600 dark:text-emerald-400">{examResult.correctCount}</span>
                 <span className="text-xs font-bold text-muted-foreground">Đúng</span>
                 <span className="text-lg font-bold text-muted-foreground/40">/</span>
-                <span className="text-2xl sm:text-3xl font-black text-rose-500">{incorrectCount}</span>
+                <span className="text-2xl sm:text-3xl font-bold text-rose-500">{incorrectCount}</span>
                 <span className="text-xs font-bold text-muted-foreground">Sai</span>
               </div>
             </div>
@@ -459,7 +459,7 @@ export const ExamResultView: React.FC<ExamResultViewProps> = ({
               </div>
             </div>
             <div className="my-2">
-              <span className="text-3xl sm:text-4xl font-black text-foreground tracking-tight">
+              <span className="text-3xl sm:text-4xl font-bold text-foreground tracking-tight">
                 {formatTime(examResult.timeSpent)}
               </span>
             </div>
@@ -477,7 +477,7 @@ export const ExamResultView: React.FC<ExamResultViewProps> = ({
               </div>
             </div>
             <div className="my-2">
-              <span className="text-3xl sm:text-4xl font-black text-foreground tracking-tight">
+              <span className="text-3xl sm:text-4xl font-bold text-foreground tracking-tight">
                 {avgPaceSeconds}s
               </span>
               <span className="text-xs font-bold text-muted-foreground ml-1">/ câu</span>
@@ -497,7 +497,7 @@ export const ExamResultView: React.FC<ExamResultViewProps> = ({
           className={cn(
             "pb-3 text-sm font-bold flex items-center gap-2 border-b-2 transition-all cursor-pointer",
             resultActiveTab === 'overview'
-              ? "border-primary text-primary font-black"
+              ? "border-primary text-primary font-bold"
               : "border-transparent text-muted-foreground hover:text-foreground"
           )}
         >
@@ -510,7 +510,7 @@ export const ExamResultView: React.FC<ExamResultViewProps> = ({
           className={cn(
             "pb-3 text-sm font-bold flex items-center gap-2 border-b-2 transition-all cursor-pointer",
             resultActiveTab === 'review'
-              ? "border-primary text-primary font-black"
+              ? "border-primary text-primary font-bold"
               : "border-transparent text-muted-foreground hover:text-foreground"
           )}
         >
@@ -527,7 +527,7 @@ export const ExamResultView: React.FC<ExamResultViewProps> = ({
         <div className="space-y-6">
           {/* Nhận xét năng lực */}
           <div className="bg-card border border-border/80 rounded-2xl p-5 shadow-sm space-y-2">
-            <span className="font-extrabold text-xs text-foreground flex items-center gap-1.5 uppercase tracking-wider">
+            <span className="font-semibold text-xs text-foreground flex items-center gap-1.5 uppercase tracking-wider">
               <Zap size={14} className="text-amber-500" /> Nhận xét năng lực chuyên sâu
             </span>
             <p className="text-xs sm:text-sm text-muted-foreground font-normal leading-relaxed">
@@ -539,7 +539,7 @@ export const ExamResultView: React.FC<ExamResultViewProps> = ({
           {analysis.length > 0 && (
             <div className="space-y-3.5">
               <div>
-                <h3 className="font-extrabold text-sm text-foreground flex items-center gap-1.5">
+                <h3 className="font-semibold text-sm text-foreground flex items-center gap-1.5">
                   <TrendingUp size={16} className="text-primary" /> Phân tích chi tiết theo dạng bài:
                 </h3>
                 <p className="mt-0.5 text-[11px] text-muted-foreground font-normal">
@@ -564,7 +564,7 @@ export const ExamResultView: React.FC<ExamResultViewProps> = ({
                     >
                       <div className="space-y-1 min-w-0 flex-1">
                         <div className="flex items-center gap-2">
-                          <h4 className="font-extrabold text-xs text-foreground truncate">{item.name}</h4>
+                          <h4 className="font-semibold text-xs text-foreground truncate">{item.name}</h4>
                           {isWeak && (
                             <span className="text-[8px] bg-rose-100 dark:bg-rose-950 text-rose-600 dark:text-rose-400 font-bold px-2 py-0.5 rounded-full uppercase tracking-wider shrink-0">
                               Yếu
@@ -586,7 +586,7 @@ export const ExamResultView: React.FC<ExamResultViewProps> = ({
                           Ôn luyện <ArrowRight size={11} className="ml-1" />
                         </Button>
                       ) : (
-                        <span className="text-xs text-emerald-500 font-extrabold flex items-center gap-1 shrink-0">
+                        <span className="text-xs text-emerald-500 font-semibold flex items-center gap-1 shrink-0">
                           <CheckCircle size={14} /> Đã làm chủ
                         </span>
                       )}
@@ -601,7 +601,7 @@ export const ExamResultView: React.FC<ExamResultViewProps> = ({
           {currentExam?.focus === 'theory' && topicAnalysis.length > 1 && (
             <div className="space-y-3.5">
               <div>
-                <h3 className="font-extrabold text-sm text-foreground flex items-center gap-1.5">
+                <h3 className="font-semibold text-sm text-foreground flex items-center gap-1.5">
                   <BookOpen size={16} className="text-primary" /> Bản đồ ghi nhớ theo chuyên đề:
                 </h3>
                 <p className="mt-0.5 text-[11px] text-muted-foreground font-normal">
@@ -615,12 +615,12 @@ export const ExamResultView: React.FC<ExamResultViewProps> = ({
                     <div key={item.topicId} className={`rounded-xl border p-4 ${isWeak ? 'border-rose-500/20 bg-rose-500/5' : 'border-border/80 bg-card'}`}>
                       <div className="flex items-start justify-between gap-3">
                         <div className="min-w-0">
-                          <p className="truncate text-xs font-extrabold text-foreground">{item.title}</p>
+                          <p className="truncate text-xs font-semibold text-foreground">{item.title}</p>
                           <p className="mt-1 text-[10px] font-semibold text-muted-foreground">
                             Đạt {Math.round(item.earned * 10) / 10} / {Math.round(item.maximum * 10) / 10} điểm
                           </p>
                         </div>
-                        <span className={`text-xs font-black ${isWeak ? 'text-rose-500' : 'text-emerald-500'}`}>{item.percent}%</span>
+                        <span className={`text-xs font-bold ${isWeak ? 'text-rose-500' : 'text-emerald-500'}`}>{item.percent}%</span>
                       </div>
                       <div className="mt-2.5 h-1.5 overflow-hidden rounded-full bg-secondary">
                         <div className={`h-full rounded-full ${isWeak ? 'bg-rose-500' : 'bg-emerald-500'}`} style={{ width: `${item.percent}%` }} />
@@ -689,7 +689,7 @@ export const ExamResultView: React.FC<ExamResultViewProps> = ({
                       }
                     }}
                     className={cn(
-                      "w-8 h-8 rounded-lg text-xs font-black border flex items-center justify-center transition-all cursor-pointer hover:scale-110 active:scale-95",
+                      "w-8 h-8 rounded-lg text-xs font-bold border flex items-center justify-center transition-all cursor-pointer hover:scale-110 active:scale-95",
                       statusClass
                     )}
                     title={`Câu ${idx + 1}: ${isPending ? 'Chờ chấm Tự luận' : isCorrect ? 'Đúng' : isPartiallyCorrect ? 'Đúng một phần' : 'Sai'}`}
@@ -800,7 +800,7 @@ export const ExamResultView: React.FC<ExamResultViewProps> = ({
                       className="rounded-2xl border border-primary/20 bg-primary/[0.02] p-5 sm:p-6 shadow-2xs space-y-3.5"
                     >
                       <div className="flex items-center justify-between pb-2.5 border-b border-border/50">
-                        <span className="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-lg bg-primary/10 text-primary text-xs font-black uppercase tracking-wider">
+                        <span className="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-lg bg-primary/10 text-primary text-xs font-bold uppercase tracking-wider">
                           {isAudioShared ? <Volume2 size={13} /> : <BookOpen size={13} />}
                           {isAudioShared ? `Ngữ liệu bài nghe · Câu ${firstNum} – Câu ${lastNum}` : `Ngữ liệu bài đọc · Câu ${firstNum} – Câu ${lastNum}`}
                         </span>
@@ -819,7 +819,7 @@ export const ExamResultView: React.FC<ExamResultViewProps> = ({
                         )}
                       </div>
                       {q.stimulus.title && (
-                        <h4 className="text-center font-black text-sm sm:text-base uppercase tracking-wide text-foreground">
+                        <h4 className="text-center font-bold text-sm sm:text-base uppercase tracking-wide text-foreground">
                           {q.stimulus.title}
                         </h4>
                       )}
@@ -842,7 +842,7 @@ export const ExamResultView: React.FC<ExamResultViewProps> = ({
                   >
                     <div className="flex items-center justify-between gap-2 pb-2 border-b border-border/40">
                       <div className="flex items-center gap-2">
-                        <span className="text-xs font-black text-foreground">
+                        <span className="text-xs font-bold text-foreground">
                           Câu {globalIdx + 1}
                         </span>
                         {q.questionTypeId && (
@@ -878,7 +878,7 @@ export const ExamResultView: React.FC<ExamResultViewProps> = ({
                             <AlertTriangle size={11} /> Chờ Barem/AI · {attempt?.maxPoints ?? q.points ?? 1}đ
                           </span>
                         ) : isOpenEnded ? (
-                          <span className="text-[10px] bg-purple-100 dark:bg-purple-950 text-purple-700 dark:text-purple-300 font-bold px-2.5 py-0.5 rounded-full uppercase tracking-wider flex items-center gap-1">
+                          <span className="text-[10px] bg-blue-100 dark:bg-blue-950 text-blue-800 dark:text-blue-300 font-semibold px-2.5 py-0.5 rounded-md uppercase tracking-wider flex items-center gap-1">
                             <CheckCircle size={11} /> {attempt?.gradingMode === 'ai' ? 'AI chấm' : 'Tự chấm'} · {Math.round((attempt?.earnedPoints ?? 0) * 100) / 100}/{attempt?.maxPoints ?? q.points ?? 1}đ
                           </span>
                         ) : isCorrect ? (
@@ -925,12 +925,12 @@ export const ExamResultView: React.FC<ExamResultViewProps> = ({
                             >
                               <span className="flex-1"><LatexRenderer text={`${optLetter}. ${optText}`} /></span>
                               {isCorrectOpt && (
-                                <span className="text-[10px] bg-emerald-100 dark:bg-emerald-950 text-emerald-700 dark:text-emerald-300 px-2 py-0.5 rounded-full font-extrabold uppercase shrink-0 ml-2">
+                                <span className="text-[10px] bg-emerald-100 dark:bg-emerald-950 text-emerald-700 dark:text-emerald-300 px-2 py-0.5 rounded-full font-semibold uppercase shrink-0 ml-2">
                                   Đáp án đúng
                                 </span>
                               )}
                               {isUserSelected && !isCorrectOpt && (
-                                <span className="text-[10px] bg-rose-100 dark:bg-rose-950 text-rose-700 dark:text-rose-300 px-2 py-0.5 rounded-full font-extrabold uppercase shrink-0 ml-2">
+                                <span className="text-[10px] bg-rose-100 dark:bg-rose-950 text-rose-700 dark:text-rose-300 px-2 py-0.5 rounded-full font-semibold uppercase shrink-0 ml-2">
                                   Bạn chọn
                                 </span>
                               )}
@@ -985,7 +985,7 @@ export const ExamResultView: React.FC<ExamResultViewProps> = ({
                                       <LatexRenderer text={field.label} />
                                     </span>
                                     <span className={cn(
-                                      'text-[10px] font-black px-2 py-0.5 rounded-full shrink-0',
+                                      'text-[10px] font-bold px-2 py-0.5 rounded-full shrink-0',
                                       part?.isCorrect
                                         ? 'bg-emerald-500/15 text-emerald-700 dark:text-emerald-300'
                                         : 'bg-rose-500/15 text-rose-700 dark:text-rose-300'
@@ -1044,7 +1044,7 @@ export const ExamResultView: React.FC<ExamResultViewProps> = ({
                               className="block relative group overflow-hidden rounded-xl border border-border/60 bg-secondary hover:border-primary/50 transition-all shadow-xs"
                             >
                               <img src={img.downloadUrl} alt="Ảnh bài làm" className="h-24 w-auto object-cover transition-transform duration-300 group-hover:scale-105" />
-                              <span className="absolute inset-0 bg-black/40 opacity-0 group-hover:opacity-100 transition-opacity duration-200 flex items-center justify-center text-[10px] text-white font-extrabold">Xem ảnh lớn</span>
+                              <span className="absolute inset-0 bg-black/40 opacity-0 group-hover:opacity-100 transition-opacity duration-200 flex items-center justify-center text-[10px] text-white font-semibold">Xem ảnh lớn</span>
                             </a>
                           ))}
                         </div>
@@ -1053,10 +1053,10 @@ export const ExamResultView: React.FC<ExamResultViewProps> = ({
 
                     {/* Legacy AI Grading assistant (for non-open-ended items with uploaded images or math) */}
                     {!isOpenEnded && (selectedSubject === 'math' || (attempt?.proofImages && attempt.proofImages.length > 0)) && (
-                      <div className="mt-4 p-4 rounded-xl border border-purple-500/15 bg-purple-500/5 space-y-3">
+                      <div className="mt-4 p-4 rounded-xl border border-primary/20 bg-primary/[0.04] space-y-3">
                         <div className="flex items-center justify-between gap-4">
-                          <div className="flex items-center gap-1.5 text-xs font-black text-purple-600 dark:text-purple-400">
-                            <Sparkles size={16} className="animate-pulse" />
+                          <div className="flex items-center gap-1.5 text-xs font-semibold text-primary">
+                            <Bot size={16} />
                             <span>Trợ lý AI chấm bài tự động (Gemini)</span>
                           </div>
 
@@ -1064,7 +1064,7 @@ export const ExamResultView: React.FC<ExamResultViewProps> = ({
                             <Button
                               onClick={() => handleRequestAiGrading(q, attempt)}
                               disabled={aiLoading[q.id] || !hasSubmitted}
-                              className="h-7 text-[10px] font-black bg-purple-600 hover:bg-purple-700 text-white gap-1 px-3.5 rounded-lg active:scale-[0.98] transition-all shadow-xs border-none shrink-0 cursor-pointer"
+                              className="h-7 text-[10px] font-semibold bg-primary hover:bg-primary/90 text-primary-foreground gap-1 px-3.5 rounded-lg transition-colors border-none shrink-0 cursor-pointer"
                             >
                               {aiLoading[q.id] ? (
                                 <>
@@ -1073,7 +1073,7 @@ export const ExamResultView: React.FC<ExamResultViewProps> = ({
                                 </>
                               ) : (
                                 <>
-                                  <Sparkles size={12} />
+                                  <Bot size={12} />
                                   <span>Xem AI chấm bài</span>
                                 </>
                               )}
@@ -1083,15 +1083,15 @@ export const ExamResultView: React.FC<ExamResultViewProps> = ({
 
                         {aiFeedback[q.id] ? (
                           <div className="space-y-2 text-xs animate-fade-in font-semibold text-muted-foreground">
-                            <div className={`p-2.5 rounded-lg font-extrabold flex items-center gap-1.5 ${aiFeedback[q.id].isCorrect
+                            <div className={`p-2.5 rounded-lg font-semibold flex items-center gap-1.5 ${aiFeedback[q.id].isCorrect
                               ? 'bg-emerald-100/50 dark:bg-emerald-950/20 text-emerald-600 dark:text-emerald-400'
                               : 'bg-rose-100/50 dark:bg-rose-950/20 text-rose-600 dark:text-rose-400'
                               }`}>
                               {aiFeedback[q.id].isCorrect ? '✅ Đạt yêu cầu' : '⚠️ Chưa đạt yêu cầu'}
                               <span className="text-[10px] opacity-75 font-normal">| Điểm số đề xuất:</span>
-                              <span className="underline font-black text-foreground">{aiFeedback[q.id].score} / 10 điểm</span>
+                              <span className="underline font-bold text-foreground">{aiFeedback[q.id].score} / 10 điểm</span>
                             </div>
-                            <div className="p-3 bg-white/50 dark:bg-slate-900/60 rounded-lg border border-purple-500/5 text-[11px] leading-relaxed text-foreground/90 font-medium">
+                            <div className="p-3 bg-card rounded-lg border border-border text-[11px] leading-relaxed text-foreground/90 font-medium">
                               <LatexRenderer text={aiFeedback[q.id].feedback} />
                             </div>
                           </div>
@@ -1127,16 +1127,16 @@ export const ExamResultView: React.FC<ExamResultViewProps> = ({
                           <div className="mt-3 p-4 bg-primary/5 rounded-xl border border-primary/10 space-y-4 text-xs leading-relaxed animate-fade-in text-muted-foreground font-semibold">
                             {solution.translation && (
                               <div className="space-y-1">
-                                <h5 className="font-extrabold text-foreground">Dịch nghĩa / yêu cầu câu hỏi:</h5>
+                                <h5 className="font-semibold text-foreground">Dịch nghĩa / yêu cầu câu hỏi:</h5>
                                 <p className="text-[11px] text-muted-foreground">{solution.translation}</p>
                               </div>
                             )}
 
                             <div className="space-y-3">
-                              <h5 className="font-extrabold text-foreground">Các bước giải chi tiết:</h5>
+                              <h5 className="font-semibold text-foreground">Các bước giải chi tiết:</h5>
                               {solution.detailedSteps.map(step => (
                                 <div key={step.order} className="pl-3 border-l-2 border-primary/40 space-y-1">
-                                  <div className="font-extrabold text-foreground">
+                                  <div className="font-semibold text-foreground">
                                     Bước {step.order}: {step.title}
                                   </div>
                                   <div className="text-[11px] whitespace-pre-line">
@@ -1158,15 +1158,15 @@ export const ExamResultView: React.FC<ExamResultViewProps> = ({
 
                             {solution.commonMistakes && solution.commonMistakes.length > 0 && (
                               <div className="space-y-1 bg-rose-500/5 border border-rose-500/10 p-3 rounded-lg text-rose-700 dark:text-rose-400">
-                                <h5 className="font-extrabold flex items-center gap-1"><AlertTriangle size={12} /> Lỗi sai thường gặp:</h5>
+                                <h5 className="font-semibold flex items-center gap-1"><AlertTriangle size={12} /> Lỗi sai thường gặp:</h5>
                                 <ul className="list-disc pl-4 space-y-0.5 text-[11px]">
                                   {solution.commonMistakes.map((m, i) => <li key={i}>{m}</li>)}
                                 </ul>
                               </div>
                             )}
                             {solution.reviewSuggestions && solution.reviewSuggestions.length > 0 && (
-                              <div className="space-y-1 bg-indigo-500/5 border border-indigo-500/10 p-3 rounded-lg text-indigo-700 dark:text-indigo-400">
-                                <h5 className="font-extrabold">Cần ôn lại:</h5>
+                              <div className="space-y-1 bg-sky-500/[0.06] border border-sky-500/20 p-3 rounded-lg text-sky-800 dark:text-sky-300">
+                                <h5 className="font-semibold">Cần ôn lại:</h5>
                                 <ul className="list-disc pl-4 space-y-0.5 text-[11px]">
                                   {solution.reviewSuggestions.map((suggestion, index) => (
                                     <li key={index}>{suggestion}</li>
@@ -1193,7 +1193,7 @@ export const ExamResultView: React.FC<ExamResultViewProps> = ({
             <MessageCircle size={18} />
           </div>
           <div className="min-w-0">
-            <p className="text-xs font-extrabold text-foreground">
+            <p className="text-xs font-semibold text-foreground">
               Cần hỏi đáp câu khó trong đề hoặc trao đổi cách làm nhanh?
             </p>
             <p className="text-[11px] text-muted-foreground font-medium truncate">
@@ -1205,7 +1205,7 @@ export const ExamResultView: React.FC<ExamResultViewProps> = ({
           href={ZALO_COMMUNITY_URL}
           target="_blank"
           rel="noopener noreferrer"
-          className="inline-flex items-center justify-center gap-1.5 rounded-xl bg-sky-600 hover:bg-sky-700 text-white px-4 py-2 text-xs font-extrabold transition-all shrink-0 shadow-xs active:scale-95"
+          className="inline-flex items-center justify-center gap-1.5 rounded-xl bg-sky-600 hover:bg-sky-700 text-white px-4 py-2 text-xs font-semibold transition-all shrink-0 shadow-xs active:scale-95"
         >
           <span>Tham gia Nhóm Zalo</span>
           <ExternalLink size={12} />

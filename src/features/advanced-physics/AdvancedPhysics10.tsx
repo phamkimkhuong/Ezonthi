@@ -360,7 +360,7 @@ export const AdvancedPracticePage: React.FC<{ config: AdvancedPracticeConfig }> 
           <div className="w-16 h-16 mx-auto rounded-2xl bg-amber-500/10 text-amber-600 flex items-center justify-center">
             <Target size={34} />
           </div>
-          <h1 className="text-2xl font-black">Chuyên đề này dành cho {config.subjectLabel}</h1>
+          <h1 className="text-2xl font-bold">Chuyên đề này dành cho {config.subjectLabel}</h1>
           <p className="text-sm text-muted-foreground font-semibold">Hãy chọn “{config.contextLabel}” trong thanh môn học để mở ngân hàng bài nâng cao.</p>
           <Button onClick={() => navigate(ROUTES.ROADMAP)}>Về lộ trình học</Button>
         </div>
@@ -379,7 +379,7 @@ export const AdvancedPracticePage: React.FC<{ config: AdvancedPracticeConfig }> 
         {!user && (
           <div className="bg-primary/7 border border-primary/20 border-l-4 border-l-primary rounded-xl p-4 sm:p-5 flex flex-col md:flex-row items-center justify-between gap-4 w-full mx-auto">
             <div className="space-y-1 text-left">
-              <h3 className="text-sm font-black text-foreground">Bạn đang xem chuyên đề nâng cao ở chế độ xem thử</h3>
+              <h3 className="text-sm font-bold text-foreground">Bạn đang xem chuyên đề nâng cao ở chế độ xem thử</h3>
               <p className="text-[11px] text-muted-foreground font-semibold">
                 Kết quả làm bài và bài tâm đắc được lưu tạm trên máy. Đăng nhập tài khoản để đồng bộ tiến trình học tập lên đám mây.
               </p>
@@ -403,18 +403,18 @@ export const AdvancedPracticePage: React.FC<{ config: AdvancedPracticeConfig }> 
           <div className="absolute -right-14 -top-16 w-52 h-52 rounded-full bg-cyan-400/10 blur-3xl" />
           <div className="relative grid lg:grid-cols-[1fr_auto] gap-7 items-end">
             <div className="space-y-4">
-              <div className="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-slate-950 text-white dark:bg-cyan-300 dark:text-slate-950 text-[11px] font-black uppercase tracking-[0.14em]">
+              <div className="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-slate-950 text-white dark:bg-cyan-300 dark:text-slate-950 text-[11px] font-bold uppercase tracking-[0.14em]">
                 <Trophy size={14} /> HSG · Olympic · Trường chuyên
               </div>
               <div>
-                <h1 className="text-3xl sm:text-4xl font-black tracking-tight text-slate-950 dark:text-white">{config.title}</h1>
+                <h1 className="text-3xl sm:text-4xl font-bold tracking-tight text-slate-950 dark:text-white">{config.title}</h1>
                 <p className="mt-3 max-w-3xl text-sm sm:text-base font-semibold leading-7 text-slate-600 dark:text-slate-300">
                   {config.heroDescription}
                 </p>
               </div>
               <div className="flex flex-wrap gap-2">
                 {(['hard', 'very_hard', 'extreme'] as AdvancedLevel[]).map(level => (
-                  <span key={level} className={cn('px-3 py-1.5 rounded-full border text-xs font-black', levelStyle[level])}>
+                  <span key={level} className={cn('px-3 py-1.5 rounded-full border text-xs font-bold', levelStyle[level])}>
                     {levelLabel[level]}: {config.questions.filter(question => question.advancedLevel === level).length} câu
                   </span>
                 ))}
@@ -433,8 +433,8 @@ export const AdvancedPracticePage: React.FC<{ config: AdvancedPracticeConfig }> 
         <section className="space-y-4">
           <div className="flex items-end justify-between gap-4">
             <div>
-              <p className="text-xs font-black uppercase tracking-[0.14em] text-cyan-700 dark:text-cyan-300">Chọn chiến trường</p>
-              <h2 className="mt-1 text-2xl font-black">{config.topics.length} mảng bài tập nâng cao</h2>
+              <p className="text-xs font-bold uppercase tracking-[0.14em] text-cyan-700 dark:text-cyan-300">Chọn chiến trường</p>
+              <h2 className="mt-1 text-2xl font-bold">{config.topics.length} mảng bài tập nâng cao</h2>
             </div>
             {totalCompleted > 0 && (
               <button onClick={clearProgress} className="text-xs font-bold text-muted-foreground hover:text-rose-600 flex items-center gap-1.5 cursor-pointer">
@@ -456,24 +456,24 @@ export const AdvancedPracticePage: React.FC<{ config: AdvancedPracticeConfig }> 
                   className="group text-left p-5 rounded-2xl border border-border/70 bg-card hover:border-cyan-600/40 hover:shadow-lg hover:shadow-cyan-950/5 transition-all cursor-pointer"
                 >
                   <div className="flex items-start justify-between gap-4">
-                    <span className="w-10 h-10 rounded-xl bg-slate-950 text-white dark:bg-cyan-300 dark:text-slate-950 flex items-center justify-center font-black text-sm">{String(index + 1).padStart(2, '0')}</span>
-                    <span className="text-[11px] font-black text-muted-foreground">{completed}/{questions.length} câu</span>
+                    <span className="w-10 h-10 rounded-xl bg-slate-950 text-white dark:bg-cyan-300 dark:text-slate-950 flex items-center justify-center font-bold text-sm">{String(index + 1).padStart(2, '0')}</span>
+                    <span className="text-[11px] font-bold text-muted-foreground">{completed}/{questions.length} câu</span>
                   </div>
-                  <h3 className="mt-4 text-base font-black group-hover:text-cyan-700 dark:group-hover:text-cyan-300 transition-colors">{topic.title}</h3>
+                  <h3 className="mt-4 text-base font-bold group-hover:text-cyan-700 dark:group-hover:text-cyan-300 transition-colors">{topic.title}</h3>
                   <p className="mt-2 text-xs font-semibold leading-5 text-muted-foreground min-h-10">{topic.description}</p>
                   <div className="mt-4 flex flex-wrap gap-1.5">
                     {topic.focus.map(item => <span key={item} className="px-2 py-1 bg-secondary/70 rounded-md text-[10px] font-bold text-muted-foreground">{item}</span>)}
                   </div>
                   <div className="mt-5 pt-4 border-t border-border/50 flex items-center justify-between">
                     <div className="flex items-center gap-2">
-                      <span className="text-xs font-black text-emerald-700 dark:text-emerald-300">{correct} đúng</span>
+                      <span className="text-xs font-bold text-emerald-700 dark:text-emerald-300">{correct} đúng</span>
                       {topicBookmarkCount > 0 && (
-                        <span className="inline-flex items-center gap-1 text-[11px] font-black text-amber-700 dark:text-amber-300 bg-amber-500/10 px-2 py-0.5 rounded-md border border-amber-500/25">
+                        <span className="inline-flex items-center gap-1 text-[11px] font-bold text-amber-700 dark:text-amber-300 bg-amber-500/10 px-2 py-0.5 rounded-md border border-amber-500/25">
                           <Bookmark size={11} className="fill-amber-500 text-amber-500" /> {topicBookmarkCount}
                         </span>
                       )}
                     </div>
-                    <span className="inline-flex items-center gap-1 text-xs font-black text-cyan-700 dark:text-cyan-300">Vào làm <ChevronRight size={14} /></span>
+                    <span className="inline-flex items-center gap-1 text-xs font-bold text-cyan-700 dark:text-cyan-300">Vào làm <ChevronRight size={14} /></span>
                   </div>
                 </button>
               );
@@ -506,7 +506,7 @@ export const AdvancedPracticePage: React.FC<{ config: AdvancedPracticeConfig }> 
       {!user && (
         <div className="bg-primary/7 border border-primary/20 border-l-4 border-l-primary rounded-xl p-4 sm:p-5 flex flex-col md:flex-row items-center justify-between gap-4 w-full mx-auto">
           <div className="space-y-1 text-left">
-            <h3 className="text-sm font-black text-foreground">Bạn đang luyện tập chuyên đề ở chế độ xem thử</h3>
+            <h3 className="text-sm font-bold text-foreground">Bạn đang luyện tập chuyên đề ở chế độ xem thử</h3>
             <p className="text-[11px] text-muted-foreground font-semibold">
               Kết quả làm bài và bài tâm đắc được lưu tạm trên máy. Đăng nhập tài khoản để đồng bộ điểm số lên đám mây và bảo toàn tiến trình học tập.
             </p>
@@ -539,23 +539,23 @@ export const AdvancedPracticePage: React.FC<{ config: AdvancedPracticeConfig }> 
               <ArrowLeft size={15} /> Tất cả chuyên đề
             </Button>
             <div className="min-w-0">
-              <span className="text-[10px] font-black uppercase tracking-wider text-cyan-700 dark:text-cyan-300 block">
+              <span className="text-[10px] font-bold uppercase tracking-wider text-cyan-700 dark:text-cyan-300 block">
                 {config.subjectLabel} nâng cao
               </span>
-              <h1 className="text-base sm:text-lg font-black text-foreground">
+              <h1 className="text-base sm:text-lg font-bold text-foreground">
                 {activeTopic.title}
               </h1>
             </div>
           </div>
 
           <div className="flex items-center gap-2">
-            <div className="flex items-center gap-2 bg-secondary/50 px-3 py-1.5 rounded-xl border border-border/50 text-xs font-black">
+            <div className="flex items-center gap-2 bg-secondary/50 px-3 py-1.5 rounded-xl border border-border/50 text-xs font-bold">
               <span className="text-muted-foreground font-semibold">Tiến độ:</span>
               <span className="text-foreground">{topicCompletedCount}/{topicQuestions.length}</span>
               <span className="text-emerald-700 dark:text-emerald-400">({topicCorrectCount} đúng)</span>
             </div>
             {bookmarkedInTopicCount > 0 && (
-              <div className="flex items-center gap-1.5 bg-amber-500/10 text-amber-700 dark:text-amber-300 border border-amber-500/20 px-3 py-1.5 rounded-xl text-xs font-black">
+              <div className="flex items-center gap-1.5 bg-amber-500/10 text-amber-700 dark:text-amber-300 border border-amber-500/20 px-3 py-1.5 rounded-xl text-xs font-bold">
                 <Bookmark size={13} className="fill-amber-500 text-amber-500" />
                 <span>{bookmarkedInTopicCount} tâm đắc</span>
               </div>
@@ -570,7 +570,7 @@ export const AdvancedPracticePage: React.FC<{ config: AdvancedPracticeConfig }> 
                 type="button"
                 onClick={() => setIsBookmarkOnlyFilter(false)}
                 className={cn(
-                  'px-3 py-1 rounded-lg text-xs font-black transition-all cursor-pointer',
+                  'px-3 py-1 rounded-lg text-xs font-bold transition-all cursor-pointer',
                   !isBookmarkOnlyFilter
                     ? 'bg-slate-950 text-white dark:bg-cyan-300 dark:text-slate-950 shadow-xs'
                     : 'text-muted-foreground hover:text-foreground'
@@ -582,7 +582,7 @@ export const AdvancedPracticePage: React.FC<{ config: AdvancedPracticeConfig }> 
                 type="button"
                 onClick={() => setIsBookmarkOnlyFilter(true)}
                 className={cn(
-                  'px-3 py-1 rounded-lg text-xs font-black transition-all flex items-center gap-1.5 cursor-pointer',
+                  'px-3 py-1 rounded-lg text-xs font-bold transition-all flex items-center gap-1.5 cursor-pointer',
                   isBookmarkOnlyFilter
                     ? 'bg-amber-500 text-slate-950 shadow-xs'
                     : 'text-muted-foreground hover:text-amber-600 dark:hover:text-amber-400'
@@ -613,7 +613,7 @@ export const AdvancedPracticePage: React.FC<{ config: AdvancedPracticeConfig }> 
                     key={question.id}
                     onClick={() => moveToQuestion(originalIndex)}
                     className={cn(
-                      'relative h-8.5 rounded-lg border text-xs font-black transition-all flex items-center justify-center cursor-pointer',
+                      'relative h-8.5 rounded-lg border text-xs font-bold transition-all flex items-center justify-center cursor-pointer',
                       isCurrent
                         ? 'bg-slate-950 text-white border-slate-950 dark:bg-cyan-300 dark:text-slate-950 dark:border-cyan-300 ring-2 ring-cyan-500/25 shadow-sm'
                         : attempt?.isCorrect
@@ -633,7 +633,7 @@ export const AdvancedPracticePage: React.FC<{ config: AdvancedPracticeConfig }> 
             </div>
           ) : (
             <div className="py-4 px-3 rounded-xl bg-secondary/30 border border-border/50 text-center text-xs font-semibold text-muted-foreground">
-              Chưa có bài nào được lưu tâm đắc trong chuyên đề này. Bấm vào nút <span className="font-black text-foreground">"Lưu bài hay"</span> ở câu hỏi bạn thích để lưu lại nhé!
+              Chưa có bài nào được lưu tâm đắc trong chuyên đề này. Bấm vào nút <span className="font-bold text-foreground">"Lưu bài hay"</span> ở câu hỏi bạn thích để lưu lại nhé!
             </div>
           )}
         </div>
@@ -644,11 +644,11 @@ export const AdvancedPracticePage: React.FC<{ config: AdvancedPracticeConfig }> 
           <div>
             <div className="px-5 py-3.5 border-b border-border/60 bg-secondary/25 flex flex-wrap items-center justify-between gap-3">
               <div className="flex items-center gap-2">
-                <span className={cn('px-2.5 py-1 rounded-full border text-[10px] font-black uppercase tracking-wider', levelStyle[currentQuestion.advancedLevel])}>
+                <span className={cn('px-2.5 py-1 rounded-full border text-[10px] font-bold uppercase tracking-wider', levelStyle[currentQuestion.advancedLevel])}>
                   {levelLabel[currentQuestion.advancedLevel]}
                 </span>
                 {currentQuestion.problemLength !== 'compact' && (
-                  <span className="px-2.5 py-1 rounded-full border border-violet-500/20 bg-violet-500/10 text-[10px] font-black uppercase tracking-wider text-violet-700 dark:text-violet-300">
+                  <span className="px-2.5 py-1 rounded-full border border-sky-500/20 bg-sky-500/10 text-[10px] font-bold uppercase tracking-wider text-sky-700 dark:text-sky-300">
                     {problemLengthLabel[currentQuestion.problemLength]}
                   </span>
                 )}
@@ -660,7 +660,7 @@ export const AdvancedPracticePage: React.FC<{ config: AdvancedPracticeConfig }> 
                   type="button"
                   onClick={() => toggleBookmark(currentQuestion.id)}
                   className={cn(
-                    'flex items-center gap-1.5 px-3 py-1 rounded-full border text-xs font-black transition-all cursor-pointer select-none',
+                    'flex items-center gap-1.5 px-3 py-1 rounded-full border text-xs font-bold transition-all cursor-pointer select-none',
                     bookmarks[currentQuestion.id]
                       ? 'bg-amber-500/15 text-amber-800 dark:text-amber-300 border-amber-500/40 shadow-xs'
                       : 'bg-secondary/70 text-muted-foreground border-border/70 hover:border-amber-500/40 hover:text-foreground'
@@ -677,7 +677,7 @@ export const AdvancedPracticePage: React.FC<{ config: AdvancedPracticeConfig }> 
                   <span>{bookmarks[currentQuestion.id] ? 'Đã lưu tâm đắc' : 'Lưu bài hay'}</span>
                 </button>
 
-                <span className="text-xs font-black text-foreground bg-secondary/80 px-2.5 py-1 rounded-lg border border-border/40">
+                <span className="text-xs font-bold text-foreground bg-secondary/80 px-2.5 py-1 rounded-lg border border-border/40">
                   Câu {currentIndex + 1} / {topicQuestions.length}
                 </span>
               </div>
@@ -710,7 +710,7 @@ export const AdvancedPracticePage: React.FC<{ config: AdvancedPracticeConfig }> 
                       )}
                     >
                       <span className={cn(
-                        'w-8 h-8 rounded-lg border flex items-center justify-center shrink-0 text-xs font-black transition-colors',
+                        'w-8 h-8 rounded-lg border flex items-center justify-center shrink-0 text-xs font-bold transition-colors',
                         !isSubmitted && selected ? 'bg-cyan-700 text-white border-cyan-700' :
                           isSubmitted && correctOption ? 'bg-emerald-600 text-white border-emerald-600' :
                             isSubmitted && selected ? 'bg-rose-600 text-white border-rose-600' : 'bg-secondary text-muted-foreground border-border/80'
@@ -743,7 +743,7 @@ export const AdvancedPracticePage: React.FC<{ config: AdvancedPracticeConfig }> 
                   onClick={submitAnswer}
                   disabled={!selectedAnswer}
                   size="lg"
-                  className="flex-1 sm:max-w-xs mx-auto bg-gradient-to-r from-cyan-600 to-blue-600 hover:from-cyan-500 hover:to-blue-500 text-white font-black shadow-md shadow-cyan-500/20 rounded-xl cursor-pointer disabled:opacity-45 disabled:cursor-not-allowed transition-all"
+                  className="flex-1 sm:max-w-xs mx-auto bg-gradient-to-r from-cyan-600 to-blue-600 hover:from-cyan-500 hover:to-blue-500 text-white font-bold shadow-md shadow-cyan-500/20 rounded-xl cursor-pointer disabled:opacity-45 disabled:cursor-not-allowed transition-all"
                 >
                   Chốt đáp án <Target size={17} className="ml-1" />
                 </Button>
@@ -763,7 +763,7 @@ export const AdvancedPracticePage: React.FC<{ config: AdvancedPracticeConfig }> 
                 <div className={cn('p-4 rounded-xl border flex items-start gap-3', isCorrect ? 'bg-emerald-500/10 border-emerald-500/30' : 'bg-rose-500/10 border-rose-500/30')}>
                   {isCorrect ? <CheckCircle2 className="text-emerald-600 shrink-0 mt-0.5" /> : <XCircle className="text-rose-600 shrink-0 mt-0.5" />}
                   <div>
-                    <p className="font-black text-sm">{isCorrect ? 'Chính xác! Làm rất tốt.' : 'Chưa chính xác.'}</p>
+                    <p className="font-bold text-sm">{isCorrect ? 'Chính xác! Làm rất tốt.' : 'Chưa chính xác.'}</p>
                     <p className="text-xs font-semibold text-muted-foreground mt-1">Đáp án đúng là <strong>{currentQuestion.correctAnswer}</strong>. Lời giải chi tiết đã được mở bên cạnh.</p>
                   </div>
                 </div>
@@ -777,7 +777,7 @@ export const AdvancedPracticePage: React.FC<{ config: AdvancedPracticeConfig }> 
                       else { setActiveTopicId(null); resetQuestionState(); }
                     }}
                     size="lg"
-                    className="flex-1 sm:max-w-xs mx-auto bg-slate-950 hover:bg-slate-800 dark:bg-cyan-300 dark:text-slate-950 font-black rounded-xl cursor-pointer"
+                    className="flex-1 sm:max-w-xs mx-auto bg-slate-950 hover:bg-slate-800 dark:bg-cyan-300 dark:text-slate-950 font-bold rounded-xl cursor-pointer"
                   >
                     {currentIndex < topicQuestions.length - 1 ? 'Câu tiếp theo' : 'Hoàn thành chuyên đề'} <ArrowRight size={15} className="ml-1" />
                   </Button>
@@ -790,12 +790,12 @@ export const AdvancedPracticePage: React.FC<{ config: AdvancedPracticeConfig }> 
         {isSubmitted && currentSolution && (
           <aside className="rounded-2xl border border-border/70 bg-card shadow-sm overflow-hidden h-fit">
             <div className="px-5 py-4 border-b border-border/60 bg-amber-500/6">
-              <p className="text-[10px] font-black uppercase tracking-[0.13em] text-amber-700 dark:text-amber-300">Lời giải sau khi nộp</p>
-              <h2 className="mt-1 font-black flex items-center gap-2"><Flame size={17} className="text-orange-600" /> Phân tích và lời giải từng bước</h2>
+              <p className="text-[10px] font-bold uppercase tracking-[0.13em] text-amber-700 dark:text-amber-300">Lời giải sau khi nộp</p>
+              <h2 className="mt-1 font-bold flex items-center gap-2"><Flame size={17} className="text-orange-600" /> Phân tích và lời giải từng bước</h2>
             </div>
             <div className="p-5 space-y-5">
               <div className="p-4 rounded-xl bg-amber-500/7 border border-amber-500/20 text-sm leading-6">
-                <h3 className="mb-1.5 text-[11px] font-black uppercase tracking-wide text-amber-800 dark:text-amber-200 flex items-center gap-1.5">
+                <h3 className="mb-1.5 text-[11px] font-bold uppercase tracking-wide text-amber-800 dark:text-amber-200 flex items-center gap-1.5">
                   <BrainCircuit size={14} /> Nhận dạng bài toán
                 </h3>
                 <div className="font-medium text-muted-foreground">
@@ -803,7 +803,7 @@ export const AdvancedPracticePage: React.FC<{ config: AdvancedPracticeConfig }> 
                 </div>
               </div>
               <div className="p-4 rounded-xl bg-cyan-500/7 border border-cyan-500/15 text-sm leading-6">
-                <h3 className="mb-1.5 text-[11px] font-black uppercase tracking-wide text-cyan-800 dark:text-cyan-200 flex items-center gap-1.5">
+                <h3 className="mb-1.5 text-[11px] font-bold uppercase tracking-wide text-cyan-800 dark:text-cyan-200 flex items-center gap-1.5">
                   <Target size={14} /> Mấu chốt riêng của câu
                 </h3>
                 <div className="font-semibold">
@@ -813,25 +813,25 @@ export const AdvancedPracticePage: React.FC<{ config: AdvancedPracticeConfig }> 
               <div className="space-y-5">
                 {currentSolution.detailedSteps.map(step => (
                   <div key={step.order} className="flex gap-3">
-                    <span className="w-7 h-7 rounded-lg bg-slate-950 text-white dark:bg-cyan-300 dark:text-slate-950 flex items-center justify-center text-[11px] font-black shrink-0">{step.order}</span>
+                    <span className="w-7 h-7 rounded-lg bg-slate-950 text-white dark:bg-cyan-300 dark:text-slate-950 flex items-center justify-center text-[11px] font-bold shrink-0">{step.order}</span>
                     <div className="min-w-0 space-y-1.5">
-                      <h3 className="text-sm font-black">{step.title}</h3>
+                      <h3 className="text-sm font-bold">{step.title}</h3>
                       <div className="text-xs font-semibold leading-5 text-muted-foreground"><LatexRenderer text={step.explanation} /></div>
                       {step.formula && <div className="p-3 rounded-lg bg-secondary/50 border border-border/50 text-sm overflow-x-auto"><LatexRenderer text={step.formula} block /></div>}
-                      {step.result && <div className="text-sm font-black text-emerald-700 dark:text-emerald-300"><LatexRenderer text={step.result} /></div>}
+                      {step.result && <div className="text-sm font-bold text-emerald-700 dark:text-emerald-300"><LatexRenderer text={step.result} /></div>}
                     </div>
                   </div>
                 ))}
               </div>
               <div className="pt-4 border-t border-border/60">
-                <h3 className="text-xs font-black text-rose-700 dark:text-rose-300">Bẫy dễ mắc</h3>
+                <h3 className="text-xs font-bold text-rose-700 dark:text-rose-300">Bẫy dễ mắc</h3>
                 <ul className="mt-2 space-y-1.5 text-xs font-semibold text-muted-foreground">
                   {currentSolution.commonMistakes.map(mistake => <li key={mistake}>• <LatexRenderer text={mistake} /></li>)}
                 </ul>
               </div>
               {currentSolution.reviewSuggestions.length > 0 && (
                 <div className="pt-4 border-t border-border/60">
-                  <h3 className="text-xs font-black text-sky-700 dark:text-sky-300">Nếu em chưa theo kịp lời giải</h3>
+                  <h3 className="text-xs font-bold text-sky-700 dark:text-sky-300">Nếu em chưa theo kịp lời giải</h3>
                   <ul className="mt-2 space-y-1.5 text-xs font-medium text-muted-foreground">
                     {currentSolution.reviewSuggestions.map(suggestion => <li key={suggestion}>• <LatexRenderer text={suggestion} /></li>)}
                   </ul>
@@ -847,8 +847,8 @@ export const AdvancedPracticePage: React.FC<{ config: AdvancedPracticeConfig }> 
 
 const StatBox: React.FC<{ label: string; value: string }> = ({ label, value }) => (
   <div className="rounded-xl border border-slate-200/70 dark:border-slate-700/70 bg-white/75 dark:bg-slate-950/50 px-3 py-3 text-center">
-    <div className="text-lg font-black text-slate-950 dark:text-white">{value}</div>
-    <div className="mt-0.5 text-[9px] font-black uppercase tracking-wider text-slate-500">{label}</div>
+    <div className="text-lg font-bold text-slate-950 dark:text-white">{value}</div>
+    <div className="mt-0.5 text-[9px] font-bold uppercase tracking-wider text-slate-500">{label}</div>
   </div>
 );
 

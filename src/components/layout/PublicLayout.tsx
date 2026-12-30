@@ -1,8 +1,7 @@
 import React, { Suspense, useEffect, useRef, useState } from 'react';
-import { ArrowRight, ChevronDown, Moon, Sun, Menu, X, Sparkles, ShieldCheck, BookOpen, Compass, MessageCircle, ExternalLink } from 'lucide-react';
+import { ArrowRight, ChevronDown, Moon, Sun, Menu, X, ShieldCheck, BookOpen, Compass, MessageCircle, ExternalLink } from 'lucide-react';
 import { Link, Outlet, useLocation } from 'react-router-dom';
 import { ZALO_COMMUNITY_URL } from '@/utils/community';
-import { useSpotlightCards } from '@/hooks/useSpotlightCards';
 import { useScrollReveal } from '@/hooks/useScrollReveal';
 
 const getInitialTheme = () => {
@@ -19,9 +18,6 @@ const PublicLayout: React.FC = () => {
   const [programsOpen, setProgramsOpen] = useState(false);
   const dropdownRef = useRef<HTMLDivElement | null>(null);
   const location = useLocation();
-
-  // Linear-Style Magnetic Spotlight Border Beam tracking
-  useSpotlightCards();
 
   // Smart Scroll-Triggered Reveal & Staggered Cascade
   useScrollReveal();
@@ -75,39 +71,38 @@ const PublicLayout: React.FC = () => {
 
   return (
     <div className="min-h-screen bg-background text-foreground flex flex-col selection:bg-primary/20 selection:text-primary relative">
-      {/* Floating Island Capsule Navbar */}
-      <div className="sticky top-3 sm:top-4 z-50 px-3 sm:px-6 pointer-events-none transition-all duration-300">
-        <header className="mx-auto max-w-5xl h-14 sm:h-16 px-3.5 sm:px-6 rounded-full island-nav flex items-center justify-between gap-3 pointer-events-auto transition-all shadow-lg shadow-black/[0.03] dark:shadow-black/40">
-          
-          {/* Brand Logo & Tag */}
-          <div className="flex items-center gap-2.5">
-            <Link to="/" className="flex items-center gap-2 group" aria-label="Về trang chủ ezonthi">
+      {/* Clean Flat Academic Top Navigation (K-emis style) */}
+      <header className="sticky top-0 z-50 w-full border-b border-border bg-card">
+        <div className="mx-auto max-w-7xl h-16 px-4 sm:px-6 lg:px-8 flex items-center justify-between gap-4">
+          {/* Brand Logo */}
+          <div className="flex items-center gap-3">
+            <Link to="/" className="flex items-center gap-2" aria-label="Về trang chủ ezonthi">
               <img
                 src="/logo.webp"
                 alt="ezonthi"
                 width="240"
                 height="131"
-                className="h-8 sm:h-9 w-auto transition-transform group-hover:scale-105"
+                className="h-8 sm:h-9 w-auto"
                 fetchPriority="high"
               />
             </Link>
-            <span className="hidden sm:inline-flex items-center gap-1 px-2 py-0.5 rounded-full text-[10px] font-black uppercase tracking-wider bg-primary/10 text-primary border border-primary/20">
-              <Sparkles size={10} /> GDPT 2018
+            <span className="hidden sm:inline-flex items-center px-2 py-0.5 rounded-md text-[11px] font-semibold bg-secondary text-muted-foreground border border-border">
+              GDPT 2018
             </span>
           </div>
 
-          {/* Desktop Navigation — Gọn 3 mục thực chất (không trùng trang clone) */}
-          <nav className="hidden items-center gap-1 text-xs sm:text-sm font-bold md:flex" aria-label="Điều hướng chính">
+          {/* Desktop Navigation — Gọn 3 mục thực chất */}
+          <nav className="hidden items-center gap-1 text-sm font-medium md:flex" aria-label="Điều hướng chính">
             <div ref={dropdownRef} className="relative">
               <button
                 type="button"
                 aria-expanded={programsOpen}
                 aria-haspopup="menu"
                 onClick={() => setProgramsOpen(prev => !prev)}
-                className={`inline-flex items-center gap-1 px-3.5 py-1.5 rounded-full transition-all cursor-pointer ${
+                className={`inline-flex items-center gap-1 px-3 py-2 rounded-lg transition-colors cursor-pointer ${
                   isProgramActive
-                    ? 'text-primary bg-primary/10 font-black shadow-2xs'
-                    : 'text-muted-foreground hover:text-foreground hover:bg-secondary/70'
+                    ? 'text-primary bg-primary/[0.08] font-semibold'
+                    : 'text-muted-foreground hover:text-foreground hover:bg-secondary'
                 }`}
               >
                 <span>Chương trình</span>
@@ -118,17 +113,17 @@ const PublicLayout: React.FC = () => {
                 <div
                   role="menu"
                   aria-label="Chọn khối lớp"
-                  className="absolute left-0 top-full mt-2 w-64 rounded-2xl border border-border bg-card p-2 shadow-xl z-50 space-y-0.5"
+                  className="absolute left-0 top-full mt-2 w-64 rounded-xl border border-border bg-card p-1.5 shadow-lg z-50 space-y-0.5"
                 >
                   {gradeLinks.map(item => (
                     <Link
                       key={item.href}
                       role="menuitem"
                       to={item.href}
-                      className="flex flex-col rounded-xl px-3.5 py-2.5 hover:bg-secondary transition-colors"
+                      className="flex flex-col rounded-lg px-3 py-2 hover:bg-secondary transition-colors"
                     >
-                      <span className="text-xs font-extrabold text-foreground">{item.label}</span>
-                      <span className="text-[11px] font-medium text-muted-foreground">{item.meta}</span>
+                      <span className="text-sm font-semibold text-foreground">{item.label}</span>
+                      <span className="text-xs font-normal text-muted-foreground">{item.meta}</span>
                     </Link>
                   ))}
                 </div>
@@ -137,10 +132,10 @@ const PublicLayout: React.FC = () => {
 
             <Link
               to="/de-thi-that-lop-12/"
-              className={`px-3.5 py-1.5 rounded-full transition-all ${
+              className={`px-3 py-2 rounded-lg transition-colors ${
                 isExamCatalogActive
-                  ? 'text-primary bg-primary/10 font-black shadow-2xs'
-                  : 'text-muted-foreground hover:text-foreground hover:bg-secondary/70'
+                  ? 'text-primary bg-primary/[0.08] font-semibold'
+                  : 'text-muted-foreground hover:text-foreground hover:bg-secondary'
               }`}
             >
               Kho đề thi thật
@@ -148,10 +143,10 @@ const PublicLayout: React.FC = () => {
 
             <Link
               to="/about/"
-              className={`px-3.5 py-1.5 rounded-full transition-all ${
+              className={`px-3 py-2 rounded-lg transition-colors ${
                 location.pathname === '/about/'
-                  ? 'text-primary bg-primary/10 font-black shadow-2xs'
-                  : 'text-muted-foreground hover:text-foreground hover:bg-secondary/70'
+                  ? 'text-primary bg-primary/[0.08] font-semibold'
+                  : 'text-muted-foreground hover:text-foreground hover:bg-secondary'
               }`}
             >
               Giới thiệu
@@ -164,58 +159,58 @@ const PublicLayout: React.FC = () => {
             <button
               type="button"
               onClick={() => setDarkMode(current => !current)}
-              className="inline-flex h-8 w-8 sm:h-9 sm:w-9 items-center justify-center rounded-full border border-border bg-card/80 text-foreground transition-all hover:bg-secondary hover:scale-105 cursor-pointer shadow-2xs"
+              className="inline-flex h-9 w-9 items-center justify-center rounded-lg border border-border bg-card text-foreground transition-colors hover:bg-secondary cursor-pointer"
               aria-label={darkMode ? 'Chuyển sang giao diện Sáng' : 'Chuyển sang giao diện Tối'}
             >
-              {darkMode ? <Sun size={15} className="text-amber-400" /> : <Moon size={15} className="text-slate-600" />}
+              {darkMode ? <Sun size={16} className="text-amber-400" /> : <Moon size={16} className="text-slate-600" />}
             </button>
 
             {/* CTA Button */}
             <Link
               to="/dashboard/"
-              className="btn-shimmer inline-flex items-center gap-1.5 rounded-full bg-primary px-4 sm:px-5 py-2 text-xs font-black text-primary-foreground hover:bg-primary/90 transition-all active:scale-95 shadow-sm"
+              className="inline-flex items-center gap-1.5 rounded-lg bg-primary px-4 py-2 text-sm font-semibold text-primary-foreground hover:bg-primary/90 transition-colors"
             >
               <span>Vào lớp học</span>
-              <ArrowRight size={13} />
+              <ArrowRight size={14} />
             </Link>
 
             {/* Mobile Menu Toggle Button */}
             <button
               type="button"
               onClick={() => setMobileMenuOpen(prev => !prev)}
-              className="inline-flex h-8 w-8 items-center justify-center rounded-full border border-border bg-card text-foreground md:hidden cursor-pointer"
+              className="inline-flex h-9 w-9 items-center justify-center rounded-lg border border-border bg-card text-foreground md:hidden cursor-pointer hover:bg-secondary"
               aria-label="Mở menu điều hướng"
             >
               {mobileMenuOpen ? <X size={16} /> : <Menu size={16} />}
             </button>
           </div>
-        </header>
+        </div>
 
-        {/* Mobile Dropdown Menu Capsule */}
+        {/* Mobile Dropdown Menu */}
         {mobileMenuOpen && (
-          <div className="mx-auto max-w-md mt-2 p-3 rounded-2xl island-nav pointer-events-auto space-y-1 shadow-2xl animate-in slide-in-from-top-2 duration-200 md:hidden">
-            <p className="px-4 pt-1 pb-0.5 text-[10px] font-black uppercase tracking-wider text-muted-foreground">Chương trình học</p>
+          <div className="border-t border-border bg-card px-4 py-3 space-y-1 shadow-lg md:hidden">
+            <p className="px-3 pt-1 pb-0.5 text-[11px] font-semibold uppercase tracking-wider text-muted-foreground">Chương trình học</p>
             {gradeLinks.map(link => (
               <Link
                 key={link.href}
                 to={link.href}
-                className="flex items-center justify-between px-4 py-2 rounded-xl text-sm font-bold text-foreground hover:bg-secondary transition-colors"
+                className="flex items-center justify-between px-3 py-2 rounded-lg text-sm font-medium text-foreground hover:bg-secondary transition-colors"
               >
                 <span>{link.label}</span>
-                <span className="text-[11px] font-semibold text-muted-foreground">{link.meta}</span>
+                <span className="text-xs font-normal text-muted-foreground">{link.meta}</span>
               </Link>
             ))}
             <div className="pt-2 border-t border-border mt-1 space-y-1">
               <Link
                 to="/de-thi-that-lop-12/"
-                className="flex items-center justify-between px-4 py-2 rounded-xl text-sm font-bold text-foreground hover:bg-secondary transition-colors"
+                className="flex items-center justify-between px-3 py-2 rounded-lg text-sm font-medium text-foreground hover:bg-secondary transition-colors"
               >
                 <span>Kho đề thi thật (190 đề)</span>
                 <ArrowRight size={14} className="text-muted-foreground" />
               </Link>
               <Link
                 to="/about/"
-                className="flex items-center justify-between px-4 py-2 rounded-xl text-sm font-bold text-foreground hover:bg-secondary transition-colors"
+                className="flex items-center justify-between px-3 py-2 rounded-lg text-sm font-medium text-foreground hover:bg-secondary transition-colors"
               >
                 <span>Giới thiệu</span>
                 <ArrowRight size={14} className="text-muted-foreground" />
@@ -224,7 +219,7 @@ const PublicLayout: React.FC = () => {
             <div className="pt-2 border-t border-border mt-1">
               <Link
                 to="/dashboard/"
-                className="btn-shimmer flex items-center justify-center gap-2 w-full rounded-xl bg-primary py-2.5 text-xs font-black text-primary-foreground"
+                className="flex items-center justify-center gap-2 w-full rounded-lg bg-primary py-2.5 text-sm font-semibold text-primary-foreground hover:bg-primary/90"
               >
                 <span>Vào lớp học ngay</span>
                 <ArrowRight size={14} />
@@ -232,7 +227,7 @@ const PublicLayout: React.FC = () => {
             </div>
           </div>
         )}
-      </div>
+      </header>
 
       {/* Main Content Area */}
       <div className="flex-1">
@@ -271,7 +266,7 @@ const PublicLayout: React.FC = () => {
                   href={ZALO_COMMUNITY_URL}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-sky-500/10 hover:bg-sky-500/15 border border-sky-500/25 text-xs font-extrabold text-sky-700 dark:text-sky-300 transition-colors"
+                  className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-sky-500/10 hover:bg-sky-500/15 border border-sky-500/25 text-xs font-semibold text-sky-700 dark:text-sky-300 transition-colors"
                 >
                   <MessageCircle size={14} />
                   <span>Nhóm Zalo Học Tập</span>
@@ -282,7 +277,7 @@ const PublicLayout: React.FC = () => {
 
             {/* Col 2: Ôn thi vào 10 */}
             <div>
-              <p className="text-xs font-black uppercase tracking-wider text-foreground mb-3 flex items-center gap-1.5">
+              <p className="text-xs font-bold uppercase tracking-wider text-foreground mb-3 flex items-center gap-1.5">
                 <Compass size={14} className="text-primary" /> Lộ trình vào 10
               </p>
               <ul className="space-y-2 text-xs sm:text-sm font-semibold text-muted-foreground">
@@ -303,7 +298,7 @@ const PublicLayout: React.FC = () => {
 
             {/* Col 3: Ôn tập THPT */}
             <div>
-              <p className="text-xs font-black uppercase tracking-wider text-foreground mb-3 flex items-center gap-1.5">
+              <p className="text-xs font-bold uppercase tracking-wider text-foreground mb-3 flex items-center gap-1.5">
                 <BookOpen size={14} className="text-primary" /> Học tốt THPT
               </p>
               <ul className="space-y-2 text-xs sm:text-sm font-semibold text-muted-foreground">
@@ -333,7 +328,7 @@ const PublicLayout: React.FC = () => {
 
             {/* Col 4: Nền tảng & Pháp lý */}
             <div>
-              <p className="text-xs font-black uppercase tracking-wider text-foreground mb-3">Về ezonthi</p>
+              <p className="text-xs font-bold uppercase tracking-wider text-foreground mb-3">Về ezonthi</p>
               <ul className="space-y-2 text-xs sm:text-sm font-semibold text-muted-foreground">
                 <li>
                   <Link to="/about/" className="hover:text-primary transition-colors">Giới thiệu phương pháp</Link>

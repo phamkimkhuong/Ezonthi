@@ -50,7 +50,7 @@ export const Tabs: React.FC<TabsProps> = ({
               onTabChange?.(item.id);
             }}
             className={cn(
-              'px-3.5 py-2 font-extrabold text-xs transition-all duration-200 rounded-lg cursor-pointer shadow-xs border border-transparent shrink-0 whitespace-nowrap',
+              'px-3.5 py-2 font-semibold text-xs transition-all duration-200 rounded-lg cursor-pointer shadow-xs border border-transparent shrink-0 whitespace-nowrap',
               activeTabId === item.id
                 ? cn('bg-primary text-primary-foreground border-primary/20', activeTabClassName)
                 : cn('bg-secondary/50 text-muted-foreground hover:text-foreground hover:bg-secondary/80 border-border/10', inactiveTabClassName)

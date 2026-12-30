@@ -1,5 +1,5 @@
 import React, { useState } from 'react';
-import { CheckCircle2, XCircle, Sparkles, ArrowRight, RotateCcw, Award, FileCheck2, Bot } from 'lucide-react';
+import { CheckCircle2, XCircle, ArrowRight, RotateCcw, Award, FileCheck2 } from 'lucide-react';
 import { Link } from 'react-router-dom';
 import { REAL_PLATFORM_STATS } from '../data/catalogData';
 
@@ -95,49 +95,15 @@ export const InteractiveQuizHero: React.FC = () => {
   };
 
   return (
-    <div className="w-full relative py-6 sm:py-8">
-      
-      {/* FLOATING SATELLITE 1 (TOP-RIGHT): Số liệu kho đề thật kiểm chứng */}
-      <aside aria-label="Quy mô ngân hàng đề thi thật" className="absolute top-1 sm:top-2 right-4 sm:right-8 z-20 satellite-pill bg-card/95 border border-emerald-500/30 px-3.5 sm:px-4 py-2 rounded-2xl flex items-center gap-2.5 animate-float shadow-xl -translate-y-1/2">
-        <span className="flex h-8 w-8 items-center justify-center rounded-xl bg-emerald-500/10 text-emerald-600 dark:text-emerald-400 shrink-0">
-          <FileCheck2 size={16} />
-        </span>
-        <div className="text-left whitespace-nowrap">
-          <p className="text-[10px] uppercase font-black tracking-wider text-emerald-600 dark:text-emerald-400">Ngân hàng đề thật</p>
-          <p className="text-xs font-black text-foreground">{REAL_PLATFORM_STATS.totalOfficialExams} đề Sở &amp; trường</p>
-        </div>
-      </aside>
-
-      {/* FLOATING SATELLITE 2 (BOTTOM-LEFT): Đặt cân đối trên mép dưới, không bị nhô ra ngoài lề */}
-      <aside aria-label="Trợ lý AI gợi ý" className="absolute bottom-1 sm:bottom-2 left-4 sm:left-8 z-20 satellite-pill bg-card/95 border border-blue-500/30 px-3.5 sm:px-4 py-2 rounded-2xl flex items-center gap-2.5 animate-float [animation-delay:2s] shadow-xl translate-y-1/2">
-        <span className="flex h-8 w-8 items-center justify-center rounded-xl bg-blue-500/10 text-primary shrink-0">
-          <Bot size={16} />
-        </span>
-        <div className="text-left whitespace-nowrap">
-          <p className="text-[10px] uppercase font-black tracking-wider text-primary">Gia sư AI Socratic</p>
-          <p className="text-xs font-black text-foreground">Gợi ý phương pháp 1-1</p>
-        </div>
-      </aside>
-
-      {/* BACKGROUND AMBIENT GLOW */}
-      <div
-        className="absolute inset-0 bg-gradient-to-r from-blue-600/15 via-purple-600/15 to-amber-500/15 rounded-3xl blur-2xl opacity-75 -z-10 pointer-events-none"
-        aria-hidden="true"
-      />
-
-      {/* STUDIO STAGE WINDOW */}
-      <div className="studio-stage transition-all relative z-10">
+    <div className="w-full relative">
+      {/* STUDIO STAGE WINDOW — Clean flat academic card */}
+      <div className="studio-stage transition-all relative z-10 overflow-hidden">
         
-        {/* macOS Style Window Title Bar */}
-        <div className="px-4 sm:px-5 py-3 border-b border-border/80 bg-secondary/40 flex items-center justify-between gap-3">
+        {/* Window Title Bar */}
+        <div className="px-4 sm:px-5 py-3 border-b border-border bg-secondary/70 flex items-center justify-between gap-3">
           <div className="flex items-center gap-2 min-w-0">
-            <div className="flex items-center gap-1.5 shrink-0" aria-hidden="true">
-              <span className="w-2.5 h-2.5 rounded-full bg-rose-400/90" />
-              <span className="w-2.5 h-2.5 rounded-full bg-amber-400/90" />
-              <span className="w-2.5 h-2.5 rounded-full bg-emerald-400/90" />
-            </div>
-            <span className="text-[11px] font-bold text-muted-foreground ml-1.5 hidden md:inline truncate">
-              ezonthi Studio • Luyện Đề
+            <span className="text-xs font-semibold text-muted-foreground truncate">
+              Làm thử câu hỏi mẫu
             </span>
           </div>
 
@@ -149,7 +115,7 @@ export const InteractiveQuizHero: React.FC = () => {
                 onClick={() => handleSwitchTab(idx)}
                 className={`px-3 py-1 text-[11px] font-bold rounded-md transition-all cursor-pointer whitespace-nowrap shrink-0 ${
                   activeIdx === idx
-                    ? 'bg-card text-foreground shadow-2xs font-extrabold'
+                    ? 'bg-card text-foreground shadow-2xs font-semibold'
                     : 'text-muted-foreground hover:text-foreground'
                 }`}
               >
@@ -180,7 +146,7 @@ export const InteractiveQuizHero: React.FC = () => {
           </div>
 
           {/* Question Content */}
-          <p className="text-sm sm:text-base font-black text-foreground leading-relaxed">
+          <p className="text-sm sm:text-base font-bold text-foreground leading-relaxed">
             {activeQuiz.question}
           </p>
 
@@ -194,7 +160,7 @@ export const InteractiveQuizHero: React.FC = () => {
 
               if (isAnswered) {
                 if (isThisCorrect) {
-                  btnStyle = 'border-emerald-500 bg-emerald-500/10 text-emerald-800 dark:text-emerald-300 font-extrabold shadow-sm';
+                  btnStyle = 'border-emerald-500 bg-emerald-500/10 text-emerald-800 dark:text-emerald-300 font-semibold shadow-sm';
                 } else if (isThisSelected) {
                   btnStyle = 'border-destructive bg-destructive/10 text-destructive font-bold';
                 } else {
@@ -211,7 +177,7 @@ export const InteractiveQuizHero: React.FC = () => {
                   className={`relative flex items-center justify-between p-3 rounded-xl border text-left text-xs sm:text-sm font-semibold transition-all ${btnStyle}`}
                 >
                   <div className="flex items-center gap-2.5">
-                    <span className={`flex h-6 w-6 shrink-0 items-center justify-center rounded-lg text-xs font-black ${
+                    <span className={`flex h-6 w-6 shrink-0 items-center justify-center rounded-lg text-xs font-bold ${
                       isAnswered && isThisCorrect
                         ? 'bg-emerald-500 text-white shadow-2xs'
                         : isAnswered && isThisSelected
@@ -239,11 +205,11 @@ export const InteractiveQuizHero: React.FC = () => {
             <div className="p-3.5 rounded-xl bg-secondary/90 border border-border/80 text-xs leading-relaxed animate-in fade-in duration-300">
               <div className="flex items-center gap-1.5 font-bold mb-1">
                 {isCorrect ? (
-                  <span className="text-emerald-600 dark:text-emerald-400 flex items-center gap-1 font-extrabold">
+                  <span className="text-emerald-600 dark:text-emerald-400 flex items-center gap-1 font-semibold">
                     <CheckCircle2 size={14} /> Tuyệt vời! Bạn nắm rất vững kiến thức.
                   </span>
                 ) : (
-                  <span className="text-destructive flex items-center gap-1 font-extrabold">
+                  <span className="text-destructive flex items-center gap-1 font-semibold">
                     <XCircle size={14} /> Chưa chính xác, hãy xem phân tích nhé:
                   </span>
                 )}
@@ -254,14 +220,14 @@ export const InteractiveQuizHero: React.FC = () => {
           )}
 
           {/* Footer Bar Inside Studio */}
-          <div className="pt-3 border-t border-border/70 flex flex-wrap items-center justify-between gap-3">
-            <p className="text-[11px] text-muted-foreground font-medium flex items-center gap-1">
-              <Sparkles size={13} className="text-amber-500" />
+          <div className="pt-3 border-t border-border flex flex-wrap items-center justify-between gap-3">
+            <p className="text-xs text-muted-foreground font-medium flex items-center gap-1.5 tabular-nums">
+              <FileCheck2 size={14} className="text-emerald-600 dark:text-emerald-400" />
               {REAL_PLATFORM_STATS.totalOfficialQuestions.toLocaleString('vi-VN')} câu thi thật kèm ảnh đề gốc
             </p>
             <Link
               to="/dashboard/"
-              className="btn-shimmer inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full bg-primary text-primary-foreground text-xs font-black shadow-sm shrink-0"
+              className="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-lg bg-primary hover:bg-primary/90 text-primary-foreground text-xs font-semibold shrink-0 transition-colors"
             >
               Luyện tiếp câu khác <ArrowRight size={13} />
             </Link>

@@ -11,7 +11,6 @@ import {
   ArrowRight,
   RotateCcw,
   BookOpen,
-  Sparkles,
   Award,
   Volume2,
   Lightbulb,
@@ -191,16 +190,16 @@ export const GrammarSentenceBuildingView: React.FC<GrammarSentenceBuildingViewPr
             className={cn(
               "w-20 h-20 rounded-3xl mx-auto flex items-center justify-center shadow-lg transition-transform hover:scale-105",
               isMastered
-                ? "bg-purple-500/15 text-purple-600 dark:text-purple-400 border border-purple-500/30"
-                : "bg-indigo-500/15 text-indigo-600 dark:text-indigo-400 border border-indigo-500/30"
+                ? "bg-teal-500/15 text-teal-600 dark:text-teal-400 border border-teal-500/30"
+                : "bg-blue-500/15 text-blue-600 dark:text-blue-400 border border-blue-500/30"
             )}
           >
-            {isMastered ? <Award size={40} /> : <Sparkles size={40} />}
+            {isMastered ? <Award size={40} /> : <Puzzle size={40} />}
           </div>
         </div>
 
         <div className="space-y-2 max-w-md mx-auto">
-          <h2 className="text-xl sm:text-2xl font-black text-foreground">
+          <h2 className="text-xl sm:text-2xl font-bold text-foreground">
             {isMastered ? '🎉 Xuất sắc! Phản xạ ghép câu tuyệt vời!' : '👍 Hoàn thành bài luyện ghép câu!'}
           </h2>
           <p className="text-xs sm:text-sm text-muted-foreground leading-relaxed">
@@ -216,7 +215,7 @@ export const GrammarSentenceBuildingView: React.FC<GrammarSentenceBuildingViewPr
             <span className="text-[10px] font-bold text-muted-foreground uppercase tracking-wider block">
               Tổng câu đúng
             </span>
-            <span className="text-xl font-black text-purple-600 dark:text-purple-400">
+            <span className="text-xl font-bold text-teal-600 dark:text-teal-400">
               {score} / {totalSentences}
             </span>
           </div>
@@ -224,7 +223,7 @@ export const GrammarSentenceBuildingView: React.FC<GrammarSentenceBuildingViewPr
             <span className="text-[10px] font-bold text-emerald-700 dark:text-emerald-300 uppercase tracking-wider block">
               Cơ bản
             </span>
-            <span className="text-lg font-black text-emerald-600 dark:text-emerald-400">
+            <span className="text-lg font-bold text-emerald-600 dark:text-emerald-400">
               {history.filter(h => (h.sentence.difficulty || 'easy') === 'easy' && h.isCorrect).length} / {history.filter(h => (h.sentence.difficulty || 'easy') === 'easy').length}
             </span>
           </div>
@@ -232,7 +231,7 @@ export const GrammarSentenceBuildingView: React.FC<GrammarSentenceBuildingViewPr
             <span className="text-[10px] font-bold text-amber-700 dark:text-amber-300 uppercase tracking-wider block">
               Thông hiểu
             </span>
-            <span className="text-lg font-black text-amber-600 dark:text-amber-400">
+            <span className="text-lg font-bold text-amber-600 dark:text-amber-400">
               {history.filter(h => h.sentence.difficulty === 'medium' && h.isCorrect).length} / {history.filter(h => h.sentence.difficulty === 'medium').length}
             </span>
           </div>
@@ -240,7 +239,7 @@ export const GrammarSentenceBuildingView: React.FC<GrammarSentenceBuildingViewPr
             <span className="text-[10px] font-bold text-rose-700 dark:text-rose-300 uppercase tracking-wider block">
               Nâng cao
             </span>
-            <span className="text-lg font-black text-rose-600 dark:text-rose-400">
+            <span className="text-lg font-bold text-rose-600 dark:text-rose-400">
               {history.filter(h => h.sentence.difficulty === 'hard' && h.isCorrect).length} / {history.filter(h => h.sentence.difficulty === 'hard').length}
             </span>
           </div>
@@ -270,14 +269,14 @@ export const GrammarSentenceBuildingView: React.FC<GrammarSentenceBuildingViewPr
                       <XCircle size={16} className="text-rose-500 shrink-0 mt-0.5" />
                     )}
                     <div className="space-y-1">
-                      <p className="font-extrabold text-foreground">
+                      <p className="font-semibold text-foreground">
                         {h.sentence.targetSentence}
                       </p>
                       <p className="text-[11px] text-muted-foreground italic font-medium">
                         👉 {h.sentence.vietnameseMeaning}
                       </p>
                       {h.sentence.grammarTip && (
-                        <p className="text-[11px] text-indigo-600 dark:text-indigo-400 font-semibold pt-0.5">
+                        <p className="text-[11px] text-blue-600 dark:text-blue-400 font-semibold pt-0.5">
                           💡 {h.sentence.grammarTip}
                         </p>
                       )}
@@ -285,7 +284,7 @@ export const GrammarSentenceBuildingView: React.FC<GrammarSentenceBuildingViewPr
                   </div>
                   <button
                     onClick={() => handlePlayAudio(h.sentence.targetSentence)}
-                    className="p-1.5 rounded-lg text-muted-foreground hover:text-indigo-600 hover:bg-secondary cursor-pointer shrink-0"
+                    className="p-1.5 rounded-lg text-muted-foreground hover:text-blue-600 hover:bg-secondary cursor-pointer shrink-0"
                     title="Nghe phát âm"
                   >
                     <Volume2 size={15} />
@@ -317,7 +316,7 @@ export const GrammarSentenceBuildingView: React.FC<GrammarSentenceBuildingViewPr
           {onNextLesson && (
             <Button
               onClick={onNextLesson}
-              className="font-bold text-xs py-2.5 px-5 rounded-xl bg-purple-600 hover:bg-purple-700 text-white cursor-pointer flex items-center gap-1.5 shadow-xs"
+              className="font-bold text-xs py-2.5 px-5 rounded-xl bg-teal-600 hover:bg-teal-700 text-white cursor-pointer flex items-center gap-1.5 shadow-xs"
             >
               Sang bài tiếp theo <ChevronRight size={14} />
             </Button>
@@ -334,7 +333,7 @@ export const GrammarSentenceBuildingView: React.FC<GrammarSentenceBuildingViewPr
       <div className="bg-card border border-border/80 rounded-2xl p-4 sm:p-5 space-y-3 shadow-2xs">
         <div className="flex items-center justify-between gap-3 text-xs font-bold flex-wrap">
           <div className="flex items-center gap-2">
-            <span className="px-2.5 py-0.5 rounded-lg bg-purple-500/10 text-purple-600 dark:text-purple-400 text-[11px] font-extrabold uppercase tracking-wider border border-purple-500/20 flex items-center gap-1">
+            <span className="px-2.5 py-0.5 rounded-lg bg-teal-500/10 text-teal-600 dark:text-teal-400 text-[11px] font-semibold uppercase tracking-wider border border-teal-500/20 flex items-center gap-1">
               <Puzzle size={12} /> Câu {currentIndex + 1} / {totalSentences}
             </span>
             <span className="text-muted-foreground hidden sm:inline">
@@ -343,7 +342,7 @@ export const GrammarSentenceBuildingView: React.FC<GrammarSentenceBuildingViewPr
           </div>
 
           <div className="flex items-center gap-2 text-xs">
-            <span className="text-purple-600 dark:text-purple-400 font-extrabold flex items-center gap-1">
+            <span className="text-teal-600 dark:text-teal-400 font-semibold flex items-center gap-1">
               <CheckCircle2 size={14} /> {score} đúng
             </span>
             <button
@@ -359,7 +358,7 @@ export const GrammarSentenceBuildingView: React.FC<GrammarSentenceBuildingViewPr
         {/* Thin Animated Progress bar */}
         <div className="w-full h-1.5 bg-secondary rounded-full overflow-hidden">
           <div
-            className="h-full bg-purple-600 dark:bg-purple-500 rounded-full transition-all duration-300"
+            className="h-full bg-teal-600 dark:bg-teal-500 rounded-full transition-all duration-300"
             style={{ width: `${progressPercent}%` }}
           />
         </div>
@@ -371,13 +370,13 @@ export const GrammarSentenceBuildingView: React.FC<GrammarSentenceBuildingViewPr
         <div className="space-y-2 pb-2 border-b border-border/40">
           <div className="flex items-center justify-between gap-2 flex-wrap">
             <div className="flex items-center gap-2 flex-wrap">
-              <span className="text-[10px] font-extrabold text-muted-foreground uppercase tracking-wider">
+              <span className="text-[10px] font-semibold text-muted-foreground uppercase tracking-wider">
                 Ý nghĩa câu cần ghép:
               </span>
               {/* Badge độ khó */}
               <span
                 className={cn(
-                  "px-2 py-0.5 rounded-md text-[10px] font-extrabold uppercase tracking-wide border",
+                  "px-2 py-0.5 rounded-md text-[10px] font-semibold uppercase tracking-wide border",
                   currentSentence.difficulty === 'hard'
                     ? "bg-rose-500/10 text-rose-600 dark:text-rose-400 border-rose-500/20"
                     : currentSentence.difficulty === 'medium'
@@ -397,12 +396,12 @@ export const GrammarSentenceBuildingView: React.FC<GrammarSentenceBuildingViewPr
               </span>
             </div>
             {currentSentence.grammarTip && (
-              <span className="text-[10px] font-semibold text-purple-600 dark:text-purple-400 flex items-center gap-1">
+              <span className="text-[10px] font-semibold text-teal-600 dark:text-teal-400 flex items-center gap-1">
                 <Lightbulb size={11} /> Mẹo: {currentSentence.grammarTip}
               </span>
             )}
           </div>
-          <h3 className="text-base sm:text-lg font-black text-foreground">
+          <h3 className="text-base sm:text-lg font-bold text-foreground">
             "{currentSentence.vietnameseMeaning}"
           </h3>
         </div>
@@ -430,7 +429,7 @@ export const GrammarSentenceBuildingView: React.FC<GrammarSentenceBuildingViewPr
                 : isChecked && !isCorrect
                 ? "bg-rose-500/10 border-rose-500"
                 : selectedChips.length > 0
-                ? "bg-secondary/30 border-purple-500/50"
+                ? "bg-secondary/30 border-teal-500/50"
                 : "bg-secondary/15 border-dashed border-border/80 justify-center"
             )}
           >
@@ -451,7 +450,7 @@ export const GrammarSentenceBuildingView: React.FC<GrammarSentenceBuildingViewPr
                       ? "bg-emerald-600 text-white"
                       : isChecked && !isCorrect
                       ? "bg-rose-600 text-white"
-                      : "bg-purple-600 hover:bg-purple-700 text-white"
+                      : "bg-teal-600 hover:bg-teal-700 text-white"
                   )}
                   title="Bấm để gỡ từ này"
                 >
@@ -464,7 +463,7 @@ export const GrammarSentenceBuildingView: React.FC<GrammarSentenceBuildingViewPr
 
         {/* KHO TỪ XÁO TRỘN (Word Bank) */}
         <div className="space-y-2 pt-1">
-          <span className="text-[10px] font-extrabold text-muted-foreground uppercase tracking-wider block">
+          <span className="text-[10px] font-semibold text-muted-foreground uppercase tracking-wider block">
             Kho từ có sẵn:
           </span>
 
@@ -482,7 +481,7 @@ export const GrammarSentenceBuildingView: React.FC<GrammarSentenceBuildingViewPr
                     "px-3.5 py-2 rounded-xl text-xs sm:text-sm font-bold font-mono transition-all border shadow-2xs cursor-pointer select-none",
                     isUsed
                       ? "opacity-20 bg-secondary/30 border-border cursor-not-allowed"
-                      : "bg-card border-border/80 hover:border-purple-500 hover:bg-purple-500/5 hover:-translate-y-0.5 active:translate-y-0 text-foreground"
+                      : "bg-card border-border/80 hover:border-teal-500 hover:bg-teal-500/5 hover:-translate-y-0.5 active:translate-y-0 text-foreground"
                   )}
                 >
                   {word}
@@ -506,7 +505,7 @@ export const GrammarSentenceBuildingView: React.FC<GrammarSentenceBuildingViewPr
             <Button
               onClick={handleCheck}
               disabled={selectedChips.length === 0}
-              className="font-bold text-xs py-2.5 px-6 rounded-xl bg-purple-600 hover:bg-purple-700 disabled:opacity-50 text-white cursor-pointer shadow-xs"
+              className="font-bold text-xs py-2.5 px-6 rounded-xl bg-teal-600 hover:bg-teal-700 disabled:opacity-50 text-white cursor-pointer shadow-xs"
             >
               Kiểm tra câu ghép
             </Button>
@@ -551,7 +550,7 @@ export const GrammarSentenceBuildingView: React.FC<GrammarSentenceBuildingViewPr
                 <span className="text-[10px] font-bold text-muted-foreground uppercase tracking-wider block">
                   Câu hoàn chỉnh chuẩn:
                 </span>
-                <p className="text-sm font-extrabold text-foreground font-mono pt-0.5">
+                <p className="text-sm font-semibold text-foreground font-mono pt-0.5">
                   {currentSentence.targetSentence}
                 </p>
               </div>
@@ -567,7 +566,7 @@ export const GrammarSentenceBuildingView: React.FC<GrammarSentenceBuildingViewPr
             <div className="flex justify-end pt-1">
               <Button
                 onClick={handleNext}
-                className="font-bold text-xs py-2.5 px-5 bg-purple-600 hover:bg-purple-700 text-white rounded-xl shadow-xs cursor-pointer flex items-center gap-1.5"
+                className="font-bold text-xs py-2.5 px-5 bg-teal-600 hover:bg-teal-700 text-white rounded-xl shadow-xs cursor-pointer flex items-center gap-1.5"
               >
                 {currentIndex < totalSentences - 1 ? (
                   <>

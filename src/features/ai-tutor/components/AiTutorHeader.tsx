@@ -1,5 +1,5 @@
 import React from 'react';
-import { Bot, Sparkles, Brain, Trash2 } from 'lucide-react';
+import { Bot, Brain, Trash2 } from 'lucide-react';
 import { cn } from '../../../utils/cn';
 import { getSubjectName, getSubjectIcon } from '../../../utils/subject';
 import type { SubjectCode } from '../../../types';
@@ -41,7 +41,7 @@ export const AiTutorHeader: React.FC<AiTutorHeaderProps> = ({
           <Bot size={20} />
         </div>
         <div>
-          <h2 className="text-sm font-black flex items-center gap-1.5 leading-none">
+          <h2 className="text-sm font-bold flex items-center gap-1.5 leading-none">
             <span className="mr-0.5">{getSubjectIcon(subject)}</span>
             Gia sư {getSubjectName(subject)} {gradeNumber}
             {selectedGrade === 'grade9' && (
@@ -50,7 +50,7 @@ export const AiTutorHeader: React.FC<AiTutorHeaderProps> = ({
               </span>
             )}
             <span className="px-2 py-0.5 text-[8px] bg-amber-500/10 text-amber-600 dark:text-amber-400 rounded-md font-bold flex items-center gap-0.5">
-              <Sparkles size={8} className="fill-amber-400" /> Socratic
+              <Bot size={10} /> Socratic
             </span>
           </h2>
           <p className="text-[10px] font-semibold text-muted-foreground mt-1">Tri thức SGK chuẩn GDPT 2018 & Trí nhớ học tập cá nhân hóa</p>

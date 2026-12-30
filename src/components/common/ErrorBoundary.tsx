@@ -61,7 +61,7 @@ export class ErrorBoundary extends Component<Props, State> {
           <div className="w-16 h-16 bg-amber-500/10 text-amber-500 rounded-full flex items-center justify-center mb-4 border border-amber-500/20 animate-bounce">
             <AlertTriangle size={32} />
           </div>
-          <h2 className="text-2xl font-black text-foreground mb-2">
+          <h2 className="text-2xl font-bold text-foreground mb-2">
             {this.state.isChunkError ? 'Đã Có Phiên Bản Mới!' : 'Có Lỗi Xảy Ra Khởi Tạo Giao Diện'}
           </h2>
           <p className="text-sm text-muted-foreground max-w-md mb-6 leading-relaxed">
@@ -73,7 +73,7 @@ export class ErrorBoundary extends Component<Props, State> {
           <div className="flex items-center gap-3">
             <button
               onClick={this.handleReload}
-              className="px-5 py-2.5 bg-brand-action hover:bg-brand-action/90 text-white font-extrabold text-xs rounded-lg shadow-lg transition-all flex items-center gap-2 cursor-pointer"
+              className="px-5 py-2.5 bg-brand-action hover:bg-brand-action/90 text-white font-semibold text-xs rounded-lg shadow-lg transition-all flex items-center gap-2 cursor-pointer"
             >
               <RefreshCw size={14} /> Tải Lại Trang
             </button>

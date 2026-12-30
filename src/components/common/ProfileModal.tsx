@@ -152,7 +152,7 @@ export const ProfileModal: React.FC<ProfileModalProps> = ({ isOpen, onClose }) =
 
         {/* Header */}
         <div className="text-center space-y-1">
-          <h3 id={titleId} className="font-black text-base text-foreground leading-snug">
+          <h3 id={titleId} className="font-bold text-base text-foreground leading-snug">
             {isAutoProfileModal ? 'Hoàn thiện thông tin học sinh 🎯' : 'Cài đặt tài khoản học sinh'}
           </h3>
           <p id={descriptionId} className="text-xs text-muted-foreground font-semibold">
@@ -176,11 +176,11 @@ export const ProfileModal: React.FC<ProfileModalProps> = ({ isOpen, onClose }) =
                   </div>
                   <div>
                     <div className="flex items-center gap-2">
-                      <span className="text-xs font-black uppercase tracking-wider text-foreground">
+                      <span className="text-xs font-bold uppercase tracking-wider text-foreground">
                         {isPremium ? 'Gói PREMIUM VIP' : trialActivated ? 'Gói Dùng Thử (Trial)' : 'Gói Tự Học (Free)'}
                       </span>
                       {isPremium && (
-                        <span className="px-2 py-0.5 text-[8px] bg-gradient-to-r from-amber-500 to-orange-500 text-white font-black rounded-full uppercase tracking-wider shadow-xs">
+                        <span className="px-2 py-0.5 text-[8px] bg-gradient-to-r from-amber-500 to-orange-500 text-white font-bold rounded-full uppercase tracking-wider shadow-xs">
                           VIP
                         </span>
                       )}
@@ -193,7 +193,7 @@ export const ProfileModal: React.FC<ProfileModalProps> = ({ isOpen, onClose }) =
                           {formattedDate ? `Hạn sử dụng đến: ${formattedDate}` : 'Tài khoản vĩnh viễn ♾️'}
                         </span>
                         {remainingDays !== null && (
-                          <span className="font-extrabold text-amber-600 dark:text-amber-400">
+                          <span className="font-semibold text-amber-600 dark:text-amber-400">
                             ({remainingDays > 0 ? `Còn ${remainingDays} ngày` : 'Hết hạn hôm nay'})
                           </span>
                         )}
@@ -213,7 +213,7 @@ export const ProfileModal: React.FC<ProfileModalProps> = ({ isOpen, onClose }) =
                       onClose();
                       navigate('/premium');
                     }}
-                    className="px-3 py-1.5 rounded-xl bg-gradient-to-r from-amber-500 to-orange-500 text-white font-black text-[10px] hover:shadow-md transition-all active:scale-95 cursor-pointer shrink-0 flex items-center gap-1"
+                    className="px-3 py-1.5 rounded-xl bg-gradient-to-r from-amber-500 to-orange-500 text-white font-bold text-[10px] hover:shadow-md transition-all active:scale-95 cursor-pointer shrink-0 flex items-center gap-1"
                   >
                     <span>Nâng cấp</span>
                     <ArrowRight size={10} />
@@ -237,7 +237,7 @@ export const ProfileModal: React.FC<ProfileModalProps> = ({ isOpen, onClose }) =
 
           {/* Name input */}
           <div className="space-y-1.5 text-left">
-            <label className="text-[10px] font-black text-muted-foreground uppercase tracking-widest pl-1 block">
+            <label className="text-[10px] font-bold text-muted-foreground uppercase tracking-widest pl-1 block">
               Họ tên hoặc Nickname
             </label>
             <div className="relative">
@@ -255,7 +255,7 @@ export const ProfileModal: React.FC<ProfileModalProps> = ({ isOpen, onClose }) =
 
           {/* Birth Year dropdown */}
           <div className="space-y-1.5 text-left">
-            <label className="text-[10px] font-black text-muted-foreground uppercase tracking-widest pl-1 block">
+            <label className="text-[10px] font-bold text-muted-foreground uppercase tracking-widest pl-1 block">
               Năm sinh
             </label>
             <div className="relative">
@@ -277,7 +277,7 @@ export const ProfileModal: React.FC<ProfileModalProps> = ({ isOpen, onClose }) =
 
           {/* Gender dropdown */}
           <div className="space-y-1.5 text-left">
-            <label className="text-[10px] font-black text-muted-foreground uppercase tracking-widest pl-1 block">
+            <label className="text-[10px] font-bold text-muted-foreground uppercase tracking-widest pl-1 block">
               Giới tính
             </label>
             <div className="relative">
@@ -297,7 +297,7 @@ export const ProfileModal: React.FC<ProfileModalProps> = ({ isOpen, onClose }) =
 
           {/* Province dropdown */}
           <div className="space-y-1.5 text-left">
-            <label className="text-[10px] font-black text-muted-foreground uppercase tracking-widest pl-1 block">
+            <label className="text-[10px] font-bold text-muted-foreground uppercase tracking-widest pl-1 block">
               Tỉnh / Thành phố
             </label>
             <div className="relative">
@@ -319,7 +319,7 @@ export const ProfileModal: React.FC<ProfileModalProps> = ({ isOpen, onClose }) =
 
           {/* Email (Readonly) */}
           <div className="space-y-1.5 text-left">
-            <label className="text-[10px] font-black text-muted-foreground/60 uppercase tracking-widest pl-1 block select-none">
+            <label className="text-[10px] font-bold text-muted-foreground/60 uppercase tracking-widest pl-1 block select-none">
               Địa chỉ Email
             </label>
             <input
@@ -332,7 +332,7 @@ export const ProfileModal: React.FC<ProfileModalProps> = ({ isOpen, onClose }) =
 
           {/* Giao diện Dark / Light Mode */}
           <div className="space-y-1.5 text-left pt-1">
-            <label className="text-[10px] font-black text-muted-foreground uppercase tracking-widest pl-1 block">
+            <label className="text-[10px] font-bold text-muted-foreground uppercase tracking-widest pl-1 block">
               Giao diện ứng dụng
             </label>
             <div className="grid grid-cols-2 gap-2">
@@ -340,7 +340,7 @@ export const ProfileModal: React.FC<ProfileModalProps> = ({ isOpen, onClose }) =
                 type="button"
                 onClick={() => setDarkMode(false)}
                 className={cn(
-                  "flex items-center justify-center gap-2 p-2.5 rounded-xl border text-xs font-black transition-all cursor-pointer",
+                  "flex items-center justify-center gap-2 p-2.5 rounded-xl border text-xs font-bold transition-all cursor-pointer",
                   !darkMode
                     ? "bg-primary/10 border-primary text-primary shadow-xs"
                     : "bg-secondary/40 border-border/30 text-muted-foreground hover:bg-secondary"
@@ -353,13 +353,13 @@ export const ProfileModal: React.FC<ProfileModalProps> = ({ isOpen, onClose }) =
                 type="button"
                 onClick={() => setDarkMode(true)}
                 className={cn(
-                  "flex items-center justify-center gap-2 p-2.5 rounded-xl border text-xs font-black transition-all cursor-pointer",
+                  "flex items-center justify-center gap-2 p-2.5 rounded-xl border text-xs font-bold transition-all cursor-pointer",
                   darkMode
                     ? "bg-primary/10 border-primary text-primary shadow-xs"
                     : "bg-secondary/40 border-border/30 text-muted-foreground hover:bg-secondary"
                 )}
               >
-                <Moon size={15} className="text-indigo-400" />
+                <Moon size={15} className="text-blue-400" />
                 <span>Giao diện Tối</span>
               </button>
             </div>
@@ -370,7 +370,7 @@ export const ProfileModal: React.FC<ProfileModalProps> = ({ isOpen, onClose }) =
             <button
               type="submit"
               disabled={isSaving || success}
-              className="w-full flex items-center justify-center gap-2 py-3 px-4 rounded-2xl bg-primary hover:bg-primary/95 disabled:bg-primary/60 text-primary-foreground font-black text-xs transition-all shadow-md hover:shadow-lg active:scale-97 cursor-pointer"
+              className="w-full flex items-center justify-center gap-2 py-3 px-4 rounded-2xl bg-primary hover:bg-primary/95 disabled:bg-primary/60 text-primary-foreground font-bold text-xs transition-all shadow-md hover:shadow-lg active:scale-97 cursor-pointer"
             >
               {isSaving ? (
                 <Loader className="animate-spin w-4 h-4" />

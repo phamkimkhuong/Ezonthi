@@ -106,7 +106,7 @@ function staticShell({ h1, intro, sections = [], links = [], extraHtml = '' }) {
 }
 
 const staticStyle = `<style id="seo-static-style">
-  [data-seo-static]{max-width:960px;margin:0 auto;padding:48px 24px 80px;font-family:"Be Vietnam Pro",Arial,sans-serif;color:#1f2a30;line-height:1.7}
+  [data-seo-static]{max-width:960px;margin:0 auto;padding:48px 24px 80px;font-family:"IBM Plex Sans",system-ui,Arial,sans-serif;color:#0f172a;line-height:1.7}
   [data-seo-static] h1{font-size:clamp(2rem,5vw,3.5rem);line-height:1.12;margin:12px 0 20px;letter-spacing:-.035em}
   [data-seo-static] h2{font-size:1.35rem;margin:32px 0 10px}
   [data-seo-static] section,[data-seo-static] nav{padding:20px 0;border-top:1px solid #e5e7eb}
@@ -145,62 +145,61 @@ const bootTimeoutBanner = `<div id="ez-boot-timeout" class="ez-boot-timeout" hid
 </div>`;
 
 const landingShellStyle = `<style id="ez-boot-style">
-  #app-initial-loader.ez-landing-shell{min-height:100vh;background:#f8fafc;background-image:radial-gradient(circle at 12% 15%,rgba(37,99,235,0.11) 0%,transparent 45%),radial-gradient(circle at 88% 18%,rgba(147,51,234,0.09) 0%,transparent 50%),radial-gradient(circle at 50% 55%,rgba(245,158,11,0.05) 0%,transparent 60%);color:#0f172a;font-family:"Be Vietnam Pro",system-ui,-apple-system,sans-serif;overflow-x:clip}
-  .ez-boot-bar{position:fixed;top:0;left:0;right:0;height:3px;background:linear-gradient(90deg,transparent,#2563eb,#6366f1,transparent);background-size:200% 100%;animation:ez-bar 1.3s linear infinite;z-index:60}
-  .ez-nav-wrap{position:sticky;top:12px;z-index:50;padding:0 12px}
-  .ez-nav{max-width:1024px;margin:0 auto;height:56px;padding:0 16px;border-radius:999px;background:rgba(255,255,255,0.9);border:1px solid rgba(226,232,240,0.95);box-shadow:0 10px 30px -10px rgba(15,23,42,0.08);display:flex;align-items:center;justify-content:space-between;gap:12px;box-sizing:border-box}
+  #app-initial-loader.ez-landing-shell{min-height:100vh;background:#f6f8fb;color:#0f172a;font-family:"IBM Plex Sans",system-ui,-apple-system,sans-serif;overflow-x:clip}
+  .ez-boot-bar{position:fixed;top:0;left:0;right:0;height:3px;background:linear-gradient(90deg,transparent,#0b5cc4,#084aa0,transparent);background-size:200% 100%;animation:ez-bar 1.3s linear infinite;z-index:60}
+  .ez-nav-wrap{position:sticky;top:0;z-index:50;background:#fff;border-bottom:1px solid #dce5f0}
+  .ez-nav{max-width:1280px;margin:0 auto;height:64px;padding:0 16px;display:flex;align-items:center;justify-content:space-between;gap:12px;box-sizing:border-box}
   .ez-brand{display:flex;align-items:center;gap:10px;text-decoration:none}
   .ez-brand img{height:32px;width:auto;display:block}
-  .ez-pill{display:none;align-items:center;padding:2px 8px;border-radius:999px;font-size:10px;font-weight:800;letter-spacing:.04em;text-transform:uppercase;background:rgba(37,99,235,0.1);color:#2563eb;border:1px solid rgba(37,99,235,0.2)}
+  .ez-pill{display:none;align-items:center;padding:2px 8px;border-radius:6px;font-size:11px;font-weight:600;background:#eef2f7;color:#526277;border:1px solid #dce5f0}
   .ez-links{display:none;align-items:center;gap:4px}
-  .ez-links a{padding:6px 12px;border-radius:999px;font-size:13px;font-weight:700;color:#475569;text-decoration:none;white-space:nowrap}
-  .ez-links a:hover{background:#f1f5f9;color:#0f172a}
-  .ez-cta{display:inline-flex;align-items:center;gap:6px;border-radius:999px;background:#2563eb;color:#fff;padding:8px 18px;font-size:12px;font-weight:800;text-decoration:none;white-space:nowrap;box-shadow:0 6px 18px -4px rgba(37,99,235,0.45)}
-  .ez-hero{max-width:1280px;margin:0 auto;padding:36px 16px 48px;display:grid;grid-template-columns:1fr;gap:36px;align-items:center;box-sizing:border-box}
-  .ez-eyebrow{display:inline-flex;align-items:center;gap:6px;padding:6px 14px;border-radius:999px;font-size:12px;font-weight:700;background:rgba(37,99,235,0.08);color:#2563eb;border:1px solid rgba(37,99,235,0.2);margin-bottom:20px}
-  .ez-h1{margin:0 0 18px;font-size:clamp(1.9rem,4.6vw,3.55rem);line-height:1.12;font-weight:900;letter-spacing:-0.04em;color:#0f172a;max-width:640px}
-  .ez-grad{background:linear-gradient(135deg,#0f172a 0%,#1d4ed8 45%,#2563eb 100%);-webkit-background-clip:text;-webkit-text-fill-color:transparent}
-  .ez-intro{margin:0 0 24px;font-size:15.5px;line-height:1.65;color:#475569;font-weight:500;max-width:620px}
-  .ez-hero-actions{display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin-bottom:20px}
-  .ez-btn-lg{display:inline-flex;align-items:center;gap:8px;border-radius:999px;padding:13px 26px;font-size:14.5px;font-weight:800;text-decoration:none;white-space:nowrap}
-  .ez-btn-primary{background:#2563eb;color:#fff;box-shadow:0 8px 24px -4px rgba(37,99,235,0.42)}
-  .ez-btn-secondary{background:rgba(255,255,255,0.9);color:#0f172a;border:1px solid #e2e8f0}
-  .ez-proof{display:flex;align-items:center;gap:10px;font-size:12px;color:#475569;font-weight:600}
-  .ez-stars{color:#f59e0b;font-weight:900}
-  .ez-stage{background:#fff;border:1px solid rgba(226,232,240,0.95);border-radius:24px;padding:20px;box-shadow:0 25px 60px -15px rgba(15,23,42,0.1);min-height:300px;display:flex;flex-direction:column;justify-content:space-between;gap:14px;box-sizing:border-box}
-  .ez-stage-head{display:flex;align-items:center;gap:8px;padding-bottom:12px;border-bottom:1px solid #f1f5f9}
-  .ez-dot{width:10px;height:10px;border-radius:50%;background:#e2e8f0}
-  .ez-sk{border-radius:10px;background:linear-gradient(90deg,#f1f5f9 25%,#e2e8f0 50%,#f1f5f9 75%);background-size:200% 100%;animation:ez-shimmer 1.5s linear infinite}
-  .ez-boot-timeout{position:fixed;bottom:18px;left:50%;transform:translateX(-50%);width:min(92vw,470px);background:#fff;border:1px solid #e2e8f0;border-radius:16px;padding:14px 36px 14px 16px;box-shadow:0 16px 36px -10px rgba(15,23,42,0.2);text-align:center;z-index:70;box-sizing:border-box}
+  .ez-links a{padding:8px 12px;border-radius:8px;font-size:14px;font-weight:500;color:#526277;text-decoration:none;white-space:nowrap}
+  .ez-links a:hover{background:#eef2f7;color:#0f172a}
+  .ez-cta{display:inline-flex;align-items:center;gap:6px;border-radius:8px;background:#0b5cc4;color:#fff;padding:8px 16px;font-size:13px;font-weight:600;text-decoration:none;white-space:nowrap}
+  .ez-hero-band{background-color:#09499c;background-image:linear-gradient(to right,rgba(255,255,255,0.06) 1px,transparent 1px),linear-gradient(to bottom,rgba(255,255,255,0.06) 1px,transparent 1px),linear-gradient(135deg,#073e87 0%,#0b5cc4 65%,#0e6ad8 100%);background-size:44px 44px,44px 44px,100% 100%;color:#fff}
+  .ez-hero{max-width:1280px;margin:0 auto;padding:40px 16px 48px;display:grid;grid-template-columns:1fr;gap:36px;align-items:center;box-sizing:border-box}
+  .ez-eyebrow{font-size:12px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:#dbeafe;margin-bottom:14px}
+  .ez-h1{margin:0 0 16px;font-size:clamp(1.85rem,4.2vw,3.1rem);line-height:1.15;font-weight:700;letter-spacing:-0.025em;color:#fff;max-width:640px}
+  .ez-grad{color:#bae6fd}
+  .ez-intro{margin:0 0 22px;font-size:15.5px;line-height:1.65;color:#dbeafe;font-weight:400;max-width:600px}
+  .ez-hero-actions{display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin-bottom:18px}
+  .ez-btn-lg{display:inline-flex;align-items:center;gap:8px;border-radius:8px;padding:12px 22px;font-size:14.5px;font-weight:600;text-decoration:none;white-space:nowrap}
+  .ez-btn-primary{background:#fff;color:#0a4696}
+  .ez-btn-secondary{background:rgba(255,255,255,0.1);color:#fff;border:1px solid rgba(255,255,255,0.3)}
+  .ez-proof{display:flex;align-items:center;gap:10px;font-size:12px;color:#dbeafe;font-weight:500}
+  .ez-stars{color:#f59e0b;font-weight:700}
+  .ez-stage{background:#fff;border:1px solid #dce5f0;border-radius:12px;padding:20px;box-shadow:0 10px 30px -12px rgba(15,23,42,0.18);min-height:300px;display:flex;flex-direction:column;justify-content:space-between;gap:14px;box-sizing:border-box}
+  .ez-stage-head{display:flex;align-items:center;gap:8px;padding-bottom:12px;border-bottom:1px solid #eef2f7}
+  .ez-dot{width:10px;height:10px;border-radius:50%;background:#dce5f0}
+  .ez-sk{border-radius:8px;background:linear-gradient(90deg,#f1f5f9 25%,#e2e8f0 50%,#f1f5f9 75%);background-size:200% 100%;animation:ez-shimmer 1.5s linear infinite}
+  .ez-boot-timeout{position:fixed;bottom:18px;left:50%;transform:translateX(-50%);width:min(92vw,470px);background:#fff;border:1px solid #dce5f0;border-radius:12px;padding:14px 36px 14px 16px;box-shadow:0 8px 24px -6px rgba(15,23,42,0.14);text-align:center;z-index:70;box-sizing:border-box}
   .ez-boot-close{position:absolute;top:8px;right:10px;border:none;background:transparent;color:#64748b;font-size:20px;line-height:1;cursor:pointer;padding:2px 6px}
   .ez-boot-timeout p{margin:0 0 10px;font-size:13px;line-height:1.5;color:#334155;font-weight:500}
   .ez-boot-actions{display:flex;gap:8px;justify-content:center;flex-wrap:wrap}
-  .ez-boot-actions button{border:none;border-radius:999px;padding:8px 16px;font-size:12px;font-weight:700;cursor:pointer;background:#2563eb;color:#fff;font-family:inherit}
+  .ez-boot-actions button{border:none;border-radius:8px;padding:8px 16px;font-size:12px;font-weight:600;cursor:pointer;background:#0b5cc4;color:#fff;font-family:inherit}
   .ez-boot-actions .ez-btn-ghost{background:#f1f5f9;color:#0f172a;border:1px solid #cbd5e1}
-  html.ez-dark #app-initial-loader.ez-landing-shell{background:#0b0f19;background-image:radial-gradient(circle at 12% 15%,rgba(59,130,246,0.16) 0%,transparent 45%),radial-gradient(circle at 88% 18%,rgba(168,85,247,0.13) 0%,transparent 50%);color:#f8fafc}
-  html.ez-dark .ez-nav{background:rgba(11,15,25,0.9);border-color:rgba(255,255,255,0.12)}
+  html.ez-dark #app-initial-loader.ez-landing-shell{background:#0b1120;color:#f8fafc}
+  html.ez-dark .ez-nav-wrap{background:#111a2e;border-bottom-color:#1e2d45}
+  html.ez-dark .ez-pill{background:#1b273e;color:#94a3b8;border-color:#1e2d45}
   html.ez-dark .ez-links a{color:#cbd5e1}
-  html.ez-dark .ez-links a:hover{background:#1f2937;color:#fff}
-  html.ez-dark .ez-h1{color:#f8fafc}
-  html.ez-dark .ez-grad{background:linear-gradient(135deg,#fff 0%,#93c5fd 45%,#60a5fa 100%);-webkit-background-clip:text;-webkit-text-fill-color:transparent}
-  html.ez-dark .ez-intro,html.ez-dark .ez-proof{color:#94a3b8}
-  html.ez-dark .ez-btn-secondary{background:#111827;color:#f8fafc;border-color:#1e293b}
-  html.ez-dark .ez-stage{background:#111827;border-color:rgba(255,255,255,0.12)}
-  html.ez-dark .ez-stage-head{border-bottom-color:#1e293b}
-  html.ez-dark .ez-dot{background:#1e293b}
-  html.ez-dark .ez-sk{background:linear-gradient(90deg,#1f2937 25%,#334155 50%,#1f2937 75%);background-size:200% 100%}
-  html.ez-dark .ez-boot-timeout{background:#111827;border-color:#1e293b}
+  html.ez-dark .ez-links a:hover{background:#1b273e;color:#fff}
+  html.ez-dark .ez-hero-band{background-color:#0a254d;background-image:linear-gradient(to right,rgba(255,255,255,0.045) 1px,transparent 1px),linear-gradient(to bottom,rgba(255,255,255,0.045) 1px,transparent 1px),linear-gradient(135deg,#0b1e3d 0%,#0d3268 70%,#0e4388 100%)}
+  html.ez-dark .ez-stage{background:#111a2e;border-color:#1e2d45}
+  html.ez-dark .ez-stage-head{border-bottom-color:#1e2d45}
+  html.ez-dark .ez-dot{background:#1e2d45}
+  html.ez-dark .ez-sk{background:linear-gradient(90deg,#1b273e 25%,#334155 50%,#1b273e 75%);background-size:200% 100%}
+  html.ez-dark .ez-boot-timeout{background:#111a2e;border-color:#1e2d45}
   html.ez-dark .ez-boot-timeout p{color:#e2e8f0}
-  html.ez-dark .ez-boot-actions .ez-btn-ghost{background:#1f2937;color:#f8fafc;border-color:#334155}
+  html.ez-dark .ez-boot-actions .ez-btn-ghost{background:#1b273e;color:#f8fafc;border-color:#334155}
   .ez-compact-head{max-width:1280px;margin:0 auto;padding:32px 16px 18px;box-sizing:border-box}
-  .ez-compact-h1{margin:0 0 10px;font-size:clamp(1.75rem,3.6vw,2.6rem);line-height:1.15;font-weight:900;letter-spacing:-0.03em;color:#0f172a;max-width:820px}
+  .ez-compact-h1{margin:0 0 10px;font-size:clamp(1.75rem,3.6vw,2.5rem);line-height:1.15;font-weight:700;letter-spacing:-0.025em;color:#0f172a;max-width:820px}
   .ez-compact-grid{max-width:1280px;margin:0 auto;padding:8px 16px 56px;display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:16px;box-sizing:border-box}
-  .ez-compact-card{background:#fff;border:1px solid #e2e8f0;border-radius:18px;padding:20px;display:grid;gap:12px}
+  .ez-compact-card{background:#fff;border:1px solid #dce5f0;border-radius:12px;padding:20px;display:grid;gap:12px}
   html.ez-dark .ez-compact-h1{color:#f8fafc}
-  html.ez-dark .ez-compact-card{background:#111827;border-color:#1e293b}
-  @media (min-width:640px){.ez-pill{display:inline-flex}.ez-nav{height:62px;padding:0 22px}.ez-hero{padding:52px 24px 64px}.ez-compact-head{padding:40px 24px 20px}.ez-compact-grid{padding:8px 24px 64px}}
+  html.ez-dark .ez-compact-card{background:#111a2e;border-color:#1e2d45}
+  @media (min-width:640px){.ez-pill{display:inline-flex}.ez-nav{padding:0 24px}.ez-hero{padding:56px 24px 64px}.ez-compact-head{padding:40px 24px 20px}.ez-compact-grid{padding:8px 24px 64px}}
   @media (min-width:768px){.ez-links{display:flex}}
-  @media (min-width:1024px){.ez-hero{grid-template-columns:1.15fr 1.05fr;gap:56px;padding:64px 32px 72px}.ez-stage{min-height:360px}}
+  @media (min-width:1024px){.ez-nav{padding:0 32px}.ez-hero{grid-template-columns:1.12fr 1.08fr;gap:48px;padding:64px 32px}.ez-stage{min-height:340px}}
   @keyframes ez-bar{0%{background-position:200% 0}100%{background-position:-200% 0}}
   @keyframes ez-shimmer{0%{background-position:200% 0}100%{background-position:-200% 0}}
   @media (prefers-reduced-motion: reduce){.ez-boot-bar,.ez-sk{animation:none}}
@@ -232,32 +231,33 @@ function renderLandingShell({ route, eyebrow, h1, intro, primaryHref = '/dashboa
     return `<div id="app-initial-loader" class="ez-landing-shell">
   <div class="ez-boot-bar" aria-hidden="true"></div>
   ${renderStaticNav()}
-  <main class="ez-hero">
-    <div>
-      <div class="ez-eyebrow">✦ ${safeEyebrow}</div>
-      <h1 class="ez-h1">Làm chủ từng dạng bài, <span class="ez-grad">bứt phá điểm thi</span> cùng ezonthi</h1>
-      <p class="ez-intro">${safeIntro}</p>
-      <div class="ez-hero-actions">
-        <a class="ez-btn-lg ez-btn-primary" href="/dashboard/">Bắt đầu học ngay →</a>
-        <a class="ez-btn-lg ez-btn-secondary" href="/de-thi-that-lop-12/">Duyệt 190 đề thi thật</a>
+  <div class="ez-hero-band">
+    <main class="ez-hero">
+      <div>
+        <div class="ez-eyebrow">${safeEyebrow}</div>
+        <h1 class="ez-h1">Làm chủ từng dạng bài, <span class="ez-grad">bứt phá điểm thi</span> cùng ezonthi</h1>
+        <p class="ez-intro">${safeIntro}</p>
+        <div class="ez-hero-actions">
+          <a class="ez-btn-lg ez-btn-primary" href="/dashboard/">Bắt đầu học ngay →</a>
+          <a class="ez-btn-lg ez-btn-secondary" href="/de-thi-that-lop-12/">Duyệt 190 đề thi thật</a>
+        </div>
+        <div class="ez-proof"><span>190 đề Sở &amp; trường thật · 4.859 câu hỏi kèm ảnh đề gốc · Chuẩn GDPT 2018</span></div>
       </div>
-      <div class="ez-proof"><span>190 đề Sở &amp; trường thật · 4.859 câu hỏi kèm ảnh đề gốc · Chuẩn GDPT 2018</span></div>
-    </div>
-    <div class="ez-stage" aria-hidden="true">
-      <div class="ez-stage-head">
-        <span class="ez-dot"></span><span class="ez-dot"></span><span class="ez-dot"></span>
-        <div class="ez-sk" style="height:14px;width:44%;margin-left:8px"></div>
+      <div class="ez-stage" aria-hidden="true">
+        <div class="ez-stage-head">
+          <div class="ez-sk" style="height:14px;width:40%"></div>
+        </div>
+        <div class="ez-sk" style="height:22px;width:78%"></div>
+        <div class="ez-sk" style="height:14px;width:92%"></div>
+        <div style="display:grid;gap:10px;margin-top:6px">
+          <div class="ez-sk" style="height:44px;width:100%"></div>
+          <div class="ez-sk" style="height:44px;width:100%"></div>
+          <div class="ez-sk" style="height:44px;width:100%"></div>
+          <div class="ez-sk" style="height:44px;width:100%"></div>
+        </div>
       </div>
-      <div class="ez-sk" style="height:22px;width:78%"></div>
-      <div class="ez-sk" style="height:14px;width:92%"></div>
-      <div style="display:grid;gap:10px;margin-top:6px">
-        <div class="ez-sk" style="height:44px;width:100%"></div>
-        <div class="ez-sk" style="height:44px;width:100%"></div>
-        <div class="ez-sk" style="height:44px;width:100%"></div>
-        <div class="ez-sk" style="height:44px;width:100%"></div>
-      </div>
-    </div>
-  </main>
+    </main>
+  </div>
   ${bootTimeoutBanner}
   ${landingShellStyle}
   ${bootCommonScript}
@@ -301,23 +301,23 @@ const compactBootShell = `<div id="app-initial-loader" class="ez-boot-shell" rol
   </div>
   ${bootTimeoutBanner}
   <style>
-    .ez-boot-shell{min-height:100vh;display:flex;flex-direction:column;align-items:center;justify-content:center;background:#f8fafc;color:#0f172a;font-family:"Be Vietnam Pro",system-ui,-apple-system,sans-serif;padding:24px;box-sizing:border-box;position:relative}
-    .ez-boot-bar{position:fixed;top:0;left:0;right:0;height:3px;background:linear-gradient(90deg,transparent,#2563eb,#6366f1,transparent);background-size:200% 100%;animation:ez-bar 1.3s linear infinite;z-index:60}
+    .ez-boot-shell{min-height:100vh;display:flex;flex-direction:column;align-items:center;justify-content:center;background:#f6f8fb;color:#0f172a;font-family:"IBM Plex Sans",system-ui,-apple-system,sans-serif;padding:24px;box-sizing:border-box;position:relative}
+    .ez-boot-bar{position:fixed;top:0;left:0;right:0;height:3px;background:linear-gradient(90deg,transparent,#0b5cc4,#084aa0,transparent);background-size:200% 100%;animation:ez-bar 1.3s linear infinite;z-index:60}
     .ez-boot-center{display:flex;flex-direction:column;align-items:center;gap:14px;text-align:center}
     .ez-boot-logo{height:40px;width:auto;display:block}
-    .ez-boot-spinner{width:30px;height:30px;border:2.5px solid rgba(37,99,235,0.16);border-top-color:#2563eb;border-radius:50%;animation:ez-spin 0.8s linear infinite}
-    .ez-boot-hint{margin:0;font-size:13px;font-weight:600;color:#64748b}
-    .ez-boot-timeout{position:fixed;bottom:18px;left:50%;transform:translateX(-50%);width:min(92vw,470px);background:#fff;border:1px solid #e2e8f0;border-radius:16px;padding:14px 36px 14px 16px;box-shadow:0 16px 36px -10px rgba(15,23,42,0.2);text-align:center;z-index:70;box-sizing:border-box}
+    .ez-boot-spinner{width:30px;height:30px;border:2.5px solid rgba(11,92,196,0.16);border-top-color:#0b5cc4;border-radius:50%;animation:ez-spin 0.8s linear infinite}
+    .ez-boot-hint{margin:0;font-size:13px;font-weight:500;color:#475569}
+    .ez-boot-timeout{position:fixed;bottom:18px;left:50%;transform:translateX(-50%);width:min(92vw,470px);background:#fff;border:1px solid #dce5f0;border-radius:12px;padding:14px 36px 14px 16px;box-shadow:0 8px 24px -6px rgba(15,23,42,0.14);text-align:center;z-index:70;box-sizing:border-box}
     .ez-boot-close{position:absolute;top:8px;right:10px;border:none;background:transparent;color:#64748b;font-size:20px;line-height:1;cursor:pointer;padding:2px 6px}
     .ez-boot-timeout p{margin:0 0 10px;font-size:13px;line-height:1.5;color:#334155;font-weight:500}
     .ez-boot-actions{display:flex;gap:8px;justify-content:center;flex-wrap:wrap}
-    .ez-boot-actions button{border:none;border-radius:999px;padding:8px 16px;font-size:12px;font-weight:700;cursor:pointer;background:#2563eb;color:#fff;font-family:inherit}
+    .ez-boot-actions button{border:none;border-radius:8px;padding:8px 16px;font-size:12px;font-weight:600;cursor:pointer;background:#0b5cc4;color:#fff;font-family:inherit}
     .ez-boot-actions .ez-btn-ghost{background:#f1f5f9;color:#0f172a;border:1px solid #cbd5e1}
-    html.ez-dark .ez-boot-shell{background:#0b0f19;color:#f8fafc}
+    html.ez-dark .ez-boot-shell{background:#0b1120;color:#f8fafc}
     html.ez-dark .ez-boot-hint{color:#94a3b8}
-    html.ez-dark .ez-boot-timeout{background:#111827;border-color:#1e293b}
+    html.ez-dark .ez-boot-timeout{background:#111a2e;border-color:#1e2d45}
     html.ez-dark .ez-boot-timeout p{color:#e2e8f0}
-    html.ez-dark .ez-boot-actions .ez-btn-ghost{background:#1f2937;color:#f8fafc;border-color:#334155}
+    html.ez-dark .ez-boot-actions .ez-btn-ghost{background:#1b273e;color:#f8fafc;border-color:#334155}
     @keyframes ez-spin{to{transform:rotate(360deg)}}
     @keyframes ez-bar{0%{background-position:200% 0}100%{background-position:-200% 0}}
     @media (prefers-reduced-motion: reduce){.ez-boot-spinner,.ez-boot-bar{animation:none}}

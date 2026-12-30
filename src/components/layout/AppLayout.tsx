@@ -16,7 +16,7 @@ import {
   Check,
   Lock,
   Users,
-  Sparkles,
+  Bot,
   LifeBuoy,
   TrendingUp,
   BookMarked,
@@ -368,7 +368,7 @@ export const AppLayout: React.FC = () => {
           : [])
       ]
       : []),
-    { path: COURSE_ROUTES.aiTutor(selectedGrade, selectedSubject), label: 'Gia sư', icon: Sparkles },
+    { path: COURSE_ROUTES.aiTutor(selectedGrade, selectedSubject), label: 'Gia sư', icon: Bot },
     { path: COURSE_ROUTES.mistakes(selectedGrade, selectedSubject), label: 'Sổ lỗi sai', icon: Bookmark },
     {
       path: COURSE_ROUTES.exam(selectedGrade, selectedSubject),
@@ -482,7 +482,7 @@ export const AppLayout: React.FC = () => {
             >
               <Bell size={16} className={cn(unreadNotificationCount > 0 ? "text-brand-action animate-bounce" : "text-muted-foreground")} />
               {unreadNotificationCount > 0 && (
-                <span className="absolute -top-1 -right-1 px-1.5 py-0.5 text-[9px] font-black bg-rose-500 text-white rounded-full leading-none shadow-sm animate-pulse">
+                <span className="absolute -top-1 -right-1 px-1.5 py-0.5 text-[9px] font-bold bg-rose-500 text-white rounded-full leading-none shadow-sm animate-pulse">
                   {unreadNotificationCount > 9 ? '9+' : unreadNotificationCount}
                 </span>
               )}
@@ -506,7 +506,7 @@ export const AppLayout: React.FC = () => {
             onClick={() => navigate(ROUTES.SUPPORT)}
             aria-label="Trợ giúp"
             className={cn(
-              "p-2 rounded-xl text-xs font-extrabold transition-all cursor-pointer flex items-center gap-1.5 border",
+              "p-2 rounded-xl text-xs font-semibold transition-all cursor-pointer flex items-center gap-1.5 border",
               location.pathname.startsWith(ROUTES.SUPPORT)
                 ? "bg-primary/10 text-primary border-primary/30"
                 : "bg-secondary/60 text-muted-foreground hover:text-foreground border-border/20"
@@ -580,7 +580,7 @@ export const AppLayout: React.FC = () => {
                 <div className="absolute left-0 right-0 mt-2 bg-card/95 backdrop-blur-xl border border-border/40 rounded-3xl shadow-xl p-3 space-y-3 z-40 max-h-[300px] overflow-y-auto">
                   {courseGroups.map((group) => (
                     <div key={group.grade} className="space-y-1.5">
-                      <span className="text-[9px] text-muted-foreground font-black uppercase tracking-wider px-2 block">
+                      <span className="text-[9px] text-muted-foreground font-bold uppercase tracking-wider px-2 block">
                         {group.gradeTitle}
                       </span>
                       <div className="space-y-0.5">
@@ -596,11 +596,11 @@ export const AppLayout: React.FC = () => {
                                 handleContextChange(group.grade as GradeCode, course.code as SubjectCode);
                               }}
                               className={cn(
-                                "w-full flex items-center gap-2 px-3 py-2 rounded-xl text-left text-xs font-extrabold transition-all cursor-pointer relative",
+                                "w-full flex items-center gap-2 px-3 py-2 rounded-xl text-left text-xs font-semibold transition-all cursor-pointer relative",
                                 course.isLocked
                                   ? "text-muted-foreground/50 cursor-not-allowed opacity-60"
                                   : isActive
-                                    ? "bg-primary/10 text-primary font-black border-l-4 border-primary pl-2 shadow-inner"
+                                    ? "bg-primary/10 text-primary font-bold border-l-4 border-primary pl-2 shadow-inner"
                                     : "text-foreground hover:bg-secondary/60"
                               )}
                             >
@@ -724,7 +724,7 @@ export const AppLayout: React.FC = () => {
                       <div className="flex items-center justify-between flex-1 min-w-0">
                         <span className="truncate">Khảo sát & Góp ý 💬</span>
                         {!isSurveyCompleted && (
-                          <span className="px-2 py-0.5 text-[9px] bg-brand-action text-white rounded-md font-black animate-pulse shadow-sm shrink-0 ml-1.5">
+                          <span className="px-2 py-0.5 text-[9px] bg-brand-action text-white rounded-md font-bold animate-pulse shadow-sm shrink-0 ml-1.5">
                             Mới 🎁
                           </span>
                         )}
@@ -743,14 +743,14 @@ export const AppLayout: React.FC = () => {
         {MONETIZATION_ENABLED && user && !isPremium && !effectiveCollapsed && (
           <div className="mx-4 my-3.5 p-4.5 rounded-2xl glass-premium text-center shrink-0 border border-amber-500/25 shadow-md shadow-amber-500/5 relative overflow-hidden group">
             <div className="absolute top-0 right-0 w-12 h-12 bg-amber-400/20 rounded-full blur-xl -mr-3 -mt-3 group-hover:scale-125 transition-transform duration-500" />
-            <span className="text-[10px] font-black text-amber-600 dark:text-amber-400 block mb-1 tracking-wider uppercase flex items-center justify-center gap-1">
+            <span className="text-[10px] font-bold text-amber-600 dark:text-amber-400 block mb-1 tracking-wider uppercase flex items-center justify-center gap-1">
               👑 NÂNG CẤP PREMIUM
             </span>
             <p className="text-[9px] text-amber-700/80 dark:text-amber-300/80 font-bold mb-3">Mở khóa Gia sư & Chặng 3</p>
             <button
               onClick={() => { setIsSidebarOpen(false); navigate('/premium'); }}
               aria-label="Kích hoạt Premium"
-              className="w-full py-2 bg-brand-action hover:bg-brand-action/90 text-white font-black text-[11px] rounded-lg shadow-md hover:shadow-lg hover:shadow-brand-action/10 active:scale-95 transition-all cursor-pointer animate-pulse-glow"
+              className="w-full py-2 bg-brand-action hover:bg-brand-action/90 text-white font-bold text-[11px] rounded-lg shadow-md hover:shadow-lg hover:shadow-brand-action/10 active:scale-95 transition-all cursor-pointer animate-pulse-glow"
             >
               Kích hoạt ngay
             </button>
@@ -775,20 +775,20 @@ export const AppLayout: React.FC = () => {
                       isPremium ? "border-amber-400/60 shadow-md shadow-amber-400/10" : "border-primary/20"
                     )}
                   >
-                    <span className={cn("text-xs font-black", isPremium ? "text-amber-500" : "text-primary")}>
+                    <span className={cn("text-xs font-bold", isPremium ? "text-amber-500" : "text-primary")}>
                       {user.displayName ? user.displayName.charAt(0).toUpperCase() : 'U'}
                     </span>
                   </div>
                   {!effectiveCollapsed && (
                     <div className="flex flex-col min-w-0 flex-1 text-left">
-                      <span className="text-xs font-extrabold truncate text-foreground leading-none flex items-center gap-1.5">
+                      <span className="text-xs font-semibold truncate text-foreground leading-none flex items-center gap-1.5">
                         {user.displayName || 'Học sinh'}
                         {isPremium && (
-                          <span className="px-1.5 py-0.5 text-[7px] bg-brand-action text-white rounded-sm font-black tracking-widest shrink-0 leading-none">PREMIUM</span>
+                          <span className="px-1.5 py-0.5 text-[7px] bg-brand-action text-white rounded-sm font-bold tracking-widest shrink-0 leading-none">PREMIUM</span>
                         )}
                       </span>
                       <span className="text-[9px] text-muted-foreground font-semibold truncate leading-none mt-2">{user.email}</span>
-                      <span className="text-[9px] text-primary font-extrabold hover:underline leading-none mt-2.5 self-start active:scale-95">
+                      <span className="text-[9px] text-primary font-semibold hover:underline leading-none mt-2.5 self-start active:scale-95">
                         Cài đặt tài khoản
                       </span>
                     </div>
@@ -800,7 +800,7 @@ export const AppLayout: React.FC = () => {
                 disabled={isAuthLoading}
                 onClick={handleDirectGoogleSignIn}
                 aria-label="Đăng nhập bằng tài khoản Google"
-                className="w-full bg-primary hover:bg-primary/90 text-primary-foreground font-extrabold text-[11px] py-2.5 px-3 rounded-xl transition-all cursor-pointer shadow-xs active:scale-95 flex items-center justify-center gap-1.5 disabled:opacity-50 disabled:pointer-events-none"
+                className="w-full bg-primary hover:bg-primary/90 text-primary-foreground font-semibold text-[11px] py-2.5 px-3 rounded-xl transition-all cursor-pointer shadow-xs active:scale-95 flex items-center justify-center gap-1.5 disabled:opacity-50 disabled:pointer-events-none"
               >
                 {isAuthLoading ? (
                   <Loader size={14} className="animate-spin" />
@@ -869,7 +869,7 @@ export const AppLayout: React.FC = () => {
                     <div className="absolute left-0 mt-2 w-64 bg-card/95 backdrop-blur-xl border border-border/40 rounded-3xl shadow-xl p-3 space-y-3.5 z-40 animate-fade-in">
                       {courseGroups.map((group) => (
                         <div key={group.grade} className="space-y-1.5">
-                          <span className="text-[9px] text-muted-foreground font-black uppercase tracking-wider px-2 block">
+                          <span className="text-[9px] text-muted-foreground font-bold uppercase tracking-wider px-2 block">
                             {group.gradeTitle}
                           </span>
                           <div className="space-y-0.5">
@@ -885,11 +885,11 @@ export const AppLayout: React.FC = () => {
                                     handleContextChange(group.grade as GradeCode, course.code as SubjectCode);
                                   }}
                                   className={cn(
-                                    "w-full flex items-center gap-2 px-3 py-2 rounded-xl text-left text-xs font-extrabold transition-all cursor-pointer relative",
+                                    "w-full flex items-center gap-2 px-3 py-2 rounded-xl text-left text-xs font-semibold transition-all cursor-pointer relative",
                                     course.isLocked
                                       ? "text-muted-foreground/50 cursor-not-allowed opacity-60"
                                       : isActive
-                                        ? "bg-primary/10 text-primary font-black border-l-4 border-primary pl-2 shadow-inner"
+                                        ? "bg-primary/10 text-primary font-bold border-l-4 border-primary pl-2 shadow-inner"
                                         : "text-foreground hover:bg-secondary/60 hover:translate-x-1"
                                   )}
                                 >
@@ -917,9 +917,9 @@ export const AppLayout: React.FC = () => {
                 onClick={() => navigate(ROUTES.NEWS)}
                 aria-label="Thông báo học tập & Bảng tin"
                 className={cn(
-                  "px-3 py-1.5 text-xs font-extrabold rounded-2xl border transition-all duration-200 flex items-center gap-1.5 cursor-pointer shadow-xs active:scale-95 relative",
+                  "px-3 py-1.5 text-xs font-semibold rounded-2xl border transition-all duration-200 flex items-center gap-1.5 cursor-pointer shadow-xs active:scale-95 relative",
                   location.pathname.startsWith(ROUTES.NEWS)
-                    ? "bg-primary/12 text-primary border-primary/40 shadow-sm shadow-primary/5 font-black"
+                    ? "bg-primary/12 text-primary border-primary/40 shadow-sm shadow-primary/5 font-bold"
                     : "bg-secondary/50 hover:bg-secondary border-border/40 text-foreground"
                 )}
                 title="Bảng tin thông báo"
@@ -927,7 +927,7 @@ export const AppLayout: React.FC = () => {
                 <Bell size={16} className={cn(unreadNotificationCount > 0 ? "text-brand-action animate-bounce" : "text-muted-foreground")} />
                 <span className="hidden lg:inline font-bold">Thông báo</span>
                 {unreadNotificationCount > 0 && (
-                  <span className="px-1.5 py-0.5 text-[9px] font-black bg-rose-500 text-white rounded-full leading-none shadow-sm animate-pulse ml-0.5">
+                  <span className="px-1.5 py-0.5 text-[9px] font-bold bg-rose-500 text-white rounded-full leading-none shadow-sm animate-pulse ml-0.5">
                     {unreadNotificationCount > 9 ? '9+' : unreadNotificationCount}
                   </span>
                 )}
@@ -937,7 +937,7 @@ export const AppLayout: React.FC = () => {
             <button
               onClick={toggleDarkMode}
               aria-label={darkMode ? "Chuyển sang giao diện Sáng" : "Chuyển sang giao diện Tối"}
-              className="px-3 py-1.5 text-xs font-extrabold rounded-2xl bg-secondary/50 hover:bg-secondary border border-border/40 text-foreground transition-all duration-200 flex items-center gap-1.5 cursor-pointer shadow-xs active:scale-95"
+              className="px-3 py-1.5 text-xs font-semibold rounded-2xl bg-secondary/50 hover:bg-secondary border border-border/40 text-foreground transition-all duration-200 flex items-center gap-1.5 cursor-pointer shadow-xs active:scale-95"
               title={darkMode ? "Chuyển sang Giao diện Sáng (Light Mode)" : "Chuyển sang Giao diện Tối (Dark Mode)"}
             >
               {darkMode ? (
@@ -957,7 +957,7 @@ export const AppLayout: React.FC = () => {
               onClick={() => navigate(ROUTES.SUPPORT)}
               aria-label="Trợ giúp"
               className={cn(
-                "px-3 py-1.5 text-xs font-extrabold rounded-2xl border transition-all duration-200 flex items-center gap-1.5 cursor-pointer shadow-xs active:scale-95",
+                "px-3 py-1.5 text-xs font-semibold rounded-2xl border transition-all duration-200 flex items-center gap-1.5 cursor-pointer shadow-xs active:scale-95",
                 location.pathname.startsWith(ROUTES.SUPPORT)
                   ? "bg-primary/12 text-primary border-primary/40 shadow-sm shadow-primary/5"
                   : "bg-secondary/50 hover:bg-secondary border-border/40 text-muted-foreground hover:text-foreground"
@@ -980,7 +980,7 @@ export const AppLayout: React.FC = () => {
                 disabled={isAuthLoading}
                 onClick={handleDirectGoogleSignIn}
                 aria-label="Đăng nhập bằng tài khoản Google"
-                className="px-3.5 py-2 bg-primary hover:bg-primary/95 text-primary-foreground font-black text-xs rounded-xl shadow-md hover:shadow-lg active:scale-95 transition-all cursor-pointer flex items-center gap-2 shrink-0 disabled:opacity-50 disabled:pointer-events-none h-9"
+                className="px-3.5 py-2 bg-primary hover:bg-primary/95 text-primary-foreground font-bold text-xs rounded-xl shadow-md hover:shadow-lg active:scale-95 transition-all cursor-pointer flex items-center gap-2 shrink-0 disabled:opacity-50 disabled:pointer-events-none h-9"
               >
                 {isAuthLoading ? (
                   <Loader size={14} className="animate-spin" />
@@ -1000,7 +1000,7 @@ export const AppLayout: React.FC = () => {
               <button
                 onClick={() => navigate(ROUTES.PREMIUM)}
                 aria-label="Nâng cấp tài khoản Premium"
-                className="px-3.5 py-2 bg-brand-action hover:bg-brand-action/90 text-white font-black text-xs rounded-lg shadow-md hover:shadow-lg active:scale-95 transition-all cursor-pointer flex items-center gap-1 shrink-0"
+                className="px-3.5 py-2 bg-brand-action hover:bg-brand-action/90 text-white font-bold text-xs rounded-lg shadow-md hover:shadow-lg active:scale-95 transition-all cursor-pointer flex items-center gap-1 shrink-0"
               >
                 👑 Lên Premium
               </button>
@@ -1024,7 +1024,7 @@ export const AppLayout: React.FC = () => {
             <div className="flex h-[60vh] w-full items-center justify-center">
               <div className="flex flex-col items-center gap-3 text-center">
                 <Loader size={36} className="animate-spin text-primary" />
-                <h3 className="text-sm font-black text-foreground">Đang tải dữ liệu học tập...</h3>
+                <h3 className="text-sm font-bold text-foreground">Đang tải dữ liệu học tập...</h3>
                 <p className="text-xs font-semibold text-muted-foreground">Vui lòng chờ trong giây lát.</p>
               </div>
             </div>
@@ -1033,7 +1033,7 @@ export const AppLayout: React.FC = () => {
               <div className="flex h-[60vh] w-full items-center justify-center">
                 <div className="flex flex-col items-center gap-3 text-center">
                   <Loader size={36} className="animate-spin text-primary" />
-                  <h3 className="text-sm font-black text-foreground">Đang tải trang...</h3>
+                  <h3 className="text-sm font-bold text-foreground">Đang tải trang...</h3>
                 </div>
               </div>
             }>

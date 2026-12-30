@@ -20,7 +20,7 @@ export const PolicyModal: React.FC<PolicyModalProps> = ({ isOpen, onClose }) => 
             <div className="w-8 h-8 rounded-xl bg-primary/10 text-primary flex items-center justify-center shrink-0">
               <ShieldCheck size={16} />
             </div>
-            <span className="font-black text-xs uppercase tracking-wider text-foreground">Điều khoản & Chính sách sử dụng</span>
+            <span className="font-bold text-xs uppercase tracking-wider text-foreground">Điều khoản & Chính sách sử dụng</span>
           </div>
           <button
             onClick={onClose}
@@ -36,7 +36,7 @@ export const PolicyModal: React.FC<PolicyModalProps> = ({ isOpen, onClose }) => 
 
           {/* Section 1: Điều khoản dịch vụ */}
           <div className="space-y-2.5">
-            <h4 className="font-black text-sm text-foreground flex items-center gap-1.5 border-b border-border/40 pb-1.5">
+            <h4 className="font-bold text-sm text-foreground flex items-center gap-1.5 border-b border-border/40 pb-1.5">
               <FileText size={15} className="text-primary" />
               1. Điều khoản Dịch vụ (Terms of Service)
             </h4>
@@ -54,7 +54,7 @@ export const PolicyModal: React.FC<PolicyModalProps> = ({ isOpen, onClose }) => 
 
           {/* Section 2: Chính sách bảo mật */}
           <div className="space-y-2.5">
-            <h4 className="font-black text-sm text-foreground flex items-center gap-1.5 border-b border-border/40 pb-1.5">
+            <h4 className="font-bold text-sm text-foreground flex items-center gap-1.5 border-b border-border/40 pb-1.5">
               <ShieldCheck size={15} className="text-emerald-500" />
               2. Chính sách Bảo mật Thông tin (Privacy Policy)
             </h4>
@@ -72,7 +72,7 @@ export const PolicyModal: React.FC<PolicyModalProps> = ({ isOpen, onClose }) => 
 
           {/* Section 3: Chính sách thanh toán và hoàn tiền */}
           <div className="space-y-2.5">
-            <h4 className="font-black text-sm text-foreground flex items-center gap-1.5 border-b border-border/40 pb-1.5">
+            <h4 className="font-bold text-sm text-foreground flex items-center gap-1.5 border-b border-border/40 pb-1.5">
               <CreditCard size={15} className="text-amber-500" />
               3. Chính sách Thanh toán & Hoàn tiền (Payment & Refund)
             </h4>
@@ -87,8 +87,8 @@ export const PolicyModal: React.FC<PolicyModalProps> = ({ isOpen, onClose }) => 
 
           {/* Section 4: Hỗ trợ và Giải quyết khiếu nại */}
           <div className="space-y-2.5">
-            <h4 className="font-black text-sm text-foreground flex items-center gap-1.5 border-b border-border/40 pb-1.5">
-              <HelpCircle size={15} className="text-indigo-500" />
+            <h4 className="font-bold text-sm text-foreground flex items-center gap-1.5 border-b border-border/40 pb-1.5">
+              <HelpCircle size={15} className="text-blue-500" />
               4. Giải quyết Khiếu nại & Hỗ trợ (Support & Dispute)
             </h4>
             <div className="text-[11px] font-semibold text-muted-foreground leading-relaxed space-y-2">

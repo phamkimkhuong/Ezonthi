@@ -118,7 +118,7 @@ export const ExamTakingView: React.FC<ExamTakingViewProps> = ({
                     : 'Đề gốc'}
                 </span>
               </div>
-              <h3 className="truncate text-sm sm:text-base font-black text-foreground mt-0.5">
+              <h3 className="truncate text-sm sm:text-base font-bold text-foreground mt-0.5">
                 {currentExam ? formatExamCardTitle(currentExam) : `Bài kiểm tra ${subjectLabel}`}
               </h3>
             </div>
@@ -126,7 +126,7 @@ export const ExamTakingView: React.FC<ExamTakingViewProps> = ({
             {/* Bên phải: Nút thao tác nhanh & Mini Timer trên Mobile */}
             <div className="flex shrink-0 items-center gap-2">
               <div role="timer" aria-label={`Thời gian còn lại ${formatTime(timeLeft)}`} className={cn(
-                'flex lg:hidden min-h-10 items-center gap-1.5 bg-card border px-2.5 py-1.5 rounded-xl shadow-2xs text-xs font-black tabular-nums',
+                'flex lg:hidden min-h-10 items-center gap-1.5 bg-card border px-2.5 py-1.5 rounded-xl shadow-2xs text-xs font-bold tabular-nums',
                 timerIsUrgent ? 'border-red-500/40 text-red-600 dark:text-red-400 animate-pulse' : 'border-border text-foreground'
               )}>
                 <Timer size={14} className={timerIsUrgent ? 'animate-pulse' : 'text-muted-foreground'} />
@@ -203,7 +203,7 @@ export const ExamTakingView: React.FC<ExamTakingViewProps> = ({
         {/* Quick Nav Drawer trên Mobile (< lg) */}
         <nav aria-label="Điều hướng câu hỏi di động" className="block lg:hidden rounded-2xl border border-border/60 bg-card p-3 shadow-2xs">
           <div className="mb-2 flex items-center justify-between gap-3">
-            <span className="text-[10px] font-extrabold uppercase tracking-wider text-muted-foreground">Điều hướng nhanh</span>
+            <span className="text-[10px] font-semibold uppercase tracking-wider text-muted-foreground">Điều hướng nhanh</span>
             <span className={`text-[10px] font-bold ${unansweredCount > 0 ? 'text-amber-600 dark:text-amber-400' : 'text-emerald-600 dark:text-emerald-400'}`}>
               {unansweredCount > 0 ? `Còn ${unansweredCount} câu` : 'Đã làm hết'}
             </span>
@@ -244,7 +244,7 @@ export const ExamTakingView: React.FC<ExamTakingViewProps> = ({
                 {section.title && (
                   <div id={`exam-section-${section.id}`} className="rounded-2xl border border-primary/15 bg-primary/[0.035] px-5 py-3.5">
                     <div className="flex flex-wrap items-center justify-between gap-2">
-                      <h4 className="text-sm font-black text-foreground">{section.title}</h4>
+                      <h4 className="text-sm font-bold text-foreground">{section.title}</h4>
                       <span className="text-[10px] font-bold text-muted-foreground">
                         {section.entries.length} câu
                         {section.points !== undefined ? ` · ${section.points} điểm` : ''}
@@ -281,7 +281,7 @@ export const ExamTakingView: React.FC<ExamTakingViewProps> = ({
                           >
                             <div className="flex flex-wrap items-center justify-between gap-3 pb-3 border-b border-border/60">
                               <div className="flex items-center gap-2">
-                                <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-xl bg-primary/10 text-primary text-xs font-black uppercase tracking-wider border border-primary/20">
+                                <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-xl bg-primary/10 text-primary text-xs font-bold uppercase tracking-wider border border-primary/20">
                                   {isAudioShared ? <Volume2 size={14} className="text-primary" /> : <BookOpen size={14} className="text-primary" />}
                                   {isAudioShared ? `Bài nghe · Câu ${firstNum} – Câu ${lastNum}` : `Đoạn văn đọc hiểu · Câu ${firstNum} – Câu ${lastNum}`}
                                 </span>
@@ -334,7 +334,7 @@ export const ExamTakingView: React.FC<ExamTakingViewProps> = ({
 
                             {q.stimulus.title && (
                               <div className="py-2 text-center">
-                                <h3 className="text-base sm:text-lg font-black tracking-wide uppercase text-foreground leading-snug">
+                                <h3 className="text-base sm:text-lg font-bold tracking-wide uppercase text-foreground leading-snug">
                                   {q.stimulus.title}
                                 </h3>
                                 <div className="w-16 h-0.5 bg-primary/40 mx-auto mt-2 rounded-full" />
@@ -371,7 +371,7 @@ export const ExamTakingView: React.FC<ExamTakingViewProps> = ({
                         >
                           <div className="flex items-center justify-between p-4 sm:px-6 py-3 border-b border-border/40 bg-secondary/20">
                             <div className="flex items-center gap-2.5">
-                              <span className="px-2.5 py-0.5 rounded-md bg-primary/10 text-primary font-black text-xs border border-primary/20">
+                              <span className="px-2.5 py-0.5 rounded-md bg-primary/10 text-primary font-bold text-xs border border-primary/20">
                                 Câu {idx + 1}
                               </span>
                               {q.cognitiveLevel && (
@@ -442,7 +442,7 @@ export const ExamTakingView: React.FC<ExamTakingViewProps> = ({
                                       )}
                                     >
                                       <span className={cn(
-                                        "w-7 h-7 rounded-lg flex items-center justify-center font-black text-xs shrink-0 transition-colors border",
+                                        "w-7 h-7 rounded-lg flex items-center justify-center font-bold text-xs shrink-0 transition-colors border",
                                         isSelected
                                           ? "bg-primary text-primary-foreground border-primary"
                                           : "bg-secondary text-muted-foreground border-border group-hover:border-primary/40 group-hover:text-foreground"
@@ -568,7 +568,7 @@ export const ExamTakingView: React.FC<ExamTakingViewProps> = ({
                   </span>
                 </div>
                 <div className={cn(
-                  "text-3xl font-black tabular-nums tracking-tight pt-1.5 flex items-center justify-center py-2",
+                  "text-3xl font-bold tabular-nums tracking-tight pt-1.5 flex items-center justify-center py-2",
                   timerIsUrgent ? "text-red-600 dark:text-red-400" : "text-foreground"
                 )}>
                   {formatTime(timeLeft)}

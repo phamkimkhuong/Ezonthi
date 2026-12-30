@@ -11,7 +11,7 @@ import {
   Award,
   ArrowRight,
   CheckCircle,
-  Sparkles,
+  Target,
   Zap,
   BookOpen,
   Loader,
@@ -249,8 +249,8 @@ export const Dashboard: React.FC = () => {
       {/* 🌟 Minimalist Greeting Header */}
       <div className="flex flex-col md:flex-row md:items-center justify-between gap-4">
         <div className="space-y-1">
-          <h2 className="text-xl md:text-2xl font-extrabold tracking-tight text-foreground flex items-center gap-2 font-sans">
-            <Sparkles className="text-amber-500 fill-amber-500 shrink-0" size={20} />
+          <h2 className="text-xl md:text-2xl font-semibold tracking-tight text-foreground flex items-center gap-2 font-sans">
+            <Target className="text-primary shrink-0" size={20} />
             Chào {formattedDisplayName}, người chiến thắng!
           </h2>
           <p className="text-xs md:text-sm text-muted-foreground font-medium italic max-w-2xl leading-relaxed">
@@ -263,7 +263,7 @@ export const Dashboard: React.FC = () => {
       {!user && (
         <div className="bg-primary/7 border border-primary/20 border-l-4 border-l-primary rounded-xl p-5 flex flex-col md:flex-row items-center justify-between gap-4">
           <div className="space-y-1 text-left">
-            <h3 className="text-sm font-black text-foreground">Bạn đang học ở chế độ xem thử (Guest Mode)</h3>
+            <h3 className="text-sm font-bold text-foreground">Bạn đang học ở chế độ xem thử (Guest Mode)</h3>
             <p className="text-[11px] text-muted-foreground font-semibold">
               {MONETIZATION_ENABLED
                 ? 'Đăng nhập tài khoản Google để nhận ngay 30 ngày dùng thử Premium miễn phí, học lý thuyết đầy đủ và lưu trữ toàn bộ tiến trình học.'
@@ -291,7 +291,7 @@ export const Dashboard: React.FC = () => {
           {!isPremium && !trialActivated && !userData?.trialConsumed && (
             <div className="bg-brand-action/7 border border-brand-action/20 border-l-4 border-l-brand-action rounded-xl p-5 flex flex-col md:flex-row items-center justify-between gap-4">
               <div className="space-y-1 text-left">
-                <h3 className="text-sm font-black text-foreground flex items-center gap-1.5">
+                <h3 className="text-sm font-bold text-foreground flex items-center gap-1.5">
                   🎁 Quà tặng bứt phá: Trải nghiệm Premium 30 ngày hoàn toàn miễn phí!
                 </h3>
                 <p className="text-[11px] text-muted-foreground font-semibold">
@@ -311,7 +311,7 @@ export const Dashboard: React.FC = () => {
           {isPremium && trialActivated && (
             <div className="bg-amber-500/7 border border-amber-600/20 border-l-4 border-l-amber-600 rounded-xl p-5 flex flex-col md:flex-row items-center justify-between gap-4">
               <div className="space-y-1 text-left">
-                <h3 className="text-sm font-black text-foreground flex items-center gap-1.5">
+                <h3 className="text-sm font-bold text-foreground flex items-center gap-1.5">
                   👑 Bạn đang trong thời gian trải nghiệm Premium miễn phí (Còn lại {remainingDays} ngày)
                 </h3>
                 <p className="text-[11px] text-muted-foreground font-semibold">
@@ -331,7 +331,7 @@ export const Dashboard: React.FC = () => {
           {!isPremium && trialActivated && (
             <div className="bg-rose-500/7 border border-rose-500/20 border-l-4 border-l-rose-600 rounded-xl p-5 flex flex-col md:flex-row items-center justify-between gap-4">
               <div className="space-y-1 text-left">
-                <h3 className="text-sm font-black text-foreground flex items-center gap-1.5">
+                <h3 className="text-sm font-bold text-foreground flex items-center gap-1.5">
                   ⚠️ Thời gian dùng thử Premium 30 ngày của bạn đã kết thúc
                 </h3>
                 <p className="text-[11px] text-muted-foreground font-semibold">
@@ -376,14 +376,14 @@ export const Dashboard: React.FC = () => {
               {activeTheoryStatus === 'completed' ? (
                 <div className="space-y-3 py-4 text-center flex flex-col items-center">
                   <CheckCircle className="text-emerald-500" size={40} />
-                  <h3 className="text-base font-black text-foreground">Đã học xong lý thuyết!</h3>
+                  <h3 className="text-base font-bold text-foreground">Đã học xong lý thuyết!</h3>
                   <p className="text-xs text-muted-foreground font-semibold max-w-sm leading-relaxed">
                     Tuyệt vời! Bạn đã hoàn thành đọc toàn bộ lý thuyết lộ trình môn học này. Hãy chuyển sang phần luyện tập để thực chiến.
                   </p>
                   <Button
                     onClick={() => navigate('/roadmap')}
                     variant="outline"
-                    className="mt-2 font-black py-2.5 px-6 text-xs border border-border text-foreground hover:text-primary rounded-xl cursor-pointer"
+                    className="mt-2 font-bold py-2.5 px-6 text-xs border border-border text-foreground hover:text-primary rounded-xl cursor-pointer"
                   >
                     Xem lại lộ trình học <ArrowRight size={12} className="ml-1" />
                   </Button>
@@ -392,7 +392,7 @@ export const Dashboard: React.FC = () => {
                 <>
                   <div className="space-y-1.5">
                     <span className={cn(
-                      "text-[9px] font-extrabold uppercase px-2 py-0.5 rounded-md border inline-block leading-none",
+                      "text-[9px] font-semibold uppercase px-2 py-0.5 rounded-md border inline-block leading-none",
                       activeTheoryStatus === 'inprogress'
                         ? "bg-amber-500/10 border-amber-500/20 text-amber-600 dark:text-amber-400"
                         : "bg-secondary text-muted-foreground border-border/40"
@@ -410,7 +410,7 @@ export const Dashboard: React.FC = () => {
                   <Button
                     onClick={() => navigate(`/question-types/${activeTheoryType.id}`)}
                     className={cn(
-                      "w-fit px-8 font-black py-3 text-xs text-white rounded-2xl shadow-md hover:shadow-lg active:scale-[0.98] transition-all cursor-pointer flex items-center justify-center gap-1.5 self-start",
+                      "w-fit px-8 font-bold py-3 text-xs text-white rounded-2xl shadow-md hover:shadow-lg active:scale-[0.98] transition-all cursor-pointer flex items-center justify-center gap-1.5 self-start",
                       subjectTheme.solid
                     )}
                   >
@@ -441,14 +441,14 @@ export const Dashboard: React.FC = () => {
               {activePracticeStatus === 'completed' ? (
                 <div className="space-y-3 py-4 text-center flex flex-col items-center">
                   <Award className="text-amber-500" size={40} />
-                  <h3 className="text-base font-black text-foreground">Đã hoàn thành luyện tập!</h3>
+                  <h3 className="text-base font-bold text-foreground">Đã hoàn thành luyện tập!</h3>
                   <p className="text-xs text-muted-foreground font-semibold max-w-sm leading-relaxed">
                     Chúc mừng! Bạn đã đạt mức thành thạo tối thiểu 2 sao cho toàn bộ các dạng bài tập môn học này.
                   </p>
                   <Button
                     onClick={() => navigate(buildCoursePath(selectedGrade, selectedSubject, 'roadmap'))}
                     variant="outline"
-                    className="mt-2 font-black py-2.5 px-6 text-xs border border-border text-foreground hover:text-primary rounded-xl cursor-pointer"
+                    className="mt-2 font-bold py-2.5 px-6 text-xs border border-border text-foreground hover:text-primary rounded-xl cursor-pointer"
                   >
                     Xem lại toàn bộ Lộ trình học <ArrowRight size={12} className="ml-1" />
                   </Button>
@@ -457,7 +457,7 @@ export const Dashboard: React.FC = () => {
                 <>
                   <div className="space-y-1.5">
                     <span className={cn(
-                      "text-[9px] font-extrabold uppercase px-2 py-0.5 rounded-md border inline-block leading-none",
+                      "text-[9px] font-semibold uppercase px-2 py-0.5 rounded-md border inline-block leading-none",
                       activePracticeStatus === 'inprogress'
                         ? "bg-amber-500/10 border-amber-500/20 text-amber-600 dark:text-amber-400"
                         : "bg-secondary text-muted-foreground border-border/40"
@@ -473,7 +473,7 @@ export const Dashboard: React.FC = () => {
                   </div>
 
                   <div className="space-y-2 bg-secondary/20 p-4.5 rounded-2xl border border-border/10">
-                    <div className="flex items-center justify-between text-xs font-black text-foreground">
+                    <div className="flex items-center justify-between text-xs font-bold text-foreground">
                       <span className="flex items-center gap-1">
                         🎯 Mức thành thạo: <span className="text-primary">{activePracticeScore}/100</span>
                       </span>
@@ -496,7 +496,7 @@ export const Dashboard: React.FC = () => {
                   <Button
                     onClick={() => navigate(buildCoursePath(selectedGrade, selectedSubject, 'practice', activePracticeType.id))}
                     className={cn(
-                      "w-fit px-8 font-black py-3 text-xs text-white rounded-2xl shadow-md hover:shadow-lg active:scale-[0.98] transition-all cursor-pointer flex items-center justify-center gap-1.5 self-start",
+                      "w-fit px-8 font-bold py-3 text-xs text-white rounded-2xl shadow-md hover:shadow-lg active:scale-[0.98] transition-all cursor-pointer flex items-center justify-center gap-1.5 self-start",
                       subjectTheme.solid
                     )}
                   >
@@ -539,14 +539,14 @@ export const Dashboard: React.FC = () => {
                     )}
                   >
                     <span className={cn(
-                      "text-[9px] font-extrabold",
-                      isToday ? "text-amber-600 dark:text-amber-400 font-black" : "text-muted-foreground"
+                      "text-[9px] font-semibold",
+                      isToday ? "text-amber-600 dark:text-amber-400 font-bold" : "text-muted-foreground"
                     )}>
                       {isToday ? "Hôm nay" : day.label.split(' ')[0]}
                     </span>
                     <div
                       className={cn(
-                        "w-8 h-8 rounded-xl flex items-center justify-center text-xs font-black transition-all shadow-xs",
+                        "w-8 h-8 rounded-xl flex items-center justify-center text-xs font-bold transition-all shadow-xs",
                         day.active
                           ? "bg-emerald-500 text-white shadow-sm shadow-emerald-500/20"
                           : isToday
@@ -557,7 +557,7 @@ export const Dashboard: React.FC = () => {
                     >
                       {day.count > 0 ? day.count : isToday ? '⚡' : '-'}
                     </div>
-                    <span className="text-[8px] font-extrabold text-muted-foreground/60">{day.label.split(' ')[1]?.replace(/[()]/g, '')}</span>
+                    <span className="text-[8px] font-semibold text-muted-foreground/60">{day.label.split(' ')[1]?.replace(/[()]/g, '')}</span>
                   </div>
                 );
               })}
@@ -643,15 +643,15 @@ export const Dashboard: React.FC = () => {
           </Card>
 
           {/* Thẻ mời tham gia Cộng đồng Zalo học tập */}
-          <Card className="border border-sky-500/25 bg-gradient-to-br from-sky-500/[0.06] via-card to-indigo-500/[0.05] rounded-3xl shadow-sm overflow-hidden">
+          <Card className="border border-sky-500/25 bg-card rounded-xl shadow-sm overflow-hidden">
             <CardContent className="p-5 space-y-3">
               <div className="flex items-center justify-between gap-2">
-                <span className="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full bg-sky-500/15 text-sky-700 dark:text-sky-300 text-[10px] font-black uppercase tracking-wider">
+                <span className="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full bg-sky-500/15 text-sky-700 dark:text-sky-300 text-[10px] font-bold uppercase tracking-wider">
                   <MessageCircle size={11} /> Cộng đồng học tập
                 </span>
               </div>
               <div className="space-y-1">
-                <h4 className="text-sm font-black text-foreground leading-snug">
+                <h4 className="text-sm font-bold text-foreground leading-snug">
                   {ZALO_COMMUNITY_NAME}
                 </h4>
                 <p className="text-xs text-muted-foreground font-medium leading-relaxed">
@@ -662,7 +662,7 @@ export const Dashboard: React.FC = () => {
                 href={ZALO_COMMUNITY_URL}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="w-full inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-xl bg-sky-600 hover:bg-sky-700 text-white text-xs font-extrabold shadow-xs transition-all active:scale-95"
+                className="w-full inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-xl bg-sky-600 hover:bg-sky-700 text-white text-xs font-semibold shadow-xs transition-all active:scale-95"
               >
                 <MessageCircle size={14} />
                 <span>Tham gia Nhóm Zalo ngay</span>

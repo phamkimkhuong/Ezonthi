@@ -83,27 +83,27 @@ export const StudentExamsTab: React.FC<StudentExamsTabProps> = ({
                 <div className="flex items-center gap-1.5">
                   <span className={cn(
                     "text-[9px] font-bold px-1.5 py-0.5 rounded",
-                    isMath ? "bg-indigo-100 dark:bg-indigo-950 text-indigo-600 dark:text-indigo-400" : "bg-violet-100 dark:bg-violet-950 text-violet-600 dark:text-violet-400"
+                    isMath ? "bg-blue-100 dark:bg-blue-950 text-blue-600 dark:text-blue-400" : "bg-sky-100 dark:bg-sky-950 text-sky-600 dark:text-sky-400"
                   )}>
                     {isMath ? '📐 Toán học' : '🗣️ Tiếng Anh'}
                   </span>
                   <span className="text-[10px] text-muted-foreground font-semibold">{examDate}</span>
                 </div>
-                <h6 className="font-extrabold text-xs text-foreground mt-0.5">
+                <h6 className="font-semibold text-xs text-foreground mt-0.5">
                   Đề thi thử {isMath ? 'Toán học Vào 10' : 'Tiếng Anh Vào 10'}
                 </h6>
               </div>
 
               <div className="text-right shrink-0 flex items-center gap-3">
                 <div>
-                  <span className="text-sm font-black text-emerald-600 dark:text-emerald-400">{exam.score}</span>
+                  <span className="text-sm font-bold text-emerald-600 dark:text-emerald-400">{exam.score}</span>
                   <span className="text-[9px] text-muted-foreground font-bold"> / 10đ</span>
                 </div>
                 <Button
                   onClick={() => onSelectExamForDetail(isSelectedExam ? null : exam)}
                   variant="outline"
                   size="sm"
-                  className="h-6 text-[9px] font-extrabold px-2.5 rounded-lg hover:border-emerald-500/30 hover:bg-emerald-500/5 active:scale-[0.98] transition-all cursor-pointer"
+                  className="h-6 text-[9px] font-semibold px-2.5 rounded-lg hover:border-emerald-500/30 hover:bg-emerald-500/5 active:scale-[0.98] transition-all cursor-pointer"
                 >
                   {isSelectedExam ? 'Ẩn chi tiết' : 'Xem chi tiết'}
                 </Button>
@@ -114,8 +114,8 @@ export const StudentExamsTab: React.FC<StudentExamsTabProps> = ({
               <div className="mt-3 pt-3 border-t border-border/20 space-y-4 animate-fade-in text-xs font-semibold text-muted-foreground">
 
                 {/* Nhận xét năng lực */}
-                <div className="p-3 bg-indigo-50/50 dark:bg-indigo-950/10 border border-indigo-500/10 rounded-xl space-y-1">
-                  <span className="font-extrabold text-foreground flex items-center gap-1">⚡ Nhận xét năng lực:</span>
+                <div className="p-3 bg-blue-50/50 dark:bg-blue-950/10 border border-blue-500/10 rounded-xl space-y-1">
+                  <span className="font-semibold text-foreground flex items-center gap-1">⚡ Nhận xét năng lực:</span>
                   {exam.score >= 8.0 ? (
                     <p className="text-emerald-600 dark:text-emerald-400 text-[11px]">Xuất sắc! Năng lực hiện tại của học sinh đã rất vững chắc.</p>
                   ) : exam.score >= 5.0 ? (
@@ -127,7 +127,7 @@ export const StudentExamsTab: React.FC<StudentExamsTabProps> = ({
 
                 {/* Phân tích theo chuyên đề */}
                 <div className="space-y-2">
-                  <span className="font-extrabold text-foreground flex items-center gap-1.5">📊 Phân tích chi tiết theo dạng bài:</span>
+                  <span className="font-semibold text-foreground flex items-center gap-1.5">📊 Phân tích chi tiết theo dạng bài:</span>
                   <div className="grid grid-cols-1 sm:grid-cols-2 gap-2">
                     {getExamAnalysisForTeacher(exam).map((item) => {
                       const isWeak = item.percent < 60;
@@ -151,7 +151,7 @@ export const StudentExamsTab: React.FC<StudentExamsTabProps> = ({
 
                 {/* Chi tiết từng câu hỏi */}
                 <div className="space-y-2">
-                  <span className="font-extrabold text-foreground flex items-center gap-1.5">📝 Chi tiết câu trả lời học sinh:</span>
+                  <span className="font-semibold text-foreground flex items-center gap-1.5">📝 Chi tiết câu trả lời học sinh:</span>
                   <div className="space-y-2.5 max-h-[250px] overflow-y-auto pr-1">
                     {Object.entries(exam.attempts).map(([qId, att], eIdx) => {
                       const q = mathQuestions.find(question => question.id === qId) || englishQuestions.find(question => question.id === qId);
@@ -178,7 +178,7 @@ export const StudentExamsTab: React.FC<StudentExamsTabProps> = ({
                             </div>
                             <div>
                               <span className="text-muted-foreground block">ĐÁP ÁN ĐÚNG:</span>
-                              <span className="text-indigo-600 dark:text-indigo-400">
+                              <span className="text-blue-600 dark:text-blue-400">
                                 {formatAnswerForDisplay(q, q.answerSchema ? (q.correctFinalAnswer ?? {}) : q.correctAnswer)}
                               </span>
                             </div>

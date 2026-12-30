@@ -101,7 +101,7 @@ export const ProofImageUploader: React.FC<ProofImageUploaderProps> = ({
         <div className="space-y-1">
           <div className="flex items-center gap-2">
             <Camera size={15} className="text-primary" />
-            <span className="text-xs font-extrabold text-foreground">Bài giải viết tay (Ảnh chụp)</span>
+            <span className="text-xs font-semibold text-foreground">Bài giải viết tay (Ảnh chụp)</span>
             {required && (
               <span className="text-[9px] font-bold text-rose-600 dark:text-rose-400 bg-rose-500/10 border border-rose-500/20 px-1.5 py-0.5 rounded-full">
                 Bắt buộc

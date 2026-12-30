@@ -122,7 +122,7 @@ export const QuestionCard: React.FC<QuestionCardProps> = ({
     <div className="space-y-5">
       <div className="border-b border-border pb-3 flex flex-wrap items-center gap-2 font-sans">
         <BookOpen size={16} className={cn("shrink-0", theme.iconColor)} />
-        <span className="text-foreground text-xs sm:text-sm font-black">Luyện tập: {currentQuestionType?.name ?? 'Câu hỏi'}</span>
+        <span className="text-foreground text-xs sm:text-sm font-bold">Luyện tập: {currentQuestionType?.name ?? 'Câu hỏi'}</span>
         {disableHints && (
           <span className="ml-auto inline-flex items-center gap-1 rounded-full border border-cyan-500/20 bg-cyan-500/10 px-2 py-0.5 text-[9px] font-bold text-cyan-700 dark:text-cyan-300">
             <ShieldCheck size={11} aria-hidden="true" /> Kiểm tra làm chủ
@@ -151,7 +151,7 @@ export const QuestionCard: React.FC<QuestionCardProps> = ({
               // Ô nhập liệu kèm bàn phím ảo toán học
               <div className="space-y-4 animate-fade-in">
                 <div className="space-y-2">
-                  <label className="text-xs font-black text-muted-foreground uppercase tracking-wider block">
+                  <label className="text-xs font-bold text-muted-foreground uppercase tracking-wider block">
                     Nhập đáp án cuối cùng của em:
                   </label>
                   <input
@@ -161,7 +161,7 @@ export const QuestionCard: React.FC<QuestionCardProps> = ({
                     onChange={(e) => setSelectedOption(e.target.value)}
                     placeholder="Ví dụ: (1; 3] hoặc [0; 2)..."
                     disabled={isSubmitting}
-                    className="w-full p-4.5 rounded-2xl text-xs font-black border border-border/60 bg-card text-foreground focus:outline-none focus:ring-2 focus:ring-primary/20 focus:border-primary transition-all duration-200"
+                    className="w-full p-4.5 rounded-2xl text-xs font-bold border border-border/60 bg-card text-foreground focus:outline-none focus:ring-2 focus:ring-primary/20 focus:border-primary transition-all duration-200"
                     onKeyDown={(e) => {
                       if (e.key === 'Enter' && selectedOption && !isSubmitting) {
                         handleSubmit();
@@ -181,7 +181,7 @@ export const QuestionCard: React.FC<QuestionCardProps> = ({
           ) : currentQuestion.questionTypeId === 'eng-qt8' ? (
             // Custom selector for Gap Filling
             <div className="space-y-4">
-              <span className="text-xs font-black text-muted-foreground block mb-2 uppercase tracking-wider">Chọn đáp án cho từng chỗ trống:</span>
+              <span className="text-xs font-bold text-muted-foreground block mb-2 uppercase tracking-wider">Chọn đáp án cho từng chỗ trống:</span>
               <div className="space-y-4">
                 {currentQuestion.answerSchema?.fields.map((field, idx) => {
                   const rawOptions = currentQuestion.options?.[idx] || '';
@@ -194,14 +194,14 @@ export const QuestionCard: React.FC<QuestionCardProps> = ({
                       <div className="flex items-center gap-2 shrink-0">
                         {/* Vòng tròn số thứ tự chỗ trống đổi màu theo môn học */}
                         <span className={cn(
-                          "w-6.5 h-6.5 rounded-xl text-white flex items-center justify-center text-xs font-black shadow-md",
-                          routeSubject === 'math' ? 'bg-gradient-to-tr from-indigo-500 to-indigo-600 shadow-indigo-500/10' :
+                          "w-6.5 h-6.5 rounded-xl text-white flex items-center justify-center text-xs font-bold shadow-md",
+                          routeSubject === 'math' ? 'bg-gradient-to-tr from-blue-500 to-blue-600 shadow-blue-500/10' :
                             routeSubject === 'chemistry' ? 'bg-gradient-to-tr from-emerald-500 to-emerald-600 shadow-emerald-500/10' :
-                              'bg-gradient-to-tr from-purple-500 to-purple-600 shadow-purple-500/10'
+                              'bg-teal-600'
                         )}>
                           {idx + 1}
                         </span>
-                        <span className="text-xs font-extrabold text-foreground">{field.label}</span>
+                        <span className="text-xs font-semibold text-foreground">{field.label}</span>
                       </div>
 
                       <div className="grid grid-cols-2 sm:grid-cols-4 gap-2 flex-1 max-w-xl">
@@ -221,20 +221,20 @@ export const QuestionCard: React.FC<QuestionCardProps> = ({
                               }}
                               disabled={isSubmitting}
                               className={cn(
-                                "px-3.5 py-2.5 rounded-xl text-xs font-extrabold border transition-all duration-200 active:scale-95 cursor-pointer text-left flex items-center gap-1.5",
+                                "px-3.5 py-2.5 rounded-xl text-xs font-semibold border transition-all duration-200 active:scale-95 cursor-pointer text-left flex items-center gap-1.5",
                                 isSelected
-                                  ? (routeSubject === 'math' ? "bg-indigo-500/10 border-indigo-500 text-indigo-600 dark:text-indigo-400 shadow-sm font-black" :
-                                    routeSubject === 'chemistry' ? "bg-emerald-500/10 border-emerald-500 text-emerald-600 dark:text-emerald-400 shadow-sm font-black" :
-                                      "bg-purple-500/10 border-purple-500 text-purple-600 dark:text-purple-400 shadow-sm font-black")
+                                  ? (routeSubject === 'math' ? "bg-blue-500/10 border-blue-500 text-blue-600 dark:text-blue-400 shadow-sm font-bold" :
+                                    routeSubject === 'chemistry' ? "bg-emerald-500/10 border-emerald-500 text-emerald-600 dark:text-emerald-400 shadow-sm font-bold" :
+                                      "bg-teal-500/10 border-teal-500 text-teal-600 dark:text-teal-400 shadow-sm font-bold")
                                   : "bg-card border-border/60 hover:bg-slate-100 dark:hover:bg-slate-800 text-foreground"
                               )}
                             >
                               <span className={cn(
-                                "text-[9px] w-4.5 h-4.5 rounded-md flex items-center justify-center font-black shrink-0",
+                                "text-[9px] w-4.5 h-4.5 rounded-md flex items-center justify-center font-bold shrink-0",
                                 isSelected
-                                  ? (routeSubject === 'math' ? "bg-indigo-600 text-white" :
+                                  ? (routeSubject === 'math' ? "bg-blue-600 text-white" :
                                     routeSubject === 'chemistry' ? "bg-emerald-600 text-white" :
-                                      "bg-purple-600 text-white")
+                                      "bg-teal-600 text-white")
                                   : "bg-secondary text-muted-foreground"
                               )}>{letter}</span>
                               <span className="truncate">{choice}</span>
@@ -250,7 +250,7 @@ export const QuestionCard: React.FC<QuestionCardProps> = ({
           ) : currentQuestion.questionTypeId === 'eng-qt13' && currentQuestion.answerSchema ? (
             // Custom selector for Reading Comprehension (Đọc hiểu trắc nghiệm)
             <div className="space-y-6 animate-fade-in">
-              <span className="text-xs font-black text-muted-foreground block uppercase tracking-wider">Chọn câu trả lời đúng cho từng câu hỏi bên dưới:</span>
+              <span className="text-xs font-bold text-muted-foreground block uppercase tracking-wider">Chọn câu trả lời đúng cho từng câu hỏi bên dưới:</span>
               <div className="space-y-6">
                 {currentQuestion.answerSchema.fields.map((field, idx) => {
                   const rawOptions = currentQuestion.options?.[idx] || '';
@@ -261,10 +261,10 @@ export const QuestionCard: React.FC<QuestionCardProps> = ({
                   return (
                     <div key={field.key} className="p-5 bg-secondary/15 dark:bg-slate-900/30 rounded-2xl border border-border/40 space-y-4 transition-all hover:border-primary/20">
                       <div className="flex items-start gap-3">
-                        <span className="w-6 h-6 rounded-xl bg-gradient-to-tr from-primary to-indigo-600 text-white flex items-center justify-center text-[10px] font-black shrink-0 shadow-md shadow-primary/15 mt-0.5 animate-float">
+                        <span className="w-6 h-6 rounded-xl bg-primary text-primary-foreground flex items-center justify-center text-[10px] font-bold shrink-0 mt-0.5">
                           {idx + 1}
                         </span>
-                        <h4 className="text-xs font-black text-foreground leading-relaxed font-sans">
+                        <h4 className="text-xs font-bold text-foreground leading-relaxed font-sans">
                           {field.label}
                         </h4>
                       </div>
@@ -287,14 +287,14 @@ export const QuestionCard: React.FC<QuestionCardProps> = ({
                               }}
                               disabled={isSubmitting}
                               className={cn(
-                                "w-full px-4.5 py-3.5 rounded-2xl text-xs font-extrabold border transition-all duration-200 active:scale-[0.99] cursor-pointer text-left flex items-start gap-3",
+                                "w-full px-4.5 py-3.5 rounded-2xl text-xs font-semibold border transition-all duration-200 active:scale-[0.99] cursor-pointer text-left flex items-start gap-3",
                                 isSelected
-                                  ? "bg-primary/10 border-primary text-primary shadow-sm font-black"
+                                  ? "bg-primary/10 border-primary text-primary shadow-sm font-bold"
                                   : "bg-card border-border/60 hover:bg-slate-100 dark:hover:bg-slate-800 text-foreground hover:translate-x-1"
                               )}
                             >
                               <span className={cn(
-                                "text-[10px] w-5 h-5 rounded-md flex items-center justify-center font-black shrink-0 mt-0.5",
+                                "text-[10px] w-5 h-5 rounded-md flex items-center justify-center font-bold shrink-0 mt-0.5",
                                 isSelected ? "bg-primary text-white animate-pulse" : "bg-secondary text-muted-foreground"
                               )}>{letter}</span>
                               <span className="leading-relaxed">{cleanChoice}</span>
@@ -310,7 +310,7 @@ export const QuestionCard: React.FC<QuestionCardProps> = ({
           ) : currentQuestion.questionTypeId === 'eng-qt14' && currentQuestion.answerSchema ? (
             // Custom selector for Reading True/False (Đọc hiểu Đúng / Sai)
             <div className="space-y-6 animate-fade-in">
-              <span className="text-xs font-black text-muted-foreground block uppercase tracking-wider">Đọc các nhận định dưới đây và chọn Đúng (T - True) hoặc Sai (F - False):</span>
+              <span className="text-xs font-bold text-muted-foreground block uppercase tracking-wider">Đọc các nhận định dưới đây và chọn Đúng (T - True) hoặc Sai (F - False):</span>
               <div className="space-y-4">
                 {currentQuestion.answerSchema.fields.map((field, idx) => {
                   const currentValue = structuredAnswer[field.key] ?? '';
@@ -319,10 +319,10 @@ export const QuestionCard: React.FC<QuestionCardProps> = ({
                   return (
                     <div key={field.key} className="p-4.5 bg-secondary/15 dark:bg-slate-900/30 rounded-2xl border border-border/40 flex flex-col sm:flex-row sm:items-center justify-between gap-4 transition-all hover:border-primary/20">
                       <div className="flex items-start gap-3">
-                        <span className="w-6 h-6 rounded-xl bg-gradient-to-tr from-primary to-indigo-600 text-white flex items-center justify-center text-[10px] font-black shrink-0 shadow-md shadow-primary/10 mt-0.5">
+                        <span className="w-6 h-6 rounded-xl bg-primary text-primary-foreground flex items-center justify-center text-[10px] font-bold shrink-0 mt-0.5">
                           {idx + 1}
                         </span>
-                        <p className="text-xs font-extrabold text-foreground leading-relaxed font-sans">
+                        <p className="text-xs font-semibold text-foreground leading-relaxed font-sans">
                           {field.label}
                         </p>
                       </div>
@@ -344,11 +344,11 @@ export const QuestionCard: React.FC<QuestionCardProps> = ({
                               }}
                               disabled={isSubmitting}
                               className={cn(
-                                "px-4.5 py-2.5 rounded-xl text-xs font-black border transition-all duration-200 active:scale-95 cursor-pointer flex items-center justify-center gap-1.5 w-26 h-10",
+                                "px-4.5 py-2.5 rounded-xl text-xs font-bold border transition-all duration-200 active:scale-95 cursor-pointer flex items-center justify-center gap-1.5 w-26 h-10",
                                 isSelected
                                   ? isTrue
-                                    ? "bg-emerald-500/10 border-emerald-500 text-emerald-600 dark:text-emerald-400 font-black shadow-sm shadow-emerald-500/5 animate-pulse-glow"
-                                    : "bg-rose-500/10 border-rose-500 text-rose-600 dark:text-rose-400 font-black shadow-sm shadow-rose-500/5 animate-pulse-glow"
+                                    ? "bg-emerald-500/10 border-emerald-500 text-emerald-600 dark:text-emerald-400 font-bold shadow-sm shadow-emerald-500/5 animate-pulse-glow"
+                                    : "bg-rose-500/10 border-rose-500 text-rose-600 dark:text-rose-400 font-bold shadow-sm shadow-rose-500/5 animate-pulse-glow"
                                   : "bg-card border-border/60 hover:bg-slate-100 dark:hover:bg-slate-800 text-foreground"
                               )}
                             >
@@ -390,14 +390,14 @@ export const QuestionCard: React.FC<QuestionCardProps> = ({
                       type="button"
                       onClick={() => handleOptionSelect(optLetter)}
                       className={cn(
-                        "w-full text-left p-4.5 rounded-2xl text-xs font-extrabold border transition-all duration-200 active:scale-[0.98] cursor-pointer flex items-center gap-3",
+                        "w-full text-left p-4.5 rounded-2xl text-xs font-semibold border transition-all duration-200 active:scale-[0.98] cursor-pointer flex items-center gap-3",
                         isSelected
-                          ? 'bg-primary/10 border-primary text-primary shadow-sm shadow-primary/5 font-black'
+                          ? 'bg-primary/10 border-primary text-primary shadow-sm shadow-primary/5 font-bold'
                           : 'bg-card border-border/60 hover:bg-slate-50/50 dark:hover:bg-slate-900/5 text-foreground hover:translate-x-1'
                       )}
                     >
                       <span className={cn(
-                        "text-[10px] w-5 h-5 rounded-md flex items-center justify-center font-black shrink-0",
+                        "text-[10px] w-5 h-5 rounded-md flex items-center justify-center font-bold shrink-0",
                         isSelected ? "bg-primary text-white animate-pulse" : "bg-secondary text-muted-foreground"
                       )}>{optLetter}</span>
                       <LatexRenderer text={cleanOpt} />
@@ -408,7 +408,7 @@ export const QuestionCard: React.FC<QuestionCardProps> = ({
                 // Điền từ tự do hoặc nhập số
                 <div className="space-y-2.5">
                   <div className="flex flex-wrap items-center justify-between gap-1">
-                    <label className="text-xs font-black text-muted-foreground uppercase tracking-wider">
+                    <label className="text-xs font-bold text-muted-foreground uppercase tracking-wider">
                       {currentQuestion.questionTypeId === 'eng-qt11'
                         ? 'Sửa lại từ sai:'
                         : ['physics', 'chemistry', 'biology', 'math'].includes(routeSubject || '')
@@ -434,7 +434,7 @@ export const QuestionCard: React.FC<QuestionCardProps> = ({
                             ? "Nhập từ cần điền (ví dụ: inventions)..."
                             : "Nhập giá trị số (ví dụ: 10 hoặc 5,2)..."
                     }
-                    className="w-full p-4.5 rounded-2xl text-xs font-extrabold border border-border/60 bg-card text-foreground focus:outline-none focus:ring-2 focus:ring-primary/20 focus:border-primary transition-all duration-200"
+                    className="w-full p-4.5 rounded-2xl text-xs font-semibold border border-border/60 bg-card text-foreground focus:outline-none focus:ring-2 focus:ring-primary/20 focus:border-primary transition-all duration-200"
                     onKeyDown={(e) => {
                       if (e.key === 'Enter' && selectedOption && !isSubmitting) {
                         handleSubmit();
@@ -460,8 +460,8 @@ export const QuestionCard: React.FC<QuestionCardProps> = ({
                   type="button"
                   onClick={triggerNextHint}
                   className={cn(
-                    "self-start text-[11px] font-black flex items-center gap-1.5 cursor-pointer px-4 py-2 rounded-xl border transition-all duration-300 shadow-sm active:scale-95",
-                    routeSubject === 'math' ? "text-indigo-500 hover:text-indigo-600 hover:bg-indigo-500/5" : "text-violet-500 hover:text-violet-600 hover:bg-violet-500/5",
+                    "self-start text-[11px] font-bold flex items-center gap-1.5 cursor-pointer px-4 py-2 rounded-xl border transition-all duration-300 shadow-sm active:scale-95",
+                    routeSubject === 'math' ? "text-blue-500 hover:text-blue-600 hover:bg-blue-500/5" : "text-sky-500 hover:text-sky-600 hover:bg-sky-500/5",
                     getSubjectTheme(routeSubject).bg,
                     getSubjectTheme(routeSubject).border
                   )}
@@ -494,8 +494,8 @@ export const QuestionCard: React.FC<QuestionCardProps> = ({
                         const cleanExplanation = sanitizeHintText(step.explanation);
                         return (
                           <div key={sIdx} className="text-xs font-semibold text-muted-foreground leading-relaxed space-y-1">
-                            <div className="flex items-center gap-1.5 text-amber-600 dark:text-amber-400 font-extrabold text-xs">
-                              <span className="w-4.5 h-4.5 rounded-full bg-amber-500/20 text-amber-600 dark:text-amber-400 flex items-center justify-center text-[10px] shrink-0 font-black">
+                            <div className="flex items-center gap-1.5 text-amber-600 dark:text-amber-400 font-semibold text-xs">
+                              <span className="w-4.5 h-4.5 rounded-full bg-amber-500/20 text-amber-600 dark:text-amber-400 flex items-center justify-center text-[10px] shrink-0 font-bold">
                                 {step.order}
                               </span>
                               <span>{step.title ? `Bước ${step.order}: ${step.title}` : `Bước ${step.order}`}</span>
@@ -517,8 +517,8 @@ export const QuestionCard: React.FC<QuestionCardProps> = ({
                       const finalStep = solutionDetail.detailedSteps[solutionDetail.detailedSteps.length - 1];
                       return (
                         <div className="text-xs font-semibold text-muted-foreground leading-relaxed space-y-1.5 animate-fade-in pt-1">
-                          <div className="flex items-center gap-1.5 text-amber-600 dark:text-amber-400 font-extrabold text-xs">
-                            <span className="w-4.5 h-4.5 rounded-full bg-amber-500/20 text-amber-600 dark:text-amber-400 flex items-center justify-center text-[10px] shrink-0 font-black">
+                          <div className="flex items-center gap-1.5 text-amber-600 dark:text-amber-400 font-semibold text-xs">
+                            <span className="w-4.5 h-4.5 rounded-full bg-amber-500/20 text-amber-600 dark:text-amber-400 flex items-center justify-center text-[10px] shrink-0 font-bold">
                               {finalStep.order}
                             </span>
                             <span>{finalStep.title ? `Bước ${finalStep.order}: ${finalStep.title}` : `Bước ${finalStep.order}`}</span>
@@ -540,22 +540,22 @@ export const QuestionCard: React.FC<QuestionCardProps> = ({
 
           {/* Vùng hiển thị tiến độ tải lên (Upload Progress UI) */}
           {isSubmitting && totalUploadStats && (
-            <div className="bg-indigo-500/5 border border-indigo-500/15 p-4.5 rounded-2xl space-y-3.5 animate-fade-in my-3">
-              <div className="flex items-center justify-between text-xs font-black text-foreground">
+            <div className="bg-blue-500/5 border border-blue-500/15 p-4.5 rounded-2xl space-y-3.5 animate-fade-in my-3">
+              <div className="flex items-center justify-between text-xs font-bold text-foreground">
                 <span className="flex items-center gap-2">
                   <span className="relative flex h-2.5 w-2.5">
                     {totalUploadStats.isPaused ? (
                       <span className="absolute inline-flex h-full w-full rounded-full bg-amber-400 opacity-75"></span>
                     ) : (
                       <>
-                        <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-indigo-400 opacity-75"></span>
-                        <span className="relative inline-flex rounded-full h-2.5 w-2.5 bg-indigo-500"></span>
+                        <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-blue-400 opacity-75"></span>
+                        <span className="relative inline-flex rounded-full h-2.5 w-2.5 bg-blue-500"></span>
                       </>
                     )}
                   </span>
                   {totalUploadStats.isPaused ? 'Đã tạm dừng tải ảnh' : 'Đang tải lên bài giải...'}
                 </span>
-                <span className="text-indigo-600 dark:text-indigo-400 font-black">{totalUploadStats.percent}%</span>
+                <span className="text-blue-600 dark:text-blue-400 font-bold">{totalUploadStats.percent}%</span>
               </div>
 
               {/* Thanh tiến độ */}
@@ -563,7 +563,7 @@ export const QuestionCard: React.FC<QuestionCardProps> = ({
                 <div
                   className={cn(
                     "h-full rounded-full transition-all duration-300",
-                    totalUploadStats.isPaused ? "bg-amber-400" : "bg-indigo-500"
+                    totalUploadStats.isPaused ? "bg-amber-400" : "bg-blue-500"
                   )}
                   style={{ width: `${totalUploadStats.percent}%` }}
                 />
@@ -578,7 +578,7 @@ export const QuestionCard: React.FC<QuestionCardProps> = ({
                     <button
                       type="button"
                       onClick={handleResumeUpload}
-                      className="text-[10px] font-black text-emerald-600 dark:text-emerald-400 hover:underline cursor-pointer"
+                      className="text-[10px] font-bold text-emerald-600 dark:text-emerald-400 hover:underline cursor-pointer"
                     >
                       ▶️ Tiếp tục
                     </button>
@@ -586,7 +586,7 @@ export const QuestionCard: React.FC<QuestionCardProps> = ({
                     <button
                       type="button"
                       onClick={handlePauseUpload}
-                      className="text-[10px] font-black text-amber-600 dark:text-amber-400 hover:underline cursor-pointer"
+                      className="text-[10px] font-bold text-amber-600 dark:text-amber-400 hover:underline cursor-pointer"
                     >
                       ⏸️ Tạm dừng
                     </button>
@@ -594,7 +594,7 @@ export const QuestionCard: React.FC<QuestionCardProps> = ({
                   <button
                     type="button"
                     onClick={handleCancelUpload}
-                    className="text-[10px] font-black text-rose-600 dark:text-rose-400 hover:underline cursor-pointer"
+                    className="text-[10px] font-bold text-rose-600 dark:text-rose-400 hover:underline cursor-pointer"
                   >
                     ⏹️ Hủy bỏ
                   </button>
@@ -604,7 +604,7 @@ export const QuestionCard: React.FC<QuestionCardProps> = ({
           )}
 
           {submitError && (
-            <p className="text-xs font-black text-rose-600 dark:text-rose-400 my-2.5">
+            <p className="text-xs font-bold text-rose-600 dark:text-rose-400 my-2.5">
               {submitError}
             </p>
           )}
@@ -614,7 +614,7 @@ export const QuestionCard: React.FC<QuestionCardProps> = ({
             <Button
               onClick={handleSubmit}
               disabled={submitDisabled || isSubmitting}
-              className="w-full font-black py-3.5 text-xs active:scale-[0.98] rounded-xl shadow-md cursor-pointer flex items-center justify-center gap-1.5 h-11"
+              className="w-full font-bold py-3.5 text-xs active:scale-[0.98] rounded-xl shadow-md cursor-pointer flex items-center justify-center gap-1.5 h-11"
             >
               {isSubmitting ? 'Đang chấm bài...' : 'Nộp bài tập'}
             </Button>

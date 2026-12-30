@@ -244,7 +244,7 @@ export const LatexRenderer: React.FC<LatexRendererProps> = ({ text, block = fals
                 table.className = 'w-full text-xs text-left border-collapse';
 
                 const thead = document.createElement('thead');
-                thead.className = 'bg-secondary/40 font-black text-foreground border-b border-border/40';
+                thead.className = 'bg-secondary/40 font-bold text-foreground border-b border-border/40';
 
                 const tbody = document.createElement('tbody');
                 tbody.className = 'divide-y divide-border/20';
@@ -263,7 +263,7 @@ export const LatexRenderer: React.FC<LatexRendererProps> = ({ text, block = fals
                   if (isHeader) {
                     cells.forEach((cellText) => {
                       const th = document.createElement('th');
-                      th.className = 'p-2.5 font-black border-r border-border/30 last:border-r-0';
+                      th.className = 'p-2.5 font-bold border-r border-border/30 last:border-r-0';
                       renderLineContent(th, cellText, block);
                       tr.appendChild(th);
                     });
@@ -315,7 +315,7 @@ export const LatexRenderer: React.FC<LatexRendererProps> = ({ text, block = fals
               } else if (numberedMatch) {
                 const numDiv = document.createElement('div');
                 numDiv.className = 'my-2 p-2.5 pl-3 bg-secondary/35 border-l-3 border-amber-500 rounded-r-xl text-foreground font-medium shadow-2xs flex items-start gap-2';
-                numDiv.innerHTML = `<span class="inline-flex items-center justify-center min-w-[20px] h-5 px-1 text-[10px] font-black bg-amber-500/20 text-amber-700 dark:text-amber-300 rounded-md select-none shrink-0 mt-0.5">${numberedMatch[2]}</span><div class="flex-1"></div>`;
+                numDiv.innerHTML = `<span class="inline-flex items-center justify-center min-w-[20px] h-5 px-1 text-[10px] font-bold bg-amber-500/20 text-amber-700 dark:text-amber-300 rounded-md select-none shrink-0 mt-0.5">${numberedMatch[2]}</span><div class="flex-1"></div>`;
                 containerRef.current?.appendChild(numDiv);
                 lineContainer = numDiv.lastElementChild as HTMLElement;
                 contentToRender = numberedMatch[3];

@@ -29,7 +29,7 @@ export const WorkedExampleBlock: React.FC<WorkedExampleBlockProps> = ({
   return (
     <div className={cn('rounded-2xl border bg-background/70 overflow-hidden', theme.border)}>
       <div className="p-4 sm:p-4.5 space-y-3">
-        <div className="text-[10px] font-black uppercase tracking-wider text-muted-foreground">
+        <div className="text-[10px] font-bold uppercase tracking-wider text-muted-foreground">
           {label}
         </div>
         <div className="text-xs md:text-sm font-semibold leading-relaxed text-foreground">
@@ -51,7 +51,7 @@ export const WorkedExampleBlock: React.FC<WorkedExampleBlockProps> = ({
 
       {solution && (
         <details open={defaultOpen} className="group border-t border-border/40 bg-card/60">
-          <summary className="flex items-center justify-between gap-2 px-4 py-2.5 text-xs font-extrabold text-primary cursor-pointer list-none select-none hover:bg-secondary/40 transition-colors">
+          <summary className="flex items-center justify-between gap-2 px-4 py-2.5 text-xs font-semibold text-primary cursor-pointer list-none select-none hover:bg-secondary/40 transition-colors">
             <span className="flex items-center gap-1.5">
               <Lightbulb size={14} className="text-amber-500 shrink-0" />
               <span>Xem đáp án & hướng dẫn giải chi tiết</span>
@@ -71,7 +71,7 @@ export const WorkedExampleBlock: React.FC<WorkedExampleBlockProps> = ({
                   theme.border
                 )}
               >
-                <span className="font-extrabold text-foreground">Nhận xét nhanh: </span>
+                <span className="font-semibold text-foreground">Nhận xét nhanh: </span>
                 <LatexRenderer text={solution.recognition} />
               </div>
             )}
@@ -79,7 +79,7 @@ export const WorkedExampleBlock: React.FC<WorkedExampleBlockProps> = ({
             <div className="space-y-3 pl-0.5">
               {solution.detailedSteps.map((step, idx) => (
                 <div key={idx} className="space-y-1.5">
-                  <div className="font-extrabold text-xs text-foreground flex items-center gap-2">
+                  <div className="font-semibold text-xs text-foreground flex items-center gap-2">
                     <span
                       className={cn(
                         'w-5 h-5 rounded-md flex items-center justify-center text-[10px] text-white shrink-0',
@@ -107,10 +107,10 @@ export const WorkedExampleBlock: React.FC<WorkedExampleBlockProps> = ({
               ))}
             </div>
 
-            <div className="pt-2.5 border-t border-border/40 flex items-center gap-2 text-xs font-extrabold text-foreground">
+            <div className="pt-2.5 border-t border-border/40 flex items-center gap-2 text-xs font-semibold text-foreground">
               <CheckCircle2 size={15} className="text-emerald-500 shrink-0" />
               <span>Đáp án đúng:</span>
-              <span className={cn('font-black', theme.text)}>
+              <span className={cn('font-bold', theme.text)}>
                 <LatexRenderer text={solution.finalAnswer} />
               </span>
             </div>

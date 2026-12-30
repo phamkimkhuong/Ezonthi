@@ -84,7 +84,7 @@ export const ConfirmationModal: React.FC<ConfirmationModalProps> = ({
 
         {/* Content */}
         <div className="space-y-1.5">
-          <h3 id={titleId} className="font-black text-sm text-foreground leading-snug">{title}</h3>
+          <h3 id={titleId} className="font-bold text-sm text-foreground leading-snug">{title}</h3>
           <p id={descriptionId} className="text-xs font-semibold text-muted-foreground leading-relaxed">
             {description}
           </p>

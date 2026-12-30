@@ -1,7 +1,7 @@
 import React, { useState, useEffect } from 'react';
 import { Card, CardHeader, CardTitle, CardDescription, CardContent } from '../../../components/ui/card';
 import { Button } from '../../../components/ui/button';
-import { Send, Mail, CheckCircle2, AlertCircle, Eye, Sparkles, RefreshCw, Users, Layers } from 'lucide-react';
+import { Send, Mail, CheckCircle2, AlertCircle, Eye, RefreshCw, Users, Layers } from 'lucide-react';
 import { cn } from '../../../utils/cn';
 import { functions } from '../../../services/firebase';
 import { httpsCallable } from 'firebase/functions';
@@ -241,7 +241,7 @@ Em hãy vào ngay ezonthi để trải nghiệm tính năng mới này nhé!`
                 <h3 className="font-bold text-sm text-foreground">
                   Danh bạ Email Học sinh (Kiến trúc 1-Read Tối ưu)
                 </h3>
-                <span className="text-[10px] bg-emerald-600 text-white font-extrabold px-2 py-0.5 rounded-full">
+                <span className="text-[10px] bg-emerald-600 text-white font-semibold px-2 py-0.5 rounded-full">
                   1 Read / Ngày
                 </span>
               </div>
@@ -250,7 +250,7 @@ Em hãy vào ngay ezonthi để trải nghiệm tính năng mới này nhé!`
                   'Đang tải danh bạ email tập trung...'
                 ) : (
                   <>
-                    Tổng số email học sinh: <strong className="text-emerald-700 font-extrabold">{totalSystemEmails} email</strong>
+                    Tổng số email học sinh: <strong className="text-emerald-700 font-semibold">{totalSystemEmails} email</strong>
                     {directoryInfo?.updatedAt && (
                       <span className="ml-2 text-[11px] opacity-80">
                         • Cập nhật lần cuối: {new Date(directoryInfo.updatedAt).toLocaleDateString('vi-VN')}
@@ -417,7 +417,7 @@ Em hãy vào ngay ezonthi để trải nghiệm tính năng mới này nhé!`
             )}>
               {sendStatus.type === 'success' && <CheckCircle2 className="w-4 h-4 shrink-0" />}
               {sendStatus.type === 'error' && <AlertCircle className="w-4 h-4 shrink-0" />}
-              {sendStatus.type === 'info' && <Sparkles className="w-4 h-4 shrink-0 animate-spin text-blue-500" />}
+              {sendStatus.type === 'info' && <RefreshCw className="w-4 h-4 shrink-0 animate-spin text-blue-600" />}
               <span>{sendStatus.message}</span>
             </div>
           )}
@@ -454,7 +454,7 @@ Em hãy vào ngay ezonthi để trải nghiệm tính năng mới này nhé!`
                           : "bg-background text-foreground border-border hover:border-emerald-500/50"
                       )}
                     >
-                      <div className="font-extrabold text-[11px]">Đợt {idx + 1}</div>
+                      <div className="font-semibold text-[11px]">Đợt {idx + 1}</div>
                       <div className="text-[10px] opacity-90 mt-0.5">
                         {totalSystemEmails > 0 ? `${startIdx} - ${endIdx}` : '0 học sinh'}
                       </div>

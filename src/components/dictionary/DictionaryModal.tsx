@@ -1,5 +1,5 @@
 import React, { useState, useMemo } from 'react';
-import { Volume2, Search, X, BookOpen, Sparkles, Link2 } from 'lucide-react';
+import { Volume2, Search, X, BookOpen, Link2 } from 'lucide-react';
 import { useDictionaryStore } from '../../stores/useDictionaryStore';
 import { dictionaryService, IDefinitionGroup } from '../../services/dictionaryService';
 import { renderExampleHighlight } from '../../utils/exampleHighlight';
@@ -92,7 +92,7 @@ export const DictionaryModal: React.FC = () => {
       <div className="relative w-full max-w-4xl max-h-[92vh] bg-white dark:bg-slate-900 rounded-2xl shadow-2xl overflow-hidden flex flex-col border border-slate-200 dark:border-slate-800 font-sans">
         
         {/* Header Bar */}
-        <div className="flex items-center justify-between px-5 py-3.5 bg-gradient-to-r from-emerald-600 via-teal-600 to-indigo-600 text-white shrink-0">
+        <div className="flex items-center justify-between px-5 py-3.5 bg-primary text-white shrink-0">
           <div className="flex items-center gap-2.5 font-bold text-lg tracking-tight">
             <div className="p-1.5 bg-white/10 rounded-lg">
               <BookOpen className="w-5 h-5 text-emerald-200" />
@@ -155,7 +155,7 @@ export const DictionaryModal: React.FC = () => {
               {/* Entry Word & Inflections Header */}
               <div className="flex flex-wrap items-center justify-between gap-4 pb-4 border-b border-slate-200 dark:border-slate-800">
                 <div>
-                  <h2 className="text-3xl md:text-4xl font-extrabold text-emerald-600 dark:text-emerald-400 tracking-tight capitalize">
+                  <h2 className="text-3xl md:text-4xl font-semibold text-emerald-600 dark:text-emerald-400 tracking-tight capitalize">
                     {activeWord.entry_word}
                   </h2>
                   {activeWord.inflections && activeWord.inflections.length > 0 && (
@@ -323,7 +323,7 @@ export const DictionaryModal: React.FC = () => {
                                 {meaning.useful_phrases && meaning.useful_phrases.length > 0 && (
                                   <div className="p-3 bg-amber-50/80 dark:bg-amber-950/30 rounded-lg text-xs border border-amber-200/80 dark:border-amber-800/50 space-y-1.5 mt-2">
                                     <div className="font-bold text-amber-700 dark:text-amber-400 flex items-center gap-1.5">
-                                      <Sparkles className="w-3.5 h-3.5" />
+                                      <BookOpen className="w-3.5 h-3.5" />
                                       <span>Cụm từ hữu ích:</span>
                                     </div>
                                     <div className="space-y-1 pl-1">
@@ -482,7 +482,7 @@ export const DictionaryModal: React.FC = () => {
                                     {meaning.useful_phrases && meaning.useful_phrases.length > 0 && (
                                       <div className="p-2.5 bg-amber-50/80 dark:bg-amber-950/30 rounded-lg text-xs border border-amber-200/80 dark:border-amber-800/50 space-y-1">
                                         <div className="font-bold text-amber-700 dark:text-amber-400 flex items-center gap-1.5">
-                                          <Sparkles className="w-3.5 h-3.5" />
+                                          <BookOpen className="w-3.5 h-3.5" />
                                           <span>Cụm từ hữu ích:</span>
                                         </div>
                                         <div className="space-y-1 pl-1">

@@ -58,8 +58,8 @@ export const LeaderboardWidget: React.FC = () => {
 
   return (
     <Card className="border border-border/50 bg-card rounded-3xl shadow-lg overflow-hidden">
-      <CardHeader className="p-5 border-b border-border/30 bg-gradient-to-r from-amber-500/10 via-purple-500/10 to-indigo-500/10">
-        <CardTitle className="text-foreground text-sm font-black flex items-center gap-2 tracking-wide uppercase font-sans">
+      <CardHeader className="p-5 border-b border-border/30 bg-secondary/40">
+        <CardTitle className="text-foreground text-sm font-bold flex items-center gap-2 tracking-wide uppercase font-sans">
           <Trophy className="text-amber-500 shrink-0 animate-bounce" size={18} />
           Bảng Xếp Hạng Top 20
         </CardTitle>
@@ -78,7 +78,7 @@ export const LeaderboardWidget: React.FC = () => {
         ) : (
           <table className="w-full text-xs text-left border-collapse">
             <thead>
-              <tr className="bg-secondary/40 border-b border-border/30 text-muted-foreground font-black uppercase text-[9px] tracking-wider">
+              <tr className="bg-secondary/40 border-b border-border/30 text-muted-foreground font-bold uppercase text-[9px] tracking-wider">
                 <th className="py-3 px-4 text-center w-12">Hạng</th>
                 <th className="py-3 px-4">Học sinh</th>
                 <th className="py-3 px-3 text-center hidden sm:table-cell">Số câu</th>
@@ -111,7 +111,7 @@ export const LeaderboardWidget: React.FC = () => {
 
                 return (
                   <tr key={item.userId} className={cn("transition-colors", rowBgClass)}>
-                    <td className="py-3 px-4 text-center font-black">{rankBadge}</td>
+                    <td className="py-3 px-4 text-center font-bold">{rankBadge}</td>
                     <td className="py-3 px-4">
                       <div className="flex items-center gap-2.5">
                         <img
@@ -120,7 +120,7 @@ export const LeaderboardWidget: React.FC = () => {
                           className="w-7 h-7 rounded-full bg-secondary object-cover border border-border/40 shrink-0"
                         />
                         <div className="flex flex-col min-w-0">
-                          <span className="text-xs font-black truncate text-foreground flex items-center gap-1.5 flex-wrap">
+                          <span className="text-xs font-bold truncate text-foreground flex items-center gap-1.5 flex-wrap">
                             {item.name}
                             {isCurrentUser && (
                               <span className="px-1.5 py-0.2 text-[8px] bg-primary text-primary-foreground rounded-full font-bold">
@@ -148,11 +148,11 @@ export const LeaderboardWidget: React.FC = () => {
                       {item.totalMinutes} phút
                     </td>
                     <td className="py-3 px-3 text-center hidden sm:table-cell">
-                      <span className="px-2 py-0.5 rounded-full text-[9px] font-black bg-emerald-500/10 text-emerald-600 dark:text-emerald-400 border border-emerald-500/20">
+                      <span className="px-2 py-0.5 rounded-full text-[9px] font-bold bg-emerald-500/10 text-emerald-600 dark:text-emerald-400 border border-emerald-500/20">
                         {item.masteredCount} dạng
                       </span>
                     </td>
-                    <td className="py-3 px-4 text-right font-black text-amber-500 font-mono text-xs">
+                    <td className="py-3 px-4 text-right font-bold text-amber-500 font-mono text-xs">
                       {item.xpScore.toLocaleString()} XP
                     </td>
                   </tr>
@@ -164,9 +164,9 @@ export const LeaderboardWidget: React.FC = () => {
 
         {/* Dòng ghim vị trí của người dùng hiện tại nếu chưa lọt Top 20 */}
         {currentUserStats && !currentUserStats.isTop20 && (
-          <div className="p-3.5 bg-gradient-to-r from-primary/15 via-indigo-500/10 to-purple-500/15 border-t-2 border-primary/40 flex items-center justify-between text-xs">
+          <div className="p-3.5 bg-primary/[0.06] border-t border-primary/25 flex items-center justify-between text-xs">
             <div className="flex items-center gap-2.5 flex-wrap">
-              <span className="px-2 py-1 bg-primary text-primary-foreground rounded-lg font-black text-[10px]">
+              <span className="px-2 py-1 bg-primary text-primary-foreground rounded-lg font-bold text-[10px]">
                 📌 Vị trí của bạn
               </span>
               <span className="font-bold text-foreground">
@@ -179,7 +179,7 @@ export const LeaderboardWidget: React.FC = () => {
                 </span>
               )}
             </div>
-            <div className="text-[10px] font-black text-primary flex items-center gap-1">
+            <div className="text-[10px] font-bold text-primary flex items-center gap-1">
               <Zap size={12} className="fill-amber-400 text-amber-400" />
               <span>Cần thêm {currentUserStats.xpNeeded} XP nữa để bứt phá vào Top 20!</span>
             </div>

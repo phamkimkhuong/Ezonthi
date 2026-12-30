@@ -48,10 +48,10 @@ const TIER_STYLES: Record<
     text: 'text-sky-700 dark:text-sky-300',
   },
   hard: {
-    card: 'border-violet-500/25 bg-violet-500/[0.06]',
-    bar: 'bg-violet-500',
-    badge: 'bg-violet-500/15 text-violet-700 dark:text-violet-300',
-    text: 'text-violet-700 dark:text-violet-300',
+    card: 'border-amber-600/25 bg-amber-500/[0.06]',
+    bar: 'bg-amber-600',
+    badge: 'bg-amber-500/15 text-amber-800 dark:text-amber-300',
+    text: 'text-amber-800 dark:text-amber-300',
   },
 };
 
@@ -119,7 +119,7 @@ export const ExamBlueprintPreviewModal: React.FC<ExamBlueprintPreviewModalProps>
         <div className="flex items-start justify-between gap-3 border-b border-border/60 bg-secondary/25 px-5 py-4 sm:px-6">
           <div className="min-w-0 space-y-1">
             <div className="flex flex-wrap items-center gap-2">
-              <span className="inline-flex items-center gap-1.5 rounded-md border border-primary/25 bg-primary/10 px-2 py-0.5 text-[10px] font-black uppercase tracking-wider text-primary">
+              <span className="inline-flex items-center gap-1.5 rounded-md border border-primary/25 bg-primary/10 px-2 py-0.5 text-[10px] font-bold uppercase tracking-wider text-primary">
                 <Layers size={11} />
                 Chi tiết ma trận đề thi
               </span>
@@ -129,7 +129,7 @@ export const ExamBlueprintPreviewModal: React.FC<ExamBlueprintPreviewModalProps>
               </span>
             </div>
 
-            <h3 id={titleId} className="text-base sm:text-lg font-black text-foreground leading-snug">
+            <h3 id={titleId} className="text-base sm:text-lg font-bold text-foreground leading-snug">
               {preview.examTitle}
             </h3>
 
@@ -159,7 +159,7 @@ export const ExamBlueprintPreviewModal: React.FC<ExamBlueprintPreviewModalProps>
           {/* Tầng 1: Phân cấp độ khó & mục tiêu điểm số */}
           <section className="space-y-3">
             <div className="flex flex-wrap items-center justify-between gap-2">
-              <h4 className="text-xs font-black uppercase tracking-wider text-foreground">
+              <h4 className="text-xs font-bold uppercase tracking-wider text-foreground">
                 1. Phân cấp độ khó & mục tiêu điểm số
               </h4>
               <span className="text-[11px] font-semibold text-muted-foreground">
@@ -191,15 +191,15 @@ export const ExamBlueprintPreviewModal: React.FC<ExamBlueprintPreviewModalProps>
                     className={cn('rounded-xl border p-3.5 space-y-1.5', style.card)}
                   >
                     <div className="flex items-center justify-between gap-2">
-                      <span className={cn('text-xs font-extrabold', style.text)}>
+                      <span className={cn('text-xs font-semibold', style.text)}>
                         {tier.label}
                       </span>
-                      <span className={cn('rounded-md px-1.5 py-0.5 text-[10px] font-black', style.badge)}>
+                      <span className={cn('rounded-md px-1.5 py-0.5 text-[10px] font-bold', style.badge)}>
                         {tier.percentOfPoints}% điểm
                       </span>
                     </div>
                     <div className="flex items-baseline gap-2">
-                      <span className="text-lg font-black text-foreground">{tier.count} câu</span>
+                      <span className="text-lg font-bold text-foreground">{tier.count} câu</span>
                       <span className="text-xs font-bold text-muted-foreground">
                         • ~{formatExamPoints(tier.points)} điểm
                       </span>
@@ -216,7 +216,7 @@ export const ExamBlueprintPreviewModal: React.FC<ExamBlueprintPreviewModalProps>
           {/* Tầng 2: Cây Chương -> Dạng bài có trong đề */}
           <section className="space-y-3.5">
             <div className="flex flex-wrap items-center justify-between gap-2">
-              <h4 className="text-xs font-black uppercase tracking-wider text-foreground">
+              <h4 className="text-xs font-bold uppercase tracking-wider text-foreground">
                 2. Các chương & dạng bài xuất hiện trong đề
               </h4>
               <span className="text-[11px] font-medium text-muted-foreground">
@@ -238,10 +238,10 @@ export const ExamBlueprintPreviewModal: React.FC<ExamBlueprintPreviewModalProps>
                     {/* Header Chương */}
                     <div className="flex flex-wrap items-center justify-between gap-2 border-b border-border/60 bg-secondary/35 px-4 py-3">
                       <div className="flex items-center gap-2 min-w-0">
-                        <span className="flex h-6 w-6 shrink-0 items-center justify-center rounded-lg bg-primary/15 text-xs font-black text-primary">
+                        <span className="flex h-6 w-6 shrink-0 items-center justify-center rounded-lg bg-primary/15 text-xs font-bold text-primary">
                           {groupIdx + 1}
                         </span>
-                        <h5 className="text-xs sm:text-sm font-black text-foreground truncate">
+                        <h5 className="text-xs sm:text-sm font-bold text-foreground truncate">
                           {group.topicName}
                         </h5>
                       </div>
@@ -281,7 +281,7 @@ export const ExamBlueprintPreviewModal: React.FC<ExamBlueprintPreviewModalProps>
                                     <CheckCircle2 size={11} /> Đủ nền đi thi ({item.coreStatus.coreDoneCount}/{item.coreStatus.coreTarget})
                                   </span>
                                 ) : item.practicePoolCount > 0 ? (
-                                  <span className="inline-flex items-center rounded-md bg-indigo-500/10 px-2 py-0.5 text-[10px] font-bold text-indigo-700 dark:text-indigo-300">
+                                  <span className="inline-flex items-center rounded-md bg-blue-500/10 px-2 py-0.5 text-[10px] font-semibold text-blue-700 dark:text-blue-300">
                                     {item.coreStatus.coreDoneCount}/{item.coreStatus.coreTarget} cốt lõi
                                   </span>
                                 ) : null}
@@ -380,7 +380,7 @@ export const ExamBlueprintPreviewModal: React.FC<ExamBlueprintPreviewModalProps>
               type="button"
               size="sm"
               onClick={onStartOrResumeExam}
-              className="h-9 rounded-xl px-4 text-xs font-black shadow-sm cursor-pointer gap-1.5"
+              className="h-9 rounded-xl px-4 text-xs font-bold shadow-sm cursor-pointer gap-1.5"
             >
               <Play size={13} className="fill-current" />
               <span>{hasActiveSession ? 'Tiếp tục bài đang làm' : 'Sẵn sàng — Bắt đầu thi thử'}</span>

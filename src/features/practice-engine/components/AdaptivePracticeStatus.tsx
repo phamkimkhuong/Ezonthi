@@ -16,8 +16,8 @@ export const AdaptivePracticeStatus: React.FC<AdaptivePracticeStatusProps> = ({
   const theme = {
     math: {
       subjectName: 'Toán học',
-      section: 'border-indigo-500/20 bg-indigo-500/5',
-      icon: 'bg-indigo-500/10 text-indigo-600 dark:text-indigo-400',
+      section: 'border-blue-500/20 bg-blue-500/5',
+      icon: 'bg-blue-500/10 text-blue-600 dark:text-blue-400',
     },
     chemistry: {
       subjectName: 'Hóa học',
@@ -49,7 +49,7 @@ export const AdaptivePracticeStatus: React.FC<AdaptivePracticeStatusProps> = ({
               : <LockKeyhole size={17} aria-hidden="true" />}
           </div>
           <div className="space-y-1">
-            <p className="text-xs font-black text-foreground">
+            <p className="text-xs font-bold text-foreground">
               {status.holdoutUnlocked
                 ? `Đã mở ${status.visibleHoldoutCount} câu kiểm tra làm chủ`
                 : 'Đang học nền tảng — kiểm tra làm chủ chưa xuất hiện'}
@@ -99,8 +99,8 @@ const ReadinessItem: React.FC<ReadinessItemProps> = ({ passed, label, value }) =
       {label}
     </div>
     <div className={passed
-      ? 'mt-0.5 text-[11px] font-black text-emerald-600 dark:text-emerald-400'
-      : 'mt-0.5 text-[11px] font-black text-foreground'}
+      ? 'mt-0.5 text-[11px] font-bold text-emerald-600 dark:text-emerald-400'
+      : 'mt-0.5 text-[11px] font-bold text-foreground'}
     >
       {value}
     </div>

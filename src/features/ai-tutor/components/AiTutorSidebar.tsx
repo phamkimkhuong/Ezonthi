@@ -50,7 +50,7 @@ export const AiTutorSidebar: React.FC<AiTutorSidebarProps> = ({
       <div className="absolute lg:relative inset-y-0 left-0 w-64 border-r border-border bg-card dark:bg-slate-900 flex flex-col shrink-0 z-40 lg:z-auto shadow-xl lg:shadow-none animate-in slide-in-from-left duration-200">
         {/* Sidebar Header */}
         <div className="p-3 border-b border-border flex items-center justify-between">
-          <span className="text-xs font-black text-foreground">Lịch sử chat</span>
+          <span className="text-xs font-bold text-foreground">Lịch sử chat</span>
           <div className="flex items-center gap-2">
             <button
               onClick={onNewSession}
@@ -110,7 +110,7 @@ export const AiTutorSidebar: React.FC<AiTutorSidebarProps> = ({
                   className={cn(
                     "group p-2 rounded-xl text-left cursor-pointer transition-all flex items-center justify-between gap-2 border text-[11px] font-bold",
                     isActive
-                      ? "bg-amber-500/10 border-amber-500/30 text-amber-600 dark:text-amber-400 font-black"
+                      ? "bg-amber-500/10 border-amber-500/30 text-amber-600 dark:text-amber-400 font-bold"
                       : "border-transparent text-muted-foreground hover:bg-slate-100 dark:hover:bg-slate-800 hover:text-foreground"
                   )}
                 >

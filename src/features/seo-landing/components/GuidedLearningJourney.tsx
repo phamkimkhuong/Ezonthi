@@ -1,6 +1,6 @@
 import React, { useState, useEffect } from 'react';
 import { 
-  Sparkles, 
+  Target,
   CheckCircle2, 
   Flame, 
   RotateCw, 
@@ -78,11 +78,11 @@ export const GuidedLearningJourney: React.FC = () => {
       {/* Section Global Header */}
       <div className="max-w-3xl text-left reveal-on-scroll">
         <div className="badge-capsule mb-3.5">
-          <Compass size={14} className="text-primary animate-pulse" />
-          <span>The Guided Learning Journey • Độc Quyền</span>
+          <Compass size={14} className="text-primary" />
+          <span>Hành Trình Học 3 Chặng</span>
         </div>
-        <h2 id="journey-heading" className="text-2xl sm:text-4xl lg:text-[2.75rem] font-black tracking-tight text-foreground leading-[1.18]">
-          Hành trình 3 chặng biến kiến thức thành <span className="gradient-text">phản xạ điểm 9+</span>
+        <h2 id="journey-heading" className="text-2xl sm:text-4xl lg:text-[2.6rem] font-bold tracking-tight text-foreground leading-[1.18]">
+          Hành trình 3 chặng biến kiến thức thành <span className="text-primary">phản xạ điểm 9+</span>
         </h2>
         <p className="mt-3.5 text-sm sm:text-base text-muted-foreground font-medium leading-relaxed max-w-2xl">
           Không học vẹt, không làm đề vô định. ezonthi mở ra không gian học tập liền mạch dẫn dắt học sinh 
@@ -97,17 +97,17 @@ export const GuidedLearningJourney: React.FC = () => {
         
         {/* Left Column: Narrative Story & Level Selector (6 cols) */}
         <div className="lg:col-span-6 space-y-6 text-left reveal-on-scroll">
-          <div className="inline-flex items-center gap-2 px-3.5 py-1 rounded-full text-xs font-black uppercase tracking-wider bg-blue-500/10 border border-blue-500/20 text-blue-600 dark:text-blue-400 shadow-2xs">
+          <div className="inline-flex items-center gap-2 px-3.5 py-1 rounded-full text-xs font-bold uppercase tracking-wider bg-blue-500/10 border border-blue-500/20 text-blue-600 dark:text-blue-400 shadow-2xs">
             <Brain size={13} className="text-blue-600 dark:text-blue-400" /> Chặng 01 • Bản Đồ Kiến Thức
           </div>
 
-          <h3 className="text-2xl sm:text-3xl lg:text-[2.1rem] font-black text-foreground tracking-tight leading-tight">
+          <h3 className="text-2xl sm:text-3xl lg:text-[2.1rem] font-bold text-foreground tracking-tight leading-tight">
             Không học lan man. Định vị chính xác từng mắt xích kiến thức.
           </h3>
 
           <p className="text-sm sm:text-base text-muted-foreground font-medium leading-relaxed">
             Thay vì làm hàng trăm câu đề ngẫu nhiên gây kiệt sức, ezonthi chia nhỏ toàn bộ chương trình thi vào 10 thành 
-            <strong className="font-extrabold text-foreground"> 14 chuyên đề và 128 dạng bài mắt xích</strong>. 
+            <strong className="font-semibold text-foreground"> 14 chuyên đề và 128 dạng bài mắt xích</strong>. 
             Học sinh luôn biết chính xác mình đang vững phần nào và hổng ở đâu.
           </p>
 
@@ -133,7 +133,7 @@ export const GuidedLearningJourney: React.FC = () => {
                 tag: 'GIAI ĐOẠN 3 (PHÂN HÓA 9+)',
                 title: 'Chinh phục Thủ khoa & Trường Chuyên (9.0 - 10đ)',
                 desc: 'Bất đẳng thức Min/Max, phương trình vô tỉ nâng cao, hình học cực trị.',
-                icon: <Sparkles size={16} className="text-indigo-500 shrink-0" />
+                icon: <Target size={16} className="text-primary shrink-0" />
               }
             ].map(item => {
               const isActive = activeLevel === item.lvl;
@@ -151,14 +151,14 @@ export const GuidedLearningJourney: React.FC = () => {
                   <div className="mt-0.5">{item.icon}</div>
                   <div className="min-w-0 flex-1">
                     <div className="flex items-center justify-between">
-                      <span className="text-[10px] font-black uppercase tracking-wider text-muted-foreground">{item.tag}</span>
+                      <span className="text-[10px] font-bold uppercase tracking-wider text-muted-foreground">{item.tag}</span>
                       {isActive && (
-                        <span className="text-[10px] font-black text-primary flex items-center gap-0.5">
+                        <span className="text-[10px] font-bold text-primary flex items-center gap-0.5">
                           Đang xem <ArrowRight size={11} />
                         </span>
                       )}
                     </div>
-                    <p className="text-xs sm:text-sm font-black text-foreground mt-0.5">{item.title}</p>
+                    <p className="text-xs sm:text-sm font-bold text-foreground mt-0.5">{item.title}</p>
                     <p className="text-xs text-muted-foreground font-medium mt-1 leading-relaxed">{item.desc}</p>
                   </div>
                 </button>
@@ -169,7 +169,7 @@ export const GuidedLearningJourney: React.FC = () => {
           <div className="pt-2">
             <Link
               to="/app/grade9/math/roadmap/"
-              className="inline-flex items-center gap-1.5 text-xs sm:text-sm font-black text-primary hover:underline"
+              className="inline-flex items-center gap-1.5 text-xs sm:text-sm font-bold text-primary hover:underline"
             >
               <span>Khám phá toàn bộ Cây Tri Thức Toán & Tiếng Anh</span>
               <ArrowRight size={15} />
@@ -179,13 +179,13 @@ export const GuidedLearningJourney: React.FC = () => {
 
         {/* Right Column: Interactive Knowledge Matrix Visualizer (6 cols) */}
         <div className="lg:col-span-6 reveal-on-scroll">
-          <div className="p-6 sm:p-8 rounded-3xl island-nav border border-primary/20 shadow-2xl relative overflow-hidden">
+          <div className="p-6 sm:p-8 rounded-xl bg-card border border-border relative overflow-hidden">
             
             {/* Top Bar info */}
             <div className="flex items-center justify-between pb-4 mb-5 border-b border-border/80">
               <div className="flex items-center gap-2">
                 <span className="flex h-3 w-3 rounded-full bg-emerald-500 animate-ping" />
-                <span className="text-xs font-black uppercase tracking-wider text-foreground">
+                <span className="text-xs font-bold uppercase tracking-wider text-foreground">
                   Bản Đồ Mạng Lưới Dạng Bài Tuyển Sinh
                 </span>
               </div>
@@ -209,7 +209,7 @@ export const GuidedLearningJourney: React.FC = () => {
                     }`}
                   >
                     <div className="flex items-center gap-3 min-w-0">
-                      <span className={`flex h-8 w-8 items-center justify-center rounded-xl text-xs font-black shrink-0 ${
+                      <span className={`flex h-8 w-8 items-center justify-center rounded-xl text-xs font-bold shrink-0 ${
                         node.status === 'mastered'
                           ? 'bg-primary/15 text-primary'
                           : node.status === 'learning'
@@ -219,7 +219,7 @@ export const GuidedLearningJourney: React.FC = () => {
                         {String(index + 1).padStart(2, '0')}
                       </span>
                       <div className="truncate">
-                        <p className="text-xs sm:text-sm font-black text-foreground truncate">{node.name}</p>
+                        <p className="text-xs sm:text-sm font-bold text-foreground truncate">{node.name}</p>
                         <p className="text-[11px] text-muted-foreground font-semibold">Tỷ trọng trong đề: {node.scoreWeight}</p>
                       </div>
                     </div>
@@ -227,7 +227,7 @@ export const GuidedLearningJourney: React.FC = () => {
                     <div className="flex items-center gap-2.5 shrink-0">
                       <div className="text-right hidden sm:block">
                         <p className="text-[10px] font-bold text-muted-foreground">Mức độ làm chủ</p>
-                        <p className="text-xs font-black text-foreground">{node.mastery}%</p>
+                        <p className="text-xs font-bold text-foreground">{node.mastery}%</p>
                       </div>
                       <div className="w-12 sm:w-16 bg-secondary rounded-full h-1.5 overflow-hidden">
                         <div
@@ -245,15 +245,15 @@ export const GuidedLearningJourney: React.FC = () => {
             {hoveredNode && (
               <div className="mt-5 p-4 rounded-2xl bg-secondary/80 border border-border flex items-center justify-between text-xs animate-in fade-in duration-200">
                 <div className="space-y-0.5">
-                  <p className="font-extrabold text-foreground flex items-center gap-1.5">
-                    <Sparkles size={13} className="text-amber-500" />
+                  <p className="font-semibold text-foreground flex items-center gap-1.5">
+                    <Target size={13} className="text-primary" />
                     Chuyên đề: {hoveredNode.name}
                   </p>
                   <p className="text-[11px] text-muted-foreground font-medium">
                     Chiếm {hoveredNode.scoreWeight} tổng điểm • 100% câu hỏi có video & lời giải từng bước.
                   </p>
                 </div>
-                <Link to="/app/grade9/math/roadmap/" className="text-[11px] font-black text-primary hover:underline shrink-0 ml-3">
+                <Link to="/app/grade9/math/roadmap/" className="text-[11px] font-bold text-primary hover:underline shrink-0 ml-3">
                   Luyện ngay →
                 </Link>
               </div>
@@ -274,8 +274,8 @@ export const GuidedLearningJourney: React.FC = () => {
           <div className="space-y-5">
             
             {/* Spaced Timeline Box */}
-            <div className="p-5 sm:p-6 rounded-3xl island-nav border border-border/80 shadow-xl space-y-4">
-              <div className="flex items-center justify-between text-xs font-black uppercase tracking-wider text-foreground">
+            <div className="p-5 sm:p-6 rounded-xl bg-card border border-border space-y-4">
+              <div className="flex items-center justify-between text-xs font-bold uppercase tracking-wider text-foreground">
                 <span className="flex items-center gap-1.5">
                   <RotateCw size={13} className="text-primary animate-spin [animation-duration:8s]" />
                   Chu Kỳ Ôn Lặp Spaced Repetition
@@ -292,8 +292,8 @@ export const GuidedLearningJourney: React.FC = () => {
                   { step: '04', title: 'Làm chủ', time: 'Vĩnh viễn', bg: 'bg-primary/10 text-primary border-primary/30' },
                 ].map(item => (
                   <div key={item.step} className={`p-2.5 rounded-xl border ${item.bg}`}>
-                    <span className="text-[10px] font-black opacity-75">{item.step}</span>
-                    <p className="text-[11px] font-black mt-0.5 truncate">{item.title}</p>
+                    <span className="text-[10px] font-bold opacity-75">{item.step}</span>
+                    <p className="text-[11px] font-bold mt-0.5 truncate">{item.title}</p>
                     <p className="text-[9px] font-bold opacity-80 mt-0.5">{item.time}</p>
                   </div>
                 ))}
@@ -309,11 +309,11 @@ export const GuidedLearningJourney: React.FC = () => {
               className="p-6 sm:p-7 rounded-3xl border border-border bg-card hover:border-primary/50 shadow-xl transition-all cursor-pointer relative overflow-hidden group"
             >
               <div className="flex items-center justify-between text-xs pb-3 border-b border-border/80">
-                <span className="font-black text-foreground flex items-center gap-2">
+                <span className="font-bold text-foreground flex items-center gap-2">
                   <Zap size={14} className="text-primary" />
                   {isFlipped ? '💡 Mẹo Khắc Phục Triệt Để' : '⚠️ Ghi Chú Lỗi Sai Điển Hình #104'}
                 </span>
-                <span className={`text-[10px] font-black px-2.5 py-0.5 rounded-full ${
+                <span className={`text-[10px] font-bold px-2.5 py-0.5 rounded-full ${
                   isFlipped ? 'bg-primary/10 text-primary' : 'bg-secondary text-muted-foreground'
                 }`}>
                   {isFlipped ? 'ĐÃ HIỂU BẢN CHẤT' : 'BẪY HỆ SỐ a ≠ 0'}
@@ -324,7 +324,7 @@ export const GuidedLearningJourney: React.FC = () => {
               <div className="py-4 text-xs sm:text-sm leading-relaxed">
                 {!isFlipped ? (
                   <>
-                    <p className="font-extrabold text-foreground">
+                    <p className="font-semibold text-foreground">
                       "Cho phương trình (m - 1)x² - 2mx + m + 1 = 0 có 2 nghiệm phân biệt."
                     </p>
                     <p className="text-muted-foreground font-semibold mt-2">
@@ -333,7 +333,7 @@ export const GuidedLearningJourney: React.FC = () => {
                   </>
                 ) : (
                   <>
-                    <p className="font-black text-primary">
+                    <p className="font-bold text-primary">
                       💡 Bí quyết ghi nhớ từ Chuyên gia Toán học:
                     </p>
                     <p className="text-foreground font-medium mt-2">
@@ -346,7 +346,7 @@ export const GuidedLearningJourney: React.FC = () => {
               {/* Bottom Flip Action */}
               <div className="pt-3 border-t border-border/80 flex items-center justify-between text-xs font-bold text-muted-foreground">
                 <span>Chạm bất kỳ đâu để {isFlipped ? 'xem lại đề bài' : 'xem mẹo giải'}</span>
-                <span className="text-primary font-black flex items-center gap-1">
+                <span className="text-primary font-bold flex items-center gap-1">
                   {isFlipped ? '← Xem đề' : 'Lật xem mẹo →'}
                 </span>
               </div>
@@ -357,11 +357,11 @@ export const GuidedLearningJourney: React.FC = () => {
 
         {/* Right Column: Narrative Story (6 cols) */}
         <div className="lg:col-span-6 order-1 lg:order-2 space-y-6 text-left reveal-on-scroll">
-          <div className="inline-flex items-center gap-2 px-3.5 py-1 rounded-full text-xs font-black uppercase tracking-wider bg-amber-500/10 border border-amber-500/20 text-amber-600 dark:text-amber-400 shadow-2xs">
+          <div className="inline-flex items-center gap-2 px-3.5 py-1 rounded-full text-xs font-bold uppercase tracking-wider bg-amber-500/10 border border-amber-500/20 text-amber-600 dark:text-amber-400 shadow-2xs">
             <RotateCw size={13} className="text-amber-600 dark:text-amber-400" /> Chặng 02 • Khắc Phục Triệt Để
           </div>
 
-          <h3 className="text-2xl sm:text-3xl lg:text-[2.1rem] font-black text-foreground tracking-tight leading-tight">
+          <h3 className="text-2xl sm:text-3xl lg:text-[2.1rem] font-bold text-foreground tracking-tight leading-tight">
             Biến từng câu làm sai hôm nay thành điểm số chắc chắn trong kỳ thi thật.
           </h3>
 
@@ -393,7 +393,7 @@ export const GuidedLearningJourney: React.FC = () => {
           <div className="pt-2">
             <Link
               to="/app/grade9/math/mistakes/"
-              className="inline-flex items-center gap-1.5 text-xs sm:text-sm font-black text-amber-600 dark:text-amber-400 hover:underline"
+              className="inline-flex items-center gap-1.5 text-xs sm:text-sm font-bold text-amber-600 dark:text-amber-400 hover:underline"
             >
               <span>Tìm hiểu thêm về Sổ Tay Lỗi Sai Thông Minh</span>
               <ArrowRight size={15} />
@@ -410,10 +410,10 @@ export const GuidedLearningJourney: React.FC = () => {
         
         {/* Header Chặng 3 */}
         <div className="max-w-2xl reveal-on-scroll">
-          <div className="inline-flex items-center gap-2 px-3.5 py-1 rounded-full text-xs font-black uppercase tracking-wider bg-indigo-500/10 border border-indigo-500/20 text-indigo-600 dark:text-indigo-400 shadow-2xs mb-3">
-            <Bot size={13} className="text-indigo-600 dark:text-indigo-400" /> Chặng 03 • Rèn Luyện Bản Lĩnh
+          <div className="badge-capsule mb-3">
+            <Bot size={13} className="text-primary" /> Chặng 03 • Rèn Luyện Bản Lĩnh
           </div>
-          <h3 className="text-2xl sm:text-3xl lg:text-[2.1rem] font-black text-foreground tracking-tight leading-tight">
+          <h3 className="text-2xl sm:text-3xl lg:text-[2.1rem] font-bold text-foreground tracking-tight leading-tight">
             Tư duy độc lập cùng Gia sư AI. Tự tin vững vàng trong phòng thi thật.
           </h3>
           <p className="mt-2.5 text-xs sm:text-sm text-muted-foreground font-medium leading-relaxed">
@@ -426,18 +426,18 @@ export const GuidedLearningJourney: React.FC = () => {
         <div className="grid md:grid-cols-2 gap-7 reveal-group">
           
           {/* Sub-card A: Gia Sư Trợ Lý AI 24/7 */}
-          <div className="p-6 sm:p-8 rounded-3xl island-nav border border-indigo-500/20 shadow-xl flex flex-col justify-between space-y-6">
+          <div className="p-6 sm:p-8 rounded-xl bg-card border border-border flex flex-col justify-between space-y-6">
             <div>
               <div className="flex items-center justify-between">
-                <span className="flex h-10 w-10 items-center justify-center rounded-2xl bg-indigo-500/10 text-indigo-600 dark:text-indigo-400">
+                <span className="flex h-10 w-10 items-center justify-center rounded-lg bg-primary/10 text-primary">
                   <Bot size={22} />
                 </span>
-                <span className="text-[11px] font-black uppercase tracking-wider text-indigo-600 dark:text-indigo-400 px-3 py-1 rounded-full bg-indigo-500/10 border border-indigo-500/20">
+                <span className="text-[11px] font-semibold uppercase tracking-wider text-primary px-2.5 py-1 rounded-md bg-primary/10 border border-primary/20">
                   AI Socratic 1-1
                 </span>
               </div>
 
-              <h4 className="text-lg sm:text-xl font-black text-foreground mt-4">
+              <h4 className="text-lg sm:text-xl font-bold text-foreground mt-4">
                 Gia Sư Trợ Lý AI: Khơi gợi từng bước, không giải hộ
               </h4>
               <p className="mt-1.5 text-xs text-muted-foreground font-medium leading-relaxed">
@@ -447,18 +447,17 @@ export const GuidedLearningJourney: React.FC = () => {
 
             {/* Chat Interaction Simulation */}
             <div className="space-y-3 text-xs">
-              <div className="p-3.5 rounded-2xl rounded-tr-sm bg-card border border-border text-foreground font-medium max-w-[90%] ml-auto shadow-2xs">
-                <p className="text-[10px] font-black text-muted-foreground mb-1">Học sinh hỏi:</p>
+              <div className="p-3.5 rounded-xl rounded-tr-sm bg-secondary border border-border text-foreground font-medium max-w-[90%] ml-auto">
+                <p className="text-[10px] font-semibold text-muted-foreground mb-1">Học sinh hỏi:</p>
                 {aiConversations[aiChatIdx].q}
               </div>
 
-              <div className="p-3.5 rounded-2xl rounded-tl-sm bg-indigo-500/10 border border-indigo-500/20 text-foreground font-medium max-w-[92%]">
-                <p className="text-[10px] font-black text-indigo-600 dark:text-indigo-400 mb-1 flex items-center gap-1">
-                  <Sparkles size={11} /> AI Tutor phản hồi:
+              <div className="p-3.5 rounded-xl rounded-tl-sm bg-primary/[0.06] border border-primary/20 text-foreground font-medium max-w-[92%]">
+                <p className="text-[10px] font-semibold text-primary mb-1 flex items-center gap-1">
+                  <Bot size={11} /> AI Tutor phản hồi:
                 </p>
                 <p className="leading-relaxed">
                   {aiConversations[aiChatIdx].a}
-                  <span className="inline-block w-1.5 h-3.5 bg-indigo-500 ml-1 animate-pulse" aria-hidden="true" />
                 </p>
               </div>
 
@@ -466,7 +465,7 @@ export const GuidedLearningJourney: React.FC = () => {
                 <button
                   type="button"
                   onClick={() => setAiChatIdx(prev => (prev === 0 ? 1 : 0))}
-                  className="text-[11px] font-bold text-indigo-600 dark:text-indigo-400 hover:underline cursor-pointer inline-flex items-center gap-1"
+                  className="text-[11px] font-semibold text-primary hover:underline cursor-pointer inline-flex items-center gap-1"
                 >
                   <HelpCircle size={12} /> Đổi câu hỏi tình huống khác
                 </button>
@@ -475,19 +474,19 @@ export const GuidedLearningJourney: React.FC = () => {
           </div>
 
           {/* Sub-card B: Phòng Thi Thử Bấm Giờ */}
-          <div className="p-6 sm:p-8 rounded-3xl island-nav border border-emerald-500/20 shadow-xl flex flex-col justify-between space-y-6">
+          <div className="p-6 sm:p-8 rounded-xl bg-card border border-border flex flex-col justify-between space-y-6">
             <div>
               <div className="flex items-center justify-between">
                 <span className="flex h-10 w-10 items-center justify-center rounded-2xl bg-emerald-500/10 text-emerald-600 dark:text-emerald-400">
                   <Timer size={22} />
                 </span>
-                <span className="text-[11px] font-black uppercase tracking-wider text-emerald-600 dark:text-emerald-400 px-3 py-1 rounded-full bg-emerald-500/10 border border-emerald-500/20 flex items-center gap-1.5">
+                <span className="text-[11px] font-bold uppercase tracking-wider text-emerald-600 dark:text-emerald-400 px-3 py-1 rounded-full bg-emerald-500/10 border border-emerald-500/20 flex items-center gap-1.5">
                   <span className="w-2 h-2 rounded-full bg-emerald-500 animate-ping" />
                   Live Countdown
                 </span>
               </div>
 
-              <h4 className="text-lg sm:text-xl font-black text-foreground mt-4">
+              <h4 className="text-lg sm:text-xl font-bold text-foreground mt-4">
                 Phòng Thi Thử Bấm Giờ: Đối soát phổ điểm chuẩn Sở GD&ĐT
               </h4>
               <p className="mt-1.5 text-xs text-muted-foreground font-medium leading-relaxed">
@@ -503,12 +502,12 @@ export const GuidedLearningJourney: React.FC = () => {
                     <Trophy size={16} />
                   </span>
                   <div>
-                    <p className="text-xs font-black text-foreground">Đề thi thử Tuyển sinh Lớp 10 — Mã 101</p>
+                    <p className="text-xs font-bold text-foreground">Đề thi thử Tuyển sinh Lớp 10 — Mã 101</p>
                     <p className="text-[11px] text-muted-foreground">32/40 câu đã làm • 1,420 bạn đang cùng thi</p>
                   </div>
                 </div>
 
-                <div className="px-3 py-1 rounded-xl bg-card border border-border font-mono text-sm font-black text-primary flex items-center gap-1 shrink-0">
+                <div className="px-3 py-1 rounded-xl bg-card border border-border font-mono text-sm font-bold text-primary flex items-center gap-1 shrink-0">
                   <Timer size={14} className="text-amber-500" />
                   <span>{formatTime(timeLeft)}</span>
                 </div>
@@ -522,7 +521,7 @@ export const GuidedLearningJourney: React.FC = () => {
                 <span className="text-[11px] font-bold text-muted-foreground">Phổ điểm dự kiến: 8.5 - 9.0đ</span>
                 <Link
                   to="/app/grade9/math/exam/"
-                  className="btn-shimmer inline-flex items-center gap-1 px-4 py-1.5 rounded-full bg-primary text-primary-foreground text-xs font-black shadow-sm"
+                  className="inline-flex items-center gap-1 px-4 py-1.5 rounded-lg bg-primary hover:bg-primary/90 text-primary-foreground text-xs font-semibold transition-colors"
                 >
                   Vào thi thử <ArrowRight size={13} />
                 </Link>

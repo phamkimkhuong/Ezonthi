@@ -48,7 +48,7 @@ export const QuickPassageModal: React.FC<QuickPassageModalProps> = ({
         <div className="flex items-center justify-between px-5 py-4 border-b border-border/60 bg-secondary/20">
           <div className="flex items-center gap-2">
             <BookOpen size={16} className="text-primary" />
-            <span className="text-xs font-black uppercase text-foreground">
+            <span className="text-xs font-bold uppercase text-foreground">
               Ngữ liệu bài đọc · Câu {modalData.startNum} – Câu {modalData.endNum}
             </span>
           </div>
@@ -66,7 +66,7 @@ export const QuickPassageModal: React.FC<QuickPassageModalProps> = ({
         <div className="p-6 overflow-y-auto space-y-4">
           {modalData.stimulus.title && (
             <div className="text-center pb-2">
-              <h3 className="text-base sm:text-lg font-black uppercase tracking-wide text-foreground">
+              <h3 className="text-base sm:text-lg font-bold uppercase tracking-wide text-foreground">
                 {modalData.stimulus.title}
               </h3>
               <div className="w-12 h-0.5 bg-primary/40 mx-auto mt-2 rounded-full" />

@@ -269,7 +269,7 @@ export const MathKeyboard: React.FC<MathKeyboardProps> = ({
 
   return (
     <div className={cn("p-3 bg-slate-100/80 dark:bg-slate-900/80 border border-border/50 rounded-2xl space-y-2 shadow-sm max-w-md w-full", className)}>
-      <span className="text-[9px] font-black text-muted-foreground uppercase tracking-wider block mb-1">
+      <span className="text-[9px] font-bold text-muted-foreground uppercase tracking-wider block mb-1">
         {layout === 'algebra'
           ? "Bàn phím hỗ trợ công thức Parabol & Đại số:"
           : layout === 'inequality'
@@ -292,7 +292,7 @@ export const MathKeyboard: React.FC<MathKeyboardProps> = ({
                     key={key.value}
                     type="button"
                     onClick={handleBackspace}
-                    className="flex-1 py-1.5 rounded-xl border border-rose-500/25 bg-rose-50 hover:bg-rose-100/50 dark:bg-rose-950/15 dark:hover:bg-rose-950/25 text-rose-600 dark:text-rose-400 font-extrabold text-[10px] uppercase flex items-center justify-center gap-1 cursor-pointer active:scale-95 transition-all shadow-xs"
+                    className="flex-1 py-1.5 rounded-xl border border-rose-500/25 bg-rose-50 hover:bg-rose-100/50 dark:bg-rose-950/15 dark:hover:bg-rose-950/25 text-rose-600 dark:text-rose-400 font-semibold text-[10px] uppercase flex items-center justify-center gap-1 cursor-pointer active:scale-95 transition-all shadow-xs"
                   >
                     <Delete size={12} />
                     <span>Xóa</span>
@@ -305,7 +305,7 @@ export const MathKeyboard: React.FC<MathKeyboardProps> = ({
                   key={key.value}
                   type="button"
                   onClick={() => insertText(key.value)}
-                  className="flex-1 py-1.5 rounded-xl border border-border/60 bg-card hover:bg-secondary text-foreground font-black text-xs cursor-pointer active:scale-95 transition-all shadow-xs hover:border-primary/20 dark:hover:border-primary/40"
+                  className="flex-1 py-1.5 rounded-xl border border-border/60 bg-card hover:bg-secondary text-foreground font-bold text-xs cursor-pointer active:scale-95 transition-all shadow-xs hover:border-primary/20 dark:hover:border-primary/40"
                 >
                   {key.label}
                 </button>

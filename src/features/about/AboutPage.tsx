@@ -1,7 +1,6 @@
 import React, { useState } from 'react';
 import { useNavigate } from 'react-router-dom';
 import {
-  Sparkles,
   Map,
   BookOpen,
   Bot,
@@ -55,11 +54,11 @@ export const AboutPage: React.FC = () => {
       <section className="academic-grid relative overflow-hidden pt-8 pb-14 md:pt-14 md:pb-20 border-b border-border">
         <div className="max-w-6xl mx-auto px-4 sm:px-6 relative z-10 space-y-6">
           <div className="inline-flex items-center gap-2 section-kicker">
-            <Sparkles size={14} className="text-brand-action" />
+            <BookOpen size={14} className="text-primary" />
             Phương Pháp Học Dạng Bài Cốt Lõi & Ma Trận SGK Chuẩn GDPT 2018
           </div>
 
-          <h1 className="text-3xl sm:text-4xl md:text-5xl lg:text-[3.75rem] font-black tracking-[-0.05em] font-sans leading-[1.08] text-foreground max-w-4xl">
+          <h1 className="text-3xl sm:text-4xl md:text-5xl lg:text-[3.75rem] font-bold tracking-[-0.05em] font-sans leading-[1.08] text-foreground max-w-4xl">
             Học đúng trọng tâm đề thi.<br className="hidden sm:inline" />
             <span className="brand-marker text-brand-ink"> Hiểu bài trước, tăng điểm sau.</span>
           </h1>
@@ -71,14 +70,14 @@ export const AboutPage: React.FC = () => {
           <div className="flex flex-wrap items-center gap-3 pt-2">
             <button
               onClick={() => navigate(ROUTES.ROADMAP)}
-              className="px-6 py-3 rounded-lg bg-brand-action hover:bg-brand-action/90 text-white font-extrabold text-xs sm:text-sm transition-all shadow-md active:scale-95 flex items-center gap-2 cursor-pointer"
+              className="px-6 py-3 rounded-lg bg-brand-action hover:bg-brand-action/90 text-white font-semibold text-xs sm:text-sm transition-all shadow-md active:scale-95 flex items-center gap-2 cursor-pointer"
             >
               <span>Vào Lộ trình học ngay</span>
               <ArrowRight size={16} />
             </button>
             <button
               onClick={() => navigate(ROUTES.EXAM)}
-              className="px-6 py-3 rounded-lg bg-card hover:bg-secondary/70 text-brand-ink font-extrabold text-xs sm:text-sm transition-all border border-brand-ink/25 cursor-pointer active:scale-95"
+              className="px-6 py-3 rounded-lg bg-card hover:bg-secondary/70 text-brand-ink font-semibold text-xs sm:text-sm transition-all border border-brand-ink/25 cursor-pointer active:scale-95"
             >
               Luyện đề thi thử
             </button>
@@ -105,7 +104,7 @@ export const AboutPage: React.FC = () => {
                 <button
                   onClick={() => setActiveDemoTab('roadmap')}
                   className={cn(
-                    "px-3 py-1 text-[11px] font-extrabold rounded-lg transition-all cursor-pointer whitespace-nowrap flex items-center gap-1.5",
+                    "px-3 py-1 text-[11px] font-semibold rounded-lg transition-all cursor-pointer whitespace-nowrap flex items-center gap-1.5",
                     activeDemoTab === 'roadmap' ? "bg-card text-foreground shadow-xs" : "text-muted-foreground hover:text-foreground"
                   )}
                 >
@@ -115,7 +114,7 @@ export const AboutPage: React.FC = () => {
                 <button
                   onClick={() => setActiveDemoTab('textbook')}
                   className={cn(
-                    "px-3 py-1 text-[11px] font-extrabold rounded-lg transition-all cursor-pointer whitespace-nowrap flex items-center gap-1.5",
+                    "px-3 py-1 text-[11px] font-semibold rounded-lg transition-all cursor-pointer whitespace-nowrap flex items-center gap-1.5",
                     activeDemoTab === 'textbook' ? "bg-card text-foreground shadow-xs" : "text-muted-foreground hover:text-foreground"
                   )}
                 >
@@ -125,7 +124,7 @@ export const AboutPage: React.FC = () => {
                 <button
                   onClick={() => setActiveDemoTab('mistakes')}
                   className={cn(
-                    "px-3 py-1 text-[11px] font-extrabold rounded-lg transition-all cursor-pointer whitespace-nowrap flex items-center gap-1.5",
+                    "px-3 py-1 text-[11px] font-semibold rounded-lg transition-all cursor-pointer whitespace-nowrap flex items-center gap-1.5",
                     activeDemoTab === 'mistakes' ? "bg-card text-foreground shadow-xs" : "text-muted-foreground hover:text-foreground"
                   )}
                 >
@@ -135,7 +134,7 @@ export const AboutPage: React.FC = () => {
                 <button
                   onClick={() => setActiveDemoTab('aitutor')}
                   className={cn(
-                    "px-3 py-1 text-[11px] font-extrabold rounded-lg transition-all cursor-pointer whitespace-nowrap flex items-center gap-1.5",
+                    "px-3 py-1 text-[11px] font-semibold rounded-lg transition-all cursor-pointer whitespace-nowrap flex items-center gap-1.5",
                     activeDemoTab === 'aitutor' ? "bg-card text-foreground shadow-xs" : "text-muted-foreground hover:text-foreground"
                   )}
                 >
@@ -153,14 +152,14 @@ export const AboutPage: React.FC = () => {
                 <div className="w-full space-y-4 animate-fade-in">
                   <div className="flex items-center justify-between">
                     <div>
-                      <h4 className="text-sm font-black text-foreground font-sans">
+                      <h4 className="text-sm font-bold text-foreground font-sans">
                         Chuyên đề 1: Thành phần hoá học của tế bào
                       </h4>
                       <p className="text-[11px] text-muted-foreground font-bold">
                         SGK Sinh học 10 (Trang 23 – 43) • 8 Dạng bài thi cốt lõi
                       </p>
                     </div>
-                    <span className="px-2.5 py-1 rounded-md bg-brand-learning/10 text-brand-learning text-[10px] font-black border border-brand-learning/20">
+                    <span className="px-2.5 py-1 rounded-md bg-brand-learning/10 text-brand-learning text-[10px] font-bold border border-brand-learning/20">
                       100% Hoàn thành
                     </span>
                   </div>
@@ -168,28 +167,28 @@ export const AboutPage: React.FC = () => {
                   <div className="grid grid-cols-1 sm:grid-cols-3 gap-3">
                     <div className="p-4 rounded-lg border border-brand-learning/30 bg-card shadow-2xs space-y-2">
                       <div className="flex items-center justify-between text-[10px]">
-                        <span className="font-extrabold px-2 py-0.5 rounded-md bg-brand-learning/10 text-brand-learning">✓ Cơ bản</span>
+                        <span className="font-semibold px-2 py-0.5 rounded-md bg-brand-learning/10 text-brand-learning">✓ Cơ bản</span>
                         <span className="font-bold text-muted-foreground">Trang 23–25</span>
                       </div>
-                      <h5 className="text-xs font-black text-foreground">Dạng 1: Nguyên tố hóa học và vai trò carbon</h5>
+                      <h5 className="text-xs font-bold text-foreground">Dạng 1: Nguyên tố hóa học và vai trò carbon</h5>
                       <p className="text-[10px] text-muted-foreground line-clamp-2">Phân biệt nguyên tố đa lượng, vi lượng trong tế bào.</p>
                     </div>
 
                     <div className="p-4 rounded-lg border border-amber-600/30 bg-card shadow-2xs space-y-2">
                       <div className="flex items-center justify-between text-[10px]">
-                        <span className="font-extrabold px-2 py-0.5 rounded-md bg-amber-500/10 text-amber-700 dark:text-amber-300">⚡ Trung bình</span>
+                        <span className="font-semibold px-2 py-0.5 rounded-md bg-amber-500/10 text-amber-700 dark:text-amber-300">⚡ Trung bình</span>
                         <span className="font-bold text-muted-foreground">Trang 34–36</span>
                       </div>
-                      <h5 className="text-xs font-black text-foreground">Dạng 5: Protein và quan hệ cấu trúc–chức năng</h5>
+                      <h5 className="text-xs font-bold text-foreground">Dạng 5: Protein và quan hệ cấu trúc–chức năng</h5>
                       <p className="text-[10px] text-muted-foreground line-clamp-2">Phân tích các bậc cấu trúc không gian của Protein.</p>
                     </div>
 
                     <div className="p-4 rounded-lg border border-brand-action/30 bg-card shadow-2xs space-y-2">
                       <div className="flex items-center justify-between text-[10px]">
-                        <span className="font-extrabold px-2 py-0.5 rounded-md bg-brand-action/10 text-brand-action">🔥 Vận dụng</span>
+                        <span className="font-semibold px-2 py-0.5 rounded-md bg-brand-action/10 text-brand-action">🔥 Vận dụng</span>
                         <span className="font-bold text-muted-foreground">Trang 36–40</span>
                       </div>
-                      <h5 className="text-xs font-black text-foreground">Dạng 6: Nucleic acid và thông tin di truyền</h5>
+                      <h5 className="text-xs font-bold text-foreground">Dạng 6: Nucleic acid và thông tin di truyền</h5>
                       <p className="text-[10px] text-muted-foreground line-clamp-2">So sánh cấu tạo DNA & RNA và liên kết nucleotide.</p>
                     </div>
                   </div>
@@ -202,16 +201,16 @@ export const AboutPage: React.FC = () => {
                   <div className="p-3.5 rounded-xl bg-card border border-border shadow-2xs space-y-2">
                     <div className="flex items-center justify-between text-xs">
                       <div className="flex items-center gap-2">
-                        <span className="font-black px-2 py-0.5 rounded-md bg-brand-learning/10 text-brand-learning border border-brand-learning/20 text-[10px]">
+                        <span className="font-bold px-2 py-0.5 rounded-md bg-brand-learning/10 text-brand-learning border border-brand-learning/20 text-[10px]">
                           Ma Trận Đối Chiếu SGK
                         </span>
-                        <span className="font-extrabold text-foreground">SGK Sinh học 10</span>
+                        <span className="font-semibold text-foreground">SGK Sinh học 10</span>
                       </div>
                       <span className="text-[10px] font-bold text-brand-learning">Xem ảnh nét cao tức thì</span>
                     </div>
 
                     <div className="border border-border/60 rounded-lg overflow-hidden text-[11px]">
-                      <div className="grid grid-cols-4 p-2.5 bg-secondary/60 font-extrabold text-foreground border-b border-border/40">
+                      <div className="grid grid-cols-4 p-2.5 bg-secondary/60 font-semibold text-foreground border-b border-border/40">
                         <span>STT</span>
                         <span>Dạng bài</span>
                         <span>Bài học tương ứng SGK</span>
@@ -221,13 +220,13 @@ export const AboutPage: React.FC = () => {
                         <span className="font-bold text-muted-foreground">Dạng 1</span>
                         <span className="font-bold text-foreground">Cấu tạo & vai trò của nước</span>
                         <span className="text-muted-foreground">Bài 4: Các nguyên tố & nước (Mục III)</span>
-                        <span className="text-center"><span className="px-2 py-0.5 rounded bg-brand-learning/10 text-brand-learning font-extrabold">Trang 25, 26, 27</span></span>
+                        <span className="text-center"><span className="px-2 py-0.5 rounded bg-brand-learning/10 text-brand-learning font-semibold">Trang 25, 26, 27</span></span>
                       </div>
                       <div className="grid grid-cols-4 p-2.5 items-center">
                         <span className="font-bold text-muted-foreground">Dạng 3</span>
                         <span className="font-bold text-foreground">Carbohydrate trong sinh học</span>
                         <span className="text-muted-foreground">Bài 5: Phân tử sinh học (Mục II.1)</span>
-                        <span className="text-center"><span className="px-2 py-0.5 rounded bg-brand-learning/10 text-brand-learning font-extrabold">Trang 28, 29, 30</span></span>
+                        <span className="text-center"><span className="px-2 py-0.5 rounded bg-brand-learning/10 text-brand-learning font-semibold">Trang 28, 29, 30</span></span>
                       </div>
                     </div>
                   </div>
@@ -239,16 +238,16 @@ export const AboutPage: React.FC = () => {
                 <div className="w-full space-y-3 animate-fade-in">
                   <div className="p-4 rounded-xl bg-card border border-rose-500/30 shadow-2xs space-y-2.5">
                     <div className="flex items-center justify-between text-xs">
-                      <span className="font-black text-rose-600 dark:text-rose-400 flex items-center gap-1">
+                      <span className="font-bold text-rose-600 dark:text-rose-400 flex items-center gap-1">
                         <Bookmark size={14} /> Sổ tay lỗi sai tự động
                       </span>
                       <span className="text-[10px] font-bold text-muted-foreground">Ôn lặp ngắt quãng (1 - 3 - 7 ngày)</span>
                     </div>
 
                     <div className="p-3 rounded-lg bg-rose-500/5 border border-rose-500/10 text-xs space-y-1">
-                      <p className="font-extrabold text-foreground">❓ Câu hỏi: Phát biểu nào sau đây là KHÔNG đúng về tính phân cực của nước?</p>
+                      <p className="font-semibold text-foreground">❓ Câu hỏi: Phát biểu nào sau đây là KHÔNG đúng về tính phân cực của nước?</p>
                       <p className="text-[11px] text-rose-600 dark:text-rose-400 font-bold">❌ Đáp án bạn chọn: Nước hòa tan tất cả các hợp chất kị nước.</p>
-                      <p className="text-[11px] text-brand-learning font-extrabold">✓ Sửa lại chuẩn: Nước chỉ hòa tan các chất phân cực và chất điện li (ưa nước).</p>
+                      <p className="text-[11px] text-brand-learning font-semibold">✓ Sửa lại chuẩn: Nước chỉ hòa tan các chất phân cực và chất điện li (ưa nước).</p>
                     </div>
                   </div>
                 </div>
@@ -258,7 +257,7 @@ export const AboutPage: React.FC = () => {
               {activeDemoTab === 'aitutor' && (
                 <div className="w-full space-y-3 animate-fade-in">
                   <div className="p-4 rounded-xl bg-card border border-amber-500/30 shadow-2xs space-y-3">
-                    <div className="flex items-center gap-2 text-xs font-black text-amber-600 dark:text-amber-400">
+                    <div className="flex items-center gap-2 text-xs font-bold text-amber-600 dark:text-amber-400">
                       <Bot size={16} /> Trợ lý AI Socratic 24/7 (Gợi ý tư duy 1-1)
                     </div>
 
@@ -285,7 +284,7 @@ export const AboutPage: React.FC = () => {
           <span className="section-kicker">
             Phương Pháp Học Cốt Lõi
           </span>
-          <h2 className="text-2xl sm:text-3xl md:text-4xl font-black text-foreground font-sans tracking-tight">
+          <h2 className="text-2xl sm:text-3xl md:text-4xl font-bold text-foreground font-sans tracking-tight">
             Sự Khác Biệt Giữa Cách Học Cũ & Phương Pháp Cốt Lõi
           </h2>
           <p className="text-xs sm:text-sm text-muted-foreground max-w-xl mx-auto font-medium">
@@ -297,11 +296,11 @@ export const AboutPage: React.FC = () => {
           {/* TRUYỀN THỐNG */}
           <div className="p-6 md:p-8 rounded-xl bg-secondary/45 border border-border space-y-5">
             <div className="flex items-center gap-3">
-              <div className="w-10 h-10 rounded-2xl bg-rose-500/10 text-rose-600 dark:text-rose-400 flex items-center justify-center font-black">
+              <div className="w-10 h-10 rounded-2xl bg-rose-500/10 text-rose-600 dark:text-rose-400 flex items-center justify-center font-bold">
                 <XCircle size={22} />
               </div>
               <div>
-                <h3 className="text-base sm:text-lg font-black text-foreground font-sans">
+                <h3 className="text-base sm:text-lg font-bold text-foreground font-sans">
                   Cách Học SGK Truyền Thống
                 </h3>
                 <p className="text-xs text-muted-foreground font-bold">Dễ ngợp và học lệch dạng bài</p>
@@ -331,11 +330,11 @@ export const AboutPage: React.FC = () => {
           {/* PHƯƠNG PHÁP ỨNG DỤNG */}
           <div className="p-6 md:p-8 rounded-xl bg-brand-learning/6 border border-brand-learning/30 space-y-5">
             <div className="flex items-center gap-3">
-              <div className="w-10 h-10 rounded-lg bg-brand-learning/10 text-brand-learning flex items-center justify-center font-black">
+              <div className="w-10 h-10 rounded-lg bg-brand-learning/10 text-brand-learning flex items-center justify-center font-bold">
                 <CheckCircle2 size={22} />
               </div>
               <div>
-                <h3 className="text-base sm:text-lg font-black text-foreground font-sans">
+                <h3 className="text-base sm:text-lg font-bold text-foreground font-sans">
                   Phương Pháp Trên Ứng Dụng
                 </h3>
                 <p className="text-xs text-brand-learning font-bold">Học đúng dạng bài • Đối chiếu SGK • Chống quên</p>
@@ -371,7 +370,7 @@ export const AboutPage: React.FC = () => {
             <span className="section-kicker">
               Công Nghệ & Tính Năng
             </span>
-            <h2 className="text-2xl sm:text-3xl md:text-4xl font-black text-foreground font-sans tracking-tight">
+            <h2 className="text-2xl sm:text-3xl md:text-4xl font-bold text-foreground font-sans tracking-tight">
               4 Trụ Cột Hỗ Trợ Tự Học Đỉnh Cao
             </h2>
           </div>
@@ -384,7 +383,7 @@ export const AboutPage: React.FC = () => {
                 <div className="w-10 h-10 rounded-lg bg-brand-ink/10 text-brand-ink flex items-center justify-center">
                   <Map size={22} />
                 </div>
-                <h3 className="text-lg font-black text-foreground font-sans">
+                <h3 className="text-lg font-bold text-foreground font-sans">
                   Lộ Trình Học Phân Tầng 3 Chặng Theo Mục Tiêu Điểm Số
                 </h3>
                 <p className="text-xs text-muted-foreground leading-relaxed">
@@ -403,7 +402,7 @@ export const AboutPage: React.FC = () => {
                 <div className="w-10 h-10 rounded-lg bg-brand-learning/10 text-brand-learning flex items-center justify-center">
                   <BookOpen size={22} />
                 </div>
-                <h3 className="text-base font-black text-foreground font-sans">
+                <h3 className="text-base font-bold text-foreground font-sans">
                   Ma Trận Trang SGK Gốc Chuẩn Bộ GD&ĐT
                 </h3>
                 <p className="text-xs text-muted-foreground leading-relaxed">
@@ -418,7 +417,7 @@ export const AboutPage: React.FC = () => {
                 <div className="w-10 h-10 rounded-2xl bg-rose-500/10 text-rose-600 dark:text-rose-400 flex items-center justify-center">
                   <Bookmark size={22} />
                 </div>
-                <h3 className="text-base font-black text-foreground font-sans">
+                <h3 className="text-base font-bold text-foreground font-sans">
                   Sổ Tay Sửa Lỗi Sai Tự Động
                 </h3>
                 <p className="text-xs text-muted-foreground leading-relaxed">
@@ -433,7 +432,7 @@ export const AboutPage: React.FC = () => {
                 <div className="w-10 h-10 rounded-2xl bg-amber-500/10 text-amber-600 dark:text-amber-400 flex items-center justify-center">
                   <Bot size={22} />
                 </div>
-                <h3 className="text-lg font-black text-foreground font-sans">
+                <h3 className="text-lg font-bold text-foreground font-sans">
                   Trợ Lý Gia Sư AI Socratic Trợ Giảng 24/7
                 </h3>
                 <p className="text-xs text-muted-foreground leading-relaxed">
@@ -455,31 +454,31 @@ export const AboutPage: React.FC = () => {
           <span className="section-kicker">
             Hành Trình Tiến Bộ
           </span>
-          <h2 className="text-2xl sm:text-3xl md:text-4xl font-black text-foreground font-sans tracking-tight">
+          <h2 className="text-2xl sm:text-3xl md:text-4xl font-bold text-foreground font-sans tracking-tight">
             Con Đường Tiến Bộ Thực Tế Của Học Sinh
           </h2>
         </div>
 
         <div className="grid grid-cols-1 md:grid-cols-3 gap-6 relative">
           <div className="p-6 rounded-xl paper-panel space-y-3 relative">
-            <div className="w-8 h-8 rounded-md bg-brand-ink text-primary-foreground flex items-center justify-center font-black text-xs">1</div>
-            <h4 className="text-base font-black text-foreground font-sans">Bước 1: Chặn Đứng Mất Gốc (Chặng 1)</h4>
+            <div className="w-8 h-8 rounded-md bg-brand-ink text-primary-foreground flex items-center justify-center font-bold text-xs">1</div>
+            <h4 className="text-base font-bold text-foreground font-sans">Bước 1: Chặn Đứng Mất Gốc (Chặng 1)</h4>
             <p className="text-xs text-muted-foreground leading-relaxed">
               Luyện tập các dạng bài nhận biết, nắm chắc các định nghĩa cốt lõi và lấy trọn vẹn 5 điểm nền tảng.
             </p>
           </div>
 
           <div className="p-6 rounded-xl paper-panel space-y-3 relative">
-            <div className="w-8 h-8 rounded-md bg-brand-learning text-white flex items-center justify-center font-black text-xs">2</div>
-            <h4 className="text-base font-black text-foreground font-sans">Bước 2: Tăng Tốc & Chống Bẫy Thi (Chặng 2)</h4>
+            <div className="w-8 h-8 rounded-md bg-brand-learning text-white flex items-center justify-center font-bold text-xs">2</div>
+            <h4 className="text-base font-bold text-foreground font-sans">Bước 2: Tăng Tốc & Chống Bẫy Thi (Chặng 2)</h4>
             <p className="text-xs text-muted-foreground leading-relaxed">
               Rèn phản xạ nhận biết câu hỏi gài bẫy, hoàn thành dạng bài thông hiểu và vươn tới mốc 7 – 8 điểm.
             </p>
           </div>
 
           <div className="p-6 rounded-xl paper-panel space-y-3 relative">
-            <div className="w-8 h-8 rounded-md bg-brand-action text-white flex items-center justify-center font-black text-xs">3</div>
-            <h4 className="text-base font-black text-foreground font-sans">Bước 3: Bứt Phá Điểm 9+ & Thi Thử (Chặng 3)</h4>
+            <div className="w-8 h-8 rounded-md bg-brand-action text-white flex items-center justify-center font-bold text-xs">3</div>
+            <h4 className="text-base font-bold text-foreground font-sans">Bước 3: Bứt Phá Điểm 9+ & Thi Thử (Chặng 3)</h4>
             <p className="text-xs text-muted-foreground leading-relaxed">
               Chinh phục dạng bài vận dụng cao, luyện bộ đề thi thử chuẩn định dạng Bộ GD&ĐT và tự tin bước vào kỳ thi thật.
             </p>
@@ -492,7 +491,7 @@ export const AboutPage: React.FC = () => {
         <div className="p-8 sm:p-12 rounded-xl bg-brand-ink text-primary-foreground shadow-lg text-center space-y-6 relative overflow-hidden border-l-8 border-brand-action">
 
           <div className="space-y-2 relative z-10 max-w-2xl mx-auto">
-            <h2 className="text-2xl sm:text-3xl md:text-4xl font-black tracking-tight font-sans">
+            <h2 className="text-2xl sm:text-3xl md:text-4xl font-bold tracking-tight font-sans">
               Bắt Đầu Hành Trình Luyện Thi Ngay Hôm Nay
             </h2>
             <p className="text-xs sm:text-sm opacity-90 font-medium">
@@ -503,13 +502,13 @@ export const AboutPage: React.FC = () => {
           <div className="pt-2 relative z-10 flex flex-wrap items-center justify-center gap-3">
             <button
               onClick={() => navigate(ROUTES.ROADMAP)}
-              className="px-6 py-3 rounded-lg bg-brand-action text-white hover:bg-brand-action/90 font-black text-xs sm:text-sm transition-all shadow-md active:scale-95 cursor-pointer"
+              className="px-6 py-3 rounded-lg bg-brand-action text-white hover:bg-brand-action/90 font-bold text-xs sm:text-sm transition-all shadow-md active:scale-95 cursor-pointer"
             >
               Vào Lộ trình học ngay
             </button>
             <button
               onClick={() => navigate(ROUTES.PRACTICE)}
-              className="px-6 py-3 rounded-xl bg-black/20 hover:bg-black/30 border border-white/20 text-white font-black text-xs sm:text-sm transition-all cursor-pointer active:scale-95"
+              className="px-6 py-3 rounded-xl bg-black/20 hover:bg-black/30 border border-white/20 text-white font-bold text-xs sm:text-sm transition-all cursor-pointer active:scale-95"
             >
               Luyện tập dạng bài
             </button>
@@ -523,7 +522,7 @@ export const AboutPage: React.FC = () => {
           <span className="section-kicker">
             Thông Tin Liên Hệ
           </span>
-          <h2 className="text-2xl sm:text-3xl font-black text-foreground font-sans tracking-tight">
+          <h2 className="text-2xl sm:text-3xl font-bold text-foreground font-sans tracking-tight">
             Liên Hệ & Hỗ Trợ Trực Tiếp
           </h2>
           <p className="text-xs sm:text-sm text-muted-foreground font-medium max-w-xl mx-auto">
@@ -534,16 +533,16 @@ export const AboutPage: React.FC = () => {
         <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
           {/* Card 1: Hotline & Zalo */}
           <div className="p-6 rounded-xl paper-panel hover:border-brand-learning/50 transition-all duration-300 space-y-4 group">
-            <div className="w-12 h-12 rounded-lg bg-brand-learning/10 text-brand-learning flex items-center justify-center font-black border border-brand-learning/20 group-hover:scale-105 transition-transform">
+            <div className="w-12 h-12 rounded-lg bg-brand-learning/10 text-brand-learning flex items-center justify-center font-bold border border-brand-learning/20 group-hover:scale-105 transition-transform">
               <Phone size={22} />
             </div>
             <div className="space-y-1">
-              <h3 className="text-xs font-black text-muted-foreground uppercase tracking-wider">
+              <h3 className="text-xs font-bold text-muted-foreground uppercase tracking-wider">
                 Hotline & Zalo Hỗ Trợ
               </h3>
               <a
                 href={SUPPORT_HOTLINE_TEL}
-                className="text-lg font-black text-foreground hover:text-brand-learning transition-colors block"
+                className="text-lg font-bold text-foreground hover:text-brand-learning transition-colors block"
               >
                 {SUPPORT_HOTLINE_DISPLAY}
               </a>
@@ -555,7 +554,7 @@ export const AboutPage: React.FC = () => {
                 href={ZALO_COMMUNITY_URL}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="inline-flex items-center gap-1.5 pt-2 text-xs font-extrabold text-sky-600 dark:text-sky-400 hover:underline"
+                className="inline-flex items-center gap-1.5 pt-2 text-xs font-semibold text-sky-600 dark:text-sky-400 hover:underline"
               >
                 <MessageCircle size={13} />
                 <span>Tham gia Nhóm Zalo Học Tập</span>
@@ -566,16 +565,16 @@ export const AboutPage: React.FC = () => {
 
           {/* Card 2: Email */}
           <div className="p-6 rounded-xl paper-panel hover:border-brand-ink/50 transition-all duration-300 space-y-4 group">
-            <div className="w-12 h-12 rounded-lg bg-brand-ink/10 text-brand-ink flex items-center justify-center font-black border border-brand-ink/20 group-hover:scale-105 transition-transform">
+            <div className="w-12 h-12 rounded-lg bg-brand-ink/10 text-brand-ink flex items-center justify-center font-bold border border-brand-ink/20 group-hover:scale-105 transition-transform">
               <Mail size={22} />
             </div>
             <div className="space-y-1">
-              <h3 className="text-xs font-black text-muted-foreground uppercase tracking-wider">
+              <h3 className="text-xs font-bold text-muted-foreground uppercase tracking-wider">
                 Email Liên Hệ Chính Thức
               </h3>
               <a
                 href="mailto:hotro@onthivao10.com"
-                className="text-base font-black text-foreground hover:text-brand-ink transition-colors block truncate"
+                className="text-base font-bold text-foreground hover:text-brand-ink transition-colors block truncate"
               >
                 phamkhuong436@gmail.com
               </a>
@@ -588,14 +587,14 @@ export const AboutPage: React.FC = () => {
 
           {/* Card 3: Address */}
           <div className="p-6 rounded-xl paper-panel hover:border-brand-action/50 transition-all duration-300 space-y-4 group">
-            <div className="w-12 h-12 rounded-lg bg-brand-action/10 text-brand-action flex items-center justify-center font-black border border-brand-action/20 group-hover:scale-105 transition-transform">
+            <div className="w-12 h-12 rounded-lg bg-brand-action/10 text-brand-action flex items-center justify-center font-bold border border-brand-action/20 group-hover:scale-105 transition-transform">
               <MapPin size={22} />
             </div>
             <div className="space-y-1">
-              <h3 className="text-xs font-black text-muted-foreground uppercase tracking-wider">
+              <h3 className="text-xs font-bold text-muted-foreground uppercase tracking-wider">
                 Văn Phòng & Địa Chỉ
               </h3>
-              <p className="text-base font-black text-foreground">
+              <p className="text-base font-bold text-foreground">
                 Hồ Chí Minh, Việt Nam
               </p>
               <p className="text-[11px] text-muted-foreground font-semibold pt-1">

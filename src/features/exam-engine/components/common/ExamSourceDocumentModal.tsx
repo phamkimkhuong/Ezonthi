@@ -188,7 +188,7 @@ export const ExamSourceDocumentModal: React.FC<ExamSourceDocumentModalProps> = (
         <div className="px-4 sm:px-5 py-3.5 border-b border-border/70 bg-card flex items-start justify-between gap-3 shrink-0">
           <div className="min-w-0 space-y-1">
             <div className="flex flex-wrap items-center gap-2">
-              <span className="inline-flex items-center gap-1 text-[10px] font-extrabold uppercase tracking-wider px-2 py-0.5 rounded-full bg-emerald-500/15 text-emerald-700 dark:text-emerald-300 border border-emerald-500/25">
+              <span className="inline-flex items-center gap-1 text-[10px] font-semibold uppercase tracking-wider px-2 py-0.5 rounded-full bg-emerald-500/15 text-emerald-700 dark:text-emerald-300 border border-emerald-500/25">
                 <ImageIcon size={11} />
                 Ảnh tài liệu gốc
               </span>
@@ -199,7 +199,7 @@ export const ExamSourceDocumentModal: React.FC<ExamSourceDocumentModalProps> = (
                 </span>
               )}
             </div>
-            <h2 id={titleId} className="text-sm sm:text-base font-black text-foreground truncate">
+            <h2 id={titleId} className="text-sm sm:text-base font-bold text-foreground truncate">
               {examTitle}
             </h2>
           </div>

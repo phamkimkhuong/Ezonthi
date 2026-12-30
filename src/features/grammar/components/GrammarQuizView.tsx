@@ -13,7 +13,6 @@ import {
   ArrowRight,
   RotateCcw,
   BookOpen,
-  Sparkles,
   Award,
   AlertTriangle,
   Lightbulb,
@@ -184,15 +183,15 @@ export const GrammarQuizView: React.FC<GrammarQuizViewProps> = ({
               "w-20 h-20 rounded-3xl mx-auto flex items-center justify-center shadow-lg transition-transform hover:scale-105",
               isMastered
                 ? "bg-emerald-500/15 text-emerald-600 dark:text-emerald-400 border border-emerald-500/30"
-                : "bg-indigo-500/15 text-indigo-600 dark:text-indigo-400 border border-indigo-500/30"
+                : "bg-blue-500/15 text-blue-600 dark:text-blue-400 border border-blue-500/30"
             )}
           >
-            {isMastered ? <Award size={40} /> : <Sparkles size={40} />}
+            {isMastered ? <Award size={40} /> : <Target size={40} />}
           </div>
         </div>
 
         <div className="space-y-2 max-w-md mx-auto">
-          <h2 className="text-xl sm:text-2xl font-black text-foreground">
+          <h2 className="text-xl sm:text-2xl font-bold text-foreground">
             {isMastered ? '🎉 Xuất sắc! Bạn đã làm chủ 10 dạng câu hỏi!' : '👍 Hoàn thành bộ 10 câu luyện tập!'}
           </h2>
           <p className="text-xs sm:text-sm text-muted-foreground leading-relaxed">
@@ -208,7 +207,7 @@ export const GrammarQuizView: React.FC<GrammarQuizViewProps> = ({
             <span className="text-[10px] font-bold text-muted-foreground uppercase tracking-wider block">
               Tổng điểm
             </span>
-            <span className="text-lg font-black text-indigo-600 dark:text-indigo-400">
+            <span className="text-lg font-bold text-blue-600 dark:text-blue-400">
               {score} / {totalQ}
             </span>
           </div>
@@ -217,7 +216,7 @@ export const GrammarQuizView: React.FC<GrammarQuizViewProps> = ({
             <span className="text-[10px] font-bold text-emerald-700 dark:text-emerald-300 uppercase tracking-wider block">
               Cơ bản
             </span>
-            <span className="text-lg font-black text-emerald-600 dark:text-emerald-400">
+            <span className="text-lg font-bold text-emerald-600 dark:text-emerald-400">
               {easyCorrect} đúng
             </span>
           </div>
@@ -226,7 +225,7 @@ export const GrammarQuizView: React.FC<GrammarQuizViewProps> = ({
             <span className="text-[10px] font-bold text-amber-700 dark:text-amber-300 uppercase tracking-wider block">
               Thông hiểu
             </span>
-            <span className="text-lg font-black text-amber-600 dark:text-amber-400">
+            <span className="text-lg font-bold text-amber-600 dark:text-amber-400">
               {mediumCorrect} đúng
             </span>
           </div>
@@ -235,7 +234,7 @@ export const GrammarQuizView: React.FC<GrammarQuizViewProps> = ({
             <span className="text-[10px] font-bold text-rose-700 dark:text-rose-300 uppercase tracking-wider block">
               Nâng cao / Bẫy
             </span>
-            <span className="text-lg font-black text-rose-600 dark:text-rose-400">
+            <span className="text-lg font-bold text-rose-600 dark:text-rose-400">
               {hardCorrect} đúng
             </span>
           </div>
@@ -276,7 +275,7 @@ export const GrammarQuizView: React.FC<GrammarQuizViewProps> = ({
                     )}
                     <div className="flex-1 space-y-1">
                       <div className="flex items-center gap-2 flex-wrap">
-                        <span className="font-extrabold text-foreground">
+                        <span className="font-semibold text-foreground">
                           Câu {idx + 1}:
                         </span>
                         <span
@@ -344,7 +343,7 @@ export const GrammarQuizView: React.FC<GrammarQuizViewProps> = ({
           {onNextLesson && (
             <Button
               onClick={onNextLesson}
-              className="font-bold text-xs py-2.5 px-5 rounded-xl bg-indigo-600 hover:bg-indigo-700 text-white cursor-pointer flex items-center gap-1.5 shadow-xs"
+              className="font-bold text-xs py-2.5 px-5 rounded-xl bg-blue-600 hover:bg-blue-700 text-white cursor-pointer flex items-center gap-1.5 shadow-xs"
             >
               Sang bài tiếp theo <ChevronRight size={14} />
             </Button>
@@ -364,7 +363,7 @@ export const GrammarQuizView: React.FC<GrammarQuizViewProps> = ({
       <div className="bg-card border border-border/80 rounded-2xl p-4 sm:p-5 space-y-3 shadow-2xs">
         <div className="flex items-center justify-between gap-3 text-xs font-bold flex-wrap">
           <div className="flex items-center gap-2">
-            <span className="px-2.5 py-0.5 rounded-lg bg-indigo-500/10 text-indigo-600 dark:text-indigo-400 text-[11px] font-extrabold uppercase tracking-wider border border-indigo-500/20 flex items-center gap-1">
+            <span className="px-2.5 py-0.5 rounded-lg bg-blue-500/10 text-blue-600 dark:text-blue-400 text-[11px] font-semibold uppercase tracking-wider border border-blue-500/20 flex items-center gap-1">
               <Target size={12} /> Câu {currentIndex + 1} / {totalQ}
             </span>
             <span className="text-muted-foreground hidden sm:inline">
@@ -373,7 +372,7 @@ export const GrammarQuizView: React.FC<GrammarQuizViewProps> = ({
           </div>
 
           <div className="flex items-center gap-2 text-xs">
-            <span className="text-emerald-600 dark:text-emerald-400 font-extrabold flex items-center gap-1">
+            <span className="text-emerald-600 dark:text-emerald-400 font-semibold flex items-center gap-1">
               <CheckCircle2 size={14} /> {score} đúng
             </span>
             <button
@@ -389,7 +388,7 @@ export const GrammarQuizView: React.FC<GrammarQuizViewProps> = ({
         {/* Thin Animated Progress bar */}
         <div className="w-full h-1.5 bg-secondary rounded-full overflow-hidden">
           <div
-            className="h-full bg-indigo-600 dark:bg-indigo-500 rounded-full transition-all duration-300"
+            className="h-full bg-blue-600 dark:bg-blue-500 rounded-full transition-all duration-300"
             style={{ width: `${progressPercent}%` }}
           />
         </div>
@@ -402,7 +401,7 @@ export const GrammarQuizView: React.FC<GrammarQuizViewProps> = ({
           <div className="flex items-center gap-2">
             <span
               className={cn(
-                "px-2.5 py-0.5 rounded-md text-[10px] font-extrabold uppercase tracking-wider border flex items-center gap-1.5",
+                "px-2.5 py-0.5 rounded-md text-[10px] font-semibold uppercase tracking-wider border flex items-center gap-1.5",
                 diffBadge.className
               )}
             >
@@ -420,10 +419,10 @@ export const GrammarQuizView: React.FC<GrammarQuizViewProps> = ({
 
         {/* Question sentence */}
         <div className="space-y-2">
-          <span className="text-[10px] font-extrabold text-muted-foreground uppercase tracking-wider block">
+          <span className="text-[10px] font-semibold text-muted-foreground uppercase tracking-wider block">
             Chọn đáp án chính xác nhất:
           </span>
-          <h3 className="text-base sm:text-lg font-extrabold text-foreground leading-relaxed tracking-tight">
+          <h3 className="text-base sm:text-lg font-semibold text-foreground leading-relaxed tracking-tight">
             {currentQ.question}
           </h3>
         </div>
@@ -436,7 +435,7 @@ export const GrammarQuizView: React.FC<GrammarQuizViewProps> = ({
             const isCorrectOption = idx === currentQ.correctIndex;
 
             let optionStyle =
-              "bg-secondary/40 border-border/80 text-foreground hover:bg-secondary hover:border-indigo-500/50";
+              "bg-secondary/40 border-border/80 text-foreground hover:bg-secondary hover:border-blue-500/50";
 
             if (isAnswered) {
               if (isCorrectOption) {
@@ -470,7 +469,7 @@ export const GrammarQuizView: React.FC<GrammarQuizViewProps> = ({
                         ? "bg-emerald-600 text-white"
                         : isAnswered && isSelected && !isCorrectOption
                         ? "bg-rose-600 text-white"
-                        : "bg-secondary border border-border text-foreground group-hover:border-indigo-500/50"
+                        : "bg-secondary border border-border text-foreground group-hover:border-blue-500/50"
                     )}
                   >
                     {letter}
@@ -520,7 +519,7 @@ export const GrammarQuizView: React.FC<GrammarQuizViewProps> = ({
             <div className="flex justify-end pt-1">
               <Button
                 onClick={handleNext}
-                className="font-bold text-xs py-2.5 px-5 bg-indigo-600 hover:bg-indigo-700 text-white rounded-xl shadow-xs cursor-pointer flex items-center gap-1.5"
+                className="font-bold text-xs py-2.5 px-5 bg-blue-600 hover:bg-blue-700 text-white rounded-xl shadow-xs cursor-pointer flex items-center gap-1.5"
               >
                 {currentIndex < totalQ - 1 ? (
                   <>

@@ -18,7 +18,6 @@ import {
   Calendar,
   ArrowRight,
   ArrowLeft,
-  Sparkles,
   RotateCcw,
   ChevronDown,
   X,
@@ -554,7 +553,7 @@ export const MistakeNotebook: React.FC = () => {
               </span>
 
               {group.dueCount > 0 ? (
-                <span className="text-[10px] font-extrabold text-amber-800 dark:text-amber-200 bg-amber-500/15 border border-amber-500/25 px-2.5 py-0.5 rounded-full">
+                <span className="text-[10px] font-semibold text-amber-800 dark:text-amber-200 bg-amber-500/15 border border-amber-500/25 px-2.5 py-0.5 rounded-full">
                   {group.dueCount} câu cần ôn
                 </span>
               ) : (
@@ -564,7 +563,7 @@ export const MistakeNotebook: React.FC = () => {
               )}
             </div>
 
-            <h4 className="font-extrabold text-sm text-foreground leading-snug">
+            <h4 className="font-semibold text-sm text-foreground leading-snug">
               <LatexRenderer text={group.typeName} />
             </h4>
 
@@ -612,7 +611,7 @@ export const MistakeNotebook: React.FC = () => {
     <div className="space-y-6 max-w-4xl mx-auto pb-12">
       {/* Tiêu đề gọn, không tạo cảm giác phán xét */}
       <div className="text-center space-y-1.5">
-        <h2 className="text-2xl font-black text-foreground flex items-center justify-center gap-2">
+        <h2 className="text-2xl font-bold text-foreground flex items-center justify-center gap-2">
           <Bookmark className="text-primary fill-primary" size={22} />
           Sổ tay gỡ lỗi — {getSubjectName(selectedSubject)}
         </h2>
@@ -626,10 +625,10 @@ export const MistakeNotebook: React.FC = () => {
         <div className="bg-amber-500/8 border border-amber-500/25 rounded-2xl p-4 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
           <div className="flex items-start gap-3">
             <div className="w-9 h-9 rounded-xl bg-amber-500/15 border border-amber-500/25 text-amber-600 dark:text-amber-400 flex items-center justify-center shrink-0 mt-0.5">
-              <Sparkles size={18} />
+              <Lightbulb size={18} />
             </div>
             <div className="space-y-0.5">
-              <p className="text-xs sm:text-sm font-black text-foreground">
+              <p className="text-xs sm:text-sm font-bold text-foreground">
                 Chế độ xem trước ({getSubjectName(selectedSubject)})
               </p>
               <p className="text-[11px] font-medium text-muted-foreground leading-relaxed">
@@ -639,7 +638,7 @@ export const MistakeNotebook: React.FC = () => {
           </div>
           <Button
             onClick={() => setShowAuthModal(true)}
-            className="font-black text-xs px-4 py-2 bg-amber-500 hover:bg-amber-600 text-white rounded-xl shadow-xs shrink-0 cursor-pointer"
+            className="font-bold text-xs px-4 py-2 bg-amber-500 hover:bg-amber-600 text-white rounded-xl shadow-xs shrink-0 cursor-pointer"
           >
             Đăng nhập để lưu tiến trình
           </Button>
@@ -654,12 +653,12 @@ export const MistakeNotebook: React.FC = () => {
               <Award size={34} />
             </div>
             <div className="space-y-1.5">
-              <h3 className="text-xl font-black text-foreground">
+              <h3 className="text-xl font-bold text-foreground">
                 Hoàn thành phiên gỡ lỗi!
               </h3>
               <p className="text-sm font-semibold text-muted-foreground">
-                Bạn đã làm xong <span className="text-foreground font-black">{sessionTotalCount} câu</span> và gỡ dứt điểm{' '}
-                <span className="text-emerald-600 dark:text-emerald-400 font-black">{fixedInSessionCount}/{sessionTotalCount} câu</span> khỏi sổ.
+                Bạn đã làm xong <span className="text-foreground font-bold">{sessionTotalCount} câu</span> và gỡ dứt điểm{' '}
+                <span className="text-emerald-600 dark:text-emerald-400 font-bold">{fixedInSessionCount}/{sessionTotalCount} câu</span> khỏi sổ.
               </p>
               {fixedInSessionCount < sessionTotalCount && (
                 <p className="text-xs font-medium text-muted-foreground max-w-md mx-auto pt-1">
@@ -683,7 +682,7 @@ export const MistakeNotebook: React.FC = () => {
             <div className="flex items-center justify-between flex-wrap gap-2">
               <div className="space-y-1 min-w-0">
                 <div className="flex items-center gap-2 flex-wrap">
-                  <span className="text-[10px] font-black px-2.5 py-0.5 rounded-full bg-primary/12 text-primary border border-primary/20 uppercase tracking-wider">
+                  <span className="text-[10px] font-bold px-2.5 py-0.5 rounded-full bg-primary/12 text-primary border border-primary/20 uppercase tracking-wider">
                     Câu {reviewQueueIdx + 1} / {reviewQueue.length}
                   </span>
                   {activeMistake.semester && (
@@ -698,7 +697,7 @@ export const MistakeNotebook: React.FC = () => {
                 <p className="text-[11px] font-bold text-muted-foreground">
                   {activeMistake.topicName}
                 </p>
-                <CardTitle className="text-foreground text-sm md:text-base font-extrabold leading-snug">
+                <CardTitle className="text-foreground text-sm md:text-base font-semibold leading-snug">
                   <LatexRenderer text={activeMistake.typeName} />
                 </CardTitle>
               </div>
@@ -783,7 +782,7 @@ export const MistakeNotebook: React.FC = () => {
                               : 'bg-card border-border/70 hover:bg-secondary/40 text-foreground'
                           )}
                         >
-                          <span className="font-black shrink-0">{optLetter}.</span>
+                          <span className="font-bold shrink-0">{optLetter}.</span>
                           <span className="min-w-0 flex-1 leading-relaxed">
                             <LatexRenderer text={displayText} />
                           </span>
@@ -852,7 +851,7 @@ export const MistakeNotebook: React.FC = () => {
                     <>
                       <CheckCircle size={22} className="text-emerald-500 shrink-0" />
                       <div>
-                        <h4 className="font-extrabold text-sm">Chính xác! Bạn đã gỡ xong câu này.</h4>
+                        <h4 className="font-semibold text-sm">Chính xác! Bạn đã gỡ xong câu này.</h4>
                         <p className="text-xs font-semibold opacity-90">
                           Câu hỏi đã được đánh dấu hoàn thành và cộng điểm thành thạo cho dạng bài.
                         </p>
@@ -862,7 +861,7 @@ export const MistakeNotebook: React.FC = () => {
                     <>
                       <XCircle className="text-amber-500 shrink-0" size={22} />
                       <div>
-                        <h4 className="font-extrabold text-sm">Vẫn vướng một chút — xem nhanh lời giải bên dưới nhé!</h4>
+                        <h4 className="font-semibold text-sm">Vẫn vướng một chút — xem nhanh lời giải bên dưới nhé!</h4>
                         <p className="text-xs font-semibold opacity-90">
                           Hệ thống sẽ hẹn nhắc lại bạn câu này sau để ghi nhớ chắc hơn.
                         </p>
@@ -875,12 +874,12 @@ export const MistakeNotebook: React.FC = () => {
                 {(selectedSubject === 'math' || selectedSubject === 'chemistry') && latestAttempt?.aiEvaluation && (
                   <div className="space-y-4 p-5 bg-secondary/25 rounded-2xl border border-border/50 text-left">
                     <div className="flex items-center justify-between border-b border-border/40 pb-3 flex-wrap gap-2">
-                      <h4 className="text-xs font-black uppercase text-foreground tracking-wider">
+                      <h4 className="text-xs font-bold uppercase text-foreground tracking-wider">
                         📝 Nhận xét & chấm điểm bài giải
                       </h4>
                       <span
                         className={cn(
-                          'px-2.5 py-1 rounded-full text-xs font-black border',
+                          'px-2.5 py-1 rounded-full text-xs font-bold border',
                           latestAttempt.aiEvaluation.score >= 8
                             ? 'bg-emerald-500/10 text-emerald-600 dark:text-emerald-400 border-emerald-500/20'
                             : latestAttempt.aiEvaluation.score >= 5
@@ -893,7 +892,7 @@ export const MistakeNotebook: React.FC = () => {
                     </div>
 
                     <div className="p-3 bg-card rounded-xl border border-border/30 text-xs font-semibold text-muted-foreground leading-relaxed">
-                      <span className="font-extrabold text-foreground block mb-1">💬 Nhận xét tổng quan:</span>
+                      <span className="font-semibold text-foreground block mb-1">💬 Nhận xét tổng quan:</span>
                       <LatexRenderer text={latestAttempt.aiEvaluation.summaryFeedback} />
                     </div>
 
@@ -915,7 +914,7 @@ export const MistakeNotebook: React.FC = () => {
                             )}
                           >
                             <div className="flex items-start justify-between gap-2 flex-wrap">
-                              <h5 className="font-extrabold text-xs text-foreground">
+                              <h5 className="font-semibold text-xs text-foreground">
                                 Bước {step.stepOrder}: {step.title}
                               </h5>
                               <span
@@ -949,13 +948,13 @@ export const MistakeNotebook: React.FC = () => {
                 {/* Lời giải mẫu */}
                 {reSolution ? (
                   <div className="space-y-3 border-t border-border/30 pt-4">
-                    <h4 className="font-extrabold text-xs md:text-sm text-foreground">
+                    <h4 className="font-semibold text-xs md:text-sm text-foreground">
                       🔬 Giải thích từng bước:
                     </h4>
                     <div className="space-y-3">
                       {reSolution.detailedSteps.map((step: SolutionStep, sIdx: number) => (
                         <div key={sIdx} className="space-y-1">
-                          <h5 className="font-extrabold text-xs text-foreground flex items-center gap-1.5">
+                          <h5 className="font-semibold text-xs text-foreground flex items-center gap-1.5">
                             <span className="w-5 h-5 rounded-full bg-primary text-white flex items-center justify-center text-[10px] font-bold shrink-0">
                               {step.order}
                             </span>
@@ -979,16 +978,16 @@ export const MistakeNotebook: React.FC = () => {
                     </div>
 
                     <div className="p-3.5 bg-secondary/35 border border-border/30 rounded-xl text-xs">
-                      <span className="font-extrabold text-foreground">Đáp án đúng: </span>
-                      <span className="text-emerald-600 dark:text-emerald-400 font-black">
+                      <span className="font-semibold text-foreground">Đáp án đúng: </span>
+                      <span className="text-emerald-600 dark:text-emerald-400 font-bold">
                         <LatexRenderer text={activeMistake.question.correctAnswer} />
                       </span>
                     </div>
                   </div>
                 ) : (
                   <div className="p-3.5 bg-secondary/35 border border-border/30 rounded-xl text-xs">
-                    <span className="font-extrabold text-foreground">Đáp án đúng: </span>
-                    <span className="text-emerald-600 dark:text-emerald-400 font-black">
+                    <span className="font-semibold text-foreground">Đáp án đúng: </span>
+                    <span className="text-emerald-600 dark:text-emerald-400 font-bold">
                       <LatexRenderer text={activeMistake.question.correctAnswer} />
                     </span>
                   </div>
@@ -1046,7 +1045,7 @@ export const MistakeNotebook: React.FC = () => {
                   {selectedGroup.semester && ` • Học kỳ ${selectedGroup.semester === 1 ? 'I' : 'II'}`}
                   {selectedGroup.topicName && ` • ${selectedGroup.topicName}`}
                 </span>
-                <h3 className="text-sm sm:text-base font-extrabold text-foreground truncate">
+                <h3 className="text-sm sm:text-base font-semibold text-foreground truncate">
                   <LatexRenderer text={selectedGroup.typeName} />
                 </h3>
               </div>
@@ -1075,7 +1074,7 @@ export const MistakeNotebook: React.FC = () => {
                   <CardContent className="p-4 sm:p-5 flex flex-col md:flex-row md:items-center justify-between gap-4">
                     <div className="space-y-2 flex-1 min-w-0">
                       <div className="flex items-center gap-2 flex-wrap text-[11px]">
-                        <span className="font-black text-muted-foreground">Câu {idx + 1}</span>
+                        <span className="font-bold text-muted-foreground">Câu {idx + 1}</span>
                         <span>•</span>
                         {formatReviewTime(mistake.nextReviewAt)}
                       </div>
@@ -1146,7 +1145,7 @@ export const MistakeNotebook: React.FC = () => {
                           setSelectedTypeId(null);
                         }}
                         className={cn(
-                          'px-3.5 py-1.5 rounded-xl text-xs font-extrabold transition-all cursor-pointer',
+                          'px-3.5 py-1.5 rounded-xl text-xs font-semibold transition-all cursor-pointer',
                           active
                             ? 'bg-card text-foreground shadow-xs border border-border/50'
                             : 'text-muted-foreground hover:text-foreground'
@@ -1211,14 +1210,14 @@ export const MistakeNotebook: React.FC = () => {
                 <Card className="border-primary/25 bg-gradient-to-br from-primary/8 via-card to-amber-500/5 shadow-sm">
                   <CardContent className="p-5 sm:p-6 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
                     <div className="space-y-1.5">
-                      <div className="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full bg-primary/12 text-primary text-[10px] font-black uppercase tracking-wider">
+                      <div className="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full bg-primary/12 text-primary text-[10px] font-bold uppercase tracking-wider">
                         <RotateCcw size={12} /> Nhiệm vụ hôm nay
                         {hasSemesterSplit && effectiveSemesterFilter !== 'all' && (
                           <span>• {effectiveSemesterFilter === 'sem2' ? 'Học kỳ II' : 'Học kỳ I'}</span>
                         )}
                         <span>• ~{Math.max(2, dailyQueue.length)} phút</span>
                       </div>
-                      <h3 className="text-base sm:text-lg font-black text-foreground">
+                      <h3 className="text-base sm:text-lg font-bold text-foreground">
                         Gỡ nhanh {dailyQueue.length} câu đến lịch ôn hôm nay
                       </h3>
                       <p className="text-xs font-medium text-muted-foreground leading-relaxed max-w-xl">
@@ -1232,7 +1231,7 @@ export const MistakeNotebook: React.FC = () => {
 
                     <Button
                       onClick={() => startReviewSession(dailyQueue, 0)}
-                      className="font-black text-xs sm:text-sm px-5 py-3 rounded-xl shadow-md shrink-0 cursor-pointer flex items-center justify-center gap-2 active:scale-[0.98]"
+                      className="font-bold text-xs sm:text-sm px-5 py-3 rounded-xl shadow-md shrink-0 cursor-pointer flex items-center justify-center gap-2 active:scale-[0.98]"
                     >
                       <Play size={15} className="fill-current" />
                       Bắt đầu gỡ {dailyQueue.length} câu
@@ -1243,10 +1242,10 @@ export const MistakeNotebook: React.FC = () => {
                 <Card className="border-emerald-500/25 bg-gradient-to-br from-emerald-500/8 via-card to-card shadow-sm">
                   <CardContent className="p-5 sm:p-6 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
                     <div className="space-y-1.5">
-                      <div className="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full bg-emerald-500/15 text-emerald-700 dark:text-emerald-300 text-[10px] font-black uppercase tracking-wider">
+                      <div className="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full bg-emerald-500/15 text-emerald-700 dark:text-emerald-300 text-[10px] font-bold uppercase tracking-wider">
                         <CheckCircle size={12} /> Hoàn thành lịch ôn hôm nay
                       </div>
-                      <h3 className="text-base sm:text-lg font-black text-foreground">
+                      <h3 className="text-base sm:text-lg font-bold text-foreground">
                         Không có câu nào bị quá hạn cần xử lý ngay!
                       </h3>
                       <p className="text-xs font-medium text-muted-foreground leading-relaxed max-w-xl">
@@ -1270,7 +1269,7 @@ export const MistakeNotebook: React.FC = () => {
               {groupedSummary.dueChapters.length > 0 && (
                 <section className="space-y-3">
                   <div className="flex items-center justify-between gap-2">
-                    <h3 className="text-xs font-black text-foreground uppercase tracking-wider flex items-center gap-1.5">
+                    <h3 className="text-xs font-bold text-foreground uppercase tracking-wider flex items-center gap-1.5">
                       <Clock size={14} className="text-amber-500" />
                       Theo chương học cần ôn ({groupedSummary.dueChapters.length} chương)
                     </h3>
@@ -1306,15 +1305,15 @@ export const MistakeNotebook: React.FC = () => {
                               <div className="min-w-0 space-y-1">
                                 <div className="flex items-center gap-2 flex-wrap">
                                   {chapter.semester && (
-                                    <span className="text-[10px] font-extrabold px-2 py-0.5 rounded-md bg-background border border-border/50 text-muted-foreground">
+                                    <span className="text-[10px] font-semibold px-2 py-0.5 rounded-md bg-background border border-border/50 text-muted-foreground">
                                       Học kỳ {chapter.semester === 1 ? 'I' : 'II'}
                                     </span>
                                   )}
-                                  <span className="text-[10px] font-extrabold px-2 py-0.5 rounded-full bg-amber-500/15 text-amber-800 dark:text-amber-200 border border-amber-500/25">
+                                  <span className="text-[10px] font-semibold px-2 py-0.5 rounded-full bg-amber-500/15 text-amber-800 dark:text-amber-200 border border-amber-500/25">
                                     {chapter.dueCount} câu cần ôn • {chapter.dueTypeGroups.length} dạng
                                   </span>
                                 </div>
-                                <h4 className="text-sm font-extrabold text-foreground leading-snug group-hover:text-primary transition-colors">
+                                <h4 className="text-sm font-semibold text-foreground leading-snug group-hover:text-primary transition-colors">
                                   <LatexRenderer text={chapter.topicName} />
                                 </h4>
                               </div>
@@ -1357,7 +1356,7 @@ export const MistakeNotebook: React.FC = () => {
                   open={groupedSummary.dueChapters.length === 0}
                   className="group rounded-2xl border border-border/50 bg-secondary/20 p-4"
                 >
-                  <summary className="flex items-center justify-between gap-2 cursor-pointer list-none select-none text-xs font-extrabold text-muted-foreground hover:text-foreground">
+                  <summary className="flex items-center justify-between gap-2 cursor-pointer list-none select-none text-xs font-semibold text-muted-foreground hover:text-foreground">
                     <span className="flex items-center gap-2">
                       <Calendar size={14} />
                       Đang chờ lịch nhắc lại ({groupedSummary.upcomingChapters.length} chương • {groupedSummary.totalUpcomingCount} câu)
@@ -1372,7 +1371,7 @@ export const MistakeNotebook: React.FC = () => {
                   <div className="space-y-4">
                     {groupedSummary.upcomingChapters.map((chapter) => (
                       <div key={chapter.topicId} className="space-y-2.5">
-                        <div className="flex items-center gap-2 flex-wrap text-xs font-extrabold text-foreground/85">
+                        <div className="flex items-center gap-2 flex-wrap text-xs font-semibold text-foreground/85">
                           {chapter.semester && (
                             <span className="text-[10px] font-bold px-2 py-0.5 rounded-md bg-card border border-border/50 text-muted-foreground">
                               HK {chapter.semester === 1 ? 'I' : 'II'}

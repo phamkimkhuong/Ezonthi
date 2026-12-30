@@ -1,7 +1,9 @@
 import React, { useState, useEffect, useMemo, useRef } from 'react';
-import '@fontsource/source-serif-4/vietnamese-400.css';
-import '@fontsource/source-serif-4/vietnamese-600.css';
-import '@fontsource/source-serif-4/vietnamese-700.css';
+import '@fontsource/source-serif-4/400.css';
+import '@fontsource/source-serif-4/400-italic.css';
+import '@fontsource/source-serif-4/500.css';
+import '@fontsource/source-serif-4/600.css';
+import '@fontsource/source-serif-4/700.css';
 import { useParams, useNavigate } from 'react-router-dom';
 import { getQuestions, getSolutions, getLearningOutcomes, isSubjectDataLoaded } from '@/data';
 import { useRoadmapBundle } from '@/services/roadmapService';
@@ -315,7 +317,7 @@ export const QuestionTypeDetail: React.FC = () => {
     return (
       <div className="space-y-4 border-t border-border/40 pt-5">
         <div>
-          <p className="text-[10px] font-black uppercase tracking-wider text-cyan-700 dark:text-cyan-300">
+          <p className="text-[10px] font-bold uppercase tracking-wider text-cyan-700 dark:text-cyan-300">
             Tự kiểm tra nhanh sau khi đọc
           </p>
           <p className="mt-1 text-xs font-semibold text-muted-foreground">
@@ -333,7 +335,7 @@ export const QuestionTypeDetail: React.FC = () => {
               key={checkpoint.id}
               className="space-y-3 rounded-2xl border border-cyan-500/20 bg-cyan-500/5 p-4"
             >
-              <p className="text-xs md:text-sm font-extrabold leading-relaxed text-foreground">
+              <p className="text-xs md:text-sm font-semibold leading-relaxed text-foreground">
                 Câu {checkpointIndex + 1}: <LatexRenderer text={checkpoint.question} />
               </p>
               <div className="grid grid-cols-1 gap-2 sm:grid-cols-2">
@@ -357,7 +359,7 @@ export const QuestionTypeDetail: React.FC = () => {
                             : "border-border/60 bg-background hover:border-cyan-500/40 hover:bg-cyan-500/5"
                       )}
                     >
-                      <span className="mr-1.5 font-black">{answer}.</span>
+                      <span className="mr-1.5 font-bold">{answer}.</span>
                       <LatexRenderer text={option} />
                     </button>
                   );
@@ -451,7 +453,7 @@ export const QuestionTypeDetail: React.FC = () => {
       {!user && (
         <div className="bg-primary/7 border border-primary/20 border-l-4 border-l-primary rounded-xl p-5 flex flex-col md:flex-row items-center justify-between gap-4 w-full mx-auto">
           <div className="space-y-1 text-left">
-            <h3 className="text-sm font-black text-foreground">Bạn đang xem bài học ở chế độ xem thử</h3>
+            <h3 className="text-sm font-bold text-foreground">Bạn đang xem bài học ở chế độ xem thử</h3>
             <p className="text-[11px] text-muted-foreground font-semibold">Đăng nhập tài khoản để lưu tiến trình học tập, mở khóa toàn bộ lộ trình và bắt đầu thực hành luyện tập.</p>
           </div>
           <button
@@ -494,7 +496,7 @@ export const QuestionTypeDetail: React.FC = () => {
           </span>
         </div>
 
-        <h1 className="text-2xl md:text-3xl font-black text-foreground tracking-tight leading-snug">
+        <h1 className="text-2xl md:text-3xl font-bold text-foreground tracking-tight leading-snug">
           <LatexRenderer text={detail.name} />
         </h1>
         <div className="text-xs md:text-sm text-muted-foreground leading-relaxed max-w-4xl font-semibold">
@@ -510,12 +512,12 @@ export const QuestionTypeDetail: React.FC = () => {
           <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-3 px-1 py-1 select-none">
             <div className="flex flex-wrap items-center gap-2">
               {showLessonCompletedMsg ? (
-                <div className="px-3 py-1.5 rounded-xl border border-emerald-500/20 bg-emerald-500/5 text-emerald-600 dark:text-emerald-400 font-extrabold text-[11px] flex items-center gap-1.5 animate-fade-in shadow-xs">
+                <div className="px-3 py-1.5 rounded-xl border border-emerald-500/20 bg-emerald-500/5 text-emerald-600 dark:text-emerald-400 font-semibold text-[11px] flex items-center gap-1.5 animate-fade-in shadow-xs">
                   <span>✓ Bạn đã hoàn thành đọc bài giảng này!</span>
                 </div>
               ) : (
                 <span className={cn(
-                  "inline-flex items-center gap-1.5 text-[11px] font-extrabold px-3 py-1 rounded-xl border",
+                  "inline-flex items-center gap-1.5 text-[11px] font-semibold px-3 py-1 rounded-xl border",
                   theme.bg,
                   theme.border,
                   theme.text
@@ -541,7 +543,7 @@ export const QuestionTypeDetail: React.FC = () => {
                   type="button"
                   onClick={() => setIsTextbookOpen(true)}
                   className={cn(
-                    "inline-flex items-center gap-1.5 text-[10px] font-extrabold px-3 py-1.5 rounded-xl border shadow-xs transition-all active:scale-95 cursor-pointer h-7",
+                    "inline-flex items-center gap-1.5 text-[10px] font-semibold px-3 py-1.5 rounded-xl border shadow-xs transition-all active:scale-95 cursor-pointer h-7",
                     "text-brand-ink border-brand-ink/25 hover:bg-brand-ink/7 bg-brand-ink/5"
                   )}
                 >
@@ -553,7 +555,7 @@ export const QuestionTypeDetail: React.FC = () => {
                 type="button"
                 onClick={toggleSpeechPlayback}
                 className={cn(
-                  "inline-flex items-center gap-1 text-[10px] font-extrabold px-3 py-1.5 rounded-xl border shadow-xs transition-all active:scale-95 cursor-pointer h-7",
+                  "inline-flex items-center gap-1 text-[10px] font-semibold px-3 py-1.5 rounded-xl border shadow-xs transition-all active:scale-95 cursor-pointer h-7",
                   isPlayingSpeech
                     ? "bg-rose-500 border-rose-600 text-white hover:bg-rose-600 animate-pulse"
                     : "text-brand-learning border-brand-learning/25 hover:bg-brand-learning/7"
@@ -576,7 +578,7 @@ export const QuestionTypeDetail: React.FC = () => {
             /* CHẾ ĐỘ LÝ THUYẾT THUẦN: Gọn mạch lạc + Lưu ý dễ nhầm (nếu có) + 1–2 câu hỏi minh họa */
             <div className="space-y-5">
               <section className={cn("border bg-card p-4 sm:p-6 rounded-2xl space-y-5 shadow-sm", theme.border)}>
-                <h2 className="font-extrabold text-sm md:text-base text-foreground flex items-center gap-2 pb-2.5 border-b border-border/30">
+                <h2 className="font-semibold text-sm md:text-base text-foreground flex items-center gap-2 pb-2.5 border-b border-border/30">
                   <BookOpen size={18} className={theme.iconColor} /> Kiến thức cốt lõi cần nắm
                 </h2>
 
@@ -585,7 +587,7 @@ export const QuestionTypeDetail: React.FC = () => {
                     {lessonModel.primarySections.map((section, idx) => (
                       <div key={idx} className="space-y-1.5">
                         {section.title && (
-                          <h3 className="font-sans text-sm md:text-base font-extrabold text-foreground">
+                          <h3 className="font-sans text-sm md:text-base font-semibold text-foreground">
                             <LatexRenderer text={section.title} />
                           </h3>
                         )}
@@ -603,7 +605,7 @@ export const QuestionTypeDetail: React.FC = () => {
 
                 {lessonModel.deepDiveSections.length > 0 && (
                   <details className="group border-t border-border/30 pt-3">
-                    <summary className="flex items-center justify-between gap-2 cursor-pointer list-none text-xs font-extrabold text-muted-foreground hover:text-foreground select-none py-1">
+                    <summary className="flex items-center justify-between gap-2 cursor-pointer list-none text-xs font-semibold text-muted-foreground hover:text-foreground select-none py-1">
                       <span>Xem thêm nội dung mở rộng ({lessonModel.deepDiveSections.length} phần)</span>
                       <ChevronDown size={15} className="transition-transform duration-200 group-open:rotate-180" />
                     </summary>
@@ -611,7 +613,7 @@ export const QuestionTypeDetail: React.FC = () => {
                       {lessonModel.deepDiveSections.map((section, idx) => (
                         <div key={idx} className="space-y-1.5">
                           {section.title && (
-                            <h3 className="font-sans text-sm md:text-base font-extrabold text-foreground">
+                            <h3 className="font-sans text-sm md:text-base font-semibold text-foreground">
                               <LatexRenderer text={section.title} />
                             </h3>
                           )}
@@ -626,7 +628,7 @@ export const QuestionTypeDetail: React.FC = () => {
 
                 {lessonModel.mistakes.length > 0 && (
                   <div className="rounded-2xl border border-amber-500/20 bg-amber-500/5 p-4 space-y-2.5">
-                    <h3 className="text-xs md:text-sm font-extrabold text-amber-700 dark:text-amber-300 flex items-center gap-2">
+                    <h3 className="text-xs md:text-sm font-semibold text-amber-700 dark:text-amber-300 flex items-center gap-2">
                       <AlertTriangle size={15} className="text-amber-500 shrink-0" /> Điểm dễ nhầm cần phân biệt:
                     </h3>
                     <ul className="space-y-2">
@@ -646,7 +648,7 @@ export const QuestionTypeDetail: React.FC = () => {
               {lessonModel.conceptualSamples.length > 0 && (
                 <section className={cn("border bg-card p-4 sm:p-6 rounded-2xl space-y-4 shadow-sm", theme.border)}>
                   <div className="pb-2.5 border-b border-border/30 space-y-1">
-                    <h2 className="font-extrabold text-sm md:text-base text-foreground flex items-center gap-2">
+                    <h2 className="font-semibold text-sm md:text-base text-foreground flex items-center gap-2">
                       <PlayCircle size={18} className={theme.iconColor} /> Câu hỏi minh họa thực tế
                     </h2>
                     <p className="text-xs font-medium text-muted-foreground">
@@ -675,7 +677,7 @@ export const QuestionTypeDetail: React.FC = () => {
               {/* PHẦN 1: Công thức / Quy tắc + Lưu ý lỗi sai + Các bước làm bài */}
               <section className={cn("border bg-card p-4 sm:p-6 rounded-2xl space-y-5 shadow-sm", theme.border)}>
                 <div className="pb-2.5 border-b border-border/30 space-y-1">
-                  <h2 className="font-extrabold text-sm md:text-base text-foreground flex items-center gap-2">
+                  <h2 className="font-semibold text-sm md:text-base text-foreground flex items-center gap-2">
                     <BookOpen size={18} className={theme.iconColor} />
                     {lessonModel.isEnglishGrammar
                       ? 'Phần 1: Quy tắc ngữ pháp & Lưu ý cần nhớ'
@@ -690,7 +692,7 @@ export const QuestionTypeDetail: React.FC = () => {
 
                 {lessonModel.formulaHighlights.length > 0 && (
                   <div className={cn("rounded-2xl border p-4 space-y-3", theme.bg, theme.border)}>
-                    <h3 className={cn("text-xs md:text-sm font-black flex items-center gap-2", theme.text)}>
+                    <h3 className={cn("text-xs md:text-sm font-bold flex items-center gap-2", theme.text)}>
                       <span>📌</span>
                       {lessonModel.isEnglishGrammar ? 'Cấu trúc trọng tâm cần ghi nhớ:' : 'Bảng công thức cần nhớ trước khi làm bài:'}
                     </h3>
@@ -701,7 +703,7 @@ export const QuestionTypeDetail: React.FC = () => {
                           className="rounded-xl border border-border/40 bg-background/85 px-3.5 py-2.5 text-xs md:text-sm font-medium text-foreground leading-relaxed"
                         >
                           {item.label && (
-                            <p className="text-[11px] font-extrabold text-muted-foreground mb-1">
+                            <p className="text-[11px] font-semibold text-muted-foreground mb-1">
                               <LatexRenderer text={item.label} />
                             </p>
                           )}
@@ -717,7 +719,7 @@ export const QuestionTypeDetail: React.FC = () => {
                     {lessonModel.primarySections.map((section, idx) => (
                       <div key={idx} className="space-y-1.5">
                         {section.title && (
-                          <h3 className="font-sans text-sm md:text-base font-extrabold text-foreground">
+                          <h3 className="font-sans text-sm md:text-base font-semibold text-foreground">
                             <LatexRenderer text={section.title} />
                           </h3>
                         )}
@@ -731,7 +733,7 @@ export const QuestionTypeDetail: React.FC = () => {
 
                 {lessonModel.deepDiveSections.length > 0 && (
                   <details className="group border-t border-border/30 pt-3">
-                    <summary className="flex items-center justify-between gap-2 cursor-pointer list-none text-xs font-extrabold text-muted-foreground hover:text-foreground select-none py-1">
+                    <summary className="flex items-center justify-between gap-2 cursor-pointer list-none text-xs font-semibold text-muted-foreground hover:text-foreground select-none py-1">
                       <span>Xem thêm phần giải thích bổ sung ({lessonModel.deepDiveSections.length} ý)</span>
                       <ChevronDown size={15} className="transition-transform duration-200 group-open:rotate-180" />
                     </summary>
@@ -739,7 +741,7 @@ export const QuestionTypeDetail: React.FC = () => {
                       {lessonModel.deepDiveSections.map((section, idx) => (
                         <div key={idx} className="space-y-1.5">
                           {section.title && (
-                            <h3 className="font-sans text-sm md:text-base font-extrabold text-foreground">
+                            <h3 className="font-sans text-sm md:text-base font-semibold text-foreground">
                               <LatexRenderer text={section.title} />
                             </h3>
                           )}
@@ -759,7 +761,7 @@ export const QuestionTypeDetail: React.FC = () => {
                   )}>
                     {lessonModel.mistakes.length > 0 && (
                       <div className="rounded-2xl border border-rose-500/20 bg-rose-500/5 p-4 space-y-2.5">
-                        <h3 className="text-xs md:text-sm font-extrabold text-rose-600 dark:text-rose-400 flex items-center gap-2">
+                        <h3 className="text-xs md:text-sm font-semibold text-rose-600 dark:text-rose-400 flex items-center gap-2">
                           <AlertTriangle size={15} className="text-rose-500 shrink-0" /> Lưu ý & Lỗi hay sai cần tránh:
                         </h3>
                         <ul className="space-y-2">
@@ -775,7 +777,7 @@ export const QuestionTypeDetail: React.FC = () => {
 
                     {lessonModel.solvingSteps.length > 0 && (
                       <div className="rounded-2xl border border-border/50 bg-secondary/25 p-4 space-y-2.5">
-                        <h3 className="text-xs md:text-sm font-extrabold text-foreground flex items-center gap-2">
+                        <h3 className="text-xs md:text-sm font-semibold text-foreground flex items-center gap-2">
                           <Activity size={15} className={cn(theme.iconColor, "shrink-0")} /> Các bước làm bài ngắn gọn:
                         </h3>
                         <ol className="space-y-2">
@@ -800,7 +802,7 @@ export const QuestionTypeDetail: React.FC = () => {
               {(lessonModel.subTypeExamples.length > 0 || lessonModel.fallbackExample) && (
                 <section className={cn("border bg-card p-4 sm:p-6 rounded-2xl space-y-4 shadow-sm", theme.border)}>
                   <div className="pb-2.5 border-b border-border/30 space-y-1">
-                    <h2 className="font-extrabold text-sm md:text-base text-foreground flex items-center gap-2">
+                    <h2 className="font-semibold text-sm md:text-base text-foreground flex items-center gap-2">
                       <PlayCircle size={18} className={theme.iconColor} />
                       {lessonModel.isEnglishGrammar
                         ? 'Phần 2: Các dạng câu thường gặp & Ví dụ giải thích'
@@ -841,7 +843,7 @@ export const QuestionTypeDetail: React.FC = () => {
                           <div className="px-4 pb-4 pt-3 space-y-3 border-t border-border/30">
                             {item.subType.recognitionSigns && item.subType.recognitionSigns.length > 0 && (
                               <div className="text-xs text-muted-foreground bg-background/60 px-3 py-2 rounded-xl border border-border/30 leading-relaxed">
-                                <span className="font-extrabold text-foreground">🔎 Nhận diện nhanh: </span>
+                                <span className="font-semibold text-foreground">🔎 Nhận diện nhanh: </span>
                                 {item.subType.recognitionSigns.map((sign, sIdx) => (
                                   <React.Fragment key={sIdx}>
                                     {sIdx > 0 && ' • '}
@@ -853,7 +855,7 @@ export const QuestionTypeDetail: React.FC = () => {
 
                             {item.subType.note && (
                               <div className="text-xs md:text-sm text-foreground/85 leading-relaxed bg-background/70 p-3 rounded-xl border border-border/30">
-                                <span className="font-extrabold text-foreground">💡 Cách làm nhanh: </span>
+                                <span className="font-semibold text-foreground">💡 Cách làm nhanh: </span>
                                 <LatexRenderer text={item.subType.note} />
                               </div>
                             )}
@@ -868,7 +870,7 @@ export const QuestionTypeDetail: React.FC = () => {
                               />
                             ) : (
                               <div className="p-3.5 bg-card border border-border/40 rounded-xl text-xs md:text-sm font-medium text-foreground leading-relaxed">
-                                <span className="text-amber-600 dark:text-amber-400 font-extrabold block mb-1 text-xs">
+                                <span className="text-amber-600 dark:text-amber-400 font-semibold block mb-1 text-xs">
                                   🔬 Tình huống / Ví dụ tóm tắt:
                                 </span>
                                 <LatexRenderer text={item.subType.example} />
@@ -909,7 +911,7 @@ export const QuestionTypeDetail: React.FC = () => {
           {/* Card Luyện tập & Mastery */}
           <div className={cn("border overflow-hidden bg-card shadow-sm rounded-xl", theme.border)}>
             <div className={cn("p-4 border-b border-border/10", theme.bg)}>
-              <h4 className="font-extrabold text-xs md:text-sm text-foreground flex items-center gap-1.5">
+              <h4 className="font-semibold text-xs md:text-sm text-foreground flex items-center gap-1.5">
                 🎯 Tiến độ học tập
               </h4>
             </div>
@@ -1021,7 +1023,7 @@ export const QuestionTypeDetail: React.FC = () => {
       )}>
         <div className="flex flex-col truncate max-w-[60%]">
           <span className="text-[9px] text-muted-foreground font-bold uppercase tracking-wider">Đang xem bài học</span>
-          <span className="text-xs font-black text-foreground truncate">{detail.name}</span>
+          <span className="text-xs font-bold text-foreground truncate">{detail.name}</span>
         </div>
 
         {requiresLoginForPractice ? (

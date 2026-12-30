@@ -112,23 +112,23 @@ export const ExamPracticeView: React.FC<ExamPracticeViewProps> = ({
 
           {/* Timer banner */}
           <div className={cn(
-            "px-3.5 py-1.5 rounded-xl border flex items-center gap-2 text-xs font-extrabold shadow-2xs select-none",
+            "px-3.5 py-1.5 rounded-xl border flex items-center gap-2 text-xs font-semibold shadow-2xs select-none",
             examTimeLimit === 0
               ? "bg-slate-50 dark:bg-slate-900 border-border text-muted-foreground"
               : examTimeLeft < 60
                 ? "bg-rose-500/10 border-rose-500/30 text-rose-600 dark:text-rose-400 animate-pulse"
                 : examTimeLeft < 120
                   ? "bg-amber-500/10 border-amber-500/30 text-amber-600 dark:text-amber-400 animate-pulse"
-                  : "bg-indigo-500/10 border-indigo-500/30 text-indigo-600 dark:text-indigo-400"
+                  : "bg-blue-500/10 border-blue-500/30 text-blue-600 dark:text-blue-400"
           )}>
             <span className="relative flex h-2 w-2">
               <span className={cn(
                 "animate-ping absolute inline-flex h-full w-full rounded-full opacity-75",
-                examTimeLeft < 60 ? "bg-rose-400" : "bg-indigo-400"
+                examTimeLeft < 60 ? "bg-rose-400" : "bg-blue-400"
               )}></span>
               <span className={cn(
                 "relative inline-flex rounded-full h-2 w-2",
-                examTimeLeft < 60 ? "bg-rose-500" : "bg-indigo-500"
+                examTimeLeft < 60 ? "bg-rose-500" : "bg-blue-500"
               )}></span>
             </span>
             <span>
@@ -141,27 +141,27 @@ export const ExamPracticeView: React.FC<ExamPracticeViewProps> = ({
 
           <Button
             onClick={() => handleExamSubmit(false)}
-            className="bg-emerald-600 hover:bg-emerald-700 text-white font-extrabold text-xs px-4 py-2 rounded-xl cursor-pointer h-9"
+            className="bg-emerald-600 hover:bg-emerald-700 text-white font-semibold text-xs px-4 py-2 rounded-xl cursor-pointer h-9"
           >
             Nộp bài thi
           </Button>
         </div>
       ) : (
         /* Results Dashboard after submission */
-        <div className="border border-indigo-500/20 shadow-md bg-card rounded-xl overflow-hidden">
-          <div className="bg-gradient-to-r from-indigo-600 to-violet-700 p-5 sm:p-6 text-white text-center space-y-4">
-            <h2 className="text-lg font-black tracking-tight flex items-center justify-center gap-2">
+        <div className="border border-blue-500/20 shadow-md bg-card rounded-xl overflow-hidden">
+          <div className="academic-hero-banner p-5 sm:p-6 text-white text-center space-y-4">
+            <h2 className="text-lg font-bold tracking-tight flex items-center justify-center gap-2">
               🏆 Kết quả bài thi trắc nghiệm
             </h2>
             <div className="flex justify-center items-center gap-6">
               <div className="w-20 h-20 rounded-full border-4 border-white/20 flex flex-col items-center justify-center bg-white/10">
-                <span className="text-xl font-black">{percentage}%</span>
+                <span className="text-xl font-bold">{percentage}%</span>
                 <span className="text-[9px] font-bold opacity-80">Điểm</span>
               </div>
               <div className="text-left space-y-1">
-                <p className="text-xs font-bold">Số câu đúng: <span className="text-emerald-300 font-black">{correctAnswersCount} / {questions.length}</span></p>
-                <p className="text-xs font-bold">Số câu sai: <span className="text-rose-300 font-black">{incorrectAnswersCount} / {questions.length}</span></p>
-                <p className="text-xs font-bold">Thời gian làm bài: <span className="text-amber-300 font-black">{formatTime(examTotalTimeSpent)}</span></p>
+                <p className="text-xs font-bold">Số câu đúng: <span className="text-emerald-300 font-bold">{correctAnswersCount} / {questions.length}</span></p>
+                <p className="text-xs font-bold">Số câu sai: <span className="text-rose-300 font-bold">{incorrectAnswersCount} / {questions.length}</span></p>
+                <p className="text-xs font-bold">Thời gian làm bài: <span className="text-amber-300 font-bold">{formatTime(examTotalTimeSpent)}</span></p>
               </div>
             </div>
 
@@ -174,14 +174,14 @@ export const ExamPracticeView: React.FC<ExamPracticeViewProps> = ({
               )}>
                 {percentage >= 75 ? (
                   <>
-                    <h4 className="text-sm font-black text-emerald-300 flex items-center gap-1.5">
+                    <h4 className="text-sm font-bold text-emerald-300 flex items-center gap-1.5">
                       🎉 ĐÃ MỞ KHÓA DẠNG 2 CẤU TRÚC ĐỘNG TỪ!
                     </h4>
                     <p>Chúc mừng bạn đã hoàn thành bài kiểm tra điều kiện xuất sắc với {correctAnswersCount}/20 câu đúng ({percentage}%). Dạng 2: Cấu trúc động từ (to V, V-ing, V0) đã được mở khóa thành công!</p>
                   </>
                 ) : (
                   <>
-                    <h4 className="text-sm font-black text-rose-300 flex items-center gap-1.5">
+                    <h4 className="text-sm font-bold text-rose-300 flex items-center gap-1.5">
                       🔒 CHƯA ĐỦ ĐIỀU KIỆN MỞ KHÓA DẠNG 2
                     </h4>
                     <p>Bạn đạt được {correctAnswersCount}/20 câu đúng ({percentage}%). Hãy làm lại bài kiểm tra hoặc ôn tập kỹ lại các thì cơ bản để đạt tối thiểu 75% (15/20 câu đúng) nhé!</p>
@@ -193,7 +193,7 @@ export const ExamPracticeView: React.FC<ExamPracticeViewProps> = ({
             <div className="flex justify-center gap-3 pt-2">
               <Button
                 onClick={selectedSubTense === 'tenses_review' ? startTensesReview : startExamPractice}
-                className="bg-white hover:bg-slate-100 text-indigo-700 font-black text-xs px-4 py-2 rounded-xl cursor-pointer"
+                className="bg-white hover:bg-slate-100 text-blue-700 font-bold text-xs px-4 py-2 rounded-xl cursor-pointer"
               >
                 {selectedSubTense === 'tenses_review' ? '🔄 Thi lại bài test' : '🔄 Thi đề khác'}
               </Button>
@@ -207,7 +207,7 @@ export const ExamPracticeView: React.FC<ExamPracticeViewProps> = ({
                   setSelectedSubTense(null);
                 }}
                 variant="outline"
-                className="border-white/40 hover:bg-white/10 text-white font-black text-xs px-4 py-2 rounded-xl cursor-pointer"
+                className="border-white/40 hover:bg-white/10 text-white font-bold text-xs px-4 py-2 rounded-xl cursor-pointer"
               >
                 🚪 Thoát luyện thi
               </Button>
@@ -219,7 +219,7 @@ export const ExamPracticeView: React.FC<ExamPracticeViewProps> = ({
       {/* Question Stepper Header Grid */}
       <div className="space-y-2 border-b border-border pb-3">
         <div className="flex items-center justify-between">
-          <span className="text-xs font-black text-foreground">
+          <span className="text-xs font-bold text-foreground">
             Câu {currentIdx + 1} / {questions.length}
           </span>
           {isExamSubmitted && (
@@ -242,7 +242,7 @@ export const ExamPracticeView: React.FC<ExamPracticeViewProps> = ({
                   setCurrentIdx(idx);
                 }}
                 className={cn(
-                  "w-7 h-7 rounded-lg flex items-center justify-center text-xs font-extrabold transition-all duration-150 cursor-pointer border shrink-0",
+                  "w-7 h-7 rounded-lg flex items-center justify-center text-xs font-semibold transition-all duration-150 cursor-pointer border shrink-0",
                   isActive
                     ? "bg-primary border-primary text-white shadow-xs scale-105"
                     : isExamSubmitted
@@ -250,7 +250,7 @@ export const ExamPracticeView: React.FC<ExamPracticeViewProps> = ({
                         ? "bg-emerald-500/10 border-emerald-500/30 text-emerald-600 dark:text-emerald-400"
                         : "bg-rose-500/10 border-rose-500/30 text-rose-600 dark:text-rose-400"
                       : hasAnswer
-                        ? "bg-indigo-500/10 border-indigo-500/30 text-indigo-600 dark:text-indigo-400"
+                        ? "bg-blue-500/10 border-blue-500/30 text-blue-600 dark:text-blue-400"
                         : "bg-background border-border/60 text-muted-foreground hover:text-foreground"
                 )}
                 title={`Câu ${idx + 1}`}
@@ -288,7 +288,7 @@ export const ExamPracticeView: React.FC<ExamPracticeViewProps> = ({
                     ? "bg-rose-500/10 border-rose-500 text-rose-700 dark:text-rose-400 shadow-xs"
                     : "bg-card border-border opacity-70 text-foreground"
                 : isSelected
-                  ? "bg-indigo-500/10 border-indigo-500 text-indigo-600 shadow-xs"
+                  ? "bg-blue-500/10 border-blue-500 text-blue-600 shadow-xs"
                   : "bg-card border-border hover:bg-slate-50/50 dark:hover:bg-slate-900/10 text-foreground";
 
               return (
@@ -350,7 +350,7 @@ export const ExamPracticeView: React.FC<ExamPracticeViewProps> = ({
               <>
                 <CheckCircle size={24} className="text-emerald-500 shrink-0" />
                 <div>
-                  <h4 className="font-extrabold text-sm">Chính xác!</h4>
+                  <h4 className="font-semibold text-sm">Chính xác!</h4>
                   <p className="text-xs font-semibold opacity-90">
                     {displayOptions && displayOptions.length > 0 ? (
                       `Bạn đã chọn đáp án đúng.`
@@ -364,7 +364,7 @@ export const ExamPracticeView: React.FC<ExamPracticeViewProps> = ({
               <>
                 <XCircle size={24} className="text-rose-500 shrink-0" />
                 <div>
-                  <h4 className="font-extrabold text-sm">Chưa chính xác!</h4>
+                  <h4 className="font-semibold text-sm">Chưa chính xác!</h4>
                   <p className="text-xs font-semibold opacity-90">
                     {displayOptions && displayOptions.length > 0 ? (
                       examAnswers[currentQuestion.id]
@@ -385,20 +385,20 @@ export const ExamPracticeView: React.FC<ExamPracticeViewProps> = ({
         {/* Solution view after submission */}
         {isExamSubmitted && solutionDetail && (
           <div className="space-y-4 border-t border-border/30 pt-6 animate-fade-in">
-            <h4 className="font-extrabold text-sm text-foreground">🔬 Lời giải chi tiết:</h4>
+            <h4 className="font-semibold text-sm text-foreground">🔬 Lời giải chi tiết:</h4>
 
             <div className={cn(
               "text-xs font-semibold text-muted-foreground p-3.5 rounded-xl border",
               getSubjectTheme(routeSubject).bg,
               getSubjectTheme(routeSubject).border
             )}>
-              <span className="font-extrabold text-foreground block mb-1">💡 Tư duy nhận dạng:</span>
+              <span className="font-semibold text-foreground block mb-1">💡 Tư duy nhận dạng:</span>
               <LatexRenderer text={solutionDetail.recognition} />
             </div>
 
             {solutionDetail.translation && (
               <div className="text-xs font-semibold text-muted-foreground p-3.5 rounded-xl border bg-slate-50/50 dark:bg-slate-900/10 border-border/30">
-                <span className="font-extrabold text-foreground block mb-1">🇬🇧 Dịch nghĩa / yêu cầu câu hỏi:</span>
+                <span className="font-semibold text-foreground block mb-1">🇬🇧 Dịch nghĩa / yêu cầu câu hỏi:</span>
                 <p className="italic">"{solutionDetail.translation}"</p>
               </div>
             )}
@@ -406,7 +406,7 @@ export const ExamPracticeView: React.FC<ExamPracticeViewProps> = ({
             <div className="space-y-5 pl-1.5">
               {solutionDetail.detailedSteps.map((step: any, idx: number) => (
                 <div key={idx} className="space-y-1">
-                  <h5 className="font-extrabold text-xs text-foreground flex items-center gap-1.5">
+                  <h5 className="font-semibold text-xs text-foreground flex items-center gap-1.5">
                     <span className="w-5 h-5 rounded-full bg-primary text-white flex items-center justify-center text-[10px] shrink-0 font-bold">
                       {step.order}
                     </span>
@@ -430,9 +430,9 @@ export const ExamPracticeView: React.FC<ExamPracticeViewProps> = ({
             </div>
 
             <div className="p-4 bg-slate-50 dark:bg-slate-900 border border-border/30 rounded-xl text-xs space-y-2">
-              <div className="font-extrabold text-foreground flex items-baseline gap-1.5">
+              <div className="font-semibold text-foreground flex items-baseline gap-1.5">
                 <span className="shrink-0">Đáp án đúng:</span>
-                <span className="text-emerald-600 dark:text-emerald-400 font-black">
+                <span className="text-emerald-600 dark:text-emerald-400 font-bold">
                   <LatexRenderer
                     text={`${currentQuestion.correctAnswer}${correctOptionText ? `. ${correctOptionText}` : ''}`}
                   />
@@ -440,11 +440,11 @@ export const ExamPracticeView: React.FC<ExamPracticeViewProps> = ({
               </div>
               {solutionDetail.commonMistakes.length > 0 && (
                 <div className="pt-2 border-t border-border/20 text-rose-600 dark:text-rose-400 font-semibold leading-relaxed">
-                  <span className="font-extrabold block text-foreground mb-1.5">⚠️ Lỗi dễ mắc (Tránh bẫy):</span>
+                  <span className="font-semibold block text-foreground mb-1.5">⚠️ Lỗi dễ mắc (Tránh bẫy):</span>
                   <div className="space-y-1">
                     {solutionDetail.commonMistakes.map((m: string, i: number) => (
                       <div key={i} className="flex items-start gap-1.5">
-                        <span className="font-black shrink-0 select-none text-rose-500">•</span>
+                        <span className="font-bold shrink-0 select-none text-rose-500">•</span>
                         <div className="flex-1"><LatexRenderer text={m} /></div>
                       </div>
                     ))}
@@ -452,12 +452,12 @@ export const ExamPracticeView: React.FC<ExamPracticeViewProps> = ({
                 </div>
               )}
               {solutionDetail.reviewSuggestions.length > 0 && (
-                <div className="pt-2 border-t border-border/20 text-indigo-600 dark:text-indigo-400 font-semibold leading-relaxed">
-                  <span className="font-extrabold block text-foreground mb-1.5">📚 Cần ôn lại:</span>
+                <div className="pt-2 border-t border-border/20 text-blue-600 dark:text-blue-400 font-semibold leading-relaxed">
+                  <span className="font-semibold block text-foreground mb-1.5">📚 Cần ôn lại:</span>
                   <div className="space-y-1">
                     {solutionDetail.reviewSuggestions.map((suggestion: string, index: number) => (
                       <div key={index} className="flex items-start gap-1.5">
-                        <span className="font-black shrink-0 select-none text-indigo-500">•</span>
+                        <span className="font-bold shrink-0 select-none text-blue-500">•</span>
                         <div className="flex-1"><LatexRenderer text={suggestion} /></div>
                       </div>
                     ))}
@@ -473,7 +473,7 @@ export const ExamPracticeView: React.FC<ExamPracticeViewProps> = ({
           {!isExamSubmitted && (
             <Button
               onClick={() => handleExamSubmit(false)}
-              className="w-full font-black py-3.5 text-xs active:scale-[0.98] rounded-xl shadow-md cursor-pointer flex items-center justify-center gap-1.5 h-11 bg-emerald-600 hover:bg-emerald-700 text-white"
+              className="w-full font-bold py-3.5 text-xs active:scale-[0.98] rounded-xl shadow-md cursor-pointer flex items-center justify-center gap-1.5 h-11 bg-emerald-600 hover:bg-emerald-700 text-white"
             >
               Nộp bài thi
             </Button>

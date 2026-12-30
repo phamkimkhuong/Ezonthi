@@ -8,7 +8,7 @@ import { authService } from '../../services/authService';
 import { AffiliateValidationResult } from '../../types';
 import {
   Check,
-  Sparkles,
+  Award,
   Zap,
   ShieldCheck,
   ArrowLeft,
@@ -263,7 +263,7 @@ export const PremiumPricing: React.FC = () => {
           <div className={`flex items-center gap-3 px-5 py-3.5 rounded-2xl shadow-2xl border backdrop-blur-md text-sm font-bold text-white ${
             toast.type === 'success' ? 'bg-emerald-600/95 border-emerald-400/40 shadow-emerald-600/20' : 'bg-rose-600/95 border-rose-400/40 shadow-rose-600/20'
           }`}>
-            {toast.type === 'success' ? <ShieldCheck size={18} className="text-white" /> : <Sparkles size={18} className="text-white" />}
+            {toast.type === 'success' ? <ShieldCheck size={18} className="text-white" /> : <ShieldCheck size={18} className="text-white" />}
             <span>{toast.message}</span>
           </div>
         </div>
@@ -280,10 +280,10 @@ export const PremiumPricing: React.FC = () => {
 
       {/* Header giới thiệu */}
       <div className="text-center max-w-3xl mx-auto mb-12">
-        <div className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-amber-500/10 border border-amber-500/20 text-amber-600 dark:text-amber-400 text-xs font-black uppercase tracking-wider mb-4 animate-pulse">
-          <Sparkles size={12} /> NÂNG CẤP HỘI VIÊN BỨT PHÁ (LỚP 9 - 12)
+        <div className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-amber-500/10 border border-amber-500/20 text-amber-600 dark:text-amber-400 text-xs font-bold uppercase tracking-wider mb-4 animate-pulse">
+          <Award size={12} /> NÂNG CẤP HỘI VIÊN BỨT PHÁ (LỚP 9 - 12)
         </div>
-        <h1 className="text-3xl sm:text-4xl font-extrabold tracking-tight bg-gradient-to-r from-slate-900 via-indigo-950 to-slate-900 dark:from-white dark:via-indigo-200 dark:to-white bg-clip-text text-transparent mb-4">
+        <h1 className="text-3xl sm:text-4xl font-semibold tracking-tight text-foreground mb-4">
           Chọn Gói Học Tập Phù Hợp
         </h1>
         <p className="text-base sm:text-lg text-muted-foreground leading-relaxed">
@@ -308,7 +308,7 @@ export const PremiumPricing: React.FC = () => {
               <div className="p-3 bg-emerald-500/10 border border-emerald-500/30 rounded-xl flex items-center justify-between">
                 <div>
                   <div className="flex items-center gap-2">
-                    <span className="font-black text-sm text-emerald-600 dark:text-emerald-400 uppercase tracking-wider">
+                    <span className="font-bold text-sm text-emerald-600 dark:text-emerald-400 uppercase tracking-wider">
                       {appliedDiscount.code}
                     </span>
                     <span className="text-[11px] font-bold text-emerald-700 dark:text-emerald-300">
@@ -365,11 +365,11 @@ export const PremiumPricing: React.FC = () => {
                 <h3 className="text-base font-bold text-foreground">Trải Nghiệm</h3>
                 <p className="text-xs text-muted-foreground mt-0.5">Dành cho học sinh dùng thử</p>
               </div>
-              <span className="px-2 py-0.5 text-[10px] bg-indigo-500/10 text-indigo-600 dark:text-indigo-400 font-black rounded-lg uppercase">30 Ngày Free</span>
+              <span className="px-2 py-0.5 text-[10px] bg-blue-500/10 text-blue-600 dark:text-blue-400 font-bold rounded-lg uppercase">30 Ngày Free</span>
             </div>
 
             <div className="mb-6">
-              <span className="text-3xl font-black bg-gradient-to-r from-indigo-500 to-primary bg-clip-text text-transparent">0đ</span>
+              <span className="text-3xl font-bold text-primary">0đ</span>
               <span className="text-xs text-muted-foreground ml-1">/ 30 ngày dùng thử</span>
             </div>
 
@@ -378,7 +378,7 @@ export const PremiumPricing: React.FC = () => {
             <ul className="space-y-3 mb-8">
               {trialBenefits.map((benefit, idx) => (
                 <li key={idx} className="flex items-start gap-2.5 text-xs text-muted-foreground">
-                  <Check size={14} className="text-indigo-500 shrink-0 mt-0.5" />
+                  <Check size={14} className="text-blue-500 shrink-0 mt-0.5" />
                   <span className="font-semibold text-foreground/80">{benefit}</span>
                 </li>
               ))}
@@ -386,7 +386,7 @@ export const PremiumPricing: React.FC = () => {
           </div>
 
           {isPremium && trialActivated ? (
-            <div className="w-full py-3 bg-indigo-500/10 text-indigo-600 dark:text-indigo-400 font-black text-xs rounded-xl text-center flex items-center justify-center gap-1.5 border border-indigo-500/20">
+            <div className="w-full py-3 bg-blue-500/10 text-blue-600 dark:text-blue-400 font-bold text-xs rounded-xl text-center flex items-center justify-center gap-1.5 border border-blue-500/20">
               <ShieldCheck size={16} /> ĐANG DÙNG THỬ (CÒN {remainingDays} NGÀY)
             </div>
           ) : isPremium ? (
@@ -407,7 +407,7 @@ export const PremiumPricing: React.FC = () => {
             <button
               onClick={handleActivateTrial}
               disabled={trialLoading}
-              className="w-full py-3 bg-indigo-600 hover:bg-indigo-700 text-white font-extrabold text-xs rounded-xl shadow-md transition-all cursor-pointer flex items-center justify-center gap-2"
+              className="w-full py-3 bg-blue-600 hover:bg-blue-700 text-white font-semibold text-xs rounded-xl shadow-md transition-all cursor-pointer flex items-center justify-center gap-2"
             >
               {trialLoading ? <Loader2 className="animate-spin" size={16} /> : 'Dùng Thử 30 Ngày'}
             </button>
@@ -424,24 +424,24 @@ export const PremiumPricing: React.FC = () => {
                 </h3>
                 <p className="text-xs text-muted-foreground mt-0.5">Ôn luyện thi cấp tốc 3 tháng</p>
               </div>
-              <span className="px-2 py-0.5 text-[10px] bg-amber-500/10 text-amber-600 dark:text-amber-400 font-black rounded-lg uppercase">3 Tháng</span>
+              <span className="px-2 py-0.5 text-[10px] bg-amber-500/10 text-amber-600 dark:text-amber-400 font-bold rounded-lg uppercase">3 Tháng</span>
             </div>
 
             <div className="mb-6 flex items-baseline gap-2 flex-wrap">
               {appliedDiscount && appliedDiscount.valid ? (
                 <>
-                  <span className="text-3xl font-black text-amber-500">
+                  <span className="text-3xl font-bold text-amber-500">
                     {(price3m.base * (100 - price3m.percent) / 100).toLocaleString('vi-VN')}đ
                   </span>
                   <span className="text-xs text-muted-foreground">/ 3 tháng</span>
                   <span className="text-xs line-through text-slate-400 font-semibold">89.000đ</span>
-                  <span className="px-1.5 py-0.5 text-[10px] font-black bg-emerald-500/10 text-emerald-600 rounded">
+                  <span className="px-1.5 py-0.5 text-[10px] font-bold bg-emerald-500/10 text-emerald-600 rounded">
                     -{price3m.percent}%
                   </span>
                 </>
               ) : (
                 <>
-                  <span className="text-3xl font-black text-amber-500">89.000đ</span>
+                  <span className="text-3xl font-bold text-amber-500">89.000đ</span>
                   <span className="text-xs text-muted-foreground">/ 3 tháng</span>
                 </>
               )}
@@ -465,7 +465,7 @@ export const PremiumPricing: React.FC = () => {
               handleUpgrade('plan_3m');
             }}
             disabled={loading}
-            className="w-full py-3 bg-amber-500 hover:bg-amber-600 text-white font-extrabold text-xs rounded-xl shadow-md transition-all cursor-pointer flex items-center justify-center gap-2"
+            className="w-full py-3 bg-amber-500 hover:bg-amber-600 text-white font-semibold text-xs rounded-xl shadow-md transition-all cursor-pointer flex items-center justify-center gap-2"
           >
             {loading && selectedPlanId === 'plan_3m' ? (
               <Loader2 className="animate-spin" size={16} />
@@ -480,14 +480,14 @@ export const PremiumPricing: React.FC = () => {
         {/* Gói 3: Gói 12 Tháng / 1 Năm (120.000đ) - KHUYÊN DÙNG ⭐ */}
         <div className="bg-card rounded-3xl p-6 border-2 border-orange-500 shadow-xl shadow-orange-500/10 flex flex-col justify-between relative overflow-hidden transition-all duration-300 hover:scale-[1.02]">
           {/* Tag nổi bật */}
-          <div className="absolute top-0 right-0 bg-gradient-to-r from-amber-500 to-orange-500 text-white text-[9px] font-black tracking-widest px-3 py-1 rounded-bl-2xl uppercase shadow-sm">
+          <div className="absolute top-0 right-0 bg-gradient-to-r from-amber-500 to-orange-500 text-white text-[9px] font-bold tracking-widest px-3 py-1 rounded-bl-2xl uppercase shadow-sm">
             TIẾT KIỆM BỨT PHÁ ⭐
           </div>
 
           <div>
             <div className="flex justify-between items-start mb-4">
               <div>
-                <h3 className="text-base font-black text-foreground flex items-center gap-1.5">
+                <h3 className="text-base font-bold text-foreground flex items-center gap-1.5">
                   Gói Bứt Phá VIP <Zap size={16} className="text-orange-500 fill-orange-500" />
                 </h3>
                 <p className="text-xs text-muted-foreground mt-0.5">Trọn gói 1 năm học Lớp 9 - 12</p>
@@ -497,18 +497,18 @@ export const PremiumPricing: React.FC = () => {
             <div className="mb-6 flex items-baseline gap-2 flex-wrap">
               {appliedDiscount && appliedDiscount.valid ? (
                 <>
-                  <span className="text-3xl font-black bg-gradient-to-r from-amber-500 to-orange-500 bg-clip-text text-transparent">
+                  <span className="text-3xl font-bold text-amber-600 dark:text-amber-400">
                     {(price12m.base * (100 - price12m.percent) / 100).toLocaleString('vi-VN')}đ
                   </span>
                   <span className="text-xs text-muted-foreground">/ 1 năm (12 tháng)</span>
                   <span className="text-xs line-through text-slate-400 font-semibold">129.000đ</span>
-                  <span className="px-1.5 py-0.5 text-[10px] font-black bg-emerald-500/10 text-emerald-600 rounded">
+                  <span className="px-1.5 py-0.5 text-[10px] font-bold bg-emerald-500/10 text-emerald-600 rounded">
                     -{price12m.percent}%
                   </span>
                 </>
               ) : (
                 <>
-                  <span className="text-3xl font-black bg-gradient-to-r from-amber-500 to-orange-500 bg-clip-text text-transparent">129.000đ</span>
+                  <span className="text-3xl font-bold text-amber-600 dark:text-amber-400">129.000đ</span>
                   <span className="text-xs text-muted-foreground">/ 1 năm (12 tháng)</span>
                   <span className="text-xs line-through text-slate-400 ml-1">356.000đ</span>
                 </>
@@ -533,7 +533,7 @@ export const PremiumPricing: React.FC = () => {
               handleUpgrade('plan_12m');
             }}
             disabled={loading}
-            className="w-full py-3.5 bg-gradient-to-r from-amber-500 to-orange-500 hover:from-amber-600 hover:to-orange-600 text-white font-extrabold text-xs rounded-xl shadow-lg shadow-amber-500/20 hover:shadow-xl transition-all cursor-pointer flex items-center justify-center gap-2"
+            className="w-full py-3.5 bg-gradient-to-r from-amber-500 to-orange-500 hover:from-amber-600 hover:to-orange-600 text-white font-semibold text-xs rounded-xl shadow-lg shadow-amber-500/20 hover:shadow-xl transition-all cursor-pointer flex items-center justify-center gap-2"
           >
             {loading && selectedPlanId === 'plan_12m' ? (
               <Loader2 className="animate-spin" size={16} />

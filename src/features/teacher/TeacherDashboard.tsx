@@ -364,7 +364,7 @@ export const TeacherDashboard: React.FC = () => {
           <Loader size={34} className="animate-spin" />
         </div>
         <div className="space-y-2">
-          <h3 className="text-lg font-black text-foreground">Đang kiểm tra quyền giáo viên</h3>
+          <h3 className="text-lg font-bold text-foreground">Đang kiểm tra quyền giáo viên</h3>
           <p className="text-xs font-semibold text-muted-foreground">
             Hệ thống đang xác thực role giáo viên từ Firestore.
           </p>
@@ -380,7 +380,7 @@ export const TeacherDashboard: React.FC = () => {
           <XCircle size={40} />
         </div>
         <div className="space-y-2">
-          <h3 className="text-lg font-black text-foreground">Chưa đọc được role giáo viên</h3>
+          <h3 className="text-lg font-bold text-foreground">Chưa đọc được role giáo viên</h3>
           <p className="text-xs font-semibold text-muted-foreground leading-relaxed">
             Email hiện tại đúng tài khoản giáo viên, nhưng app chưa đọc được document
             {' '}teachers/{user?.uid}. Hãy kiểm tra Firestore Rules đã Publish/Deploy và tải lại trang.
@@ -415,7 +415,7 @@ export const TeacherDashboard: React.FC = () => {
           <XCircle size={40} className="animate-pulse" />
         </div>
         <div className="space-y-2">
-          <h3 className="text-lg font-black text-foreground">Không có quyền truy cập</h3>
+          <h3 className="text-lg font-bold text-foreground">Không có quyền truy cập</h3>
           <p className="text-xs font-semibold text-muted-foreground">
             Tài khoản này chưa được cấp role giáo viên trên Firestore.
           </p>
@@ -497,7 +497,7 @@ export const TeacherDashboard: React.FC = () => {
       <div className="relative overflow-hidden rounded-2xl bg-gradient-to-r from-emerald-600 to-teal-700 p-6 text-white shadow-lg shadow-emerald-500/10">
         <div className="relative z-10 flex flex-col md:flex-row md:items-center md:justify-between gap-4">
           <div className="space-y-2">
-            <h2 className="text-xl md:text-2xl font-black tracking-tight flex items-center gap-2">
+            <h2 className="text-xl md:text-2xl font-bold tracking-tight flex items-center gap-2">
               <Users className="text-amber-300" size={24} />
               Hệ thống Quản lý & Phân tích Tiến độ Học sinh
             </h2>
@@ -507,7 +507,7 @@ export const TeacherDashboard: React.FC = () => {
           </div>
 
           <div className="flex gap-2 items-center">
-            <div className="shrink-0 bg-white/10 backdrop-blur-md px-3.5 py-2 rounded-xl border border-white/20 flex items-center gap-2 text-xs font-extrabold shadow-sm text-white select-none">
+            <div className="shrink-0 bg-white/10 backdrop-blur-md px-3.5 py-2 rounded-xl border border-white/20 flex items-center gap-2 text-xs font-semibold shadow-sm text-white select-none">
               <div className="w-2 h-2 rounded-full bg-emerald-400 animate-ping" />
               <span>Hệ thống: Trực tuyến</span>
             </div>
@@ -669,7 +669,7 @@ export const TeacherDashboard: React.FC = () => {
                     />
                     <div className="flex-1 min-w-0">
                       <div className="flex items-center gap-2 flex-wrap">
-                        <CardTitle className="text-foreground text-sm font-black">{selectedStudent.name}</CardTitle>
+                        <CardTitle className="text-foreground text-sm font-bold">{selectedStudent.name}</CardTitle>
                         {MONETIZATION_ENABLED && selectedStudent.isPremium && (() => {
                           const planName = selectedStudent.premiumPlan || (selectedStudent.trialActivated ? 'Gói Dùng Thử (Trial)' : 'Gói Premium VIP');
                           let expiryStr = 'Vĩnh viễn (VIP Trọn Đời)';
@@ -687,7 +687,7 @@ export const TeacherDashboard: React.FC = () => {
                           }
                           return (
                             <span className={cn(
-                              "text-[10px] font-extrabold px-2 py-0.5 rounded-full border flex items-center gap-1 shadow-xs",
+                              "text-[10px] font-semibold px-2 py-0.5 rounded-full border flex items-center gap-1 shadow-xs",
                               isExpired
                                 ? "bg-rose-500/10 text-rose-600 border-rose-500/20 dark:bg-rose-500/20 dark:text-rose-400"
                                 : "bg-gradient-to-r from-amber-500/15 to-yellow-500/15 text-amber-700 dark:text-amber-300 border-amber-500/30"
@@ -703,7 +703,7 @@ export const TeacherDashboard: React.FC = () => {
                       <CardDescription className="text-[10px] font-semibold text-muted-foreground mt-0.5 flex items-center gap-2 flex-wrap">
                         <span>{selectedStudent.email}</span>
                         <span className="opacity-40">•</span>
-                        <span className="inline-flex items-center gap-1 text-emerald-600 dark:text-emerald-400 font-extrabold">
+                        <span className="inline-flex items-center gap-1 text-emerald-600 dark:text-emerald-400 font-semibold">
                           <span className="w-1.5 h-1.5 rounded-full bg-emerald-500 animate-pulse" />
                           Mở web lần cuối: {(() => {
                             if (!selectedStudent.lastActiveAt) return 'Chưa ghi nhận';
@@ -738,7 +738,7 @@ export const TeacherDashboard: React.FC = () => {
                         <button
                           onClick={() => setSelectedStudentTab('mastery')}
                           className={cn(
-                            "text-xs font-black pb-2 px-1 relative -mb-2 border-b-2 transition-all cursor-pointer",
+                            "text-xs font-bold pb-2 px-1 relative -mb-2 border-b-2 transition-all cursor-pointer",
                             selectedStudentTab === 'mastery'
                               ? "border-emerald-500 text-emerald-600 dark:text-emerald-400"
                               : "border-transparent text-muted-foreground hover:text-foreground"
@@ -749,7 +749,7 @@ export const TeacherDashboard: React.FC = () => {
                         <button
                           onClick={() => setSelectedStudentTab('advanced')}
                           className={cn(
-                            "text-xs font-black pb-2 px-1 relative -mb-2 border-b-2 transition-all cursor-pointer flex items-center gap-1.5",
+                            "text-xs font-bold pb-2 px-1 relative -mb-2 border-b-2 transition-all cursor-pointer flex items-center gap-1.5",
                             selectedStudentTab === 'advanced'
                               ? "border-emerald-500 text-emerald-600 dark:text-emerald-400"
                               : "border-transparent text-muted-foreground hover:text-foreground"
@@ -763,7 +763,7 @@ export const TeacherDashboard: React.FC = () => {
                         <button
                           onClick={() => setSelectedStudentTab('exams')}
                           className={cn(
-                            "text-xs font-black pb-2 px-1 relative -mb-2 border-b-2 transition-all cursor-pointer",
+                            "text-xs font-bold pb-2 px-1 relative -mb-2 border-b-2 transition-all cursor-pointer",
                             selectedStudentTab === 'exams'
                               ? "border-emerald-500 text-emerald-600 dark:text-emerald-400"
                               : "border-transparent text-muted-foreground hover:text-foreground"
@@ -823,7 +823,7 @@ export const TeacherDashboard: React.FC = () => {
             <Card className="border-border/50 bg-card shadow-sm">
               <CardHeader className="p-4 border-b border-border/20 flex flex-col gap-3">
                 <div>
-                  <CardTitle className="text-foreground text-xs font-black uppercase tracking-wider flex items-center gap-1.5">
+                  <CardTitle className="text-foreground text-xs font-bold uppercase tracking-wider flex items-center gap-1.5">
                     <LifeBuoy size={16} className="text-emerald-500" />
                     Danh sách yêu cầu ({filteredTickets.length})
                   </CardTitle>
@@ -835,7 +835,7 @@ export const TeacherDashboard: React.FC = () => {
                 {/* Bộ lọc */}
                 <div className="space-y-2">
                   <div className="flex gap-1.5 flex-wrap">
-                    <span className="text-[9px] font-black text-muted-foreground uppercase flex items-center">Trạng thái:</span>
+                    <span className="text-[9px] font-bold text-muted-foreground uppercase flex items-center">Trạng thái:</span>
                     {(['all', 'pending', 'resolved', 'rejected'] as const).map(status => (
                       <button
                         key={status}
@@ -843,7 +843,7 @@ export const TeacherDashboard: React.FC = () => {
                         className={cn(
                           "px-2 py-0.5 rounded text-[9px] font-bold border transition-all cursor-pointer",
                           ticketStatusFilter === status
-                            ? "bg-emerald-600 border-emerald-600 text-white font-black"
+                            ? "bg-emerald-600 border-emerald-600 text-white font-bold"
                             : "border-border text-muted-foreground hover:text-foreground"
                         )}
                       >
@@ -856,7 +856,7 @@ export const TeacherDashboard: React.FC = () => {
                   </div>
 
                   <div className="flex gap-1.5 flex-wrap">
-                    <span className="text-[9px] font-black text-muted-foreground uppercase flex items-center">Danh mục:</span>
+                    <span className="text-[9px] font-bold text-muted-foreground uppercase flex items-center">Danh mục:</span>
                     {(['all', 'bug', 'feature', 'question', 'other'] as const).map(cat => (
                       <button
                         key={cat}
@@ -864,7 +864,7 @@ export const TeacherDashboard: React.FC = () => {
                         className={cn(
                           "px-2 py-0.5 rounded text-[9px] font-bold border transition-all cursor-pointer",
                           ticketCategoryFilter === cat
-                            ? "bg-indigo-600 border-indigo-600 text-white font-black"
+                            ? "bg-blue-600 border-blue-600 text-white font-bold"
                             : "border-border text-muted-foreground hover:text-foreground"
                         )}
                       >
@@ -905,22 +905,22 @@ export const TeacherDashboard: React.FC = () => {
                       )}
                     >
                       <div className="flex justify-between items-start w-full gap-2">
-                        <span className="text-[10px] font-extrabold text-foreground truncate max-w-[70%]">
+                        <span className="text-[10px] font-semibold text-foreground truncate max-w-[70%]">
                           👤 {tk.userName}
                         </span>
                         {tk.status === 'resolved' ? (
-                          <span className="text-[9px] text-emerald-600 dark:text-emerald-400 font-extrabold">Đã giải quyết</span>
+                          <span className="text-[9px] text-emerald-600 dark:text-emerald-400 font-semibold">Đã giải quyết</span>
                         ) : tk.status === 'rejected' ? (
-                          <span className="text-[9px] text-rose-500 font-extrabold">Từ chối</span>
+                          <span className="text-[9px] text-rose-500 font-semibold">Từ chối</span>
                         ) : (
-                          <span className="text-[9px] text-amber-500 font-extrabold animate-pulse">Chờ duyệt</span>
+                          <span className="text-[9px] text-amber-500 font-semibold animate-pulse">Chờ duyệt</span>
                         )}
                       </div>
 
-                      <h4 className="font-extrabold text-[11px] text-foreground leading-tight truncate w-full">{tk.title}</h4>
+                      <h4 className="font-semibold text-[11px] text-foreground leading-tight truncate w-full">{tk.title}</h4>
 
                       <div className="flex justify-between items-center w-full text-[9px] text-muted-foreground font-semibold mt-1">
-                        <span className="px-1.5 py-0.5 rounded bg-secondary/80 text-[8px] uppercase tracking-wider font-extrabold">
+                        <span className="px-1.5 py-0.5 rounded bg-secondary/80 text-[8px] uppercase tracking-wider font-semibold">
                           {tk.category}
                         </span>
                         <span>{new Date(tk.createdAt).toLocaleDateString('vi-VN')}</span>
@@ -940,32 +940,32 @@ export const TeacherDashboard: React.FC = () => {
                   <div className="flex items-start justify-between gap-4 flex-wrap">
                     <div>
                       <div className="flex items-center gap-2 flex-wrap mb-1">
-                        <span className="px-2 py-0.5 rounded-md text-[9px] font-black bg-indigo-500/10 text-indigo-500 border border-indigo-500/20 uppercase tracking-wider">
+                        <span className="px-2 py-0.5 rounded-md text-[9px] font-bold bg-blue-500/10 text-blue-500 border border-blue-500/20 uppercase tracking-wider">
                           {selectedTicket.category}
                         </span>
                         <span className="text-[10px] text-muted-foreground font-bold">
                           Mã yêu cầu: {selectedTicket.id}
                         </span>
                       </div>
-                      <CardTitle className="text-foreground text-sm font-black leading-snug">
+                      <CardTitle className="text-foreground text-sm font-bold leading-snug">
                         {selectedTicket.title}
                       </CardTitle>
                       <CardDescription className="text-[10px] font-semibold text-muted-foreground mt-1">
-                        Gửi bởi: <span className="font-extrabold text-foreground">{selectedTicket.userName}</span> ({selectedTicket.userEmail}) vào {new Date(selectedTicket.createdAt).toLocaleString('vi-VN')}
+                        Gửi bởi: <span className="font-semibold text-foreground">{selectedTicket.userName}</span> ({selectedTicket.userEmail}) vào {new Date(selectedTicket.createdAt).toLocaleString('vi-VN')}
                       </CardDescription>
                     </div>
 
                     <div className="shrink-0">
                       {selectedTicket.status === 'resolved' ? (
-                        <span className="px-3 py-1 rounded-full text-xs font-black bg-emerald-500/10 text-emerald-600 dark:text-emerald-400 border border-emerald-500/20">
+                        <span className="px-3 py-1 rounded-full text-xs font-bold bg-emerald-500/10 text-emerald-600 dark:text-emerald-400 border border-emerald-500/20">
                           ✓ Đã giải quyết
                         </span>
                       ) : selectedTicket.status === 'rejected' ? (
-                        <span className="px-3 py-1 rounded-full text-xs font-black bg-rose-500/10 text-rose-500 border border-rose-500/20">
+                        <span className="px-3 py-1 rounded-full text-xs font-bold bg-rose-500/10 text-rose-500 border border-rose-500/20">
                           ✗ Từ chối
                         </span>
                       ) : (
-                        <span className="px-3 py-1 rounded-full text-xs font-black bg-amber-500/10 text-amber-600 dark:text-amber-400 border border-amber-500/20 animate-pulse">
+                        <span className="px-3 py-1 rounded-full text-xs font-bold bg-amber-500/10 text-amber-600 dark:text-amber-400 border border-amber-500/20 animate-pulse">
                           ⏳ Chờ giải quyết
                         </span>
                       )}
@@ -975,7 +975,7 @@ export const TeacherDashboard: React.FC = () => {
 
                 <CardContent className="p-5 flex-1 space-y-5 overflow-y-auto">
                   <div className="space-y-1.5">
-                    <span className="text-[9px] font-black text-muted-foreground block uppercase tracking-wider">Nội dung học sinh viết:</span>
+                    <span className="text-[9px] font-bold text-muted-foreground block uppercase tracking-wider">Nội dung học sinh viết:</span>
                     <div className="p-4 rounded-2xl bg-secondary/30 border border-border/20 text-xs font-semibold leading-relaxed text-foreground whitespace-pre-wrap">
                       {selectedTicket.description}
                     </div>
@@ -983,7 +983,7 @@ export const TeacherDashboard: React.FC = () => {
 
                   {selectedTicket.screenshotUrl && (
                     <div className="space-y-1.5">
-                      <span className="text-[9px] font-black text-muted-foreground block uppercase tracking-wider">Ảnh đính kèm từ học sinh:</span>
+                      <span className="text-[9px] font-bold text-muted-foreground block uppercase tracking-wider">Ảnh đính kèm từ học sinh:</span>
                       <a
                         href={selectedTicket.screenshotUrl}
                         target="_blank"
@@ -1001,7 +1001,7 @@ export const TeacherDashboard: React.FC = () => {
 
                   {/* Form phản hồi */}
                   <div className="border-t border-border/40 pt-4 space-y-4">
-                    <span className="text-[9px] font-black text-muted-foreground block uppercase tracking-wider">Gửi phản hồi cho học sinh:</span>
+                    <span className="text-[9px] font-bold text-muted-foreground block uppercase tracking-wider">Gửi phản hồi cho học sinh:</span>
 
                     <div className="space-y-2">
                       <textarea
@@ -1036,7 +1036,7 @@ export const TeacherDashboard: React.FC = () => {
             ) : (
               <div className="h-full flex flex-col items-center justify-center text-center p-8 bg-card border border-dashed border-border/40 rounded-2xl min-h-[300px]">
                 <LifeBuoy size={48} className="text-muted-foreground/30 mb-3 animate-float" />
-                <h4 className="font-extrabold text-sm text-foreground">Chưa chọn yêu cầu hỗ trợ</h4>
+                <h4 className="font-semibold text-sm text-foreground">Chưa chọn yêu cầu hỗ trợ</h4>
                 <p className="text-[10px] text-muted-foreground font-semibold max-w-[280px] mt-1 leading-relaxed">
                   Chọn một yêu cầu hỗ trợ từ danh sách bên trái để xem thông tin chi tiết và gửi phản hồi.
                 </p>
@@ -1049,7 +1049,7 @@ export const TeacherDashboard: React.FC = () => {
         <div className="max-w-xl mx-auto space-y-6">
           <Card className="border-border/50 bg-card shadow-sm">
             <CardHeader className="p-6 border-b border-border/20">
-              <CardTitle className="text-foreground text-sm font-black flex items-center gap-2">
+              <CardTitle className="text-foreground text-sm font-bold flex items-center gap-2">
                 <Award size={18} className="text-amber-500 animate-pulse" />
                 Cấp Tài Khoản Premium Cho Học Sinh
               </CardTitle>
@@ -1060,7 +1060,7 @@ export const TeacherDashboard: React.FC = () => {
             <CardContent className="p-6 space-y-4">
               <form onSubmit={handleGrantPremium} className="space-y-4">
                 <div className="space-y-2">
-                  <label htmlFor="student-email" className="text-[10px] font-black uppercase text-muted-foreground tracking-wider">
+                  <label htmlFor="student-email" className="text-[10px] font-bold uppercase text-muted-foreground tracking-wider">
                     Email Học Sinh
                   </label>
                   <input
@@ -1077,7 +1077,7 @@ export const TeacherDashboard: React.FC = () => {
 
                 {/* Chọn loại gói Premium */}
                 <div className="space-y-2">
-                  <label className="text-[10px] font-black uppercase text-muted-foreground tracking-wider block">
+                  <label className="text-[10px] font-bold uppercase text-muted-foreground tracking-wider block">
                     Chọn Loại Gói Kích Hoạt
                   </label>
                   <div className="grid grid-cols-2 gap-2.5">
@@ -1097,7 +1097,7 @@ export const TeacherDashboard: React.FC = () => {
                             : "bg-slate-50 dark:bg-slate-900 border-border/60 text-muted-foreground hover:border-border"
                         )}
                       >
-                        <span className="text-xs font-black text-foreground">{pkg.label}</span>
+                        <span className="text-xs font-bold text-foreground">{pkg.label}</span>
                         <span className="text-[9px] font-semibold text-muted-foreground mt-0.5">{pkg.desc}</span>
                       </div>
                     ))}

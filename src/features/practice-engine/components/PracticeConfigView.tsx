@@ -64,15 +64,15 @@ export const PracticeConfigView: React.FC<PracticeConfigViewProps> = ({
         <ArrowLeft className="w-4 h-4" />
       </button>
 
-      <Card className="border-indigo-500/10 shadow-md">
+      <Card className="border-blue-500/10 shadow-md">
         <CardHeader className="bg-slate-50/50 dark:bg-slate-900/10 border-b border-border/30">
-          <CardTitle className="text-foreground text-sm font-black flex items-center gap-2">
+          <CardTitle className="text-foreground text-sm font-bold flex items-center gap-2">
             📑 Thiết lập cấu hình Tổng ôn Thông minh
           </CardTitle>
         </CardHeader>
         <CardContent className="p-6 space-y-6">
           <div className="space-y-1.5">
-            <h3 className="text-xs font-extrabold uppercase text-muted-foreground tracking-wider">
+            <h3 className="text-xs font-semibold uppercase text-muted-foreground tracking-wider">
               {usesTopicSelection
                 ? "1. Chọn các Unit/chuyên đề muốn luyện (Ít nhất 1 mục):"
                 : isGlobal
@@ -98,7 +98,7 @@ export const PracticeConfigView: React.FC<PracticeConfigViewProps> = ({
                   className={cn(
                     "flex items-center gap-3 p-4 rounded-xl border transition-all duration-150 cursor-pointer active:scale-[0.99] select-none",
                     isChecked
-                      ? "bg-indigo-500/5 border-indigo-500/30 text-indigo-900 dark:text-indigo-200"
+                      ? "bg-blue-500/5 border-blue-500/30 text-blue-900 dark:text-blue-200"
                       : "bg-card border-border hover:bg-slate-50/50 dark:hover:bg-slate-900/10 text-foreground"
                   )}
                 >
@@ -106,10 +106,10 @@ export const PracticeConfigView: React.FC<PracticeConfigViewProps> = ({
                     type="checkbox"
                     checked={isChecked}
                     onChange={() => {}} // toggled via parent onClick
-                    className="h-4 w-4 rounded border-gray-300 text-indigo-600 focus:ring-indigo-500 cursor-pointer"
+                    className="h-4 w-4 rounded border-gray-300 text-blue-600 focus:ring-blue-500 cursor-pointer"
                   />
                   <div className="flex-1">
-                    <h4 className="font-extrabold text-xs">{tense.name}</h4>
+                    <h4 className="font-semibold text-xs">{tense.name}</h4>
                     <p className="text-[10px] text-muted-foreground font-semibold mt-0.5">{tense.desc}</p>
                   </div>
                 </div>
@@ -118,12 +118,12 @@ export const PracticeConfigView: React.FC<PracticeConfigViewProps> = ({
           </div>
 
           <div className="space-y-2 pt-2">
-            <h3 className="text-xs font-extrabold uppercase text-muted-foreground tracking-wider">
+            <h3 className="text-xs font-semibold uppercase text-muted-foreground tracking-wider">
               2. Giới hạn số lượng câu hỏi mỗi lượt tạo:
             </h3>
             <div className="bg-slate-50 dark:bg-slate-900/50 p-4 rounded-xl border border-border/50 flex items-center justify-between">
               <span className="text-xs font-semibold text-muted-foreground">Mỗi lượt tổng ôn sẽ tạo ngẫu nhiên tối đa:</span>
-              <span className="text-xs font-black text-indigo-600 dark:text-indigo-400 bg-indigo-500/10 dark:bg-indigo-500/20 px-3 py-1 rounded-lg">40 Câu hỏi</span>
+              <span className="text-xs font-bold text-blue-600 dark:text-blue-400 bg-blue-500/10 dark:bg-blue-500/20 px-3 py-1 rounded-lg">40 Câu hỏi</span>
             </div>
           </div>
 
@@ -140,7 +140,7 @@ export const PracticeConfigView: React.FC<PracticeConfigViewProps> = ({
           <Button
             onClick={startCustomReview}
             disabled={!hasEnoughTenses}
-            className="w-full font-bold py-3 text-xs bg-indigo-600 hover:bg-indigo-700 text-white cursor-pointer h-11"
+            className="w-full font-bold py-3 text-xs bg-blue-600 hover:bg-blue-700 text-white cursor-pointer h-11"
           >
             🚀 Bắt đầu luyện tập tổng hợp
           </Button>

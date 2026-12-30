@@ -1,5 +1,5 @@
 import React from 'react';
-import { Brain, Loader, CheckCircle, AlertTriangle, X, Sparkles } from 'lucide-react';
+import { Brain, Loader, CheckCircle, AlertTriangle, X, Lightbulb } from 'lucide-react';
 
 interface AiTutorDiagnosticsProps {
   isLoadingProfile: boolean;
@@ -46,7 +46,7 @@ export const AiTutorDiagnostics: React.FC<AiTutorDiagnosticsProps> = ({
             <div className="flex items-center gap-2">
               <Brain className="text-amber-500" size={18} />
               <div className="text-left">
-                <h3 className="text-sm font-black text-foreground">Hồ Sơ Năng Lực Của Bạn</h3>
+                <h3 className="text-sm font-bold text-foreground">Hồ Sơ Năng Lực Của Bạn</h3>
                 <p className="text-[9px] font-semibold text-muted-foreground">Chẩn đoán điểm mạnh/yếu thời gian thực</p>
               </div>
             </div>
@@ -68,13 +68,13 @@ export const AiTutorDiagnostics: React.FC<AiTutorDiagnosticsProps> = ({
               <>
                 {learningSummary && (
                   <div className="p-3.5 bg-slate-50 dark:bg-slate-900/50 rounded-2xl border border-border/40">
-                    <span className="text-[9px] font-black text-amber-600 dark:text-amber-400 block mb-1">TIẾN TRÌNH HIỆN TẠI</span>
+                    <span className="text-[9px] font-bold text-amber-600 dark:text-amber-400 block mb-1">TIẾN TRÌNH HIỆN TẠI</span>
                     <p className="text-xs font-bold leading-relaxed text-foreground">{learningSummary}</p>
                   </div>
                 )}
 
                 <div className="space-y-2">
-                  <span className="text-[10px] font-black text-emerald-600 block">ĐIỂM MẠNH ({strengths.length || 0})</span>
+                  <span className="text-[10px] font-bold text-emerald-600 block">ĐIỂM MẠNH ({strengths.length || 0})</span>
                   {strengths.length > 0 ? (
                     <ul className="space-y-2.5">
                       {strengths.map((s, idx) => (
@@ -90,7 +90,7 @@ export const AiTutorDiagnostics: React.FC<AiTutorDiagnosticsProps> = ({
                 </div>
 
                 <div className="space-y-2">
-                  <span className="text-[10px] font-black text-orange-600 block">ĐIỂM YẾU / LỖI SAI ({weaknesses.length || 0})</span>
+                  <span className="text-[10px] font-bold text-orange-600 block">ĐIỂM YẾU / LỖI SAI ({weaknesses.length || 0})</span>
                   {weaknesses.length > 0 ? (
                     <ul className="space-y-2.5">
                       {weaknesses.map((w, idx) => (
@@ -108,10 +108,10 @@ export const AiTutorDiagnostics: React.FC<AiTutorDiagnosticsProps> = ({
             ) : !isLoggedIn ? (
               <div className="p-4 bg-gradient-to-b from-amber-500/10 via-amber-500/5 to-transparent rounded-2xl border border-amber-500/20 text-center space-y-3">
                 <div className="w-10 h-10 rounded-2xl bg-amber-500/15 border border-amber-500/30 text-amber-600 dark:text-amber-400 flex items-center justify-center mx-auto shadow-sm">
-                  <Sparkles size={20} />
+                  <Lightbulb size={20} />
                 </div>
                 <div className="space-y-1">
-                  <h4 className="text-xs font-black text-foreground">Hồ Sơ Năng Lực Socratic</h4>
+                  <h4 className="text-xs font-bold text-foreground">Hồ Sơ Năng Lực Socratic</h4>
                   <p className="text-[11px] font-semibold text-muted-foreground leading-relaxed">
                     AI tự động theo dõi tư duy giải bài, thống kê điểm mạnh và các lỗi sai thường gặp để tối ưu hoá lộ trình ôn thi cho riêng bạn.
                   </p>
@@ -152,7 +152,7 @@ export const AiTutorDiagnostics: React.FC<AiTutorDiagnosticsProps> = ({
         <div className="flex items-center gap-2 pb-4 border-b border-border">
           <Brain className="text-amber-500" size={18} />
           <div className="text-left">
-            <h3 className="text-xs font-black text-foreground">Hồ Sơ Năng Lực</h3>
+            <h3 className="text-xs font-bold text-foreground">Hồ Sơ Năng Lực</h3>
             <p className="text-[8px] font-semibold text-muted-foreground mt-0.5">Chẩn đoán điểm mạnh/yếu thời gian thực</p>
           </div>
         </div>
@@ -167,13 +167,13 @@ export const AiTutorDiagnostics: React.FC<AiTutorDiagnosticsProps> = ({
             <>
               {learningSummary && (
                 <div className="p-3 bg-slate-50 dark:bg-slate-900/50 rounded-2xl border border-border/40">
-                  <span className="text-[8px] font-black text-amber-600 dark:text-amber-400 block mb-1">TIẾN TRÌNH HIỆN TẠI</span>
+                  <span className="text-[8px] font-bold text-amber-600 dark:text-amber-400 block mb-1">TIẾN TRÌNH HIỆN TẠI</span>
                   <p className="text-[10px] font-bold leading-relaxed text-foreground">{learningSummary}</p>
                 </div>
               )}
 
               <div>
-                <span className="text-[8px] font-black text-emerald-600 block mb-2">ĐIỂM MẠNH ({strengths.length || 0})</span>
+                <span className="text-[8px] font-bold text-emerald-600 block mb-2">ĐIỂM MẠNH ({strengths.length || 0})</span>
                 {strengths.length > 0 ? (
                   <ul className="space-y-1.5">
                     {strengths.map((s, idx) => (
@@ -189,7 +189,7 @@ export const AiTutorDiagnostics: React.FC<AiTutorDiagnosticsProps> = ({
               </div>
 
               <div>
-                <span className="text-[8px] font-black text-orange-600 block mb-2">ĐIỂM YẾU / LỖI SAI ({weaknesses.length || 0})</span>
+                <span className="text-[8px] font-bold text-orange-600 block mb-2">ĐIỂM YẾU / LỖI SAI ({weaknesses.length || 0})</span>
                 {weaknesses.length > 0 ? (
                   <ul className="space-y-1.5">
                     {weaknesses.map((w, idx) => (
@@ -207,10 +207,10 @@ export const AiTutorDiagnostics: React.FC<AiTutorDiagnosticsProps> = ({
           ) : !isLoggedIn ? (
             <div className="p-3.5 bg-gradient-to-b from-amber-500/10 via-amber-500/5 to-transparent rounded-2xl border border-amber-500/20 text-center space-y-2.5">
               <div className="w-9 h-9 rounded-2xl bg-amber-500/15 border border-amber-500/30 text-amber-600 dark:text-amber-400 flex items-center justify-center mx-auto shadow-sm">
-                <Sparkles size={18} />
+                <Lightbulb size={18} />
               </div>
               <div className="space-y-1">
-                <h4 className="text-[11px] font-black text-foreground">Hồ Sơ Năng Lực Socratic</h4>
+                <h4 className="text-[11px] font-bold text-foreground">Hồ Sơ Năng Lực Socratic</h4>
                 <p className="text-[10px] font-semibold text-muted-foreground leading-relaxed">
                   AI tự động phân tích điểm mạnh & lỗi sai thường gặp sau mỗi câu hỏi để tối ưu hóa lộ trình ôn thi cho bạn.
                 </p>

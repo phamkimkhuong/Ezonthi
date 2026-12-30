@@ -228,13 +228,13 @@ export const TeacherAdminChatInbox: React.FC = () => {
       {/* Header Info Banner */}
       <div className="flex items-center justify-between gap-4 bg-card p-5 rounded-3xl border border-border/40 shadow-xs">
         <div className="flex items-center gap-3">
-          <div className="w-10 h-10 rounded-2xl bg-indigo-500/10 text-indigo-600 dark:text-indigo-400 flex items-center justify-center font-black border border-indigo-500/20">
+          <div className="w-10 h-10 rounded-2xl bg-blue-500/10 text-blue-600 dark:text-blue-400 flex items-center justify-center font-bold border border-blue-500/20">
             <MessageSquare size={20} />
           </div>
           <div>
-            <h2 className="text-base font-black text-foreground flex items-center gap-2">
+            <h2 className="text-base font-bold text-foreground flex items-center gap-2">
               <span>Hộp Thư Trực Tiếp Với Học Sinh (Admin Live Chat)</span>
-              <span className="px-2 py-0.5 rounded-full bg-indigo-500/10 text-indigo-600 dark:text-indigo-400 text-[10px] font-black border border-indigo-500/20 uppercase">
+              <span className="px-2 py-0.5 rounded-full bg-blue-500/10 text-blue-600 dark:text-blue-400 text-[10px] font-bold border border-blue-500/20 uppercase">
                 Real-time
               </span>
             </h2>
@@ -250,7 +250,7 @@ export const TeacherAdminChatInbox: React.FC = () => {
             const email = prompt('Nhập địa chỉ Email của học sinh bạn muốn nhắn trước:');
             if (email) handleCreateRoom(email);
           }}
-          className="px-3.5 py-2.5 rounded-xl bg-indigo-600 hover:bg-indigo-700 text-white text-xs font-black transition-all flex items-center gap-1.5 cursor-pointer shadow-md active:scale-95 shrink-0"
+          className="px-3.5 py-2.5 rounded-xl bg-blue-600 hover:bg-blue-700 text-white text-xs font-bold transition-all flex items-center gap-1.5 cursor-pointer shadow-md active:scale-95 shrink-0"
         >
           <UserPlus size={15} />
           <span>Nhắn trước cho học sinh mới ➕</span>
@@ -270,7 +270,7 @@ export const TeacherAdminChatInbox: React.FC = () => {
                 value={searchQuery}
                 onChange={(e) => setSearchQuery(e.target.value)}
                 placeholder="Tìm học sinh theo tên hoặc email..."
-                className="w-full pl-9 pr-4 py-2 bg-secondary/50 border border-border/40 rounded-xl text-xs font-semibold focus:outline-none focus:border-indigo-500 text-foreground"
+                className="w-full pl-9 pr-4 py-2 bg-secondary/50 border border-border/40 rounded-xl text-xs font-semibold focus:outline-none focus:border-blue-500 text-foreground"
               />
             </div>
           </div>
@@ -279,7 +279,7 @@ export const TeacherAdminChatInbox: React.FC = () => {
           <div className="flex-1 min-h-0 overflow-y-auto divide-y divide-border/20">
             {loadingRooms ? (
               <div className="py-12 text-center text-xs text-muted-foreground font-semibold flex items-center justify-center gap-2">
-                <Loader className="w-4 h-4 animate-spin text-indigo-500" />
+                <Loader className="w-4 h-4 animate-spin text-blue-500" />
                 <span>Đang nạp danh sách cuộc trò chuyện...</span>
               </div>
             ) : filteredRooms.length === 0 ? (
@@ -292,7 +292,7 @@ export const TeacherAdminChatInbox: React.FC = () => {
                     type="button"
                     onClick={() => handleCreateRoom(searchQuery)}
                     disabled={isCreatingRoom}
-                    className="px-3.5 py-2 rounded-xl bg-indigo-600 hover:bg-indigo-700 disabled:opacity-50 text-white font-extrabold text-xs transition-all shadow-sm active:scale-95 cursor-pointer flex items-center justify-center gap-1.5 mx-auto"
+                    className="px-3.5 py-2 rounded-xl bg-blue-600 hover:bg-blue-700 disabled:opacity-50 text-white font-semibold text-xs transition-all shadow-sm active:scale-95 cursor-pointer flex items-center justify-center gap-1.5 mx-auto"
                   >
                     {isCreatingRoom ? <Loader size={14} className="animate-spin" /> : <UserPlus size={14} />}
                     <span>Mở chat mới với email này</span>
@@ -311,17 +311,17 @@ export const TeacherAdminChatInbox: React.FC = () => {
                     className={cn(
                       'p-4 transition-all cursor-pointer space-y-1 relative text-left border-l-4',
                       isSelected
-                        ? 'bg-card border-l-indigo-600 shadow-2xs'
+                        ? 'bg-card border-l-blue-600 shadow-2xs'
                         : 'hover:bg-card/60 border-l-transparent'
                     )}
                   >
                     <div className="flex items-center justify-between gap-2">
                       <div className="flex items-center gap-2 min-w-0">
-                        <div className="w-8 h-8 rounded-full bg-indigo-500/10 text-indigo-600 dark:text-indigo-400 font-black text-xs flex items-center justify-center shrink-0 border border-indigo-500/20">
+                        <div className="w-8 h-8 rounded-full bg-blue-500/10 text-blue-600 dark:text-blue-400 font-bold text-xs flex items-center justify-center shrink-0 border border-blue-500/20">
                           {(room.studentName || 'H').charAt(0).toUpperCase()}
                         </div>
                         <div className="min-w-0">
-                          <span className={cn('text-xs font-black block truncate', hasUnread ? 'text-indigo-600 dark:text-indigo-400' : 'text-foreground')}>
+                          <span className={cn('text-xs font-bold block truncate', hasUnread ? 'text-blue-600 dark:text-blue-400' : 'text-foreground')}>
                             {room.studentName || 'Học sinh'}
                           </span>
                           {room.studentEmail && (
@@ -334,7 +334,7 @@ export const TeacherAdminChatInbox: React.FC = () => {
 
                       {/* Unread Badge */}
                       {hasUnread && (
-                        <span className="px-2 py-0.5 text-[9px] font-black bg-rose-500 text-white rounded-full leading-none shadow-xs animate-pulse">
+                        <span className="px-2 py-0.5 text-[9px] font-bold bg-rose-500 text-white rounded-full leading-none shadow-xs animate-pulse">
                           {room.unreadCountAdmin} mới
                         </span>
                       )}
@@ -366,14 +366,14 @@ export const TeacherAdminChatInbox: React.FC = () => {
               {/* Selected Student Top Bar */}
               <div className="px-5 py-3.5 border-b border-border/40 flex items-center justify-between bg-slate-50/60 dark:bg-slate-900/60 shrink-0">
                 <div className="flex items-center gap-3">
-                  <div className="w-9 h-9 rounded-full bg-indigo-600 text-white font-black text-xs flex items-center justify-center shrink-0 shadow-xs">
+                  <div className="w-9 h-9 rounded-full bg-blue-600 text-white font-bold text-xs flex items-center justify-center shrink-0 shadow-xs">
                     {(selectedRoom.studentName || 'H').charAt(0).toUpperCase()}
                   </div>
                   <div>
-                    <h3 className="text-xs font-black text-foreground flex items-center gap-2">
+                    <h3 className="text-xs font-bold text-foreground flex items-center gap-2">
                       <span>{selectedRoom.studentName || 'Học sinh'}</span>
                       {selectedRoom.studentGrade && (
-                        <span className="px-2 py-0.2 rounded-md bg-secondary text-muted-foreground text-[9px] font-extrabold uppercase">
+                        <span className="px-2 py-0.2 rounded-md bg-secondary text-muted-foreground text-[9px] font-semibold uppercase">
                           Khối {selectedRoom.studentGrade.replace('grade', '')}
                         </span>
                       )}
@@ -392,7 +392,7 @@ export const TeacherAdminChatInbox: React.FC = () => {
               >
                 {loadingMessages ? (
                   <div className="py-12 text-center text-xs text-muted-foreground font-semibold flex items-center justify-center gap-2">
-                    <Loader className="w-4 h-4 animate-spin text-indigo-500" />
+                    <Loader className="w-4 h-4 animate-spin text-blue-500" />
                     <span>Đang tải tin nhắn...</span>
                   </div>
                 ) : messages.length === 0 ? (
@@ -408,7 +408,7 @@ export const TeacherAdminChatInbox: React.FC = () => {
                         className={cn('flex items-end gap-2.5', isAdmin ? 'justify-end' : 'justify-start')}
                       >
                         {!isAdmin && (
-                          <div className="w-7 h-7 rounded-full bg-emerald-500/10 text-emerald-600 dark:text-emerald-400 font-black text-[10px] flex items-center justify-center shrink-0 border border-emerald-500/20">
+                          <div className="w-7 h-7 rounded-full bg-emerald-500/10 text-emerald-600 dark:text-emerald-400 font-bold text-[10px] flex items-center justify-center shrink-0 border border-emerald-500/20">
                             <User size={12} />
                           </div>
                         )}
@@ -417,11 +417,11 @@ export const TeacherAdminChatInbox: React.FC = () => {
                           className={cn(
                             'max-w-[75%] px-4 py-2.5 rounded-2xl text-xs font-semibold leading-relaxed shadow-2xs whitespace-pre-wrap break-words',
                             isAdmin
-                              ? 'bg-indigo-600 text-white rounded-br-none'
+                              ? 'bg-blue-600 text-white rounded-br-none'
                               : 'bg-card text-foreground border border-border/60 rounded-bl-none font-medium'
                           )}
                         >
-                          <span className={cn('text-[9px] font-extrabold block mb-0.5', isAdmin ? 'text-indigo-200' : 'text-emerald-600 dark:text-emerald-400')}>
+                          <span className={cn('text-[9px] font-semibold block mb-0.5', isAdmin ? 'text-blue-200' : 'text-emerald-600 dark:text-emerald-400')}>
                             {isAdmin ? 'ezonthi (Admin)' : selectedRoom.studentName}
                           </span>
                           {msg.imageUrl && (
@@ -446,7 +446,7 @@ export const TeacherAdminChatInbox: React.FC = () => {
                         </div>
 
                         {isAdmin && (
-                          <div className="w-7 h-7 rounded-full bg-indigo-600 text-white font-black text-[10px] flex items-center justify-center shrink-0 shadow-2xs">
+                          <div className="w-7 h-7 rounded-full bg-blue-600 text-white font-bold text-[10px] flex items-center justify-center shrink-0 shadow-2xs">
                             AD
                           </div>
                         )}
@@ -458,7 +458,7 @@ export const TeacherAdminChatInbox: React.FC = () => {
 
               {/* Quick Reply Pills */}
               <div className="px-4 py-2 bg-secondary/30 border-t border-border/20 flex gap-2 overflow-x-auto scrollbar-none shrink-0">
-                <span className="text-[10px] font-black text-muted-foreground uppercase tracking-wider self-center shrink-0 flex items-center gap-1">
+                <span className="text-[10px] font-bold text-muted-foreground uppercase tracking-wider self-center shrink-0 flex items-center gap-1">
                   <Zap size={11} className="text-amber-500" /> Trả lời nhanh:
                 </span>
                 {QUICK_REPLIES.map((reply, rIdx) => (
@@ -466,7 +466,7 @@ export const TeacherAdminChatInbox: React.FC = () => {
                     key={rIdx}
                     type="button"
                     onClick={() => handleSend(reply)}
-                    className="px-3 py-1 rounded-full bg-card hover:bg-indigo-500/10 hover:text-indigo-600 text-foreground text-[10px] font-bold border border-border/40 whitespace-nowrap shrink-0 transition-colors cursor-pointer active:scale-95"
+                    className="px-3 py-1 rounded-full bg-card hover:bg-blue-500/10 hover:text-blue-600 text-foreground text-[10px] font-bold border border-border/40 whitespace-nowrap shrink-0 transition-colors cursor-pointer active:scale-95"
                   >
                     {reply}
                   </button>
@@ -477,7 +477,7 @@ export const TeacherAdminChatInbox: React.FC = () => {
               <div className="p-4 bg-card border-t border-border/40 shrink-0 space-y-2">
                 {/* Preview ảnh đính kèm */}
                 {imagePreviewUrl && (
-                  <div className="relative inline-block border border-indigo-500/30 rounded-xl overflow-hidden bg-slate-100 dark:bg-slate-900 p-1">
+                  <div className="relative inline-block border border-blue-500/30 rounded-xl overflow-hidden bg-slate-100 dark:bg-slate-900 p-1">
                     <img src={imagePreviewUrl} alt="Preview" className="h-16 w-auto object-cover rounded-lg" />
                     <button
                       type="button"
@@ -505,7 +505,7 @@ export const TeacherAdminChatInbox: React.FC = () => {
                     className={cn(
                       "p-2.5 rounded-2xl border transition-all cursor-pointer shrink-0",
                       selectedImage
-                        ? "bg-indigo-500/10 border-indigo-500 text-indigo-600 dark:text-indigo-400"
+                        ? "bg-blue-500/10 border-blue-500 text-blue-600 dark:text-blue-400"
                         : "bg-secondary/50 border-border/40 text-muted-foreground hover:text-foreground"
                     )}
                     title="Đính kèm hình ảnh"
@@ -520,7 +520,7 @@ export const TeacherAdminChatInbox: React.FC = () => {
                     onKeyDown={handleKeyDown}
                     onPaste={handlePaste}
                     placeholder={`Phản hồi cho ${selectedRoom.studentName}... (dán Ctrl+V để gửi ảnh)`}
-                    className="flex-1 px-4 py-2.5 bg-secondary/50 border border-border/40 rounded-2xl text-xs font-semibold focus:outline-none focus:border-indigo-500 text-foreground"
+                    className="flex-1 px-4 py-2.5 bg-secondary/50 border border-border/40 rounded-2xl text-xs font-semibold focus:outline-none focus:border-blue-500 text-foreground"
                     maxLength={500}
                   />
 
@@ -528,7 +528,7 @@ export const TeacherAdminChatInbox: React.FC = () => {
                     type="button"
                     onClick={() => handleSend()}
                     disabled={isSending || (!inputText.trim() && !selectedImage)}
-                    className="px-5 py-2.5 rounded-2xl bg-indigo-600 hover:bg-indigo-700 disabled:opacity-40 text-white font-black text-xs transition-all shadow-md active:scale-95 cursor-pointer flex items-center justify-center gap-1.5"
+                    className="px-5 py-2.5 rounded-2xl bg-blue-600 hover:bg-blue-700 disabled:opacity-40 text-white font-bold text-xs transition-all shadow-md active:scale-95 cursor-pointer flex items-center justify-center gap-1.5"
                   >
                     {isSending ? <Loader size={15} className="animate-spin" /> : <Send size={15} />}
                     <span>Gửi</span>
@@ -538,10 +538,10 @@ export const TeacherAdminChatInbox: React.FC = () => {
             </>
           ) : (
             <div className="flex-1 flex flex-col items-center justify-center text-center p-8 space-y-3">
-              <div className="w-14 h-14 rounded-full bg-indigo-500/10 text-indigo-600 dark:text-indigo-400 flex items-center justify-center font-black">
+              <div className="w-14 h-14 rounded-full bg-blue-500/10 text-blue-600 dark:text-blue-400 flex items-center justify-center font-bold">
                 <MessageSquare size={28} />
               </div>
-              <h3 className="text-sm font-black text-foreground">Chọn Một Học Sinh Để Trực Chat</h3>
+              <h3 className="text-sm font-bold text-foreground">Chọn Một Học Sinh Để Trực Chat</h3>
               <p className="text-xs text-muted-foreground font-medium max-w-sm">
                 Bấm vào học sinh bất kỳ ở cột bên trái để bắt đầu cuộc hội thoại trực tiếp.
               </p>

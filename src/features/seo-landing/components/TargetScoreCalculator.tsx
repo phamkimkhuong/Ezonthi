@@ -1,5 +1,5 @@
 import React, { useState } from 'react';
-import { Target, CheckCircle2, ArrowRight, Sparkles, BookOpen, Clock, AlertCircle } from 'lucide-react';
+import { Target, CheckCircle2, ArrowRight, BookOpen, Clock, AlertCircle } from 'lucide-react';
 import { Link } from 'react-router-dom';
 
 type SchoolTarget = 'top-public' | 'standard-public' | 'gifted';
@@ -274,19 +274,15 @@ export const TargetScoreCalculator: React.FC = () => {
 
   return (
     <section className="w-full py-12 md:py-16 reveal-on-scroll" aria-labelledby="target-calc-heading">
-      <div className="bento-card p-6 sm:p-10 lg:p-12 relative overflow-hidden bg-card/90">
-        
-        {/* Subtle decorative glow */}
-        <div className="absolute top-0 right-0 w-96 h-96 bg-primary/5 rounded-full blur-3xl pointer-events-none" aria-hidden="true" />
-
+      <div className="bento-card p-6 sm:p-10 lg:p-12 bg-card">
         {/* Section Header */}
         <div className="max-w-2xl mb-8 sm:mb-10 text-left">
           <div className="badge-capsule mb-3">
-            <Target size={14} className="text-primary animate-pulse" />
+            <Target size={14} className="text-primary" />
             <span>Cá Nhân Hóa Lộ Trình</span>
           </div>
-          <h2 id="target-calc-heading" className="text-2xl sm:text-3xl lg:text-4xl font-black tracking-tight text-foreground">
-            Tính toán khối lượng ôn tập <span className="gradient-text">theo mục tiêu điểm số</span>
+          <h2 id="target-calc-heading" className="text-2xl sm:text-3xl lg:text-4xl font-bold tracking-tight text-foreground">
+            Tính toán khối lượng ôn tập <span className="text-primary">theo mục tiêu điểm số</span>
           </h2>
           <p className="mt-2 text-xs sm:text-sm text-muted-foreground font-medium leading-relaxed">
             Chọn mục tiêu trường thi và điểm số bạn mong muốn để hệ thống phân tích khối lượng dạng bài, 
@@ -302,7 +298,7 @@ export const TargetScoreCalculator: React.FC = () => {
             
             {/* Control 1: Trường mục tiêu */}
             <div>
-              <label className="text-xs font-black uppercase tracking-wider text-muted-foreground block mb-2.5">
+              <label className="text-xs font-bold uppercase tracking-wider text-muted-foreground block mb-2.5">
                 1. Mục tiêu trường THPT dự thi
               </label>
               <div className="grid grid-cols-1 sm:grid-cols-3 gap-2.5">
@@ -321,7 +317,7 @@ export const TargetScoreCalculator: React.FC = () => {
                         : 'border-border bg-secondary/40 hover:bg-secondary/70'
                     }`}
                   >
-                    <p className="text-xs font-black text-foreground">{item.title}</p>
+                    <p className="text-xs font-bold text-foreground">{item.title}</p>
                     <p className="text-[10px] text-muted-foreground mt-1 line-clamp-1">{item.desc}</p>
                   </button>
                 ))}
@@ -330,7 +326,7 @@ export const TargetScoreCalculator: React.FC = () => {
 
             {/* Control 2: Điểm số mục tiêu */}
             <div>
-              <label className="text-xs font-black uppercase tracking-wider text-muted-foreground block mb-2.5">
+              <label className="text-xs font-bold uppercase tracking-wider text-muted-foreground block mb-2.5">
                 2. Điểm số mục tiêu mong muốn
               </label>
               <div className="grid grid-cols-4 gap-2.5">
@@ -341,8 +337,8 @@ export const TargetScoreCalculator: React.FC = () => {
                     onClick={() => setScore(val)}
                     className={`py-3 px-2 rounded-2xl border text-center transition-all cursor-pointer ${
                       score === val
-                        ? 'border-primary bg-primary text-primary-foreground font-black shadow-md'
-                        : 'border-border bg-secondary/40 hover:bg-secondary/70 text-foreground font-extrabold'
+                        ? 'border-primary bg-primary text-primary-foreground font-bold shadow-md'
+                        : 'border-border bg-secondary/40 hover:bg-secondary/70 text-foreground font-semibold'
                     }`}
                   >
                     <span className="text-base sm:text-lg block">{val}+</span>
@@ -356,7 +352,7 @@ export const TargetScoreCalculator: React.FC = () => {
 
             {/* Control 3: Môn học */}
             <div>
-              <label className="text-xs font-black uppercase tracking-wider text-muted-foreground block mb-2.5">
+              <label className="text-xs font-bold uppercase tracking-wider text-muted-foreground block mb-2.5">
                 3. Môn học phân tích trọng tâm
               </label>
               <div className="grid grid-cols-2 gap-2.5">
@@ -365,7 +361,7 @@ export const TargetScoreCalculator: React.FC = () => {
                   onClick={() => setSubject('math')}
                   className={`p-3 rounded-2xl border text-center transition-all cursor-pointer ${
                     subject === 'math'
-                      ? 'border-blue-500/40 bg-blue-500/10 text-blue-600 dark:text-blue-400 font-black ring-1 ring-blue-500/30'
+                      ? 'border-blue-500/40 bg-blue-500/10 text-blue-600 dark:text-blue-400 font-bold ring-1 ring-blue-500/30'
                       : 'border-border bg-secondary/40 hover:bg-secondary/70 text-foreground font-bold'
                   }`}
                 >
@@ -376,7 +372,7 @@ export const TargetScoreCalculator: React.FC = () => {
                   onClick={() => setSubject('english')}
                   className={`p-3 rounded-2xl border text-center transition-all cursor-pointer ${
                     subject === 'english'
-                      ? 'border-amber-500/40 bg-amber-500/10 text-amber-600 dark:text-amber-400 font-black ring-1 ring-amber-500/30'
+                      ? 'border-amber-500/40 bg-amber-500/10 text-amber-600 dark:text-amber-400 font-bold ring-1 ring-amber-500/30'
                       : 'border-border bg-secondary/40 hover:bg-secondary/70 text-foreground font-bold'
                   }`}
                 >
@@ -388,14 +384,14 @@ export const TargetScoreCalculator: React.FC = () => {
           </div>
 
           {/* RIGHT: DYNAMIC RESULT CARD (5 columns) */}
-          <div className="lg:col-span-5 spotlight-card island-nav p-6 sm:p-7 rounded-3xl shadow-xl border border-primary/20 space-y-5 text-left animate-in fade-in duration-300">
+          <div className="lg:col-span-5 bg-background p-6 sm:p-7 rounded-xl border border-primary/25 space-y-5 text-left animate-in fade-in duration-300">
             
             {/* Header Badge */}
             <div className="flex items-center justify-between">
-              <span className="text-xs font-black uppercase tracking-wider text-primary flex items-center gap-1.5">
-                <Sparkles size={14} /> Lộ Trình Khuyến Nghị
+              <span className="text-xs font-semibold uppercase tracking-wider text-primary flex items-center gap-1.5">
+                <Target size={14} /> Lộ Trình Khuyến Nghị
               </span>
-              <span className="text-[11px] font-black px-2.5 py-0.5 rounded-full bg-emerald-500/10 text-emerald-600 dark:text-emerald-400 border border-emerald-500/20">
+              <span className="text-[11px] font-semibold px-2.5 py-0.5 rounded-md bg-emerald-500/10 text-emerald-700 dark:text-emerald-400 border border-emerald-500/20 tabular-nums">
                 {result.successRate} Đỗ Mục Tiêu
               </span>
             </div>
@@ -406,7 +402,7 @@ export const TargetScoreCalculator: React.FC = () => {
                 <p className="text-[11px] font-bold text-muted-foreground flex items-center gap-1">
                   <BookOpen size={12} className="text-primary" /> Khối lượng
                 </p>
-                <p className="text-xl sm:text-2xl font-black text-foreground mt-1">
+                <p className="text-xl sm:text-2xl font-bold text-foreground mt-1">
                   {result.topicsCount}<span className="text-sm font-semibold text-muted-foreground">/{result.totalTopics}</span>
                 </p>
                 <p className="text-[10px] text-muted-foreground font-medium">Dạng bài trọng tâm</p>
@@ -416,7 +412,7 @@ export const TargetScoreCalculator: React.FC = () => {
                 <p className="text-[11px] font-bold text-muted-foreground flex items-center gap-1">
                   <Clock size={12} className="text-amber-500" /> Cam kết học
                 </p>
-                <p className="text-xl sm:text-2xl font-black text-foreground mt-1">
+                <p className="text-xl sm:text-2xl font-bold text-foreground mt-1">
                   {result.studyMinutes}<span className="text-sm font-semibold text-muted-foreground">p/ngày</span>
                 </p>
                 <p className="text-[10px] text-muted-foreground font-medium">Trong {result.weeksDuration} tuần ôn tập</p>
@@ -425,7 +421,7 @@ export const TargetScoreCalculator: React.FC = () => {
 
             {/* Focus Topics List */}
             <div className="space-y-2 pt-1">
-              <p className="text-xs font-black text-foreground uppercase tracking-wider">
+              <p className="text-xs font-bold text-foreground uppercase tracking-wider">
                 Chuyên đề quyết định điểm số:
               </p>
               <div className="space-y-1.5">
@@ -442,7 +438,7 @@ export const TargetScoreCalculator: React.FC = () => {
             <div className="p-3 rounded-xl bg-amber-500/10 border border-amber-500/20 flex items-start gap-2 text-xs text-foreground">
               <AlertCircle size={14} className="text-amber-600 dark:text-amber-400 shrink-0 mt-0.5" />
               <p className="text-[11px] leading-relaxed">
-                <strong className="font-extrabold text-amber-700 dark:text-amber-300">Bẫy điểm thi: </strong>
+                <strong className="font-semibold text-amber-700 dark:text-amber-300">Bẫy điểm thi: </strong>
                 {result.riskNote}
               </p>
             </div>
@@ -451,7 +447,7 @@ export const TargetScoreCalculator: React.FC = () => {
             <div className="pt-2">
               <Link
                 to="/app/grade9/math/roadmap/"
-                className="btn-shimmer w-full inline-flex items-center justify-center gap-2 rounded-2xl bg-primary py-3 px-5 text-sm font-black text-primary-foreground shadow-lg shadow-primary/25 active:scale-95 transition-all"
+                className="w-full inline-flex items-center justify-center gap-2 rounded-lg bg-primary hover:bg-primary/90 py-3 px-5 text-sm font-semibold text-primary-foreground transition-colors"
               >
                 <span>Bắt đầu lộ trình này ngay</span>
                 <ArrowRight size={16} />

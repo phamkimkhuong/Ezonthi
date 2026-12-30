@@ -44,7 +44,7 @@ export const QuickLookupPopover: React.FC = () => {
       <div className="flex items-start justify-between gap-2 border-b border-slate-100 dark:border-slate-800 pb-2">
         <div>
           <div className="flex items-center gap-2">
-            <span className="font-extrabold text-base text-slate-900 dark:text-white">
+            <span className="font-semibold text-base text-slate-900 dark:text-white">
               {popoverWord ? popoverWord.entry_word : searchedTerm}
             </span>
             {firstDefinition?.part_of_speech && (

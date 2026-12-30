@@ -1,5 +1,5 @@
 import React from 'react';
-import { ArrowRight, FileCheck2, GraduationCap, Sparkles } from 'lucide-react';
+import { ArrowRight, FileCheck2, GraduationCap } from 'lucide-react';
 import { Link } from 'react-router-dom';
 import type { SeoLandingPageConfig } from '@/seo/landingPages';
 import { GRADE_CATALOG, type GradeCatalogEntry } from '../data/catalogData';
@@ -25,7 +25,7 @@ export const GradeHubView: React.FC<GradeHubViewProps> = ({ page, gradeEntry }) 
                 <GraduationCap size={14} className="text-primary" />
                 <span>{page.eyebrow}</span>
               </div>
-              <h1 className="text-3xl sm:text-4xl lg:text-5xl font-black tracking-[-0.03em] text-foreground leading-[1.15]">
+              <h1 className="text-3xl sm:text-4xl lg:text-5xl font-bold tracking-[-0.03em] text-foreground leading-[1.15]">
                 {page.h1}
               </h1>
               <p className="text-sm sm:text-base text-muted-foreground font-medium leading-relaxed max-w-2xl">
@@ -36,7 +36,7 @@ export const GradeHubView: React.FC<GradeHubViewProps> = ({ page, gradeEntry }) 
             <div className="flex flex-wrap items-center gap-2.5 shrink-0">
               <Link
                 to={defaultRoadmapHref}
-                className="btn-shimmer inline-flex items-center gap-2 rounded-full bg-primary px-6 py-3 text-sm font-black text-primary-foreground shadow-md shadow-primary/20"
+                className="inline-flex items-center gap-2 rounded-lg bg-primary hover:bg-primary/90 px-5 py-2.5 text-sm font-semibold text-primary-foreground transition-colors"
               >
                 <span>Vào học ngay</span>
                 <ArrowRight size={16} />
@@ -44,7 +44,7 @@ export const GradeHubView: React.FC<GradeHubViewProps> = ({ page, gradeEntry }) 
               {gradeEntry.examCatalogHref && gradeEntry.totalRealExams > 0 && (
                 <Link
                   to={gradeEntry.examCatalogHref}
-                  className="inline-flex items-center gap-2 rounded-full border border-emerald-500/30 bg-emerald-500/10 hover:bg-emerald-500/15 px-5 py-3 text-sm font-bold text-emerald-700 dark:text-emerald-300 transition-colors"
+                  className="inline-flex items-center gap-2 rounded-lg border border-emerald-600/30 bg-emerald-50 dark:bg-emerald-950/30 hover:bg-emerald-100/70 dark:hover:bg-emerald-950/50 px-5 py-2.5 text-sm font-semibold text-emerald-700 dark:text-emerald-300 transition-colors"
                 >
                   <FileCheck2 size={16} />
                   <span>{gradeEntry.totalRealExams} đề thi thật</span>
@@ -62,7 +62,7 @@ export const GradeHubView: React.FC<GradeHubViewProps> = ({ page, gradeEntry }) 
                 <Link
                   key={entry.grade}
                   to={entry.hubHref}
-                  className={`px-3.5 py-1.5 rounded-full text-xs font-extrabold transition-all border ${
+                  className={`px-3.5 py-1.5 rounded-full text-xs font-semibold transition-all border ${
                     active
                       ? 'bg-primary text-primary-foreground border-primary shadow-2xs'
                       : 'bg-card text-muted-foreground hover:text-foreground border-border/80 hover:border-border'
@@ -94,7 +94,7 @@ export const GradeHubView: React.FC<GradeHubViewProps> = ({ page, gradeEntry }) 
                   </div>
 
                   <Link to={sub.href} className="block mt-4">
-                    <h2 className="text-lg sm:text-xl font-black text-foreground group-hover:text-primary transition-colors">
+                    <h2 className="text-lg sm:text-xl font-bold text-foreground group-hover:text-primary transition-colors">
                       {sub.name}
                     </h2>
                   </Link>
@@ -109,7 +109,7 @@ export const GradeHubView: React.FC<GradeHubViewProps> = ({ page, gradeEntry }) 
                 <div className="mt-5 pt-4 border-t border-border/80 flex items-center gap-2">
                   <Link
                     to={sub.roadmapHref}
-                    className="flex-1 inline-flex items-center justify-center gap-1.5 rounded-xl bg-primary hover:bg-primary/90 text-primary-foreground px-3.5 py-2.5 text-xs font-extrabold transition-colors"
+                    className="flex-1 inline-flex items-center justify-center gap-1.5 rounded-xl bg-primary hover:bg-primary/90 text-primary-foreground px-3.5 py-2.5 text-xs font-semibold transition-colors"
                   >
                     <span>Vào lộ trình</span>
                     <ArrowRight size={13} />
@@ -133,10 +133,10 @@ export const GradeHubView: React.FC<GradeHubViewProps> = ({ page, gradeEntry }) 
         {gradeEntry.examCatalogHref && gradeEntry.totalRealExams > 0 && (
           <section className="rounded-2xl border border-emerald-500/25 bg-emerald-500/[0.06] p-6 sm:p-8 flex flex-col sm:flex-row sm:items-center justify-between gap-5">
             <div className="space-y-1.5">
-              <div className="inline-flex items-center gap-1.5 text-xs font-black uppercase tracking-wider text-emerald-700 dark:text-emerald-300">
-                <Sparkles size={13} /> Ngân hàng đề kiểm chứng từ nguồn thật
+              <div className="inline-flex items-center gap-1.5 text-xs font-semibold uppercase tracking-wider text-emerald-700 dark:text-emerald-300">
+                <FileCheck2 size={14} /> Ngân hàng đề kiểm chứng từ nguồn thật
               </div>
-              <h2 className="text-xl sm:text-2xl font-black text-foreground">
+              <h2 className="text-xl sm:text-2xl font-bold text-foreground">
                 {gradeEntry.totalRealExams} đề thi thật {gradeEntry.shortLabel} ({gradeEntry.totalRealQuestions.toLocaleString('vi-VN')} câu hỏi)
               </h2>
               <p className="text-xs sm:text-sm text-muted-foreground font-medium">
@@ -145,7 +145,7 @@ export const GradeHubView: React.FC<GradeHubViewProps> = ({ page, gradeEntry }) 
             </div>
             <Link
               to={gradeEntry.examCatalogHref}
-              className="inline-flex items-center justify-center gap-2 rounded-full bg-emerald-600 hover:bg-emerald-700 text-white px-6 py-3 text-xs sm:text-sm font-black shadow-sm transition-colors shrink-0"
+              className="inline-flex items-center justify-center gap-2 rounded-full bg-emerald-600 hover:bg-emerald-700 text-white px-6 py-3 text-xs sm:text-sm font-bold shadow-sm transition-colors shrink-0"
             >
               <span>Duyệt toàn bộ đề thật</span>
               <ArrowRight size={15} />

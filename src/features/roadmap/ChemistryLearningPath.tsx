@@ -46,11 +46,11 @@ export const ChemistryLearningPath: React.FC<ChemistryLearningPathProps> = ({ to
             <div className="flex items-start gap-3 min-w-0">
               <Icon size={20} className={cn('mt-0.5 shrink-0', status.state === 'mastered' ? 'text-emerald-500' : 'text-primary')} aria-hidden="true" />
               <div>
-                <h4 className="text-sm font-extrabold text-foreground leading-snug"><LatexRenderer text={status.outcome.title} /></h4>
+                <h4 className="text-sm font-semibold text-foreground leading-snug"><LatexRenderer text={status.outcome.title} /></h4>
                 <div className="text-xs text-muted-foreground leading-relaxed mt-1"><LatexRenderer text={status.outcome.description} /></div>
               </div>
             </div>
-            <span className={cn('shrink-0 text-[10px] font-black px-2 py-1 rounded-lg border', meta.classes)}>{meta.label}</span>
+            <span className={cn('shrink-0 text-[10px] font-bold px-2 py-1 rounded-lg border', meta.classes)}>{meta.label}</span>
           </div>
 
           <div className="flex flex-wrap gap-2 text-[10px] font-bold text-muted-foreground">
@@ -66,7 +66,7 @@ export const ChemistryLearningPath: React.FC<ChemistryLearningPathProps> = ({ to
           )}
 
           {actionable && (
-            <button type="button" onClick={() => openOutcome(status)} className="min-h-11 w-full flex items-center justify-center gap-2 rounded-xl bg-primary/10 hover:bg-primary/15 text-primary text-xs font-extrabold transition-colors cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary">
+            <button type="button" onClick={() => openOutcome(status)} className="min-h-11 w-full flex items-center justify-center gap-2 rounded-xl bg-primary/10 hover:bg-primary/15 text-primary text-xs font-semibold transition-colors cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary">
               {status.state === 'in_progress' ? 'Tiếp tục học' : status.state === 'mastered' ? 'Ôn lại' : 'Bắt đầu học'} <ArrowRight size={14} />
             </button>
           )}
@@ -78,11 +78,11 @@ export const ChemistryLearningPath: React.FC<ChemistryLearningPathProps> = ({ to
   return (
     <div className="space-y-10 max-w-5xl mx-auto pb-12">
       <header className="space-y-4">
-        <div className="inline-flex items-center gap-2 text-xs font-black text-teal-700 dark:text-teal-300 bg-teal-500/10 border border-teal-500/20 px-3 py-1.5 rounded-full">
+        <div className="inline-flex items-center gap-2 text-xs font-bold text-teal-700 dark:text-teal-300 bg-teal-500/10 border border-teal-500/20 px-3 py-1.5 rounded-full">
           <FlaskConical size={15} /> LÀM CHỦ HÓA HỌC 10
         </div>
         <div>
-          <h1 className="text-3xl md:text-4xl font-black text-foreground tracking-tight">Lộ trình học theo năng lực</h1>
+          <h1 className="text-3xl md:text-4xl font-bold text-foreground tracking-tight">Lộ trình học theo năng lực</h1>
           <p className="text-sm text-muted-foreground leading-relaxed max-w-3xl mt-2">Hệ thống dùng kết quả luyện tập để đề xuất đúng kiến thức tiếp theo. Bài cầu nối chỉ xuất hiện khi bạn cần củng cố nền tảng, không làm chậm lộ trình chính.</p>
         </div>
       </header>
@@ -90,28 +90,28 @@ export const ChemistryLearningPath: React.FC<ChemistryLearningPathProps> = ({ to
       <section className="grid md:grid-cols-[1.5fr_1fr] gap-4" aria-label="Tổng quan lộ trình">
         <Card className="border-primary/20 bg-gradient-to-br from-primary/10 to-teal-500/5 rounded-2xl">
           <CardContent className="p-6 space-y-4">
-            <div className="flex items-center gap-2 text-xs font-black text-primary"><BookOpenCheck size={17} /> BÀI NÊN HỌC TIẾP</div>
+            <div className="flex items-center gap-2 text-xs font-bold text-primary"><BookOpenCheck size={17} /> BÀI NÊN HỌC TIẾP</div>
             {recommended ? (
               <>
-                <div><h2 className="text-xl font-black text-foreground"><LatexRenderer text={recommended.outcome.title} /></h2><div className="text-xs text-muted-foreground leading-relaxed mt-1"><LatexRenderer text={recommended.outcome.description} /></div></div>
+                <div><h2 className="text-xl font-bold text-foreground"><LatexRenderer text={recommended.outcome.title} /></h2><div className="text-xs text-muted-foreground leading-relaxed mt-1"><LatexRenderer text={recommended.outcome.description} /></div></div>
                 {recommended.outcome.questionTypeIds.length > 0 ? (
-                  <button type="button" onClick={() => openOutcome(recommended)} className="min-h-11 inline-flex items-center gap-2 rounded-xl bg-primary text-primary-foreground px-5 text-xs font-black cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2">Học tiếp ngay <ArrowRight size={15} /></button>
+                  <button type="button" onClick={() => openOutcome(recommended)} className="min-h-11 inline-flex items-center gap-2 rounded-xl bg-primary text-primary-foreground px-5 text-xs font-bold cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2">Học tiếp ngay <ArrowRight size={15} /></button>
                 ) : <p className="text-xs font-bold text-amber-700 dark:text-amber-300">Học liệu nhập môn đang được biên soạn; bạn có thể bắt đầu từ phần Cấu tạo nguyên tử bên dưới.</p>}
               </>
             ) : <p className="text-sm font-bold text-emerald-700 dark:text-emerald-300">Bạn đã hoàn thành toàn bộ nội dung cốt lõi hiện có.</p>}
           </CardContent>
         </Card>
-        <Card className="rounded-2xl border-border/60"><CardContent className="p-6"><div className="text-3xl font-black text-foreground">{masteredCore}/{coreStatuses.length}</div><p className="text-xs font-bold text-muted-foreground mt-1">outcome cốt lõi đã làm chủ</p><div className="h-2 bg-muted rounded-full overflow-hidden mt-4"><div className="h-full bg-emerald-500 rounded-full" style={{ width: `${coreStatuses.length ? masteredCore / coreStatuses.length * 100 : 0}%` }} /></div></CardContent></Card>
+        <Card className="rounded-2xl border-border/60"><CardContent className="p-6"><div className="text-3xl font-bold text-foreground">{masteredCore}/{coreStatuses.length}</div><p className="text-xs font-bold text-muted-foreground mt-1">outcome cốt lõi đã làm chủ</p><div className="h-2 bg-muted rounded-full overflow-hidden mt-4"><div className="h-full bg-emerald-500 rounded-full" style={{ width: `${coreStatuses.length ? masteredCore / coreStatuses.length * 100 : 0}%` }} /></div></CardContent></Card>
       </section>
 
       {topics.map(topic => {
         const topicStatuses = coreStatuses.filter(item => item.outcome.topicId === topic.id);
         if (topicStatuses.length === 0) return null;
-        return <section key={topic.id} className="space-y-4"><div><h2 className="text-xl font-black text-foreground">{topic.name.replace(' & Cầu nối', '')}</h2><p className="text-xs text-muted-foreground mt-1">Học theo thứ tự tiền đề; outcome bị khóa luôn hiển thị rõ lý do.</p></div><div className="grid md:grid-cols-2 gap-4">{topicStatuses.map(renderOutcome)}</div></section>;
+        return <section key={topic.id} className="space-y-4"><div><h2 className="text-xl font-bold text-foreground">{topic.name.replace(' & Cầu nối', '')}</h2><p className="text-xs text-muted-foreground mt-1">Học theo thứ tự tiền đề; outcome bị khóa luôn hiển thị rõ lý do.</p></div><div className="grid md:grid-cols-2 gap-4">{topicStatuses.map(renderOutcome)}</div></section>;
       })}
 
       <section className="space-y-4 rounded-3xl border border-amber-500/20 bg-amber-500/5 p-5 md:p-6">
-        <div className="flex items-start gap-3"><Wrench size={21} className="text-amber-600 shrink-0" /><div><h2 className="text-lg font-black text-foreground">Kho bài bổ trợ THCS</h2><p className="text-xs text-muted-foreground leading-relaxed mt-1">Không bắt buộc học tuần tự. Chỉ mở bài phù hợp khi chẩn đoán hoặc bài học mới phát hiện lỗ hổng.</p></div></div>
+        <div className="flex items-start gap-3"><Wrench size={21} className="text-amber-600 shrink-0" /><div><h2 className="text-lg font-bold text-foreground">Kho bài bổ trợ THCS</h2><p className="text-xs text-muted-foreground leading-relaxed mt-1">Không bắt buộc học tuần tự. Chỉ mở bài phù hợp khi chẩn đoán hoặc bài học mới phát hiện lỗ hổng.</p></div></div>
         <div className="grid md:grid-cols-2 gap-4">{bridgeStatuses.map(renderOutcome)}</div>
       </section>
     </div>

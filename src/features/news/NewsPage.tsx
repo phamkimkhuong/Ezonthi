@@ -17,7 +17,7 @@ import { cn } from '../../utils/cn';
 
 const CATEGORY_BADGES: Record<string, { label: string; bg: string; icon: string }> = {
   feature: { label: 'TÍNH NĂNG MỚI', bg: 'bg-emerald-500/10 text-emerald-600 dark:text-emerald-400 border-emerald-500/20', icon: '🚀' },
-  exam_update: { label: 'CẬP NHẬT ĐỀ THI', bg: 'bg-indigo-500/10 text-indigo-600 dark:text-indigo-400 border-indigo-500/20', icon: '📚' },
+  exam_update: { label: 'CẬP NHẬT ĐỀ THI', bg: 'bg-blue-500/10 text-blue-600 dark:text-blue-400 border-blue-500/20', icon: '📚' },
   guide: { label: 'HƯỚNG DẪN HỌC', bg: 'bg-amber-500/10 text-amber-600 dark:text-amber-400 border-amber-500/20', icon: '💡' },
   general: { label: 'THÔNG BÁO CHUNG', bg: 'bg-sky-500/10 text-sky-600 dark:text-sky-400 border-sky-500/20', icon: '📢' },
 };
@@ -113,13 +113,13 @@ export const NewsPage: React.FC = () => {
       {/* Header Bar */}
       <div className="flex items-center justify-between gap-4 bg-card/60 p-5 rounded-3xl border border-border/40 shadow-xs">
         <div className="flex items-center gap-3.5">
-          <div className="w-12 h-12 rounded-2xl bg-emerald-500/10 text-emerald-600 dark:text-emerald-400 flex items-center justify-center font-black text-lg border border-emerald-500/20 shadow-xs shrink-0">
+          <div className="w-12 h-12 rounded-2xl bg-emerald-500/10 text-emerald-600 dark:text-emerald-400 flex items-center justify-center font-bold text-lg border border-emerald-500/20 shadow-xs shrink-0">
             <Megaphone size={24} />
           </div>
           <div>
-            <h1 className="text-xl font-black text-foreground flex items-center gap-2">
+            <h1 className="text-xl font-bold text-foreground flex items-center gap-2">
               <span>Bảng Tin Thông Báo</span>
-              <span className="px-2.5 py-0.5 rounded-full bg-emerald-500 text-white text-[10px] font-black uppercase tracking-wider shadow-xs">
+              <span className="px-2.5 py-0.5 rounded-full bg-emerald-500 text-white text-[10px] font-bold uppercase tracking-wider shadow-xs">
                 Official
               </span>
             </h1>
@@ -176,10 +176,10 @@ export const NewsPage: React.FC = () => {
                       </div>
                       <div>
                         <div className="flex items-center gap-1.5">
-                          <span className="text-xs font-black text-foreground block tracking-tight">
+                          <span className="text-xs font-bold text-foreground block tracking-tight">
                             ezonthi
                           </span>
-                          <span className="inline-flex items-center gap-0.5 px-1.5 py-0.2 rounded-full bg-emerald-500/15 text-emerald-600 dark:text-emerald-400 text-[9px] font-black border border-emerald-500/20">
+                          <span className="inline-flex items-center gap-0.5 px-1.5 py-0.2 rounded-full bg-emerald-500/15 text-emerald-600 dark:text-emerald-400 text-[9px] font-bold border border-emerald-500/20">
                             Official
                           </span>
                         </div>
@@ -191,7 +191,7 @@ export const NewsPage: React.FC = () => {
                     </div>
 
                     <div className="flex items-center gap-2">
-                      <span className={cn('px-2.5 py-0.5 rounded-full text-[9px] font-black border uppercase tracking-wider', catBadge.bg)}>
+                      <span className={cn('px-2.5 py-0.5 rounded-full text-[9px] font-bold border uppercase tracking-wider', catBadge.bg)}>
                         {catBadge.icon} {catBadge.label}
                       </span>
                       <button
@@ -208,7 +208,7 @@ export const NewsPage: React.FC = () => {
                   </div>
 
                   {/* Post Title */}
-                  <h2 className="text-base font-black text-foreground uppercase tracking-wide group-hover:text-emerald-600 dark:group-hover:text-emerald-400 transition-colors pt-1">
+                  <h2 className="text-base font-bold text-foreground uppercase tracking-wide group-hover:text-emerald-600 dark:group-hover:text-emerald-400 transition-colors pt-1">
                     {post.title}
                   </h2>
 
@@ -230,7 +230,7 @@ export const NewsPage: React.FC = () => {
                       // Format headers and bullet points nicely
                       if (trimmed.startsWith('###') || trimmed.startsWith('##')) {
                         return (
-                          <h3 key={pIdx} className="text-xs font-black text-foreground uppercase tracking-wide text-emerald-600 dark:text-emerald-400 pt-2">
+                          <h3 key={pIdx} className="text-xs font-bold text-foreground uppercase tracking-wide text-emerald-600 dark:text-emerald-400 pt-2">
                             {trimmed.replace(/^#+\s*/, '')}
                           </h3>
                         );
@@ -249,7 +249,7 @@ export const NewsPage: React.FC = () => {
                 )}
 
                 {/* Card Footer Actions */}
-                <div className="px-5 py-3 bg-secondary/30 border-t border-border/20 flex items-center justify-end text-xs font-extrabold text-muted-foreground">
+                <div className="px-5 py-3 bg-secondary/30 border-t border-border/20 flex items-center justify-end text-xs font-semibold text-muted-foreground">
                   <button
                     type="button"
                     onClick={(e) => {

@@ -168,9 +168,9 @@ export const TeacherAiStatistics: React.FC = () => {
     "tutor": "bg-amber-100 text-amber-700 dark:bg-amber-950/40 dark:text-amber-400",
     "rewrite": "bg-blue-100 text-blue-700 dark:bg-blue-950/40 dark:text-blue-400",
     "summary": "bg-slate-100 text-slate-700 dark:bg-slate-900/40 dark:text-slate-400",
-    "diagnose": "bg-indigo-100 text-indigo-700 dark:bg-indigo-950/40 dark:text-indigo-400",
+    "diagnose": "bg-blue-100 text-blue-700 dark:bg-blue-950/40 dark:text-blue-400",
     "consolidate": "bg-rose-100 text-rose-700 dark:bg-rose-950/40 dark:text-rose-400",
-    "proof_grading": "bg-purple-100 text-purple-700 dark:bg-purple-950/40 dark:text-purple-400"
+    "proof_grading": "bg-teal-100 text-teal-700 dark:bg-teal-950/40 dark:text-teal-400"
   };
 
   const typeMapNames: Record<string, string> = {
@@ -204,7 +204,7 @@ export const TeacherAiStatistics: React.FC = () => {
             </div>
             <div>
               <p className="text-[8px] font-bold text-muted-foreground uppercase leading-none mb-1">Tổng lượt gọi AI (7 ngày)</p>
-              <h4 className="text-sm font-black text-foreground">{metrics.totalCalls.toLocaleString()}</h4>
+              <h4 className="text-sm font-bold text-foreground">{metrics.totalCalls.toLocaleString()}</h4>
             </div>
           </CardContent>
         </Card>
@@ -216,7 +216,7 @@ export const TeacherAiStatistics: React.FC = () => {
             </div>
             <div>
               <p className="text-[8px] font-bold text-muted-foreground uppercase leading-none mb-1">Tổng token gọi (7 ngày)</p>
-              <h4 className="text-sm font-black text-foreground">{metrics.totalAll.toLocaleString()}</h4>
+              <h4 className="text-sm font-bold text-foreground">{metrics.totalAll.toLocaleString()}</h4>
             </div>
           </CardContent>
         </Card>
@@ -228,19 +228,19 @@ export const TeacherAiStatistics: React.FC = () => {
             </div>
             <div>
               <p className="text-[8px] font-bold text-muted-foreground uppercase leading-none mb-1">Token tb / Request</p>
-              <h4 className="text-sm font-black text-foreground">{metrics.avgTokens.toLocaleString()}</h4>
+              <h4 className="text-sm font-bold text-foreground">{metrics.avgTokens.toLocaleString()}</h4>
             </div>
           </CardContent>
         </Card>
 
         <Card className="border-border/50 bg-card shadow-sm">
           <CardContent className="p-4 flex items-center gap-3">
-            <div className="w-10 h-10 rounded-xl bg-purple-500/10 text-purple-600 flex items-center justify-center font-bold">
+            <div className="w-10 h-10 rounded-xl bg-teal-500/10 text-teal-600 flex items-center justify-center font-bold">
               <Award size={20} />
             </div>
             <div>
               <p className="text-[8px] font-bold text-muted-foreground uppercase leading-none mb-1">Ước tính chi phí (7 ngày)</p>
-              <h4 className="text-sm font-black text-foreground">{metrics.costVND.toLocaleString()} VNĐ</h4>
+              <h4 className="text-sm font-bold text-foreground">{metrics.costVND.toLocaleString()} VNĐ</h4>
             </div>
           </CardContent>
         </Card>
@@ -251,7 +251,7 @@ export const TeacherAiStatistics: React.FC = () => {
         {/* Biểu đồ xu hướng */}
         <Card className="border-border/50 bg-card shadow-sm">
           <CardHeader className="p-4 border-b border-border/20">
-            <CardTitle className="text-foreground text-xs font-black">📈 Xu hướng Token & Lượt gọi (7 ngày qua)</CardTitle>
+            <CardTitle className="text-foreground text-xs font-bold">📈 Xu hướng Token & Lượt gọi (7 ngày qua)</CardTitle>
           </CardHeader>
           <CardContent className="p-4 h-64">
             {dailyData.length === 0 ? (
@@ -277,7 +277,7 @@ export const TeacherAiStatistics: React.FC = () => {
         {/* Biểu đồ phân bổ tác vụ */}
         <Card className="border-border/50 bg-card shadow-sm">
           <CardHeader className="p-4 border-b border-border/20">
-            <CardTitle className="text-foreground text-xs font-black">🍕 Phân bổ lượng gọi theo Tác vụ (7 ngày qua)</CardTitle>
+            <CardTitle className="text-foreground text-xs font-bold">🍕 Phân bổ lượng gọi theo Tác vụ (7 ngày qua)</CardTitle>
           </CardHeader>
           <CardContent className="p-4 flex flex-col sm:flex-row items-center justify-center gap-6">
             {taskData.length === 0 ? (
@@ -326,7 +326,7 @@ export const TeacherAiStatistics: React.FC = () => {
           {/* Top 5 Users */}
           <Card className="border-border/50 bg-card shadow-sm">
             <CardHeader className="p-4 border-b border-border/20">
-              <CardTitle className="text-foreground text-xs font-black">🏆 Top 5 Học sinh dùng AI nhiều nhất (7 ngày qua)</CardTitle>
+              <CardTitle className="text-foreground text-xs font-bold">🏆 Top 5 Học sinh dùng AI nhiều nhất (7 ngày qua)</CardTitle>
             </CardHeader>
             <CardContent className="p-4 h-48">
               {topUsersData.length === 0 ? (
@@ -347,7 +347,7 @@ export const TeacherAiStatistics: React.FC = () => {
           {/* Phân bổ theo dòng Model */}
           <Card className="border-border/50 bg-card shadow-sm">
             <CardHeader className="p-4 border-b border-border/20">
-              <CardTitle className="text-foreground text-xs font-black">🤖 Phân bổ cuộc gọi theo Dòng Model</CardTitle>
+              <CardTitle className="text-foreground text-xs font-bold">🤖 Phân bổ cuộc gọi theo Dòng Model</CardTitle>
             </CardHeader>
             <CardContent className="p-4 flex flex-col items-center justify-center gap-4">
               {modelData.length === 0 ? (
@@ -392,12 +392,12 @@ export const TeacherAiStatistics: React.FC = () => {
         {/* Cột phải: Bảng nhật ký */}
         <Card className="border-border/50 bg-card shadow-sm lg:col-span-2">
           <CardHeader className="p-4 border-b border-border/20 flex flex-row items-center justify-between space-y-0">
-            <CardTitle className="text-foreground text-xs font-black">📜 Nhật ký 10 lượt gọi Gia sư (Tutor) gần nhất</CardTitle>
+            <CardTitle className="text-foreground text-xs font-bold">📜 Nhật ký 10 lượt gọi Gia sư (Tutor) gần nhất</CardTitle>
             <Button
               onClick={fetchLogs}
               variant="ghost"
               size="sm"
-              className="h-6 text-[9px] font-extrabold gap-1 border border-border/60 hover:bg-secondary cursor-pointer"
+              className="h-6 text-[9px] font-semibold gap-1 border border-border/60 hover:bg-secondary cursor-pointer"
             >
               <RefreshCw size={10} /> Làm mới
             </Button>
@@ -405,7 +405,7 @@ export const TeacherAiStatistics: React.FC = () => {
           <CardContent className="p-0 overflow-x-auto">
             <table className="w-full text-[10px] text-left border-collapse">
               <thead>
-                <tr className="bg-slate-100/50 dark:bg-slate-900/40 border-b border-border/40 text-muted-foreground font-black uppercase text-[8px]">
+                <tr className="bg-slate-100/50 dark:bg-slate-900/40 border-b border-border/40 text-muted-foreground font-bold uppercase text-[8px]">
                   <th className="p-3">Thời gian</th>
                   <th className="p-3">Tài khoản</th>
                   <th className="p-3">Tác vụ</th>
@@ -440,7 +440,7 @@ export const TeacherAiStatistics: React.FC = () => {
                           modelInfo.provider === 'kira'
                             ? "bg-amber-500/10 text-amber-600 border border-amber-500/20 animate-pulse"
                             : modelInfo.provider === 'groq'
-                              ? "bg-indigo-500/10 text-indigo-600 border border-indigo-500/20"
+                              ? "bg-blue-500/10 text-blue-600 border border-blue-500/20"
                               : modelInfo.provider === 'mistral'
                                 ? "bg-rose-500/10 text-rose-600 border border-rose-500/20"
                                 : "bg-emerald-500/10 text-emerald-600 border border-emerald-500/20"

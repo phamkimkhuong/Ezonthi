@@ -67,7 +67,7 @@ export const SurveyStepRenderer: React.FC<SurveyStepRendererProps> = ({
                   onClick={() => handleSelectOption(option)}
                   className={`flex items-center p-4 rounded-xl border-2 text-left transition-all duration-200 cursor-pointer ${
                     isSelected
-                      ? 'border-indigo-600 dark:border-indigo-500 bg-indigo-50/80 dark:bg-indigo-950/40 text-indigo-950 dark:text-indigo-100 shadow-md ring-2 ring-indigo-500/20'
+                      ? 'border-blue-600 dark:border-blue-500 bg-blue-50/80 dark:bg-blue-950/40 text-blue-950 dark:text-blue-100 shadow-md ring-2 ring-blue-500/20'
                       : 'border-slate-200 dark:border-slate-800 hover:border-slate-300 dark:hover:border-slate-700 bg-white dark:bg-slate-900/60 text-slate-800 dark:text-slate-200'
                   }`}
                 >
@@ -85,7 +85,7 @@ export const SurveyStepRenderer: React.FC<SurveyStepRendererProps> = ({
                   <div
                     className={`w-5 h-5 rounded-full border-2 flex items-center justify-center shrink-0 ml-3 transition-colors ${
                       isSelected
-                        ? 'border-indigo-600 dark:border-indigo-500 bg-indigo-600 dark:bg-indigo-500'
+                        ? 'border-blue-600 dark:border-blue-500 bg-blue-600 dark:bg-blue-500'
                         : 'border-slate-300 dark:border-slate-700'
                     }`}
                   >
@@ -101,7 +101,7 @@ export const SurveyStepRenderer: React.FC<SurveyStepRendererProps> = ({
                       placeholder={option.inputPlaceholder || 'Gõ ý kiến của bạn...'}
                       value={otherText}
                       onChange={(e) => handleOtherTextChange(e.target.value)}
-                      className="w-full px-4 py-2.5 rounded-xl border-2 border-indigo-300 dark:border-indigo-700 bg-white dark:bg-slate-900 text-slate-900 dark:text-slate-100 text-xs sm:text-sm focus:outline-none focus:border-indigo-500 shadow-inner"
+                      className="w-full px-4 py-2.5 rounded-xl border-2 border-blue-300 dark:border-blue-700 bg-white dark:bg-slate-900 text-slate-900 dark:text-slate-100 text-xs sm:text-sm focus:outline-none focus:border-blue-500 shadow-inner"
                     />
                   </div>
                 )}
@@ -149,7 +149,7 @@ export const SurveyStepRenderer: React.FC<SurveyStepRendererProps> = ({
                   onClick={() => toggleOption(option)}
                   className={`flex items-center p-3.5 rounded-xl border-2 text-left transition-all duration-200 cursor-pointer ${
                     isSelected
-                      ? 'border-indigo-600 dark:border-indigo-500 bg-indigo-50/80 dark:bg-indigo-950/40 text-indigo-950 dark:text-indigo-100 shadow-sm'
+                      ? 'border-blue-600 dark:border-blue-500 bg-blue-50/80 dark:bg-blue-950/40 text-blue-950 dark:text-blue-100 shadow-sm'
                       : 'border-slate-200 dark:border-slate-800 hover:border-slate-300 dark:hover:border-slate-700 bg-white dark:bg-slate-900/60 text-slate-800 dark:text-slate-200'
                   }`}
                 >
@@ -160,7 +160,7 @@ export const SurveyStepRenderer: React.FC<SurveyStepRendererProps> = ({
                   <div
                     className={`w-5 h-5 rounded border-2 flex items-center justify-center shrink-0 ml-2 transition-colors ${
                       isSelected
-                        ? 'border-indigo-600 dark:border-indigo-500 bg-indigo-600 dark:bg-indigo-500 text-white'
+                        ? 'border-blue-600 dark:border-blue-500 bg-blue-600 dark:bg-blue-500 text-white'
                         : 'border-slate-300 dark:border-slate-700'
                     }`}
                   >
@@ -180,7 +180,7 @@ export const SurveyStepRenderer: React.FC<SurveyStepRendererProps> = ({
                       placeholder={option.inputPlaceholder || 'Gõ ý kiến khác của bạn...'}
                       value={otherText}
                       onChange={(e) => handleOtherTextChange(e.target.value)}
-                      className="w-full px-4 py-2.5 rounded-xl border-2 border-indigo-300 dark:border-indigo-700 bg-white dark:bg-slate-900 text-slate-900 dark:text-slate-100 text-xs sm:text-sm focus:outline-none focus:border-indigo-500 shadow-inner"
+                      className="w-full px-4 py-2.5 rounded-xl border-2 border-blue-300 dark:border-blue-700 bg-white dark:bg-slate-900 text-slate-900 dark:text-slate-100 text-xs sm:text-sm focus:outline-none focus:border-blue-500 shadow-inner"
                     />
                   </div>
                 )}
@@ -232,7 +232,7 @@ export const SurveyStepRenderer: React.FC<SurveyStepRendererProps> = ({
                   onClick={() => handleSelectRating(item.rating)}
                   className={`flex flex-col items-center justify-center p-3 rounded-2xl border-2 transition-all duration-200 cursor-pointer ${
                     isSelected
-                      ? `border-indigo-600 dark:border-indigo-500 scale-105 shadow-md ${item.color}`
+                      ? `border-blue-600 dark:border-blue-500 scale-105 shadow-md ${item.color}`
                       : 'border-slate-200 dark:border-slate-800 hover:border-slate-300 dark:hover:border-slate-700 bg-white dark:bg-slate-900/60 text-slate-600 dark:text-slate-400'
                   }`}
                 >
@@ -245,7 +245,7 @@ export const SurveyStepRenderer: React.FC<SurveyStepRendererProps> = ({
             })}
           </div>
           {selectedRating && (
-            <div className="text-sm font-semibold text-indigo-600 dark:text-indigo-400 animate-fadeIn">
+            <div className="text-sm font-semibold text-blue-600 dark:text-blue-400 animate-fadeIn">
               {EMOJI_LEVELS.find((e) => e.rating === selectedRating)?.label}
             </div>
           )}
@@ -269,8 +269,8 @@ export const SurveyStepRenderer: React.FC<SurveyStepRendererProps> = ({
                       onClick={() => handleSelectReason(r.id)}
                       className={`px-3.5 py-2 rounded-xl text-xs font-semibold border transition-all cursor-pointer ${
                         isReasonSelected
-                          ? 'border-indigo-600 bg-indigo-600 text-white shadow-sm'
-                          : 'border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-900 text-slate-700 dark:text-slate-300 hover:border-indigo-400'
+                          ? 'border-blue-600 bg-blue-600 text-white shadow-sm'
+                          : 'border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-900 text-slate-700 dark:text-slate-300 hover:border-blue-400'
                       }`}
                     >
                       <span>{r.label}</span>
@@ -287,7 +287,7 @@ export const SurveyStepRenderer: React.FC<SurveyStepRendererProps> = ({
                     placeholder="Gõ thêm vấn đề bạn chưa hài lòng..."
                     value={customReasonText}
                     onChange={(e) => handleCustomReasonTextChange(e.target.value)}
-                    className="w-full px-4 py-2.5 rounded-xl border-2 border-amber-300 dark:border-amber-700 bg-white dark:bg-slate-900 text-slate-900 dark:text-slate-100 text-xs sm:text-sm focus:outline-none focus:border-indigo-500 shadow-inner"
+                    className="w-full px-4 py-2.5 rounded-xl border-2 border-amber-300 dark:border-amber-700 bg-white dark:bg-slate-900 text-slate-900 dark:text-slate-100 text-xs sm:text-sm focus:outline-none focus:border-blue-500 shadow-inner"
                   />
                 </div>
               )}
@@ -311,8 +311,8 @@ export const SurveyStepRenderer: React.FC<SurveyStepRendererProps> = ({
                   onClick={() => onChange(score)}
                   className={`flex items-center justify-center h-10 sm:h-12 rounded-lg font-bold text-xs sm:text-sm border-2 transition-all duration-150 cursor-pointer ${
                     isSelected
-                      ? 'border-indigo-600 dark:border-indigo-500 bg-indigo-600 text-white dark:bg-indigo-500 scale-105 shadow'
-                      : 'border-slate-200 dark:border-slate-800 hover:border-indigo-400 bg-white dark:bg-slate-900 text-slate-700 dark:text-slate-300'
+                      ? 'border-blue-600 dark:border-blue-500 bg-blue-600 text-white dark:bg-blue-500 scale-105 shadow'
+                      : 'border-slate-200 dark:border-slate-800 hover:border-blue-400 bg-white dark:bg-slate-900 text-slate-700 dark:text-slate-300'
                   }`}
                 >
                   {score}
@@ -336,7 +336,7 @@ export const SurveyStepRenderer: React.FC<SurveyStepRendererProps> = ({
             value={value || ''}
             onChange={(e) => onChange(e.target.value)}
             placeholder={question.placeholder || 'Nhập ý kiến của bạn...'}
-            className="w-full p-4 rounded-xl border-2 border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 text-slate-900 dark:text-slate-100 placeholder:text-slate-400 dark:placeholder:text-slate-600 focus:outline-none focus:border-indigo-500 dark:focus:border-indigo-500 text-sm sm:text-base resize-none transition-colors"
+            className="w-full p-4 rounded-xl border-2 border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 text-slate-900 dark:text-slate-100 placeholder:text-slate-400 dark:placeholder:text-slate-600 focus:outline-none focus:border-blue-500 dark:focus:border-blue-500 text-sm sm:text-base resize-none transition-colors"
           />
         </div>
       );

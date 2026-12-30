@@ -1,5 +1,5 @@
 import React, { useState, useRef, useEffect } from 'react';
-import { Bell, CheckCheck, Crown, Trophy, Clock, Megaphone, ExternalLink, Sparkles, X } from 'lucide-react';
+import { Bell, CheckCheck, Crown, Trophy, Clock, Megaphone, ExternalLink, X } from 'lucide-react';
 import { useAppStore } from '../../services/store';
 import { AppNotification, NotificationType } from '../../types/notificationTypes';
 import { useNavigate } from 'react-router-dom';
@@ -15,7 +15,7 @@ const getNotificationIcon = (type: NotificationType) => {
       return <Crown className="w-4 h-4 text-orange-500 animate-pulse" />;
     case 'system':
     default:
-      return <Megaphone className="w-4 h-4 text-indigo-500" />;
+      return <Megaphone className="w-4 h-4 text-blue-500" />;
   }
 };
 
@@ -29,7 +29,7 @@ const getNotificationBadgeClass = (type: NotificationType) => {
       return 'bg-gradient-to-r from-amber-500/20 to-orange-500/20 text-orange-600 dark:text-orange-400 border-orange-500/30';
     case 'system':
     default:
-      return 'bg-indigo-500/10 text-indigo-600 dark:text-indigo-400 border-indigo-500/20';
+      return 'bg-blue-500/10 text-blue-600 dark:text-blue-400 border-blue-500/20';
   }
 };
 
@@ -86,7 +86,7 @@ export const NotificationPopover: React.FC<NotificationPopoverProps> = ({ isOpen
             <Bell size={18} />
           </div>
           <div>
-            <h3 className="text-xs font-black text-foreground">Thông Báo Học Tập</h3>
+            <h3 className="text-xs font-bold text-foreground">Thông Báo Học Tập</h3>
             <p className="text-[10px] text-muted-foreground font-semibold">
               {unreadNotificationCount > 0
                 ? `Bạn có ${unreadNotificationCount} thông báo chưa đọc`
@@ -110,7 +110,7 @@ export const NotificationPopover: React.FC<NotificationPopoverProps> = ({ isOpen
             type="button"
             onClick={() => setFilter('all')}
             className={cn(
-              'px-2.5 py-1 rounded-lg text-[10px] font-black transition-all cursor-pointer',
+              'px-2.5 py-1 rounded-lg text-[10px] font-bold transition-all cursor-pointer',
               filter === 'all'
                 ? 'bg-card text-foreground shadow-xs'
                 : 'text-muted-foreground hover:text-foreground'
@@ -122,7 +122,7 @@ export const NotificationPopover: React.FC<NotificationPopoverProps> = ({ isOpen
             type="button"
             onClick={() => setFilter('unread')}
             className={cn(
-              'px-2.5 py-1 rounded-lg text-[10px] font-black transition-all cursor-pointer',
+              'px-2.5 py-1 rounded-lg text-[10px] font-bold transition-all cursor-pointer',
               filter === 'unread'
                 ? 'bg-card text-foreground shadow-xs'
                 : 'text-muted-foreground hover:text-foreground'
@@ -136,7 +136,7 @@ export const NotificationPopover: React.FC<NotificationPopoverProps> = ({ isOpen
           <button
             type="button"
             onClick={markAllNotificationsAsRead}
-            className="flex items-center gap-1 text-[10px] font-extrabold text-primary hover:underline transition-all cursor-pointer"
+            className="flex items-center gap-1 text-[10px] font-semibold text-primary hover:underline transition-all cursor-pointer"
           >
             <CheckCheck size={12} />
             <span>Đã đọc hết</span>
@@ -148,7 +148,7 @@ export const NotificationPopover: React.FC<NotificationPopoverProps> = ({ isOpen
       <div className="divide-y divide-border/20 max-h-80 overflow-y-auto">
         {filteredNotifs.length === 0 ? (
           <div className="py-10 text-center text-xs text-muted-foreground font-semibold px-4">
-            <Sparkles className="w-8 h-8 text-muted-foreground/30 mx-auto mb-2" />
+            <Bell className="w-8 h-8 text-muted-foreground/30 mx-auto mb-2" />
             <span>Chưa có thông báo nào {filter === 'unread' ? 'chưa đọc' : ''}.</span>
           </div>
         ) : (
@@ -172,7 +172,7 @@ export const NotificationPopover: React.FC<NotificationPopoverProps> = ({ isOpen
 
               <div className="flex-1 min-w-0">
                 <div className="flex items-center justify-between gap-1">
-                  <h4 className="text-xs font-black text-foreground truncate group-hover:text-primary transition-colors">
+                  <h4 className="text-xs font-bold text-foreground truncate group-hover:text-primary transition-colors">
                     {item.title}
                   </h4>
                   <span className="text-[9px] text-muted-foreground font-medium shrink-0">
@@ -185,7 +185,7 @@ export const NotificationPopover: React.FC<NotificationPopoverProps> = ({ isOpen
                 </p>
 
                 {item.actionUrl && (
-                  <div className="mt-2 flex items-center gap-1 text-[10px] font-extrabold text-primary group-hover:underline">
+                  <div className="mt-2 flex items-center gap-1 text-[10px] font-semibold text-primary group-hover:underline">
                     <span>Xem chi tiết</span>
                     <ExternalLink size={10} />
                   </div>

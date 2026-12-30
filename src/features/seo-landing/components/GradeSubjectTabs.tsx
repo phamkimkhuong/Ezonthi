@@ -25,15 +25,15 @@ export const GradeSubjectTabs: React.FC<GradeSubjectTabsProps> = ({ defaultGrade
             <BookOpen size={14} />
             <span>Chương Trình GDPT 2018</span>
           </div>
-          <h2 id="subjects-explorer-heading" className="text-2xl sm:text-3xl md:text-4xl font-black tracking-tight text-foreground">
-            Chọn đúng <span className="gradient-text">khối lớp và môn học</span>
+          <h2 id="subjects-explorer-heading" className="text-2xl sm:text-3xl md:text-4xl font-bold tracking-tight text-foreground">
+            Chọn đúng <span className="text-primary">khối lớp và môn học</span>
           </h2>
           <p className="mt-2 text-xs sm:text-sm text-muted-foreground font-medium">
             Mỗi môn hiển thị đúng số chương, dạng bài và đề thi thật đang có trên hệ thống.
           </p>
         </div>
 
-        <div role="tablist" aria-label="Chọn khối lớp" className="flex items-center gap-1.5 p-1.5 rounded-full island-nav shrink-0 self-start md:self-auto overflow-x-auto max-w-full shadow-sm">
+        <div role="tablist" aria-label="Chọn khối lớp" className="flex items-center gap-1 p-1 rounded-lg bg-card border border-border shrink-0 self-start md:self-auto overflow-x-auto max-w-full">
           {GRADE_CATALOG.map(grade => {
             const isActive = grade.id === activeGradeId;
             return (
@@ -43,10 +43,10 @@ export const GradeSubjectTabs: React.FC<GradeSubjectTabsProps> = ({ defaultGrade
                 role="tab"
                 aria-selected={isActive}
                 onClick={() => setActiveGradeId(grade.id)}
-                className={`flex items-center gap-1.5 px-4 py-2 rounded-full text-xs sm:text-sm font-extrabold transition-all whitespace-nowrap cursor-pointer ${
+                className={`flex items-center gap-1.5 px-3.5 py-1.5 rounded-md text-xs sm:text-sm font-semibold transition-colors whitespace-nowrap cursor-pointer ${
                   isActive
-                    ? 'bg-primary text-primary-foreground shadow-sm'
-                    : 'text-muted-foreground hover:text-foreground'
+                    ? 'bg-primary text-primary-foreground'
+                    : 'text-muted-foreground hover:text-foreground hover:bg-secondary'
                 }`}
               >
                 <span>{grade.shortLabel}</span>
@@ -73,10 +73,10 @@ export const GradeSubjectTabs: React.FC<GradeSubjectTabsProps> = ({ defaultGrade
                 </span>
               </div>
 
-              <h3 className="mt-5 text-lg sm:text-xl font-black text-foreground group-hover:text-primary transition-colors">
+              <h3 className="mt-5 text-lg sm:text-xl font-bold text-foreground group-hover:text-primary transition-colors">
                 {sub.name}
               </h3>
-              <p className="text-[11px] font-extrabold text-primary/90 mt-0.5">
+              <p className="text-[11px] font-semibold text-primary/90 mt-0.5">
                 {sub.sgkBadge}
               </p>
 
@@ -89,7 +89,7 @@ export const GradeSubjectTabs: React.FC<GradeSubjectTabsProps> = ({ defaultGrade
               <div className="text-[11px] font-bold text-muted-foreground truncate">
                 {sub.curriculumDepth}
               </div>
-              <div className="flex items-center justify-between text-xs font-black text-primary pt-0.5">
+              <div className="flex items-center justify-between text-xs font-bold text-primary pt-0.5">
                 <span>Xem môn học</span>
                 <ArrowRight size={14} className="group-hover:translate-x-1 transition-transform" />
               </div>

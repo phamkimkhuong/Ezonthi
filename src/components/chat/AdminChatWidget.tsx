@@ -7,7 +7,6 @@ import {
   X,
   Send,
   Loader,
-  Sparkles,
   User,
   ShieldCheck,
   Image as ImageIcon,
@@ -179,18 +178,18 @@ export const AdminChatWidget: React.FC = () => {
         <button
           type="button"
           onClick={() => setIsOpen(true)}
-          className="relative px-4 py-3 rounded-full bg-gradient-to-r from-emerald-600 via-teal-600 to-indigo-600 hover:from-emerald-500 hover:to-indigo-500 text-white font-extrabold text-xs shadow-xl hover:shadow-2xl transition-all duration-300 transform active:scale-95 cursor-pointer flex items-center gap-2.5 group"
+          className="relative px-4 py-3 rounded-full bg-primary hover:bg-primary/90 text-white font-semibold text-xs shadow-xl hover:shadow-2xl transition-all duration-300 transform active:scale-95 cursor-pointer flex items-center gap-2.5 group"
           title="Nhắn tin trò chuyện với Admin ezonthi"
         >
           <div className="relative">
             <MessageSquare size={18} className="group-hover:rotate-12 transition-transform" />
             {unreadCount > 0 && (
-              <span className="absolute -top-2 -right-2 px-1.5 py-0.5 text-[9px] font-black bg-rose-500 text-white rounded-full leading-none shadow-sm animate-pulse">
+              <span className="absolute -top-2 -right-2 px-1.5 py-0.5 text-[9px] font-bold bg-rose-500 text-white rounded-full leading-none shadow-sm animate-pulse">
                 {unreadCount > 9 ? '9+' : unreadCount}
               </span>
             )}
           </div>
-          <span className="hidden sm:inline tracking-wide font-black">Hỗ Trợ Admin 💬</span>
+          <span className="hidden sm:inline tracking-wide font-bold">Hỗ Trợ Admin 💬</span>
 
           {/* Online green indicator dot */}
           <span className="w-2.5 h-2.5 rounded-full bg-emerald-400 border border-white animate-pulse" />
@@ -202,15 +201,15 @@ export const AdminChatWidget: React.FC = () => {
         <div className="w-[calc(100vw-32px)] sm:w-[440px] md:w-[460px] h-[560px] sm:h-[620px] max-h-[90vh] bg-card border border-border/80 rounded-3xl shadow-2xl flex flex-col overflow-hidden animate-in fade-in slide-in-from-bottom-5 duration-300">
           
           {/* Header Window */}
-          <div className="px-4 py-3 bg-gradient-to-r from-emerald-700 via-teal-700 to-indigo-700 text-white flex items-center justify-between shadow-xs shrink-0">
+          <div className="px-4 py-3 bg-primary text-white flex items-center justify-between shadow-xs shrink-0">
             <div className="flex items-center gap-2.5">
-              <div className="w-9 h-9 rounded-2xl bg-white/10 backdrop-blur-md flex items-center justify-center border border-white/20 text-yellow-300 font-black shrink-0">
+              <div className="w-9 h-9 rounded-2xl bg-white/10 backdrop-blur-md flex items-center justify-center border border-white/20 text-yellow-300 font-bold shrink-0">
                 <ShieldCheck size={20} />
               </div>
               <div>
-                <h3 className="text-xs font-black tracking-wide flex items-center gap-1.5">
+                <h3 className="text-xs font-bold tracking-wide flex items-center gap-1.5">
                   <span>ezonthi Admin Support</span>
-                  <span className="px-1.5 py-0.2 rounded-full bg-emerald-400 text-slate-900 text-[8px] font-black uppercase">
+                  <span className="px-1.5 py-0.2 rounded-full bg-emerald-400 text-slate-900 text-[8px] font-bold uppercase">
                     Official
                   </span>
                 </h3>
@@ -235,8 +234,8 @@ export const AdminChatWidget: React.FC = () => {
           <div className="flex-1 p-4 overflow-y-auto space-y-3.5 bg-slate-50/50 dark:bg-slate-950/60 leading-relaxed text-xs">
             {/* System Welcome Card */}
             <div className="p-3.5 rounded-2xl bg-card border border-border/60 shadow-2xs space-y-2 text-center">
-              <div className="w-8 h-8 rounded-full bg-emerald-500/10 text-emerald-600 dark:text-emerald-400 mx-auto flex items-center justify-center font-black">
-                <Sparkles size={16} />
+              <div className="w-8 h-8 rounded-full bg-emerald-500/10 text-emerald-600 dark:text-emerald-400 mx-auto flex items-center justify-center font-bold">
+                <MessageSquare size={16} />
               </div>
               <p className="text-[11px] font-bold text-foreground">
                 Chào mừng em đến với Hỗ trợ trực tiếp ezonthi!
@@ -268,7 +267,7 @@ export const AdminChatWidget: React.FC = () => {
                   )}
                 >
                   {!isMe && (
-                    <div className="w-7 h-7 rounded-full bg-indigo-600 text-white font-black text-[10px] flex items-center justify-center shrink-0 border border-indigo-400/30">
+                    <div className="w-7 h-7 rounded-full bg-blue-600 text-white font-bold text-[10px] flex items-center justify-center shrink-0 border border-blue-400/30">
                       AD
                     </div>
                   )}
@@ -282,7 +281,7 @@ export const AdminChatWidget: React.FC = () => {
                     )}
                   >
                     {!isMe && (
-                      <span className="text-[9px] font-extrabold text-indigo-600 dark:text-indigo-400 block mb-0.5">
+                      <span className="text-[9px] font-semibold text-blue-600 dark:text-blue-400 block mb-0.5">
                         ezonthi (Admin)
                       </span>
                     )}

@@ -52,7 +52,7 @@ export const FloatingDictionaryWidget: React.FC = () => {
       {/* Floating Trigger Button */}
       <button
         onClick={handleOpenSearch}
-        className="group relative flex items-center justify-center w-12 h-12 bg-gradient-to-r from-blue-600 to-indigo-600 text-white rounded-full shadow-lg hover:shadow-blue-500/25 hover:scale-105 active:scale-95 transition-all duration-200"
+        className="group relative flex items-center justify-center w-12 h-12 bg-primary hover:bg-primary/90 text-white rounded-full shadow-lg hover:shadow-blue-500/25 hover:scale-105 active:scale-95 transition-all duration-200"
         title="Tra từ điển Tiếng Anh"
       >
         {isOpen ? <X className="w-6 h-6" /> : <BookOpen className="w-6 h-6" />}

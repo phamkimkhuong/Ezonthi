@@ -179,7 +179,7 @@ export const TopicSelectionView: React.FC<TopicSelectionViewProps> = ({
         </button>
 
         <div className="text-center space-y-2">
-          <h2 className="text-2xl font-black text-foreground tracking-tight">Trắc nghiệm Ngữ pháp & Từ vựng</h2>
+          <h2 className="text-2xl font-bold text-foreground tracking-tight">Trắc nghiệm Ngữ pháp & Từ vựng</h2>
           <p className="text-xs text-muted-foreground font-semibold">
             Chọn một trong 5 dạng chuyên đề dưới đây để bắt đầu ôn tập ngữ pháp và từ vựng Tiếng Anh vào 10.
           </p>
@@ -199,12 +199,12 @@ export const TopicSelectionView: React.FC<TopicSelectionViewProps> = ({
                 <CardContent className="p-5 flex flex-col justify-between h-full gap-4">
                   <div className="space-y-1.5">
                     <div className="flex items-center justify-between gap-2">
-                      <span className="text-[9px] font-bold px-2 py-0.5 rounded-full bg-violet-100 dark:bg-violet-900/40 text-violet-600 dark:text-violet-400">
+                      <span className="text-[9px] font-bold px-2 py-0.5 rounded-full bg-sky-100 dark:bg-sky-900/40 text-sky-600 dark:text-sky-400">
                         🗣️ Anh
                       </span>
                     </div>
 
-                    <h4 className="font-extrabold text-sm text-foreground flex items-center gap-1">
+                    <h4 className="font-semibold text-sm text-foreground flex items-center gap-1">
                       <LatexRenderer text={card.name} />
                     </h4>
                     <div className="text-xs text-muted-foreground line-clamp-2 leading-relaxed">
@@ -232,7 +232,7 @@ export const TopicSelectionView: React.FC<TopicSelectionViewProps> = ({
 
         <div className="grid grid-cols-1 md:grid-cols-2 gap-6 pt-6 border-t border-border/50">
           <Card
-            className="cursor-pointer transition-all duration-200 hover:translate-y-[-2px] border bg-card flex flex-col justify-between group shadow-sm hover:shadow-md hover:border-indigo-500/30"
+            className="cursor-pointer transition-all duration-200 hover:translate-y-[-2px] border bg-card flex flex-col justify-between group shadow-sm hover:shadow-md hover:border-blue-500/30"
             onClick={() => {
               requireAuth(() => {
                 setSelectedTensesForCombo(isG9
@@ -245,12 +245,12 @@ export const TopicSelectionView: React.FC<TopicSelectionViewProps> = ({
             <CardContent className="p-6 flex flex-col justify-between h-full gap-5">
               <div className="space-y-3">
                 <div className="flex items-center justify-between">
-                  <div className="flex items-center gap-1.5 bg-violet-100 dark:bg-violet-950/40 text-violet-600 dark:text-violet-400 px-2.5 py-1 rounded-full text-[9px] font-bold w-fit">
+                  <div className="flex items-center gap-1.5 bg-sky-100 dark:bg-sky-950/40 text-sky-600 dark:text-sky-400 px-2.5 py-1 rounded-full text-[9px] font-bold w-fit">
                     <span className="text-[10px]">🗣️</span> Anh
                   </div>
                 </div>
 
-                <h3 className="font-extrabold text-base text-foreground group-hover:text-primary transition-colors flex items-center gap-2">
+                <h3 className="font-semibold text-base text-foreground group-hover:text-primary transition-colors flex items-center gap-2">
                   📝 Tổng ôn thông minh
                 </h3>
                 <p className="text-xs text-muted-foreground leading-relaxed">
@@ -262,7 +262,7 @@ export const TopicSelectionView: React.FC<TopicSelectionViewProps> = ({
                 <div className="flex items-center gap-2 flex-1 max-w-[65%]">
                   <div className="h-1 w-full bg-slate-200 dark:bg-slate-800 rounded-full overflow-hidden">
                     <div
-                      className="h-full bg-indigo-600 dark:bg-indigo-400 rounded-full transition-all duration-300"
+                      className="h-full bg-blue-600 dark:bg-blue-400 rounded-full transition-all duration-300"
                       style={{ width: `${globalProgressPercent}%` }}
                     />
                   </div>
@@ -281,7 +281,7 @@ export const TopicSelectionView: React.FC<TopicSelectionViewProps> = ({
           </Card>
 
           <Card
-            className="cursor-pointer transition-all duration-200 hover:translate-y-[-2px] border bg-card flex flex-col justify-between group shadow-sm hover:shadow-md hover:border-indigo-500/30"
+            className="cursor-pointer transition-all duration-200 hover:translate-y-[-2px] border bg-card flex flex-col justify-between group shadow-sm hover:shadow-md hover:border-blue-500/30"
             onClick={() => {
               requireAuth(() => {
                 setExamTenses(['module1', 'module2', 'module3', 'module4', 'module5']);
@@ -292,12 +292,12 @@ export const TopicSelectionView: React.FC<TopicSelectionViewProps> = ({
             <CardContent className="p-6 flex flex-col justify-between h-full gap-5">
               <div className="space-y-3">
                 <div className="flex items-center justify-between">
-                  <div className="flex items-center gap-1.5 bg-violet-100 dark:bg-violet-950/40 text-violet-600 dark:text-violet-400 px-2.5 py-1 rounded-full text-[9px] font-bold w-fit">
+                  <div className="flex items-center gap-1.5 bg-sky-100 dark:bg-sky-950/40 text-sky-600 dark:text-sky-400 px-2.5 py-1 rounded-full text-[9px] font-bold w-fit">
                     <span className="text-[10px]">🗣️</span> Anh
                   </div>
                 </div>
 
-                <h3 className="font-extrabold text-base text-foreground group-hover:text-primary transition-colors flex items-center gap-2">
+                <h3 className="font-semibold text-base text-foreground group-hover:text-primary transition-colors flex items-center gap-2">
                   🏆 Luyện thi trắc nghiệm
                 </h3>
                 <p className="text-xs text-muted-foreground leading-relaxed">
@@ -309,7 +309,7 @@ export const TopicSelectionView: React.FC<TopicSelectionViewProps> = ({
                 <div className="flex items-center gap-2 flex-1 max-w-[65%]">
                   <div className="h-1 w-full bg-slate-200 dark:bg-slate-800 rounded-full overflow-hidden">
                     <div
-                      className="h-full bg-indigo-600 dark:bg-indigo-400 rounded-full transition-all duration-300"
+                      className="h-full bg-blue-600 dark:bg-blue-400 rounded-full transition-all duration-300"
                       style={{ width: `${globalProgressPercent}%` }}
                     />
                   </div>
@@ -476,31 +476,31 @@ export const TopicSelectionView: React.FC<TopicSelectionViewProps> = ({
         </button>
 
         <div className="text-center space-y-2">
-          <h2 className="text-2xl font-black text-foreground tracking-tight">{sectionTitle}</h2>
+          <h2 className="text-2xl font-bold text-foreground tracking-tight">{sectionTitle}</h2>
           <p className="text-xs text-muted-foreground font-semibold">{sectionDesc}</p>
         </div>
 
         {/* Hero Milestone Card: Bài kiểm tra tổng hợp 6 thì */}
         {grammarSection === 'dang1' && (
-          <Card className="border-indigo-500/20 bg-gradient-to-br from-slate-50 to-indigo-50/20 dark:from-slate-900/50 dark:to-indigo-950/10 shadow-sm overflow-hidden">
+          <Card className="border-blue-500/20 bg-gradient-to-br from-slate-50 to-blue-50/20 dark:from-slate-900/50 dark:to-blue-950/10 shadow-sm overflow-hidden">
             <CardContent className="p-6 flex flex-col md:flex-row items-start md:items-center justify-between gap-6">
               <div className="space-y-2 flex-1">
                 <div className="flex items-center gap-2">
-                  <span className="text-[9px] font-bold px-2.5 py-0.5 rounded-full bg-indigo-500 text-white flex items-center gap-1">
+                  <span className="text-[9px] font-bold px-2.5 py-0.5 rounded-full bg-blue-500 text-white flex items-center gap-1">
                     📝 ĐÁNH GIÁ NĂNG LỰC
                   </span>
                   <span className="text-[9px] font-bold px-2.5 py-0.5 rounded-full bg-emerald-100 dark:bg-emerald-950/40 text-emerald-600 dark:text-emerald-400">
                     🔓 Tự do ôn tập
                   </span>
                 </div>
-                <h3 className="font-extrabold text-sm md:text-base text-foreground">
+                <h3 className="font-semibold text-sm md:text-base text-foreground">
                   Bài kiểm tra tổng hợp 6 thì
                 </h3>
                 <p className="text-xs text-muted-foreground leading-relaxed max-w-2xl">
                   Bài thi tổng hợp gồm **20 câu hỏi trắc nghiệm** trộn ngẫu nhiên từ cả 6 thì (thời gian làm bài: 15 phút, không hiện đáp án ngay). Khuyên dùng để tự đánh giá mức độ phản xạ phối hợp giữa các thì.
                 </p>
                 {tensesReviewAttemptsCount > 0 && (
-                  <div className="flex gap-4 text-[10px] font-extrabold text-muted-foreground pt-1.5">
+                  <div className="flex gap-4 text-[10px] font-semibold text-muted-foreground pt-1.5">
                     <span>Đã làm: <span className="text-foreground">{tensesReviewAttemptsCount} lần</span></span>
                     <span>Điểm cao nhất: <span className={cn(tensesReviewBestScore >= 15 ? "text-emerald-600" : "text-rose-600")}>{tensesReviewBestScore}/20 câu đúng ({Math.round(tensesReviewBestScore / 20 * 100)}%)</span></span>
                   </div>
@@ -508,7 +508,7 @@ export const TopicSelectionView: React.FC<TopicSelectionViewProps> = ({
               </div>
               <Button
                 onClick={() => requireAuth(startTensesReview)}
-                className="font-bold text-xs py-2 px-5 bg-indigo-600 hover:bg-indigo-700 text-white cursor-pointer h-10 shrink-0 shadow-sm"
+                className="font-bold text-xs py-2 px-5 bg-blue-600 hover:bg-blue-700 text-white cursor-pointer h-10 shrink-0 shadow-sm"
               >
                 {tensesReviewAttemptsCount > 0 ? '🔄 Kiểm tra lại' : '✍️ Làm bài ngay'}
               </Button>
@@ -538,12 +538,12 @@ export const TopicSelectionView: React.FC<TopicSelectionViewProps> = ({
                 <CardContent className="p-5 flex flex-col justify-between h-full gap-4">
                   <div className="space-y-1.5">
                     <div className="flex items-center justify-between gap-2">
-                      <span className="text-[9px] font-bold px-2 py-0.5 rounded-full bg-violet-100 dark:bg-violet-900/40 text-violet-600 dark:text-violet-400">
+                      <span className="text-[9px] font-bold px-2 py-0.5 rounded-full bg-sky-100 dark:bg-sky-900/40 text-sky-600 dark:text-sky-400">
                         🗣️ Anh
                       </span>
                     </div>
 
-                    <h4 className="font-extrabold text-sm text-foreground flex items-center gap-1">
+                    <h4 className="font-semibold text-sm text-foreground flex items-center gap-1">
                       <LatexRenderer text={card.name} />
                     </h4>
                     <div className="text-xs text-muted-foreground line-clamp-2 leading-relaxed">
@@ -582,7 +582,7 @@ export const TopicSelectionView: React.FC<TopicSelectionViewProps> = ({
   return (
     <div className="w-full max-w-7xl mx-auto space-y-6 px-3 sm:px-6 lg:px-8 py-3 animate-fade-in pb-12 font-sans">
       <div className="text-center space-y-2">
-        <h2 className="text-xl md:text-2xl font-extrabold text-foreground tracking-tight">
+        <h2 className="text-xl md:text-2xl font-semibold text-foreground tracking-tight">
           {isMath
             ? (isG9 ? '📐 Luyện tập Toán tuyển sinh 10' : `📐 Học tốt Toán ${gradeText}`)
             : isChemistry
@@ -720,11 +720,11 @@ export const TopicSelectionView: React.FC<TopicSelectionViewProps> = ({
                 {/* Chỉ thị dọc đổi màu theo môn học */}
                 <div className={cn(
                   "h-4 w-1 rounded-full shrink-0 mt-1 transition-all",
-                  routeSubject === 'math' ? 'bg-indigo-500' :
+                  routeSubject === 'math' ? 'bg-blue-500' :
                     routeSubject === 'chemistry' ? 'bg-emerald-500' :
                       routeSubject === 'physics' ? 'bg-cyan-500' :
                         routeSubject === 'biology' ? 'bg-green-500' :
-                          'bg-purple-500'
+                          'bg-teal-500'
                 )} />
                 <div className="flex flex-wrap items-center gap-2 flex-1 min-w-0">
                   <h3 className="text-sm font-bold text-foreground tracking-tight group-hover/topic:text-primary transition-colors leading-snug font-sans">
@@ -795,7 +795,7 @@ export const TopicSelectionView: React.FC<TopicSelectionViewProps> = ({
                         );
                       }
                       return (
-                        <span className="text-[9px] font-bold px-2 py-0.5 rounded-md bg-indigo-500/10 text-indigo-600 dark:text-indigo-400 border border-indigo-500/20">
+                        <span className="text-[9px] font-bold px-2 py-0.5 rounded-md bg-blue-500/10 text-blue-600 dark:text-blue-400 border border-blue-500/20">
                           Đang luyện ({solvedCount}/{totalQuestions})
                         </span>
                       );
@@ -937,8 +937,8 @@ export const TopicSelectionView: React.FC<TopicSelectionViewProps> = ({
                         );
                       }
                       return (
-                        <span className="text-[9px] font-bold px-2.5 py-1 rounded-full bg-indigo-500/10 text-indigo-600 dark:text-indigo-400 border border-indigo-500/20 inline-flex items-center gap-1">
-                          <span className="w-1.5 h-1.5 rounded-full bg-indigo-500 shrink-0 animate-pulse" />
+                        <span className="text-[9px] font-bold px-2.5 py-1 rounded-full bg-blue-500/10 text-blue-600 dark:text-blue-400 border border-blue-500/20 inline-flex items-center gap-1">
+                          <span className="w-1.5 h-1.5 rounded-full bg-blue-500 shrink-0 animate-pulse" />
                           Đang luyện ({solvedCount}/{totalQuestions})
                         </span>
                       );
@@ -963,10 +963,10 @@ export const TopicSelectionView: React.FC<TopicSelectionViewProps> = ({
                         key={qType.id}
                         className={cn(
                           "p-5 rounded-2xl border border-border/40 transition-all duration-300 flex flex-col justify-between h-full bg-card hover:shadow-md hover:-translate-y-0.5 select-none relative overflow-hidden group font-sans",
-                          routeSubject === 'math' ? 'hover:border-indigo-500/50' :
+                          routeSubject === 'math' ? 'hover:border-blue-500/50' :
                             routeSubject === 'chemistry' ? 'hover:border-emerald-500/50' :
                               routeSubject === 'physics' ? 'hover:border-cyan-500/50' :
-                                'hover:border-purple-500/50'
+                                'hover:border-teal-500/50'
                         )}
                       >
                         <div className="space-y-3 cursor-pointer" onClick={handleTypeClick}>
@@ -979,10 +979,10 @@ export const TopicSelectionView: React.FC<TopicSelectionViewProps> = ({
 
                           <h3 className={cn(
                             "font-bold text-sm sm:text-base text-foreground transition-colors",
-                            routeSubject === 'math' ? 'group-hover:text-indigo-600' :
+                            routeSubject === 'math' ? 'group-hover:text-blue-600' :
                               routeSubject === 'chemistry' ? 'group-hover:text-emerald-600' :
                                 routeSubject === 'physics' ? 'group-hover:text-cyan-600' :
-                                  'group-hover:text-purple-600'
+                                  'group-hover:text-teal-600'
                           )}>
                             <LatexRenderer text={qType.name} />
                           </h3>
@@ -1007,10 +1007,10 @@ export const TopicSelectionView: React.FC<TopicSelectionViewProps> = ({
                               <div
                                 className={cn(
                                   "h-full rounded-full transition-all duration-500",
-                                  routeSubject === 'math' ? 'bg-indigo-500' :
+                                  routeSubject === 'math' ? 'bg-blue-500' :
                                     routeSubject === 'chemistry' ? 'bg-emerald-500' :
                                       routeSubject === 'physics' ? 'bg-cyan-500' :
-                                        'bg-purple-500'
+                                        'bg-teal-500'
                                 )}
                                 style={{ width: `${progressPercent}%` }}
                               />
@@ -1074,7 +1074,7 @@ export const TopicSelectionView: React.FC<TopicSelectionViewProps> = ({
       {isEnglish && (
         <div className="grid grid-cols-1 md:grid-cols-2 gap-6 pt-6 border-t border-border/50">
           <Card
-            className="cursor-pointer transition-all duration-200 hover:translate-y-[-2px] border bg-card flex flex-col justify-between group shadow-sm hover:shadow-md hover:border-indigo-500/30"
+            className="cursor-pointer transition-all duration-200 hover:translate-y-[-2px] border bg-card flex flex-col justify-between group shadow-sm hover:shadow-md hover:border-blue-500/30"
             onClick={() => {
               requireAuth(() => {
                 setSelectedTensesForCombo(isG9
@@ -1087,12 +1087,12 @@ export const TopicSelectionView: React.FC<TopicSelectionViewProps> = ({
             <CardContent className="p-6 flex flex-col justify-between h-full gap-5">
               <div className="space-y-3">
                 <div className="flex items-center justify-between">
-                  <div className="flex items-center gap-1.5 bg-violet-100 dark:bg-violet-950/40 text-violet-600 dark:text-violet-400 px-2.5 py-1 rounded-full text-[9px] font-bold w-fit">
+                  <div className="flex items-center gap-1.5 bg-sky-100 dark:bg-sky-950/40 text-sky-600 dark:text-sky-400 px-2.5 py-1 rounded-full text-[9px] font-bold w-fit">
                     <span className="text-[10px]">🗣️</span> Anh
                   </div>
                 </div>
 
-                <h3 className="font-extrabold text-base text-foreground group-hover:text-primary transition-colors flex items-center gap-2">
+                <h3 className="font-semibold text-base text-foreground group-hover:text-primary transition-colors flex items-center gap-2">
                   {isG9 ? '📝 Tổng ôn thông minh' : `📝 Tổng ôn Unit 1–${topics.length}`}
                 </h3>
                 <p className="text-xs text-muted-foreground leading-relaxed">
@@ -1106,7 +1106,7 @@ export const TopicSelectionView: React.FC<TopicSelectionViewProps> = ({
                 <div className="flex items-center gap-2 flex-1 max-w-[65%]">
                   <div className="h-1 w-full bg-slate-200 dark:bg-slate-800 rounded-full overflow-hidden">
                     <div
-                      className="h-full bg-indigo-600 dark:bg-indigo-400 rounded-full transition-all duration-300"
+                      className="h-full bg-blue-600 dark:bg-blue-400 rounded-full transition-all duration-300"
                       style={{ width: `${globalProgressPercent}%` }}
                     />
                   </div>
@@ -1125,7 +1125,7 @@ export const TopicSelectionView: React.FC<TopicSelectionViewProps> = ({
           </Card>
 
           <Card
-            className="cursor-pointer transition-all duration-200 hover:translate-y-[-2px] border bg-card flex flex-col justify-between group shadow-sm hover:shadow-md hover:border-indigo-500/30"
+            className="cursor-pointer transition-all duration-200 hover:translate-y-[-2px] border bg-card flex flex-col justify-between group shadow-sm hover:shadow-md hover:border-blue-500/30"
             onClick={() => {
               requireAuth(() => {
                 setExamTenses(isG9
@@ -1138,12 +1138,12 @@ export const TopicSelectionView: React.FC<TopicSelectionViewProps> = ({
             <CardContent className="p-6 flex flex-col justify-between h-full gap-5">
               <div className="space-y-3">
                 <div className="flex items-center justify-between">
-                  <div className="flex items-center gap-1.5 bg-violet-100 dark:bg-violet-950/40 text-violet-600 dark:text-violet-400 px-2.5 py-1 rounded-full text-[9px] font-bold w-fit">
+                  <div className="flex items-center gap-1.5 bg-sky-100 dark:bg-sky-950/40 text-sky-600 dark:text-sky-400 px-2.5 py-1 rounded-full text-[9px] font-bold w-fit">
                     <span className="text-[10px]">🗣️</span> Anh
                   </div>
                 </div>
 
-                <h3 className="font-extrabold text-base text-foreground group-hover:text-primary transition-colors flex items-center gap-2">
+                <h3 className="font-semibold text-base text-foreground group-hover:text-primary transition-colors flex items-center gap-2">
                   {isG9 ? '🏆 Luyện thi trắc nghiệm' : `🏆 Kiểm tra tổng hợp Unit 1–${topics.length}`}
                 </h3>
                 <p className="text-xs text-muted-foreground leading-relaxed">
@@ -1157,7 +1157,7 @@ export const TopicSelectionView: React.FC<TopicSelectionViewProps> = ({
                 <div className="flex items-center gap-2 flex-1 max-w-[65%]">
                   <div className="h-1 w-full bg-slate-200 dark:bg-slate-800 rounded-full overflow-hidden">
                     <div
-                      className="h-full bg-indigo-600 dark:bg-indigo-400 rounded-full transition-all duration-300"
+                      className="h-full bg-blue-600 dark:bg-blue-400 rounded-full transition-all duration-300"
                       style={{ width: `${globalProgressPercent}%` }}
                     />
                   </div>

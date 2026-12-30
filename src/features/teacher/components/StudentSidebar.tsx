@@ -29,7 +29,7 @@ export const StudentSidebar: React.FC<StudentSidebarProps> = ({
 
   return (
     <div className="space-y-4">
-      <h3 className="text-xs font-black uppercase text-muted-foreground tracking-wider flex items-center gap-1">
+      <h3 className="text-xs font-bold uppercase text-muted-foreground tracking-wider flex items-center gap-1">
         <Users size={14} /> Danh sách học sinh ({displayCount})
       </h3>
 
@@ -54,12 +54,12 @@ export const StudentSidebar: React.FC<StudentSidebarProps> = ({
                   className="w-10 h-10 rounded-full border border-emerald-500/20 bg-slate-100 shrink-0"
                 />
                 <div className="flex-1 min-w-0">
-                  <h4 className="font-extrabold text-xs text-foreground truncate">{student.name}</h4>
+                  <h4 className="font-semibold text-xs text-foreground truncate">{student.name}</h4>
                   <div className="flex items-center justify-between gap-1">
                     <p className="text-[10px] text-muted-foreground font-semibold truncate">{student.email}</p>
                     {student.lastActiveAt && (
                       <span
-                        className="text-[9px] text-emerald-600 dark:text-emerald-400 font-black shrink-0 bg-emerald-500/10 px-1 py-0.2 rounded"
+                        className="text-[9px] text-emerald-600 dark:text-emerald-400 font-bold shrink-0 bg-emerald-500/10 px-1 py-0.2 rounded"
                         title={`Mở web lần cuối: ${new Date(student.lastActiveAt).toLocaleString('vi-VN')}`}
                       >
                         {(() => {
@@ -90,7 +90,7 @@ export const StudentSidebar: React.FC<StudentSidebarProps> = ({
                       }
                       return (
                         <span
-                          className="text-[9px] bg-amber-500/10 text-amber-600 dark:bg-amber-500/20 dark:text-amber-400 font-black px-1.5 py-0.5 rounded border border-amber-500/20 flex items-center gap-0.5"
+                          className="text-[9px] bg-amber-500/10 text-amber-600 dark:bg-amber-500/20 dark:text-amber-400 font-bold px-1.5 py-0.5 rounded border border-amber-500/20 flex items-center gap-0.5"
                           title={`Hạn Premium: ${student.premiumUntil ? new Date(student.premiumUntil).toLocaleDateString('vi-VN') : 'Trọn đời'}`}
                         >
                           ⭐ Premium ({statusText})

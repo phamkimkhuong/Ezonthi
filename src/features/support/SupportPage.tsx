@@ -14,7 +14,6 @@ import {
   ChevronRight,
   Inbox,
   X,
-  Sparkles,
   Phone,
   Mail,
   MapPin,
@@ -190,19 +189,19 @@ export const SupportPage: React.FC = () => {
     switch (status) {
       case 'resolved':
         return (
-          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full text-[10px] font-black bg-emerald-500/10 text-emerald-600 dark:text-emerald-400 border border-emerald-500/20">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full text-[10px] font-bold bg-emerald-500/10 text-emerald-600 dark:text-emerald-400 border border-emerald-500/20">
             <CheckCircle2 size={10} /> Đã giải quyết
           </span>
         );
       case 'rejected':
         return (
-          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full text-[10px] font-black bg-rose-500/10 text-rose-500 border border-rose-500/20">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full text-[10px] font-bold bg-rose-500/10 text-rose-500 border border-rose-500/20">
             <AlertCircle size={10} /> Từ chối
           </span>
         );
       default:
         return (
-          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full text-[10px] font-black bg-amber-500/10 text-amber-600 dark:text-amber-400 border border-amber-500/20">
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full text-[10px] font-bold bg-amber-500/10 text-amber-600 dark:text-amber-400 border border-amber-500/20">
             <Loader2 size={10} className="animate-spin" /> Đang chờ duyệt
           </span>
         );
@@ -212,9 +211,9 @@ export const SupportPage: React.FC = () => {
   return (
     <div className="max-w-6xl mx-auto space-y-6 animate-fade-in pb-12">
       {/* Header Banner */}
-      <div className="relative overflow-hidden rounded-3xl bg-gradient-to-r from-emerald-600 via-teal-600 to-indigo-600 p-6 md:p-8 text-white shadow-lg flex flex-col md:flex-row md:items-center justify-between gap-6">
+      <div className="relative overflow-hidden rounded-xl academic-hero-banner p-6 md:p-8 text-white shadow-lg flex flex-col md:flex-row md:items-center justify-between gap-6">
         <div className="space-y-2 z-10">
-          <h2 className="text-xl md:text-2xl font-black tracking-tight flex items-center gap-2.5">
+          <h2 className="text-xl md:text-2xl font-bold tracking-tight flex items-center gap-2.5">
             <LifeBuoy className="animate-pulse" size={26} />
             Hỗ Trợ & Góp Ý Ý Kiến
           </h2>
@@ -223,8 +222,8 @@ export const SupportPage: React.FC = () => {
             Hãy gửi yêu cầu cho thầy cô tại đây. Thầy cô sẽ xem xét và phản hồi sớm nhất!
           </p>
         </div>
-        <div className="z-10 shrink-0 bg-white/10 backdrop-blur-md px-4 py-2.5 rounded-2xl border border-white/20 flex items-center gap-2 text-xs font-extrabold shadow-sm select-none w-fit">
-          <Sparkles size={15} className="text-yellow-300 animate-pulse" />
+        <div className="z-10 shrink-0 bg-white/10 backdrop-blur-md px-4 py-2.5 rounded-2xl border border-white/20 flex items-center gap-2 text-xs font-semibold shadow-sm select-none w-fit">
+          <LifeBuoy size={15} className="text-sky-200" />
           <span>Gửi ý kiến trực tiếp tới thầy cô</span>
         </div>
         {/* Decor */}
@@ -234,48 +233,48 @@ export const SupportPage: React.FC = () => {
       {/* Direct Contact Cards Bar */}
       <div className="grid grid-cols-1 sm:grid-cols-3 gap-4">
         <div className="p-4 rounded-2xl bg-card border border-border/80 shadow-xs flex items-center gap-3.5">
-          <div className="w-10 h-10 rounded-xl bg-emerald-500/10 text-emerald-600 dark:text-emerald-400 flex items-center justify-center font-black shrink-0 border border-emerald-500/20">
+          <div className="w-10 h-10 rounded-xl bg-emerald-500/10 text-emerald-600 dark:text-emerald-400 flex items-center justify-center font-bold shrink-0 border border-emerald-500/20">
             <Phone size={18} />
           </div>
           <div className="space-y-0.5 truncate">
-            <span className="text-[10px] font-black text-muted-foreground uppercase tracking-wider block">Hotline & Zalo Hỗ Trợ</span>
-            <a href={SUPPORT_HOTLINE_TEL} className="text-sm font-black text-foreground hover:text-emerald-600 transition-colors">
+            <span className="text-[10px] font-bold text-muted-foreground uppercase tracking-wider block">Hotline & Zalo Hỗ Trợ</span>
+            <a href={SUPPORT_HOTLINE_TEL} className="text-sm font-bold text-foreground hover:text-emerald-600 transition-colors">
               {SUPPORT_HOTLINE_DISPLAY}
             </a>
           </div>
         </div>
 
         <div className="p-4 rounded-2xl bg-card border border-border/80 shadow-xs flex items-center gap-3.5">
-          <div className="w-10 h-10 rounded-xl bg-indigo-500/10 text-indigo-600 dark:text-indigo-400 flex items-center justify-center font-black shrink-0 border border-indigo-500/20">
+          <div className="w-10 h-10 rounded-xl bg-blue-500/10 text-blue-600 dark:text-blue-400 flex items-center justify-center font-bold shrink-0 border border-blue-500/20">
             <Mail size={18} />
           </div>
           <div className="space-y-0.5 truncate">
-            <span className="text-[10px] font-black text-muted-foreground uppercase tracking-wider block">Email Liên Hệ</span>
-            <a href="mailto:hotro@onthivao10.com" className="text-xs font-black text-foreground hover:text-indigo-600 transition-colors truncate block">
+            <span className="text-[10px] font-bold text-muted-foreground uppercase tracking-wider block">Email Liên Hệ</span>
+            <a href="mailto:hotro@onthivao10.com" className="text-xs font-bold text-foreground hover:text-blue-600 transition-colors truncate block">
               phamkhuong436@gmail.com
             </a>
           </div>
         </div>
 
         <div className="p-4 rounded-2xl bg-card border border-border/80 shadow-xs flex items-center gap-3.5">
-          <div className="w-10 h-10 rounded-xl bg-purple-500/10 text-purple-600 dark:text-purple-400 flex items-center justify-center font-black shrink-0 border border-purple-500/20">
+          <div className="w-10 h-10 rounded-xl bg-teal-500/10 text-teal-600 dark:text-teal-400 flex items-center justify-center font-bold shrink-0 border border-teal-500/20">
             <MapPin size={18} />
           </div>
           <div className="space-y-0.5 truncate">
-            <span className="text-[10px] font-black text-muted-foreground uppercase tracking-wider block">Địa Chỉ Văn Phòng</span>
-            <span className="text-xs font-black text-foreground">Hồ Chí Minh, Việt Nam</span>
+            <span className="text-[10px] font-bold text-muted-foreground uppercase tracking-wider block">Địa Chỉ Văn Phòng</span>
+            <span className="text-xs font-bold text-foreground">Hồ Chí Minh, Việt Nam</span>
           </div>
         </div>
       </div>
 
       {/* Zalo Study Community Callout */}
-      <div className="p-4 sm:p-5 rounded-2xl border border-sky-500/25 bg-gradient-to-r from-sky-500/[0.07] via-card to-indigo-500/[0.05] shadow-xs flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+      <div className="p-4 sm:p-5 rounded-2xl border border-sky-500/25 bg-card shadow-xs flex flex-col sm:flex-row sm:items-center justify-between gap-4">
         <div className="flex items-start sm:items-center gap-3.5 min-w-0">
           <div className="w-11 h-11 rounded-xl bg-sky-500/15 text-sky-600 dark:text-sky-400 flex items-center justify-center shrink-0 border border-sky-500/25">
             <MessageCircle size={20} />
           </div>
           <div className="space-y-0.5 min-w-0">
-            <h3 className="text-sm font-black text-foreground">
+            <h3 className="text-sm font-bold text-foreground">
               Nhóm Zalo Cộng đồng Học tập — {ZALO_COMMUNITY_NAME}
             </h3>
             <p className="text-xs text-muted-foreground font-medium">
@@ -287,7 +286,7 @@ export const SupportPage: React.FC = () => {
           href={ZALO_COMMUNITY_URL}
           target="_blank"
           rel="noopener noreferrer"
-          className="inline-flex items-center justify-center gap-2 rounded-xl bg-sky-600 hover:bg-sky-700 text-white px-5 py-2.5 text-xs font-extrabold shadow-sm transition-all shrink-0 active:scale-95"
+          className="inline-flex items-center justify-center gap-2 rounded-xl bg-sky-600 hover:bg-sky-700 text-white px-5 py-2.5 text-xs font-semibold shadow-sm transition-all shrink-0 active:scale-95"
         >
           <span>Tham gia Nhóm Zalo ngay</span>
           <ExternalLink size={13} />
@@ -301,7 +300,7 @@ export const SupportPage: React.FC = () => {
         <div className={user ? "lg:col-span-3" : "lg:col-span-5 max-w-3xl mx-auto w-full"}>
           <Card className="border-border/50 bg-card shadow-sm h-full flex flex-col">
             <CardHeader className="p-6 border-b border-border/20">
-              <CardTitle className="text-foreground text-sm font-black uppercase tracking-wider flex items-center gap-2">
+              <CardTitle className="text-foreground text-sm font-bold uppercase tracking-wider flex items-center gap-2">
                 <Send size={16} className="text-emerald-500" />
                 Gửi yêu cầu hỗ trợ mới
               </CardTitle>
@@ -317,7 +316,7 @@ export const SupportPage: React.FC = () => {
                       <CheckCircle2 size={36} className="animate-bounce" />
                     </div>
                     <div className="space-y-1.5">
-                      <h4 className="font-black text-sm text-foreground">Gửi yêu cầu thành công!</h4>
+                      <h4 className="font-bold text-sm text-foreground">Gửi yêu cầu thành công!</h4>
                       {user ? (
                         <p className="text-xs text-muted-foreground font-semibold leading-relaxed">
                           Yêu cầu hỗ trợ của em đã được gửi trực tiếp đến thầy cô.
@@ -334,7 +333,7 @@ export const SupportPage: React.FC = () => {
                 ) : (
                   <>
                     <div className="space-y-2">
-                      <label className="text-[10px] font-black uppercase tracking-wider text-muted-foreground">Phân loại hỗ trợ</label>
+                      <label className="text-[10px] font-bold uppercase tracking-wider text-muted-foreground">Phân loại hỗ trợ</label>
                       <div className="grid grid-cols-2 sm:grid-cols-4 gap-2">
                         {(['bug', 'feature', 'question', 'other'] as const).map((cat) => (
                           <button
@@ -342,9 +341,9 @@ export const SupportPage: React.FC = () => {
                             type="button"
                             onClick={() => setCategory(cat)}
                             className={cn(
-                              "py-2.5 px-3.5 rounded-xl text-[10px] font-black border text-center transition-all cursor-pointer shadow-sm active:scale-97",
+                              "py-2.5 px-3.5 rounded-xl text-[10px] font-bold border text-center transition-all cursor-pointer shadow-sm active:scale-97",
                               category === cat
-                                ? "bg-emerald-500/10 border-emerald-500 text-emerald-600 dark:text-emerald-400 font-black shadow-inner"
+                                ? "bg-emerald-500/10 border-emerald-500 text-emerald-600 dark:text-emerald-400 font-bold shadow-inner"
                                 : "border-border/60 text-muted-foreground hover:bg-secondary/40 hover:text-foreground"
                             )}
                           >
@@ -361,7 +360,7 @@ export const SupportPage: React.FC = () => {
                     {!user && (
                       <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
                         <div className="space-y-1.5">
-                          <label htmlFor="guest-name" className="text-[10px] font-black uppercase tracking-wider text-muted-foreground">Họ và tên của bạn <span className="text-rose-500">*</span></label>
+                          <label htmlFor="guest-name" className="text-[10px] font-bold uppercase tracking-wider text-muted-foreground">Họ và tên của bạn <span className="text-rose-500">*</span></label>
                           <input
                             id="guest-name"
                             type="text"
@@ -374,7 +373,7 @@ export const SupportPage: React.FC = () => {
                         </div>
 
                         <div className="space-y-1.5">
-                          <label htmlFor="guest-email" className="text-[10px] font-black uppercase tracking-wider text-muted-foreground">Email nhận phản hồi <span className="text-rose-500">*</span></label>
+                          <label htmlFor="guest-email" className="text-[10px] font-bold uppercase tracking-wider text-muted-foreground">Email nhận phản hồi <span className="text-rose-500">*</span></label>
                           <input
                             id="guest-email"
                             type="email"
@@ -389,7 +388,7 @@ export const SupportPage: React.FC = () => {
                     )}
 
                     <div className="space-y-1.5">
-                      <label htmlFor="ticket-title" className="text-[10px] font-black uppercase tracking-wider text-muted-foreground">Tiêu đề yêu cầu</label>
+                      <label htmlFor="ticket-title" className="text-[10px] font-bold uppercase tracking-wider text-muted-foreground">Tiêu đề yêu cầu</label>
                       <input
                         id="ticket-title"
                         type="text"
@@ -402,7 +401,7 @@ export const SupportPage: React.FC = () => {
                     </div>
 
                     <div className="space-y-1.5">
-                      <label htmlFor="ticket-desc" className="text-[10px] font-black uppercase tracking-wider text-muted-foreground">Mô tả chi tiết góp ý / lỗi gặp phải</label>
+                      <label htmlFor="ticket-desc" className="text-[10px] font-bold uppercase tracking-wider text-muted-foreground">Mô tả chi tiết góp ý / lỗi gặp phải</label>
                       <textarea
                         id="ticket-desc"
                         required
@@ -415,7 +414,7 @@ export const SupportPage: React.FC = () => {
                     </div>
 
                     <div className="space-y-1.5">
-                      <label className="text-[10px] font-black uppercase tracking-wider text-muted-foreground">Ảnh minh họa đính kèm (nếu có)</label>
+                      <label className="text-[10px] font-bold uppercase tracking-wider text-muted-foreground">Ảnh minh họa đính kèm (nếu có)</label>
 
                       {screenshotPreview ? (
                         <div className="relative border border-border/30 rounded-2xl overflow-hidden shadow-sm group max-w-md">
@@ -490,8 +489,8 @@ export const SupportPage: React.FC = () => {
           <div className="lg:col-span-2">
             <Card className="border-border/50 bg-card shadow-sm h-full flex flex-col">
               <CardHeader className="p-6 border-b border-border/20">
-                <CardTitle className="text-foreground text-sm font-black uppercase tracking-wider flex items-center gap-2">
-                  <Inbox size={16} className="text-indigo-500" />
+                <CardTitle className="text-foreground text-sm font-bold uppercase tracking-wider flex items-center gap-2">
+                  <Inbox size={16} className="text-blue-500" />
                   Yêu cầu đã gửi ({tickets.length})
                 </CardTitle>
                 <CardDescription className="text-[10px] font-semibold text-muted-foreground mt-0.5">
@@ -508,7 +507,7 @@ export const SupportPage: React.FC = () => {
                   <div className="h-48 flex flex-col items-center justify-center gap-3 text-center py-12 bg-secondary/15 rounded-2xl border border-dashed border-border/20">
                     <Inbox size={32} className="text-muted-foreground/30 animate-bounce" />
                     <div className="space-y-1">
-                      <span className="font-extrabold text-xs text-foreground block">Chưa gửi yêu cầu nào</span>
+                      <span className="font-semibold text-xs text-foreground block">Chưa gửi yêu cầu nào</span>
                       <span className="text-[10px] text-muted-foreground font-semibold">Các yêu cầu em gửi sẽ hiển thị tại đây.</span>
                     </div>
                   </div>
@@ -521,24 +520,24 @@ export const SupportPage: React.FC = () => {
                     >
                       <div className="space-y-2 max-w-[85%]">
                         <div className="flex items-center gap-2 flex-wrap">
-                          <span className={cn("px-2 py-0.5 rounded text-[8px] font-black border uppercase tracking-wider", getCategoryBadgeColor(ticket.category))}>
+                          <span className={cn("px-2 py-0.5 rounded text-[8px] font-bold border uppercase tracking-wider", getCategoryBadgeColor(ticket.category))}>
                             {getCategoryLabel(ticket.category)}
                           </span>
                           {ticket.status === 'resolved' ? (
-                            <span className="inline-flex items-center gap-1 px-1.5 py-0.5 rounded-full text-[8px] font-black bg-emerald-500/10 text-emerald-600 dark:text-emerald-400 border border-emerald-500/10">
+                            <span className="inline-flex items-center gap-1 px-1.5 py-0.5 rounded-full text-[8px] font-bold bg-emerald-500/10 text-emerald-600 dark:text-emerald-400 border border-emerald-500/10">
                               Đã giải quyết
                             </span>
                           ) : ticket.status === 'rejected' ? (
-                            <span className="inline-flex items-center gap-1 px-1.5 py-0.5 rounded-full text-[8px] font-black bg-rose-500/10 text-rose-500 border border-rose-500/10">
+                            <span className="inline-flex items-center gap-1 px-1.5 py-0.5 rounded-full text-[8px] font-bold bg-rose-500/10 text-rose-500 border border-rose-500/10">
                               Từ chối
                             </span>
                           ) : (
-                            <span className="inline-flex items-center gap-1 px-1.5 py-0.5 rounded-full text-[8px] font-black bg-amber-500/10 text-amber-600 dark:text-amber-400 border border-amber-500/10 animate-pulse">
+                            <span className="inline-flex items-center gap-1 px-1.5 py-0.5 rounded-full text-[8px] font-bold bg-amber-500/10 text-amber-600 dark:text-amber-400 border border-amber-500/10 animate-pulse">
                               Đang chờ
                             </span>
                           )}
                         </div>
-                        <h4 className="font-black text-xs text-foreground truncate">{ticket.title}</h4>
+                        <h4 className="font-bold text-xs text-foreground truncate">{ticket.title}</h4>
                         <span className="text-[9px] text-muted-foreground font-semibold block">
                           Ngày gửi: {new Date(ticket.createdAt).toLocaleDateString('vi-VN')}
                         </span>
@@ -565,7 +564,7 @@ export const SupportPage: React.FC = () => {
                 <div className="w-8 h-8 rounded-xl bg-primary/10 text-primary flex items-center justify-center shrink-0">
                   <LifeBuoy size={16} />
                 </div>
-                <span className="font-black text-xs uppercase tracking-wider text-foreground">Chi tiết yêu cầu hỗ trợ</span>
+                <span className="font-bold text-xs uppercase tracking-wider text-foreground">Chi tiết yêu cầu hỗ trợ</span>
               </div>
               <button
                 onClick={() => setSelectedTicket(null)}
@@ -582,7 +581,7 @@ export const SupportPage: React.FC = () => {
               <div className="space-y-3 pb-4 border-b border-border/40">
                 <div className="flex items-center justify-between gap-3 flex-wrap">
                   <div className="flex items-center gap-1.5 flex-wrap">
-                    <span className={cn("px-2 py-0.5 rounded-lg text-[9px] font-black border uppercase tracking-wider", getCategoryBadgeColor(selectedTicket.category))}>
+                    <span className={cn("px-2 py-0.5 rounded-lg text-[9px] font-bold border uppercase tracking-wider", getCategoryBadgeColor(selectedTicket.category))}>
                       {getCategoryLabel(selectedTicket.category)}
                     </span>
                     {getStatusBadge(selectedTicket.status)}
@@ -592,7 +591,7 @@ export const SupportPage: React.FC = () => {
                   </span>
                 </div>
                 <div className="space-y-1">
-                  <h3 className="font-black text-base text-foreground leading-snug">{selectedTicket.title}</h3>
+                  <h3 className="font-bold text-base text-foreground leading-snug">{selectedTicket.title}</h3>
                   <span className="text-[9px] text-muted-foreground font-semibold block bg-secondary/40 px-2.5 py-0.75 rounded-md w-fit font-mono select-all">
                     Mã: {selectedTicket.id}
                   </span>
@@ -601,7 +600,7 @@ export const SupportPage: React.FC = () => {
 
               {/* Student Question Description */}
               <div className="space-y-2">
-                <span className="text-[9px] font-black text-muted-foreground block uppercase tracking-wider">Nội dung câu hỏi / ý kiến:</span>
+                <span className="text-[9px] font-bold text-muted-foreground block uppercase tracking-wider">Nội dung câu hỏi / ý kiến:</span>
                 <div className="p-4 bg-slate-50 dark:bg-slate-900/30 rounded-2xl border border-border/40 text-xs font-semibold text-foreground/80 leading-relaxed whitespace-pre-wrap shadow-inner">
                   {selectedTicket.description}
                 </div>
@@ -610,7 +609,7 @@ export const SupportPage: React.FC = () => {
               {/* Screenshot attached */}
               {selectedTicket.screenshotUrl && (
                 <div className="space-y-2">
-                  <span className="text-[9px] font-black text-muted-foreground block uppercase tracking-wider">Ảnh minh họa đính kèm:</span>
+                  <span className="text-[9px] font-bold text-muted-foreground block uppercase tracking-wider">Ảnh minh họa đính kèm:</span>
                   <a
                     href={selectedTicket.screenshotUrl}
                     target="_blank"
@@ -628,17 +627,17 @@ export const SupportPage: React.FC = () => {
 
               {/* Teacher response */}
               <div className="border-t border-border/30 pt-4 space-y-3">
-                <span className="text-[9px] font-black text-muted-foreground block uppercase tracking-wider">Phản hồi của Giáo viên:</span>
+                <span className="text-[9px] font-bold text-muted-foreground block uppercase tracking-wider">Phản hồi của Giáo viên:</span>
 
                 {selectedTicket.teacherResponse ? (
                   <div className="flex gap-3 items-start">
                     {/* Teacher Icon Avatar */}
-                    <div className="w-8 h-8 rounded-xl bg-gradient-to-tr from-primary to-indigo-600 text-white flex items-center justify-center shadow-md shrink-0">
+                    <div className="w-8 h-8 rounded-xl bg-primary text-white flex items-center justify-center shadow-md shrink-0">
                       <GraduationCap size={15} />
                     </div>
                     <div className="flex-1 p-4 rounded-2xl bg-primary/8 border border-primary/15 text-xs leading-relaxed space-y-2 shadow-xs">
                       <div className="flex items-center justify-between gap-2 border-b border-primary/10 pb-1.5 mb-1">
-                        <span className="text-[10px] font-black text-primary uppercase tracking-wider">Ban chuyên môn</span>
+                        <span className="text-[10px] font-bold text-primary uppercase tracking-wider">Ban chuyên môn</span>
                         <span className="text-[8px] text-muted-foreground font-bold">
                           {new Date(selectedTicket.updatedAt).toLocaleString('vi-VN')}
                         </span>

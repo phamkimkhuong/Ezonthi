@@ -10,7 +10,7 @@ import {
 } from './roadmapFallback';
 import type { RoadmapQuestionType } from '@/types/roadmapContract';
 import type { GradeCode, SubjectCode } from '@/types';
-import { BookOpen, Search, X, List, LayoutGrid, Lock, PlayCircle, RotateCcw, Sparkles, ChevronDown, ChevronUp, Check, Zap, FileText, Target } from 'lucide-react';
+import { BookOpen, Search, X, List, LayoutGrid, Lock, PlayCircle, RotateCcw, ChevronDown, ChevronUp, Check, Zap, FileText, Target } from 'lucide-react';
 import { matchesSearchKeyword } from '@/utils/searchHelper';
 import { cn } from '@/utils/cn';
 import { MONETIZATION_ENABLED } from '@/utils/premium';
@@ -677,7 +677,7 @@ export const Roadmap: React.FC = () => {
       />
       {/* Header Giới thiệu Lộ trình */}
       <div className="text-center space-y-3">
-        <h1 className="text-xl md:text-3xl font-extrabold text-foreground tracking-tight flex items-center justify-center gap-2 font-sans">
+        <h1 className="text-xl md:text-3xl font-semibold text-foreground tracking-tight flex items-center justify-center gap-2 font-sans">
           {selectedGrade === 'grade9' ? 'Lộ trình Ôn thi' : 'Lộ trình Học tốt'} môn {getSubjectIcon(selectedSubject)} {getSubjectName(selectedSubject)} {selectedGrade === 'grade9' ? 'vào 10' : gradeLabel}
         </h1>
         <p className="text-xs md:text-sm text-muted-foreground max-w-2xl mx-auto leading-relaxed font-medium">
@@ -691,13 +691,13 @@ export const Roadmap: React.FC = () => {
                 type="button"
                 onClick={() => handleViewChange('videos')}
                 className={cn(
-                  "px-5 py-2.5 rounded-xl text-xs font-black transition-all cursor-pointer",
+                  "px-5 py-2.5 rounded-xl text-xs font-bold transition-all cursor-pointer",
                   activeView === 'videos'
                     ? selectedSubject === 'chemistry'
-                      ? "bg-card text-emerald-600 dark:text-emerald-400 shadow-sm font-black"
+                      ? "bg-card text-emerald-600 dark:text-emerald-400 shadow-sm font-bold"
                       : selectedSubject === 'biology'
-                        ? "bg-card text-green-600 dark:text-green-400 shadow-sm font-black"
-                        : "bg-card text-blue-600 dark:text-blue-400 shadow-sm font-black"
+                        ? "bg-card text-green-600 dark:text-green-400 shadow-sm font-bold"
+                        : "bg-card text-blue-600 dark:text-blue-400 shadow-sm font-bold"
                     : "text-muted-foreground hover:text-foreground font-bold"
                 )}
               >
@@ -707,13 +707,13 @@ export const Roadmap: React.FC = () => {
                 type="button"
                 onClick={() => handleViewChange('roadmap')}
                 className={cn(
-                  "px-5 py-2.5 rounded-xl text-xs font-black transition-all cursor-pointer",
+                  "px-5 py-2.5 rounded-xl text-xs font-bold transition-all cursor-pointer",
                   activeView === 'roadmap'
                     ? selectedSubject === 'chemistry'
-                      ? "bg-card text-emerald-600 dark:text-emerald-400 shadow-sm font-black"
+                      ? "bg-card text-emerald-600 dark:text-emerald-400 shadow-sm font-bold"
                       : selectedSubject === 'biology'
-                        ? "bg-card text-green-600 dark:text-green-400 shadow-sm font-black"
-                        : "bg-card text-blue-600 dark:text-blue-400 shadow-sm font-black"
+                        ? "bg-card text-green-600 dark:text-green-400 shadow-sm font-bold"
+                        : "bg-card text-blue-600 dark:text-blue-400 shadow-sm font-bold"
                     : "text-muted-foreground hover:text-foreground font-bold"
                 )}
               >
@@ -738,7 +738,7 @@ export const Roadmap: React.FC = () => {
           {!user && (
             <div className="bg-primary/7 border border-primary/20 border-l-4 border-l-primary rounded-xl p-5 flex flex-col md:flex-row items-center justify-between gap-4 w-full mx-auto mb-8">
               <div className="space-y-1 text-left">
-                <h3 className="text-sm font-black text-foreground">Bạn đang xem lộ trình học ở chế độ xem thử</h3>
+                <h3 className="text-sm font-bold text-foreground">Bạn đang xem lộ trình học ở chế độ xem thử</h3>
                 <p className="text-[11px] text-muted-foreground font-semibold">Đăng nhập tài khoản để lưu tiến trình học tập, mở khóa toàn bộ lộ trình và bắt đầu thực hành luyện tập.</p>
               </div>
               <button
@@ -867,7 +867,7 @@ export const Roadmap: React.FC = () => {
                   className={cn(
                     "px-2.5 py-1 rounded-lg text-xs font-bold transition-all cursor-pointer shrink-0 border max-w-[230px] truncate",
                     activeExamScope?.kind === 'topic'
-                      ? "bg-indigo-600 text-white border-indigo-600 shadow-xs"
+                      ? "bg-blue-600 text-white border-blue-600 shadow-xs"
                       : "bg-secondary/40 hover:bg-secondary text-muted-foreground hover:text-foreground border-border/40"
                   )}
                 >
@@ -928,7 +928,7 @@ export const Roadmap: React.FC = () => {
                   className={cn(
                     "px-3 py-1 rounded-lg text-xs font-bold transition-all cursor-pointer shrink-0 border",
                     filterStatus === 'completed'
-                      ? "bg-indigo-600 text-white border-indigo-600 shadow-xs"
+                      ? "bg-blue-600 text-white border-blue-600 shadow-xs"
                       : "bg-secondary/40 hover:bg-secondary text-muted-foreground hover:text-foreground border-border/40"
                   )}
                 >
@@ -966,18 +966,18 @@ export const Roadmap: React.FC = () => {
               <div className="flex flex-col lg:flex-row lg:items-center justify-between gap-4">
                 <div className="space-y-1.5 min-w-0">
                   <div className="flex items-center gap-2 flex-wrap">
-                    <span className={cn("inline-flex items-center gap-1 px-2.5 py-0.5 rounded-md text-[10px] font-black uppercase tracking-wider text-white", subjectTheme.solid)}>
+                    <span className={cn("inline-flex items-center gap-1 px-2.5 py-0.5 rounded-md text-[10px] font-bold uppercase tracking-wider text-white", subjectTheme.solid)}>
                       <Zap size={11} className="fill-current" />
                       {activeExamScope.label}
                     </span>
                     <span className="text-[11px] font-bold text-muted-foreground">
                       {activeExamPrepSummary.scopedTopicCount} chương • {activeExamPrepSummary.scopedTypeCount} dạng bài
                     </span>
-                    <span className="text-[11px] font-extrabold text-emerald-600 dark:text-emerald-400 bg-emerald-500/10 px-2 py-0.5 rounded-md border border-emerald-500/20">
+                    <span className="text-[11px] font-semibold text-emerald-600 dark:text-emerald-400 bg-emerald-500/10 px-2 py-0.5 rounded-md border border-emerald-500/20">
                       {activeExamPrepSummary.readyCount}/{activeExamPrepSummary.scopedTypeCount} dạng đủ nền đi thi
                     </span>
                   </div>
-                  <h3 className="text-base sm:text-lg font-black text-foreground truncate">
+                  <h3 className="text-base sm:text-lg font-bold text-foreground truncate">
                     {activeExamScope.title}
                   </h3>
                   <p className="text-xs text-muted-foreground font-medium">
@@ -991,7 +991,7 @@ export const Roadmap: React.FC = () => {
                       type="button"
                       onClick={() => navigate(`${buildCoursePath(effectiveGrade, effectiveSubject, 'practice')}?scope=${encodeURIComponent(activeExamScope.key)}`)}
                       className={cn(
-                        "px-4 py-2.5 rounded-xl text-xs font-black text-white shadow-md hover:opacity-95 active:scale-95 transition-all cursor-pointer inline-flex items-center gap-1.5",
+                        "px-4 py-2.5 rounded-xl text-xs font-bold text-white shadow-md hover:opacity-95 active:scale-95 transition-all cursor-pointer inline-flex items-center gap-1.5",
                         subjectTheme.solid
                       )}
                     >
@@ -1082,9 +1082,9 @@ export const Roadmap: React.FC = () => {
                       )}>
                         <div className="absolute top-0 right-0 w-24 h-24 bg-current/5 rounded-full blur-2xl group-hover:scale-125 transition-transform duration-500" />
                         <div className="flex items-center justify-between gap-3 flex-wrap relative z-10">
-                          <h3 className="text-base font-black tracking-tight uppercase tracking-wider font-sans">{tier.title}</h3>
+                          <h3 className="text-base font-bold tracking-tight uppercase tracking-wider font-sans">{tier.title}</h3>
                           {MONETIZATION_ENABLED && tier.id === 3 && !isPremium && visibleTopics.some(topic => !isOptionalEnglishListeningTopic(topic.id)) && (
-                            <span className="px-2.5 py-0.75 text-[8px] bg-brand-action text-white rounded-md font-black tracking-widest uppercase shadow-sm animate-pulse-glow">👑 Khóa Premium</span>
+                            <span className="px-2.5 py-0.75 text-[8px] bg-brand-action text-white rounded-md font-bold tracking-widest uppercase shadow-sm animate-pulse-glow">👑 Khóa Premium</span>
                           )}
                         </div>
                         <p className="text-xs text-muted-foreground font-bold mt-2 leading-relaxed relative z-10">
@@ -1108,7 +1108,7 @@ export const Roadmap: React.FC = () => {
                           <div key={topic.id} className="relative group/topic">
                             {/* Điểm nút trên trục thời gian - Đồng bộ màu theo môn học */}
                             <div className={cn(
-                              "absolute -left-[31px] md:-left-[45px] top-3.5 w-7 h-7 md:w-8 md:h-8 rounded-full border-4 border-background flex items-center justify-center text-[10px] md:text-xs font-black shadow-md transition-all duration-300 group-hover/topic:scale-110",
+                              "absolute -left-[31px] md:-left-[45px] top-3.5 w-7 h-7 md:w-8 md:h-8 rounded-full border-4 border-background flex items-center justify-center text-[10px] md:text-xs font-bold shadow-md transition-all duration-300 group-hover/topic:scale-110",
                               !isTopicUnlocked
                                 ? "bg-slate-200 dark:bg-slate-800 text-slate-500 dark:text-slate-400 border-slate-100 dark:border-slate-900 shadow-none"
                                 : subjectTheme.solid
@@ -1136,7 +1136,7 @@ export const Roadmap: React.FC = () => {
                                     <div className="flex flex-wrap items-center justify-between gap-3">
                                       <div className="flex items-center gap-2.5 min-w-0 flex-1">
                                         <h4 className={cn(
-                                          "text-sm sm:text-base font-extrabold flex items-center gap-2 font-sans transition-colors truncate",
+                                          "text-sm sm:text-base font-semibold flex items-center gap-2 font-sans transition-colors truncate",
                                           isTopicUnlocked
                                             ? "text-foreground group-hover/header:text-primary"
                                             : "text-muted-foreground/75"
@@ -1159,7 +1159,7 @@ export const Roadmap: React.FC = () => {
                                           <div className="h-2 w-16 sm:w-24 bg-slate-200 dark:bg-slate-800 rounded-full overflow-hidden shrink-0 shadow-inner">
                                             <div className="h-full bg-primary rounded-full transition-all duration-300" style={{ width: `${percent}%` }} />
                                           </div>
-                                          <span className="text-[11px] text-primary font-black w-8 text-right">{percent}%</span>
+                                          <span className="text-[11px] text-primary font-bold w-8 text-right">{percent}%</span>
                                         </div>
 
                                         {/* Bảng đối chiếu SGK */}
@@ -1170,7 +1170,7 @@ export const Roadmap: React.FC = () => {
                                               e.stopPropagation();
                                               setMappingModalTopic({ id: topic.id, name: topic.name });
                                             }}
-                                            className="hidden sm:inline-flex items-center gap-1 text-[10px] font-extrabold text-emerald-600 hover:text-emerald-700 dark:text-emerald-400 bg-emerald-500/10 hover:bg-emerald-500/20 px-2 py-1 rounded-lg border border-emerald-500/20 transition-all cursor-pointer shadow-2xs active:scale-95"
+                                            className="hidden sm:inline-flex items-center gap-1 text-[10px] font-semibold text-emerald-600 hover:text-emerald-700 dark:text-emerald-400 bg-emerald-500/10 hover:bg-emerald-500/20 px-2 py-1 rounded-lg border border-emerald-500/20 transition-all cursor-pointer shadow-2xs active:scale-95"
                                             title="Bảng đối chiếu SGK chuẩn"
                                           >
                                             <BookOpen size={11} />
@@ -1340,7 +1340,7 @@ export const Roadmap: React.FC = () => {
                                                   )}
                                                 </span>
                                               ) : metrics.totalQ > 0 ? (
-                                                <span className="hidden sm:inline-flex items-center gap-1 text-[11px] font-semibold text-indigo-700 dark:text-indigo-300 bg-indigo-500/10 px-2 py-0.5 rounded-md">
+                                                <span className="hidden sm:inline-flex items-center gap-1 text-[11px] font-semibold text-blue-700 dark:text-blue-300 bg-blue-500/10 px-2 py-0.5 rounded-md">
                                                   {metrics.coreDoneCount}/{metrics.coreTarget} cốt lõi • kho {metrics.totalQ}
                                                 </span>
                                               ) : (
@@ -1399,7 +1399,7 @@ export const Roadmap: React.FC = () => {
                                                     ✓ Hoàn thành
                                                   </span>
                                                 ) : metrics.isRead || metrics.attemptsCount > 0 ? (
-                                                  <span className="inline-flex items-center gap-1 text-[9px] font-bold px-2 py-0.75 rounded-lg bg-indigo-500/10 border border-indigo-500/20 text-indigo-600 dark:text-indigo-400">
+                                                  <span className="inline-flex items-center gap-1 text-[9px] font-bold px-2 py-0.75 rounded-lg bg-blue-500/10 border border-blue-500/20 text-blue-600 dark:text-blue-400">
                                                     ⚡ Đang luyện
                                                   </span>
                                                 ) : (
@@ -1477,7 +1477,7 @@ export const Roadmap: React.FC = () => {
                                     <div className="p-3.5 sm:p-4 rounded-2xl bg-secondary/30 border border-border/50 flex flex-col sm:flex-row items-center justify-between gap-3 mt-3 hover:border-primary/30 transition-all">
                                       <div className="flex items-center gap-3 text-left">
                                         <div className="w-8 h-8 rounded-xl bg-primary/10 text-primary flex items-center justify-center shrink-0">
-                                          <Sparkles size={16} />
+                                          <Target size={16} />
                                         </div>
                                         <div>
                                           <h5 className="text-xs font-bold text-foreground">Luyện tập tổng hợp: {topic.name}</h5>

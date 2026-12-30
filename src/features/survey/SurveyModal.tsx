@@ -3,7 +3,7 @@ import type { SurveyConfig } from '../../types/surveyTypes';
 import { SurveyStepRenderer } from './SurveyStepRenderer';
 import { surveyService } from '../../services/surveyService';
 import { useAppStore } from '../../services/store';
-import { X, ArrowLeft, ArrowRight, CheckCircle2, Sparkles } from 'lucide-react';
+import { X, ArrowLeft, ArrowRight, CheckCircle2, MessageSquare } from 'lucide-react';
 import type { GradeCode, SubjectCode } from '../../types';
 
 interface SurveyModalProps {
@@ -156,8 +156,8 @@ export const SurveyModal: React.FC<SurveyModalProps> = ({ isOpen, config, onClos
         {/* Header Bar */}
         <div className="flex items-center justify-between p-5 border-b border-slate-100 dark:border-slate-800/80 bg-slate-50/50 dark:bg-slate-900/50">
           <div className="flex items-center gap-2">
-            <div className="p-2 rounded-xl bg-indigo-50 dark:bg-indigo-950/60 text-indigo-600 dark:text-indigo-400">
-              <Sparkles className="w-5 h-5" />
+            <div className="p-2 rounded-xl bg-blue-50 dark:bg-blue-950/60 text-blue-600 dark:text-blue-400">
+              <MessageSquare className="w-5 h-5" />
             </div>
             <div>
               <h2 className="font-bold text-slate-900 dark:text-white text-base sm:text-lg leading-tight">
@@ -182,7 +182,7 @@ export const SurveyModal: React.FC<SurveyModalProps> = ({ isOpen, config, onClos
         {!isCompleted && (
           <div className="w-full bg-slate-100 dark:bg-slate-800 h-1.5 overflow-hidden">
             <div
-              className="bg-indigo-600 dark:bg-indigo-500 h-full transition-all duration-300 ease-out"
+              className="bg-blue-600 dark:bg-blue-500 h-full transition-all duration-300 ease-out"
               style={{ width: `${progressPercent}%` }}
             />
           </div>
@@ -193,7 +193,7 @@ export const SurveyModal: React.FC<SurveyModalProps> = ({ isOpen, config, onClos
           {isCompleted ? (
             <div className="py-10 flex flex-col items-center justify-center text-center animate-fadeIn">
               <CheckCircle2 className="w-16 h-16 text-emerald-500 mb-4 animate-bounce" />
-              <h3 className="text-2xl font-extrabold text-slate-900 dark:text-white mb-2">
+              <h3 className="text-2xl font-semibold text-slate-900 dark:text-white mb-2">
                 Cảm ơn bạn rất nhiều! 🎉
               </h3>
               <p className="text-sm text-slate-600 dark:text-slate-300 max-w-sm">
@@ -204,7 +204,7 @@ export const SurveyModal: React.FC<SurveyModalProps> = ({ isOpen, config, onClos
             <div className="flex flex-col gap-5">
               {/* Question Header */}
               <div>
-                <div className="text-xs font-bold text-indigo-600 dark:text-indigo-400 uppercase tracking-wider mb-1">
+                <div className="text-xs font-bold text-blue-600 dark:text-blue-400 uppercase tracking-wider mb-1">
                   Câu hỏi {currentStep + 1} / {config.questions.length}
                 </div>
                 <h3 className="text-lg sm:text-xl font-bold text-slate-900 dark:text-white">
@@ -262,7 +262,7 @@ export const SurveyModal: React.FC<SurveyModalProps> = ({ isOpen, config, onClos
                 disabled={!canProceed() || isSubmitting}
                 className={`flex items-center gap-2 px-6 py-2.5 rounded-xl text-sm font-bold text-white transition-all cursor-pointer shadow-lg ${
                   canProceed() && !isSubmitting
-                    ? 'bg-indigo-600 hover:bg-indigo-700 dark:bg-indigo-500 dark:hover:bg-indigo-600 shadow-indigo-500/20 active:scale-95'
+                    ? 'bg-blue-600 hover:bg-blue-700 dark:bg-blue-500 dark:hover:bg-blue-600 shadow-blue-500/20 active:scale-95'
                     : 'bg-slate-300 dark:bg-slate-800 text-slate-400 dark:text-slate-600 cursor-not-allowed shadow-none'
                 }`}
               >

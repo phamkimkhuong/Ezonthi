@@ -104,7 +104,7 @@ export const ResultCard: React.FC<ResultCardProps> = ({
         {/* Đề bài (Xem lại câu hỏi) */}
         <div className="space-y-3 text-left">
           <div className="border-b border-border pb-3 flex items-center justify-between">
-            <h4 className="text-xs font-black text-foreground flex items-center gap-1.5 uppercase tracking-wider">
+            <h4 className="text-xs font-bold text-foreground flex items-center gap-1.5 uppercase tracking-wider">
               📖 Đề bài:
             </h4>
 
@@ -114,7 +114,7 @@ export const ResultCard: React.FC<ResultCardProps> = ({
                 variant="ghost"
                 size="sm"
                 onClick={() => setShowTranslation(!showTranslation)}
-                className="text-xs font-extrabold gap-1.5 text-indigo-600 hover:text-indigo-700 hover:bg-indigo-50 dark:text-indigo-400 dark:hover:bg-indigo-950/40 cursor-pointer h-8 px-2.5 rounded-lg border border-indigo-500/20"
+                className="text-xs font-semibold gap-1.5 text-blue-600 hover:text-blue-700 hover:bg-blue-50 dark:text-blue-400 dark:hover:bg-blue-950/40 cursor-pointer h-8 px-2.5 rounded-lg border border-blue-500/20"
               >
                 <Languages className="w-3.5 h-3.5" />
                 {showTranslation ? '🔤 xem Tiếng Anh gốc' : '🌐 Dịch nghĩa Tiếng Việt'}
@@ -127,8 +127,8 @@ export const ResultCard: React.FC<ResultCardProps> = ({
 
             {/* Bản dịch Đề bài tiếng Việt */}
             {showTranslation && currentQuestion.translation?.content && (
-              <div className="p-3.5 rounded-xl bg-indigo-500/10 border border-indigo-500/20 text-indigo-950 dark:text-indigo-200 text-xs font-medium space-y-1 animate-fade-in">
-                <div className="text-[10px] font-black uppercase text-indigo-600 dark:text-indigo-400 flex items-center gap-1">
+              <div className="p-3.5 rounded-xl bg-blue-500/10 border border-blue-500/20 text-blue-950 dark:text-blue-200 text-xs font-medium space-y-1 animate-fade-in">
+                <div className="text-[10px] font-bold uppercase text-blue-600 dark:text-blue-400 flex items-center gap-1">
                   <Languages className="w-3 h-3" /> Bản dịch Tiếng Việt:
                 </div>
                 <div className="font-semibold text-xs leading-relaxed">
@@ -187,7 +187,7 @@ export const ResultCard: React.FC<ResultCardProps> = ({
                   >
                     <div className="flex items-center gap-2.5 flex-1 min-w-0">
                       <span className={cn(
-                        "w-6 h-6 rounded-lg flex items-center justify-center font-extrabold shadow-sm text-[11px] shrink-0",
+                        "w-6 h-6 rounded-lg flex items-center justify-center font-semibold shadow-sm text-[11px] shrink-0",
                         isCorrectAnswer
                           ? "bg-emerald-500 text-white"
                           : isUserWrongChoice
@@ -199,7 +199,7 @@ export const ResultCard: React.FC<ResultCardProps> = ({
                       <div className="leading-relaxed flex-1">
                         <LatexRenderer text={cleanOpt} />
                         {showTranslation && translatedOpt && (
-                          <div className="text-[11px] font-normal text-indigo-700 dark:text-indigo-300 mt-0.5 italic">
+                          <div className="text-[11px] font-normal text-blue-700 dark:text-blue-300 mt-0.5 italic">
                             ({translatedOpt})
                           </div>
                         )}
@@ -221,7 +221,7 @@ export const ResultCard: React.FC<ResultCardProps> = ({
                 <CheckCircle size={18} className="text-emerald-500 shrink-0" />
                 <span>Chính xác! Đáp án của bạn:</span>
               </div>
-              <span className="font-black text-xs px-2.5 py-1 rounded-lg bg-emerald-500 text-white shadow-xs">
+              <span className="font-bold text-xs px-2.5 py-1 rounded-lg bg-emerald-500 text-white shadow-xs">
                 <LatexRenderer text={userAnswerToShow || ''} />
               </span>
             </div>
@@ -235,7 +235,7 @@ export const ResultCard: React.FC<ResultCardProps> = ({
                     <XCircle size={16} className="text-rose-500 shrink-0" />
                     <span className="font-bold text-[11px] text-muted-foreground">Bạn đã nhập:</span>
                   </div>
-                  <span className="font-black text-xs px-2 py-0.5 rounded bg-rose-500/20 text-rose-700 dark:text-rose-300">
+                  <span className="font-bold text-xs px-2 py-0.5 rounded bg-rose-500/20 text-rose-700 dark:text-rose-300">
                     <LatexRenderer text={userAnswerToShow || '(Trống)'} />
                   </span>
                 </div>
@@ -246,7 +246,7 @@ export const ResultCard: React.FC<ResultCardProps> = ({
                     <CheckCircle size={16} className="text-emerald-500 shrink-0" />
                     <span className="font-bold text-[11px] text-muted-foreground">Đáp án đúng:</span>
                   </div>
-                  <span className="font-black text-xs px-2 py-0.5 rounded bg-emerald-500 text-white shadow-xs">
+                  <span className="font-bold text-xs px-2 py-0.5 rounded bg-emerald-500 text-white shadow-xs">
                     <LatexRenderer text={currentQuestion.correctAnswer || ''} />
                   </span>
                 </div>
@@ -262,7 +262,7 @@ export const ResultCard: React.FC<ResultCardProps> = ({
             onClick={() => {
               document.getElementById('solution-detail-section')?.scrollIntoView({ behavior: 'smooth' });
             }}
-            className="lg:hidden w-full py-3 px-4 bg-secondary/80 hover:bg-secondary active:scale-[0.99] rounded-2xl text-xs font-black text-foreground flex items-center justify-center gap-2 transition-all border border-border/60 shadow-sm cursor-pointer"
+            className="lg:hidden w-full py-3 px-4 bg-secondary/80 hover:bg-secondary active:scale-[0.99] rounded-2xl text-xs font-bold text-foreground flex items-center justify-center gap-2 transition-all border border-border/60 shadow-sm cursor-pointer"
           >
             <span>📖 Xem ngay lời giải chi tiết bên dưới</span>
             <ArrowDown size={15} className="text-primary animate-bounce" />
@@ -273,13 +273,13 @@ export const ResultCard: React.FC<ResultCardProps> = ({
         {isMath && existingAttempt?.aiEvaluation && (
           <div className="space-y-4 p-5 bg-slate-50 dark:bg-slate-900/50 rounded-2xl border border-border/50 shadow-sm animate-fade-in text-left">
             <div className="flex items-center justify-between border-b border-border/40 pb-3 flex-wrap gap-2">
-              <h4 className="text-xs font-black uppercase text-foreground tracking-wider flex items-center gap-1.5">
+              <h4 className="text-xs font-bold uppercase text-foreground tracking-wider flex items-center gap-1.5">
                 📝 Nhận xét và chấm điểm chi tiết:
               </h4>
               <div className="flex items-center gap-2">
                 <span className="text-[10px] font-bold text-muted-foreground">Điểm số:</span>
                 <span className={cn(
-                  "px-2.5 py-1 rounded-full text-xs font-black shadow-sm border",
+                  "px-2.5 py-1 rounded-full text-xs font-bold shadow-sm border",
                   existingAttempt.aiEvaluation.score >= 8
                     ? "bg-emerald-500/10 text-emerald-600 dark:text-emerald-400 border-emerald-500/20"
                     : existingAttempt.aiEvaluation.score >= 5
@@ -293,13 +293,13 @@ export const ResultCard: React.FC<ResultCardProps> = ({
 
             {/* Nhận xét tổng quan */}
             <div className="p-3 bg-secondary/30 rounded-xl border border-border/30 text-xs font-semibold text-muted-foreground leading-relaxed">
-              <span className="font-extrabold text-foreground block mb-1">💬 Nhận xét tổng quan:</span>
+              <span className="font-semibold text-foreground block mb-1">💬 Nhận xét tổng quan:</span>
               <LatexRenderer text={existingAttempt.aiEvaluation.summaryFeedback} />
             </div>
 
             {/* Đánh giá chi tiết từng bước */}
             <div className="space-y-3 pt-2">
-              <span className="text-[10px] font-black uppercase text-muted-foreground tracking-wider block mb-2">
+              <span className="text-[10px] font-bold uppercase text-muted-foreground tracking-wider block mb-2">
                 📋 Chi tiết đánh giá từng bước:
               </span>
               <div className="space-y-3">
@@ -320,7 +320,7 @@ export const ResultCard: React.FC<ResultCardProps> = ({
                       )}
                     >
                       <div className="flex items-start justify-between gap-3 flex-wrap">
-                        <h5 className="font-extrabold text-xs text-foreground flex items-center gap-1.5">
+                        <h5 className="font-semibold text-xs text-foreground flex items-center gap-1.5">
                           <span className="w-5 h-5 rounded-full bg-slate-200 dark:bg-slate-800 text-foreground flex items-center justify-center text-[10px] shrink-0 font-bold">
                             {step.stepOrder}
                           </span>
@@ -340,7 +340,7 @@ export const ResultCard: React.FC<ResultCardProps> = ({
 
                       {step.studentContent && (
                         <div className="text-[11px] bg-slate-100/50 dark:bg-slate-900/30 p-2 rounded-lg text-muted-foreground font-semibold leading-relaxed border border-border/5 mt-1">
-                          <span className="text-[9px] font-black text-muted-foreground uppercase block mb-1">Nội dung bạn viết:</span>
+                          <span className="text-[9px] font-bold text-muted-foreground uppercase block mb-1">Nội dung bạn viết:</span>
                           <LatexRenderer text={step.studentContent} />
                         </div>
                       )}
@@ -359,13 +359,13 @@ export const ResultCard: React.FC<ResultCardProps> = ({
         {/* Ảnh bài làm đã nộp */}
         {isMath && (proofImages.length > 0 || (existingAttempt?.proofImages && existingAttempt.proofImages.length > 0)) && (
           <div className="space-y-3 p-5 bg-slate-50 dark:bg-slate-900/50 rounded-2xl border border-border/50 shadow-sm animate-fade-in">
-            <h4 className="text-xs font-black uppercase text-muted-foreground tracking-wider flex items-center gap-1.5">
+            <h4 className="text-xs font-bold uppercase text-muted-foreground tracking-wider flex items-center gap-1.5">
               🖼️ Ảnh bài làm bạn đã gửi:
             </h4>
             <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 mt-2">
               {proofImages.length > 0
                 ? proofImages.map((img) => (
-                  <div key={img.id} className="relative rounded-xl overflow-hidden border border-border bg-black/95 max-h-[320px] flex items-center justify-center shadow-md transition-all hover:border-indigo-500/30">
+                  <div key={img.id} className="relative rounded-xl overflow-hidden border border-border bg-black/95 max-h-[320px] flex items-center justify-center shadow-md transition-all hover:border-blue-500/30">
                     <img
                       src={img.previewUrl}
                       alt="Bài làm đã nộp"
@@ -374,7 +374,7 @@ export const ResultCard: React.FC<ResultCardProps> = ({
                   </div>
                 ))
                 : existingAttempt?.proofImages?.map((img) => (
-                  <div key={img.id} className="relative rounded-xl overflow-hidden border border-border bg-black/95 max-h-[320px] flex items-center justify-center shadow-md transition-all hover:border-indigo-500/30">
+                  <div key={img.id} className="relative rounded-xl overflow-hidden border border-border bg-black/95 max-h-[320px] flex items-center justify-center shadow-md transition-all hover:border-blue-500/30">
                     <img
                       src={img.downloadUrl || img.storagePath}
                       alt="Bài làm đã nộp"
@@ -390,7 +390,7 @@ export const ResultCard: React.FC<ResultCardProps> = ({
         {/* Lịch sử so sánh các lần làm trước */}
         {pastAttempts.length > 0 && (
           <div className="space-y-3 p-5 bg-slate-50/50 dark:bg-slate-900/40 rounded-2xl border border-border/50 shadow-sm animate-fade-in">
-            <h4 className="text-xs font-black uppercase text-muted-foreground tracking-wider flex items-center gap-1.5">
+            <h4 className="text-xs font-bold uppercase text-muted-foreground tracking-wider flex items-center gap-1.5">
               ⏳ So sánh với các lần làm trước đó (Tối đa 2 lần gần nhất):
             </h4>
             <div className="grid grid-cols-1 md:grid-cols-2 gap-4 mt-2">
@@ -462,7 +462,7 @@ export const ResultCard: React.FC<ResultCardProps> = ({
                         ) : (
                           <div>
                             <span className="text-muted-foreground text-[11px]">Đáp án đã chọn: </span>
-                            <span className="font-extrabold text-primary">{past.userAnswer}</span>
+                            <span className="font-semibold text-primary">{past.userAnswer}</span>
                           </div>
                         )}
                       </div>
@@ -490,7 +490,7 @@ export const ResultCard: React.FC<ResultCardProps> = ({
           {/* Hàng 1: Nút hành động chính (Full-width Primary Button) */}
           <Button
             onClick={handleNext}
-            className="w-full font-black py-3.5 text-xs active:scale-[0.98] rounded-xl shadow-md cursor-pointer flex items-center justify-center gap-1.5 h-11"
+            className="w-full font-bold py-3.5 text-xs active:scale-[0.98] rounded-xl shadow-md cursor-pointer flex items-center justify-center gap-1.5 h-11"
           >
             {currentIdx === questionsLength - 1 ? 'Hoàn thành bài tập 🎉' : 'Câu sau'} <ArrowRight size={16} />
           </Button>
@@ -516,7 +516,7 @@ export const ResultCard: React.FC<ResultCardProps> = ({
             <Button
               onClick={handleRetry}
               variant="outline"
-              className="flex-1 font-bold py-2.5 text-xs active:scale-[0.98] flex items-center justify-center gap-1.5 border border-border/50 text-indigo-600 dark:text-indigo-400 hover:bg-indigo-500/5 cursor-pointer h-10.5 rounded-xl"
+              className="flex-1 font-bold py-2.5 text-xs active:scale-[0.98] flex items-center justify-center gap-1.5 border border-border/50 text-blue-600 dark:text-blue-400 hover:bg-blue-500/5 cursor-pointer h-10.5 rounded-xl"
             >
               🔄 Làm lại
             </Button>
@@ -527,7 +527,7 @@ export const ResultCard: React.FC<ResultCardProps> = ({
       {/* Lời giải chi tiết hiện lên ở cột bên phải */}
       {solutionDetail && (
         <div id="solution-detail-section" className="lg:col-span-5 xl:col-span-6 space-y-4 text-left scroll-mt-6">
-          <h4 className="font-extrabold text-sm text-foreground">🔬 Lời giải chi tiết:</h4>
+          <h4 className="font-semibold text-sm text-foreground">🔬 Lời giải chi tiết:</h4>
 
           {currentQuestionType && routeSubject !== 'history' && <QuestionTypeGuidance questionType={currentQuestionType} />}
 
@@ -537,14 +537,14 @@ export const ResultCard: React.FC<ResultCardProps> = ({
               getSubjectTheme(routeSubject).bg,
               getSubjectTheme(routeSubject).border
             )}>
-              <span className="font-extrabold text-foreground block mb-1">💡 Áp dụng vào câu hỏi này:</span>
+              <span className="font-semibold text-foreground block mb-1">💡 Áp dụng vào câu hỏi này:</span>
               <LatexRenderer text={cleanRecognitionText(solutionDetail.recognition)} />
             </div>
           )}
 
           {solutionDetail.translation && (
             <div className="text-xs font-semibold text-muted-foreground p-3.5 rounded-xl border bg-slate-50/50 dark:bg-slate-900/10 border-border/30">
-              <span className="font-extrabold text-foreground block mb-1">🇬🇧 Dịch nghĩa / yêu cầu câu hỏi:</span>
+              <span className="font-semibold text-foreground block mb-1">🇬🇧 Dịch nghĩa / yêu cầu câu hỏi:</span>
               <p className="italic">"{solutionDetail.translation}"</p>
             </div>
           )}
@@ -552,7 +552,7 @@ export const ResultCard: React.FC<ResultCardProps> = ({
           <div className="space-y-5 pl-1.5">
             {solutionDetail.detailedSteps.map((step: any, idx: number) => (
               <div key={idx} className="space-y-1">
-                <h5 className="font-extrabold text-xs text-foreground flex items-center gap-1.5">
+                <h5 className="font-semibold text-xs text-foreground flex items-center gap-1.5">
                   <span className="w-5 h-5 rounded-full bg-primary text-white flex items-center justify-center text-[10px] shrink-0 font-bold">
                     {step.order}
                   </span>
@@ -576,9 +576,9 @@ export const ResultCard: React.FC<ResultCardProps> = ({
           </div>
 
           <div className="p-4 bg-slate-50 dark:bg-slate-900 border border-border/30 rounded-xl text-xs space-y-2.5">
-            <div className="font-extrabold text-foreground flex items-baseline gap-1.5">
+            <div className="font-semibold text-foreground flex items-baseline gap-1.5">
               <span className="shrink-0">Đáp án đúng:</span>
-              <span className="text-emerald-600 dark:text-emerald-400 font-black">
+              <span className="text-emerald-600 dark:text-emerald-400 font-bold">
                 <LatexRenderer
                   text={`${currentQuestion.correctAnswer}${correctOptionText ? `. ${correctOptionText}` : ''}`}
                 />
@@ -586,11 +586,11 @@ export const ResultCard: React.FC<ResultCardProps> = ({
             </div>
             {solutionDetail.commonMistakes.length > 0 && (
               <div className="pt-2 border-t border-border/20 text-rose-600 dark:text-rose-400 font-semibold leading-relaxed">
-                <span className="font-extrabold block text-foreground mb-1.5">⚠️ Lỗi dễ mắc (Tránh bẫy):</span>
+                <span className="font-semibold block text-foreground mb-1.5">⚠️ Lỗi dễ mắc (Tránh bẫy):</span>
                 <div className="space-y-1">
                   {solutionDetail.commonMistakes.map((m: string, i: number) => (
                     <div key={i} className="flex items-start gap-1.5">
-                      <span className="font-black shrink-0 select-none text-rose-500">•</span>
+                      <span className="font-bold shrink-0 select-none text-rose-500">•</span>
                       <div className="flex-1"><LatexRenderer text={m} /></div>
                     </div>
                   ))}
@@ -598,8 +598,8 @@ export const ResultCard: React.FC<ResultCardProps> = ({
               </div>
             )}
             {solutionDetail.reviewSuggestions.length > 0 && (
-              <div className="pt-2 border-t border-border/20 text-indigo-600 dark:text-indigo-400 font-semibold leading-relaxed">
-                <span className="font-extrabold block text-foreground mb-1.5">📚 Cần ôn lại:</span>
+              <div className="pt-2 border-t border-border/20 text-blue-600 dark:text-blue-400 font-semibold leading-relaxed">
+                <span className="font-semibold block text-foreground mb-1.5">📚 Cần ôn lại:</span>
                 <div className="space-y-1">
                   {solutionDetail.reviewSuggestions.map((suggestion: string, index: number) => {
                     let formattedSuggestion = suggestion;
@@ -610,7 +610,7 @@ export const ResultCard: React.FC<ResultCardProps> = ({
                     }
                     return (
                       <div key={index} className="flex items-start gap-1.5">
-                        <span className="font-black shrink-0 select-none text-indigo-500">•</span>
+                        <span className="font-bold shrink-0 select-none text-blue-500">•</span>
                         <div className="flex-1"><LatexRenderer text={formattedSuggestion} /></div>
                       </div>
                     );
@@ -630,7 +630,7 @@ export const ResultCard: React.FC<ResultCardProps> = ({
                 href={ZALO_COMMUNITY_URL}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="inline-flex items-center gap-1 font-extrabold text-sky-700 dark:text-sky-300 hover:underline shrink-0"
+                className="inline-flex items-center gap-1 font-semibold text-sky-700 dark:text-sky-300 hover:underline shrink-0"
               >
                 <span>Vào Nhóm Zalo ezonthi</span>
                 <ExternalLink size={12} />
@@ -651,7 +651,7 @@ export const ResultCard: React.FC<ResultCardProps> = ({
             </Button>
             <Button
               onClick={handleNext}
-              className="flex-1 text-xs font-black py-2.5 h-10.5 rounded-xl bg-primary text-white shadow-sm"
+              className="flex-1 text-xs font-bold py-2.5 h-10.5 rounded-xl bg-primary text-white shadow-sm"
             >
               {currentIdx === questionsLength - 1 ? 'Hoàn thành 🎉' : 'Câu sau 👉'}
             </Button>

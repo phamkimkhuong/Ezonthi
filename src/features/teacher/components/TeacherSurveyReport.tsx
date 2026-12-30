@@ -119,8 +119,8 @@ export const TeacherSurveyReport: React.FC = () => {
       {/* Header Bar */}
       <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4 bg-card/60 p-5 rounded-3xl border border-border/40 shadow-xs">
         <div>
-          <h2 className="text-xl font-extrabold text-foreground flex items-center gap-2">
-            <MessageSquareHeart className="w-6 h-6 text-indigo-500" />
+          <h2 className="text-xl font-semibold text-foreground flex items-center gap-2">
+            <MessageSquareHeart className="w-6 h-6 text-blue-500" />
             Báo Cáo Khảo Sát & Phản Hồi Học Sinh
           </h2>
           <p className="text-xs text-muted-foreground mt-1">
@@ -130,7 +130,7 @@ export const TeacherSurveyReport: React.FC = () => {
         <button
           type="button"
           onClick={fetchSummary}
-          className="flex items-center gap-1.5 px-4 py-2 rounded-xl bg-secondary hover:bg-secondary/80 text-foreground text-xs font-extrabold border border-border/30 transition-all cursor-pointer self-start sm:self-auto"
+          className="flex items-center gap-1.5 px-4 py-2 rounded-xl bg-secondary hover:bg-secondary/80 text-foreground text-xs font-semibold border border-border/30 transition-all cursor-pointer self-start sm:self-auto"
         >
           <RefreshCw className="w-3.5 h-3.5" />
           <span>Làm mới</span>
@@ -141,12 +141,12 @@ export const TeacherSurveyReport: React.FC = () => {
       <div className="grid grid-cols-1 sm:grid-cols-3 gap-4">
         <Card className="rounded-3xl border-border/40 bg-card">
           <CardContent className="p-5 flex items-center gap-4">
-            <div className="p-3.5 rounded-2xl bg-indigo-50 dark:bg-indigo-950/60 text-indigo-600 dark:text-indigo-400">
+            <div className="p-3.5 rounded-2xl bg-blue-50 dark:bg-blue-950/60 text-blue-600 dark:text-blue-400">
               <Users className="w-6 h-6" />
             </div>
             <div>
-              <p className="text-xs font-extrabold text-muted-foreground uppercase tracking-wider">Tổng Số Phản Hồi</p>
-              <h3 className="text-2xl font-black text-foreground mt-0.5">{total}</h3>
+              <p className="text-xs font-semibold text-muted-foreground uppercase tracking-wider">Tổng Số Phản Hồi</p>
+              <h3 className="text-2xl font-bold text-foreground mt-0.5">{total}</h3>
             </div>
           </CardContent>
         </Card>
@@ -157,8 +157,8 @@ export const TeacherSurveyReport: React.FC = () => {
               <Star className="w-6 h-6 fill-amber-400" />
             </div>
             <div>
-              <p className="text-xs font-extrabold text-muted-foreground uppercase tracking-wider">Đánh Giá Giao Diện Trung Bình</p>
-              <h3 className="text-2xl font-black text-foreground mt-0.5">{avgRating} / 5.0 ⭐</h3>
+              <p className="text-xs font-semibold text-muted-foreground uppercase tracking-wider">Đánh Giá Giao Diện Trung Bình</p>
+              <h3 className="text-2xl font-bold text-foreground mt-0.5">{avgRating} / 5.0 ⭐</h3>
             </div>
           </CardContent>
         </Card>
@@ -169,8 +169,8 @@ export const TeacherSurveyReport: React.FC = () => {
               <Layers className="w-6 h-6" />
             </div>
             <div>
-              <p className="text-xs font-extrabold text-muted-foreground uppercase tracking-wider">Khối Lớp Tham Gia</p>
-              <h3 className="text-2xl font-black text-foreground mt-0.5">
+              <p className="text-xs font-semibold text-muted-foreground uppercase tracking-wider">Khối Lớp Tham Gia</p>
+              <h3 className="text-2xl font-bold text-foreground mt-0.5">
                 {activeGradesCount} Khối lớp
               </h3>
             </div>
@@ -183,7 +183,7 @@ export const TeacherSurveyReport: React.FC = () => {
         {/* Phân bố theo Khối Lớp */}
         <Card className="rounded-3xl border-border/40 bg-card">
           <CardHeader>
-            <CardTitle className="text-base font-extrabold flex items-center gap-2">
+            <CardTitle className="text-base font-semibold flex items-center gap-2">
               <Layers className="w-5 h-5 text-primary" />
               Phân Bố Theo Khối Lớp
             </CardTitle>
@@ -200,7 +200,7 @@ export const TeacherSurveyReport: React.FC = () => {
               const percent = total > 0 ? Math.round((count / total) * 100) : 0;
               return (
                 <div key={g.code} className="space-y-1.5">
-                  <div className="flex justify-between items-center text-xs font-extrabold">
+                  <div className="flex justify-between items-center text-xs font-semibold">
                     <span className="text-foreground">{g.label}</span>
                     <span className="text-primary">{count} ({percent}%)</span>
                   </div>
@@ -219,8 +219,8 @@ export const TeacherSurveyReport: React.FC = () => {
         {/* Thiết Bị Học Sinh Sử Dụng */}
         <Card className="rounded-3xl border-border/40 bg-card">
           <CardHeader>
-            <CardTitle className="text-base font-extrabold flex items-center gap-2">
-              <Smartphone className="w-5 h-5 text-indigo-500" />
+            <CardTitle className="text-base font-semibold flex items-center gap-2">
+              <Smartphone className="w-5 h-5 text-blue-500" />
               Thiết Bị Sử Dụng Học Tập
             </CardTitle>
             <CardDescription className="text-xs">Tỉ lệ học trên Điện thoại / Máy tính / iPad</CardDescription>
@@ -236,13 +236,13 @@ export const TeacherSurveyReport: React.FC = () => {
               const percent = total > 0 ? Math.round((count / total) * 100) : 0;
               return (
                 <div key={dev.code} className="space-y-1.5">
-                  <div className="flex justify-between items-center text-xs font-extrabold">
+                  <div className="flex justify-between items-center text-xs font-semibold">
                     <span className="text-foreground">{dev.label}</span>
-                    <span className="text-indigo-600 dark:text-indigo-400">{count} ({percent}%)</span>
+                    <span className="text-blue-600 dark:text-blue-400">{count} ({percent}%)</span>
                   </div>
                   <div className="w-full h-2 bg-secondary rounded-full overflow-hidden">
                     <div
-                      className="h-full bg-indigo-500 transition-all duration-500"
+                      className="h-full bg-blue-500 transition-all duration-500"
                       style={{ width: `${percent}%` }}
                     />
                   </div>
@@ -255,7 +255,7 @@ export const TeacherSurveyReport: React.FC = () => {
         {/* Mức Độ Hài Lòng UI */}
         <Card className="rounded-3xl border-border/40 bg-card">
           <CardHeader>
-            <CardTitle className="text-base font-extrabold flex items-center gap-2">
+            <CardTitle className="text-base font-semibold flex items-center gap-2">
               <ThumbsUp className="w-5 h-5 text-amber-500" />
               Mức Độ Hài Lòng Giao Diện
             </CardTitle>
@@ -273,7 +273,7 @@ export const TeacherSurveyReport: React.FC = () => {
               const percent = totalRatingCount > 0 ? Math.round((count / totalRatingCount) * 100) : 0;
               return (
                 <div key={r.score} className="space-y-1.5">
-                  <div className="flex justify-between items-center text-xs font-extrabold">
+                  <div className="flex justify-between items-center text-xs font-semibold">
                     <span className="text-foreground">{r.label}</span>
                     <span className="text-amber-600 dark:text-amber-400">{count} ({percent}%)</span>
                   </div>
@@ -293,8 +293,8 @@ export const TeacherSurveyReport: React.FC = () => {
       {/* Latest Feedbacks List */}
       <Card className="rounded-3xl border-border/40 bg-card">
         <CardHeader>
-          <CardTitle className="text-base font-extrabold flex items-center gap-2">
-            <MessageSquareHeart className="w-5 h-5 text-indigo-500" />
+          <CardTitle className="text-base font-semibold flex items-center gap-2">
+            <MessageSquareHeart className="w-5 h-5 text-blue-500" />
             Danh Sách Phản Hồi & Lời Nhắn Gần Nhất
           </CardTitle>
           <CardDescription className="text-xs">Bấm vào bất kỳ dòng nào để xem chi tiết đầy đủ câu trả lời của học sinh đó</CardDescription>
@@ -310,12 +310,12 @@ export const TeacherSurveyReport: React.FC = () => {
                 <div
                   key={idx}
                   onClick={() => setSelectedFeedback(item)}
-                  className="py-3.5 px-3 rounded-2xl hover:bg-indigo-50/50 dark:hover:bg-indigo-950/30 transition-all cursor-pointer space-y-1.5 group border border-transparent hover:border-indigo-500/20"
+                  className="py-3.5 px-3 rounded-2xl hover:bg-blue-50/50 dark:hover:bg-blue-950/30 transition-all cursor-pointer space-y-1.5 group border border-transparent hover:border-blue-500/20"
                 >
                   <div className="flex items-center justify-between gap-2 flex-wrap text-xs">
-                    <div className="flex items-center gap-2 font-extrabold text-foreground group-hover:text-indigo-600 dark:group-hover:text-indigo-400 transition-colors">
+                    <div className="flex items-center gap-2 font-semibold text-foreground group-hover:text-blue-600 dark:group-hover:text-blue-400 transition-colors">
                       <span>{item.userEmail || 'Học sinh'}</span>
-                      <Eye className="w-3.5 h-3.5 opacity-0 group-hover:opacity-100 transition-opacity text-indigo-500" />
+                      <Eye className="w-3.5 h-3.5 opacity-0 group-hover:opacity-100 transition-opacity text-blue-500" />
                     </div>
                     <div className="flex items-center gap-2 text-[10px] text-muted-foreground font-bold">
                       {item.grade && (
@@ -324,7 +324,7 @@ export const TeacherSurveyReport: React.FC = () => {
                         </span>
                       )}
                       {item.primaryDevice && (
-                        <span className="px-2 py-0.5 rounded-md bg-indigo-500/10 text-indigo-600 dark:text-indigo-400 font-bold">
+                        <span className="px-2 py-0.5 rounded-md bg-blue-500/10 text-blue-600 dark:text-blue-400 font-bold">
                           {DEVICE_LABELS[item.primaryDevice] || item.primaryDevice}
                         </span>
                       )}
@@ -342,7 +342,7 @@ export const TeacherSurveyReport: React.FC = () => {
                       {item.wishedFeatures.map((f: string, fIdx: number) => {
                         const cleanVal = f.startsWith('other:') ? f.replace(/^other:?\s*/, 'Khác: ') : (FEATURE_LABELS[f] || f);
                         return (
-                          <span key={fIdx} className="px-2 py-0.5 rounded-full bg-indigo-500/10 text-indigo-600 dark:text-indigo-400 border border-indigo-500/20 font-bold">
+                          <span key={fIdx} className="px-2 py-0.5 rounded-full bg-blue-500/10 text-blue-600 dark:text-blue-400 border border-blue-500/20 font-bold">
                             {cleanVal}
                           </span>
                         );
@@ -363,11 +363,11 @@ export const TeacherSurveyReport: React.FC = () => {
             {/* Modal Header */}
             <div className="p-5 border-b border-border/30 flex items-center justify-between bg-secondary/40">
               <div className="flex items-center gap-3">
-                <div className="p-2.5 rounded-2xl bg-indigo-500/10 text-indigo-600 dark:text-indigo-400">
+                <div className="p-2.5 rounded-2xl bg-blue-500/10 text-blue-600 dark:text-blue-400">
                   <MessageSquareHeart size={22} />
                 </div>
                 <div>
-                  <h3 className="text-base font-extrabold text-foreground">Chi Tiết Phản Hồi Khảo Sát</h3>
+                  <h3 className="text-base font-semibold text-foreground">Chi Tiết Phản Hồi Khảo Sát</h3>
                   <p className="text-xs text-muted-foreground font-semibold">
                     {selectedFeedback.userEmail || 'Học sinh'} • {selectedFeedback.submittedAt ? new Date(selectedFeedback.submittedAt).toLocaleString('vi-VN') : ''}
                   </p>
@@ -388,13 +388,13 @@ export const TeacherSurveyReport: React.FC = () => {
               <div className="grid grid-cols-2 gap-3">
                 <div className="p-3.5 rounded-2xl bg-secondary/40 border border-border/30">
                   <div className="text-[11px] font-bold text-muted-foreground uppercase tracking-wider">Khối Lớp</div>
-                  <div className="text-sm font-extrabold text-foreground mt-0.5">
+                  <div className="text-sm font-semibold text-foreground mt-0.5">
                     {GRADE_LABELS[selectedFeedback.grade] || selectedFeedback.grade || 'Chưa chọn'}
                   </div>
                 </div>
                 <div className="p-3.5 rounded-2xl bg-secondary/40 border border-border/30">
                   <div className="text-[11px] font-bold text-muted-foreground uppercase tracking-wider">Môn Học Tập Trung</div>
-                  <div className="text-sm font-extrabold text-foreground mt-0.5">
+                  <div className="text-sm font-semibold text-foreground mt-0.5">
                     {SUBJECT_LABELS[selectedFeedback.preferredSubject || selectedFeedback.fullSurvey?.preferredSubject] || selectedFeedback.preferredSubject || 'Chưa chọn'}
                   </div>
                 </div>
@@ -402,9 +402,9 @@ export const TeacherSurveyReport: React.FC = () => {
 
               {/* Thiết Bị Sử Dụng */}
               {(selectedFeedback.primaryDevice || selectedFeedback.fullSurvey?.primaryDevice) && (
-                <div className="p-3.5 rounded-2xl bg-indigo-50/60 dark:bg-indigo-950/20 border border-indigo-200 dark:border-indigo-900/40">
-                  <div className="text-[11px] font-bold text-indigo-900 dark:text-indigo-300 uppercase tracking-wider">Thiết Bị Sử Dụng Học Tập Nổi Bật</div>
-                  <div className="text-sm font-extrabold text-indigo-950 dark:text-indigo-100 mt-0.5">
+                <div className="p-3.5 rounded-2xl bg-blue-50/60 dark:bg-blue-950/20 border border-blue-200 dark:border-blue-900/40">
+                  <div className="text-[11px] font-bold text-blue-900 dark:text-blue-300 uppercase tracking-wider">Thiết Bị Sử Dụng Học Tập Nổi Bật</div>
+                  <div className="text-sm font-semibold text-blue-950 dark:text-blue-100 mt-0.5">
                     {DEVICE_LABELS[selectedFeedback.primaryDevice || selectedFeedback.fullSurvey?.primaryDevice] || (selectedFeedback.primaryDevice || selectedFeedback.fullSurvey?.primaryDevice)?.replace(/^other:?\s*/, 'Khác: ')}
                   </div>
                 </div>
@@ -414,7 +414,7 @@ export const TeacherSurveyReport: React.FC = () => {
               {(selectedFeedback.goal || selectedFeedback.fullSurvey?.goal) && (
                 <div className="p-3.5 rounded-2xl bg-secondary/40 border border-border/30">
                   <div className="text-[11px] font-bold text-muted-foreground uppercase tracking-wider">Mục Tiêu Học Tập Lớn Nhất</div>
-                  <div className="text-sm font-extrabold text-foreground mt-0.5">
+                  <div className="text-sm font-semibold text-foreground mt-0.5">
                     {GOAL_LABELS[selectedFeedback.goal || selectedFeedback.fullSurvey?.goal] || selectedFeedback.goal || selectedFeedback.fullSurvey?.goal}
                   </div>
                 </div>
@@ -423,7 +423,7 @@ export const TeacherSurveyReport: React.FC = () => {
               {/* Đánh Giá Giao Diện */}
               <div className="p-3.5 rounded-2xl bg-amber-50/60 dark:bg-amber-950/20 border border-amber-200 dark:border-amber-900/40">
                 <div className="text-[11px] font-bold text-amber-900 dark:text-amber-300 uppercase tracking-wider">Đánh Giá Màu Sắc & Giao Diện</div>
-                <div className="text-sm font-extrabold text-amber-950 dark:text-amber-100 mt-0.5 flex items-center gap-2">
+                <div className="text-sm font-semibold text-amber-950 dark:text-amber-100 mt-0.5 flex items-center gap-2">
                   <span>
                     {typeof selectedFeedback.uiRating === 'number'
                       ? `${selectedFeedback.uiRating} / 5 ⭐`
@@ -445,7 +445,7 @@ export const TeacherSurveyReport: React.FC = () => {
                     {selectedFeedback.wishedFeatures.map((f: string, fIdx: number) => {
                       const cleanVal = f.startsWith('other:') ? f.replace(/^other:?\s*/, 'Ý kiến khác: ') : (FEATURE_LABELS[f] || f);
                       return (
-                        <span key={fIdx} className="px-3 py-1 rounded-xl bg-indigo-500/10 text-indigo-600 dark:text-indigo-400 border border-indigo-500/20 text-xs font-bold">
+                        <span key={fIdx} className="px-3 py-1 rounded-xl bg-blue-500/10 text-blue-600 dark:text-blue-400 border border-blue-500/20 text-xs font-bold">
                           {cleanVal}
                         </span>
                       );
@@ -469,7 +469,7 @@ export const TeacherSurveyReport: React.FC = () => {
               {(selectedFeedback.npsScore !== undefined && selectedFeedback.npsScore !== null) && (
                 <div className="p-3.5 rounded-2xl bg-secondary/40 border border-border/30">
                   <div className="text-[11px] font-bold text-muted-foreground uppercase tracking-wider">Sẵn Sàng Giới Thiệu Bạn Bè (NPS)</div>
-                  <div className="text-sm font-black text-indigo-600 dark:text-indigo-400 mt-0.5">
+                  <div className="text-sm font-bold text-blue-600 dark:text-blue-400 mt-0.5">
                     {selectedFeedback.npsScore} / 10 🌟
                   </div>
                 </div>
@@ -477,9 +477,9 @@ export const TeacherSurveyReport: React.FC = () => {
 
               {/* Góp Ý Tự Do */}
               {selectedFeedback.comments && (
-                <div className="p-3.5 rounded-2xl bg-indigo-50/70 dark:bg-indigo-950/40 border border-indigo-200 dark:border-indigo-800/40">
-                  <div className="text-[11px] font-bold text-indigo-900 dark:text-indigo-300 uppercase tracking-wider">Góp Ý & Lời Nhắn Tự Do</div>
-                  <p className="text-xs text-indigo-950 dark:text-indigo-100 font-medium mt-1 italic">
+                <div className="p-3.5 rounded-2xl bg-blue-50/70 dark:bg-blue-950/40 border border-blue-200 dark:border-blue-800/40">
+                  <div className="text-[11px] font-bold text-blue-900 dark:text-blue-300 uppercase tracking-wider">Góp Ý & Lời Nhắn Tự Do</div>
+                  <p className="text-xs text-blue-950 dark:text-blue-100 font-medium mt-1 italic">
                     "{selectedFeedback.comments}"
                   </p>
                 </div>

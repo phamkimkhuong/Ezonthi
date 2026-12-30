@@ -112,7 +112,7 @@ export const AnswerFormRenderer: React.FC<AnswerFormRendererProps> = ({
                         aria-pressed={isSelected}
                         onClick={() => updateField(field.key, option.value)}
                         className={cn(
-                          'min-h-11 rounded-xl border px-3 py-2 text-xs font-extrabold transition-all cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary/50 disabled:cursor-not-allowed disabled:opacity-60',
+                          'min-h-11 rounded-xl border px-3 py-2 text-xs font-semibold transition-all cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary/50 disabled:cursor-not-allowed disabled:opacity-60',
                           isSelected
                             ? selectedClasses
                             : 'border-border bg-secondary/40 text-muted-foreground hover:border-primary/40 hover:text-foreground'

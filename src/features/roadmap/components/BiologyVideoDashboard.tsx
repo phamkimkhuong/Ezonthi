@@ -1,7 +1,7 @@
 import React, { useState } from 'react';
 import { g10BiologyVideos, BiologyChapterVideo } from '../../../data/grade10/biology/videos';
 import { Card, CardContent, CardHeader, CardTitle } from '../../../components/ui/card';
-import { Play, Tv, Sparkles } from 'lucide-react';
+import { Play, Tv } from 'lucide-react';
 import { cn } from '../../../utils/cn';
 
 export const BiologyVideoDashboard: React.FC = () => {
@@ -23,11 +23,11 @@ export const BiologyVideoDashboard: React.FC = () => {
       {/* Giới thiệu bài giảng */}
       <div className="relative overflow-hidden rounded-3xl bg-linear-to-r from-green-500/5 via-emerald-500/5 to-teal-500/5 border border-green-500/10 p-6 flex items-center justify-between gap-6">
         <div className="space-y-1.5 z-10">
-          <div className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-green-500/10 border border-green-500/20 text-xs font-black text-green-600 dark:text-green-400 uppercase tracking-wider mb-1">
+          <div className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-green-500/10 border border-green-500/20 text-xs font-bold text-green-600 dark:text-green-400 uppercase tracking-wider mb-1">
             <Tv className="w-3.5 h-3.5" />
             BÀI GIẢNG ĐIỆN TỬ SINH HỌC 10
           </div>
-          <h3 className="text-xl md:text-2xl font-black text-foreground">
+          <h3 className="text-xl md:text-2xl font-bold text-foreground">
             Học qua Video Trực Quan sinh động
           </h3>
           <p className="text-xs md:text-sm text-muted-foreground font-semibold">
@@ -35,7 +35,7 @@ export const BiologyVideoDashboard: React.FC = () => {
           </p>
         </div>
         <div className="hidden sm:block p-4 bg-green-500/10 rounded-full border border-green-500/20 text-green-500 shrink-0">
-          <Sparkles className="w-8 h-8 animate-pulse" />
+          <Tv className="w-8 h-8" />
         </div>
       </div>
 
@@ -66,10 +66,10 @@ export const BiologyVideoDashboard: React.FC = () => {
           <Card className="border-green-500/10 shadow-lg rounded-2xl bg-card relative overflow-hidden">
             <div className="absolute top-0 left-0 right-0 h-[3px] bg-gradient-to-r from-green-500 to-emerald-500" />
             <CardHeader className="p-6 pb-3">
-              <span className="text-[10px] font-black text-green-600 dark:text-green-400 tracking-widest uppercase block mb-1">
+              <span className="text-[10px] font-bold text-green-600 dark:text-green-400 tracking-widest uppercase block mb-1">
                 Đang phát video bài giảng:
               </span>
-              <CardTitle className="text-foreground text-base md:text-lg font-black leading-snug">
+              <CardTitle className="text-foreground text-base md:text-lg font-bold leading-snug">
                 {activeVideo.chapterName}
               </CardTitle>
             </CardHeader>
@@ -90,7 +90,7 @@ export const BiologyVideoDashboard: React.FC = () => {
 
         {/* Cột phải (5/12): Danh sách Playlist */}
         <div className="lg:col-span-5 xl:col-span-4 space-y-4">
-          <label className="text-[10px] font-black text-muted-foreground uppercase tracking-widest block pl-1">
+          <label className="text-[10px] font-bold text-muted-foreground uppercase tracking-widest block pl-1">
             DANH SÁCH BÀI GIẢNG ({g10BiologyVideos.length} CHƯƠNG):
           </label>
           
@@ -111,7 +111,7 @@ export const BiologyVideoDashboard: React.FC = () => {
                 >
                   <div className="flex items-center gap-3.5 min-w-0">
                     <div className={cn(
-                      "w-8 h-8 rounded-xl flex items-center justify-center text-xs font-black shrink-0 transition-colors shadow-xs",
+                      "w-8 h-8 rounded-xl flex items-center justify-center text-xs font-bold shrink-0 transition-colors shadow-xs",
                       isPlaying
                         ? "bg-green-500 text-white"
                         : "bg-secondary text-muted-foreground group-hover:bg-green-500/10 group-hover:text-green-500"
@@ -125,7 +125,7 @@ export const BiologyVideoDashboard: React.FC = () => {
 
                     <div className="min-w-0 space-y-0.5">
                       <h4 className={cn(
-                        "text-xs font-black truncate leading-snug transition-colors",
+                        "text-xs font-bold truncate leading-snug transition-colors",
                         isPlaying ? "text-green-600 dark:text-green-400" : "text-foreground"
                       )}>
                         {video.chapterName}
@@ -137,7 +137,7 @@ export const BiologyVideoDashboard: React.FC = () => {
                   </div>
 
                   <span className={cn(
-                    "shrink-0 text-[8px] font-black px-2 py-0.75 rounded-md uppercase tracking-wider border",
+                    "shrink-0 text-[8px] font-bold px-2 py-0.75 rounded-md uppercase tracking-wider border",
                     isPlaying
                       ? "bg-green-500/10 border-green-500/25 text-green-600 dark:text-green-400 animate-pulse"
                       : "bg-secondary border-transparent text-muted-foreground"

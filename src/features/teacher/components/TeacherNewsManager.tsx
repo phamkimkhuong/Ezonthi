@@ -63,7 +63,7 @@ export const TeacherNewsManager: React.FC = () => {
     <div className="space-y-6 animate-fadeIn">
       <Card className="rounded-3xl border-border/40 bg-card">
         <CardHeader>
-          <CardTitle className="text-base font-extrabold flex items-center justify-between gap-2">
+          <CardTitle className="text-base font-semibold flex items-center justify-between gap-2">
             <div className="flex items-center gap-2">
               <Newspaper className="w-5 h-5 text-emerald-500" />
               <span>Đăng Bài Viết Lên Bảng Tin & Diễn Đàn Thông Báo</span>
@@ -98,7 +98,7 @@ export const TeacherNewsManager: React.FC = () => {
             <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
               {/* Phân loại bài viết */}
               <div className="space-y-1.5 text-left">
-                <label className="text-[11px] font-black text-muted-foreground uppercase tracking-wider block">
+                <label className="text-[11px] font-bold text-muted-foreground uppercase tracking-wider block">
                   Chuyên mục bài viết
                 </label>
                 <select
@@ -116,7 +116,7 @@ export const TeacherNewsManager: React.FC = () => {
 
               {/* Khối lớp mục tiêu */}
               <div className="space-y-1.5 text-left">
-                <label className="text-[11px] font-black text-muted-foreground uppercase tracking-wider block">
+                <label className="text-[11px] font-bold text-muted-foreground uppercase tracking-wider block">
                   Khối lớp áp dụng
                 </label>
                 <select
@@ -135,7 +135,7 @@ export const TeacherNewsManager: React.FC = () => {
 
             {/* Tiêu đề bài viết */}
             <div className="space-y-1.5 text-left">
-              <label className="text-[11px] font-black text-muted-foreground uppercase tracking-wider block">
+              <label className="text-[11px] font-bold text-muted-foreground uppercase tracking-wider block">
                 Tiêu đề bài viết <span className="text-rose-500">*</span>
               </label>
               <input
@@ -150,7 +150,7 @@ export const TeacherNewsManager: React.FC = () => {
 
             {/* Nội dung chi tiết */}
             <div className="space-y-1.5 text-left">
-              <label className="text-[11px] font-black text-muted-foreground uppercase tracking-wider block">
+              <label className="text-[11px] font-bold text-muted-foreground uppercase tracking-wider block">
                 Nội dung chi tiết bài viết (Hỗ trợ biểu tượng emoji, gạch đầu dòng `-`) <span className="text-rose-500">*</span>
               </label>
               <textarea
@@ -171,7 +171,7 @@ Vì sao bạn sẽ thích tính năng này?
             <button
               type="submit"
               disabled={isPublishing || !title.trim() || !content.trim()}
-              className="w-full sm:w-auto px-6 py-3 rounded-2xl bg-emerald-600 hover:bg-emerald-700 disabled:opacity-50 text-white font-black text-xs transition-all shadow-md active:scale-95 cursor-pointer flex items-center justify-center gap-2"
+              className="w-full sm:w-auto px-6 py-3 rounded-2xl bg-emerald-600 hover:bg-emerald-700 disabled:opacity-50 text-white font-bold text-xs transition-all shadow-md active:scale-95 cursor-pointer flex items-center justify-center gap-2"
             >
               {isPublishing ? <Loader className="w-4 h-4 animate-spin" /> : <Send className="w-4 h-4" />}
               <span>{isPublishing ? 'Đang đăng bài viết...' : 'Đăng Bài Viết Lên Bảng Tin 🚀'}</span>

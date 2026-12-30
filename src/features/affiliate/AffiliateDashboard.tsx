@@ -13,7 +13,7 @@ import {
   Plus,
   Building,
   ArrowLeft,
-  Sparkles,
+  Info,
   Loader2,
   Tag,
   Users,
@@ -259,20 +259,20 @@ export const AffiliateDashboard: React.FC = () => {
         </button>
 
         {/* Hero Section */}
-        <div className="relative rounded-3xl overflow-hidden bg-gradient-to-br from-slate-950 via-indigo-950 to-slate-900 border border-indigo-500/20 text-white p-8 sm:p-12 shadow-2xl mb-10">
+        <div className="relative rounded-xl overflow-hidden academic-hero-banner border border-blue-900/30 text-white p-8 sm:p-12 shadow-2xl mb-10">
           <div className="absolute -right-12 -top-12 w-96 h-96 bg-amber-500/10 rounded-full blur-3xl pointer-events-none" />
           <div className="absolute right-8 bottom-4 opacity-10 pointer-events-none hidden md:block">
             <TrendingUp size={260} />
           </div>
 
           <div className="relative z-10 max-w-2xl">
-            <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-amber-500/20 border border-amber-500/30 text-amber-300 text-xs font-black uppercase tracking-wider mb-4 backdrop-blur-md">
-              <Sparkles size={14} className="animate-pulse" /> CHƯƠNG TRÌNH ĐỐI TÁC AFFILIATE EZONTHI
+            <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-amber-500/20 border border-amber-500/30 text-amber-300 text-xs font-bold uppercase tracking-wider mb-4 backdrop-blur-md">
+              <TrendingUp size={14} /> CHƯƠNG TRÌNH ĐỐI TÁC AFFILIATE EZONTHI
             </div>
             
-            <h1 className="text-3xl sm:text-5xl font-black tracking-tight text-white leading-tight mb-4">
+            <h1 className="text-3xl sm:text-5xl font-bold tracking-tight text-white leading-tight mb-4">
               Hợp Tác Cùng ezonthi <br />
-              <span className="bg-gradient-to-r from-amber-400 via-orange-300 to-amber-200 bg-clip-text text-transparent">
+              <span className="text-amber-300">
                 Hoa Hồng Lên Tới 75%
               </span>
             </h1>
@@ -284,7 +284,7 @@ export const AffiliateDashboard: React.FC = () => {
             <div className="flex flex-col sm:flex-row items-stretch sm:items-center gap-4">
               <button
                 onClick={() => authService.signInWithGoogle()}
-                className="px-8 py-4 bg-gradient-to-r from-amber-500 via-orange-500 to-amber-600 hover:from-amber-600 hover:to-orange-600 text-white font-extrabold text-base rounded-2xl shadow-xl shadow-amber-500/25 hover:shadow-amber-500/40 hover:scale-[1.02] active:scale-[0.98] transition-all cursor-pointer flex items-center justify-center gap-3"
+                className="px-8 py-4 bg-gradient-to-r from-amber-500 via-orange-500 to-amber-600 hover:from-amber-600 hover:to-orange-600 text-white font-semibold text-base rounded-2xl shadow-xl shadow-amber-500/25 hover:shadow-amber-500/40 hover:scale-[1.02] active:scale-[0.98] transition-all cursor-pointer flex items-center justify-center gap-3"
               >
                 <svg className="w-5 h-5 fill-current" viewBox="0 0 24 24">
                   <path d="M12.48 10.92v3.28h7.84c-.24 1.84-.853 3.187-1.787 4.133-1.147 1.147-2.933 2.4-6.053 2.4-4.827 0-8.6-3.893-8.6-8.72s3.773-8.72 8.6-8.72c2.6 0 4.507 1.027 5.907 2.347l2.307-2.307C18.747 1.44 16.133 0 12.48 0 5.867 0 .307 5.387.307 12s5.56 12 12.173 12c3.573 0 6.267-1.173 8.373-3.36 2.16-2.16 2.84-5.213 2.84-7.667 0-.76-.053-1.467-.173-2.053H12.48z" />
@@ -298,7 +298,7 @@ export const AffiliateDashboard: React.FC = () => {
         {/* Highlight Perks Grid */}
         <div className="mb-12">
           <div className="text-center max-w-xl mx-auto mb-8">
-            <h2 className="text-2xl font-black text-foreground mb-2">Đặc Quyền Dành Cho Đối Tác</h2>
+            <h2 className="text-2xl font-bold text-foreground mb-2">Đặc Quyền Dành Cho Đối Tác</h2>
             <p className="text-xs sm:text-sm text-muted-foreground">Mô hình chia sẻ doanh thu linh hoạt, minh bạch và tối ưu lợi ích cho cả đối tác lẫn học sinh.</p>
           </div>
 
@@ -307,7 +307,7 @@ export const AffiliateDashboard: React.FC = () => {
               <div className="w-12 h-12 rounded-xl bg-amber-500/10 text-amber-500 flex items-center justify-center mb-4 group-hover:scale-110 transition-transform">
                 <Tag size={24} />
               </div>
-              <h3 className="font-black text-base text-foreground mb-1.5">Ngân Sách 75%</h3>
+              <h3 className="font-bold text-base text-foreground mb-1.5">Ngân Sách 75%</h3>
               <p className="text-xs text-muted-foreground leading-relaxed">
                 Tự do tùy chỉnh tỷ lệ: giảm tối đa 75% cho học sinh hoặc nhận đến 75% hoa hồng thụ động.
               </p>
@@ -317,17 +317,17 @@ export const AffiliateDashboard: React.FC = () => {
               <div className="w-12 h-12 rounded-xl bg-emerald-500/10 text-emerald-500 flex items-center justify-center mb-4 group-hover:scale-110 transition-transform">
                 <Wallet size={24} />
               </div>
-              <h3 className="font-black text-base text-foreground mb-1.5">Rút Tiền 24/7</h3>
+              <h3 className="font-bold text-base text-foreground mb-1.5">Rút Tiền 24/7</h3>
               <p className="text-xs text-muted-foreground leading-relaxed">
                 Hạn mức rút chỉ từ 100.000đ. Nhận tiền chuyển khoản trực tiếp về ngân hàng Việt Nam trong 24h.
               </p>
             </div>
 
             <div className="bg-card border border-border p-6 rounded-2xl shadow-sm hover:border-amber-500/40 transition-all group">
-              <div className="w-12 h-12 rounded-xl bg-indigo-500/10 text-indigo-500 flex items-center justify-center mb-4 group-hover:scale-110 transition-transform">
+              <div className="w-12 h-12 rounded-xl bg-blue-500/10 text-blue-500 flex items-center justify-center mb-4 group-hover:scale-110 transition-transform">
                 <Share2 size={24} />
               </div>
-              <h3 className="font-black text-base text-foreground mb-1.5">Mã & Link Độc Quyền</h3>
+              <h3 className="font-bold text-base text-foreground mb-1.5">Mã & Link Độc Quyền</h3>
               <p className="text-xs text-muted-foreground leading-relaxed">
                 Tự đặt tên mã cá nhân hóa (VD: <strong className="text-amber-500">THAYNAM10</strong>) kèm đường link chia sẻ tự động.
               </p>
@@ -337,7 +337,7 @@ export const AffiliateDashboard: React.FC = () => {
               <div className="w-12 h-12 rounded-xl bg-sky-500/10 text-sky-500 flex items-center justify-center mb-4 group-hover:scale-110 transition-transform">
                 <TrendingUp size={24} />
               </div>
-              <h3 className="font-black text-base text-foreground mb-1.5">Thống Kê Realtime</h3>
+              <h3 className="font-bold text-base text-foreground mb-1.5">Thống Kê Realtime</h3>
               <p className="text-xs text-muted-foreground leading-relaxed">
                 Dashboard minh bạch theo dõi chi tiết từng đơn nâng cấp, mã được dùng và lịch sử rút tiền.
               </p>
@@ -348,36 +348,36 @@ export const AffiliateDashboard: React.FC = () => {
         {/* 3 Steps Guide */}
         <div className="bg-secondary/30 rounded-3xl p-6 sm:p-8 border border-border mb-10">
           <div className="text-center max-w-xl mx-auto mb-8">
-            <h2 className="text-xl font-black text-foreground mb-1">3 Bước Đơn Giản Để Tạo Thu Nhập</h2>
+            <h2 className="text-xl font-bold text-foreground mb-1">3 Bước Đơn Giản Để Tạo Thu Nhập</h2>
             <p className="text-xs text-muted-foreground">Bắt đầu kiếm hoa hồng thụ động cùng ezonthi chỉ trong 1 phút</p>
           </div>
 
           <div className="grid grid-cols-1 md:grid-cols-3 gap-6 relative">
             <div className="bg-card p-5 rounded-2xl border border-border relative">
-              <div className="w-8 h-8 rounded-full bg-amber-500 text-white font-black text-sm flex items-center justify-center mb-3">
+              <div className="w-8 h-8 rounded-full bg-amber-500 text-white font-bold text-sm flex items-center justify-center mb-3">
                 1
               </div>
-              <h4 className="font-black text-sm text-foreground mb-1">Đăng Nhập Tài Khoản</h4>
+              <h4 className="font-bold text-sm text-foreground mb-1">Đăng Nhập Tài Khoản</h4>
               <p className="text-xs text-muted-foreground leading-relaxed">
                 Bấm nút đăng nhập bằng tài khoản Google để kích hoạt ví Affiliate ngay lập tức.
               </p>
             </div>
 
             <div className="bg-card p-5 rounded-2xl border border-border relative">
-              <div className="w-8 h-8 rounded-full bg-amber-500 text-white font-black text-sm flex items-center justify-center mb-3">
+              <div className="w-8 h-8 rounded-full bg-amber-500 text-white font-bold text-sm flex items-center justify-center mb-3">
                 2
               </div>
-              <h4 className="font-black text-sm text-foreground mb-1">Tạo Mã & Link Giới Thiệu</h4>
+              <h4 className="font-bold text-sm text-foreground mb-1">Tạo Mã & Link Giới Thiệu</h4>
               <p className="text-xs text-muted-foreground leading-relaxed">
                 Đặt tên mã riêng và chọn tỷ lệ hoa hồng bạn muốn giữ lại (VD: Giảm 20% cho HS, bạn nhận 55%).
               </p>
             </div>
 
             <div className="bg-card p-5 rounded-2xl border border-border relative">
-              <div className="w-8 h-8 rounded-full bg-amber-500 text-white font-black text-sm flex items-center justify-center mb-3">
+              <div className="w-8 h-8 rounded-full bg-amber-500 text-white font-bold text-sm flex items-center justify-center mb-3">
                 3
               </div>
-              <h4 className="font-black text-sm text-foreground mb-1">Chia Sẻ & Nhận Tiền</h4>
+              <h4 className="font-bold text-sm text-foreground mb-1">Chia Sẻ & Nhận Tiền</h4>
               <p className="text-xs text-muted-foreground leading-relaxed">
                 Gửi mã cho học sinh hoặc lớp học. Nhận hoa hồng tự động và rút tiền về tài khoản ngân hàng.
               </p>
@@ -390,13 +390,13 @@ export const AffiliateDashboard: React.FC = () => {
           <div className="w-14 h-14 rounded-2xl bg-amber-500/10 text-amber-500 flex items-center justify-center mx-auto mb-4">
             <TrendingUp size={28} />
           </div>
-          <h3 className="text-xl sm:text-2xl font-black text-foreground mb-2">Sẵn Sàng Trở Thành Đối Tác?</h3>
+          <h3 className="text-xl sm:text-2xl font-bold text-foreground mb-2">Sẵn Sàng Trở Thành Đối Tác?</h3>
           <p className="text-xs sm:text-sm text-muted-foreground mb-6 max-w-md mx-auto leading-relaxed">
             Đăng nhập ngay hôm nay để nhận mã giới thiệu riêng và bắt đầu tích lũy thu nhập thụ động cùng ezonthi!
           </p>
           <button
             onClick={() => authService.signInWithGoogle()}
-            className="w-full sm:w-auto px-8 py-3.5 bg-gradient-to-r from-amber-500 to-orange-500 hover:from-amber-600 hover:to-orange-600 text-white font-extrabold text-sm rounded-xl shadow-lg shadow-amber-500/20 hover:shadow-xl transition-all cursor-pointer inline-flex items-center justify-center gap-2"
+            className="w-full sm:w-auto px-8 py-3.5 bg-gradient-to-r from-amber-500 to-orange-500 hover:from-amber-600 hover:to-orange-600 text-white font-semibold text-sm rounded-xl shadow-lg shadow-amber-500/20 hover:shadow-xl transition-all cursor-pointer inline-flex items-center justify-center gap-2"
           >
             Đăng Nhập Với Google Ngay
           </button>
@@ -421,7 +421,7 @@ export const AffiliateDashboard: React.FC = () => {
         <div className="fixed top-6 right-6 z-50 animate-in fade-in slide-in-from-top-5 duration-300">
           <div className={`flex items-center gap-3 px-5 py-3.5 rounded-2xl shadow-2xl border backdrop-blur-md text-sm font-bold text-white ${toast.type === 'success' ? 'bg-emerald-600/95 border-emerald-400/40 shadow-emerald-600/20' : 'bg-rose-600/95 border-rose-400/40 shadow-rose-600/20'
             }`}>
-            {toast.type === 'success' ? <CheckCircle2 size={18} className="text-white" /> : <Sparkles size={18} className="text-white" />}
+            {toast.type === 'success' ? <CheckCircle2 size={18} className="text-white" /> : <Info size={18} className="text-white" />}
             <span>{toast.message}</span>
           </div>
         </div>
@@ -437,15 +437,15 @@ export const AffiliateDashboard: React.FC = () => {
       </button>
 
       {/* Header Banner - Sleek Minimal & Premium */}
-      <div className="bg-gradient-to-br from-slate-900 via-slate-800 to-indigo-950 rounded-3xl p-6 sm:p-8 text-white shadow-xl mb-8 relative overflow-hidden">
+      <div className="academic-hero-banner rounded-xl p-6 sm:p-8 text-white shadow-xl mb-8 relative overflow-hidden">
         <div className="absolute right-0 top-0 translate-x-10 -translate-y-10 opacity-5 pointer-events-none">
           <TrendingUp size={280} />
         </div>
         <div className="max-w-2xl relative z-10">
-          <div className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-amber-500/20 border border-amber-500/30 text-amber-300 text-xs font-black uppercase tracking-wider mb-3">
-            <Sparkles size={12} /> ĐỐI TÁC TRUYỀN THÔNG & GIÁO VIÊN
+          <div className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-amber-500/20 border border-amber-500/30 text-amber-300 text-xs font-bold uppercase tracking-wider mb-3">
+            <Users size={12} /> ĐỐI TÁC TRUYỀN THÔNG & GIÁO VIÊN
           </div>
-          <h1 className="text-2xl sm:text-4xl font-black tracking-tight mb-3">
+          <h1 className="text-2xl sm:text-4xl font-bold tracking-tight mb-3">
             Góc Đối Tác Affiliate
           </h1>
           <p className="text-slate-300 text-sm sm:text-base leading-relaxed font-medium">
@@ -477,7 +477,7 @@ export const AffiliateDashboard: React.FC = () => {
                 <Wallet size={18} />
               </div>
             </div>
-            <div className="text-2xl font-black text-emerald-600 dark:text-emerald-400">
+            <div className="text-2xl font-bold text-emerald-600 dark:text-emerald-400">
               {(wallet?.balance || 0).toLocaleString('vi-VN')}đ
             </div>
           </div>
@@ -486,7 +486,7 @@ export const AffiliateDashboard: React.FC = () => {
             <button
               onClick={() => setIsPayoutModalOpen(true)}
               disabled={(wallet?.balance || 0) < 100000}
-              className="px-3 py-1.5 bg-emerald-600 hover:bg-emerald-700 disabled:opacity-50 text-white font-extrabold text-xs rounded-lg transition-all cursor-pointer flex items-center gap-1"
+              className="px-3 py-1.5 bg-emerald-600 hover:bg-emerald-700 disabled:opacity-50 text-white font-semibold text-xs rounded-lg transition-all cursor-pointer flex items-center gap-1"
             >
               Rút tiền <ArrowUpRight size={14} />
             </button>
@@ -502,7 +502,7 @@ export const AffiliateDashboard: React.FC = () => {
                 <DollarSign size={18} />
               </div>
             </div>
-            <div className="text-2xl font-black text-foreground">
+            <div className="text-2xl font-bold text-foreground">
               {(wallet?.totalEarned || 0).toLocaleString('vi-VN')}đ
             </div>
           </div>
@@ -520,7 +520,7 @@ export const AffiliateDashboard: React.FC = () => {
                 <TrendingUp size={18} />
               </div>
             </div>
-            <div className="text-2xl font-black text-foreground">
+            <div className="text-2xl font-bold text-foreground">
               {totalRevenue.toLocaleString('vi-VN')}đ
             </div>
           </div>
@@ -538,7 +538,7 @@ export const AffiliateDashboard: React.FC = () => {
                 <Users size={18} />
               </div>
             </div>
-            <div className="text-2xl font-black text-foreground">
+            <div className="text-2xl font-bold text-foreground">
               {transactions.length} <span className="text-xs font-normal text-muted-foreground">lượt mua</span>
             </div>
           </div>
@@ -556,7 +556,7 @@ export const AffiliateDashboard: React.FC = () => {
           <div className="bg-card rounded-3xl p-6 border border-border shadow-sm">
             <div className="flex flex-col sm:flex-row justify-between items-start sm:items-center gap-3 mb-6">
               <div>
-                <h3 className="text-lg font-black text-foreground flex items-center gap-2">
+                <h3 className="text-lg font-bold text-foreground flex items-center gap-2">
                   <Tag size={18} className="text-amber-500" /> Mã Giới Thiệu Của Bạn
                 </h3>
                 <p className="text-xs text-muted-foreground mt-0.5">
@@ -565,7 +565,7 @@ export const AffiliateDashboard: React.FC = () => {
               </div>
               <button
                 onClick={() => setIsCreatingCode(true)}
-                className="px-4 py-2 bg-amber-500 hover:bg-amber-600 text-white font-extrabold text-xs rounded-xl shadow-sm transition-all cursor-pointer flex items-center gap-1.5 shrink-0"
+                className="px-4 py-2 bg-amber-500 hover:bg-amber-600 text-white font-semibold text-xs rounded-xl shadow-sm transition-all cursor-pointer flex items-center gap-1.5 shrink-0"
               >
                 <Plus size={14} /> Tạo Mã Mới
               </button>
@@ -575,7 +575,7 @@ export const AffiliateDashboard: React.FC = () => {
             {isCreatingCode && (
               <form onSubmit={handleCreateCode} className="mb-6 p-4 bg-secondary/40 border border-border/80 rounded-2xl space-y-4">
                 <div className="flex justify-between items-center">
-                  <h4 className="text-xs font-black uppercase text-foreground">Tạo Mã Giới Thiệu Mới (Ngân Sách 75%)</h4>
+                  <h4 className="text-xs font-bold uppercase text-foreground">Tạo Mã Giới Thiệu Mới (Ngân Sách 75%)</h4>
                   <button
                     type="button"
                     onClick={() => setIsCreatingCode(false)}
@@ -596,7 +596,7 @@ export const AffiliateDashboard: React.FC = () => {
                   />
                   <button
                     type="submit"
-                    className="px-4 py-2 bg-amber-500 text-white font-extrabold text-xs rounded-xl hover:bg-amber-600 transition-colors cursor-pointer"
+                    className="px-4 py-2 bg-amber-500 text-white font-semibold text-xs rounded-xl hover:bg-amber-600 transition-colors cursor-pointer"
                   >
                     Xác Nhận Tạo
                   </button>
@@ -659,15 +659,15 @@ export const AffiliateDashboard: React.FC = () => {
                       <div className="flex flex-col sm:flex-row justify-between items-start sm:items-center gap-4">
                         <div>
                           <div className="flex items-center gap-2 mb-1 flex-wrap">
-                            <span className="text-lg font-black text-amber-600 dark:text-amber-400 tracking-wider">
+                            <span className="text-lg font-bold text-amber-600 dark:text-amber-400 tracking-wider">
                               {c.code}
                             </span>
                             {c.isActive !== false ? (
-                              <span className="px-2 py-0.5 text-[10px] font-black bg-emerald-500/10 text-emerald-600 dark:text-emerald-400 rounded-md border border-emerald-500/20 uppercase">
+                              <span className="px-2 py-0.5 text-[10px] font-bold bg-emerald-500/10 text-emerald-600 dark:text-emerald-400 rounded-md border border-emerald-500/20 uppercase">
                                 Đang Hoạt Động
                               </span>
                             ) : (
-                              <span className="px-2 py-0.5 text-[10px] font-black bg-slate-500/10 text-slate-500 rounded-md border border-slate-500/20 uppercase">
+                              <span className="px-2 py-0.5 text-[10px] font-bold bg-slate-500/10 text-slate-500 rounded-md border border-slate-500/20 uppercase">
                                 Đã Tạm Dừng
                               </span>
                             )}
@@ -690,7 +690,7 @@ export const AffiliateDashboard: React.FC = () => {
                             className="px-2.5 py-1.5 bg-secondary hover:bg-secondary/80 border border-border text-foreground text-xs font-bold rounded-xl transition-all flex items-center justify-center gap-1 cursor-pointer"
                             title="Chỉnh tỷ lệ % Giảm giá & Hoa hồng"
                           >
-                            <Sparkles size={14} className="text-amber-500" /> <span>{isEditingRates ? 'Đóng Sửa' : 'Sửa %'}</span>
+                            <Tag size={14} className="text-amber-500" /> <span>{isEditingRates ? 'Đóng Sửa' : 'Sửa %'}</span>
                           </button>
                           <button
                             onClick={() => handleToggleCodeStatus(c)}
@@ -766,7 +766,7 @@ export const AffiliateDashboard: React.FC = () => {
                             <button
                               type="button"
                               onClick={() => handleUpdateCodeRates(c.code, editingRateCode.discountPercent)}
-                              className="px-4 py-1 bg-amber-500 hover:bg-amber-600 text-white font-extrabold text-xs rounded-lg transition-colors cursor-pointer"
+                              className="px-4 py-1 bg-amber-500 hover:bg-amber-600 text-white font-semibold text-xs rounded-lg transition-colors cursor-pointer"
                             >
                               Lưu Tỷ Lệ Mới
                             </button>
@@ -782,7 +782,7 @@ export const AffiliateDashboard: React.FC = () => {
 
           {/* Section 2: Lịch Sử Đơn Hàng & Hoa Hồng */}
           <div className="bg-card rounded-3xl p-6 border border-border shadow-sm">
-            <h3 className="text-lg font-black text-foreground mb-4 flex items-center gap-2">
+            <h3 className="text-lg font-bold text-foreground mb-4 flex items-center gap-2">
               <TrendingUp size={18} className="text-amber-500" /> Lịch Sử Giới Thiệu ({transactions.length})
             </h3>
 
@@ -795,7 +795,7 @@ export const AffiliateDashboard: React.FC = () => {
               <div className="overflow-x-auto">
                 <table className="w-full text-left text-sm">
                   <thead>
-                    <tr className="border-b border-border text-xs text-muted-foreground uppercase font-black tracking-wider">
+                    <tr className="border-b border-border text-xs text-muted-foreground uppercase font-bold tracking-wider">
                       <th className="pb-3 px-2">Học sinh</th>
                       <th className="pb-3 px-2">Mã dùng</th>
                       <th className="pb-3 px-2">Giá học sinh trả</th>
@@ -810,14 +810,14 @@ export const AffiliateDashboard: React.FC = () => {
                           {maskEmail(tx.email)}
                         </td>
                         <td className="py-3 px-2">
-                          <span className="px-2 py-0.5 text-xs font-black bg-amber-500/10 text-amber-600 dark:text-amber-400 rounded-md">
+                          <span className="px-2 py-0.5 text-xs font-bold bg-amber-500/10 text-amber-600 dark:text-amber-400 rounded-md">
                             {tx.affiliateCode || 'N/A'}
                           </span>
                         </td>
                         <td className="py-3 px-2 font-bold text-foreground">
                           {(tx.amount || 0).toLocaleString('vi-VN')}đ
                         </td>
-                        <td className="py-3 px-2 font-black text-emerald-500">
+                        <td className="py-3 px-2 font-bold text-emerald-500">
                           +{(tx.commissionAmount || 0).toLocaleString('vi-VN')}đ
                         </td>
                         <td className="py-3 px-2">
@@ -843,7 +843,7 @@ export const AffiliateDashboard: React.FC = () => {
         {/* Cột phải (1/3): Cấu hình Tài Khoản Ngân Hàng & Rút Tiền */}
         <div className="space-y-6">
           <div className="bg-card rounded-3xl p-6 border border-border shadow-sm">
-            <h3 className="text-lg font-black text-foreground mb-4 flex items-center gap-2">
+            <h3 className="text-lg font-bold text-foreground mb-4 flex items-center gap-2">
               <Building size={18} className="text-amber-500" /> Tài Khoản Ngân Hàng
             </h3>
 
@@ -886,7 +886,7 @@ export const AffiliateDashboard: React.FC = () => {
               <button
                 onClick={() => setIsPayoutModalOpen(true)}
                 disabled={(wallet?.balance || 0) < 100000}
-                className="w-full py-3 bg-emerald-600 hover:bg-emerald-700 disabled:opacity-50 text-white font-extrabold text-xs rounded-xl shadow-sm transition-all cursor-pointer flex items-center justify-center gap-2"
+                className="w-full py-3 bg-emerald-600 hover:bg-emerald-700 disabled:opacity-50 text-white font-semibold text-xs rounded-xl shadow-sm transition-all cursor-pointer flex items-center justify-center gap-2"
               >
                 <ArrowUpRight size={16} /> Gửi Yêu Cầu Rút Tiền
               </button>
@@ -895,7 +895,7 @@ export const AffiliateDashboard: React.FC = () => {
 
           {/* Lịch sử yêu cầu rút tiền */}
           <div className="bg-card rounded-3xl p-6 border border-border shadow-sm">
-            <h4 className="text-sm font-black text-foreground mb-3 flex items-center gap-2">
+            <h4 className="text-sm font-bold text-foreground mb-3 flex items-center gap-2">
               <Clock size={16} className="text-amber-500" /> Lịch Sử Rút Tiền ({payouts.length})
             </h4>
 
@@ -906,7 +906,7 @@ export const AffiliateDashboard: React.FC = () => {
                 {payouts.map((p) => (
                   <div key={p.id || p.createdAt} className="p-3 bg-secondary/30 rounded-xl border border-border text-xs flex justify-between items-center">
                     <div>
-                      <span className="font-black text-foreground block">
+                      <span className="font-bold text-foreground block">
                         {(p.amount || 0).toLocaleString('vi-VN')}đ
                       </span>
                       <span className="text-[10px] text-muted-foreground">
@@ -937,7 +937,7 @@ export const AffiliateDashboard: React.FC = () => {
         <div className="fixed inset-0 z-50 bg-black/60 backdrop-blur-xs flex items-center justify-center p-4">
           <div className="bg-card rounded-3xl p-6 border border-border shadow-2xl max-w-md w-full animate-in fade-in zoom-in-95">
             <div className="flex justify-between items-center mb-4">
-              <h3 className="text-lg font-black text-foreground flex items-center gap-2">
+              <h3 className="text-lg font-bold text-foreground flex items-center gap-2">
                 <Wallet className="text-emerald-500" size={20} /> Yêu Cầu Rút Hoa Hồng
               </h3>
               <button
@@ -951,7 +951,7 @@ export const AffiliateDashboard: React.FC = () => {
             <form onSubmit={handleSaveBankAndRequestPayout} className="space-y-4">
               <div>
                 <label className="block text-xs font-bold text-muted-foreground mb-1">Số dư khả dụng</label>
-                <div className="text-xl font-black text-emerald-500">
+                <div className="text-xl font-bold text-emerald-500">
                   {(wallet?.balance || 0).toLocaleString('vi-VN')}đ
                 </div>
               </div>
@@ -965,7 +965,7 @@ export const AffiliateDashboard: React.FC = () => {
                   max={wallet?.balance || 0}
                   value={payoutAmountInput}
                   onChange={(e) => setPayoutAmountInput(e.target.value)}
-                  className="w-full px-3 py-2 text-sm bg-background border border-border rounded-xl font-black text-foreground focus:outline-none focus:ring-2 focus:ring-emerald-500"
+                  className="w-full px-3 py-2 text-sm bg-background border border-border rounded-xl font-bold text-foreground focus:outline-none focus:ring-2 focus:ring-emerald-500"
                   required
                 />
               </div>
@@ -997,7 +997,7 @@ export const AffiliateDashboard: React.FC = () => {
                 <button
                   type="submit"
                   disabled={submittingPayout}
-                  className="flex-1 py-2.5 bg-emerald-500 hover:bg-emerald-600 text-white font-extrabold text-xs rounded-xl shadow-md transition-all cursor-pointer flex items-center justify-center gap-1.5"
+                  className="flex-1 py-2.5 bg-emerald-500 hover:bg-emerald-600 text-white font-semibold text-xs rounded-xl shadow-md transition-all cursor-pointer flex items-center justify-center gap-1.5"
                 >
                   {submittingPayout ? <Loader2 size={14} className="animate-spin" /> : 'Xác Nhận Rút'}
                 </button>

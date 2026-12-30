@@ -57,10 +57,10 @@ export const StudentAdvancedTab: React.FC<StudentAdvancedTabProps> = ({
             >
               <div className="flex items-center gap-1.5 mb-1 w-full overflow-hidden">
                 <span className="text-xs shrink-0">{subject.icon}</span>
-                <span className="text-[9px] font-black truncate text-foreground flex-1 uppercase">
+                <span className="text-[9px] font-bold truncate text-foreground flex-1 uppercase">
                   {subject.subjectName.replace('Nâng cao', '').trim()}
                 </span>
-                <span className="text-[7px] font-extrabold px-1 rounded bg-amber-500/10 text-amber-600 dark:text-amber-400 border border-amber-500/20">
+                <span className="text-[7px] font-semibold px-1 rounded bg-amber-500/10 text-amber-600 dark:text-amber-400 border border-amber-500/20">
                   Nâng cao
                 </span>
               </div>
@@ -69,7 +69,7 @@ export const StudentAdvancedTab: React.FC<StudentAdvancedTabProps> = ({
                   {subject.completedCount}/{subject.totalQuestions} câu
                 </span>
                 <span className={cn(
-                  "font-black text-[9px]",
+                  "font-bold text-[9px]",
                   percent > 0 ? "text-emerald-600 dark:text-emerald-400" : "text-muted-foreground"
                 )}>
                   {percent}%
@@ -90,14 +90,14 @@ export const StudentAdvancedTab: React.FC<StudentAdvancedTabProps> = ({
       {activeSubject && (
         <div className="space-y-2.5 p-3 rounded-xl border border-border/30 bg-slate-50/20 dark:bg-slate-900/10">
           <div className="flex items-center justify-between">
-            <h5 className="text-[11px] font-extrabold uppercase flex items-center gap-1.5 text-foreground">
+            <h5 className="text-[11px] font-semibold uppercase flex items-center gap-1.5 text-foreground">
               <span>{activeSubject.icon}</span>
               <span>{activeSubject.subjectName}</span>
-              <span className="text-[8px] font-black px-1.5 py-0.2 rounded border bg-card text-emerald-600 dark:text-emerald-400 border-emerald-500/30">
+              <span className="text-[8px] font-bold px-1.5 py-0.2 rounded border bg-card text-emerald-600 dark:text-emerald-400 border-emerald-500/30">
                 Đúng {activeSubject.accuracyRate}%
               </span>
             </h5>
-            <span className="text-[9px] font-extrabold text-muted-foreground">
+            <span className="text-[9px] font-semibold text-muted-foreground">
               Đã làm: <strong className="text-foreground">{activeSubject.completedCount} / {activeSubject.totalQuestions}</strong> câu ({activeSubject.correctCount} đúng)
             </span>
           </div>
@@ -113,7 +113,7 @@ export const StudentAdvancedTab: React.FC<StudentAdvancedTabProps> = ({
                   key={topic.topicId} 
                   className="flex items-center justify-between gap-3 p-2 border border-border/30 bg-card rounded-lg text-xs hover:border-border/80 transition-colors"
                 >
-                  <span className="font-extrabold text-foreground flex-1 truncate" title={topic.title}>
+                  <span className="font-semibold text-foreground flex-1 truncate" title={topic.title}>
                     {topic.title}
                   </span>
 
@@ -123,7 +123,7 @@ export const StudentAdvancedTab: React.FC<StudentAdvancedTabProps> = ({
                     </span>
 
                     <span className={cn(
-                      "text-[9px] font-black w-14 text-right px-1.5 py-0.5 rounded border",
+                      "text-[9px] font-bold w-14 text-right px-1.5 py-0.5 rounded border",
                       !isStarted 
                         ? "text-muted-foreground/50 border-transparent bg-slate-100/50 dark:bg-slate-800/50"
                         : topicAcc >= 70
