@@ -34,16 +34,16 @@ export interface GradeCatalogEntry {
 
 /** Số liệu thật kiểm chứng trực tiếp từ registry & validate:exams (12/2026). */
 export const REAL_PLATFORM_STATS = {
-  totalOfficialExams: 218,
-  totalOfficialQuestions: 5606,
+  totalOfficialExams: 233,
+  totalOfficialQuestions: 6198,
   totalDiagrams: 718,
   totalQuestionTypes: 658,
   grade10Exams: 90,
   grade10Questions: 2219,
   grade11Exams: 77,
   grade11Questions: 1980,
-  grade12Exams: 51,
-  grade12Questions: 1407,
+  grade12Exams: 66,
+  grade12Questions: 1999,
 } as const;
 
 export const GRADE_CATALOG: GradeCatalogEntry[] = [
@@ -52,13 +52,13 @@ export const GRADE_CATALOG: GradeCatalogEntry[] = [
     grade: 'grade12',
     shortLabel: 'Lớp 12',
     label: 'Lớp 12 – TN THPT',
-    badge: '51 đề thật',
+    badge: '66 đề thật',
     hubHref: '/lop-12/',
     examCatalogHref: '/de-thi-that-lop-12/',
     defaultSubject: 'math',
-    totalRealExams: 51,
-    totalRealQuestions: 1407,
-    summary: '5 môn chuẩn GDPT 2018 (36 chương/Units, 116 dạng bài, 1.856 câu luyện tập) và 51 đề thi thật TN THPT.',
+    totalRealExams: 66,
+    totalRealQuestions: 1999,
+    summary: '5 môn chuẩn GDPT 2018 (36 chương/Units, 116 dạng bài, 1.856 câu luyện tập) và 66 đề thi thật TN THPT.',
     subjects: [
       {
         id: 'math-12',
@@ -116,11 +116,11 @@ export const GRADE_CATALOG: GradeCatalogEntry[] = [
         href: '/lop-12/tieng-anh/',
         roadmapHref: '/app/grade12/english/roadmap/',
         examHref: '/app/grade12/english/exam/',
-        badge: '4 đề thi thật',
+        badge: '19 đề thi thật',
         sgkBadge: 'Global Success GDPT 2018',
         curriculumDepth: '10 Units · 30 Dạng bài · 480 câu luyện',
-        realExamCount: 4,
-        realQuestionCount: 170,
+        realExamCount: 19,
+        realQuestionCount: 762,
         description: 'Từ vựng, ngữ pháp Units 1–10, đọc điền và đọc hiểu chuẩn cấu trúc TN THPT 2026.',
         colorClass: 'bg-amber-500/10 text-amber-600 dark:text-amber-400 border-amber-500/20',
       },

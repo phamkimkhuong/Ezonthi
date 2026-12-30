@@ -1,0 +1,2099 @@
+{
+  "schemaVersion": "1.0.0",
+  "exam": {
+    "id": "eng12-cm-2026-tt",
+    "subjectId": "english",
+    "title": "Thi thử TN THPT 2026",
+    "duration": 50,
+    "kind": "mock_graduation",
+    "focus": "mixed",
+    "province": "Cà Mau",
+    "sourceOrganization": "Sở GD&ĐT Cà Mau",
+    "academicYear": "2025–2026",
+    "examOrigin": "official_reference",
+    "seriesOrder": 13,
+    "scopeTopicIds": [
+      "eng12-t01",
+      "eng12-t02",
+      "eng12-t03",
+      "eng12-t07",
+      "eng12-t09",
+      "eng12-t10"
+    ],
+    "totalPoints": 10,
+    "formCode": "1101",
+    "blueprintId": "eng12-blueprint-cm-2026-tt",
+    "assessmentVersion": "1.0.0",
+    "resultReleasePolicy": "after_submit",
+    "sourceDocuments": [
+      {
+        "id": "page-1",
+        "label": "Trang 1",
+        "path": "exams/grade12/english/eng12-cm-2026-tt/page-1.webp",
+        "kind": "exam_page",
+        "pageNumber": 1
+      },
+      {
+        "id": "page-2",
+        "label": "Trang 2",
+        "path": "exams/grade12/english/eng12-cm-2026-tt/page-2.webp",
+        "kind": "exam_page",
+        "pageNumber": 2
+      },
+      {
+        "id": "page-3",
+        "label": "Trang 3",
+        "path": "exams/grade12/english/eng12-cm-2026-tt/page-3.webp",
+        "kind": "exam_page",
+        "pageNumber": 3
+      },
+      {
+        "id": "page-4",
+        "label": "Trang 4",
+        "path": "exams/grade12/english/eng12-cm-2026-tt/page-4.webp",
+        "kind": "exam_page",
+        "pageNumber": 4
+      }
+    ],
+    "instructions": [
+      "Đề thi chính thức Kỳ thi thử Tốt nghiệp THPT năm 2026 của Sở GD&ĐT Cà Mau (ngày thi 24/04/2026) – Mã đề 1101.",
+      "Gồm 40 câu trắc nghiệm (0,25 điểm/câu; tổng 10,0 điểm): Đọc điền bản tin/quảng cáo/mệnh đề, Đọc hiểu và Sắp xếp hội thoại/thư/đoạn văn.",
+      "Thời gian làm bài: 50 phút (không kể thời gian phát đề)."
+    ],
+    "questionIds": [
+      "eng12-cm-2026-tt-q01",
+      "eng12-cm-2026-tt-q02",
+      "eng12-cm-2026-tt-q03",
+      "eng12-cm-2026-tt-q04",
+      "eng12-cm-2026-tt-q05",
+      "eng12-cm-2026-tt-q06",
+      "eng12-cm-2026-tt-q07",
+      "eng12-cm-2026-tt-q08",
+      "eng12-cm-2026-tt-q09",
+      "eng12-cm-2026-tt-q10",
+      "eng12-cm-2026-tt-q11",
+      "eng12-cm-2026-tt-q12",
+      "eng12-cm-2026-tt-q13",
+      "eng12-cm-2026-tt-q14",
+      "eng12-cm-2026-tt-q15",
+      "eng12-cm-2026-tt-q16",
+      "eng12-cm-2026-tt-q17",
+      "eng12-cm-2026-tt-q18",
+      "eng12-cm-2026-tt-q19",
+      "eng12-cm-2026-tt-q20",
+      "eng12-cm-2026-tt-q21",
+      "eng12-cm-2026-tt-q22",
+      "eng12-cm-2026-tt-q23",
+      "eng12-cm-2026-tt-q24",
+      "eng12-cm-2026-tt-q25",
+      "eng12-cm-2026-tt-q26",
+      "eng12-cm-2026-tt-q27",
+      "eng12-cm-2026-tt-q28",
+      "eng12-cm-2026-tt-q29",
+      "eng12-cm-2026-tt-q30",
+      "eng12-cm-2026-tt-q31",
+      "eng12-cm-2026-tt-q32",
+      "eng12-cm-2026-tt-q33",
+      "eng12-cm-2026-tt-q34",
+      "eng12-cm-2026-tt-q35",
+      "eng12-cm-2026-tt-q36",
+      "eng12-cm-2026-tt-q37",
+      "eng12-cm-2026-tt-q38",
+      "eng12-cm-2026-tt-q39",
+      "eng12-cm-2026-tt-q40"
+    ],
+    "createdAt": "2026-12-30T10:20:00.000Z",
+    "dataSource": "r2",
+    "externalDataPath": "exams/grade12/english/eng12-cm-2026-tt/exam.json"
+  },
+  "blueprint": {
+    "id": "eng12-blueprint-cm-2026-tt",
+    "subjectId": "english",
+    "title": "Thi thử TN THPT 2026 – Sở GD&ĐT Cà Mau (2025–2026)",
+    "kind": "mock_graduation",
+    "focus": "mixed",
+    "duration": 50,
+    "totalPoints": 10,
+    "scopeTopicIds": [
+      "eng12-t01",
+      "eng12-t02",
+      "eng12-t03",
+      "eng12-t07",
+      "eng12-t09",
+      "eng12-t10"
+    ],
+    "topicWeights": {
+      "eng12-t01": 0.025,
+      "eng12-t02": 0.2,
+      "eng12-t03": 0.375,
+      "eng12-t07": 0.2,
+      "eng12-t09": 0.025,
+      "eng12-t10": 0.175
+    },
+    "outcomeIds": [],
+    "competencyWeights": {
+      "english_reading": 0.875,
+      "english_writing": 0.125
+    },
+    "difficultyWeights": {
+      "easy": 0.425,
+      "medium": 0.4,
+      "hard": 0.175
+    },
+    "sections": [
+      {
+        "id": "reading",
+        "title": "Đọc hiểu & Đọc điền (Reading & Cloze)",
+        "itemCount": 35,
+        "points": 8.75,
+        "responseType": "multiple_choice"
+      },
+      {
+        "id": "writing",
+        "title": "Sắp xếp hội thoại, thư & đoạn văn (Arrangement)",
+        "itemCount": 5,
+        "points": 1.25,
+        "responseType": "multiple_choice"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "eng12-cm-2026-tt-q01",
+      "subjectId": "english",
+      "topicId": "eng12-t02",
+      "questionTypeId": "eng12-qt05",
+      "content": "Choose the option that best fits blank (1).",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Cà Mau",
+      "year": 2026,
+      "responseType": "single_choice",
+      "validatorType": "choice",
+      "points": 0.25,
+      "outcomeIds": [],
+      "competency": "english_reading",
+      "cognitiveLevel": "recognition",
+      "stimulus": {
+        "id": "eng12-cm-2026-tt-stim-n1",
+        "title": "News (Questions 1–6): Hue Festival 2026",
+        "content": "**Hue Festival 2026**\n\nHue Festival 2026 will include about 80 cultural, artistic, and sports events held throughout the year. The programme, (1) ______ at Ngo Mon Square on New Year’s Day, attracts many visitors. The festival highlights the unique cultural values of the former imperial capital.\n\nThe Spring Festival will feature traditional royal and folk activities. During Lunar New Year, several ancient ritual ceremonies will be reenacted in the Citadel. (2) ______, various traditional craft displays will take place along the Huong River.\n\nFrom April to June, the Summer Festival will (3) ______ various cultural exchange programmes during the main festival week with both local and international performances. A large (4) ______ of tourists are expected to join these activities.\n\nThe Autumn and Winter festivals also offer various programmes, helping Hue become a more (5) ______ destination for tourists. Many activities are designed (6) ______ visitors unforgettable experiences.\n\n(Adapted from https://huracars.com)"
+      },
+      "options": [
+        "A. announced",
+        "B. is announcing",
+        "C. was announced",
+        "D. announcing"
+      ],
+      "correctAnswer": "A",
+      "acceptedAnswers": [
+        "A",
+        "a"
+      ]
+    },
+    {
+      "id": "eng12-cm-2026-tt-q02",
+      "subjectId": "english",
+      "topicId": "eng12-t02",
+      "questionTypeId": "eng12-qt05",
+      "content": "Choose the option that best fits blank (2).",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Cà Mau",
+      "year": 2026,
+      "responseType": "single_choice",
+      "validatorType": "choice",
+      "points": 0.25,
+      "outcomeIds": [],
+      "competency": "english_reading",
+      "cognitiveLevel": "understanding",
+      "stimulus": {
+        "id": "eng12-cm-2026-tt-stim-n1",
+        "title": "News (Questions 1–6): Hue Festival 2026",
+        "content": "**Hue Festival 2026**\n\nHue Festival 2026 will include about 80 cultural, artistic, and sports events held throughout the year. The programme, (1) ______ at Ngo Mon Square on New Year’s Day, attracts many visitors. The festival highlights the unique cultural values of the former imperial capital.\n\nThe Spring Festival will feature traditional royal and folk activities. During Lunar New Year, several ancient ritual ceremonies will be reenacted in the Citadel. (2) ______, various traditional craft displays will take place along the Huong River.\n\nFrom April to June, the Summer Festival will (3) ______ various cultural exchange programmes during the main festival week with both local and international performances. A large (4) ______ of tourists are expected to join these activities.\n\nThe Autumn and Winter festivals also offer various programmes, helping Hue become a more (5) ______ destination for tourists. Many activities are designed (6) ______ visitors unforgettable experiences.\n\n(Adapted from https://huracars.com)"
+      },
+      "options": [
+        "A. In addition",
+        "B. Therefore",
+        "C. However",
+        "D. For example"
+      ],
+      "correctAnswer": "A",
+      "acceptedAnswers": [
+        "A",
+        "a"
+      ]
+    },
+    {
+      "id": "eng12-cm-2026-tt-q03",
+      "subjectId": "english",
+      "topicId": "eng12-t02",
+      "questionTypeId": "eng12-qt04",
+      "content": "Choose the option that best fits blank (3).",
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "Cà Mau",
+      "year": 2026,
+      "responseType": "single_choice",
+      "validatorType": "choice",
+      "points": 0.25,
+      "outcomeIds": [],
+      "competency": "english_reading",
+      "cognitiveLevel": "understanding",
+      "stimulus": {
+        "id": "eng12-cm-2026-tt-stim-n1",
+        "title": "News (Questions 1–6): Hue Festival 2026",
+        "content": "**Hue Festival 2026**\n\nHue Festival 2026 will include about 80 cultural, artistic, and sports events held throughout the year. The programme, (1) ______ at Ngo Mon Square on New Year’s Day, attracts many visitors. The festival highlights the unique cultural values of the former imperial capital.\n\nThe Spring Festival will feature traditional royal and folk activities. During Lunar New Year, several ancient ritual ceremonies will be reenacted in the Citadel. (2) ______, various traditional craft displays will take place along the Huong River.\n\nFrom April to June, the Summer Festival will (3) ______ various cultural exchange programmes during the main festival week with both local and international performances. A large (4) ______ of tourists are expected to join these activities.\n\nThe Autumn and Winter festivals also offer various programmes, helping Hue become a more (5) ______ destination for tourists. Many activities are designed (6) ______ visitors unforgettable experiences.\n\n(Adapted from https://huracars.com)"
+      },
+      "options": [
+        "A. carry out",
+        "B. bring up",
+        "C. turn down",
+        "D. take off"
+      ],
+      "correctAnswer": "A",
+      "acceptedAnswers": [
+        "A",
+        "a"
+      ]
+    },
+    {
+      "id": "eng12-cm-2026-tt-q04",
+      "subjectId": "english",
+      "topicId": "eng12-t02",
+      "questionTypeId": "eng12-qt05",
+      "content": "Choose the option that best fits blank (4).",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Cà Mau",
+      "year": 2026,
+      "responseType": "single_choice",
+      "validatorType": "choice",
+      "points": 0.25,
+      "outcomeIds": [],
+      "competency": "english_reading",
+      "cognitiveLevel": "recognition",
+      "stimulus": {
+        "id": "eng12-cm-2026-tt-stim-n1",
+        "title": "News (Questions 1–6): Hue Festival 2026",
+        "content": "**Hue Festival 2026**\n\nHue Festival 2026 will include about 80 cultural, artistic, and sports events held throughout the year. The programme, (1) ______ at Ngo Mon Square on New Year’s Day, attracts many visitors. The festival highlights the unique cultural values of the former imperial capital.\n\nThe Spring Festival will feature traditional royal and folk activities. During Lunar New Year, several ancient ritual ceremonies will be reenacted in the Citadel. (2) ______, various traditional craft displays will take place along the Huong River.\n\nFrom April to June, the Summer Festival will (3) ______ various cultural exchange programmes during the main festival week with both local and international performances. A large (4) ______ of tourists are expected to join these activities.\n\nThe Autumn and Winter festivals also offer various programmes, helping Hue become a more (5) ______ destination for tourists. Many activities are designed (6) ______ visitors unforgettable experiences.\n\n(Adapted from https://huracars.com)"
+      },
+      "options": [
+        "A. number",
+        "B. amount",
+        "C. level",
+        "D. degree"
+      ],
+      "correctAnswer": "A",
+      "acceptedAnswers": [
+        "A",
+        "a"
+      ]
+    },
+    {
+      "id": "eng12-cm-2026-tt-q05",
+      "subjectId": "english",
+      "topicId": "eng12-t02",
+      "questionTypeId": "eng12-qt04",
+      "content": "Choose the option that best fits blank (5).",
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "Cà Mau",
+      "year": 2026,
+      "responseType": "single_choice",
+      "validatorType": "choice",
+      "points": 0.25,
+      "outcomeIds": [],
+      "competency": "english_reading",
+      "cognitiveLevel": "understanding",
+      "stimulus": {
+        "id": "eng12-cm-2026-tt-stim-n1",
+        "title": "News (Questions 1–6): Hue Festival 2026",
+        "content": "**Hue Festival 2026**\n\nHue Festival 2026 will include about 80 cultural, artistic, and sports events held throughout the year. The programme, (1) ______ at Ngo Mon Square on New Year’s Day, attracts many visitors. The festival highlights the unique cultural values of the former imperial capital.\n\nThe Spring Festival will feature traditional royal and folk activities. During Lunar New Year, several ancient ritual ceremonies will be reenacted in the Citadel. (2) ______, various traditional craft displays will take place along the Huong River.\n\nFrom April to June, the Summer Festival will (3) ______ various cultural exchange programmes during the main festival week with both local and international performances. A large (4) ______ of tourists are expected to join these activities.\n\nThe Autumn and Winter festivals also offer various programmes, helping Hue become a more (5) ______ destination for tourists. Many activities are designed (6) ______ visitors unforgettable experiences.\n\n(Adapted from https://huracars.com)"
+      },
+      "options": [
+        "A. absorbing",
+        "B. persuasive",
+        "C. engaging",
+        "D. attractive"
+      ],
+      "correctAnswer": "D",
+      "acceptedAnswers": [
+        "D",
+        "d"
+      ]
+    },
+    {
+      "id": "eng12-cm-2026-tt-q06",
+      "subjectId": "english",
+      "topicId": "eng12-t02",
+      "questionTypeId": "eng12-qt05",
+      "content": "Choose the option that best fits blank (6).",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Cà Mau",
+      "year": 2026,
+      "responseType": "single_choice",
+      "validatorType": "choice",
+      "points": 0.25,
+      "outcomeIds": [],
+      "competency": "english_reading",
+      "cognitiveLevel": "recognition",
+      "stimulus": {
+        "id": "eng12-cm-2026-tt-stim-n1",
+        "title": "News (Questions 1–6): Hue Festival 2026",
+        "content": "**Hue Festival 2026**\n\nHue Festival 2026 will include about 80 cultural, artistic, and sports events held throughout the year. The programme, (1) ______ at Ngo Mon Square on New Year’s Day, attracts many visitors. The festival highlights the unique cultural values of the former imperial capital.\n\nThe Spring Festival will feature traditional royal and folk activities. During Lunar New Year, several ancient ritual ceremonies will be reenacted in the Citadel. (2) ______, various traditional craft displays will take place along the Huong River.\n\nFrom April to June, the Summer Festival will (3) ______ various cultural exchange programmes during the main festival week with both local and international performances. A large (4) ______ of tourists are expected to join these activities.\n\nThe Autumn and Winter festivals also offer various programmes, helping Hue become a more (5) ______ destination for tourists. Many activities are designed (6) ______ visitors unforgettable experiences.\n\n(Adapted from https://huracars.com)"
+      },
+      "options": [
+        "A. give",
+        "B. given",
+        "C. giving",
+        "D. to give"
+      ],
+      "correctAnswer": "D",
+      "acceptedAnswers": [
+        "D",
+        "d"
+      ]
+    },
+    {
+      "id": "eng12-cm-2026-tt-q07",
+      "subjectId": "english",
+      "topicId": "eng12-t10",
+      "questionTypeId": "eng12-qt29",
+      "content": "Choose the option that best fits blank (7).",
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "Cà Mau",
+      "year": 2026,
+      "responseType": "single_choice",
+      "validatorType": "choice",
+      "points": 0.25,
+      "outcomeIds": [],
+      "competency": "english_reading",
+      "cognitiveLevel": "understanding",
+      "stimulus": {
+        "id": "eng12-cm-2026-tt-stim-a1",
+        "title": "Advertisement (Questions 7–12): Unlimited Learning and Entertainment at Your Fingertips",
+        "content": "**Unlimited Learning and Entertainment at Your Fingertips**\n\nAre you seeking immediate access to an extensive and high-quality repository of educational and recreational resources? Our (7) ______ provides a wide range of materials, including e-books, audiobooks, academic journals, films, music, and many other valuable learning (8) ______, all seamlessly integrated within a single digital platform.\n\nThrough our Digital Library, users are granted access to thousands of resources anytime and anywhere. Whether commuting, taking a short break, or unwinding at home, you can engage (9) ______ content designed to enhance intellectual development as well as personal enjoyment. Membership is offered at a highly (10) ______ rate of just ₹2,000 per year, (11) ______ it an excellent choice for students and other lifelong learners.\n\nFor those who prefer a more immersive experience, our physical libraries offer curated collections, interactive workshops, and a variety of cultural events. You may also explore (12) ______ services designed to enrich your learning journey. Join today for only ₹3,000 annually.\n\n(Adapted from https://www.britishcouncil.in/)"
+      },
+      "options": [
+        "A. service library comprehensive",
+        "B. library comprehensive service",
+        "C. library service comprehensive",
+        "D. comprehensive library service"
+      ],
+      "correctAnswer": "D",
+      "acceptedAnswers": [
+        "D",
+        "d"
+      ]
+    },
+    {
+      "id": "eng12-cm-2026-tt-q08",
+      "subjectId": "english",
+      "topicId": "eng12-t10",
+      "questionTypeId": "eng12-qt28",
+      "content": "Choose the option that best fits blank (8).",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Cà Mau",
+      "year": 2026,
+      "responseType": "single_choice",
+      "validatorType": "choice",
+      "points": 0.25,
+      "outcomeIds": [],
+      "competency": "english_reading",
+      "cognitiveLevel": "understanding",
+      "stimulus": {
+        "id": "eng12-cm-2026-tt-stim-a1",
+        "title": "Advertisement (Questions 7–12): Unlimited Learning and Entertainment at Your Fingertips",
+        "content": "**Unlimited Learning and Entertainment at Your Fingertips**\n\nAre you seeking immediate access to an extensive and high-quality repository of educational and recreational resources? Our (7) ______ provides a wide range of materials, including e-books, audiobooks, academic journals, films, music, and many other valuable learning (8) ______, all seamlessly integrated within a single digital platform.\n\nThrough our Digital Library, users are granted access to thousands of resources anytime and anywhere. Whether commuting, taking a short break, or unwinding at home, you can engage (9) ______ content designed to enhance intellectual development as well as personal enjoyment. Membership is offered at a highly (10) ______ rate of just ₹2,000 per year, (11) ______ it an excellent choice for students and other lifelong learners.\n\nFor those who prefer a more immersive experience, our physical libraries offer curated collections, interactive workshops, and a variety of cultural events. You may also explore (12) ______ services designed to enrich your learning journey. Join today for only ₹3,000 annually.\n\n(Adapted from https://www.britishcouncil.in/)"
+      },
+      "options": [
+        "A. devices",
+        "B. tools",
+        "C. facilities",
+        "D. machines"
+      ],
+      "correctAnswer": "B",
+      "acceptedAnswers": [
+        "B",
+        "b"
+      ]
+    },
+    {
+      "id": "eng12-cm-2026-tt-q09",
+      "subjectId": "english",
+      "topicId": "eng12-t10",
+      "questionTypeId": "eng12-qt29",
+      "content": "Choose the option that best fits blank (9).",
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "Cà Mau",
+      "year": 2026,
+      "responseType": "single_choice",
+      "validatorType": "choice",
+      "points": 0.25,
+      "outcomeIds": [],
+      "competency": "english_reading",
+      "cognitiveLevel": "recognition",
+      "stimulus": {
+        "id": "eng12-cm-2026-tt-stim-a1",
+        "title": "Advertisement (Questions 7–12): Unlimited Learning and Entertainment at Your Fingertips",
+        "content": "**Unlimited Learning and Entertainment at Your Fingertips**\n\nAre you seeking immediate access to an extensive and high-quality repository of educational and recreational resources? Our (7) ______ provides a wide range of materials, including e-books, audiobooks, academic journals, films, music, and many other valuable learning (8) ______, all seamlessly integrated within a single digital platform.\n\nThrough our Digital Library, users are granted access to thousands of resources anytime and anywhere. Whether commuting, taking a short break, or unwinding at home, you can engage (9) ______ content designed to enhance intellectual development as well as personal enjoyment. Membership is offered at a highly (10) ______ rate of just ₹2,000 per year, (11) ______ it an excellent choice for students and other lifelong learners.\n\nFor those who prefer a more immersive experience, our physical libraries offer curated collections, interactive workshops, and a variety of cultural events. You may also explore (12) ______ services designed to enrich your learning journey. Join today for only ₹3,000 annually.\n\n(Adapted from https://www.britishcouncil.in/)"
+      },
+      "options": [
+        "A. with",
+        "B. on",
+        "C. of",
+        "D. at"
+      ],
+      "correctAnswer": "A",
+      "acceptedAnswers": [
+        "A",
+        "a"
+      ]
+    },
+    {
+      "id": "eng12-cm-2026-tt-q10",
+      "subjectId": "english",
+      "topicId": "eng12-t10",
+      "questionTypeId": "eng12-qt28",
+      "content": "Choose the option that best fits blank (10).",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Cà Mau",
+      "year": 2026,
+      "responseType": "single_choice",
+      "validatorType": "choice",
+      "points": 0.25,
+      "outcomeIds": [],
+      "competency": "english_reading",
+      "cognitiveLevel": "recognition",
+      "stimulus": {
+        "id": "eng12-cm-2026-tt-stim-a1",
+        "title": "Advertisement (Questions 7–12): Unlimited Learning and Entertainment at Your Fingertips",
+        "content": "**Unlimited Learning and Entertainment at Your Fingertips**\n\nAre you seeking immediate access to an extensive and high-quality repository of educational and recreational resources? Our (7) ______ provides a wide range of materials, including e-books, audiobooks, academic journals, films, music, and many other valuable learning (8) ______, all seamlessly integrated within a single digital platform.\n\nThrough our Digital Library, users are granted access to thousands of resources anytime and anywhere. Whether commuting, taking a short break, or unwinding at home, you can engage (9) ______ content designed to enhance intellectual development as well as personal enjoyment. Membership is offered at a highly (10) ______ rate of just ₹2,000 per year, (11) ______ it an excellent choice for students and other lifelong learners.\n\nFor those who prefer a more immersive experience, our physical libraries offer curated collections, interactive workshops, and a variety of cultural events. You may also explore (12) ______ services designed to enrich your learning journey. Join today for only ₹3,000 annually.\n\n(Adapted from https://www.britishcouncil.in/)"
+      },
+      "options": [
+        "A. competition",
+        "B. competitively",
+        "C. compete",
+        "D. competitive"
+      ],
+      "correctAnswer": "D",
+      "acceptedAnswers": [
+        "D",
+        "d"
+      ]
+    },
+    {
+      "id": "eng12-cm-2026-tt-q11",
+      "subjectId": "english",
+      "topicId": "eng12-t10",
+      "questionTypeId": "eng12-qt29",
+      "content": "Choose the option that best fits blank (11).",
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "Cà Mau",
+      "year": 2026,
+      "responseType": "single_choice",
+      "validatorType": "choice",
+      "points": 0.25,
+      "outcomeIds": [],
+      "competency": "english_reading",
+      "cognitiveLevel": "understanding",
+      "stimulus": {
+        "id": "eng12-cm-2026-tt-stim-a1",
+        "title": "Advertisement (Questions 7–12): Unlimited Learning and Entertainment at Your Fingertips",
+        "content": "**Unlimited Learning and Entertainment at Your Fingertips**\n\nAre you seeking immediate access to an extensive and high-quality repository of educational and recreational resources? Our (7) ______ provides a wide range of materials, including e-books, audiobooks, academic journals, films, music, and many other valuable learning (8) ______, all seamlessly integrated within a single digital platform.\n\nThrough our Digital Library, users are granted access to thousands of resources anytime and anywhere. Whether commuting, taking a short break, or unwinding at home, you can engage (9) ______ content designed to enhance intellectual development as well as personal enjoyment. Membership is offered at a highly (10) ______ rate of just ₹2,000 per year, (11) ______ it an excellent choice for students and other lifelong learners.\n\nFor those who prefer a more immersive experience, our physical libraries offer curated collections, interactive workshops, and a variety of cultural events. You may also explore (12) ______ services designed to enrich your learning journey. Join today for only ₹3,000 annually.\n\n(Adapted from https://www.britishcouncil.in/)"
+      },
+      "options": [
+        "A. causing",
+        "B. doing",
+        "C. making",
+        "D. taking"
+      ],
+      "correctAnswer": "C",
+      "acceptedAnswers": [
+        "C",
+        "c"
+      ]
+    },
+    {
+      "id": "eng12-cm-2026-tt-q12",
+      "subjectId": "english",
+      "topicId": "eng12-t10",
+      "questionTypeId": "eng12-qt29",
+      "content": "Choose the option that best fits blank (12).",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Cà Mau",
+      "year": 2026,
+      "responseType": "single_choice",
+      "validatorType": "choice",
+      "points": 0.25,
+      "outcomeIds": [],
+      "competency": "english_reading",
+      "cognitiveLevel": "recognition",
+      "stimulus": {
+        "id": "eng12-cm-2026-tt-stim-a1",
+        "title": "Advertisement (Questions 7–12): Unlimited Learning and Entertainment at Your Fingertips",
+        "content": "**Unlimited Learning and Entertainment at Your Fingertips**\n\nAre you seeking immediate access to an extensive and high-quality repository of educational and recreational resources? Our (7) ______ provides a wide range of materials, including e-books, audiobooks, academic journals, films, music, and many other valuable learning (8) ______, all seamlessly integrated within a single digital platform.\n\nThrough our Digital Library, users are granted access to thousands of resources anytime and anywhere. Whether commuting, taking a short break, or unwinding at home, you can engage (9) ______ content designed to enhance intellectual development as well as personal enjoyment. Membership is offered at a highly (10) ______ rate of just ₹2,000 per year, (11) ______ it an excellent choice for students and other lifelong learners.\n\nFor those who prefer a more immersive experience, our physical libraries offer curated collections, interactive workshops, and a variety of cultural events. You may also explore (12) ______ services designed to enrich your learning journey. Join today for only ₹3,000 annually.\n\n(Adapted from https://www.britishcouncil.in/)"
+      },
+      "options": [
+        "A. another",
+        "B. the others",
+        "C. other",
+        "D. others"
+      ],
+      "correctAnswer": "C",
+      "acceptedAnswers": [
+        "C",
+        "c"
+      ]
+    },
+    {
+      "id": "eng12-cm-2026-tt-q13",
+      "subjectId": "english",
+      "topicId": "eng12-t03",
+      "questionTypeId": "eng12-qt09",
+      "content": "Choose the option that best fits blank (13).",
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "Cà Mau",
+      "year": 2026,
+      "responseType": "single_choice",
+      "validatorType": "choice",
+      "points": 0.25,
+      "outcomeIds": [],
+      "competency": "english_reading",
+      "cognitiveLevel": "understanding",
+      "stimulus": {
+        "id": "eng12-cm-2026-tt-stim-c1",
+        "title": "Passage (Questions 13–17): The Transition to Electric Vehicles",
+        "content": "The transition to electric vehicles (EVs) has accelerated rapidly in recent years, with many major car manufacturers investing heavily in electric mobility. EVs are becoming increasingly common in developed countries. (13) ______, where high costs and limited infrastructure continue to create serious barriers. For this reason, some experts argue that unless several critical conditions are fulfilled, EVs (14) ______.\n\nTwo major challenges continue to hinder the wider expansion of EVs. The first is the unstable supply of essential materials such as lithium and cobalt, (15) ______. The second is the limited capacity of existing power grids, which are often unable to cope with the growing demand for large-scale charging. (16) ______.\n\nTo overcome such obstacles, researchers are developing lighter batteries, faster charging systems, and cleaner energy solutions. These efforts alone, however, may not be enough without broader support. (17) ______.\n\n(Adapted from https://linguapress.com)"
+      },
+      "options": [
+        "A. They remain unevenly adopted, in many developing regions for example",
+        "B. Consequently, their adoption remains uneven in many developing regions",
+        "C. Their adoption, however, remains uneven in many developing regions",
+        "D. Also, their uneven adoption in many developing regions still remains"
+      ],
+      "correctAnswer": "C",
+      "acceptedAnswers": [
+        "C",
+        "c"
+      ]
+    },
+    {
+      "id": "eng12-cm-2026-tt-q14",
+      "subjectId": "english",
+      "topicId": "eng12-t03",
+      "questionTypeId": "eng12-qt08",
+      "content": "Choose the option that best fits blank (14).",
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "Cà Mau",
+      "year": 2026,
+      "responseType": "single_choice",
+      "validatorType": "choice",
+      "points": 0.25,
+      "outcomeIds": [],
+      "competency": "english_reading",
+      "cognitiveLevel": "understanding",
+      "stimulus": {
+        "id": "eng12-cm-2026-tt-stim-c1",
+        "title": "Passage (Questions 13–17): The Transition to Electric Vehicles",
+        "content": "The transition to electric vehicles (EVs) has accelerated rapidly in recent years, with many major car manufacturers investing heavily in electric mobility. EVs are becoming increasingly common in developed countries. (13) ______, where high costs and limited infrastructure continue to create serious barriers. For this reason, some experts argue that unless several critical conditions are fulfilled, EVs (14) ______.\n\nTwo major challenges continue to hinder the wider expansion of EVs. The first is the unstable supply of essential materials such as lithium and cobalt, (15) ______. The second is the limited capacity of existing power grids, which are often unable to cope with the growing demand for large-scale charging. (16) ______.\n\nTo overcome such obstacles, researchers are developing lighter batteries, faster charging systems, and cleaner energy solutions. These efforts alone, however, may not be enough without broader support. (17) ______.\n\n(Adapted from https://linguapress.com)"
+      },
+      "options": [
+        "A. which may not represent the most sustainable long-term solution",
+        "B. may not yet represent the most sustainable long-term solution",
+        "C. not being represented the most sustainable long-term solution",
+        "D. not to represent the most sustainable long-term solution yet"
+      ],
+      "correctAnswer": "B",
+      "acceptedAnswers": [
+        "B",
+        "b"
+      ]
+    },
+    {
+      "id": "eng12-cm-2026-tt-q15",
+      "subjectId": "english",
+      "topicId": "eng12-t03",
+      "questionTypeId": "eng12-qt08",
+      "content": "Choose the option that best fits blank (15).",
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "Cà Mau",
+      "year": 2026,
+      "responseType": "single_choice",
+      "validatorType": "choice",
+      "points": 0.25,
+      "outcomeIds": [],
+      "competency": "english_reading",
+      "cognitiveLevel": "application",
+      "stimulus": {
+        "id": "eng12-cm-2026-tt-stim-c1",
+        "title": "Passage (Questions 13–17): The Transition to Electric Vehicles",
+        "content": "The transition to electric vehicles (EVs) has accelerated rapidly in recent years, with many major car manufacturers investing heavily in electric mobility. EVs are becoming increasingly common in developed countries. (13) ______, where high costs and limited infrastructure continue to create serious barriers. For this reason, some experts argue that unless several critical conditions are fulfilled, EVs (14) ______.\n\nTwo major challenges continue to hinder the wider expansion of EVs. The first is the unstable supply of essential materials such as lithium and cobalt, (15) ______. The second is the limited capacity of existing power grids, which are often unable to cope with the growing demand for large-scale charging. (16) ______.\n\nTo overcome such obstacles, researchers are developing lighter batteries, faster charging systems, and cleaner energy solutions. These efforts alone, however, may not be enough without broader support. (17) ______.\n\n(Adapted from https://linguapress.com)"
+      },
+      "options": [
+        "A. these are needed for producing batteries",
+        "B. both of them are needed to produce batteries",
+        "C. both of which are needed for battery production",
+        "D. which is the needs in the production of batteries"
+      ],
+      "correctAnswer": "C",
+      "acceptedAnswers": [
+        "C",
+        "c"
+      ]
+    },
+    {
+      "id": "eng12-cm-2026-tt-q16",
+      "subjectId": "english",
+      "topicId": "eng12-t03",
+      "questionTypeId": "eng12-qt09",
+      "content": "Choose the option that best fits blank (16).",
+      "difficulty": "hard",
+      "sourceType": "official_exam",
+      "province": "Cà Mau",
+      "year": 2026,
+      "responseType": "single_choice",
+      "validatorType": "choice",
+      "points": 0.25,
+      "outcomeIds": [],
+      "competency": "english_reading",
+      "cognitiveLevel": "understanding",
+      "stimulus": {
+        "id": "eng12-cm-2026-tt-stim-c1",
+        "title": "Passage (Questions 13–17): The Transition to Electric Vehicles",
+        "content": "The transition to electric vehicles (EVs) has accelerated rapidly in recent years, with many major car manufacturers investing heavily in electric mobility. EVs are becoming increasingly common in developed countries. (13) ______, where high costs and limited infrastructure continue to create serious barriers. For this reason, some experts argue that unless several critical conditions are fulfilled, EVs (14) ______.\n\nTwo major challenges continue to hinder the wider expansion of EVs. The first is the unstable supply of essential materials such as lithium and cobalt, (15) ______. The second is the limited capacity of existing power grids, which are often unable to cope with the growing demand for large-scale charging. (16) ______.\n\nTo overcome such obstacles, researchers are developing lighter batteries, faster charging systems, and cleaner energy solutions. These efforts alone, however, may not be enough without broader support. (17) ______.\n\n(Adapted from https://linguapress.com)"
+      },
+      "options": [
+        "A. While the problems related to EVs are addressed significantly, the global transition may slow down",
+        "B. Though the global transition to EVs is being addressed, these significant problems may slow it down",
+        "C. Because EVs are not a significant problem, the global transition may be addressed slowly",
+        "D. If these problems are not addressed, the global transition to EVs may slow down significantly"
+      ],
+      "correctAnswer": "D",
+      "acceptedAnswers": [
+        "D",
+        "d"
+      ]
+    },
+    {
+      "id": "eng12-cm-2026-tt-q17",
+      "subjectId": "english",
+      "topicId": "eng12-t03",
+      "questionTypeId": "eng12-qt09",
+      "content": "Choose the option that best fits blank (17).",
+      "difficulty": "hard",
+      "sourceType": "official_exam",
+      "province": "Cà Mau",
+      "year": 2026,
+      "responseType": "single_choice",
+      "validatorType": "choice",
+      "points": 0.25,
+      "outcomeIds": [],
+      "competency": "english_reading",
+      "cognitiveLevel": "application",
+      "stimulus": {
+        "id": "eng12-cm-2026-tt-stim-c1",
+        "title": "Passage (Questions 13–17): The Transition to Electric Vehicles",
+        "content": "The transition to electric vehicles (EVs) has accelerated rapidly in recent years, with many major car manufacturers investing heavily in electric mobility. EVs are becoming increasingly common in developed countries. (13) ______, where high costs and limited infrastructure continue to create serious barriers. For this reason, some experts argue that unless several critical conditions are fulfilled, EVs (14) ______.\n\nTwo major challenges continue to hinder the wider expansion of EVs. The first is the unstable supply of essential materials such as lithium and cobalt, (15) ______. The second is the limited capacity of existing power grids, which are often unable to cope with the growing demand for large-scale charging. (16) ______.\n\nTo overcome such obstacles, researchers are developing lighter batteries, faster charging systems, and cleaner energy solutions. These efforts alone, however, may not be enough without broader support. (17) ______.\n\n(Adapted from https://linguapress.com)"
+      },
+      "options": [
+        "A. The technological progress of EVs will ultimately affect the dependence on infrastructure’s future",
+        "B. Ultimately, the infrastructure will depend effectively on technological progress in EVs in the future",
+        "C. The infrastructure will ultimately make progress, depending on the future of effective EVs technology",
+        "D. The future of EVs will ultimately depend on technological progress and effective infrastructure"
+      ],
+      "correctAnswer": "D",
+      "acceptedAnswers": [
+        "D",
+        "d"
+      ]
+    },
+    {
+      "id": "eng12-cm-2026-tt-q18",
+      "subjectId": "english",
+      "topicId": "eng12-t03",
+      "questionTypeId": "eng12-qt09",
+      "content": "According to paragraph 1, the widespread dependence on plastic in daily life is likely to _______.",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Cà Mau",
+      "year": 2026,
+      "responseType": "single_choice",
+      "validatorType": "choice",
+      "points": 0.25,
+      "outcomeIds": [],
+      "competency": "english_reading",
+      "cognitiveLevel": "understanding",
+      "stimulus": {
+        "id": "eng12-cm-2026-tt-stim-r1",
+        "title": "Passage 1 (Questions 18–27): Plastic Pollution",
+        "content": "Plastic pollution has become one of the most pressing environmental challenges of the twenty-first century. **[I]** Plastic is extremely versatile, durable, and inexpensive, which explains why it is widely used in packaging, clothing, electronics, and many everyday products. **[II]** However, these advantages have encouraged a global throwaway culture in which large amounts of plastic are discarded after a single use. **[III]** Researchers estimate that roughly a truckload of plastic enters the sea every minute around the world. **[IV]**\n\nMicroplastics represent a less visible but increasingly **pervasive** form of plastic contamination. When larger plastic items such as bottles, bags, and food containers break down, they fragment into extremely small particles known as microplastics. Synthetic clothing can also release microscopic fibres during washing, while certain cosmetics once contained tiny plastic beads. Because these particles are so small, wastewater treatment systems often fail to remove them effectively. As a result, microplastics travel through rivers and seas and have been detected in remote locations from ocean trenches to polar regions.\n\nPlastic pollution seriously harms wildlife and ecosystems. Large plastic objects can entangle marine animals such as turtles, dolphins, and seabirds, often causing injury or death. Many species also mistake floating plastic for food, which can block their digestive systems. Microplastics create additional dangers because **they** are easily swallowed by organisms ranging from tiny zooplankton to enormous whales. Scientists warn that these particles can absorb toxic chemicals and transport them through the food chain, potentially exacerbating environmental damage and threatening long term ecological stability for future generations worldwide.\n\nReducing plastic pollution therefore requires coordinated action from governments, industries, and consumers. Experts increasingly argue that the most effective solution is simply to produce and use far less plastic overall. Some countries have already banned certain microplastics in cosmetics and introduced policies to limit single use packaging. Meanwhile, environmental organisations have pressured major companies to redesign products and invest in sustainable materials. **Although plastic remains necessary in some medical or accessibility contexts, long term progress depends on innovation, responsible consumption, and stronger international cooperation worldwide in future.**\n\n(Adapted from https://www.greenpeace.org.uk)"
+      },
+      "options": [
+        "A. encourage repeated usage of plastic items in everyday life",
+        "B. decrease packaging demand in most modern consumer goods",
+        "C. reinforce a throwaway culture with rising plastic waste",
+        "D. promote a reuse system that reduces overall plastic waste"
+      ],
+      "correctAnswer": "C",
+      "acceptedAnswers": [
+        "C",
+        "c"
+      ]
+    },
+    {
+      "id": "eng12-cm-2026-tt-q19",
+      "subjectId": "english",
+      "topicId": "eng12-t03",
+      "questionTypeId": "eng12-qt07",
+      "content": "The word **pervasive** in paragraph 2 mostly means _______.",
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "Cà Mau",
+      "year": 2026,
+      "responseType": "single_choice",
+      "validatorType": "choice",
+      "points": 0.25,
+      "outcomeIds": [],
+      "competency": "english_reading",
+      "cognitiveLevel": "understanding",
+      "stimulus": {
+        "id": "eng12-cm-2026-tt-stim-r1",
+        "title": "Passage 1 (Questions 18–27): Plastic Pollution",
+        "content": "Plastic pollution has become one of the most pressing environmental challenges of the twenty-first century. **[I]** Plastic is extremely versatile, durable, and inexpensive, which explains why it is widely used in packaging, clothing, electronics, and many everyday products. **[II]** However, these advantages have encouraged a global throwaway culture in which large amounts of plastic are discarded after a single use. **[III]** Researchers estimate that roughly a truckload of plastic enters the sea every minute around the world. **[IV]**\n\nMicroplastics represent a less visible but increasingly **pervasive** form of plastic contamination. When larger plastic items such as bottles, bags, and food containers break down, they fragment into extremely small particles known as microplastics. Synthetic clothing can also release microscopic fibres during washing, while certain cosmetics once contained tiny plastic beads. Because these particles are so small, wastewater treatment systems often fail to remove them effectively. As a result, microplastics travel through rivers and seas and have been detected in remote locations from ocean trenches to polar regions.\n\nPlastic pollution seriously harms wildlife and ecosystems. Large plastic objects can entangle marine animals such as turtles, dolphins, and seabirds, often causing injury or death. Many species also mistake floating plastic for food, which can block their digestive systems. Microplastics create additional dangers because **they** are easily swallowed by organisms ranging from tiny zooplankton to enormous whales. Scientists warn that these particles can absorb toxic chemicals and transport them through the food chain, potentially exacerbating environmental damage and threatening long term ecological stability for future generations worldwide.\n\nReducing plastic pollution therefore requires coordinated action from governments, industries, and consumers. Experts increasingly argue that the most effective solution is simply to produce and use far less plastic overall. Some countries have already banned certain microplastics in cosmetics and introduced policies to limit single use packaging. Meanwhile, environmental organisations have pressured major companies to redesign products and invest in sustainable materials. **Although plastic remains necessary in some medical or accessibility contexts, long term progress depends on innovation, responsible consumption, and stronger international cooperation worldwide in future.**\n\n(Adapted from https://www.greenpeace.org.uk)"
+      },
+      "options": [
+        "A. present in several environments",
+        "B. limited to specific regions",
+        "C. spreading widely everywhere",
+        "D. found in many conditions"
+      ],
+      "correctAnswer": "C",
+      "acceptedAnswers": [
+        "C",
+        "c"
+      ]
+    },
+    {
+      "id": "eng12-cm-2026-tt-q20",
+      "subjectId": "english",
+      "topicId": "eng12-t03",
+      "questionTypeId": "eng12-qt09",
+      "content": "Which of the following best summarises paragraph 3?",
+      "difficulty": "hard",
+      "sourceType": "official_exam",
+      "province": "Cà Mau",
+      "year": 2026,
+      "responseType": "single_choice",
+      "validatorType": "choice",
+      "points": 0.25,
+      "outcomeIds": [],
+      "competency": "english_reading",
+      "cognitiveLevel": "application",
+      "stimulus": {
+        "id": "eng12-cm-2026-tt-stim-r1",
+        "title": "Passage 1 (Questions 18–27): Plastic Pollution",
+        "content": "Plastic pollution has become one of the most pressing environmental challenges of the twenty-first century. **[I]** Plastic is extremely versatile, durable, and inexpensive, which explains why it is widely used in packaging, clothing, electronics, and many everyday products. **[II]** However, these advantages have encouraged a global throwaway culture in which large amounts of plastic are discarded after a single use. **[III]** Researchers estimate that roughly a truckload of plastic enters the sea every minute around the world. **[IV]**\n\nMicroplastics represent a less visible but increasingly **pervasive** form of plastic contamination. When larger plastic items such as bottles, bags, and food containers break down, they fragment into extremely small particles known as microplastics. Synthetic clothing can also release microscopic fibres during washing, while certain cosmetics once contained tiny plastic beads. Because these particles are so small, wastewater treatment systems often fail to remove them effectively. As a result, microplastics travel through rivers and seas and have been detected in remote locations from ocean trenches to polar regions.\n\nPlastic pollution seriously harms wildlife and ecosystems. Large plastic objects can entangle marine animals such as turtles, dolphins, and seabirds, often causing injury or death. Many species also mistake floating plastic for food, which can block their digestive systems. Microplastics create additional dangers because **they** are easily swallowed by organisms ranging from tiny zooplankton to enormous whales. Scientists warn that these particles can absorb toxic chemicals and transport them through the food chain, potentially exacerbating environmental damage and threatening long term ecological stability for future generations worldwide.\n\nReducing plastic pollution therefore requires coordinated action from governments, industries, and consumers. Experts increasingly argue that the most effective solution is simply to produce and use far less plastic overall. Some countries have already banned certain microplastics in cosmetics and introduced policies to limit single use packaging. Meanwhile, environmental organisations have pressured major companies to redesign products and invest in sustainable materials. **Although plastic remains necessary in some medical or accessibility contexts, long term progress depends on innovation, responsible consumption, and stronger international cooperation worldwide in future.**\n\n(Adapted from https://www.greenpeace.org.uk)"
+      },
+      "options": [
+        "A. Marine species are affected by plastic debris, but many adapt to polluted environments and develop new survival strategies.",
+        "B. Scientists debate whether plastic pollution significantly affects biodiversity or ecological balance in marine systems.",
+        "C. Though natural processes reduce its overall impact over time, plastic waste harms wildlife through physical injury and ingestion.",
+        "D. Plastic waste damages wildlife through physical harm, ingestion risks, and toxic transfer across ecosystems globally."
+      ],
+      "correctAnswer": "D",
+      "acceptedAnswers": [
+        "D",
+        "d"
+      ]
+    },
+    {
+      "id": "eng12-cm-2026-tt-q21",
+      "subjectId": "english",
+      "topicId": "eng12-t03",
+      "questionTypeId": "eng12-qt09",
+      "content": "According to the passage, large plastic objects can _______.",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Cà Mau",
+      "year": 2026,
+      "responseType": "single_choice",
+      "validatorType": "choice",
+      "points": 0.25,
+      "outcomeIds": [],
+      "competency": "english_reading",
+      "cognitiveLevel": "recognition",
+      "stimulus": {
+        "id": "eng12-cm-2026-tt-stim-r1",
+        "title": "Passage 1 (Questions 18–27): Plastic Pollution",
+        "content": "Plastic pollution has become one of the most pressing environmental challenges of the twenty-first century. **[I]** Plastic is extremely versatile, durable, and inexpensive, which explains why it is widely used in packaging, clothing, electronics, and many everyday products. **[II]** However, these advantages have encouraged a global throwaway culture in which large amounts of plastic are discarded after a single use. **[III]** Researchers estimate that roughly a truckload of plastic enters the sea every minute around the world. **[IV]**\n\nMicroplastics represent a less visible but increasingly **pervasive** form of plastic contamination. When larger plastic items such as bottles, bags, and food containers break down, they fragment into extremely small particles known as microplastics. Synthetic clothing can also release microscopic fibres during washing, while certain cosmetics once contained tiny plastic beads. Because these particles are so small, wastewater treatment systems often fail to remove them effectively. As a result, microplastics travel through rivers and seas and have been detected in remote locations from ocean trenches to polar regions.\n\nPlastic pollution seriously harms wildlife and ecosystems. Large plastic objects can entangle marine animals such as turtles, dolphins, and seabirds, often causing injury or death. Many species also mistake floating plastic for food, which can block their digestive systems. Microplastics create additional dangers because **they** are easily swallowed by organisms ranging from tiny zooplankton to enormous whales. Scientists warn that these particles can absorb toxic chemicals and transport them through the food chain, potentially exacerbating environmental damage and threatening long term ecological stability for future generations worldwide.\n\nReducing plastic pollution therefore requires coordinated action from governments, industries, and consumers. Experts increasingly argue that the most effective solution is simply to produce and use far less plastic overall. Some countries have already banned certain microplastics in cosmetics and introduced policies to limit single use packaging. Meanwhile, environmental organisations have pressured major companies to redesign products and invest in sustainable materials. **Although plastic remains necessary in some medical or accessibility contexts, long term progress depends on innovation, responsible consumption, and stronger international cooperation worldwide in future.**\n\n(Adapted from https://www.greenpeace.org.uk)"
+      },
+      "options": [
+        "A. trap marine animals and often cause harm or death",
+        "B. disrupt marine habitats and reduce survival chances",
+        "C. block marine movement and reduce access to food",
+        "D. provide protection from predators and reduce risks"
+      ],
+      "correctAnswer": "A",
+      "acceptedAnswers": [
+        "A",
+        "a"
+      ]
+    },
+    {
+      "id": "eng12-cm-2026-tt-q22",
+      "subjectId": "english",
+      "topicId": "eng12-t03",
+      "questionTypeId": "eng12-qt09",
+      "content": "What is one reason microplastics are difficult to control?",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Cà Mau",
+      "year": 2026,
+      "responseType": "single_choice",
+      "validatorType": "choice",
+      "points": 0.25,
+      "outcomeIds": [],
+      "competency": "english_reading",
+      "cognitiveLevel": "understanding",
+      "stimulus": {
+        "id": "eng12-cm-2026-tt-stim-r1",
+        "title": "Passage 1 (Questions 18–27): Plastic Pollution",
+        "content": "Plastic pollution has become one of the most pressing environmental challenges of the twenty-first century. **[I]** Plastic is extremely versatile, durable, and inexpensive, which explains why it is widely used in packaging, clothing, electronics, and many everyday products. **[II]** However, these advantages have encouraged a global throwaway culture in which large amounts of plastic are discarded after a single use. **[III]** Researchers estimate that roughly a truckload of plastic enters the sea every minute around the world. **[IV]**\n\nMicroplastics represent a less visible but increasingly **pervasive** form of plastic contamination. When larger plastic items such as bottles, bags, and food containers break down, they fragment into extremely small particles known as microplastics. Synthetic clothing can also release microscopic fibres during washing, while certain cosmetics once contained tiny plastic beads. Because these particles are so small, wastewater treatment systems often fail to remove them effectively. As a result, microplastics travel through rivers and seas and have been detected in remote locations from ocean trenches to polar regions.\n\nPlastic pollution seriously harms wildlife and ecosystems. Large plastic objects can entangle marine animals such as turtles, dolphins, and seabirds, often causing injury or death. Many species also mistake floating plastic for food, which can block their digestive systems. Microplastics create additional dangers because **they** are easily swallowed by organisms ranging from tiny zooplankton to enormous whales. Scientists warn that these particles can absorb toxic chemicals and transport them through the food chain, potentially exacerbating environmental damage and threatening long term ecological stability for future generations worldwide.\n\nReducing plastic pollution therefore requires coordinated action from governments, industries, and consumers. Experts increasingly argue that the most effective solution is simply to produce and use far less plastic overall. Some countries have already banned certain microplastics in cosmetics and introduced policies to limit single use packaging. Meanwhile, environmental organisations have pressured major companies to redesign products and invest in sustainable materials. **Although plastic remains necessary in some medical or accessibility contexts, long term progress depends on innovation, responsible consumption, and stronger international cooperation worldwide in future.**\n\n(Adapted from https://www.greenpeace.org.uk)"
+      },
+      "options": [
+        "A. Governments lack interest in regulating environmental pollution issues",
+        "B. Wastewater systems cannot effectively remove such tiny particles",
+        "C. Industries refuse to reduce plastic production for economic reasons",
+        "D. Consumers prefer using products containing synthetic materials"
+      ],
+      "correctAnswer": "B",
+      "acceptedAnswers": [
+        "B",
+        "b"
+      ]
+    },
+    {
+      "id": "eng12-cm-2026-tt-q23",
+      "subjectId": "english",
+      "topicId": "eng12-t03",
+      "questionTypeId": "eng12-qt09",
+      "content": "The word **they** in paragraph 3 refers to _______.",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Cà Mau",
+      "year": 2026,
+      "responseType": "single_choice",
+      "validatorType": "choice",
+      "points": 0.25,
+      "outcomeIds": [],
+      "competency": "english_reading",
+      "cognitiveLevel": "recognition",
+      "stimulus": {
+        "id": "eng12-cm-2026-tt-stim-r1",
+        "title": "Passage 1 (Questions 18–27): Plastic Pollution",
+        "content": "Plastic pollution has become one of the most pressing environmental challenges of the twenty-first century. **[I]** Plastic is extremely versatile, durable, and inexpensive, which explains why it is widely used in packaging, clothing, electronics, and many everyday products. **[II]** However, these advantages have encouraged a global throwaway culture in which large amounts of plastic are discarded after a single use. **[III]** Researchers estimate that roughly a truckload of plastic enters the sea every minute around the world. **[IV]**\n\nMicroplastics represent a less visible but increasingly **pervasive** form of plastic contamination. When larger plastic items such as bottles, bags, and food containers break down, they fragment into extremely small particles known as microplastics. Synthetic clothing can also release microscopic fibres during washing, while certain cosmetics once contained tiny plastic beads. Because these particles are so small, wastewater treatment systems often fail to remove them effectively. As a result, microplastics travel through rivers and seas and have been detected in remote locations from ocean trenches to polar regions.\n\nPlastic pollution seriously harms wildlife and ecosystems. Large plastic objects can entangle marine animals such as turtles, dolphins, and seabirds, often causing injury or death. Many species also mistake floating plastic for food, which can block their digestive systems. Microplastics create additional dangers because **they** are easily swallowed by organisms ranging from tiny zooplankton to enormous whales. Scientists warn that these particles can absorb toxic chemicals and transport them through the food chain, potentially exacerbating environmental damage and threatening long term ecological stability for future generations worldwide.\n\nReducing plastic pollution therefore requires coordinated action from governments, industries, and consumers. Experts increasingly argue that the most effective solution is simply to produce and use far less plastic overall. Some countries have already banned certain microplastics in cosmetics and introduced policies to limit single use packaging. Meanwhile, environmental organisations have pressured major companies to redesign products and invest in sustainable materials. **Although plastic remains necessary in some medical or accessibility contexts, long term progress depends on innovation, responsible consumption, and stronger international cooperation worldwide in future.**\n\n(Adapted from https://www.greenpeace.org.uk)"
+      },
+      "options": [
+        "A. species",
+        "B. systems",
+        "C. dangers",
+        "D. microplastics"
+      ],
+      "correctAnswer": "D",
+      "acceptedAnswers": [
+        "D",
+        "d"
+      ]
+    },
+    {
+      "id": "eng12-cm-2026-tt-q24",
+      "subjectId": "english",
+      "topicId": "eng12-t03",
+      "questionTypeId": "eng12-qt09",
+      "content": "Which of the following best paraphrases the underlined sentence in paragraph 4?",
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "Cà Mau",
+      "year": 2026,
+      "responseType": "single_choice",
+      "validatorType": "choice",
+      "points": 0.25,
+      "outcomeIds": [],
+      "competency": "english_reading",
+      "cognitiveLevel": "understanding",
+      "stimulus": {
+        "id": "eng12-cm-2026-tt-stim-r1",
+        "title": "Passage 1 (Questions 18–27): Plastic Pollution",
+        "content": "Plastic pollution has become one of the most pressing environmental challenges of the twenty-first century. **[I]** Plastic is extremely versatile, durable, and inexpensive, which explains why it is widely used in packaging, clothing, electronics, and many everyday products. **[II]** However, these advantages have encouraged a global throwaway culture in which large amounts of plastic are discarded after a single use. **[III]** Researchers estimate that roughly a truckload of plastic enters the sea every minute around the world. **[IV]**\n\nMicroplastics represent a less visible but increasingly **pervasive** form of plastic contamination. When larger plastic items such as bottles, bags, and food containers break down, they fragment into extremely small particles known as microplastics. Synthetic clothing can also release microscopic fibres during washing, while certain cosmetics once contained tiny plastic beads. Because these particles are so small, wastewater treatment systems often fail to remove them effectively. As a result, microplastics travel through rivers and seas and have been detected in remote locations from ocean trenches to polar regions.\n\nPlastic pollution seriously harms wildlife and ecosystems. Large plastic objects can entangle marine animals such as turtles, dolphins, and seabirds, often causing injury or death. Many species also mistake floating plastic for food, which can block their digestive systems. Microplastics create additional dangers because **they** are easily swallowed by organisms ranging from tiny zooplankton to enormous whales. Scientists warn that these particles can absorb toxic chemicals and transport them through the food chain, potentially exacerbating environmental damage and threatening long term ecological stability for future generations worldwide.\n\nReducing plastic pollution therefore requires coordinated action from governments, industries, and consumers. Experts increasingly argue that the most effective solution is simply to produce and use far less plastic overall. Some countries have already banned certain microplastics in cosmetics and introduced policies to limit single use packaging. Meanwhile, environmental organisations have pressured major companies to redesign products and invest in sustainable materials. **Although plastic remains necessary in some medical or accessibility contexts, long term progress depends on innovation, responsible consumption, and stronger international cooperation worldwide in future.**\n\n(Adapted from https://www.greenpeace.org.uk)"
+      },
+      "options": [
+        "A. Plastic remains necessary in certain fields, but future advancement depends on innovation, responsible consumption, and stronger global cooperation.",
+        "B. Despite its importance, plastic should be completely eliminated immediately without considering medical or accessibility needs in modern society.",
+        "C. While plastic remains widely used, technological development can solve pollution without requiring changes in consumption or cooperation.",
+        "D. Although plastic is widely used today, its continued production is necessary for economic growth, regardless of environmental concerns."
+      ],
+      "correctAnswer": "A",
+      "acceptedAnswers": [
+        "A",
+        "a"
+      ]
+    },
+    {
+      "id": "eng12-cm-2026-tt-q25",
+      "subjectId": "english",
+      "topicId": "eng12-t03",
+      "questionTypeId": "eng12-qt09",
+      "content": "Which of the following can be inferred from the passage?",
+      "difficulty": "hard",
+      "sourceType": "official_exam",
+      "province": "Cà Mau",
+      "year": 2026,
+      "responseType": "single_choice",
+      "validatorType": "choice",
+      "points": 0.25,
+      "outcomeIds": [],
+      "competency": "english_reading",
+      "cognitiveLevel": "application",
+      "stimulus": {
+        "id": "eng12-cm-2026-tt-stim-r1",
+        "title": "Passage 1 (Questions 18–27): Plastic Pollution",
+        "content": "Plastic pollution has become one of the most pressing environmental challenges of the twenty-first century. **[I]** Plastic is extremely versatile, durable, and inexpensive, which explains why it is widely used in packaging, clothing, electronics, and many everyday products. **[II]** However, these advantages have encouraged a global throwaway culture in which large amounts of plastic are discarded after a single use. **[III]** Researchers estimate that roughly a truckload of plastic enters the sea every minute around the world. **[IV]**\n\nMicroplastics represent a less visible but increasingly **pervasive** form of plastic contamination. When larger plastic items such as bottles, bags, and food containers break down, they fragment into extremely small particles known as microplastics. Synthetic clothing can also release microscopic fibres during washing, while certain cosmetics once contained tiny plastic beads. Because these particles are so small, wastewater treatment systems often fail to remove them effectively. As a result, microplastics travel through rivers and seas and have been detected in remote locations from ocean trenches to polar regions.\n\nPlastic pollution seriously harms wildlife and ecosystems. Large plastic objects can entangle marine animals such as turtles, dolphins, and seabirds, often causing injury or death. Many species also mistake floating plastic for food, which can block their digestive systems. Microplastics create additional dangers because **they** are easily swallowed by organisms ranging from tiny zooplankton to enormous whales. Scientists warn that these particles can absorb toxic chemicals and transport them through the food chain, potentially exacerbating environmental damage and threatening long term ecological stability for future generations worldwide.\n\nReducing plastic pollution therefore requires coordinated action from governments, industries, and consumers. Experts increasingly argue that the most effective solution is simply to produce and use far less plastic overall. Some countries have already banned certain microplastics in cosmetics and introduced policies to limit single use packaging. Meanwhile, environmental organisations have pressured major companies to redesign products and invest in sustainable materials. **Although plastic remains necessary in some medical or accessibility contexts, long term progress depends on innovation, responsible consumption, and stronger international cooperation worldwide in future.**\n\n(Adapted from https://www.greenpeace.org.uk)"
+      },
+      "options": [
+        "A. Recycling alone is sufficient to eliminate plastic pollution problems worldwide.",
+        "B. Effective solutions to plastic pollution require combined efforts from multiple sectors globally.",
+        "C. Plastic pollution is decreasing due to improved awareness and strict international regulations.",
+        "D. Microplastics have minimal impact compared to larger visible plastic waste."
+      ],
+      "correctAnswer": "B",
+      "acceptedAnswers": [
+        "B",
+        "b"
+      ]
+    },
+    {
+      "id": "eng12-cm-2026-tt-q26",
+      "subjectId": "english",
+      "topicId": "eng12-t03",
+      "questionTypeId": "eng12-qt09",
+      "content": "Where in the passage does the following sentence best fit?\n\n*As production continues to expand, enormous quantities of waste leak into rivers and oceans.*",
+      "difficulty": "hard",
+      "sourceType": "official_exam",
+      "province": "Cà Mau",
+      "year": 2026,
+      "responseType": "single_choice",
+      "validatorType": "choice",
+      "points": 0.25,
+      "outcomeIds": [],
+      "competency": "english_reading",
+      "cognitiveLevel": "application",
+      "stimulus": {
+        "id": "eng12-cm-2026-tt-stim-r1",
+        "title": "Passage 1 (Questions 18–27): Plastic Pollution",
+        "content": "Plastic pollution has become one of the most pressing environmental challenges of the twenty-first century. **[I]** Plastic is extremely versatile, durable, and inexpensive, which explains why it is widely used in packaging, clothing, electronics, and many everyday products. **[II]** However, these advantages have encouraged a global throwaway culture in which large amounts of plastic are discarded after a single use. **[III]** Researchers estimate that roughly a truckload of plastic enters the sea every minute around the world. **[IV]**\n\nMicroplastics represent a less visible but increasingly **pervasive** form of plastic contamination. When larger plastic items such as bottles, bags, and food containers break down, they fragment into extremely small particles known as microplastics. Synthetic clothing can also release microscopic fibres during washing, while certain cosmetics once contained tiny plastic beads. Because these particles are so small, wastewater treatment systems often fail to remove them effectively. As a result, microplastics travel through rivers and seas and have been detected in remote locations from ocean trenches to polar regions.\n\nPlastic pollution seriously harms wildlife and ecosystems. Large plastic objects can entangle marine animals such as turtles, dolphins, and seabirds, often causing injury or death. Many species also mistake floating plastic for food, which can block their digestive systems. Microplastics create additional dangers because **they** are easily swallowed by organisms ranging from tiny zooplankton to enormous whales. Scientists warn that these particles can absorb toxic chemicals and transport them through the food chain, potentially exacerbating environmental damage and threatening long term ecological stability for future generations worldwide.\n\nReducing plastic pollution therefore requires coordinated action from governments, industries, and consumers. Experts increasingly argue that the most effective solution is simply to produce and use far less plastic overall. Some countries have already banned certain microplastics in cosmetics and introduced policies to limit single use packaging. Meanwhile, environmental organisations have pressured major companies to redesign products and invest in sustainable materials. **Although plastic remains necessary in some medical or accessibility contexts, long term progress depends on innovation, responsible consumption, and stronger international cooperation worldwide in future.**\n\n(Adapted from https://www.greenpeace.org.uk)"
+      },
+      "options": [
+        "A. [II]",
+        "B. [I]",
+        "C. [III]",
+        "D. [IV]"
+      ],
+      "correctAnswer": "C",
+      "acceptedAnswers": [
+        "C",
+        "c"
+      ]
+    },
+    {
+      "id": "eng12-cm-2026-tt-q27",
+      "subjectId": "english",
+      "topicId": "eng12-t03",
+      "questionTypeId": "eng12-qt09",
+      "content": "Which of the following best summarises the passage?",
+      "difficulty": "hard",
+      "sourceType": "official_exam",
+      "province": "Cà Mau",
+      "year": 2026,
+      "responseType": "single_choice",
+      "validatorType": "choice",
+      "points": 0.25,
+      "outcomeIds": [],
+      "competency": "english_reading",
+      "cognitiveLevel": "application",
+      "stimulus": {
+        "id": "eng12-cm-2026-tt-stim-r1",
+        "title": "Passage 1 (Questions 18–27): Plastic Pollution",
+        "content": "Plastic pollution has become one of the most pressing environmental challenges of the twenty-first century. **[I]** Plastic is extremely versatile, durable, and inexpensive, which explains why it is widely used in packaging, clothing, electronics, and many everyday products. **[II]** However, these advantages have encouraged a global throwaway culture in which large amounts of plastic are discarded after a single use. **[III]** Researchers estimate that roughly a truckload of plastic enters the sea every minute around the world. **[IV]**\n\nMicroplastics represent a less visible but increasingly **pervasive** form of plastic contamination. When larger plastic items such as bottles, bags, and food containers break down, they fragment into extremely small particles known as microplastics. Synthetic clothing can also release microscopic fibres during washing, while certain cosmetics once contained tiny plastic beads. Because these particles are so small, wastewater treatment systems often fail to remove them effectively. As a result, microplastics travel through rivers and seas and have been detected in remote locations from ocean trenches to polar regions.\n\nPlastic pollution seriously harms wildlife and ecosystems. Large plastic objects can entangle marine animals such as turtles, dolphins, and seabirds, often causing injury or death. Many species also mistake floating plastic for food, which can block their digestive systems. Microplastics create additional dangers because **they** are easily swallowed by organisms ranging from tiny zooplankton to enormous whales. Scientists warn that these particles can absorb toxic chemicals and transport them through the food chain, potentially exacerbating environmental damage and threatening long term ecological stability for future generations worldwide.\n\nReducing plastic pollution therefore requires coordinated action from governments, industries, and consumers. Experts increasingly argue that the most effective solution is simply to produce and use far less plastic overall. Some countries have already banned certain microplastics in cosmetics and introduced policies to limit single use packaging. Meanwhile, environmental organisations have pressured major companies to redesign products and invest in sustainable materials. **Although plastic remains necessary in some medical or accessibility contexts, long term progress depends on innovation, responsible consumption, and stronger international cooperation worldwide in future.**\n\n(Adapted from https://www.greenpeace.org.uk)"
+      },
+      "options": [
+        "A. Environmental challenges linked to plastic pollution highlight innovation and global actions as primary solutions, while usage continues at current levels.",
+        "B. Plastic pollution creates serious environmental challenges, requiring reduced usage, innovation, and coordinated global actions for sustainable long-term solutions.",
+        "C. Plastic pollution contributes to environmental challenges, in which solutions centre on limiting usage, with innovation and global actions given a secondary role.",
+        "D. Plastic pollution remains a source of environmental challenges, with continued usage supported by innovation and global actions as the basis for long-term solutions."
+      ],
+      "correctAnswer": "B",
+      "acceptedAnswers": [
+        "B",
+        "b"
+      ]
+    },
+    {
+      "id": "eng12-cm-2026-tt-q28",
+      "subjectId": "english",
+      "topicId": "eng12-t07",
+      "questionTypeId": "eng12-qt21",
+      "content": "Which option is **NOT** mentioned in paragraph 2 as a reason for the appeal of TikTok challenges?",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Cà Mau",
+      "year": 2026,
+      "responseType": "single_choice",
+      "validatorType": "choice",
+      "points": 0.25,
+      "outcomeIds": [],
+      "competency": "english_reading",
+      "cognitiveLevel": "understanding",
+      "stimulus": {
+        "id": "eng12-cm-2026-tt-stim-r2",
+        "title": "Passage 2 (Questions 28–35): Deadly TikTok Challenges",
+        "content": "Deadly TikTok challenges are becoming a serious problem on social media today. TikTok is a popular application where users create and share short videos online. Many young people take part in different online challenges that spread very quickly across the world. These challenges often go viral and attract large numbers of viewers in many countries. However, many users do not clearly understand the possible dangers behind these online trends.\n\n**The appeal of TikTok challenges comes from their easy participation and social rewards for young users.** Anyone with a smartphone can join these activities easily and follow trends to become popular online. Most challenges do not require special skills which makes them **appealing** to teenagers and students everywhere. Young people enjoy feeling part of an online community and gaining attention from others around them.\n\nHowever, these challenges can be risky because young people’s brains are still developing and cannot always think rationally. At this age **they** may not think carefully and often underestimate danger in online situations. The pressure from social media can lead them to copy unsafe behaviour they see online. As a result, teenagers may take part in actions that put their safety at risk.\n\nThe consequences of viral TikTok challenges have been severe and sometimes **devastating**. Some cases have caused injuries and deaths which worried families and communities. Many parents believe that platforms should take more responsibility for protecting young users. They say that harmful videos are still shown on recommendation systems too often. Experts suggest teaching safety in schools to help students make better choices online. This can reduce risks and help young people avoid dangerous online challenges.\n\n(Adapted from https://test-english.com)"
+      },
+      "options": [
+        "A. no special skills",
+        "B. modern smartphones",
+        "C. social rewards",
+        "D. easy participation"
+      ],
+      "correctAnswer": "B",
+      "acceptedAnswers": [
+        "B",
+        "b"
+      ]
+    },
+    {
+      "id": "eng12-cm-2026-tt-q29",
+      "subjectId": "english",
+      "topicId": "eng12-t07",
+      "questionTypeId": "eng12-qt19",
+      "content": "The word **appealing** in paragraph 2 is **CLOSEST** in meaning to ______.",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Cà Mau",
+      "year": 2026,
+      "responseType": "single_choice",
+      "validatorType": "choice",
+      "points": 0.25,
+      "outcomeIds": [],
+      "competency": "english_reading",
+      "cognitiveLevel": "understanding",
+      "stimulus": {
+        "id": "eng12-cm-2026-tt-stim-r2",
+        "title": "Passage 2 (Questions 28–35): Deadly TikTok Challenges",
+        "content": "Deadly TikTok challenges are becoming a serious problem on social media today. TikTok is a popular application where users create and share short videos online. Many young people take part in different online challenges that spread very quickly across the world. These challenges often go viral and attract large numbers of viewers in many countries. However, many users do not clearly understand the possible dangers behind these online trends.\n\n**The appeal of TikTok challenges comes from their easy participation and social rewards for young users.** Anyone with a smartphone can join these activities easily and follow trends to become popular online. Most challenges do not require special skills which makes them **appealing** to teenagers and students everywhere. Young people enjoy feeling part of an online community and gaining attention from others around them.\n\nHowever, these challenges can be risky because young people’s brains are still developing and cannot always think rationally. At this age **they** may not think carefully and often underestimate danger in online situations. The pressure from social media can lead them to copy unsafe behaviour they see online. As a result, teenagers may take part in actions that put their safety at risk.\n\nThe consequences of viral TikTok challenges have been severe and sometimes **devastating**. Some cases have caused injuries and deaths which worried families and communities. Many parents believe that platforms should take more responsibility for protecting young users. They say that harmful videos are still shown on recommendation systems too often. Experts suggest teaching safety in schools to help students make better choices online. This can reduce risks and help young people avoid dangerous online challenges.\n\n(Adapted from https://test-english.com)"
+      },
+      "options": [
+        "A. boring",
+        "B. interesting",
+        "C. important",
+        "D. dangerous"
+      ],
+      "correctAnswer": "B",
+      "acceptedAnswers": [
+        "B",
+        "b"
+      ]
+    },
+    {
+      "id": "eng12-cm-2026-tt-q30",
+      "subjectId": "english",
+      "topicId": "eng12-t07",
+      "questionTypeId": "eng12-qt21",
+      "content": "The word **they** in paragraph 3 refers to ______.",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Cà Mau",
+      "year": 2026,
+      "responseType": "single_choice",
+      "validatorType": "choice",
+      "points": 0.25,
+      "outcomeIds": [],
+      "competency": "english_reading",
+      "cognitiveLevel": "recognition",
+      "stimulus": {
+        "id": "eng12-cm-2026-tt-stim-r2",
+        "title": "Passage 2 (Questions 28–35): Deadly TikTok Challenges",
+        "content": "Deadly TikTok challenges are becoming a serious problem on social media today. TikTok is a popular application where users create and share short videos online. Many young people take part in different online challenges that spread very quickly across the world. These challenges often go viral and attract large numbers of viewers in many countries. However, many users do not clearly understand the possible dangers behind these online trends.\n\n**The appeal of TikTok challenges comes from their easy participation and social rewards for young users.** Anyone with a smartphone can join these activities easily and follow trends to become popular online. Most challenges do not require special skills which makes them **appealing** to teenagers and students everywhere. Young people enjoy feeling part of an online community and gaining attention from others around them.\n\nHowever, these challenges can be risky because young people’s brains are still developing and cannot always think rationally. At this age **they** may not think carefully and often underestimate danger in online situations. The pressure from social media can lead them to copy unsafe behaviour they see online. As a result, teenagers may take part in actions that put their safety at risk.\n\nThe consequences of viral TikTok challenges have been severe and sometimes **devastating**. Some cases have caused injuries and deaths which worried families and communities. Many parents believe that platforms should take more responsibility for protecting young users. They say that harmful videos are still shown on recommendation systems too often. Experts suggest teaching safety in schools to help students make better choices online. This can reduce risks and help young people avoid dangerous online challenges.\n\n(Adapted from https://test-english.com)"
+      },
+      "options": [
+        "A. young people",
+        "B. challenges",
+        "C. brains",
+        "D. social media"
+      ],
+      "correctAnswer": "A",
+      "acceptedAnswers": [
+        "A",
+        "a"
+      ]
+    },
+    {
+      "id": "eng12-cm-2026-tt-q31",
+      "subjectId": "english",
+      "topicId": "eng12-t07",
+      "questionTypeId": "eng12-qt19",
+      "content": "The word **devastating** in paragraph 4 is **OPPOSITE** in meaning to ______.",
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "Cà Mau",
+      "year": 2026,
+      "responseType": "single_choice",
+      "validatorType": "choice",
+      "points": 0.25,
+      "outcomeIds": [],
+      "competency": "english_reading",
+      "cognitiveLevel": "understanding",
+      "stimulus": {
+        "id": "eng12-cm-2026-tt-stim-r2",
+        "title": "Passage 2 (Questions 28–35): Deadly TikTok Challenges",
+        "content": "Deadly TikTok challenges are becoming a serious problem on social media today. TikTok is a popular application where users create and share short videos online. Many young people take part in different online challenges that spread very quickly across the world. These challenges often go viral and attract large numbers of viewers in many countries. However, many users do not clearly understand the possible dangers behind these online trends.\n\n**The appeal of TikTok challenges comes from their easy participation and social rewards for young users.** Anyone with a smartphone can join these activities easily and follow trends to become popular online. Most challenges do not require special skills which makes them **appealing** to teenagers and students everywhere. Young people enjoy feeling part of an online community and gaining attention from others around them.\n\nHowever, these challenges can be risky because young people’s brains are still developing and cannot always think rationally. At this age **they** may not think carefully and often underestimate danger in online situations. The pressure from social media can lead them to copy unsafe behaviour they see online. As a result, teenagers may take part in actions that put their safety at risk.\n\nThe consequences of viral TikTok challenges have been severe and sometimes **devastating**. Some cases have caused injuries and deaths which worried families and communities. Many parents believe that platforms should take more responsibility for protecting young users. They say that harmful videos are still shown on recommendation systems too often. Experts suggest teaching safety in schools to help students make better choices online. This can reduce risks and help young people avoid dangerous online challenges.\n\n(Adapted from https://test-english.com)"
+      },
+      "options": [
+        "A. harmless",
+        "B. endless",
+        "C. considerable",
+        "D. detrimental"
+      ],
+      "correctAnswer": "A",
+      "acceptedAnswers": [
+        "A",
+        "a"
+      ]
+    },
+    {
+      "id": "eng12-cm-2026-tt-q32",
+      "subjectId": "english",
+      "topicId": "eng12-t07",
+      "questionTypeId": "eng12-qt21",
+      "content": "Which of the following best paraphrases the underlined sentence in paragraph 2?",
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "Cà Mau",
+      "year": 2026,
+      "responseType": "single_choice",
+      "validatorType": "choice",
+      "points": 0.25,
+      "outcomeIds": [],
+      "competency": "english_reading",
+      "cognitiveLevel": "understanding",
+      "stimulus": {
+        "id": "eng12-cm-2026-tt-stim-r2",
+        "title": "Passage 2 (Questions 28–35): Deadly TikTok Challenges",
+        "content": "Deadly TikTok challenges are becoming a serious problem on social media today. TikTok is a popular application where users create and share short videos online. Many young people take part in different online challenges that spread very quickly across the world. These challenges often go viral and attract large numbers of viewers in many countries. However, many users do not clearly understand the possible dangers behind these online trends.\n\n**The appeal of TikTok challenges comes from their easy participation and social rewards for young users.** Anyone with a smartphone can join these activities easily and follow trends to become popular online. Most challenges do not require special skills which makes them **appealing** to teenagers and students everywhere. Young people enjoy feeling part of an online community and gaining attention from others around them.\n\nHowever, these challenges can be risky because young people’s brains are still developing and cannot always think rationally. At this age **they** may not think carefully and often underestimate danger in online situations. The pressure from social media can lead them to copy unsafe behaviour they see online. As a result, teenagers may take part in actions that put their safety at risk.\n\nThe consequences of viral TikTok challenges have been severe and sometimes **devastating**. Some cases have caused injuries and deaths which worried families and communities. Many parents believe that platforms should take more responsibility for protecting young users. They say that harmful videos are still shown on recommendation systems too often. Experts suggest teaching safety in schools to help students make better choices online. This can reduce risks and help young people avoid dangerous online challenges.\n\n(Adapted from https://test-english.com)"
+      },
+      "options": [
+        "A. The popularity of TikTok challenges stems from their low entry barrier and the community recognition provided.",
+        "B. Social rewards and effortless participation are secondary to the advanced technical skills required for most TikTok challenges.",
+        "C. While TikTok challenges offer social validation, their complex accessibility often discourages high levels of participation.",
+        "D. The lack of social incentives and the difficulty of joining mean that TikTok challenges have limited appeal for young users."
+      ],
+      "correctAnswer": "A",
+      "acceptedAnswers": [
+        "A",
+        "a"
+      ]
+    },
+    {
+      "id": "eng12-cm-2026-tt-q33",
+      "subjectId": "english",
+      "topicId": "eng12-t07",
+      "questionTypeId": "eng12-qt21",
+      "content": "Which statement is **TRUE** according to the passage?",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Cà Mau",
+      "year": 2026,
+      "responseType": "single_choice",
+      "validatorType": "choice",
+      "points": 0.25,
+      "outcomeIds": [],
+      "competency": "english_reading",
+      "cognitiveLevel": "understanding",
+      "stimulus": {
+        "id": "eng12-cm-2026-tt-stim-r2",
+        "title": "Passage 2 (Questions 28–35): Deadly TikTok Challenges",
+        "content": "Deadly TikTok challenges are becoming a serious problem on social media today. TikTok is a popular application where users create and share short videos online. Many young people take part in different online challenges that spread very quickly across the world. These challenges often go viral and attract large numbers of viewers in many countries. However, many users do not clearly understand the possible dangers behind these online trends.\n\n**The appeal of TikTok challenges comes from their easy participation and social rewards for young users.** Anyone with a smartphone can join these activities easily and follow trends to become popular online. Most challenges do not require special skills which makes them **appealing** to teenagers and students everywhere. Young people enjoy feeling part of an online community and gaining attention from others around them.\n\nHowever, these challenges can be risky because young people’s brains are still developing and cannot always think rationally. At this age **they** may not think carefully and often underestimate danger in online situations. The pressure from social media can lead them to copy unsafe behaviour they see online. As a result, teenagers may take part in actions that put their safety at risk.\n\nThe consequences of viral TikTok challenges have been severe and sometimes **devastating**. Some cases have caused injuries and deaths which worried families and communities. Many parents believe that platforms should take more responsibility for protecting young users. They say that harmful videos are still shown on recommendation systems too often. Experts suggest teaching safety in schools to help students make better choices online. This can reduce risks and help young people avoid dangerous online challenges.\n\n(Adapted from https://test-english.com)"
+      },
+      "options": [
+        "A. Many parents believe platforms should take more responsibility for protecting their children’s online safety.",
+        "B. Viral challenges mainly spread slowly within small communities and remain locally contained only areas.",
+        "C. Schools and experts discourage teaching online safety and prefer removing social media access entirely.",
+        "D. TikTok challenges always guarantee safe experiences and never cause any harm to teenage users."
+      ],
+      "correctAnswer": "A",
+      "acceptedAnswers": [
+        "A",
+        "a"
+      ]
+    },
+    {
+      "id": "eng12-cm-2026-tt-q34",
+      "subjectId": "english",
+      "topicId": "eng12-t07",
+      "questionTypeId": "eng12-qt21",
+      "content": "Which paragraph mentions biological factors influencing how young people judge danger?",
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "Cà Mau",
+      "year": 2026,
+      "responseType": "single_choice",
+      "validatorType": "choice",
+      "points": 0.25,
+      "outcomeIds": [],
+      "competency": "english_reading",
+      "cognitiveLevel": "understanding",
+      "stimulus": {
+        "id": "eng12-cm-2026-tt-stim-r2",
+        "title": "Passage 2 (Questions 28–35): Deadly TikTok Challenges",
+        "content": "Deadly TikTok challenges are becoming a serious problem on social media today. TikTok is a popular application where users create and share short videos online. Many young people take part in different online challenges that spread very quickly across the world. These challenges often go viral and attract large numbers of viewers in many countries. However, many users do not clearly understand the possible dangers behind these online trends.\n\n**The appeal of TikTok challenges comes from their easy participation and social rewards for young users.** Anyone with a smartphone can join these activities easily and follow trends to become popular online. Most challenges do not require special skills which makes them **appealing** to teenagers and students everywhere. Young people enjoy feeling part of an online community and gaining attention from others around them.\n\nHowever, these challenges can be risky because young people’s brains are still developing and cannot always think rationally. At this age **they** may not think carefully and often underestimate danger in online situations. The pressure from social media can lead them to copy unsafe behaviour they see online. As a result, teenagers may take part in actions that put their safety at risk.\n\nThe consequences of viral TikTok challenges have been severe and sometimes **devastating**. Some cases have caused injuries and deaths which worried families and communities. Many parents believe that platforms should take more responsibility for protecting young users. They say that harmful videos are still shown on recommendation systems too often. Experts suggest teaching safety in schools to help students make better choices online. This can reduce risks and help young people avoid dangerous online challenges.\n\n(Adapted from https://test-english.com)"
+      },
+      "options": [
+        "A. Paragraph 4",
+        "B. Paragraph 1",
+        "C. Paragraph 3",
+        "D. Paragraph 2"
+      ],
+      "correctAnswer": "C",
+      "acceptedAnswers": [
+        "C",
+        "c"
+      ]
+    },
+    {
+      "id": "eng12-cm-2026-tt-q35",
+      "subjectId": "english",
+      "topicId": "eng12-t07",
+      "questionTypeId": "eng12-qt21",
+      "content": "Which paragraph mentions the severe negative outcomes resulting from viral trends?",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Cà Mau",
+      "year": 2026,
+      "responseType": "single_choice",
+      "validatorType": "choice",
+      "points": 0.25,
+      "outcomeIds": [],
+      "competency": "english_reading",
+      "cognitiveLevel": "recognition",
+      "stimulus": {
+        "id": "eng12-cm-2026-tt-stim-r2",
+        "title": "Passage 2 (Questions 28–35): Deadly TikTok Challenges",
+        "content": "Deadly TikTok challenges are becoming a serious problem on social media today. TikTok is a popular application where users create and share short videos online. Many young people take part in different online challenges that spread very quickly across the world. These challenges often go viral and attract large numbers of viewers in many countries. However, many users do not clearly understand the possible dangers behind these online trends.\n\n**The appeal of TikTok challenges comes from their easy participation and social rewards for young users.** Anyone with a smartphone can join these activities easily and follow trends to become popular online. Most challenges do not require special skills which makes them **appealing** to teenagers and students everywhere. Young people enjoy feeling part of an online community and gaining attention from others around them.\n\nHowever, these challenges can be risky because young people’s brains are still developing and cannot always think rationally. At this age **they** may not think carefully and often underestimate danger in online situations. The pressure from social media can lead them to copy unsafe behaviour they see online. As a result, teenagers may take part in actions that put their safety at risk.\n\nThe consequences of viral TikTok challenges have been severe and sometimes **devastating**. Some cases have caused injuries and deaths which worried families and communities. Many parents believe that platforms should take more responsibility for protecting young users. They say that harmful videos are still shown on recommendation systems too often. Experts suggest teaching safety in schools to help students make better choices online. This can reduce risks and help young people avoid dangerous online challenges.\n\n(Adapted from https://test-english.com)"
+      },
+      "options": [
+        "A. Paragraph 4",
+        "B. Paragraph 2",
+        "C. Paragraph 1",
+        "D. Paragraph 3"
+      ],
+      "correctAnswer": "A",
+      "acceptedAnswers": [
+        "A",
+        "a"
+      ]
+    },
+    {
+      "id": "eng12-cm-2026-tt-q36",
+      "subjectId": "english",
+      "topicId": "eng12-t02",
+      "questionTypeId": "eng12-qt06",
+      "content": "a. This meaningful experience helped me truly appreciate the importance of respecting and valuing local traditions in different cultures around the world.\nb. At first, I felt a bit confused and uncertain because I didn’t fully understand the deeper meaning and cultural significance behind the ritual.\nc. During my memorable trip to Japan, I had the valuable chance to participate in a traditional tea ceremony for the first time.\nd. The host carefully and patiently showed me how to sit in the correct position, hold the cup properly, and drink the tea in the traditional way.\ne. Gradually, over time, I began to understand and appreciate the beauty, harmony, and calmness of the ceremony.",
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "Cà Mau",
+      "year": 2026,
+      "responseType": "single_choice",
+      "validatorType": "choice",
+      "points": 0.25,
+      "outcomeIds": [],
+      "competency": "english_writing",
+      "cognitiveLevel": "application",
+      "options": [
+        "A. c – b – d – e – a",
+        "B. b – c – d – e – a",
+        "C. b – d – a – e – c",
+        "D. c – b – a – d – e"
+      ],
+      "correctAnswer": "A",
+      "acceptedAnswers": [
+        "A",
+        "a"
+      ]
+    },
+    {
+      "id": "eng12-cm-2026-tt-q37",
+      "subjectId": "english",
+      "topicId": "eng12-t10",
+      "questionTypeId": "eng12-qt30",
+      "content": "a. Programs like Positive Action provide valuable guidance by encouraging parental involvement in children’s education and helping them develop critical thinking, problem-solving skills, and strong relationships.\nb. As a result, parents become more aware of their child’s emotional and behavioral development, enabling them to communicate openly and address problems such as bullying effectively.\nc. Ultimately, this support helps children manage stress better, improves family relationships, and reduces the likelihood of negative behaviors.\nd. However, this situation can be improved when parents educate themselves and actively participate in building a supportive and understanding family environment.\ne. Parents are often the last to realize that their child is involved in bullying, either as a victim or as someone who bullies others, which can delay timely support and intervention.",
+      "difficulty": "hard",
+      "sourceType": "official_exam",
+      "province": "Cà Mau",
+      "year": 2026,
+      "responseType": "single_choice",
+      "validatorType": "choice",
+      "points": 0.25,
+      "outcomeIds": [],
+      "competency": "english_writing",
+      "cognitiveLevel": "application",
+      "options": [
+        "A. e – a – d – b – c",
+        "B. e – d – a – c – b",
+        "C. e – d – b – a – c",
+        "D. e – d – a – b – c"
+      ],
+      "correctAnswer": "D",
+      "acceptedAnswers": [
+        "D",
+        "d"
+      ]
+    },
+    {
+      "id": "eng12-cm-2026-tt-q38",
+      "subjectId": "english",
+      "topicId": "eng12-t01",
+      "questionTypeId": "eng12-qt03",
+      "content": "a. Anna: I know a pair of twins who look exactly alike but behave quite differently.\nb. Mike: Really? In what ways are they different?\nc. Anna: One loves sports and talks a lot, while the other prefers reading and is quite quiet.",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Cà Mau",
+      "year": 2026,
+      "responseType": "single_choice",
+      "validatorType": "choice",
+      "points": 0.25,
+      "outcomeIds": [],
+      "competency": "english_writing",
+      "cognitiveLevel": "understanding",
+      "options": [
+        "A. b – a – c",
+        "B. a – b – c",
+        "C. a – c – b",
+        "D. b – c – a"
+      ],
+      "correctAnswer": "B",
+      "acceptedAnswers": [
+        "B",
+        "b"
+      ]
+    },
+    {
+      "id": "eng12-cm-2026-tt-q39",
+      "subjectId": "english",
+      "topicId": "eng12-t02",
+      "questionTypeId": "eng12-qt06",
+      "content": "Dear Max,\na. I look forward to hearing from you soon and learning more about your life in America, particularly your experiences at your new school.\nb. We often find ourselves talking about you and reminiscing about your amusing moments, all of which remind us how unforgettable last summer truly was.\nc. Although everyone here has been occupied with their own commitments lately, you remain in our thoughts, and we miss you a great deal.\nd. You may understandably feel somewhat anxious about your new classes, teachers, and friendships, but remember that we are always thinking of you and wishing you well.\ne. I was delighted to receive your email and have missed you greatly; how have you been recently?\nYours sincerely,\nLinda",
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "Cà Mau",
+      "year": 2026,
+      "responseType": "single_choice",
+      "validatorType": "choice",
+      "points": 0.25,
+      "outcomeIds": [],
+      "competency": "english_writing",
+      "cognitiveLevel": "application",
+      "options": [
+        "A. b – e – d – c – a",
+        "B. b – e – d – a – c",
+        "C. e – b – c – d – a",
+        "D. e – d – b – a – c"
+      ],
+      "correctAnswer": "C",
+      "acceptedAnswers": [
+        "C",
+        "c"
+      ]
+    },
+    {
+      "id": "eng12-cm-2026-tt-q40",
+      "subjectId": "english",
+      "topicId": "eng12-t09",
+      "questionTypeId": "eng12-qt27",
+      "content": "a. Sarah: That makes sense. It seems like students can gain valuable experience from those activities.\nb. Alex: Yes, they do. It shows responsibility and a willingness to help others.\nc. Sarah: I’ve heard that universities really value community involvement. Is that true?\nd. Alex: Absolutely. Working with the homeless or supporting a cause can show strong commitment.\ne. Sarah: I see. So being active in extracurricular activities can really strengthen a student’s application.",
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "Cà Mau",
+      "year": 2026,
+      "responseType": "single_choice",
+      "validatorType": "choice",
+      "points": 0.25,
+      "outcomeIds": [],
+      "competency": "english_writing",
+      "cognitiveLevel": "application",
+      "options": [
+        "A. c – b – a – d – e",
+        "B. a – c – b – d – e",
+        "C. c – d – a – b – e",
+        "D. b – c – a – d – e"
+      ],
+      "correctAnswer": "A",
+      "acceptedAnswers": [
+        "A",
+        "a"
+      ]
+    }
+  ],
+  "solutions": [
+    {
+      "id": "sol-eng12-cm-2026-tt-q01",
+      "questionId": "eng12-cm-2026-tt-q01",
+      "recognition": "Đọc điền rút gọn mệnh đề quan hệ bị động (reduced relative clause).",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Phân tích và đối chiếu đáp án",
+          "explanation": "Câu đã có động từ chính là *attracts*, nên phần giữa hai dấu phẩy rút gọn mệnh đề quan hệ bổ nghĩa cho *The programme*. Chương trình *được công bố* tại Quảng trường Ngọ Môn (nghĩa bị động) nên dùng quá khứ phân từ **announced** (= which was announced). Loại B, C (chia thì thừa động từ chính) và D (chủ động).",
+          "result": "Chọn A."
+        }
+      ],
+      "finalAnswer": "A",
+      "commonMistakes": [],
+      "reviewSuggestions": []
+    },
+    {
+      "id": "sol-eng12-cm-2026-tt-q02",
+      "questionId": "eng12-cm-2026-tt-q02",
+      "recognition": "Đọc điền trạng từ liên kết câu trong bản tin văn hóa.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Phân tích và đối chiếu đáp án",
+          "explanation": "Câu trước nêu các nghi lễ cổ được tái hiện tại Đại Nội; câu sau bổ sung thêm hoạt động trưng bày thủ công truyền thống dọc sông Hương. Quan hệ bổ sung thông tin nên chọn **In addition** (ngoài ra). Loại B (kết quả), C (tương phản) và D (ví dụ cụ thể của câu trước).",
+          "result": "Chọn A."
+        }
+      ],
+      "finalAnswer": "A",
+      "commonMistakes": [],
+      "reviewSuggestions": []
+    },
+    {
+      "id": "sol-eng12-cm-2026-tt-q03",
+      "questionId": "eng12-cm-2026-tt-q03",
+      "recognition": "Đọc điền cụm động từ (phrasal verb) theo ngữ cảnh tổ chức sự kiện.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Phân tích và đối chiếu đáp án",
+          "explanation": "Cụm **carry out various cultural exchange programmes** nghĩa là *triển khai/thực hiện nhiều chương trình giao lưu văn hóa*. Loại B (*bring up* = nêu ra/nuôi nấng), C (*turn down* = từ chối/giảm âm lượng) và D (*take off* = cất cánh/khởi sắc).",
+          "result": "Chọn A."
+        }
+      ],
+      "finalAnswer": "A",
+      "commonMistakes": [],
+      "reviewSuggestions": []
+    },
+    {
+      "id": "sol-eng12-cm-2026-tt-q04",
+      "questionId": "eng12-cm-2026-tt-q04",
+      "recognition": "Đọc điền từ chỉ số lượng đi với danh từ đếm được số nhiều.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Phân tích và đối chiếu đáp án",
+          "explanation": "*tourists* là danh từ đếm được số nhiều và động từ theo sau là *are expected*, nên dùng cấu trúc **a large number of + N số nhiều**. Loại B (*amount of* + N không đếm được), C (*level of*) và D (*degree of*).",
+          "result": "Chọn A."
+        }
+      ],
+      "finalAnswer": "A",
+      "commonMistakes": [],
+      "reviewSuggestions": []
+    },
+    {
+      "id": "sol-eng12-cm-2026-tt-q05",
+      "questionId": "eng12-cm-2026-tt-q05",
+      "recognition": "Đọc điền tính từ miêu tả kết hợp từ tự nhiên (collocation).",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Phân tích và đối chiếu đáp án",
+          "explanation": "Cụm từ tự nhiên trong du lịch là **an attractive destination** = *một điểm đến hấp dẫn/thu hút*. Loại A (*absorbing* = cuốn hút, hay dùng cho sách/phim), B (*persuasive* = có tính thuyết phục) và C (*engaging* = lôi cuốn người nghe/hoạt động tương tác).",
+          "result": "Chọn D."
+        }
+      ],
+      "finalAnswer": "D",
+      "commonMistakes": [],
+      "reviewSuggestions": []
+    },
+    {
+      "id": "sol-eng12-cm-2026-tt-q06",
+      "questionId": "eng12-cm-2026-tt-q06",
+      "recognition": "Đọc điền dạng động từ theo sau cấu trúc bị động chỉ mục đích.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Phân tích và đối chiếu đáp án",
+          "explanation": "Cấu trúc **be designed to + V (nguyên thể)** mang nghĩa *được thiết kế để làm gì*. Do đó điền **to give**. Loại A (thiếu *to*), B (phân từ II) và C (V-ing).",
+          "result": "Chọn D."
+        }
+      ],
+      "finalAnswer": "D",
+      "commonMistakes": [],
+      "reviewSuggestions": []
+    },
+    {
+      "id": "sol-eng12-cm-2026-tt-q07",
+      "questionId": "eng12-cm-2026-tt-q07",
+      "recognition": "Đọc điền trật tự cụm danh từ (tính từ + danh từ phụ + danh từ chính).",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Phân tích và đối chiếu đáp án",
+          "explanation": "Trong tiếng Anh, tính từ đứng trước danh từ phụ bổ nghĩa và danh từ chính đứng cuối cùng: **comprehensive** (tính từ: toàn diện) + **library** (danh từ phụ: thư viện) + **service** (danh từ chính: dịch vụ). Các phương án A, B, C đều sai trật tự từ.",
+          "result": "Chọn D."
+        }
+      ],
+      "finalAnswer": "D",
+      "commonMistakes": [],
+      "reviewSuggestions": []
+    },
+    {
+      "id": "sol-eng12-cm-2026-tt-q08",
+      "questionId": "eng12-cm-2026-tt-q08",
+      "recognition": "Đọc điền danh từ theo ngữ cảnh học liệu và công cụ học tập.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Phân tích và đối chiếu đáp án",
+          "explanation": "Đoạn văn liệt kê *e-books, audiobooks, academic journals, films, music* tích hợp trên một nền tảng số; chúng là các **learning tools** (công cụ học tập hữu ích). Loại A (*devices* = thiết bị phần cứng), C (*facilities* = cơ sở vật chất) và D (*machines* = máy móc).",
+          "result": "Chọn B."
+        }
+      ],
+      "finalAnswer": "B",
+      "commonMistakes": [],
+      "reviewSuggestions": []
+    },
+    {
+      "id": "sol-eng12-cm-2026-tt-q09",
+      "questionId": "eng12-cm-2026-tt-q09",
+      "recognition": "Đọc điền giới từ đi kèm động từ (*engage with*).",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Phân tích và đối chiếu đáp án",
+          "explanation": "Cụm động từ **engage with + content/material** nghĩa là *tiếp cận, tương tác sâu với nội dung/tài liệu*. Không dùng *on/of/at* trong nghĩa tương tác với nội dung học tập.",
+          "result": "Chọn A."
+        }
+      ],
+      "finalAnswer": "A",
+      "commonMistakes": [],
+      "reviewSuggestions": []
+    },
+    {
+      "id": "sol-eng12-cm-2026-tt-q10",
+      "questionId": "eng12-cm-2026-tt-q10",
+      "recognition": "Đọc điền từ loại (word formation) trước danh từ.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Phân tích và đối chiếu đáp án",
+          "explanation": "Sau trạng từ *highly* và trước danh từ *rate* cần một tính từ bổ nghĩa: **competitive** (*a highly competitive rate* = mức phí rất cạnh tranh). Loại A (danh từ), B (trạng từ) và C (động từ).",
+          "result": "Chọn D."
+        }
+      ],
+      "finalAnswer": "D",
+      "commonMistakes": [],
+      "reviewSuggestions": []
+    },
+    {
+      "id": "sol-eng12-cm-2026-tt-q11",
+      "questionId": "eng12-cm-2026-tt-q11",
+      "recognition": "Đọc điền rút gọn mệnh đề kết quả kèm cấu trúc *make sth + N/adj*.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Phân tích và đối chiếu đáp án",
+          "explanation": "Sau dấu phẩy là mệnh đề phân từ chỉ hệ quả của việc mức phí rất cạnh tranh. Cấu trúc **make it an excellent choice** = *khiến nó trở thành một lựa chọn tuyệt vời* (*make + O + N*). Loại A (*cause*), B (*do*) và D (*take*) vì không tạo cấu trúc này.",
+          "result": "Chọn C."
+        }
+      ],
+      "finalAnswer": "C",
+      "commonMistakes": [],
+      "reviewSuggestions": []
+    },
+    {
+      "id": "sol-eng12-cm-2026-tt-q12",
+      "questionId": "eng12-cm-2026-tt-q12",
+      "recognition": "Đọc điền từ hạn định (*other/another/others/the others*).",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Phân tích và đối chiếu đáp án",
+          "explanation": "Phía sau chỗ trống là danh từ đếm được số nhiều *services*, nên phải dùng **other + N số nhiều** (*other services* = các dịch vụ khác). Loại A (*another* + N số ít), B và D (*the others/others* là đại từ đứng một mình, không đi trực tiếp trước danh từ).",
+          "result": "Chọn C."
+        }
+      ],
+      "finalAnswer": "C",
+      "commonMistakes": [],
+      "reviewSuggestions": []
+    },
+    {
+      "id": "sol-eng12-cm-2026-tt-q13",
+      "questionId": "eng12-cm-2026-tt-q13",
+      "recognition": "Đọc điền mệnh đề có liên kết ý tương phản và nối với mệnh đề quan hệ *, where...*.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Phân tích và đối chiếu đáp án",
+          "explanation": "Câu trước nói xe điện ngày càng phổ biến ở các nước phát triển; sau chỗ trống là *, where high costs and limited infrastructure continue to create serious barriers*. Cần một câu mang ý tương phản (*however*) và kết thúc ngay bằng *in many developing regions* để mệnh đề quan hệ *, where...* bổ nghĩa trực tiếp cho cụm danh từ đó. **C** đáp ứng cả ngữ nghĩa tương phản lẫn ngữ pháp. Loại A (sai vị trí *for example* làm *, where* mơ hồ), B (sai quan hệ nhân quả *Consequently*) và D (diễn đạt lặp, sai mạch tương phản).",
+          "result": "Chọn C."
+        }
+      ],
+      "finalAnswer": "C",
+      "commonMistakes": [],
+      "reviewSuggestions": []
+    },
+    {
+      "id": "sol-eng12-cm-2026-tt-q14",
+      "questionId": "eng12-cm-2026-tt-q14",
+      "recognition": "Đọc điền vị ngữ chính hoàn chỉnh mệnh đề sau *unless ... , EVs ___*.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Phân tích và đối chiếu đáp án",
+          "explanation": "Mệnh đề *that unless several critical conditions are fulfilled, EVs ______* đang thiếu động từ chính cho chủ ngữ *EVs*. **B** (*may not yet represent the most sustainable long-term solution*) cung cấp đúng động từ khuyết thiếu + động từ chính. Loại A (chứa *which* nên thiếu động từ chính cho *EVs*), C và D (dạng phân từ/to-V, không phải vị ngữ chính).",
+          "result": "Chọn B."
+        }
+      ],
+      "finalAnswer": "B",
+      "commonMistakes": [],
+      "reviewSuggestions": []
+    },
+    {
+      "id": "sol-eng12-cm-2026-tt-q15",
+      "questionId": "eng12-cm-2026-tt-q15",
+      "recognition": "Đọc điền mệnh đề quan hệ không xác định chỉ cả hai danh từ phía trước.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Phân tích và đối chiếu đáp án",
+          "explanation": "Sau dấu phẩy đứng ngay sau hai chất *lithium and cobalt*, cần một mệnh đề quan hệ thay thế cho cả hai vật liệu này. **C** (*both of which are needed for battery production*) đúng ngữ pháp và mạch lạc. Loại A, B (lỗi nối câu bằng dấu phẩy – comma splice, thiếu đại từ quan hệ) và D (sai hòa hợp chủ vị *which is the needs*).",
+          "result": "Chọn C."
+        }
+      ],
+      "finalAnswer": "C",
+      "commonMistakes": [],
+      "reviewSuggestions": []
+    },
+    {
+      "id": "sol-eng12-cm-2026-tt-q16",
+      "questionId": "eng12-cm-2026-tt-q16",
+      "recognition": "Đọc điền câu điều kiện kết luận hệ quả của hai thách thức trong đoạn 2.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Phân tích và đối chiếu đáp án",
+          "explanation": "Đoạn 2 trình bày hai thách thức lớn cản trở sự mở rộng của EVs (nguồn cung lithium/cobalt không ổn định và lưới điện quá tải). Câu chốt đoạn hợp lý là nêu hệ quả nếu không giải quyết chúng: **D** (*If these problems are not addressed, the global transition to EVs may slow down significantly*). Loại A (vô lý về nghĩa khi vấn đề được giải quyết lại làm chậm quá trình), B (sai ý *transition is being addressed*), và C (bóp méo nội dung).",
+          "result": "Chọn D."
+        }
+      ],
+      "finalAnswer": "D",
+      "commonMistakes": [],
+      "reviewSuggestions": []
+    },
+    {
+      "id": "sol-eng12-cm-2026-tt-q17",
+      "questionId": "eng12-cm-2026-tt-q17",
+      "recognition": "Đọc điền câu kết toàn bài khái quát luận điểm chính.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Phân tích và đối chiếu đáp án",
+          "explanation": "Đoạn 3 nói các nỗ lực nghiên cứu công nghệ (pin nhẹ hơn, sạc nhanh hơn) tự thân chưa đủ nếu thiếu sự hỗ trợ rộng hơn (như hạ tầng điện lưới). Câu kết chuẩn xác nhất là **D**: tương lai của xe điện suy cho cùng phụ thuộc vào cả *tiến bộ công nghệ* lẫn *hạ tầng hiệu quả*. Các phương án A, B, C đều đảo ngược mối quan hệ nhân quả và trọng tâm của bài.",
+          "result": "Chọn D."
+        }
+      ],
+      "finalAnswer": "D",
+      "commonMistakes": [],
+      "reviewSuggestions": []
+    },
+    {
+      "id": "sol-eng12-cm-2026-tt-q18",
+      "questionId": "eng12-cm-2026-tt-q18",
+      "recognition": "Đọc hiểu chi tiết đoạn 1 về hệ quả của việc sử dụng nhựa rộng rãi.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Phân tích và đối chiếu đáp án",
+          "explanation": "Đoạn 1 nêu rõ: *“these advantages have encouraged a global throwaway culture in which large amounts of plastic are discarded after a single use.”* Do đó **C** (*reinforce a throwaway culture with rising plastic waste*) đúng. Loại A, D (trái với *after a single use*) và B (không được nêu, thậm chí nhựa dùng rộng rãi trong bao bì).",
+          "result": "Chọn C."
+        }
+      ],
+      "finalAnswer": "C",
+      "commonMistakes": [],
+      "reviewSuggestions": []
+    },
+    {
+      "id": "sol-eng12-cm-2026-tt-q19",
+      "questionId": "eng12-cm-2026-tt-q19",
+      "recognition": "Đoán nghĩa từ vựng trong ngữ cảnh (*pervasive*).",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Phân tích và đối chiếu đáp án",
+          "explanation": "Đoạn 2 giải thích vi nhựa đi qua sông biển và được phát hiện ở những nơi hẻo lánh *từ rãnh đại dương đến vùng cực* (*from ocean trenches to polar regions*). Vì vậy **pervasive** (lan tràn khắp nơi, phổ biến khắp mọi nơi) gần nghĩa nhất với **C** (*spreading widely everywhere*). Loại B (trái nghĩa); A và D chưa diễn tả đủ mức độ lan rộng toàn cầu của từ *pervasive*.",
+          "result": "Chọn C."
+        }
+      ],
+      "finalAnswer": "C",
+      "commonMistakes": [],
+      "reviewSuggestions": []
+    },
+    {
+      "id": "sol-eng12-cm-2026-tt-q20",
+      "questionId": "eng12-cm-2026-tt-q20",
+      "recognition": "Tóm tắt ý chính toàn đoạn 3.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Phân tích và đối chiếu đáp án",
+          "explanation": "Đoạn 3 đề cập đủ 3 tác hại: (1) rác nhựa lớn làm mắc kẹt, gây thương tích/tử vong (*physical harm*), (2) nuốt nhầm nhựa và vi nhựa (*ingestion risks*), và (3) hấp thụ hóa chất độc hại rồi phát tán qua chuỗi thức ăn (*toxic transfer*). **D** bao quát chính xác nhất. Loại A (*adapt*), B (*debate*) và C (*natural processes reduce its overall impact*) vì thêm thông tin sai lệch so với đoạn văn.",
+          "result": "Chọn D."
+        }
+      ],
+      "finalAnswer": "D",
+      "commonMistakes": [],
+      "reviewSuggestions": []
+    },
+    {
+      "id": "sol-eng12-cm-2026-tt-q21",
+      "questionId": "eng12-cm-2026-tt-q21",
+      "recognition": "Đọc hiểu thông tin chi tiết trực tiếp trong đoạn 3.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Phân tích và đối chiếu đáp án",
+          "explanation": "Đoạn 3 viết: *“Large plastic objects can entangle marine animals such as turtles, dolphins, and seabirds, often causing injury or death.”* (*entangle* = *trap*, *injury or death* = *harm or death*). Chọn **A**.",
+          "result": "Chọn A."
+        }
+      ],
+      "finalAnswer": "A",
+      "commonMistakes": [],
+      "reviewSuggestions": []
+    },
+    {
+      "id": "sol-eng12-cm-2026-tt-q22",
+      "questionId": "eng12-cm-2026-tt-q22",
+      "recognition": "Đọc hiểu nguyên nhân trong đoạn 2.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Phân tích và đối chiếu đáp án",
+          "explanation": "Đoạn 2 nêu rõ: *“Because these particles are so small, wastewater treatment systems often fail to remove them effectively.”* Vì thế **B** đúng. Các phương án A, C, D không được nêu làm nguyên nhân trong bài.",
+          "result": "Chọn B."
+        }
+      ],
+      "finalAnswer": "B",
+      "commonMistakes": [],
+      "reviewSuggestions": []
+    },
+    {
+      "id": "sol-eng12-cm-2026-tt-q23",
+      "questionId": "eng12-cm-2026-tt-q23",
+      "recognition": "Xác định từ quy chiếu (*they*) trong đoạn 3.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Phân tích và đối chiếu đáp án",
+          "explanation": "Câu văn: *“Microplastics create additional dangers because **they** are easily swallowed by organisms ranging from tiny zooplankton to enormous whales.”* Thứ bị sinh vật dễ nuốt phải chính là **microplastics** (chủ ngữ của câu). Chọn **D**.",
+          "result": "Chọn D."
+        }
+      ],
+      "finalAnswer": "D",
+      "commonMistakes": [],
+      "reviewSuggestions": []
+    },
+    {
+      "id": "sol-eng12-cm-2026-tt-q24",
+      "questionId": "eng12-cm-2026-tt-q24",
+      "recognition": "Diễn đạt lại câu in đậm/gạch chân ở cuối đoạn 4 (paraphrasing).",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Phân tích và đối chiếu đáp án",
+          "explanation": "Câu gốc: *“Although plastic remains necessary in some medical or accessibility contexts, long term progress depends on innovation, responsible consumption, and stronger international cooperation worldwide in future.”* Phương án **A** giữ nguyên đầy đủ ý nhượng bộ (*certain fields*) và 3 yếu tố nền tảng (*innovation, responsible consumption, stronger global cooperation*). Loại B (loại bỏ hoàn toàn ngay lập tức), C (phủ nhận thay đổi tiêu dùng và hợp tác) và D (đưa ý tăng trưởng kinh tế bất chấp môi trường).",
+          "result": "Chọn A."
+        }
+      ],
+      "finalAnswer": "A",
+      "commonMistakes": [],
+      "reviewSuggestions": []
+    },
+    {
+      "id": "sol-eng12-cm-2026-tt-q25",
+      "questionId": "eng12-cm-2026-tt-q25",
+      "recognition": "Đọc hiểu suy luận (inference) từ toàn bài.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Phân tích và đối chiếu đáp án",
+          "explanation": "Đoạn 4 nhấn mạnh *“coordinated action from governments, industries, and consumers”* và *“stronger international cooperation”*. Suy ra giải pháp hiệu quả đòi hỏi nỗ lực phối hợp từ nhiều phía trên toàn cầu (**B**). Loại A (bài nói giải pháp hiệu quả nhất là sản xuất và dùng ít nhựa hơn, không nhắc tái chế đơn lẻ là đủ), C (chưa nói ô nhiễm đang giảm) và D (sai vì vi nhựa gây nguy hiểm dọc chuỗi thức ăn).",
+          "result": "Chọn B."
+        }
+      ],
+      "finalAnswer": "B",
+      "commonMistakes": [],
+      "reviewSuggestions": []
+    },
+    {
+      "id": "sol-eng12-cm-2026-tt-q26",
+      "questionId": "eng12-cm-2026-tt-q26",
+      "recognition": "Chèn câu vào vị trí mạch lạc trong đoạn 1 (*sentence insertion*).",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Phân tích và đối chiếu đáp án",
+          "explanation": "Trước **[III]**, câu văn nói nhựa được vứt bỏ số lượng lớn sau một lần dùng (*discarded after a single use*). Ngay sau **[III]** là số liệu định lượng *“roughly a truckload of plastic enters the sea every minute”*. Câu cần chèn (*“enormous quantities of waste leak into rivers and oceans”*) đóng vai trò cầu nối trực tiếp từ rác thải nhựa → tràn ra sông và đại dương → ước lượng mỗi phút một xe tải nhựa ra biển. Vì vậy đặt tại **[III]** (phương án **C**) là hợp lý nhất.",
+          "result": "Chọn C."
+        }
+      ],
+      "finalAnswer": "C",
+      "commonMistakes": [],
+      "reviewSuggestions": []
+    },
+    {
+      "id": "sol-eng12-cm-2026-tt-q27",
+      "questionId": "eng12-cm-2026-tt-q27",
+      "recognition": "Tóm tắt toàn bài đọc (overall summary).",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Phân tích và đối chiếu đáp án",
+          "explanation": "Bài đọc nêu: (1) thách thức ô nhiễm nhựa và vi nhựa nghiêm trọng với sinh vật/hệ sinh thái, và (2) giải pháp bền vững lâu dài đòi hỏi giảm sử dụng nhựa, đổi mới sáng tạo và phối hợp hành động toàn cầu. **B** phản ánh trọn vẹn và cân bằng nhất. Loại A và D (đề cập giữ nguyên/tiếp tục mức sử dụng hiện tại) và C (hạ thấp vai trò của đổi mới và hợp tác toàn cầu thành thứ yếu).",
+          "result": "Chọn B."
+        }
+      ],
+      "finalAnswer": "B",
+      "commonMistakes": [],
+      "reviewSuggestions": []
+    },
+    {
+      "id": "sol-eng12-cm-2026-tt-q28",
+      "questionId": "eng12-cm-2026-tt-q28",
+      "recognition": "Đọc hiểu thông tin phủ định (NOT mentioned) trong đoạn 2.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Phân tích và đối chiếu đáp án",
+          "explanation": "Đoạn 2 liệt kê: *easy participation* (D), *social rewards* (C), và *do not require special skills* (A). Đoạn văn chỉ nói *“Anyone with a smartphone”* (bất kỳ ai có điện thoại thông minh), **không** hề nêu *modern smartphones* (điện thoại thông minh đời mới/hiện đại) là lý do tạo sức hút. Chọn **B**.",
+          "result": "Chọn B."
+        }
+      ],
+      "finalAnswer": "B",
+      "commonMistakes": [],
+      "reviewSuggestions": []
+    },
+    {
+      "id": "sol-eng12-cm-2026-tt-q29",
+      "questionId": "eng12-cm-2026-tt-q29",
+      "recognition": "Tìm từ đồng nghĩa theo ngữ cảnh (*appealing*).",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Phân tích và đối chiếu đáp án",
+          "explanation": "Trong ngữ cảnh trào lưu TikTok thu hút thanh thiếu niên vì không đòi hỏi kỹ năng đặc biệt, **appealing** (hấp dẫn, thu hút) gần nghĩa nhất với **interesting** (thú vị, lôi cuốn). Loại A (nhàm chán), C (quan trọng) và D (nguy hiểm).",
+          "result": "Chọn B."
+        }
+      ],
+      "finalAnswer": "B",
+      "commonMistakes": [],
+      "reviewSuggestions": []
+    },
+    {
+      "id": "sol-eng12-cm-2026-tt-q30",
+      "questionId": "eng12-cm-2026-tt-q30",
+      "recognition": "Xác định từ quy chiếu (*they*) trong đoạn 3.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Phân tích và đối chiếu đáp án",
+          "explanation": "Hai câu đầu đoạn 3: *“...because young people’s brains are still developing... At this age **they** may not think carefully and often underestimate danger...”* Chủ thể ở độ tuổi này không suy nghĩ kỹ và đánh giá thấp nguy hiểm chính là **young people**. Chọn **A**.",
+          "result": "Chọn A."
+        }
+      ],
+      "finalAnswer": "A",
+      "commonMistakes": [],
+      "reviewSuggestions": []
+    },
+    {
+      "id": "sol-eng12-cm-2026-tt-q31",
+      "questionId": "eng12-cm-2026-tt-q31",
+      "recognition": "Tìm từ trái nghĩa theo ngữ cảnh (*devastating*).",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Phân tích và đối chiếu đáp án",
+          "explanation": "Đoạn 4 dùng *devastating* để miêu tả hậu quả tàn khốc/nặng nề (gây thương tích và tử vong). Trái nghĩa với *tàn khốc, gây hại nghiêm trọng* là **harmless** (vô hại). Loại B (vô tận), C (đáng kể) và D (có hại — gần nghĩa).",
+          "result": "Chọn A."
+        }
+      ],
+      "finalAnswer": "A",
+      "commonMistakes": [],
+      "reviewSuggestions": []
+    },
+    {
+      "id": "sol-eng12-cm-2026-tt-q32",
+      "questionId": "eng12-cm-2026-tt-q32",
+      "recognition": "Diễn đạt lại câu in đậm/gạch chân ở đầu đoạn 2 (paraphrasing).",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Phân tích và đối chiếu đáp án",
+          "explanation": "Câu gốc: *“The appeal of TikTok challenges comes from their easy participation and social rewards for young users.”* Diễn đạt tương đương: *appeal* = *popularity*, *comes from* = *stems from*, *easy participation* = *low entry barrier*, *social rewards* = *community recognition*. Chọn **A**. Loại B, C, D vì đảo ngược hoàn toàn ý gốc.",
+          "result": "Chọn A."
+        }
+      ],
+      "finalAnswer": "A",
+      "commonMistakes": [],
+      "reviewSuggestions": []
+    },
+    {
+      "id": "sol-eng12-cm-2026-tt-q33",
+      "questionId": "eng12-cm-2026-tt-q33",
+      "recognition": "Xác định nhận định đúng (TRUE) theo bài đọc.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Phân tích và đối chiếu đáp án",
+          "explanation": "Đoạn 4 nêu rõ: *“Many parents believe that platforms should take more responsibility for protecting young users.”* Khớp hoàn toàn với **A**. Loại B (sai vì lan rộng rất nhanh khắp thế giới; lưu ý đề gốc in thiếu giới từ ở cụm *locally contained only areas*), C (chuyên gia khuyên *nên dạy* an toàn mạng ở trường) và D (sai vì đã có thương tích và tử vong).",
+          "result": "Chọn A."
+        }
+      ],
+      "finalAnswer": "A",
+      "commonMistakes": [],
+      "reviewSuggestions": []
+    },
+    {
+      "id": "sol-eng12-cm-2026-tt-q34",
+      "questionId": "eng12-cm-2026-tt-q34",
+      "recognition": "Xác định đoạn văn chứa thông tin chỉ định.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Phân tích và đối chiếu đáp án",
+          "explanation": "Đoạn 3 (*Paragraph 3*) giải thích yếu tố sinh học: *“young people’s brains are still developing and cannot always think rationally”*, dẫn đến việc thường đánh giá thấp nguy hiểm. Chọn **C**.",
+          "result": "Chọn C."
+        }
+      ],
+      "finalAnswer": "C",
+      "commonMistakes": [],
+      "reviewSuggestions": []
+    },
+    {
+      "id": "sol-eng12-cm-2026-tt-q35",
+      "questionId": "eng12-cm-2026-tt-q35",
+      "recognition": "Xác định đoạn văn nêu hậu quả nghiêm trọng.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Phân tích và đối chiếu đáp án",
+          "explanation": "Đoạn 4 (*Paragraph 4*) mở đầu bằng *“The consequences of viral TikTok challenges have been severe and sometimes devastating”* và nhắc tới các ca chấn thương, tử vong. Chọn **A**.",
+          "result": "Chọn A."
+        }
+      ],
+      "finalAnswer": "A",
+      "commonMistakes": [],
+      "reviewSuggestions": []
+    },
+    {
+      "id": "sol-eng12-cm-2026-tt-q36",
+      "questionId": "eng12-cm-2026-tt-q36",
+      "recognition": "Sắp xếp đoạn văn tự sự về trải nghiệm văn hóa trà đạo tại Nhật Bản.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Phân tích và đối chiếu đáp án",
+          "explanation": "Mạch thời gian và cảm xúc tự nhiên: **c** (mở đầu: lần đầu tham gia trà đạo ở Nhật) → **b** (*At first*: ban đầu còn bối rối) → **d** (chủ nhà kiên nhẫn hướng dẫn) → **e** (*Gradually, over time*: dần hiểu và trân trọng vẻ đẹp buổi lễ) → **a** (kết luận bài học từ *This meaningful experience*). Đúng là **c – b – d – e – a** (**A**).",
+          "result": "Chọn A."
+        }
+      ],
+      "finalAnswer": "A",
+      "commonMistakes": [],
+      "reviewSuggestions": []
+    },
+    {
+      "id": "sol-eng12-cm-2026-tt-q37",
+      "questionId": "eng12-cm-2026-tt-q37",
+      "recognition": "Sắp xếp đoạn văn nghị luận về vai trò của phụ huynh trước vấn nạn bắt nạt.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Phân tích và đối chiếu đáp án",
+          "explanation": "Trình tự lập luận: **e** (nêu vấn đề: cha mẹ thường là người cuối cùng biết con dính líu bắt nạt) → **d** (*However, this situation can be improved...*: hướng cải thiện khi cha mẹ tự học hỏi) → **a** (ví dụ cụ thể: chương trình Positive Action hướng dẫn phụ huynh tham gia) → **b** (*As a result*: kết quả cha mẹ hiểu rõ tâm lý con và xử lý bắt nạt hiệu quả) → **c** (*Ultimately*: kết cục lâu dài tốt đẹp cho trẻ và gia đình). Đúng là **e – d – a – b – c** (**D**).",
+          "result": "Chọn D."
+        }
+      ],
+      "finalAnswer": "D",
+      "commonMistakes": [],
+      "reviewSuggestions": []
+    },
+    {
+      "id": "sol-eng12-cm-2026-tt-q38",
+      "questionId": "eng12-cm-2026-tt-q38",
+      "recognition": "Sắp xếp đoạn hội thoại ngắn gồm 3 lượt lời.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Phân tích và đối chiếu đáp án",
+          "explanation": "**a** (Anna giới thiệu câu chuyện về cặp song sinh giống hệt ngoại hình nhưng khác tính cách) → **b** (Mike ngạc nhiên hỏi lại khác nhau ở điểm nào) → **c** (Anna giải thích cụ thể từng người). Thứ tự đúng là **a – b – c** (**B**).",
+          "result": "Chọn B."
+        }
+      ],
+      "finalAnswer": "B",
+      "commonMistakes": [],
+      "reviewSuggestions": []
+    },
+    {
+      "id": "sol-eng12-cm-2026-tt-q39",
+      "questionId": "eng12-cm-2026-tt-q39",
+      "recognition": "Sắp xếp bức thư thân mật gửi bạn ở nước ngoài.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Phân tích và đối chiếu đáp án",
+          "explanation": "Bố cục bức thư tự nhiên: **e** (mở đầu cảm ơn đã nhận email và hỏi thăm) → **b** (nhắc lại kỷ niệm vui mùa hè năm ngoái) → **c** (nối mạch *we miss you a great deal*: dù ai cũng bận nhưng vẫn luôn nhớ bạn) → **d** (động viên Max về lớp học, thầy cô, bạn mới ở Mỹ) → **a** (lời kết thư *I look forward to hearing from you soon*). Thứ tự đúng là **e – b – c – d – a** (**C**).",
+          "result": "Chọn C."
+        }
+      ],
+      "finalAnswer": "C",
+      "commonMistakes": [],
+      "reviewSuggestions": []
+    },
+    {
+      "id": "sol-eng12-cm-2026-tt-q40",
+      "questionId": "eng12-cm-2026-tt-q40",
+      "recognition": "Sắp xếp hội thoại 5 lượt về hoạt động cộng đồng và hồ sơ đại học.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Phân tích và đối chiếu đáp án",
+          "explanation": "**c** (Sarah đặt câu hỏi mở đầu *Is that true?*) → **b** (Alex trả lời khớp trực tiếp *Yes, they do.*) → **a** (Sarah đồng tình *That makes sense.*) → **d** (Alex bổ sung ví dụ cụ thể *Working with the homeless...*) → **e** (Sarah đúc kết lại lợi ích cho hồ sơ đại học). Thứ tự đúng là **c – b – a – d – e** (**A**).",
+          "result": "Chọn A."
+        }
+      ],
+      "finalAnswer": "A",
+      "commonMistakes": [],
+      "reviewSuggestions": []
+    }
+  ]
+}

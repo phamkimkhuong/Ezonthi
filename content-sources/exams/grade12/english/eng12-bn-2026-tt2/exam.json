@@ -1,0 +1,2099 @@
+{
+  "schemaVersion": "1.0.0",
+  "exam": {
+    "id": "eng12-bn-2026-tt2",
+    "subjectId": "english",
+    "title": "Thi thử TN THPT 2026",
+    "duration": 50,
+    "kind": "mock_graduation",
+    "focus": "mixed",
+    "province": "Bắc Ninh",
+    "sourceOrganization": "Sở GD&ĐT Bắc Ninh",
+    "academicYear": "2025–2026",
+    "examOrigin": "official_reference",
+    "seriesOrder": 12,
+    "scopeTopicIds": [
+      "eng12-t03",
+      "eng12-t04",
+      "eng12-t05",
+      "eng12-t06",
+      "eng12-t09",
+      "eng12-t10"
+    ],
+    "totalPoints": 10,
+    "formCode": "1101",
+    "blueprintId": "eng12-blueprint-bn-2026-tt2",
+    "assessmentVersion": "1.0.0",
+    "resultReleasePolicy": "after_submit",
+    "sourceDocuments": [
+      {
+        "id": "page-1",
+        "label": "Trang 1",
+        "path": "exams/grade12/english/eng12-bn-2026-tt2/page-1.webp",
+        "kind": "exam_page",
+        "pageNumber": 1
+      },
+      {
+        "id": "page-2",
+        "label": "Trang 2",
+        "path": "exams/grade12/english/eng12-bn-2026-tt2/page-2.webp",
+        "kind": "exam_page",
+        "pageNumber": 2
+      },
+      {
+        "id": "page-3",
+        "label": "Trang 3",
+        "path": "exams/grade12/english/eng12-bn-2026-tt2/page-3.webp",
+        "kind": "exam_page",
+        "pageNumber": 3
+      },
+      {
+        "id": "page-4",
+        "label": "Trang 4",
+        "path": "exams/grade12/english/eng12-bn-2026-tt2/page-4.webp",
+        "kind": "exam_page",
+        "pageNumber": 4
+      }
+    ],
+    "instructions": [
+      "Đề thi thử Kỳ thi Tốt nghiệp THPT năm 2026 của Sở GD&ĐT Bắc Ninh – Mã đề 1101.",
+      "Gồm 40 câu trắc nghiệm (0,25 điểm/câu; tổng 10,0 điểm): Đọc hiểu, Đọc điền mệnh đề, Đọc điền quảng cáo/bài viết và Sắp xếp hội thoại/thư/đoạn văn.",
+      "Thời gian làm bài: 50 phút (không kể thời gian phát đề)."
+    ],
+    "questionIds": [
+      "eng12-bn-2026-tt2-q01",
+      "eng12-bn-2026-tt2-q02",
+      "eng12-bn-2026-tt2-q03",
+      "eng12-bn-2026-tt2-q04",
+      "eng12-bn-2026-tt2-q05",
+      "eng12-bn-2026-tt2-q06",
+      "eng12-bn-2026-tt2-q07",
+      "eng12-bn-2026-tt2-q08",
+      "eng12-bn-2026-tt2-q09",
+      "eng12-bn-2026-tt2-q10",
+      "eng12-bn-2026-tt2-q11",
+      "eng12-bn-2026-tt2-q12",
+      "eng12-bn-2026-tt2-q13",
+      "eng12-bn-2026-tt2-q14",
+      "eng12-bn-2026-tt2-q15",
+      "eng12-bn-2026-tt2-q16",
+      "eng12-bn-2026-tt2-q17",
+      "eng12-bn-2026-tt2-q18",
+      "eng12-bn-2026-tt2-q19",
+      "eng12-bn-2026-tt2-q20",
+      "eng12-bn-2026-tt2-q21",
+      "eng12-bn-2026-tt2-q22",
+      "eng12-bn-2026-tt2-q23",
+      "eng12-bn-2026-tt2-q24",
+      "eng12-bn-2026-tt2-q25",
+      "eng12-bn-2026-tt2-q26",
+      "eng12-bn-2026-tt2-q27",
+      "eng12-bn-2026-tt2-q28",
+      "eng12-bn-2026-tt2-q29",
+      "eng12-bn-2026-tt2-q30",
+      "eng12-bn-2026-tt2-q31",
+      "eng12-bn-2026-tt2-q32",
+      "eng12-bn-2026-tt2-q33",
+      "eng12-bn-2026-tt2-q34",
+      "eng12-bn-2026-tt2-q35",
+      "eng12-bn-2026-tt2-q36",
+      "eng12-bn-2026-tt2-q37",
+      "eng12-bn-2026-tt2-q38",
+      "eng12-bn-2026-tt2-q39",
+      "eng12-bn-2026-tt2-q40"
+    ],
+    "createdAt": "2026-12-30T10:20:00.000Z",
+    "dataSource": "r2",
+    "externalDataPath": "exams/grade12/english/eng12-bn-2026-tt2/exam.json"
+  },
+  "blueprint": {
+    "id": "eng12-blueprint-bn-2026-tt2",
+    "subjectId": "english",
+    "title": "Thi thử TN THPT 2026 – Sở GD&ĐT Bắc Ninh (2025–2026)",
+    "kind": "mock_graduation",
+    "focus": "mixed",
+    "duration": 50,
+    "totalPoints": 10,
+    "scopeTopicIds": [
+      "eng12-t03",
+      "eng12-t04",
+      "eng12-t05",
+      "eng12-t06",
+      "eng12-t09",
+      "eng12-t10"
+    ],
+    "topicWeights": {
+      "eng12-t04": 0.25,
+      "eng12-t09": 0.2,
+      "eng12-t10": 0.325,
+      "eng12-t05": 0.15,
+      "eng12-t03": 0.05,
+      "eng12-t06": 0.025
+    },
+    "outcomeIds": [],
+    "competencyWeights": {
+      "english_reading": 0.875,
+      "english_writing": 0.125
+    },
+    "difficultyWeights": {
+      "easy": 0.45,
+      "medium": 0.45,
+      "hard": 0.1
+    },
+    "sections": [
+      {
+        "id": "reading",
+        "title": "Đọc hiểu & Đọc điền (Reading & Cloze)",
+        "itemCount": 35,
+        "points": 8.75,
+        "responseType": "multiple_choice"
+      },
+      {
+        "id": "writing",
+        "title": "Sắp xếp hội thoại, thư & đoạn văn (Arrangement)",
+        "itemCount": 5,
+        "points": 1.25,
+        "responseType": "multiple_choice"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "eng12-bn-2026-tt2-q01",
+      "subjectId": "english",
+      "topicId": "eng12-t04",
+      "questionTypeId": "eng12-qt12",
+      "content": "According to paragraph 1, which of the following is **NOT** mentioned as an inevitable consequence of the vast population density in cities?",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Bắc Ninh",
+      "year": 2026,
+      "responseType": "single_choice",
+      "validatorType": "choice",
+      "points": 0.25,
+      "outcomeIds": [],
+      "competency": "english_reading",
+      "cognitiveLevel": "understanding",
+      "stimulus": {
+        "id": "eng12-bn-2026-tt2-stim-r1",
+        "title": "Passage 1 (Questions 1–10): Urban Life",
+        "content": "Urban life has always involved a balancing of opportunities and rewards against dangers and stress; its motivating force is, in the broadest sense, money. Opportunities to make money mean competition and competition is stressful; it is often at its most intense in the largest cities, where opportunities are greatest. The presence of huge numbers of people inevitably involves more conflict, more travelling, the overloading of public services and exposure to those **deviants** and criminals who are drawn to the rich pickings of great cities. Crime has always flourished in the relative anonymity of urban life, but today's ease of movement makes its control more difficult than ever; there is much evidence that its extent has a direct relationship to the size of communities. City dwellers may become trapped in their homes by the fear of crime around them.\n\nAs a defence against **these developments**, city dwellers tend to use various strategies to try and reduce the pressures upon themselves: contacts with other people are generally made brief and impersonal; doors are kept locked; telephone numbers may be ex-directory; journeys outside the home are usually hurried, rather than a source of pleasure. There are other strategies too which are positively harmful to the individual; for example, reducing awareness through drugs or alcohol. Furthermore, all these defensive forms of behaviour are harmful to society in general; they cause widespread loneliness and destroy the community’s concern for its members. **Lack of informal social contact and indifference to the misfortunes of others, if they are not personally known to oneself, are amongst the major causes of urban crime.**\n\nInner areas of cities tend to be abandoned by the more successful and left to those who have done badly in the competitive struggle or who belong to minority groups; these people are then geographically trapped because so much economic activity has migrated to the suburbs and beyond.\n\nPresent-day architecture and planning have enormously worsened the human problems of urban life. **[I]** Old-established neighbourhoods have been **ruthlessly** swept away, by both public and private organisations, usually to be replaced by huge, ugly, impersonal structures. **[II]** People have been forced to leave their familiar homes, usually to be rehoused in tower blocks which are drab, inconvenient, and fail to provide any setting for human interaction or support. **[III]** Instead, every effort should be made to conserve the human scale of the environment, and to retain familiar landmarks. **[IV]**\n\n(Adapted from: *Cambridge Proficiency Examination Practice 5*)"
+      },
+      "options": [
+        "A. Overburdening of public service systems",
+        "B. Increasing daily travel time",
+        "C. Increased levels of conflict among people",
+        "D. Higher incidence of mental health problems"
+      ],
+      "correctAnswer": "D",
+      "acceptedAnswers": [
+        "D",
+        "d"
+      ]
+    },
+    {
+      "id": "eng12-bn-2026-tt2-q02",
+      "subjectId": "english",
+      "topicId": "eng12-t04",
+      "questionTypeId": "eng12-qt12",
+      "content": "The word “**deviants**” in paragraph 1 is closest in meaning to ______.",
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "Bắc Ninh",
+      "year": 2026,
+      "responseType": "single_choice",
+      "validatorType": "choice",
+      "points": 0.25,
+      "outcomeIds": [],
+      "competency": "english_reading",
+      "cognitiveLevel": "understanding",
+      "stimulus": {
+        "id": "eng12-bn-2026-tt2-stim-r1",
+        "title": "Passage 1 (Questions 1–10): Urban Life",
+        "content": "Urban life has always involved a balancing of opportunities and rewards against dangers and stress; its motivating force is, in the broadest sense, money. Opportunities to make money mean competition and competition is stressful; it is often at its most intense in the largest cities, where opportunities are greatest. The presence of huge numbers of people inevitably involves more conflict, more travelling, the overloading of public services and exposure to those **deviants** and criminals who are drawn to the rich pickings of great cities. Crime has always flourished in the relative anonymity of urban life, but today's ease of movement makes its control more difficult than ever; there is much evidence that its extent has a direct relationship to the size of communities. City dwellers may become trapped in their homes by the fear of crime around them.\n\nAs a defence against **these developments**, city dwellers tend to use various strategies to try and reduce the pressures upon themselves: contacts with other people are generally made brief and impersonal; doors are kept locked; telephone numbers may be ex-directory; journeys outside the home are usually hurried, rather than a source of pleasure. There are other strategies too which are positively harmful to the individual; for example, reducing awareness through drugs or alcohol. Furthermore, all these defensive forms of behaviour are harmful to society in general; they cause widespread loneliness and destroy the community’s concern for its members. **Lack of informal social contact and indifference to the misfortunes of others, if they are not personally known to oneself, are amongst the major causes of urban crime.**\n\nInner areas of cities tend to be abandoned by the more successful and left to those who have done badly in the competitive struggle or who belong to minority groups; these people are then geographically trapped because so much economic activity has migrated to the suburbs and beyond.\n\nPresent-day architecture and planning have enormously worsened the human problems of urban life. **[I]** Old-established neighbourhoods have been **ruthlessly** swept away, by both public and private organisations, usually to be replaced by huge, ugly, impersonal structures. **[II]** People have been forced to leave their familiar homes, usually to be rehoused in tower blocks which are drab, inconvenient, and fail to provide any setting for human interaction or support. **[III]** Instead, every effort should be made to conserve the human scale of the environment, and to retain familiar landmarks. **[IV]**\n\n(Adapted from: *Cambridge Proficiency Examination Practice 5*)"
+      },
+      "options": [
+        "A. activists",
+        "B. strangers",
+        "C. offenders",
+        "D. outsiders"
+      ],
+      "correctAnswer": "C",
+      "acceptedAnswers": [
+        "C",
+        "c"
+      ]
+    },
+    {
+      "id": "eng12-bn-2026-tt2-q03",
+      "subjectId": "english",
+      "topicId": "eng12-t04",
+      "questionTypeId": "eng12-qt12",
+      "content": "Which of the following statements best summarizes paragraph 1?",
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "Bắc Ninh",
+      "year": 2026,
+      "responseType": "single_choice",
+      "validatorType": "choice",
+      "points": 0.25,
+      "outcomeIds": [],
+      "competency": "english_reading",
+      "cognitiveLevel": "understanding",
+      "stimulus": {
+        "id": "eng12-bn-2026-tt2-stim-r1",
+        "title": "Passage 1 (Questions 1–10): Urban Life",
+        "content": "Urban life has always involved a balancing of opportunities and rewards against dangers and stress; its motivating force is, in the broadest sense, money. Opportunities to make money mean competition and competition is stressful; it is often at its most intense in the largest cities, where opportunities are greatest. The presence of huge numbers of people inevitably involves more conflict, more travelling, the overloading of public services and exposure to those **deviants** and criminals who are drawn to the rich pickings of great cities. Crime has always flourished in the relative anonymity of urban life, but today's ease of movement makes its control more difficult than ever; there is much evidence that its extent has a direct relationship to the size of communities. City dwellers may become trapped in their homes by the fear of crime around them.\n\nAs a defence against **these developments**, city dwellers tend to use various strategies to try and reduce the pressures upon themselves: contacts with other people are generally made brief and impersonal; doors are kept locked; telephone numbers may be ex-directory; journeys outside the home are usually hurried, rather than a source of pleasure. There are other strategies too which are positively harmful to the individual; for example, reducing awareness through drugs or alcohol. Furthermore, all these defensive forms of behaviour are harmful to society in general; they cause widespread loneliness and destroy the community’s concern for its members. **Lack of informal social contact and indifference to the misfortunes of others, if they are not personally known to oneself, are amongst the major causes of urban crime.**\n\nInner areas of cities tend to be abandoned by the more successful and left to those who have done badly in the competitive struggle or who belong to minority groups; these people are then geographically trapped because so much economic activity has migrated to the suburbs and beyond.\n\nPresent-day architecture and planning have enormously worsened the human problems of urban life. **[I]** Old-established neighbourhoods have been **ruthlessly** swept away, by both public and private organisations, usually to be replaced by huge, ugly, impersonal structures. **[II]** People have been forced to leave their familiar homes, usually to be rehoused in tower blocks which are drab, inconvenient, and fail to provide any setting for human interaction or support. **[III]** Instead, every effort should be made to conserve the human scale of the environment, and to retain familiar landmarks. **[IV]**\n\n(Adapted from: *Cambridge Proficiency Examination Practice 5*)"
+      },
+      "options": [
+        "A. The growth of large cities increases crime and social strain due to today's ease of movement and overburdened services.",
+        "B. Urban life involves a tension between opportunities and pressures, largely shaped by financial motives and competition.",
+        "C. The main difficulty of city life lies in managing crime, which is intensified by the ease of movement and anonymity.",
+        "D. High population density in cities leads to competition, conflict, and stress among individuals seeking economic success."
+      ],
+      "correctAnswer": "B",
+      "acceptedAnswers": [
+        "B",
+        "b"
+      ]
+    },
+    {
+      "id": "eng12-bn-2026-tt2-q04",
+      "subjectId": "english",
+      "topicId": "eng12-t04",
+      "questionTypeId": "eng12-qt12",
+      "content": "In paragraph 2, the phrase “**these developments**” primarily refers to ______.",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Bắc Ninh",
+      "year": 2026,
+      "responseType": "single_choice",
+      "validatorType": "choice",
+      "points": 0.25,
+      "outcomeIds": [],
+      "competency": "english_reading",
+      "cognitiveLevel": "understanding",
+      "stimulus": {
+        "id": "eng12-bn-2026-tt2-stim-r1",
+        "title": "Passage 1 (Questions 1–10): Urban Life",
+        "content": "Urban life has always involved a balancing of opportunities and rewards against dangers and stress; its motivating force is, in the broadest sense, money. Opportunities to make money mean competition and competition is stressful; it is often at its most intense in the largest cities, where opportunities are greatest. The presence of huge numbers of people inevitably involves more conflict, more travelling, the overloading of public services and exposure to those **deviants** and criminals who are drawn to the rich pickings of great cities. Crime has always flourished in the relative anonymity of urban life, but today's ease of movement makes its control more difficult than ever; there is much evidence that its extent has a direct relationship to the size of communities. City dwellers may become trapped in their homes by the fear of crime around them.\n\nAs a defence against **these developments**, city dwellers tend to use various strategies to try and reduce the pressures upon themselves: contacts with other people are generally made brief and impersonal; doors are kept locked; telephone numbers may be ex-directory; journeys outside the home are usually hurried, rather than a source of pleasure. There are other strategies too which are positively harmful to the individual; for example, reducing awareness through drugs or alcohol. Furthermore, all these defensive forms of behaviour are harmful to society in general; they cause widespread loneliness and destroy the community’s concern for its members. **Lack of informal social contact and indifference to the misfortunes of others, if they are not personally known to oneself, are amongst the major causes of urban crime.**\n\nInner areas of cities tend to be abandoned by the more successful and left to those who have done badly in the competitive struggle or who belong to minority groups; these people are then geographically trapped because so much economic activity has migrated to the suburbs and beyond.\n\nPresent-day architecture and planning have enormously worsened the human problems of urban life. **[I]** Old-established neighbourhoods have been **ruthlessly** swept away, by both public and private organisations, usually to be replaced by huge, ugly, impersonal structures. **[II]** People have been forced to leave their familiar homes, usually to be rehoused in tower blocks which are drab, inconvenient, and fail to provide any setting for human interaction or support. **[III]** Instead, every effort should be made to conserve the human scale of the environment, and to retain familiar landmarks. **[IV]**\n\n(Adapted from: *Cambridge Proficiency Examination Practice 5*)"
+      },
+      "options": [
+        "A. urban chances, wealth, and rewards",
+        "B. city dwellers trapped in their homes",
+        "C. rising urban stress, crime, and fear",
+        "D. the rich pickings of great cities"
+      ],
+      "correctAnswer": "C",
+      "acceptedAnswers": [
+        "C",
+        "c"
+      ]
+    },
+    {
+      "id": "eng12-bn-2026-tt2-q05",
+      "subjectId": "english",
+      "topicId": "eng12-t04",
+      "questionTypeId": "eng12-qt12",
+      "content": "Which of the following best paraphrases the underlined sentence in paragraph 2?",
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "Bắc Ninh",
+      "year": 2026,
+      "responseType": "single_choice",
+      "validatorType": "choice",
+      "points": 0.25,
+      "outcomeIds": [],
+      "competency": "english_reading",
+      "cognitiveLevel": "understanding",
+      "stimulus": {
+        "id": "eng12-bn-2026-tt2-stim-r1",
+        "title": "Passage 1 (Questions 1–10): Urban Life",
+        "content": "Urban life has always involved a balancing of opportunities and rewards against dangers and stress; its motivating force is, in the broadest sense, money. Opportunities to make money mean competition and competition is stressful; it is often at its most intense in the largest cities, where opportunities are greatest. The presence of huge numbers of people inevitably involves more conflict, more travelling, the overloading of public services and exposure to those **deviants** and criminals who are drawn to the rich pickings of great cities. Crime has always flourished in the relative anonymity of urban life, but today's ease of movement makes its control more difficult than ever; there is much evidence that its extent has a direct relationship to the size of communities. City dwellers may become trapped in their homes by the fear of crime around them.\n\nAs a defence against **these developments**, city dwellers tend to use various strategies to try and reduce the pressures upon themselves: contacts with other people are generally made brief and impersonal; doors are kept locked; telephone numbers may be ex-directory; journeys outside the home are usually hurried, rather than a source of pleasure. There are other strategies too which are positively harmful to the individual; for example, reducing awareness through drugs or alcohol. Furthermore, all these defensive forms of behaviour are harmful to society in general; they cause widespread loneliness and destroy the community’s concern for its members. **Lack of informal social contact and indifference to the misfortunes of others, if they are not personally known to oneself, are amongst the major causes of urban crime.**\n\nInner areas of cities tend to be abandoned by the more successful and left to those who have done badly in the competitive struggle or who belong to minority groups; these people are then geographically trapped because so much economic activity has migrated to the suburbs and beyond.\n\nPresent-day architecture and planning have enormously worsened the human problems of urban life. **[I]** Old-established neighbourhoods have been **ruthlessly** swept away, by both public and private organisations, usually to be replaced by huge, ugly, impersonal structures. **[II]** People have been forced to leave their familiar homes, usually to be rehoused in tower blocks which are drab, inconvenient, and fail to provide any setting for human interaction or support. **[III]** Instead, every effort should be made to conserve the human scale of the environment, and to retain familiar landmarks. **[IV]**\n\n(Adapted from: *Cambridge Proficiency Examination Practice 5*)"
+      },
+      "options": [
+        "A. People who do not have personal acquaintances in the city are more likely to become victims of crime and misfortune.",
+        "B. Urban crime is primarily driven by the fact that city dwellers do not know how to help strangers who are in trouble.",
+        "C. The main cause of crime in urban areas is that residents are too busy to establish formal social contacts with their neighbors.",
+        "D. A significant factor in city crime is the absence of casual social interaction and a lack of concern for strangers' problems."
+      ],
+      "correctAnswer": "D",
+      "acceptedAnswers": [
+        "D",
+        "d"
+      ]
+    },
+    {
+      "id": "eng12-bn-2026-tt2-q06",
+      "subjectId": "english",
+      "topicId": "eng12-t04",
+      "questionTypeId": "eng12-qt12",
+      "content": "The word “**ruthlessly**” in paragraph 4 is OPPOSITE in meaning to ______.",
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "Bắc Ninh",
+      "year": 2026,
+      "responseType": "single_choice",
+      "validatorType": "choice",
+      "points": 0.25,
+      "outcomeIds": [],
+      "competency": "english_reading",
+      "cognitiveLevel": "understanding",
+      "stimulus": {
+        "id": "eng12-bn-2026-tt2-stim-r1",
+        "title": "Passage 1 (Questions 1–10): Urban Life",
+        "content": "Urban life has always involved a balancing of opportunities and rewards against dangers and stress; its motivating force is, in the broadest sense, money. Opportunities to make money mean competition and competition is stressful; it is often at its most intense in the largest cities, where opportunities are greatest. The presence of huge numbers of people inevitably involves more conflict, more travelling, the overloading of public services and exposure to those **deviants** and criminals who are drawn to the rich pickings of great cities. Crime has always flourished in the relative anonymity of urban life, but today's ease of movement makes its control more difficult than ever; there is much evidence that its extent has a direct relationship to the size of communities. City dwellers may become trapped in their homes by the fear of crime around them.\n\nAs a defence against **these developments**, city dwellers tend to use various strategies to try and reduce the pressures upon themselves: contacts with other people are generally made brief and impersonal; doors are kept locked; telephone numbers may be ex-directory; journeys outside the home are usually hurried, rather than a source of pleasure. There are other strategies too which are positively harmful to the individual; for example, reducing awareness through drugs or alcohol. Furthermore, all these defensive forms of behaviour are harmful to society in general; they cause widespread loneliness and destroy the community’s concern for its members. **Lack of informal social contact and indifference to the misfortunes of others, if they are not personally known to oneself, are amongst the major causes of urban crime.**\n\nInner areas of cities tend to be abandoned by the more successful and left to those who have done badly in the competitive struggle or who belong to minority groups; these people are then geographically trapped because so much economic activity has migrated to the suburbs and beyond.\n\nPresent-day architecture and planning have enormously worsened the human problems of urban life. **[I]** Old-established neighbourhoods have been **ruthlessly** swept away, by both public and private organisations, usually to be replaced by huge, ugly, impersonal structures. **[II]** People have been forced to leave their familiar homes, usually to be rehoused in tower blocks which are drab, inconvenient, and fail to provide any setting for human interaction or support. **[III]** Instead, every effort should be made to conserve the human scale of the environment, and to retain familiar landmarks. **[IV]**\n\n(Adapted from: *Cambridge Proficiency Examination Practice 5*)"
+      },
+      "options": [
+        "A. indifferently",
+        "B. efficiently",
+        "C. aggressively",
+        "D. compassionately"
+      ],
+      "correctAnswer": "D",
+      "acceptedAnswers": [
+        "D",
+        "d"
+      ]
+    },
+    {
+      "id": "eng12-bn-2026-tt2-q07",
+      "subjectId": "english",
+      "topicId": "eng12-t04",
+      "questionTypeId": "eng12-qt12",
+      "content": "Which of the following is **TRUE** according to the passage?",
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "Bắc Ninh",
+      "year": 2026,
+      "responseType": "single_choice",
+      "validatorType": "choice",
+      "points": 0.25,
+      "outcomeIds": [],
+      "competency": "english_reading",
+      "cognitiveLevel": "understanding",
+      "stimulus": {
+        "id": "eng12-bn-2026-tt2-stim-r1",
+        "title": "Passage 1 (Questions 1–10): Urban Life",
+        "content": "Urban life has always involved a balancing of opportunities and rewards against dangers and stress; its motivating force is, in the broadest sense, money. Opportunities to make money mean competition and competition is stressful; it is often at its most intense in the largest cities, where opportunities are greatest. The presence of huge numbers of people inevitably involves more conflict, more travelling, the overloading of public services and exposure to those **deviants** and criminals who are drawn to the rich pickings of great cities. Crime has always flourished in the relative anonymity of urban life, but today's ease of movement makes its control more difficult than ever; there is much evidence that its extent has a direct relationship to the size of communities. City dwellers may become trapped in their homes by the fear of crime around them.\n\nAs a defence against **these developments**, city dwellers tend to use various strategies to try and reduce the pressures upon themselves: contacts with other people are generally made brief and impersonal; doors are kept locked; telephone numbers may be ex-directory; journeys outside the home are usually hurried, rather than a source of pleasure. There are other strategies too which are positively harmful to the individual; for example, reducing awareness through drugs or alcohol. Furthermore, all these defensive forms of behaviour are harmful to society in general; they cause widespread loneliness and destroy the community’s concern for its members. **Lack of informal social contact and indifference to the misfortunes of others, if they are not personally known to oneself, are amongst the major causes of urban crime.**\n\nInner areas of cities tend to be abandoned by the more successful and left to those who have done badly in the competitive struggle or who belong to minority groups; these people are then geographically trapped because so much economic activity has migrated to the suburbs and beyond.\n\nPresent-day architecture and planning have enormously worsened the human problems of urban life. **[I]** Old-established neighbourhoods have been **ruthlessly** swept away, by both public and private organisations, usually to be replaced by huge, ugly, impersonal structures. **[II]** People have been forced to leave their familiar homes, usually to be rehoused in tower blocks which are drab, inconvenient, and fail to provide any setting for human interaction or support. **[III]** Instead, every effort should be made to conserve the human scale of the environment, and to retain familiar landmarks. **[IV]**\n\n(Adapted from: *Cambridge Proficiency Examination Practice 5*)"
+      },
+      "options": [
+        "A. Old neighbourhoods were improved and replaced by large modern buildings that strengthened community interaction and support.",
+        "B. There might be little or no significant correlation between the scale of a community and the scope of criminal activity within it.",
+        "C. Urban residents often adopt impersonal behaviours that contribute to greater psychological pressure and decreased social isolation.",
+        "D. The more affluent move out of inner-city areas, leaving poorer groups confined to places where economic activity has shifted to the suburbs."
+      ],
+      "correctAnswer": "D",
+      "acceptedAnswers": [
+        "D",
+        "d"
+      ]
+    },
+    {
+      "id": "eng12-bn-2026-tt2-q08",
+      "subjectId": "english",
+      "topicId": "eng12-t04",
+      "questionTypeId": "eng12-qt12",
+      "content": "Where in the paragraph 4 does the following sentence best fit?\n**This destruction of established social structures is the worst possible approach to the difficulties of living in a town or city.**",
+      "difficulty": "hard",
+      "sourceType": "official_exam",
+      "province": "Bắc Ninh",
+      "year": 2026,
+      "responseType": "single_choice",
+      "validatorType": "choice",
+      "points": 0.25,
+      "outcomeIds": [],
+      "competency": "english_reading",
+      "cognitiveLevel": "application",
+      "stimulus": {
+        "id": "eng12-bn-2026-tt2-stim-r1",
+        "title": "Passage 1 (Questions 1–10): Urban Life",
+        "content": "Urban life has always involved a balancing of opportunities and rewards against dangers and stress; its motivating force is, in the broadest sense, money. Opportunities to make money mean competition and competition is stressful; it is often at its most intense in the largest cities, where opportunities are greatest. The presence of huge numbers of people inevitably involves more conflict, more travelling, the overloading of public services and exposure to those **deviants** and criminals who are drawn to the rich pickings of great cities. Crime has always flourished in the relative anonymity of urban life, but today's ease of movement makes its control more difficult than ever; there is much evidence that its extent has a direct relationship to the size of communities. City dwellers may become trapped in their homes by the fear of crime around them.\n\nAs a defence against **these developments**, city dwellers tend to use various strategies to try and reduce the pressures upon themselves: contacts with other people are generally made brief and impersonal; doors are kept locked; telephone numbers may be ex-directory; journeys outside the home are usually hurried, rather than a source of pleasure. There are other strategies too which are positively harmful to the individual; for example, reducing awareness through drugs or alcohol. Furthermore, all these defensive forms of behaviour are harmful to society in general; they cause widespread loneliness and destroy the community’s concern for its members. **Lack of informal social contact and indifference to the misfortunes of others, if they are not personally known to oneself, are amongst the major causes of urban crime.**\n\nInner areas of cities tend to be abandoned by the more successful and left to those who have done badly in the competitive struggle or who belong to minority groups; these people are then geographically trapped because so much economic activity has migrated to the suburbs and beyond.\n\nPresent-day architecture and planning have enormously worsened the human problems of urban life. **[I]** Old-established neighbourhoods have been **ruthlessly** swept away, by both public and private organisations, usually to be replaced by huge, ugly, impersonal structures. **[II]** People have been forced to leave their familiar homes, usually to be rehoused in tower blocks which are drab, inconvenient, and fail to provide any setting for human interaction or support. **[III]** Instead, every effort should be made to conserve the human scale of the environment, and to retain familiar landmarks. **[IV]**\n\n(Adapted from: *Cambridge Proficiency Examination Practice 5*)"
+      },
+      "options": [
+        "A. [I]",
+        "B. [III]",
+        "C. [II]",
+        "D. [IV]"
+      ],
+      "correctAnswer": "B",
+      "acceptedAnswers": [
+        "B",
+        "b"
+      ]
+    },
+    {
+      "id": "eng12-bn-2026-tt2-q09",
+      "subjectId": "english",
+      "topicId": "eng12-t04",
+      "questionTypeId": "eng12-qt12",
+      "content": "Which of the following can be inferred from the passage?",
+      "difficulty": "hard",
+      "sourceType": "official_exam",
+      "province": "Bắc Ninh",
+      "year": 2026,
+      "responseType": "single_choice",
+      "validatorType": "choice",
+      "points": 0.25,
+      "outcomeIds": [],
+      "competency": "english_reading",
+      "cognitiveLevel": "application",
+      "stimulus": {
+        "id": "eng12-bn-2026-tt2-stim-r1",
+        "title": "Passage 1 (Questions 1–10): Urban Life",
+        "content": "Urban life has always involved a balancing of opportunities and rewards against dangers and stress; its motivating force is, in the broadest sense, money. Opportunities to make money mean competition and competition is stressful; it is often at its most intense in the largest cities, where opportunities are greatest. The presence of huge numbers of people inevitably involves more conflict, more travelling, the overloading of public services and exposure to those **deviants** and criminals who are drawn to the rich pickings of great cities. Crime has always flourished in the relative anonymity of urban life, but today's ease of movement makes its control more difficult than ever; there is much evidence that its extent has a direct relationship to the size of communities. City dwellers may become trapped in their homes by the fear of crime around them.\n\nAs a defence against **these developments**, city dwellers tend to use various strategies to try and reduce the pressures upon themselves: contacts with other people are generally made brief and impersonal; doors are kept locked; telephone numbers may be ex-directory; journeys outside the home are usually hurried, rather than a source of pleasure. There are other strategies too which are positively harmful to the individual; for example, reducing awareness through drugs or alcohol. Furthermore, all these defensive forms of behaviour are harmful to society in general; they cause widespread loneliness and destroy the community’s concern for its members. **Lack of informal social contact and indifference to the misfortunes of others, if they are not personally known to oneself, are amongst the major causes of urban crime.**\n\nInner areas of cities tend to be abandoned by the more successful and left to those who have done badly in the competitive struggle or who belong to minority groups; these people are then geographically trapped because so much economic activity has migrated to the suburbs and beyond.\n\nPresent-day architecture and planning have enormously worsened the human problems of urban life. **[I]** Old-established neighbourhoods have been **ruthlessly** swept away, by both public and private organisations, usually to be replaced by huge, ugly, impersonal structures. **[II]** People have been forced to leave their familiar homes, usually to be rehoused in tower blocks which are drab, inconvenient, and fail to provide any setting for human interaction or support. **[III]** Instead, every effort should be made to conserve the human scale of the environment, and to retain familiar landmarks. **[IV]**\n\n(Adapted from: *Cambridge Proficiency Examination Practice 5*)"
+      },
+      "options": [
+        "A. Expanding economic activity beyond city centres would likely reduce inequality and improve social conditions for disadvantaged urban populations.",
+        "B. Preserving aspects of traditional urban environments could play a role in mitigating certain social and psychological problems in cities.",
+        "C. Efforts to strengthen social cohesion in cities may be limited in effectiveness only if underlying structural and environmental issues remain unaddressed.",
+        "D. Measures aimed at reducing crime are unlikely to succeed unless individuals alter their defensive behaviours and increase social interaction."
+      ],
+      "correctAnswer": "B",
+      "acceptedAnswers": [
+        "B",
+        "b"
+      ]
+    },
+    {
+      "id": "eng12-bn-2026-tt2-q10",
+      "subjectId": "english",
+      "topicId": "eng12-t04",
+      "questionTypeId": "eng12-qt12",
+      "content": "Which of the following best summarises the passage?",
+      "difficulty": "hard",
+      "sourceType": "official_exam",
+      "province": "Bắc Ninh",
+      "year": 2026,
+      "responseType": "single_choice",
+      "validatorType": "choice",
+      "points": 0.25,
+      "outcomeIds": [],
+      "competency": "english_reading",
+      "cognitiveLevel": "application",
+      "stimulus": {
+        "id": "eng12-bn-2026-tt2-stim-r1",
+        "title": "Passage 1 (Questions 1–10): Urban Life",
+        "content": "Urban life has always involved a balancing of opportunities and rewards against dangers and stress; its motivating force is, in the broadest sense, money. Opportunities to make money mean competition and competition is stressful; it is often at its most intense in the largest cities, where opportunities are greatest. The presence of huge numbers of people inevitably involves more conflict, more travelling, the overloading of public services and exposure to those **deviants** and criminals who are drawn to the rich pickings of great cities. Crime has always flourished in the relative anonymity of urban life, but today's ease of movement makes its control more difficult than ever; there is much evidence that its extent has a direct relationship to the size of communities. City dwellers may become trapped in their homes by the fear of crime around them.\n\nAs a defence against **these developments**, city dwellers tend to use various strategies to try and reduce the pressures upon themselves: contacts with other people are generally made brief and impersonal; doors are kept locked; telephone numbers may be ex-directory; journeys outside the home are usually hurried, rather than a source of pleasure. There are other strategies too which are positively harmful to the individual; for example, reducing awareness through drugs or alcohol. Furthermore, all these defensive forms of behaviour are harmful to society in general; they cause widespread loneliness and destroy the community’s concern for its members. **Lack of informal social contact and indifference to the misfortunes of others, if they are not personally known to oneself, are amongst the major causes of urban crime.**\n\nInner areas of cities tend to be abandoned by the more successful and left to those who have done badly in the competitive struggle or who belong to minority groups; these people are then geographically trapped because so much economic activity has migrated to the suburbs and beyond.\n\nPresent-day architecture and planning have enormously worsened the human problems of urban life. **[I]** Old-established neighbourhoods have been **ruthlessly** swept away, by both public and private organisations, usually to be replaced by huge, ugly, impersonal structures. **[II]** People have been forced to leave their familiar homes, usually to be rehoused in tower blocks which are drab, inconvenient, and fail to provide any setting for human interaction or support. **[III]** Instead, every effort should be made to conserve the human scale of the environment, and to retain familiar landmarks. **[IV]**\n\n(Adapted from: *Cambridge Proficiency Examination Practice 5*)"
+      },
+      "options": [
+        "A. Urban life provides economic wealth but causes social conflict and individual fear, while modern planning fails to support human interaction and prevent widespread community crime.",
+        "B. Urban life offers financial rewards but creates individual stress and social isolation, which are further worsened by poor architectural planning and rising criminal activities.",
+        "C. Financial motives in cities lead to social strain, which is exacerbated by flawed architectural design and defensive behaviors that undermine community structures.",
+        "D. The inherent stresses and dangers of urban life, exacerbated by individual coping mechanisms and flawed urban development, lead to societal breakdown and increased crime."
+      ],
+      "correctAnswer": "D",
+      "acceptedAnswers": [
+        "D",
+        "d"
+      ]
+    },
+    {
+      "id": "eng12-bn-2026-tt2-q11",
+      "subjectId": "english",
+      "topicId": "eng12-t09",
+      "questionTypeId": "eng12-qt27",
+      "content": "The word “**equipping**” in paragraph 1 is closest in meaning to ______.",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Bắc Ninh",
+      "year": 2026,
+      "responseType": "single_choice",
+      "validatorType": "choice",
+      "points": 0.25,
+      "outcomeIds": [],
+      "competency": "english_reading",
+      "cognitiveLevel": "understanding",
+      "stimulus": {
+        "id": "eng12-bn-2026-tt2-stim-r2",
+        "title": "Passage 2 (Questions 11–18): Exam-Obsessed Schools Leave Youth Unprepared for Work",
+        "content": "**Exam-Obsessed Schools Leave Youth Unprepared for Work**\n\nAn “exam-obsessed” school system is leaving young people fundamentally unprepared for the workforce, according to Alan Milburn. The former cabinet minister, currently leading a government-commissioned review into young people and work, argues that the current model is “brilliant at sorting young people by academic ability” but “poor at **equipping** them for adult life.” Milburn’s intervention highlights a growing disconnect between classroom priorities and the demands of a fast-changing labour market, where employers frequently report that school leavers are simply not work-ready.\n\nNew YouGov polling of over 1,000 teachers reinforces this concern, with 74% stating there is too much emphasis on passing exams. Furthermore, 73% of educators believe there is **insufficient** focus on developing essential “soft skills” or preparing pupils for employment. The data reveals a troubling trend: six in ten teachers say young people’s soft skills have worsened over the past five years, while 66% believe overall readiness for work has declined. **This** serves as a “gauntlet” to policymakers to bridge the gap between academic standards and employability.\n\n**Milburn insists that high educational standards and real-world skills are not competing priorities.** Instead, he advocates for a curriculum fostering the attributes young people need to succeed - communication and collaboration skills, agility and creativity alongside formal qualifications. Teachers largely support this shift, with 98% backing universal careers advice and 92% supporting vocational pathways before age 16. There is a clear consensus that the system must provide alternative routes for those who struggle under the current high-stakes testing regime without lowering overall standards.\n\nThe review comes as official statistics show nearly 1 million 16- to 24-year-olds are not in education, employment, or training (Neet). Milburn warns that a system judged more on exam results than student destinations will face increasing scrutiny. To reverse the rise in youth inactivity, he calls for stronger links with employers and expanded access to meaningful work experience, asserting that government ambition must be matched by “action at scale” to ensure long-term economic and social success.\n\n(Adapted from: https://www.theguardian.com)"
+      },
+      "options": [
+        "A. challenging",
+        "B. providing",
+        "C. modifying",
+        "D. neglecting"
+      ],
+      "correctAnswer": "B",
+      "acceptedAnswers": [
+        "B",
+        "b"
+      ]
+    },
+    {
+      "id": "eng12-bn-2026-tt2-q12",
+      "subjectId": "english",
+      "topicId": "eng12-t09",
+      "questionTypeId": "eng12-qt27",
+      "content": "The word “**insufficient**” in paragraph 2 is OPPOSITE in meaning to ______.",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Bắc Ninh",
+      "year": 2026,
+      "responseType": "single_choice",
+      "validatorType": "choice",
+      "points": 0.25,
+      "outcomeIds": [],
+      "competency": "english_reading",
+      "cognitiveLevel": "understanding",
+      "stimulus": {
+        "id": "eng12-bn-2026-tt2-stim-r2",
+        "title": "Passage 2 (Questions 11–18): Exam-Obsessed Schools Leave Youth Unprepared for Work",
+        "content": "**Exam-Obsessed Schools Leave Youth Unprepared for Work**\n\nAn “exam-obsessed” school system is leaving young people fundamentally unprepared for the workforce, according to Alan Milburn. The former cabinet minister, currently leading a government-commissioned review into young people and work, argues that the current model is “brilliant at sorting young people by academic ability” but “poor at **equipping** them for adult life.” Milburn’s intervention highlights a growing disconnect between classroom priorities and the demands of a fast-changing labour market, where employers frequently report that school leavers are simply not work-ready.\n\nNew YouGov polling of over 1,000 teachers reinforces this concern, with 74% stating there is too much emphasis on passing exams. Furthermore, 73% of educators believe there is **insufficient** focus on developing essential “soft skills” or preparing pupils for employment. The data reveals a troubling trend: six in ten teachers say young people’s soft skills have worsened over the past five years, while 66% believe overall readiness for work has declined. **This** serves as a “gauntlet” to policymakers to bridge the gap between academic standards and employability.\n\n**Milburn insists that high educational standards and real-world skills are not competing priorities.** Instead, he advocates for a curriculum fostering the attributes young people need to succeed - communication and collaboration skills, agility and creativity alongside formal qualifications. Teachers largely support this shift, with 98% backing universal careers advice and 92% supporting vocational pathways before age 16. There is a clear consensus that the system must provide alternative routes for those who struggle under the current high-stakes testing regime without lowering overall standards.\n\nThe review comes as official statistics show nearly 1 million 16- to 24-year-olds are not in education, employment, or training (Neet). Milburn warns that a system judged more on exam results than student destinations will face increasing scrutiny. To reverse the rise in youth inactivity, he calls for stronger links with employers and expanded access to meaningful work experience, asserting that government ambition must be matched by “action at scale” to ensure long-term economic and social success.\n\n(Adapted from: https://www.theguardian.com)"
+      },
+      "options": [
+        "A. complete",
+        "B. deficient",
+        "C. inadequate",
+        "D. ample"
+      ],
+      "correctAnswer": "D",
+      "acceptedAnswers": [
+        "D",
+        "d"
+      ]
+    },
+    {
+      "id": "eng12-bn-2026-tt2-q13",
+      "subjectId": "english",
+      "topicId": "eng12-t09",
+      "questionTypeId": "eng12-qt27",
+      "content": "The word “**This**” in paragraph 2 refers to ______.",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Bắc Ninh",
+      "year": 2026,
+      "responseType": "single_choice",
+      "validatorType": "choice",
+      "points": 0.25,
+      "outcomeIds": [],
+      "competency": "english_reading",
+      "cognitiveLevel": "understanding",
+      "stimulus": {
+        "id": "eng12-bn-2026-tt2-stim-r2",
+        "title": "Passage 2 (Questions 11–18): Exam-Obsessed Schools Leave Youth Unprepared for Work",
+        "content": "**Exam-Obsessed Schools Leave Youth Unprepared for Work**\n\nAn “exam-obsessed” school system is leaving young people fundamentally unprepared for the workforce, according to Alan Milburn. The former cabinet minister, currently leading a government-commissioned review into young people and work, argues that the current model is “brilliant at sorting young people by academic ability” but “poor at **equipping** them for adult life.” Milburn’s intervention highlights a growing disconnect between classroom priorities and the demands of a fast-changing labour market, where employers frequently report that school leavers are simply not work-ready.\n\nNew YouGov polling of over 1,000 teachers reinforces this concern, with 74% stating there is too much emphasis on passing exams. Furthermore, 73% of educators believe there is **insufficient** focus on developing essential “soft skills” or preparing pupils for employment. The data reveals a troubling trend: six in ten teachers say young people’s soft skills have worsened over the past five years, while 66% believe overall readiness for work has declined. **This** serves as a “gauntlet” to policymakers to bridge the gap between academic standards and employability.\n\n**Milburn insists that high educational standards and real-world skills are not competing priorities.** Instead, he advocates for a curriculum fostering the attributes young people need to succeed - communication and collaboration skills, agility and creativity alongside formal qualifications. Teachers largely support this shift, with 98% backing universal careers advice and 92% supporting vocational pathways before age 16. There is a clear consensus that the system must provide alternative routes for those who struggle under the current high-stakes testing regime without lowering overall standards.\n\nThe review comes as official statistics show nearly 1 million 16- to 24-year-olds are not in education, employment, or training (Neet). Milburn warns that a system judged more on exam results than student destinations will face increasing scrutiny. To reverse the rise in youth inactivity, he calls for stronger links with employers and expanded access to meaningful work experience, asserting that government ambition must be matched by “action at scale” to ensure long-term economic and social success.\n\n(Adapted from: https://www.theguardian.com)"
+      },
+      "options": [
+        "A. the excessive emphasis on passing exams in the current school system",
+        "B. the YouGov polling results involving over 1,000 teachers nationwide",
+        "C. the declining trend in soft skills and overall work readiness among youth",
+        "D. the perceived lack of sufficient focus on developing essential soft skills"
+      ],
+      "correctAnswer": "C",
+      "acceptedAnswers": [
+        "C",
+        "c"
+      ]
+    },
+    {
+      "id": "eng12-bn-2026-tt2-q14",
+      "subjectId": "english",
+      "topicId": "eng12-t09",
+      "questionTypeId": "eng12-qt27",
+      "content": "Which of the following best paraphrases the underlined sentence in paragraph 3?",
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "Bắc Ninh",
+      "year": 2026,
+      "responseType": "single_choice",
+      "validatorType": "choice",
+      "points": 0.25,
+      "outcomeIds": [],
+      "competency": "english_reading",
+      "cognitiveLevel": "understanding",
+      "stimulus": {
+        "id": "eng12-bn-2026-tt2-stim-r2",
+        "title": "Passage 2 (Questions 11–18): Exam-Obsessed Schools Leave Youth Unprepared for Work",
+        "content": "**Exam-Obsessed Schools Leave Youth Unprepared for Work**\n\nAn “exam-obsessed” school system is leaving young people fundamentally unprepared for the workforce, according to Alan Milburn. The former cabinet minister, currently leading a government-commissioned review into young people and work, argues that the current model is “brilliant at sorting young people by academic ability” but “poor at **equipping** them for adult life.” Milburn’s intervention highlights a growing disconnect between classroom priorities and the demands of a fast-changing labour market, where employers frequently report that school leavers are simply not work-ready.\n\nNew YouGov polling of over 1,000 teachers reinforces this concern, with 74% stating there is too much emphasis on passing exams. Furthermore, 73% of educators believe there is **insufficient** focus on developing essential “soft skills” or preparing pupils for employment. The data reveals a troubling trend: six in ten teachers say young people’s soft skills have worsened over the past five years, while 66% believe overall readiness for work has declined. **This** serves as a “gauntlet” to policymakers to bridge the gap between academic standards and employability.\n\n**Milburn insists that high educational standards and real-world skills are not competing priorities.** Instead, he advocates for a curriculum fostering the attributes young people need to succeed - communication and collaboration skills, agility and creativity alongside formal qualifications. Teachers largely support this shift, with 98% backing universal careers advice and 92% supporting vocational pathways before age 16. There is a clear consensus that the system must provide alternative routes for those who struggle under the current high-stakes testing regime without lowering overall standards.\n\nThe review comes as official statistics show nearly 1 million 16- to 24-year-olds are not in education, employment, or training (Neet). Milburn warns that a system judged more on exam results than student destinations will face increasing scrutiny. To reverse the rise in youth inactivity, he calls for stronger links with employers and expanded access to meaningful work experience, asserting that government ambition must be matched by “action at scale” to ensure long-term economic and social success.\n\n(Adapted from: https://www.theguardian.com)"
+      },
+      "options": [
+        "A. Milburn suggests that real-world skills should be prioritized over maintaining high educational standards.",
+        "B. Milburn believes that academic excellence and practical abilities should be treated as separate goals.",
+        "C. Milburn thinks that achieving high educational standards makes it impossible to develop real-world skills.",
+        "D. Milburn argues that high educational standards and real-world skills can and should be pursued together."
+      ],
+      "correctAnswer": "D",
+      "acceptedAnswers": [
+        "D",
+        "d"
+      ]
+    },
+    {
+      "id": "eng12-bn-2026-tt2-q15",
+      "subjectId": "english",
+      "topicId": "eng12-t09",
+      "questionTypeId": "eng12-qt27",
+      "content": "Which of the following qualities is **NOT** identified in the passage as a key attribute for young people’s success?",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Bắc Ninh",
+      "year": 2026,
+      "responseType": "single_choice",
+      "validatorType": "choice",
+      "points": 0.25,
+      "outcomeIds": [],
+      "competency": "english_reading",
+      "cognitiveLevel": "understanding",
+      "stimulus": {
+        "id": "eng12-bn-2026-tt2-stim-r2",
+        "title": "Passage 2 (Questions 11–18): Exam-Obsessed Schools Leave Youth Unprepared for Work",
+        "content": "**Exam-Obsessed Schools Leave Youth Unprepared for Work**\n\nAn “exam-obsessed” school system is leaving young people fundamentally unprepared for the workforce, according to Alan Milburn. The former cabinet minister, currently leading a government-commissioned review into young people and work, argues that the current model is “brilliant at sorting young people by academic ability” but “poor at **equipping** them for adult life.” Milburn’s intervention highlights a growing disconnect between classroom priorities and the demands of a fast-changing labour market, where employers frequently report that school leavers are simply not work-ready.\n\nNew YouGov polling of over 1,000 teachers reinforces this concern, with 74% stating there is too much emphasis on passing exams. Furthermore, 73% of educators believe there is **insufficient** focus on developing essential “soft skills” or preparing pupils for employment. The data reveals a troubling trend: six in ten teachers say young people’s soft skills have worsened over the past five years, while 66% believe overall readiness for work has declined. **This** serves as a “gauntlet” to policymakers to bridge the gap between academic standards and employability.\n\n**Milburn insists that high educational standards and real-world skills are not competing priorities.** Instead, he advocates for a curriculum fostering the attributes young people need to succeed - communication and collaboration skills, agility and creativity alongside formal qualifications. Teachers largely support this shift, with 98% backing universal careers advice and 92% supporting vocational pathways before age 16. There is a clear consensus that the system must provide alternative routes for those who struggle under the current high-stakes testing regime without lowering overall standards.\n\nThe review comes as official statistics show nearly 1 million 16- to 24-year-olds are not in education, employment, or training (Neet). Milburn warns that a system judged more on exam results than student destinations will face increasing scrutiny. To reverse the rise in youth inactivity, he calls for stronger links with employers and expanded access to meaningful work experience, asserting that government ambition must be matched by “action at scale” to ensure long-term economic and social success.\n\n(Adapted from: https://www.theguardian.com)"
+      },
+      "options": [
+        "A. leadership",
+        "B. flexibility",
+        "C. creativity",
+        "D. teamwork"
+      ],
+      "correctAnswer": "A",
+      "acceptedAnswers": [
+        "A",
+        "a"
+      ]
+    },
+    {
+      "id": "eng12-bn-2026-tt2-q16",
+      "subjectId": "english",
+      "topicId": "eng12-t09",
+      "questionTypeId": "eng12-qt27",
+      "content": "Which of the following is **NOT TRUE** according to the passage?",
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "Bắc Ninh",
+      "year": 2026,
+      "responseType": "single_choice",
+      "validatorType": "choice",
+      "points": 0.25,
+      "outcomeIds": [],
+      "competency": "english_reading",
+      "cognitiveLevel": "understanding",
+      "stimulus": {
+        "id": "eng12-bn-2026-tt2-stim-r2",
+        "title": "Passage 2 (Questions 11–18): Exam-Obsessed Schools Leave Youth Unprepared for Work",
+        "content": "**Exam-Obsessed Schools Leave Youth Unprepared for Work**\n\nAn “exam-obsessed” school system is leaving young people fundamentally unprepared for the workforce, according to Alan Milburn. The former cabinet minister, currently leading a government-commissioned review into young people and work, argues that the current model is “brilliant at sorting young people by academic ability” but “poor at **equipping** them for adult life.” Milburn’s intervention highlights a growing disconnect between classroom priorities and the demands of a fast-changing labour market, where employers frequently report that school leavers are simply not work-ready.\n\nNew YouGov polling of over 1,000 teachers reinforces this concern, with 74% stating there is too much emphasis on passing exams. Furthermore, 73% of educators believe there is **insufficient** focus on developing essential “soft skills” or preparing pupils for employment. The data reveals a troubling trend: six in ten teachers say young people’s soft skills have worsened over the past five years, while 66% believe overall readiness for work has declined. **This** serves as a “gauntlet” to policymakers to bridge the gap between academic standards and employability.\n\n**Milburn insists that high educational standards and real-world skills are not competing priorities.** Instead, he advocates for a curriculum fostering the attributes young people need to succeed - communication and collaboration skills, agility and creativity alongside formal qualifications. Teachers largely support this shift, with 98% backing universal careers advice and 92% supporting vocational pathways before age 16. There is a clear consensus that the system must provide alternative routes for those who struggle under the current high-stakes testing regime without lowering overall standards.\n\nThe review comes as official statistics show nearly 1 million 16- to 24-year-olds are not in education, employment, or training (Neet). Milburn warns that a system judged more on exam results than student destinations will face increasing scrutiny. To reverse the rise in youth inactivity, he calls for stronger links with employers and expanded access to meaningful work experience, asserting that government ambition must be matched by “action at scale” to ensure long-term economic and social success.\n\n(Adapted from: https://www.theguardian.com)"
+      },
+      "options": [
+        "A. Wide agreement favors creating alternative paths for struggling students while maintaining rigorous academic standards.",
+        "B. The number of young people not in education, employment, or training is currently approximately one million.",
+        "C. The government's goals require large-scale action to secure lasting economic and social prosperity.",
+        "D. Milburn suggests classroom priorities are already well aligned with labour market expectations and student outcomes."
+      ],
+      "correctAnswer": "D",
+      "acceptedAnswers": [
+        "D",
+        "d"
+      ]
+    },
+    {
+      "id": "eng12-bn-2026-tt2-q17",
+      "subjectId": "english",
+      "topicId": "eng12-t09",
+      "questionTypeId": "eng12-qt27",
+      "content": "Which paragraph presents data used to support concerns about exam overemphasis?",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Bắc Ninh",
+      "year": 2026,
+      "responseType": "single_choice",
+      "validatorType": "choice",
+      "points": 0.25,
+      "outcomeIds": [],
+      "competency": "english_reading",
+      "cognitiveLevel": "recognition",
+      "stimulus": {
+        "id": "eng12-bn-2026-tt2-stim-r2",
+        "title": "Passage 2 (Questions 11–18): Exam-Obsessed Schools Leave Youth Unprepared for Work",
+        "content": "**Exam-Obsessed Schools Leave Youth Unprepared for Work**\n\nAn “exam-obsessed” school system is leaving young people fundamentally unprepared for the workforce, according to Alan Milburn. The former cabinet minister, currently leading a government-commissioned review into young people and work, argues that the current model is “brilliant at sorting young people by academic ability” but “poor at **equipping** them for adult life.” Milburn’s intervention highlights a growing disconnect between classroom priorities and the demands of a fast-changing labour market, where employers frequently report that school leavers are simply not work-ready.\n\nNew YouGov polling of over 1,000 teachers reinforces this concern, with 74% stating there is too much emphasis on passing exams. Furthermore, 73% of educators believe there is **insufficient** focus on developing essential “soft skills” or preparing pupils for employment. The data reveals a troubling trend: six in ten teachers say young people’s soft skills have worsened over the past five years, while 66% believe overall readiness for work has declined. **This** serves as a “gauntlet” to policymakers to bridge the gap between academic standards and employability.\n\n**Milburn insists that high educational standards and real-world skills are not competing priorities.** Instead, he advocates for a curriculum fostering the attributes young people need to succeed - communication and collaboration skills, agility and creativity alongside formal qualifications. Teachers largely support this shift, with 98% backing universal careers advice and 92% supporting vocational pathways before age 16. There is a clear consensus that the system must provide alternative routes for those who struggle under the current high-stakes testing regime without lowering overall standards.\n\nThe review comes as official statistics show nearly 1 million 16- to 24-year-olds are not in education, employment, or training (Neet). Milburn warns that a system judged more on exam results than student destinations will face increasing scrutiny. To reverse the rise in youth inactivity, he calls for stronger links with employers and expanded access to meaningful work experience, asserting that government ambition must be matched by “action at scale” to ensure long-term economic and social success.\n\n(Adapted from: https://www.theguardian.com)"
+      },
+      "options": [
+        "A. Paragraph 4",
+        "B. Paragraph 3",
+        "C. Paragraph 1",
+        "D. Paragraph 2"
+      ],
+      "correctAnswer": "D",
+      "acceptedAnswers": [
+        "D",
+        "d"
+      ]
+    },
+    {
+      "id": "eng12-bn-2026-tt2-q18",
+      "subjectId": "english",
+      "topicId": "eng12-t09",
+      "questionTypeId": "eng12-qt27",
+      "content": "In which paragraph does the writer mention the measures to counter the upward trend in youth disengagement?",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Bắc Ninh",
+      "year": 2026,
+      "responseType": "single_choice",
+      "validatorType": "choice",
+      "points": 0.25,
+      "outcomeIds": [],
+      "competency": "english_reading",
+      "cognitiveLevel": "recognition",
+      "stimulus": {
+        "id": "eng12-bn-2026-tt2-stim-r2",
+        "title": "Passage 2 (Questions 11–18): Exam-Obsessed Schools Leave Youth Unprepared for Work",
+        "content": "**Exam-Obsessed Schools Leave Youth Unprepared for Work**\n\nAn “exam-obsessed” school system is leaving young people fundamentally unprepared for the workforce, according to Alan Milburn. The former cabinet minister, currently leading a government-commissioned review into young people and work, argues that the current model is “brilliant at sorting young people by academic ability” but “poor at **equipping** them for adult life.” Milburn’s intervention highlights a growing disconnect between classroom priorities and the demands of a fast-changing labour market, where employers frequently report that school leavers are simply not work-ready.\n\nNew YouGov polling of over 1,000 teachers reinforces this concern, with 74% stating there is too much emphasis on passing exams. Furthermore, 73% of educators believe there is **insufficient** focus on developing essential “soft skills” or preparing pupils for employment. The data reveals a troubling trend: six in ten teachers say young people’s soft skills have worsened over the past five years, while 66% believe overall readiness for work has declined. **This** serves as a “gauntlet” to policymakers to bridge the gap between academic standards and employability.\n\n**Milburn insists that high educational standards and real-world skills are not competing priorities.** Instead, he advocates for a curriculum fostering the attributes young people need to succeed - communication and collaboration skills, agility and creativity alongside formal qualifications. Teachers largely support this shift, with 98% backing universal careers advice and 92% supporting vocational pathways before age 16. There is a clear consensus that the system must provide alternative routes for those who struggle under the current high-stakes testing regime without lowering overall standards.\n\nThe review comes as official statistics show nearly 1 million 16- to 24-year-olds are not in education, employment, or training (Neet). Milburn warns that a system judged more on exam results than student destinations will face increasing scrutiny. To reverse the rise in youth inactivity, he calls for stronger links with employers and expanded access to meaningful work experience, asserting that government ambition must be matched by “action at scale” to ensure long-term economic and social success.\n\n(Adapted from: https://www.theguardian.com)"
+      },
+      "options": [
+        "A. Paragraph 4",
+        "B. Paragraph 1",
+        "C. Paragraph 3",
+        "D. Paragraph 2"
+      ],
+      "correctAnswer": "A",
+      "acceptedAnswers": [
+        "A",
+        "a"
+      ]
+    },
+    {
+      "id": "eng12-bn-2026-tt2-q19",
+      "subjectId": "english",
+      "topicId": "eng12-t10",
+      "questionTypeId": "eng12-qt30",
+      "content": "Choose the option that best fits blank **(19)**.",
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "Bắc Ninh",
+      "year": 2026,
+      "responseType": "single_choice",
+      "validatorType": "choice",
+      "points": 0.25,
+      "outcomeIds": [],
+      "competency": "english_reading",
+      "cognitiveLevel": "understanding",
+      "stimulus": {
+        "id": "eng12-bn-2026-tt2-stim-r3",
+        "title": "Passage 3 (Questions 19–23): Growth Mindset and Deliberate Practice",
+        "content": "Many students assume that mathematical ability is inherited — that people either possess a natural talent for math or they do not. (19) ______. Over time, students who achieve the most success tend to be those who consistently put in effort, rather than those with the highest intelligence. For these learners, perseverance, rather than innate talent, (20) ______.\n\nIn her book *Mindset: The New Psychology of Success*, (21) ______. Building on this idea, she argues that a student’s mindset strongly influences how they respond to challenges. Those with a “fixed mindset” tend to believe their abilities are limited, so they often give up when faced with difficulty. In contrast, students with a “growth mindset” view challenges as opportunities to develop their skills. They understand that intelligence can be improved through practice and experience, and are therefore more willing to persist.\n\nA similar idea is presented by Geoff Colvin in *Talent Is Overrated*. He emphasizes the importance of “deliberate practice,” (22) ______. Although natural talent may provide an initial advantage, it is long-term dedication that ultimately leads to success. As one teacher notes, it is uncommon for a hardworking student to fail. Developing the right mindset is therefore essential. When students believe in their ability to improve and are encouraged to work consistently, (23) ______.\n\n(Adapted from: *TOEFL Reading Comprehension*)"
+      },
+      "options": [
+        "A. However, recent research suggests that inborn ability may be less important than is often believed",
+        "B. In addition, schools should provide more structured support for students who struggle with mathematics",
+        "C. For example, many educators have long believed that mathematical talent is fixed at birth",
+        "D. As a result, intelligence has always been considered the most decisive factor in academic success"
+      ],
+      "correctAnswer": "A",
+      "acceptedAnswers": [
+        "A",
+        "a"
+      ]
+    },
+    {
+      "id": "eng12-bn-2026-tt2-q20",
+      "subjectId": "english",
+      "topicId": "eng12-t10",
+      "questionTypeId": "eng12-qt30",
+      "content": "Choose the option that best fits blank **(20)**.",
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "Bắc Ninh",
+      "year": 2026,
+      "responseType": "single_choice",
+      "validatorType": "choice",
+      "points": 0.25,
+      "outcomeIds": [],
+      "competency": "english_reading",
+      "cognitiveLevel": "understanding",
+      "stimulus": {
+        "id": "eng12-bn-2026-tt2-stim-r3",
+        "title": "Passage 3 (Questions 19–23): Growth Mindset and Deliberate Practice",
+        "content": "Many students assume that mathematical ability is inherited — that people either possess a natural talent for math or they do not. (19) ______. Over time, students who achieve the most success tend to be those who consistently put in effort, rather than those with the highest intelligence. For these learners, perseverance, rather than innate talent, (20) ______.\n\nIn her book *Mindset: The New Psychology of Success*, (21) ______. Building on this idea, she argues that a student’s mindset strongly influences how they respond to challenges. Those with a “fixed mindset” tend to believe their abilities are limited, so they often give up when faced with difficulty. In contrast, students with a “growth mindset” view challenges as opportunities to develop their skills. They understand that intelligence can be improved through practice and experience, and are therefore more willing to persist.\n\nA similar idea is presented by Geoff Colvin in *Talent Is Overrated*. He emphasizes the importance of “deliberate practice,” (22) ______. Although natural talent may provide an initial advantage, it is long-term dedication that ultimately leads to success. As one teacher notes, it is uncommon for a hardworking student to fail. Developing the right mindset is therefore essential. When students believe in their ability to improve and are encouraged to work consistently, (23) ______.\n\n(Adapted from: *TOEFL Reading Comprehension*)"
+      },
+      "options": [
+        "A. tends to be far less important than intelligence in achieving success",
+        "B. is often regarded as a natural ability that cannot be easily developed",
+        "C. reflects the level of natural intelligence that students are born with",
+        "D. plays a central role in achieving long-term academic success"
+      ],
+      "correctAnswer": "D",
+      "acceptedAnswers": [
+        "D",
+        "d"
+      ]
+    },
+    {
+      "id": "eng12-bn-2026-tt2-q21",
+      "subjectId": "english",
+      "topicId": "eng12-t10",
+      "questionTypeId": "eng12-qt29",
+      "content": "Choose the option that best fits blank **(21)**.",
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "Bắc Ninh",
+      "year": 2026,
+      "responseType": "single_choice",
+      "validatorType": "choice",
+      "points": 0.25,
+      "outcomeIds": [],
+      "competency": "english_reading",
+      "cognitiveLevel": "application",
+      "stimulus": {
+        "id": "eng12-bn-2026-tt2-stim-r3",
+        "title": "Passage 3 (Questions 19–23): Growth Mindset and Deliberate Practice",
+        "content": "Many students assume that mathematical ability is inherited — that people either possess a natural talent for math or they do not. (19) ______. Over time, students who achieve the most success tend to be those who consistently put in effort, rather than those with the highest intelligence. For these learners, perseverance, rather than innate talent, (20) ______.\n\nIn her book *Mindset: The New Psychology of Success*, (21) ______. Building on this idea, she argues that a student’s mindset strongly influences how they respond to challenges. Those with a “fixed mindset” tend to believe their abilities are limited, so they often give up when faced with difficulty. In contrast, students with a “growth mindset” view challenges as opportunities to develop their skills. They understand that intelligence can be improved through practice and experience, and are therefore more willing to persist.\n\nA similar idea is presented by Geoff Colvin in *Talent Is Overrated*. He emphasizes the importance of “deliberate practice,” (22) ______. Although natural talent may provide an initial advantage, it is long-term dedication that ultimately leads to success. As one teacher notes, it is uncommon for a hardworking student to fail. Developing the right mindset is therefore essential. When students believe in their ability to improve and are encouraged to work consistently, (23) ______.\n\n(Adapted from: *TOEFL Reading Comprehension*)"
+      },
+      "options": [
+        "A. Carol Dweck introduces the idea that individuals’ beliefs about ability can shape their learning outcomes",
+        "B. That individuals’ beliefs about ability can shape their learning outcomes are the idea by Carol Dweck",
+        "C. Introducing the idea that individuals’ beliefs about ability can shape their learning outcomes is by Carol Dweck",
+        "D. The idea by Carol Dweck that individuals’ beliefs about ability can shape their learning outcomes are introduced"
+      ],
+      "correctAnswer": "A",
+      "acceptedAnswers": [
+        "A",
+        "a"
+      ]
+    },
+    {
+      "id": "eng12-bn-2026-tt2-q22",
+      "subjectId": "english",
+      "topicId": "eng12-t10",
+      "questionTypeId": "eng12-qt29",
+      "content": "Choose the option that best fits blank **(22)**.",
+      "difficulty": "hard",
+      "sourceType": "official_exam",
+      "province": "Bắc Ninh",
+      "year": 2026,
+      "responseType": "single_choice",
+      "validatorType": "choice",
+      "points": 0.25,
+      "outcomeIds": [],
+      "competency": "english_reading",
+      "cognitiveLevel": "application",
+      "stimulus": {
+        "id": "eng12-bn-2026-tt2-stim-r3",
+        "title": "Passage 3 (Questions 19–23): Growth Mindset and Deliberate Practice",
+        "content": "Many students assume that mathematical ability is inherited — that people either possess a natural talent for math or they do not. (19) ______. Over time, students who achieve the most success tend to be those who consistently put in effort, rather than those with the highest intelligence. For these learners, perseverance, rather than innate talent, (20) ______.\n\nIn her book *Mindset: The New Psychology of Success*, (21) ______. Building on this idea, she argues that a student’s mindset strongly influences how they respond to challenges. Those with a “fixed mindset” tend to believe their abilities are limited, so they often give up when faced with difficulty. In contrast, students with a “growth mindset” view challenges as opportunities to develop their skills. They understand that intelligence can be improved through practice and experience, and are therefore more willing to persist.\n\nA similar idea is presented by Geoff Colvin in *Talent Is Overrated*. He emphasizes the importance of “deliberate practice,” (22) ______. Although natural talent may provide an initial advantage, it is long-term dedication that ultimately leads to success. As one teacher notes, it is uncommon for a hardworking student to fail. Developing the right mindset is therefore essential. When students believe in their ability to improve and are encouraged to work consistently, (23) ______.\n\n(Adapted from: *TOEFL Reading Comprehension*)"
+      },
+      "options": [
+        "A. whose focused and sustained effort helps to improve performance over time",
+        "B. involved in focused and sustained effort to improve performance effectively",
+        "C. which involves focused and sustained effort to improve performance",
+        "D. which involves focused and sustained effort, improving performance over time"
+      ],
+      "correctAnswer": "C",
+      "acceptedAnswers": [
+        "C",
+        "c"
+      ]
+    },
+    {
+      "id": "eng12-bn-2026-tt2-q23",
+      "subjectId": "english",
+      "topicId": "eng12-t10",
+      "questionTypeId": "eng12-qt30",
+      "content": "Choose the option that best fits blank **(23)**.",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Bắc Ninh",
+      "year": 2026,
+      "responseType": "single_choice",
+      "validatorType": "choice",
+      "points": 0.25,
+      "outcomeIds": [],
+      "competency": "english_reading",
+      "cognitiveLevel": "understanding",
+      "stimulus": {
+        "id": "eng12-bn-2026-tt2-stim-r3",
+        "title": "Passage 3 (Questions 19–23): Growth Mindset and Deliberate Practice",
+        "content": "Many students assume that mathematical ability is inherited — that people either possess a natural talent for math or they do not. (19) ______. Over time, students who achieve the most success tend to be those who consistently put in effort, rather than those with the highest intelligence. For these learners, perseverance, rather than innate talent, (20) ______.\n\nIn her book *Mindset: The New Psychology of Success*, (21) ______. Building on this idea, she argues that a student’s mindset strongly influences how they respond to challenges. Those with a “fixed mindset” tend to believe their abilities are limited, so they often give up when faced with difficulty. In contrast, students with a “growth mindset” view challenges as opportunities to develop their skills. They understand that intelligence can be improved through practice and experience, and are therefore more willing to persist.\n\nA similar idea is presented by Geoff Colvin in *Talent Is Overrated*. He emphasizes the importance of “deliberate practice,” (22) ______. Although natural talent may provide an initial advantage, it is long-term dedication that ultimately leads to success. As one teacher notes, it is uncommon for a hardworking student to fail. Developing the right mindset is therefore essential. When students believe in their ability to improve and are encouraged to work consistently, (23) ______.\n\n(Adapted from: *TOEFL Reading Comprehension*)"
+      },
+      "options": [
+        "A. they stand a slim chance of overcoming challenges and achieving their full potential",
+        "B. they are more likely to overcome challenges and achieve their full potential",
+        "C. the likelihood of overcoming challenges and achieving their full potential is greatly diminished",
+        "D. overcoming challenges and achieving their full potential seems increasingly unlikely"
+      ],
+      "correctAnswer": "B",
+      "acceptedAnswers": [
+        "B",
+        "b"
+      ]
+    },
+    {
+      "id": "eng12-bn-2026-tt2-q24",
+      "subjectId": "english",
+      "topicId": "eng12-t05",
+      "questionTypeId": "eng12-qt13",
+      "content": "Choose the option that best fits blank **(24)**.",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Bắc Ninh",
+      "year": 2026,
+      "responseType": "single_choice",
+      "validatorType": "choice",
+      "points": 0.25,
+      "outcomeIds": [],
+      "competency": "english_reading",
+      "cognitiveLevel": "recognition",
+      "stimulus": {
+        "id": "eng12-bn-2026-tt2-stim-r4",
+        "title": "Advertisement (Questions 24–29): Join Our Creative Team",
+        "content": "**🚀 JOIN OUR CREATIVE TEAM 🚀**\n\n“Are you prepared to dedicate yourself to working collaboratively with a team of like-minded professionals? Are you (24) ______ to apply your education, experience, and creativity in a meaningful way? If so, this opportunity may be exactly what you are looking for. Karning Creative Designs is currently undergoing expansion, and with our continued success comes your opportunity.\n\nKarning Creative Designs was established ten years ago as a (25) ______ set up in the home of our current CEO and founder, Shirin Navani. Now situated in a modern loft in downtown Hollinson, our company currently employs 25 full-time staff members. We are presently seeking designers and artists (26) ______ to work effectively in a fast-paced, collaborative setting. The ideal candidate should demonstrate a strong ability to work closely (27) ______ colleagues while maintaining exceptional standards of quality.\n\nAt Karning, you will have valuable opportunities to interact with clients and (28) ______ business contacts. If you would prefer (29) ______ independently rather than work in large groups while still contributing to a cohesive team, this position could be an excellent fit for you. If you’re ready to join us, contact Salvador Tomassin at 608-555-0144. Apply by March 31.\n\n(Adapted from: *TOEIC ETS actual tests 2025*)"
+      },
+      "options": [
+        "A. exciting",
+        "B. fascinating",
+        "C. willing",
+        "D. stimulating"
+      ],
+      "correctAnswer": "C",
+      "acceptedAnswers": [
+        "C",
+        "c"
+      ]
+    },
+    {
+      "id": "eng12-bn-2026-tt2-q25",
+      "subjectId": "english",
+      "topicId": "eng12-t05",
+      "questionTypeId": "eng12-qt14",
+      "content": "Choose the option that best fits blank **(25)**.",
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "Bắc Ninh",
+      "year": 2026,
+      "responseType": "single_choice",
+      "validatorType": "choice",
+      "points": 0.25,
+      "outcomeIds": [],
+      "competency": "english_reading",
+      "cognitiveLevel": "application",
+      "stimulus": {
+        "id": "eng12-bn-2026-tt2-stim-r4",
+        "title": "Advertisement (Questions 24–29): Join Our Creative Team",
+        "content": "**🚀 JOIN OUR CREATIVE TEAM 🚀**\n\n“Are you prepared to dedicate yourself to working collaboratively with a team of like-minded professionals? Are you (24) ______ to apply your education, experience, and creativity in a meaningful way? If so, this opportunity may be exactly what you are looking for. Karning Creative Designs is currently undergoing expansion, and with our continued success comes your opportunity.\n\nKarning Creative Designs was established ten years ago as a (25) ______ set up in the home of our current CEO and founder, Shirin Navani. Now situated in a modern loft in downtown Hollinson, our company currently employs 25 full-time staff members. We are presently seeking designers and artists (26) ______ to work effectively in a fast-paced, collaborative setting. The ideal candidate should demonstrate a strong ability to work closely (27) ______ colleagues while maintaining exceptional standards of quality.\n\nAt Karning, you will have valuable opportunities to interact with clients and (28) ______ business contacts. If you would prefer (29) ______ independently rather than work in large groups while still contributing to a cohesive team, this position could be an excellent fit for you. If you’re ready to join us, contact Salvador Tomassin at 608-555-0144. Apply by March 31.\n\n(Adapted from: *TOEIC ETS actual tests 2025*)"
+      },
+      "options": [
+        "A. operation two-person",
+        "B. two-person operation",
+        "C. operation two persons",
+        "D. two persons operation"
+      ],
+      "correctAnswer": "B",
+      "acceptedAnswers": [
+        "B",
+        "b"
+      ]
+    },
+    {
+      "id": "eng12-bn-2026-tt2-q26",
+      "subjectId": "english",
+      "topicId": "eng12-t05",
+      "questionTypeId": "eng12-qt14",
+      "content": "Choose the option that best fits blank **(26)**.",
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "Bắc Ninh",
+      "year": 2026,
+      "responseType": "single_choice",
+      "validatorType": "choice",
+      "points": 0.25,
+      "outcomeIds": [],
+      "competency": "english_reading",
+      "cognitiveLevel": "application",
+      "stimulus": {
+        "id": "eng12-bn-2026-tt2-stim-r4",
+        "title": "Advertisement (Questions 24–29): Join Our Creative Team",
+        "content": "**🚀 JOIN OUR CREATIVE TEAM 🚀**\n\n“Are you prepared to dedicate yourself to working collaboratively with a team of like-minded professionals? Are you (24) ______ to apply your education, experience, and creativity in a meaningful way? If so, this opportunity may be exactly what you are looking for. Karning Creative Designs is currently undergoing expansion, and with our continued success comes your opportunity.\n\nKarning Creative Designs was established ten years ago as a (25) ______ set up in the home of our current CEO and founder, Shirin Navani. Now situated in a modern loft in downtown Hollinson, our company currently employs 25 full-time staff members. We are presently seeking designers and artists (26) ______ to work effectively in a fast-paced, collaborative setting. The ideal candidate should demonstrate a strong ability to work closely (27) ______ colleagues while maintaining exceptional standards of quality.\n\nAt Karning, you will have valuable opportunities to interact with clients and (28) ______ business contacts. If you would prefer (29) ______ independently rather than work in large groups while still contributing to a cohesive team, this position could be an excellent fit for you. If you’re ready to join us, contact Salvador Tomassin at 608-555-0144. Apply by March 31.\n\n(Adapted from: *TOEIC ETS actual tests 2025*)"
+      },
+      "options": [
+        "A. being qualified",
+        "B. who is qualified",
+        "C. qualifying",
+        "D. qualified"
+      ],
+      "correctAnswer": "D",
+      "acceptedAnswers": [
+        "D",
+        "d"
+      ]
+    },
+    {
+      "id": "eng12-bn-2026-tt2-q27",
+      "subjectId": "english",
+      "topicId": "eng12-t05",
+      "questionTypeId": "eng12-qt14",
+      "content": "Choose the option that best fits blank **(27)**.",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Bắc Ninh",
+      "year": 2026,
+      "responseType": "single_choice",
+      "validatorType": "choice",
+      "points": 0.25,
+      "outcomeIds": [],
+      "competency": "english_reading",
+      "cognitiveLevel": "recognition",
+      "stimulus": {
+        "id": "eng12-bn-2026-tt2-stim-r4",
+        "title": "Advertisement (Questions 24–29): Join Our Creative Team",
+        "content": "**🚀 JOIN OUR CREATIVE TEAM 🚀**\n\n“Are you prepared to dedicate yourself to working collaboratively with a team of like-minded professionals? Are you (24) ______ to apply your education, experience, and creativity in a meaningful way? If so, this opportunity may be exactly what you are looking for. Karning Creative Designs is currently undergoing expansion, and with our continued success comes your opportunity.\n\nKarning Creative Designs was established ten years ago as a (25) ______ set up in the home of our current CEO and founder, Shirin Navani. Now situated in a modern loft in downtown Hollinson, our company currently employs 25 full-time staff members. We are presently seeking designers and artists (26) ______ to work effectively in a fast-paced, collaborative setting. The ideal candidate should demonstrate a strong ability to work closely (27) ______ colleagues while maintaining exceptional standards of quality.\n\nAt Karning, you will have valuable opportunities to interact with clients and (28) ______ business contacts. If you would prefer (29) ______ independently rather than work in large groups while still contributing to a cohesive team, this position could be an excellent fit for you. If you’re ready to join us, contact Salvador Tomassin at 608-555-0144. Apply by March 31.\n\n(Adapted from: *TOEIC ETS actual tests 2025*)"
+      },
+      "options": [
+        "A. as",
+        "B. with",
+        "C. for",
+        "D. on"
+      ],
+      "correctAnswer": "B",
+      "acceptedAnswers": [
+        "B",
+        "b"
+      ]
+    },
+    {
+      "id": "eng12-bn-2026-tt2-q28",
+      "subjectId": "english",
+      "topicId": "eng12-t05",
+      "questionTypeId": "eng12-qt13",
+      "content": "Choose the option that best fits blank **(28)**.",
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "Bắc Ninh",
+      "year": 2026,
+      "responseType": "single_choice",
+      "validatorType": "choice",
+      "points": 0.25,
+      "outcomeIds": [],
+      "competency": "english_reading",
+      "cognitiveLevel": "understanding",
+      "stimulus": {
+        "id": "eng12-bn-2026-tt2-stim-r4",
+        "title": "Advertisement (Questions 24–29): Join Our Creative Team",
+        "content": "**🚀 JOIN OUR CREATIVE TEAM 🚀**\n\n“Are you prepared to dedicate yourself to working collaboratively with a team of like-minded professionals? Are you (24) ______ to apply your education, experience, and creativity in a meaningful way? If so, this opportunity may be exactly what you are looking for. Karning Creative Designs is currently undergoing expansion, and with our continued success comes your opportunity.\n\nKarning Creative Designs was established ten years ago as a (25) ______ set up in the home of our current CEO and founder, Shirin Navani. Now situated in a modern loft in downtown Hollinson, our company currently employs 25 full-time staff members. We are presently seeking designers and artists (26) ______ to work effectively in a fast-paced, collaborative setting. The ideal candidate should demonstrate a strong ability to work closely (27) ______ colleagues while maintaining exceptional standards of quality.\n\nAt Karning, you will have valuable opportunities to interact with clients and (28) ______ business contacts. If you would prefer (29) ______ independently rather than work in large groups while still contributing to a cohesive team, this position could be an excellent fit for you. If you’re ready to join us, contact Salvador Tomassin at 608-555-0144. Apply by March 31.\n\n(Adapted from: *TOEIC ETS actual tests 2025*)"
+      },
+      "options": [
+        "A. take",
+        "B. lose",
+        "C. make",
+        "D. hold"
+      ],
+      "correctAnswer": "C",
+      "acceptedAnswers": [
+        "C",
+        "c"
+      ]
+    },
+    {
+      "id": "eng12-bn-2026-tt2-q29",
+      "subjectId": "english",
+      "topicId": "eng12-t05",
+      "questionTypeId": "eng12-qt14",
+      "content": "Choose the option that best fits blank **(29)**.",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Bắc Ninh",
+      "year": 2026,
+      "responseType": "single_choice",
+      "validatorType": "choice",
+      "points": 0.25,
+      "outcomeIds": [],
+      "competency": "english_reading",
+      "cognitiveLevel": "recognition",
+      "stimulus": {
+        "id": "eng12-bn-2026-tt2-stim-r4",
+        "title": "Advertisement (Questions 24–29): Join Our Creative Team",
+        "content": "**🚀 JOIN OUR CREATIVE TEAM 🚀**\n\n“Are you prepared to dedicate yourself to working collaboratively with a team of like-minded professionals? Are you (24) ______ to apply your education, experience, and creativity in a meaningful way? If so, this opportunity may be exactly what you are looking for. Karning Creative Designs is currently undergoing expansion, and with our continued success comes your opportunity.\n\nKarning Creative Designs was established ten years ago as a (25) ______ set up in the home of our current CEO and founder, Shirin Navani. Now situated in a modern loft in downtown Hollinson, our company currently employs 25 full-time staff members. We are presently seeking designers and artists (26) ______ to work effectively in a fast-paced, collaborative setting. The ideal candidate should demonstrate a strong ability to work closely (27) ______ colleagues while maintaining exceptional standards of quality.\n\nAt Karning, you will have valuable opportunities to interact with clients and (28) ______ business contacts. If you would prefer (29) ______ independently rather than work in large groups while still contributing to a cohesive team, this position could be an excellent fit for you. If you’re ready to join us, contact Salvador Tomassin at 608-555-0144. Apply by March 31.\n\n(Adapted from: *TOEIC ETS actual tests 2025*)"
+      },
+      "options": [
+        "A. working",
+        "B. to work",
+        "C. to working",
+        "D. work"
+      ],
+      "correctAnswer": "B",
+      "acceptedAnswers": [
+        "B",
+        "b"
+      ]
+    },
+    {
+      "id": "eng12-bn-2026-tt2-q30",
+      "subjectId": "english",
+      "topicId": "eng12-t10",
+      "questionTypeId": "eng12-qt29",
+      "content": "Choose the option that best fits blank **(30)**.",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Bắc Ninh",
+      "year": 2026,
+      "responseType": "single_choice",
+      "validatorType": "choice",
+      "points": 0.25,
+      "outcomeIds": [],
+      "competency": "english_reading",
+      "cognitiveLevel": "recognition",
+      "stimulus": {
+        "id": "eng12-bn-2026-tt2-stim-r5",
+        "title": "Article (Questions 30–35): Embrace Imperfection and Stop Pleasing Everyone",
+        "content": "**Embrace Imperfection and Stop Pleasing Everyone**\n\nMany people feel pressure to stay busy, satisfy others, and complete too (30) ______ tasks each day. However, some readers have discovered that doing less can improve both happiness and well-being. By reducing unnecessary (31) ______, they have gained more time, energy, and peace of mind.\n\nOne important lesson is to stop trying to please everyone. Accepting short (32) ______ of discomfort and allowing (33) ______ to solve their own problems can protect emotional energy. Another is to accept that things do not need to be perfect. For instance, choosing a suitable travel plan quickly instead of searching endlessly can save time and reduce stress.\n\nPeople can also (34) ______ phone calls instead of sending constant messages. Planning regular downtime, taking short breaks, and focusing on one important task at a time may also make life easier. Doing less does not mean achieving less. (35) ______, it can help people live more calmly, clearly, and effectively.\n\n(Adapted from: https://www.theguardian.com)"
+      },
+      "options": [
+        "A. many",
+        "B. few",
+        "C. little",
+        "D. much"
+      ],
+      "correctAnswer": "A",
+      "acceptedAnswers": [
+        "A",
+        "a"
+      ]
+    },
+    {
+      "id": "eng12-bn-2026-tt2-q31",
+      "subjectId": "english",
+      "topicId": "eng12-t10",
+      "questionTypeId": "eng12-qt28",
+      "content": "Choose the option that best fits blank **(31)**.",
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "Bắc Ninh",
+      "year": 2026,
+      "responseType": "single_choice",
+      "validatorType": "choice",
+      "points": 0.25,
+      "outcomeIds": [],
+      "competency": "english_reading",
+      "cognitiveLevel": "understanding",
+      "stimulus": {
+        "id": "eng12-bn-2026-tt2-stim-r5",
+        "title": "Article (Questions 30–35): Embrace Imperfection and Stop Pleasing Everyone",
+        "content": "**Embrace Imperfection and Stop Pleasing Everyone**\n\nMany people feel pressure to stay busy, satisfy others, and complete too (30) ______ tasks each day. However, some readers have discovered that doing less can improve both happiness and well-being. By reducing unnecessary (31) ______, they have gained more time, energy, and peace of mind.\n\nOne important lesson is to stop trying to please everyone. Accepting short (32) ______ of discomfort and allowing (33) ______ to solve their own problems can protect emotional energy. Another is to accept that things do not need to be perfect. For instance, choosing a suitable travel plan quickly instead of searching endlessly can save time and reduce stress.\n\nPeople can also (34) ______ phone calls instead of sending constant messages. Planning regular downtime, taking short breaks, and focusing on one important task at a time may also make life easier. Doing less does not mean achieving less. (35) ______, it can help people live more calmly, clearly, and effectively.\n\n(Adapted from: https://www.theguardian.com)"
+      },
+      "options": [
+        "A. appeals",
+        "B. standards",
+        "C. demands",
+        "D. impulses"
+      ],
+      "correctAnswer": "C",
+      "acceptedAnswers": [
+        "C",
+        "c"
+      ]
+    },
+    {
+      "id": "eng12-bn-2026-tt2-q32",
+      "subjectId": "english",
+      "topicId": "eng12-t10",
+      "questionTypeId": "eng12-qt28",
+      "content": "Choose the option that best fits blank **(32)**.",
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "Bắc Ninh",
+      "year": 2026,
+      "responseType": "single_choice",
+      "validatorType": "choice",
+      "points": 0.25,
+      "outcomeIds": [],
+      "competency": "english_reading",
+      "cognitiveLevel": "understanding",
+      "stimulus": {
+        "id": "eng12-bn-2026-tt2-stim-r5",
+        "title": "Article (Questions 30–35): Embrace Imperfection and Stop Pleasing Everyone",
+        "content": "**Embrace Imperfection and Stop Pleasing Everyone**\n\nMany people feel pressure to stay busy, satisfy others, and complete too (30) ______ tasks each day. However, some readers have discovered that doing less can improve both happiness and well-being. By reducing unnecessary (31) ______, they have gained more time, energy, and peace of mind.\n\nOne important lesson is to stop trying to please everyone. Accepting short (32) ______ of discomfort and allowing (33) ______ to solve their own problems can protect emotional energy. Another is to accept that things do not need to be perfect. For instance, choosing a suitable travel plan quickly instead of searching endlessly can save time and reduce stress.\n\nPeople can also (34) ______ phone calls instead of sending constant messages. Planning regular downtime, taking short breaks, and focusing on one important task at a time may also make life easier. Doing less does not mean achieving less. (35) ______, it can help people live more calmly, clearly, and effectively.\n\n(Adapted from: https://www.theguardian.com)"
+      },
+      "options": [
+        "A. stages",
+        "B. levels",
+        "C. moments",
+        "D. intervals"
+      ],
+      "correctAnswer": "C",
+      "acceptedAnswers": [
+        "C",
+        "c"
+      ]
+    },
+    {
+      "id": "eng12-bn-2026-tt2-q33",
+      "subjectId": "english",
+      "topicId": "eng12-t10",
+      "questionTypeId": "eng12-qt29",
+      "content": "Choose the option that best fits blank **(33)**.",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Bắc Ninh",
+      "year": 2026,
+      "responseType": "single_choice",
+      "validatorType": "choice",
+      "points": 0.25,
+      "outcomeIds": [],
+      "competency": "english_reading",
+      "cognitiveLevel": "recognition",
+      "stimulus": {
+        "id": "eng12-bn-2026-tt2-stim-r5",
+        "title": "Article (Questions 30–35): Embrace Imperfection and Stop Pleasing Everyone",
+        "content": "**Embrace Imperfection and Stop Pleasing Everyone**\n\nMany people feel pressure to stay busy, satisfy others, and complete too (30) ______ tasks each day. However, some readers have discovered that doing less can improve both happiness and well-being. By reducing unnecessary (31) ______, they have gained more time, energy, and peace of mind.\n\nOne important lesson is to stop trying to please everyone. Accepting short (32) ______ of discomfort and allowing (33) ______ to solve their own problems can protect emotional energy. Another is to accept that things do not need to be perfect. For instance, choosing a suitable travel plan quickly instead of searching endlessly can save time and reduce stress.\n\nPeople can also (34) ______ phone calls instead of sending constant messages. Planning regular downtime, taking short breaks, and focusing on one important task at a time may also make life easier. Doing less does not mean achieving less. (35) ______, it can help people live more calmly, clearly, and effectively.\n\n(Adapted from: https://www.theguardian.com)"
+      },
+      "options": [
+        "A. the others",
+        "B. other",
+        "C. others",
+        "D. another"
+      ],
+      "correctAnswer": "C",
+      "acceptedAnswers": [
+        "C",
+        "c"
+      ]
+    },
+    {
+      "id": "eng12-bn-2026-tt2-q34",
+      "subjectId": "english",
+      "topicId": "eng12-t10",
+      "questionTypeId": "eng12-qt28",
+      "content": "Choose the option that best fits blank **(34)**.",
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "Bắc Ninh",
+      "year": 2026,
+      "responseType": "single_choice",
+      "validatorType": "choice",
+      "points": 0.25,
+      "outcomeIds": [],
+      "competency": "english_reading",
+      "cognitiveLevel": "understanding",
+      "stimulus": {
+        "id": "eng12-bn-2026-tt2-stim-r5",
+        "title": "Article (Questions 30–35): Embrace Imperfection and Stop Pleasing Everyone",
+        "content": "**Embrace Imperfection and Stop Pleasing Everyone**\n\nMany people feel pressure to stay busy, satisfy others, and complete too (30) ______ tasks each day. However, some readers have discovered that doing less can improve both happiness and well-being. By reducing unnecessary (31) ______, they have gained more time, energy, and peace of mind.\n\nOne important lesson is to stop trying to please everyone. Accepting short (32) ______ of discomfort and allowing (33) ______ to solve their own problems can protect emotional energy. Another is to accept that things do not need to be perfect. For instance, choosing a suitable travel plan quickly instead of searching endlessly can save time and reduce stress.\n\nPeople can also (34) ______ phone calls instead of sending constant messages. Planning regular downtime, taking short breaks, and focusing on one important task at a time may also make life easier. Doing less does not mean achieving less. (35) ______, it can help people live more calmly, clearly, and effectively.\n\n(Adapted from: https://www.theguardian.com)"
+      },
+      "options": [
+        "A. check out",
+        "B. switch to",
+        "C. call for",
+        "D. catch on"
+      ],
+      "correctAnswer": "B",
+      "acceptedAnswers": [
+        "B",
+        "b"
+      ]
+    },
+    {
+      "id": "eng12-bn-2026-tt2-q35",
+      "subjectId": "english",
+      "topicId": "eng12-t10",
+      "questionTypeId": "eng12-qt30",
+      "content": "Choose the option that best fits blank **(35)**.",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Bắc Ninh",
+      "year": 2026,
+      "responseType": "single_choice",
+      "validatorType": "choice",
+      "points": 0.25,
+      "outcomeIds": [],
+      "competency": "english_reading",
+      "cognitiveLevel": "understanding",
+      "stimulus": {
+        "id": "eng12-bn-2026-tt2-stim-r5",
+        "title": "Article (Questions 30–35): Embrace Imperfection and Stop Pleasing Everyone",
+        "content": "**Embrace Imperfection and Stop Pleasing Everyone**\n\nMany people feel pressure to stay busy, satisfy others, and complete too (30) ______ tasks each day. However, some readers have discovered that doing less can improve both happiness and well-being. By reducing unnecessary (31) ______, they have gained more time, energy, and peace of mind.\n\nOne important lesson is to stop trying to please everyone. Accepting short (32) ______ of discomfort and allowing (33) ______ to solve their own problems can protect emotional energy. Another is to accept that things do not need to be perfect. For instance, choosing a suitable travel plan quickly instead of searching endlessly can save time and reduce stress.\n\nPeople can also (34) ______ phone calls instead of sending constant messages. Planning regular downtime, taking short breaks, and focusing on one important task at a time may also make life easier. Doing less does not mean achieving less. (35) ______, it can help people live more calmly, clearly, and effectively.\n\n(Adapted from: https://www.theguardian.com)"
+      },
+      "options": [
+        "A. In comparison",
+        "B. Instead",
+        "C. In addition",
+        "D. As a result"
+      ],
+      "correctAnswer": "B",
+      "acceptedAnswers": [
+        "B",
+        "b"
+      ]
+    },
+    {
+      "id": "eng12-bn-2026-tt2-q36",
+      "subjectId": "english",
+      "topicId": "eng12-t03",
+      "questionTypeId": "eng12-qt09",
+      "content": "Hi Gemma,\na. I was quite surprised that something as ordinary as wrapping a present could involve such careful planning and precision.\nb. When people know the exact dimensions of a gift, they can calculate a much more suitable amount of wrapping paper.\nc. This often makes the present look more elegant and helps avoid wasting unnecessary materials.\nd. I recently came across an article about the maths formula for perfectly wrapped gifts, and it immediately made me think of you.\ne. I hope you will try this idea someday, because it can make gift-giving both easier and more meaningful.\nWrite back soon,\nBilly",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Bắc Ninh",
+      "year": 2026,
+      "responseType": "single_choice",
+      "validatorType": "choice",
+      "points": 0.25,
+      "outcomeIds": [],
+      "competency": "english_writing",
+      "cognitiveLevel": "understanding",
+      "options": [
+        "A. d – a – b – c – e",
+        "B. b – e – a – d – c",
+        "C. a – d – b – c – e",
+        "D. d – e – a – b – c"
+      ],
+      "correctAnswer": "A",
+      "acceptedAnswers": [
+        "A",
+        "a"
+      ]
+    },
+    {
+      "id": "eng12-bn-2026-tt2-q37",
+      "subjectId": "english",
+      "topicId": "eng12-t10",
+      "questionTypeId": "eng12-qt30",
+      "content": "a. However, many teenagers argue that these bans are ineffective, as students often find ways around them and may become even more dependent on their devices.\nb. Some also point out that school-provided laptops and tablets can be equally distracting, which makes such policies appear inconsistent in practice.\nc. For this reason, many students believe that teaching responsible technology use may be more effective than simply banning it.\nd. Schools have recently introduced a range of technology bans in an effort to reduce distractions and improve students’ focus in class.\ne. Even so, some students admit that when strictly enforced, these measures can improve concentration and encourage more meaningful face-to-face interaction.",
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "Bắc Ninh",
+      "year": 2026,
+      "responseType": "single_choice",
+      "validatorType": "choice",
+      "points": 0.25,
+      "outcomeIds": [],
+      "competency": "english_writing",
+      "cognitiveLevel": "application",
+      "options": [
+        "A. d – b – a – e – c",
+        "B. a – b – d – e – c",
+        "C. d – a – b – e – c",
+        "D. a – d – b – e – c"
+      ],
+      "correctAnswer": "C",
+      "acceptedAnswers": [
+        "C",
+        "c"
+      ]
+    },
+    {
+      "id": "eng12-bn-2026-tt2-q38",
+      "subjectId": "english",
+      "topicId": "eng12-t06",
+      "questionTypeId": "eng12-qt18",
+      "content": "a. Researchers warn that relying too heavily on these tools may gradually weaken memory, creativity, and critical thinking.\nb. In one MIT study, students who used ChatGPT to write essays showed much less brain activity and later struggled to remember what they had written.\nc. As large language models become more common, many people are using them to complete tasks that once required independent thinking.\nd. Some experts fear that this pattern of accepting AI-generated answers with little questioning may eventually contribute to cognitive decline, especially among younger users.\ne. Teachers also found that many AI-assisted essays looked similar, lacked originality, and were often described as “soulless.”",
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "Bắc Ninh",
+      "year": 2026,
+      "responseType": "single_choice",
+      "validatorType": "choice",
+      "points": 0.25,
+      "outcomeIds": [],
+      "competency": "english_writing",
+      "cognitiveLevel": "application",
+      "options": [
+        "A. c – a – b – e – d",
+        "B. c – a – e – b – d",
+        "C. c – e – a – b – d",
+        "D. c – e – b – a – d"
+      ],
+      "correctAnswer": "A",
+      "acceptedAnswers": [
+        "A",
+        "a"
+      ]
+    },
+    {
+      "id": "eng12-bn-2026-tt2-q39",
+      "subjectId": "english",
+      "topicId": "eng12-t03",
+      "questionTypeId": "eng12-qt09",
+      "content": "a. Nam: Hi, Mark! Long time no see. You look so healthy!\nb. Nam: Yes, I have. I’ve been eating more fibre-rich foods because they are good for both digestion and brain health.\nc. Mark: Hi, Nam! Thanks. You look great, too. Have you changed your eating habits lately?",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Bắc Ninh",
+      "year": 2026,
+      "responseType": "single_choice",
+      "validatorType": "choice",
+      "points": 0.25,
+      "outcomeIds": [],
+      "competency": "english_writing",
+      "cognitiveLevel": "recognition",
+      "options": [
+        "A. c – a – b",
+        "B. c – b – a",
+        "C. b – c – a",
+        "D. a – c – b"
+      ],
+      "correctAnswer": "D",
+      "acceptedAnswers": [
+        "D",
+        "d"
+      ]
+    },
+    {
+      "id": "eng12-bn-2026-tt2-q40",
+      "subjectId": "english",
+      "topicId": "eng12-t10",
+      "questionTypeId": "eng12-qt30",
+      "content": "a. Alex: Why do you think knitting is helpful?\nb. Sue: I’m going to try knitting to relax after school.\nc. Alex: How are you going to calm your mind after stressful days?\nd. Alex: I think knitting takes too much patience. I don’t think I’ll try it.\ne. Sue: It helps people focus on simple movements, reduces stress, and makes them feel calmer.",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Bắc Ninh",
+      "year": 2026,
+      "responseType": "single_choice",
+      "validatorType": "choice",
+      "points": 0.25,
+      "outcomeIds": [],
+      "competency": "english_writing",
+      "cognitiveLevel": "understanding",
+      "options": [
+        "A. d – e – a – b – c",
+        "B. c – e – d – b – a",
+        "C. c – b – a – e – d",
+        "D. d – b – a – e – c"
+      ],
+      "correctAnswer": "C",
+      "acceptedAnswers": [
+        "C",
+        "c"
+      ]
+    }
+  ],
+  "solutions": [
+    {
+      "id": "sol-eng12-bn-2026-tt2-q01",
+      "questionId": "eng12-bn-2026-tt2-q01",
+      "recognition": "Đọc hiểu chi tiết (tìm thông tin KHÔNG được đề cập - NOT mentioned) trong đoạn 1.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Đối chiếu câu chứa từ khóa ở đoạn 1",
+          "explanation": "Đoạn 1 nêu: \"The presence of huge numbers of people inevitably involves more conflict, more travelling, the overloading of public services and exposure to those deviants and criminals...\" tương ứng với C (more conflict), B (more travelling) và A (overloading of public services). Đoạn 1 chỉ nhắc cạnh tranh gây căng thẳng (stressful) và nỗi sợ tội phạm, KHÔNG đề cập \"tỉ lệ bệnh tâm thần cao hơn\" (higher incidence of mental health problems).",
+          "result": "Chọn D."
+        }
+      ],
+      "finalAnswer": "D",
+      "commonMistakes": [],
+      "reviewSuggestions": []
+    },
+    {
+      "id": "sol-eng12-bn-2026-tt2-q02",
+      "questionId": "eng12-bn-2026-tt2-q02",
+      "recognition": "Đọc hiểu từ vựng gần nghĩa (synonym in context).",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Đoán nghĩa qua ngữ cảnh liệt kê song song",
+          "explanation": "Cụm \"exposure to those deviants and criminals who are drawn to the rich pickings of great cities\" đặt \"deviants\" song song với \"criminals\" (tội phạm). Trong ngữ cảnh này, \"deviants\" chỉ những kẻ lệch chuẩn, vi phạm pháp luật/chuẩn mực xã hội, gần nghĩa nhất với \"offenders\" (người phạm tội/vi phạm). Loại A (nhà hoạt động), B (người lạ), D (người ngoài cuộc).",
+          "result": "Chọn C."
+        }
+      ],
+      "finalAnswer": "C",
+      "commonMistakes": [],
+      "reviewSuggestions": []
+    },
+    {
+      "id": "sol-eng12-bn-2026-tt2-q03",
+      "questionId": "eng12-bn-2026-tt2-q03",
+      "recognition": "Đọc hiểu ý chính (best summary) của một đoạn văn.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Tổng hợp câu chủ đề và các ý triển khai của đoạn 1",
+          "explanation": "Câu mở đầu đoạn 1 nêu trọng tâm bao quát cả đoạn: \"Urban life has always involved a balancing of opportunities and rewards against dangers and stress; its motivating force is, in the broadest sense, money.\" Sau đó đoạn phân tích sự cạnh tranh kiếm tiền kéo theo căng thẳng, quá tải dịch vụ và tội phạm. Phương án B bao quát đầy đủ cả cơ hội lẫn áp lực gắn với động lực tài chính và cạnh tranh. Các phương án A, C, D chỉ nhấn mạnh một phần (dịch vụ/di chuyển, tội phạm, hoặc bỏ sót mặt cơ hội).",
+          "result": "Chọn B."
+        }
+      ],
+      "finalAnswer": "B",
+      "commonMistakes": [],
+      "reviewSuggestions": []
+    },
+    {
+      "id": "sol-eng12-bn-2026-tt2-q04",
+      "questionId": "eng12-bn-2026-tt2-q04",
+      "recognition": "Đọc hiểu phép quy chiếu (reference) ngược về đoạn trước.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Xác định danh từ mà cụm chỉ định hướng tới",
+          "explanation": "Đầu đoạn 2 viết: \"As a defence against these developments, city dwellers tend to use various strategies to try and reduce the pressures upon themselves...\". Người dân phải \"phòng vệ\" (defence) và \"giảm áp lực\" nên cụm này quy chiếu về các diễn biến tiêu cực ở đoạn 1: căng thẳng, tội phạm và nỗi sợ tội phạm đô thị (C). Loại A và D (mặt tích cực/hấp dẫn), và B (hệ quả đơn lẻ, chưa đủ bao quát).",
+          "result": "Chọn C."
+        }
+      ],
+      "finalAnswer": "C",
+      "commonMistakes": [],
+      "reviewSuggestions": []
+    },
+    {
+      "id": "sol-eng12-bn-2026-tt2-q05",
+      "questionId": "eng12-bn-2026-tt2-q05",
+      "recognition": "Đọc hiểu câu tương đương nghĩa (paraphrasing).",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Đối chiếu từng thành phần nghĩa của câu gốc",
+          "explanation": "Câu được nhấn mạnh ở đoạn 2: \"Lack of informal social contact and indifference to the misfortunes of others, if they are not personally known to oneself, are amongst the major causes of urban crime.\" Ta có các cặp tương đương: \"Lack of informal social contact\" = \"the absence of casual social interaction\"; \"indifference to the misfortunes of others, if they are not personally known\" = \"a lack of concern for strangers' problems\"; \"amongst the major causes of urban crime\" = \"a significant factor in city crime\". A sai vì đổi thành nạn nhân; B sai ở \"do not know how to help\"; C sai ở \"too busy\" và \"formal\".",
+          "result": "Chọn D."
+        }
+      ],
+      "finalAnswer": "D",
+      "commonMistakes": [],
+      "reviewSuggestions": []
+    },
+    {
+      "id": "sol-eng12-bn-2026-tt2-q06",
+      "questionId": "eng12-bn-2026-tt2-q06",
+      "recognition": "Đọc hiểu từ vựng trái nghĩa (antonym in context).",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Xác định nghĩa gốc và tìm từ đối nghĩa",
+          "explanation": "\"Ruthlessly\" (một cách tàn nhẫn, không thương xót) trong câu \"Old-established neighbourhoods have been ruthlessly swept away...\" trái nghĩa với \"compassionately\" (một cách đầy lòng trắc ẩn, cảm thông). A (thờ ơ) và C (hung hăng) thiên về cùng hướng tiêu cực/lạnh lùng; B (hiệu quả) không đối nghĩa.",
+          "result": "Chọn D."
+        }
+      ],
+      "finalAnswer": "D",
+      "commonMistakes": [],
+      "reviewSuggestions": []
+    },
+    {
+      "id": "sol-eng12-bn-2026-tt2-q07",
+      "questionId": "eng12-bn-2026-tt2-q07",
+      "recognition": "Đọc hiểu xác định phát biểu ĐÚNG (TRUE) theo bài đọc.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Loại trừ các phương án sai lệch và đối chiếu đoạn 3",
+          "explanation": "A sai vì đoạn 4 nói các khối nhà mới \"fail to provide any setting for human interaction or support\". B sai vì đoạn 1 khẳng định \"its extent has a direct relationship to the size of communities\". C sai vì đoạn 2 nói hành vi khép kín gây \"widespread loneliness\" (tăng cô lập chứ không phải decreased). D phản ánh ý đoạn 3: người thành đạt rời khu nội đô, để lại nhóm thu nhập thấp bị mắc kẹt khi hoạt động kinh tế dịch chuyển ra vùng ngoại ô (lưu ý: đề gốc viết mệnh đề \"confined to places where economic activity has shifted to the suburbs\" hơi tối nghĩa về diễn đạt tiếng Anh, nhưng đây vẫn là phương án đúng duy nhất).",
+          "result": "Chọn D."
+        }
+      ],
+      "finalAnswer": "D",
+      "commonMistakes": [],
+      "reviewSuggestions": []
+    },
+    {
+      "id": "sol-eng12-bn-2026-tt2-q08",
+      "questionId": "eng12-bn-2026-tt2-q08",
+      "recognition": "Đọc hiểu chèn câu vào vị trí mạch lạc trong đoạn văn (sentence insertion).",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Kiểm tra liên kết trước - sau của câu cần chèn",
+          "explanation": "Câu cần chèn dùng cụm \"This destruction of established social structures\" (sự phá hủy các cấu trúc xã hội lâu đời này) để đánh giá tiêu cực việc xóa bỏ khu phố cũ và tái định cư người dân vào các tòa tháp lạnh lẽo thiếu tương tác cộng đồng (vừa mô tả xong trước **[III]**). Đồng thời, câu ngay sau **[III]** bắt đầu bằng \"Instead, every effort should be made to conserve...\" (Thay vào đó, cần nỗ lực bảo tồn...) tạo phép tương phản trực tiếp với \"the worst possible approach\".",
+          "result": "Chọn B ([III])."
+        }
+      ],
+      "finalAnswer": "B",
+      "commonMistakes": [],
+      "reviewSuggestions": []
+    },
+    {
+      "id": "sol-eng12-bn-2026-tt2-q09",
+      "questionId": "eng12-bn-2026-tt2-q09",
+      "recognition": "Đọc hiểu suy luận logic (inference) từ toàn bài.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Rút ra hàm ý trực tiếp từ đoạn 4",
+          "explanation": "Đoạn 4 khẳng định việc phá bỏ khu phố cũ thay bằng kiến trúc vô hồn đã làm trầm trọng thêm \"human problems of urban life\", và đề xuất \"every effort should be made to conserve the human scale of the environment, and to retain familiar landmarks\". Từ đó suy ra việc giữ gìn các yếu tố môi trường đô thị truyền thống có thể góp phần giảm nhẹ một số vấn đề xã hội và tâm lý ở thành phố (B). A trái với đoạn 3 (kinh tế dạt ra ngoại ô khiến nhóm yếu thế bị kẹt lại); C sai từ \"only if\"; D quá cực đoan và thiếu căn cứ \"unlikely to succeed\".",
+          "result": "Chọn B."
+        }
+      ],
+      "finalAnswer": "B",
+      "commonMistakes": [],
+      "reviewSuggestions": []
+    },
+    {
+      "id": "sol-eng12-bn-2026-tt2-q10",
+      "questionId": "eng12-bn-2026-tt2-q10",
+      "recognition": "Đọc hiểu tóm tắt ý chính toàn bài (passage summary).",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Ghép nối mạch ý của cả 4 đoạn văn",
+          "explanation": "Đoạn 1: những căng thẳng và hiểm nguy vốn có của đời sống đô thị (tội phạm, áp lực cạnh tranh). Đoạn 2: cơ chế phòng vệ của cá nhân gây cô đơn, phá vỡ gắn kết cộng đồng và góp phần gây tội phạm đô thị. Đoạn 3–4: phân hóa không gian và quy hoạch đô thị sai lầm làm các vấn đề xã hội nặng nề thêm. Phương án D tổng hợp chính xác nhất cả 3 trụ cột này cùng hệ quả (societal breakdown and increased crime). A bỏ sót cơ chế phòng vệ cá nhân; B coi tội phạm chỉ là yếu tố làm nặng thêm thay vì hệ quả; C bỏ sót khía cạnh nguy hiểm và tội phạm.",
+          "result": "Chọn D."
+        }
+      ],
+      "finalAnswer": "D",
+      "commonMistakes": [],
+      "reviewSuggestions": []
+    },
+    {
+      "id": "sol-eng12-bn-2026-tt2-q11",
+      "questionId": "eng12-bn-2026-tt2-q11",
+      "recognition": "Đọc hiểu từ vựng gần nghĩa (synonym in context).",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Xét nghĩa của cụm \"equipping them for adult life\"",
+          "explanation": "\"Equip someone for something\" có nghĩa là trang bị, cung cấp cho ai đó những kỹ năng/kiến thức cần thiết cho việc gì. Vì vậy \"equipping\" gần nghĩa nhất với \"providing\" (cung cấp). Loại A (thách thức), C (chỉnh sửa), D (bỏ bê).",
+          "result": "Chọn B."
+        }
+      ],
+      "finalAnswer": "B",
+      "commonMistakes": [],
+      "reviewSuggestions": []
+    },
+    {
+      "id": "sol-eng12-bn-2026-tt2-q12",
+      "questionId": "eng12-bn-2026-tt2-q12",
+      "recognition": "Đọc hiểu từ vựng trái nghĩa (antonym in context).",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Xác định nghĩa và chọn từ trái nghĩa về mức độ",
+          "explanation": "\"Insufficient\" nghĩa là không đủ, thiếu hụt (đồng nghĩa với \"deficient\" ở B và \"inadequate\" ở C). Từ trái nghĩa trực tiếp là \"ample\" (dồi dào, đầy đủ hơn mức cần thiết). \"Complete\" (A) mang nghĩa hoàn chỉnh/trọn vẹn, không đối lập trực tiếp về số lượng/mức độ với \"insufficient\".",
+          "result": "Chọn D."
+        }
+      ],
+      "finalAnswer": "D",
+      "commonMistakes": [],
+      "reviewSuggestions": []
+    },
+    {
+      "id": "sol-eng12-bn-2026-tt2-q13",
+      "questionId": "eng12-bn-2026-tt2-q13",
+      "recognition": "Đọc hiểu phép quy chiếu đại từ chỉ định (reference).",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Đọc câu đứng ngay trước đại từ \"This\"",
+          "explanation": "Câu trước viết: \"The data reveals a troubling trend: six in ten teachers say young people’s soft skills have worsened over the past five years, while 66% believe overall readiness for work has declined.\" Ngay sau đó là \"This serves as a 'gauntlet' to policymakers to bridge the gap...\". Như vậy \"This\" trực tiếp chỉ xu hướng sụt giảm kỹ năng mềm và mức độ sẵn sàng làm việc của giới trẻ (C).",
+          "result": "Chọn C."
+        }
+      ],
+      "finalAnswer": "C",
+      "commonMistakes": [],
+      "reviewSuggestions": []
+    },
+    {
+      "id": "sol-eng12-bn-2026-tt2-q14",
+      "questionId": "eng12-bn-2026-tt2-q14",
+      "recognition": "Đọc hiểu câu tương đương nghĩa (paraphrasing).",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Phân tích nghĩa câu được nhấn mạnh ở đoạn 3",
+          "explanation": "Câu gốc: \"Milburn insists that high educational standards and real-world skills are not competing priorities.\" Nghĩa là hai mục tiêu này không mâu thuẫn hay loại trừ nhau mà có thể và nên song hành cùng nhau (D). A sai vì ưu tiên cái này hơn cái kia; B sai vì tách rời; C trái nghĩa hoàn toàn với câu gốc.",
+          "result": "Chọn D."
+        }
+      ],
+      "finalAnswer": "D",
+      "commonMistakes": [],
+      "reviewSuggestions": []
+    },
+    {
+      "id": "sol-eng12-bn-2026-tt2-q15",
+      "questionId": "eng12-bn-2026-tt2-q15",
+      "recognition": "Đọc hiểu chi tiết (tìm thông tin KHÔNG được nêu).",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Đối chiếu danh sách phẩm chất ở đoạn 3",
+          "explanation": "Đoạn 3 liệt kê: \"communication and collaboration skills, agility and creativity\". Ta có \"collaboration\" tương đương \"teamwork\" (D), \"agility\" tương đương \"flexibility\" (B), và \"creativity\" (C). Chỉ có \"leadership\" (kỹ năng lãnh đạo) KHÔNG xuất hiện trong bài.",
+          "result": "Chọn A."
+        }
+      ],
+      "finalAnswer": "A",
+      "commonMistakes": [],
+      "reviewSuggestions": []
+    },
+    {
+      "id": "sol-eng12-bn-2026-tt2-q16",
+      "questionId": "eng12-bn-2026-tt2-q16",
+      "recognition": "Đọc hiểu xác định phát biểu KHÔNG ĐÚNG (NOT TRUE).",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Đối chiếu từng phương án với bài đọc",
+          "explanation": "A đúng (đoạn 3: \"clear consensus... alternative routes... without lowering overall standards\"). B đúng (đoạn 4: \"nearly 1 million 16- to 24-year-olds are not in education, employment, or training\"). C đúng (đoạn 4: \"government ambition must be matched by 'action at scale' to ensure long-term economic and social success\"). D sai vì trái ngược hoàn toàn với đoạn 1 (\"a growing disconnect between classroom priorities and the demands of a fast-changing labour market\").",
+          "result": "Chọn D."
+        }
+      ],
+      "finalAnswer": "D",
+      "commonMistakes": [],
+      "reviewSuggestions": []
+    },
+    {
+      "id": "sol-eng12-bn-2026-tt2-q17",
+      "questionId": "eng12-bn-2026-tt2-q17",
+      "recognition": "Đọc hiểu định vị thông tin theo đoạn văn (paragraph location).",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Tìm đoạn chứa số liệu khảo sát về việc quá chú trọng thi cử",
+          "explanation": "Đoạn 2 dẫn kết quả khảo sát YouGov trên hơn 1.000 giáo viên: \"74% stating there is too much emphasis on passing exams\", 73% cho rằng thiếu tập trung vào kỹ năng mềm, 6/10 nhận thấy kỹ năng mềm suy giảm và 66% cho rằng mức độ sẵn sàng làm việc giảm.",
+          "result": "Chọn D (Paragraph 2)."
+        }
+      ],
+      "finalAnswer": "D",
+      "commonMistakes": [],
+      "reviewSuggestions": []
+    },
+    {
+      "id": "sol-eng12-bn-2026-tt2-q18",
+      "questionId": "eng12-bn-2026-tt2-q18",
+      "recognition": "Đọc hiểu định vị thông tin theo đoạn văn (paragraph location).",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Tìm đoạn nêu giải pháp đảo ngược tình trạng thanh niên không học/không làm (Neet)",
+          "explanation": "Đoạn 4 đề cập gần 1 triệu thanh niên thuộc nhóm Neet và đưa ra biện pháp khắc phục: \"To reverse the rise in youth inactivity, he calls for stronger links with employers and expanded access to meaningful work experience...\" (youth inactivity tương ứng với youth disengagement).",
+          "result": "Chọn A (Paragraph 4)."
+        }
+      ],
+      "finalAnswer": "A",
+      "commonMistakes": [],
+      "reviewSuggestions": []
+    },
+    {
+      "id": "sol-eng12-bn-2026-tt2-q19",
+      "questionId": "eng12-bn-2026-tt2-q19",
+      "recognition": "Đọc điền mệnh đề/câu hoàn chỉnh đảm bảo mạch liên kết tương phản.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Xét mối quan hệ logic giữa câu trước và câu sau chỗ trống (19)",
+          "explanation": "Câu trước nêu quan niệm phổ biến: nhiều học sinh cho rằng năng lực toán là bẩm sinh. Câu sau lại khẳng định: \"students who achieve the most success tend to be those who consistently put in effort, rather than those with the highest intelligence\". Do đó cần một câu chuyển ý tương phản bắt đầu bằng \"However\" để bác bỏ/điều chỉnh quan niệm trên (A). B lạc đề sang hỗ trợ nhà trường; C và D tiếp nối cùng chiều nên mâu thuẫn với câu sau.",
+          "result": "Chọn A."
+        }
+      ],
+      "finalAnswer": "A",
+      "commonMistakes": [],
+      "reviewSuggestions": []
+    },
+    {
+      "id": "sol-eng12-bn-2026-tt2-q20",
+      "questionId": "eng12-bn-2026-tt2-q20",
+      "recognition": "Đọc điền vị ngữ phù hợp với logic đoạn văn.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Kiểm tra nghĩa của chủ ngữ \"perseverance, rather than innate talent\"",
+          "explanation": "Toàn đoạn nhấn mạnh sự nỗ lực bền bỉ (effort/perseverance) quan trọng hơn trí thông minh thiên bẩm. Vậy vị ngữ hợp nghĩa nhất là \"plays a central role in achieving long-term academic success\" (đóng vai trò trung tâm trong thành công học tập lâu dài). A, B, C đều mâu thuẫn với lập luận chính của bài.",
+          "result": "Chọn D."
+        }
+      ],
+      "finalAnswer": "D",
+      "commonMistakes": [],
+      "reviewSuggestions": []
+    },
+    {
+      "id": "sol-eng12-bn-2026-tt2-q21",
+      "questionId": "eng12-bn-2026-tt2-q21",
+      "recognition": "Đọc điền mệnh đề chính đúng ngữ pháp (hòa hợp chủ - vị và mạch quy chiếu).",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Kiểm tra ngữ pháp và sự liên kết với câu sau",
+          "explanation": "Cụm mở đầu là \"In her book *Mindset: The New Psychology of Success*,\" nên mệnh đề chính cần chủ ngữ rõ ràng là tác giả \"Carol Dweck\" (ăn khớp với \"her book\" và \"she argues\" ở câu kế tiếp). Phương án A ngắn gọn, đúng cấu trúc chủ - vị - tân ngữ. B và D sai hòa hợp chủ - vị (dùng \"are\" cho mệnh đề danh từ/chủ ngữ số ít \"The idea\"); C diễn đạt gượng ép, sai tự nhiên.",
+          "result": "Chọn A."
+        }
+      ],
+      "finalAnswer": "A",
+      "commonMistakes": [],
+      "reviewSuggestions": []
+    },
+    {
+      "id": "sol-eng12-bn-2026-tt2-q22",
+      "questionId": "eng12-bn-2026-tt2-q22",
+      "recognition": "Đọc điền mệnh đề quan hệ không xác định (non-defining relative clause).",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Phân tích đại từ quan hệ và nghĩa bổ sung cho \"deliberate practice\"",
+          "explanation": "Sau dấu phẩy của cụm danh từ \"deliberate practice\" (vật/khái niệm), cần mệnh đề quan hệ không xác định dùng \"which\" với động từ chủ động \"involves\" để định nghĩa trực tiếp khái niệm luyện tập có chủ đích. Loại A vì \"whose\" chỉ sở hữu không hợp lý (nỗ lực không phải \"của\" sự luyện tập); loại B vì bị động \"involved in\" sai nghĩa (luyện tập bao gồm nỗ lực, không phải \"bị tham gia vào nỗ lực\"). Theo đáp án chính thức của đề (mã 1101), phương án C được chọn vì nêu định nghĩa ngắn gọn, trực tiếp mục đích bằng cụm \"to improve performance\" (lưu ý: D cũng đúng ngữ pháp khi thêm phân từ hiện tại \"improving performance over time\").",
+          "result": "Chọn C."
+        }
+      ],
+      "finalAnswer": "C",
+      "commonMistakes": [],
+      "reviewSuggestions": []
+    },
+    {
+      "id": "sol-eng12-bn-2026-tt2-q23",
+      "questionId": "eng12-bn-2026-tt2-q23",
+      "recognition": "Đọc điền mệnh đề kết quả phù hợp logic đoạn kết.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Đối chiếu mệnh đề điều kiện và kết quả tích cực",
+          "explanation": "Mệnh đề \"When students believe in their ability to improve and are encouraged to work consistently\" nêu điều kiện tích cực, do đó kết quả tất yếu là họ \"có nhiều khả năng vượt qua thử thách và phát huy tối đa tiềm năng\" (B). A (\"stand a slim chance\"), C (\"greatly diminished\"), D (\"increasingly unlikely\") đều mang nghĩa tiêu cực, trái với toàn bài.",
+          "result": "Chọn B."
+        }
+      ],
+      "finalAnswer": "B",
+      "commonMistakes": [],
+      "reviewSuggestions": []
+    },
+    {
+      "id": "sol-eng12-bn-2026-tt2-q24",
+      "questionId": "eng12-bn-2026-tt2-q24",
+      "recognition": "Chọn tính từ đúng cấu trúc \"be + adj + to V\" và đúng nghĩa.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Kiểm tra cấu trúc và nghĩa miêu tả chủ ngữ \"you\"",
+          "explanation": "Chỉ có \"willing\" đi được với \"to V\" trong cấu trúc \"be willing to do something\" (sẵn sàng làm gì) để mô tả tinh thần người ứng tuyển. Các tính từ đuôi -ing (exciting, fascinating, stimulating) dùng để mô tả sự vật/tình huống gây ra cảm xúc, không hợp nghĩa với \"Are you ___ to apply...\".",
+          "result": "Chọn C."
+        }
+      ],
+      "finalAnswer": "C",
+      "commonMistakes": [],
+      "reviewSuggestions": []
+    },
+    {
+      "id": "sol-eng12-bn-2026-tt2-q25",
+      "questionId": "eng12-bn-2026-tt2-q25",
+      "recognition": "Trật tự từ và quy tắc cấu tạo tính từ ghép (compound adjective).",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Áp dụng quy tắc tính từ ghép dạng số lượng - danh từ số ít",
+          "explanation": "Khi đứng trước danh từ chính \"operation\" (cơ sở hoạt động), cụm bổ nghĩa gồm số từ + danh từ có gạch nối và danh từ phải ở dạng số ít: \"two-person operation\" (cơ sở hoạt động gồm hai người). A và C sai trật tự từ (đưa danh từ chính lên trước); D thiếu gạch nối và sai số nhiều \"persons\".",
+          "result": "Chọn B."
+        }
+      ],
+      "finalAnswer": "B",
+      "commonMistakes": [],
+      "reviewSuggestions": []
+    },
+    {
+      "id": "sol-eng12-bn-2026-tt2-q26",
+      "questionId": "eng12-bn-2026-tt2-q26",
+      "recognition": "Rút gọn mệnh đề quan hệ dạng bị động/tính từ (past participle).",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Rút gọn mệnh đề quan hệ bổ nghĩa cho \"designers and artists\"",
+          "explanation": "Dạng đầy đủ là \"designers and artists who are qualified to work effectively...\". Khi rút gọn, bỏ \"who are\" còn \"qualified\" (đủ năng lực, đủ trình độ) + \"to V\". Loại B vì \"is\" không hòa hợp với chủ ngữ số nhiều \"designers and artists\"; loại A vì \"being qualified\" nhấn mạnh hành động đang diễn ra, không tự nhiên; loại C vì \"qualifying\" mang nghĩa chủ động không khớp cấu trúc mô tả phẩm chất ở đây.",
+          "result": "Chọn D."
+        }
+      ],
+      "finalAnswer": "D",
+      "commonMistakes": [],
+      "reviewSuggestions": []
+    },
+    {
+      "id": "sol-eng12-bn-2026-tt2-q27",
+      "questionId": "eng12-bn-2026-tt2-q27",
+      "recognition": "Giới từ đi kèm động từ (collocation / dependent preposition).",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Xác định giới từ đúng sau \"work closely\"",
+          "explanation": "Cụm cố định \"work closely with somebody\" nghĩa là làm việc chặt chẽ với ai đó (đồng nghiệp - \"colleagues\"). Các giới từ \"as\", \"for\", \"on\" không tạo nghĩa hợp ngữ cảnh hợp tác cùng đồng nghiệp.",
+          "result": "Chọn B."
+        }
+      ],
+      "finalAnswer": "B",
+      "commonMistakes": [],
+      "reviewSuggestions": []
+    },
+    {
+      "id": "sol-eng12-bn-2026-tt2-q28",
+      "questionId": "eng12-bn-2026-tt2-q28",
+      "recognition": "Kết hợp từ cố định (collocation) trong tiếng Anh công sở.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Chọn động từ kết hợp đúng với \"business contacts\"",
+          "explanation": "Collocation tự nhiên trong môi trường kinh doanh là \"make (business) contacts\" = thiết lập/tạo dựng các mối quan hệ làm ăn. Loại \"take\", \"hold\" (không đi với \"contacts\" theo nghĩa mở rộng quan hệ) và \"lose\" (mất liên lạc - ngược nghĩa tích cực của quảng cáo).",
+          "result": "Chọn C."
+        }
+      ],
+      "finalAnswer": "C",
+      "commonMistakes": [],
+      "reviewSuggestions": []
+    },
+    {
+      "id": "sol-eng12-bn-2026-tt2-q29",
+      "questionId": "eng12-bn-2026-tt2-q29",
+      "recognition": "Dạng động từ theo sau \"would prefer\" (verb pattern).",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Áp dụng cấu trúc \"would prefer + to V + rather than + V\"",
+          "explanation": "Sau \"would prefer\" luôn dùng động từ nguyên mẫu có \"to\" (to-infinitive): \"would prefer to work independently rather than work in large groups\". Loại A (V-ing dùng cho \"prefer V-ing to V-ing\"), C và D.",
+          "result": "Chọn B."
+        }
+      ],
+      "finalAnswer": "B",
+      "commonMistakes": [],
+      "reviewSuggestions": []
+    },
+    {
+      "id": "sol-eng12-bn-2026-tt2-q30",
+      "questionId": "eng12-bn-2026-tt2-q30",
+      "recognition": "Lượng từ (quantifiers) đứng trước danh từ đếm được số nhiều.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Xét danh từ \"tasks\" và ngữ cảnh \"áp lực phải làm nhiều việc\"",
+          "explanation": "\"Tasks\" là danh từ đếm được số nhiều nên loại \"little\" và \"much\" (chỉ dùng cho danh từ không đếm được). Về nghĩa, \"feel pressure to... complete too ___ tasks\" diễn tả áp lực phải hoàn thành quá nhiều nhiệm vụ, nên dùng \"many\" (không dùng \"few\" - quá ít).",
+          "result": "Chọn A."
+        }
+      ],
+      "finalAnswer": "A",
+      "commonMistakes": [],
+      "reviewSuggestions": []
+    },
+    {
+      "id": "sol-eng12-bn-2026-tt2-q31",
+      "questionId": "eng12-bn-2026-tt2-q31",
+      "recognition": "Từ vựng theo ngữ cảnh (vocabulary in context).",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Tìm danh từ hợp nghĩa với \"reducing unnecessary ___\"",
+          "explanation": "Câu trước nói nhiều người cảm thấy áp lực phải bận rộn và làm hài lòng người khác; câu này tiếp nối rằng nhờ giảm bớt những \"yêu cầu/đòi hỏi không cần thiết\" (unnecessary demands), họ có thêm thời gian, năng lượng và sự bình yên. Loại A (lời kêu gọi/sự thu hút), B (tiêu chuẩn - chưa sát bằng \"demands\" khi nối tiếp áp lực từ người khác và công việc), D (sự bốc đồng).",
+          "result": "Chọn C."
+        }
+      ],
+      "finalAnswer": "C",
+      "commonMistakes": [],
+      "reviewSuggestions": []
+    },
+    {
+      "id": "sol-eng12-bn-2026-tt2-q32",
+      "questionId": "eng12-bn-2026-tt2-q32",
+      "recognition": "Kết hợp từ tự nhiên (collocation) với \"short ___ of discomfort\".",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Chọn danh từ chỉ khoảng thời gian ngắn đi với cảm giác",
+          "explanation": "\"Short moments of discomfort\" (những khoảnh khắc khó chịu ngắn ngủi) là cách diễn đạt tự nhiên nhất khi nói về việc chấp nhận sự không thoải mái thoáng qua lúc từ chối làm hài lòng người khác. \"Stages\" (giai đoạn dài), \"levels\" (mức độ - không kết hợp với \"short\"), và \"intervals\" (khoảng cách/giãn cách mang tính định kỳ) đều kém tự nhiên.",
+          "result": "Chọn C."
+        }
+      ],
+      "finalAnswer": "C",
+      "commonMistakes": [],
+      "reviewSuggestions": []
+    },
+    {
+      "id": "sol-eng12-bn-2026-tt2-q33",
+      "questionId": "eng12-bn-2026-tt2-q33",
+      "recognition": "Phân biệt các đại từ/từ hạn định: another / other / others / the others.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Xét chức năng cú pháp và đối tượng quy chiếu",
+          "explanation": "Sau chỗ trống không có danh từ (đi thẳng tới \"to solve their own problems\"), nên loại \"other\" (cần danh từ theo sau). Đại từ sở hữu \"their\" cho thấy số nhiều nên loại \"another\" (số ít). Bài đang nói chung về \"người khác\" nói chung chứ không phải những người còn lại trong một nhóm xác định, nên dùng \"others\" thay vì \"the others\".",
+          "result": "Chọn C."
+        }
+      ],
+      "finalAnswer": "C",
+      "commonMistakes": [],
+      "reviewSuggestions": []
+    },
+    {
+      "id": "sol-eng12-bn-2026-tt2-q34",
+      "questionId": "eng12-bn-2026-tt2-q34",
+      "recognition": "Cụm động từ (phrasal verbs) theo ngữ cảnh.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Xác định nghĩa phù hợp với \"___ phone calls instead of sending constant messages\"",
+          "explanation": "\"Switch to something\" = chuyển sang dùng/làm cái gì đó (chuyển sang gọi điện thay vì nhắn tin liên tục). Loại A (check out = kiểm tra/trả phòng), C (call for = kêu gọi/đòi hỏi), D (catch on = trở nên phổ biến).",
+          "result": "Chọn B."
+        }
+      ],
+      "finalAnswer": "B",
+      "commonMistakes": [],
+      "reviewSuggestions": []
+    },
+    {
+      "id": "sol-eng12-bn-2026-tt2-q35",
+      "questionId": "eng12-bn-2026-tt2-q35",
+      "recognition": "Từ nối/trạng từ liên kết câu (discourse markers).",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Xác định quan hệ ngữ nghĩa giữa hai câu cuối",
+          "explanation": "Câu trước phủ định quan niệm sai: \"Doing less does not mean achieving less.\" (Làm ít hơn không có nghĩa là đạt được ít hơn.) Câu sau nêu điều ngược lại đúng hơn: \"___, it can help people live more calmly, clearly, and effectively.\" (Thay vào đó, nó giúp con người sống bình tĩnh, rõ ràng và hiệu quả hơn.) Cần trạng từ nối \"Instead\". Loại A (so sánh), C (thêm vào đó), D (kết quả là).",
+          "result": "Chọn B."
+        }
+      ],
+      "finalAnswer": "B",
+      "commonMistakes": [],
+      "reviewSuggestions": []
+    },
+    {
+      "id": "sol-eng12-bn-2026-tt2-q36",
+      "questionId": "eng12-bn-2026-tt2-q36",
+      "recognition": "Sắp xếp các câu thành bức thư thân mật mạch lạc.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Xác định câu mở đầu, chuỗi giải thích - kết quả và câu kết",
+          "explanation": "Mở thư là câu d (giới thiệu bài báo về công thức toán học gói quà gợi nhớ đến bạn). Tiếp theo là a (cảm xúc bất ngờ ban đầu về bài báo), rồi b (giải thích cách công thức hoạt động khi biết kích thước hộp quà), tiếp nối bởi c (\"This\" quy chiếu về việc tính lượng giấy phù hợp ở b → giúp quà đẹp và tránh lãng phí). Cuối cùng là e (lời chúc/khuyến nghị thử áp dụng). Trình tự chuẩn: d – a – b – c – e.",
+          "result": "Chọn A."
+        }
+      ],
+      "finalAnswer": "A",
+      "commonMistakes": [],
+      "reviewSuggestions": []
+    },
+    {
+      "id": "sol-eng12-bn-2026-tt2-q37",
+      "questionId": "eng12-bn-2026-tt2-q37",
+      "recognition": "Sắp xếp các câu thành đoạn văn nghị luận mạch lạc.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Lần theo các từ nối chuyển ý (However, also, Even so, For this reason)",
+          "explanation": "d là câu chủ đề giới thiệu bối cảnh nhà trường cấm thiết bị công nghệ. a nối ngay sau bằng \"However\" và \"these bans\" (chỉ lệnh cấm ở d) để nêu phản biện đầu tiên. b bổ sung bằng \"Some also point out\" (tiếp nối nhóm ý kiến phản biện ở a). e nhượng bộ bằng \"Even so\" (mặt tích cực nếu thực thi nghiêm). c kết luận bằng \"For this reason\" (vì thế nên dạy cách dùng có trách nhiệm thay vì chỉ cấm). Trình tự: d – a – b – e – c.",
+          "result": "Chọn C."
+        }
+      ],
+      "finalAnswer": "C",
+      "commonMistakes": [],
+      "reviewSuggestions": []
+    },
+    {
+      "id": "sol-eng12-bn-2026-tt2-q38",
+      "questionId": "eng12-bn-2026-tt2-q38",
+      "recognition": "Sắp xếp các câu thành đoạn văn khoa học - xã hội về AI.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Sắp xếp theo cấu trúc: Bối cảnh → Cảnh báo → Dẫn chứng → Kết luận",
+          "explanation": "c nêu bối cảnh chung về các mô hình ngôn ngữ lớn (large language models). a nối tiếp bằng \"these tools\" để đưa ra cảnh báo của giới nghiên cứu về trí nhớ, sáng tạo và tư duy phản biện. b cung cấp bằng chứng thực nghiệm đầu tiên (nghiên cứu của MIT cho thấy hoạt động não giảm và khó nhớ bài viết). e bổ sung bằng chứng thứ hai với \"also\" (\"Teachers also found\" - các bài luận viết nhờ AI na ná nhau, thiếu sáng tạo). d khép lại bằng nỗi lo dài hạn của chuyên gia về suy giảm nhận thức (\"this pattern\"). Trình tự: c – a – b – e – d.",
+          "result": "Chọn A."
+        }
+      ],
+      "finalAnswer": "A",
+      "commonMistakes": [],
+      "reviewSuggestions": []
+    },
+    {
+      "id": "sol-eng12-bn-2026-tt2-q39",
+      "questionId": "eng12-bn-2026-tt2-q39",
+      "recognition": "Sắp xếp lượt thoại hội thoại chào hỏi ngắn (3 câu).",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Kiểm tra cặp hỏi - đáp liên tiếp",
+          "explanation": "a mở lời chào trước (\"Hi, Mark! Long time no see. You look so healthy!\"). c đáp lời cảm ơn, khen lại và hỏi \"Have you changed your eating habits lately?\". b trả lời câu hỏi Yes/No đó (\"Yes, I have...\"). Trình tự: a – c – b.",
+          "result": "Chọn D."
+        }
+      ],
+      "finalAnswer": "D",
+      "commonMistakes": [],
+      "reviewSuggestions": []
+    },
+    {
+      "id": "sol-eng12-bn-2026-tt2-q40",
+      "questionId": "eng12-bn-2026-tt2-q40",
+      "recognition": "Sắp xếp lượt thoại hội thoại (5 câu) giữa Alex và Sue.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Nối đúng các cặp câu hỏi - trả lời và nhận xét kết thúc",
+          "explanation": "c mở đầu bằng câu hỏi của Alex (\"How are you going to calm your mind...?\"). b trả lời trực tiếp dự định của Sue (\"I’m going to try knitting...\"). a hỏi tiếp về từ khóa \"knitting\" vừa nhắc tới (\"Why do you think knitting is helpful?\"). e giải thích lợi ích của việc đan len. d khép lại bằng nhận xét cá nhân của Alex về tính kiên nhẫn. Trình tự: c – b – a – e – d.",
+          "result": "Chọn C."
+        }
+      ],
+      "finalAnswer": "C",
+      "commonMistakes": [],
+      "reviewSuggestions": []
+    }
+  ]
+}

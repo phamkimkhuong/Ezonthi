@@ -1,0 +1,2099 @@
+{
+  "schemaVersion": "1.0.0",
+  "exam": {
+    "id": "eng12-gl-2026-tt",
+    "subjectId": "english",
+    "title": "Thi thử TN THPT 2026",
+    "duration": 50,
+    "kind": "mock_graduation",
+    "focus": "mixed",
+    "province": "Gia Lai",
+    "sourceOrganization": "Sở GD&ĐT Gia Lai",
+    "academicYear": "2025–2026",
+    "examOrigin": "official_reference",
+    "seriesOrder": 14,
+    "scopeTopicIds": [
+      "eng12-t02",
+      "eng12-t03",
+      "eng12-t04",
+      "eng12-t05",
+      "eng12-t06",
+      "eng12-t07"
+    ],
+    "totalPoints": 10,
+    "formCode": "1101",
+    "blueprintId": "eng12-blueprint-gl-2026-tt",
+    "assessmentVersion": "1.0.0",
+    "resultReleasePolicy": "after_submit",
+    "sourceDocuments": [
+      {
+        "id": "page-1",
+        "label": "Trang 1",
+        "path": "exams/grade12/english/eng12-gl-2026-tt/page-1.webp",
+        "kind": "exam_page",
+        "pageNumber": 1
+      },
+      {
+        "id": "page-2",
+        "label": "Trang 2",
+        "path": "exams/grade12/english/eng12-gl-2026-tt/page-2.webp",
+        "kind": "exam_page",
+        "pageNumber": 2
+      },
+      {
+        "id": "page-3",
+        "label": "Trang 3",
+        "path": "exams/grade12/english/eng12-gl-2026-tt/page-3.webp",
+        "kind": "exam_page",
+        "pageNumber": 3
+      },
+      {
+        "id": "page-4",
+        "label": "Trang 4",
+        "path": "exams/grade12/english/eng12-gl-2026-tt/page-4.webp",
+        "kind": "exam_page",
+        "pageNumber": 4
+      }
+    ],
+    "instructions": [
+      "Đề thi thử trước Kỳ thi Tốt nghiệp THPT năm 2026 của Sở GD&ĐT tỉnh Gia Lai – Mã đề 1101.",
+      "Gồm 40 câu trắc nghiệm (0,25 điểm/câu; tổng 10,0 điểm): Sắp xếp hội thoại/thư/đoạn văn, Đọc hiểu, Đọc điền tin tức/tờ rơi và Đọc điền mệnh đề.",
+      "Thời gian làm bài: 50 phút (không kể thời gian phát đề)."
+    ],
+    "questionIds": [
+      "eng12-gl-2026-tt-q01",
+      "eng12-gl-2026-tt-q02",
+      "eng12-gl-2026-tt-q03",
+      "eng12-gl-2026-tt-q04",
+      "eng12-gl-2026-tt-q05",
+      "eng12-gl-2026-tt-q06",
+      "eng12-gl-2026-tt-q07",
+      "eng12-gl-2026-tt-q08",
+      "eng12-gl-2026-tt-q09",
+      "eng12-gl-2026-tt-q10",
+      "eng12-gl-2026-tt-q11",
+      "eng12-gl-2026-tt-q12",
+      "eng12-gl-2026-tt-q13",
+      "eng12-gl-2026-tt-q14",
+      "eng12-gl-2026-tt-q15",
+      "eng12-gl-2026-tt-q16",
+      "eng12-gl-2026-tt-q17",
+      "eng12-gl-2026-tt-q18",
+      "eng12-gl-2026-tt-q19",
+      "eng12-gl-2026-tt-q20",
+      "eng12-gl-2026-tt-q21",
+      "eng12-gl-2026-tt-q22",
+      "eng12-gl-2026-tt-q23",
+      "eng12-gl-2026-tt-q24",
+      "eng12-gl-2026-tt-q25",
+      "eng12-gl-2026-tt-q26",
+      "eng12-gl-2026-tt-q27",
+      "eng12-gl-2026-tt-q28",
+      "eng12-gl-2026-tt-q29",
+      "eng12-gl-2026-tt-q30",
+      "eng12-gl-2026-tt-q31",
+      "eng12-gl-2026-tt-q32",
+      "eng12-gl-2026-tt-q33",
+      "eng12-gl-2026-tt-q34",
+      "eng12-gl-2026-tt-q35",
+      "eng12-gl-2026-tt-q36",
+      "eng12-gl-2026-tt-q37",
+      "eng12-gl-2026-tt-q38",
+      "eng12-gl-2026-tt-q39",
+      "eng12-gl-2026-tt-q40"
+    ],
+    "createdAt": "2026-12-30T10:20:00.000Z",
+    "dataSource": "r2",
+    "externalDataPath": "exams/grade12/english/eng12-gl-2026-tt/exam.json"
+  },
+  "blueprint": {
+    "id": "eng12-blueprint-gl-2026-tt",
+    "subjectId": "english",
+    "title": "Thi thử TN THPT 2026 – Sở GD&ĐT Gia Lai (2025–2026)",
+    "kind": "mock_graduation",
+    "focus": "mixed",
+    "duration": 50,
+    "totalPoints": 10,
+    "scopeTopicIds": [
+      "eng12-t02",
+      "eng12-t03",
+      "eng12-t04",
+      "eng12-t05",
+      "eng12-t06",
+      "eng12-t07"
+    ],
+    "topicWeights": {
+      "eng12-t02": 0.125,
+      "eng12-t03": 0.45,
+      "eng12-t04": 0.05,
+      "eng12-t05": 0.025,
+      "eng12-t06": 0.225,
+      "eng12-t07": 0.125
+    },
+    "outcomeIds": [],
+    "competencyWeights": {
+      "english_reading": 0.875,
+      "english_writing": 0.125
+    },
+    "difficultyWeights": {
+      "easy": 0.35,
+      "hard": 0.275,
+      "medium": 0.375
+    },
+    "sections": [
+      {
+        "id": "reading",
+        "title": "Đọc hiểu & Đọc điền (Reading & Cloze)",
+        "itemCount": 35,
+        "points": 8.75,
+        "responseType": "multiple_choice"
+      },
+      {
+        "id": "writing",
+        "title": "Sắp xếp hội thoại, thư & đoạn văn (Arrangement)",
+        "itemCount": 5,
+        "points": 1.25,
+        "responseType": "multiple_choice"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "eng12-gl-2026-tt-q01",
+      "subjectId": "english",
+      "topicId": "eng12-t06",
+      "questionTypeId": "eng12-qt18",
+      "content": "a. Paradoxically, overreliance on these generated summaries may inadvertently deteriorate learners' intrinsic reading comprehension and analytical capabilities.\nb. The integration of AI in education has leaped forward with NotebookLM, an advanced analytical tool.\nc. To mitigate this pedagogical risk, educators must establish frameworks positioning the application as a collaborative partner, not a cognitive shortcut.\nd. This unique source-grounding mechanism minimizes academic hallucinations, empowering students to confidently extract precise summaries from their syllabi.\ne. Unlike conventional models, it restricts its generative capabilities strictly to the instructional materials explicitly uploaded by users.",
+      "difficulty": "hard",
+      "sourceType": "official_exam",
+      "province": "Gia Lai",
+      "year": 2026,
+      "responseType": "single_choice",
+      "validatorType": "choice",
+      "points": 0.25,
+      "outcomeIds": [],
+      "competency": "english_writing",
+      "cognitiveLevel": "application",
+      "options": [
+        "A. b - e - a - d - c",
+        "B. b - e - d - a - c",
+        "C. b - a - e - d - c",
+        "D. e - b - d - a - c"
+      ],
+      "correctAnswer": "B",
+      "acceptedAnswers": [
+        "B",
+        "b"
+      ]
+    },
+    {
+      "id": "eng12-gl-2026-tt-q02",
+      "subjectId": "english",
+      "topicId": "eng12-t05",
+      "questionTypeId": "eng12-qt15",
+      "content": "a. Funds from declining traditional industries are now heavily invested in building advanced semiconductor and microprocessor facilities nationwide.\nb. The combined economic and educational shifts firmly establish the nation as a crucial hub in future global supply chains.\nc. Traditional labor-intensive manufacturing has lost significant capital, reducing its market share to a negligible amount.\nd. Maintaining the semiconductor industry requires massive government funding for top universities to train a competitive engineering workforce.\ne. Economic charts show a major five-year shift in foreign direct investment across three main sectors of the domestic economy.",
+      "difficulty": "hard",
+      "sourceType": "official_exam",
+      "province": "Gia Lai",
+      "year": 2026,
+      "responseType": "single_choice",
+      "validatorType": "choice",
+      "points": 0.25,
+      "outcomeIds": [],
+      "competency": "english_writing",
+      "cognitiveLevel": "application",
+      "options": [
+        "A. e - c - d - a - b",
+        "B. e - c - a - d - b",
+        "C. e - a - d - c - b",
+        "D. c - e - a - d - b"
+      ],
+      "correctAnswer": "B",
+      "acceptedAnswers": [
+        "B",
+        "b"
+      ]
+    },
+    {
+      "id": "eng12-gl-2026-tt-q03",
+      "subjectId": "english",
+      "topicId": "eng12-t02",
+      "questionTypeId": "eng12-qt06",
+      "content": "a. Ben: Well, have you thought about wearing flat shoes with soft soles when you visit? That way, you won't damage the stones.\nb. Sue: Hi, Ben. Yesterday, I visited the beautiful castle which no one looks after. What can we do to protect it?\nc. Sue: That's a good idea. Thanks! Bye!\nd. Ben: In my opinion, we shouldn’t take souvenirs, like pieces of stone, from the castle.\ne. Sue: Good point. Is there anything else I can do?",
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "Gia Lai",
+      "year": 2026,
+      "responseType": "single_choice",
+      "validatorType": "choice",
+      "points": 0.25,
+      "outcomeIds": [],
+      "competency": "english_writing",
+      "cognitiveLevel": "application",
+      "options": [
+        "A. b - d - c - a - e",
+        "B. b - d - e - c - a",
+        "C. b - d - e - a - c",
+        "D. b - e - d - c - a"
+      ],
+      "correctAnswer": "C",
+      "acceptedAnswers": [
+        "C",
+        "c"
+      ]
+    },
+    {
+      "id": "eng12-gl-2026-tt-q04",
+      "subjectId": "english",
+      "topicId": "eng12-t02",
+      "questionTypeId": "eng12-qt06",
+      "content": "a. David: Well, not really. I prefer reading books at home.\nb. Emma: Do you enjoy going shopping at the weekend?\nc. Emma: I see. Shopping centres are often very crowded.",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Gia Lai",
+      "year": 2026,
+      "responseType": "single_choice",
+      "validatorType": "choice",
+      "points": 0.25,
+      "outcomeIds": [],
+      "competency": "english_writing",
+      "cognitiveLevel": "application",
+      "options": [
+        "A. a - c - b",
+        "B. b - c - a",
+        "C. b - a - c",
+        "D. c - a - b"
+      ],
+      "correctAnswer": "C",
+      "acceptedAnswers": [
+        "C",
+        "c"
+      ]
+    },
+    {
+      "id": "eng12-gl-2026-tt-q05",
+      "subjectId": "english",
+      "topicId": "eng12-t02",
+      "questionTypeId": "eng12-qt06",
+      "content": "Dear Professor Martinez,\na. African fun is highly communal, surprisingly contrasting with Western individual entertainment.\nb. Brazilians favor loud, social fun, whereas Scandinavians prefer solitary nature experiences.\nc. I'm writing to share our global study on how diverse cultures uniquely define \"fun\".\nd. I look forward to discussing these groundbreaking findings on cultural leisure next month.\ne. Americans link fun to thrilling adventures while Japanese favor peaceful activities like tea ceremonies.\nBest regards,\nZen",
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "Gia Lai",
+      "year": 2026,
+      "responseType": "single_choice",
+      "validatorType": "choice",
+      "points": 0.25,
+      "outcomeIds": [],
+      "competency": "english_writing",
+      "cognitiveLevel": "application",
+      "options": [
+        "A. c - e - b - a - d",
+        "B. a - c - e - b - d",
+        "C. e - a - d - c - b",
+        "D. b - a - c - e - d"
+      ],
+      "correctAnswer": "A",
+      "acceptedAnswers": [
+        "A",
+        "a"
+      ]
+    },
+    {
+      "id": "eng12-gl-2026-tt-q06",
+      "subjectId": "english",
+      "topicId": "eng12-t06",
+      "questionTypeId": "eng12-qt18",
+      "content": "Which of the following is **TRUE** according to the passage?",
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "Gia Lai",
+      "year": 2026,
+      "responseType": "single_choice",
+      "validatorType": "choice",
+      "points": 0.25,
+      "outcomeIds": [],
+      "competency": "english_reading",
+      "cognitiveLevel": "understanding",
+      "stimulus": {
+        "id": "eng12-gl-2026-tt-stim-r1",
+        "title": "Passage 1 (Questions 6–13): Artificial Intelligence and the Future of Work in the US",
+        "content": "Artificial Intelligence (AI) is poised to revolutionize the future of work in the United States (US), promising increased productivity and specialization across industries while reshaping job roles. AI’s deployment, driven by machine learning and neural networks, enhances decision-making processes and automates routine tasks, particularly in sectors like healthcare where **it** improves diagnostics and operational efficiencies.\n\nHowever, the widespread adoption of AI in the US also poses challenges, especially in industries reliant on repetitive tasks. Jobs in sectors such as food service and clerical work face high automation risks, potentially exacerbating economic disparities, particularly in rural communities where these jobs are **prevalent**. Addressing these challenges requires proactive policies focusing on education reform to equip workers with the skills necessary for the evolving job market. **Initiatives to bridge the digital divide and provide economic support for displaced workers transitioning to new roles are also essential.**\n\nPolicy recommendations emphasize strengthening STEM education and digital literacy from early schooling through higher education to prepare the workforce for AI-driven environments. Economic measures, such as a higher minimum wage and targeted tax incentives for worker training, aim to mitigate inequality and promote economic mobility amidst technological change.\n\nStriking a balance between technological advancement and social equity is crucial for AI in the US. By investing in education, fostering innovation, and implementing inclusive policies, the US can harness AI’s potential to drive sustainable economic growth and create opportunities for all Americans. Adaptive policy frameworks, supported by collaborative efforts between government, industry, and educational institutions, will be instrumental in shaping a **resilient** future of work that benefits society as a whole.\n\n(Adapted from: https://innovatureinc.com/the-future-of-artificial-intelligence-in-the-us/)"
+      },
+      "options": [
+        "A. Education reform is not really necessary for workers transitioning to AI-driven roles.",
+        "B. AI will thoroughly benefit high-skilled jobs while leaving low-skilled jobs unaffected.",
+        "C. Strengthening STEM education is irrelevant to preparing the workforce for AI advancements.",
+        "D. The widespread adoption of AI poses challenges primarily in sectors with high automation risks."
+      ],
+      "correctAnswer": "D",
+      "acceptedAnswers": [
+        "D",
+        "d"
+      ]
+    },
+    {
+      "id": "eng12-gl-2026-tt-q07",
+      "subjectId": "english",
+      "topicId": "eng12-t06",
+      "questionTypeId": "eng12-qt18",
+      "content": "The word **it** in paragraph 1 refers to ______.",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Gia Lai",
+      "year": 2026,
+      "responseType": "single_choice",
+      "validatorType": "choice",
+      "points": 0.25,
+      "outcomeIds": [],
+      "competency": "english_reading",
+      "cognitiveLevel": "recognition",
+      "stimulus": {
+        "id": "eng12-gl-2026-tt-stim-r1",
+        "title": "Passage 1 (Questions 6–13): Artificial Intelligence and the Future of Work in the US",
+        "content": "Artificial Intelligence (AI) is poised to revolutionize the future of work in the United States (US), promising increased productivity and specialization across industries while reshaping job roles. AI’s deployment, driven by machine learning and neural networks, enhances decision-making processes and automates routine tasks, particularly in sectors like healthcare where **it** improves diagnostics and operational efficiencies.\n\nHowever, the widespread adoption of AI in the US also poses challenges, especially in industries reliant on repetitive tasks. Jobs in sectors such as food service and clerical work face high automation risks, potentially exacerbating economic disparities, particularly in rural communities where these jobs are **prevalent**. Addressing these challenges requires proactive policies focusing on education reform to equip workers with the skills necessary for the evolving job market. **Initiatives to bridge the digital divide and provide economic support for displaced workers transitioning to new roles are also essential.**\n\nPolicy recommendations emphasize strengthening STEM education and digital literacy from early schooling through higher education to prepare the workforce for AI-driven environments. Economic measures, such as a higher minimum wage and targeted tax incentives for worker training, aim to mitigate inequality and promote economic mobility amidst technological change.\n\nStriking a balance between technological advancement and social equity is crucial for AI in the US. By investing in education, fostering innovation, and implementing inclusive policies, the US can harness AI’s potential to drive sustainable economic growth and create opportunities for all Americans. Adaptive policy frameworks, supported by collaborative efforts between government, industry, and educational institutions, will be instrumental in shaping a **resilient** future of work that benefits society as a whole.\n\n(Adapted from: https://innovatureinc.com/the-future-of-artificial-intelligence-in-the-us/)"
+      },
+      "options": [
+        "A. healthcare",
+        "B. Artificial Intelligence",
+        "C. AI’s deployment",
+        "D. the future of work"
+      ],
+      "correctAnswer": "B",
+      "acceptedAnswers": [
+        "B",
+        "b"
+      ]
+    },
+    {
+      "id": "eng12-gl-2026-tt-q08",
+      "subjectId": "english",
+      "topicId": "eng12-t06",
+      "questionTypeId": "eng12-qt18",
+      "content": "In which paragraph does the writer mention the implementation of AI in the US raises problems?",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Gia Lai",
+      "year": 2026,
+      "responseType": "single_choice",
+      "validatorType": "choice",
+      "points": 0.25,
+      "outcomeIds": [],
+      "competency": "english_reading",
+      "cognitiveLevel": "recognition",
+      "stimulus": {
+        "id": "eng12-gl-2026-tt-stim-r1",
+        "title": "Passage 1 (Questions 6–13): Artificial Intelligence and the Future of Work in the US",
+        "content": "Artificial Intelligence (AI) is poised to revolutionize the future of work in the United States (US), promising increased productivity and specialization across industries while reshaping job roles. AI’s deployment, driven by machine learning and neural networks, enhances decision-making processes and automates routine tasks, particularly in sectors like healthcare where **it** improves diagnostics and operational efficiencies.\n\nHowever, the widespread adoption of AI in the US also poses challenges, especially in industries reliant on repetitive tasks. Jobs in sectors such as food service and clerical work face high automation risks, potentially exacerbating economic disparities, particularly in rural communities where these jobs are **prevalent**. Addressing these challenges requires proactive policies focusing on education reform to equip workers with the skills necessary for the evolving job market. **Initiatives to bridge the digital divide and provide economic support for displaced workers transitioning to new roles are also essential.**\n\nPolicy recommendations emphasize strengthening STEM education and digital literacy from early schooling through higher education to prepare the workforce for AI-driven environments. Economic measures, such as a higher minimum wage and targeted tax incentives for worker training, aim to mitigate inequality and promote economic mobility amidst technological change.\n\nStriking a balance between technological advancement and social equity is crucial for AI in the US. By investing in education, fostering innovation, and implementing inclusive policies, the US can harness AI’s potential to drive sustainable economic growth and create opportunities for all Americans. Adaptive policy frameworks, supported by collaborative efforts between government, industry, and educational institutions, will be instrumental in shaping a **resilient** future of work that benefits society as a whole.\n\n(Adapted from: https://innovatureinc.com/the-future-of-artificial-intelligence-in-the-us/)"
+      },
+      "options": [
+        "A. Paragraph 4",
+        "B. Paragraph 2",
+        "C. Paragraph 3",
+        "D. Paragraph 1"
+      ],
+      "correctAnswer": "B",
+      "acceptedAnswers": [
+        "B",
+        "b"
+      ]
+    },
+    {
+      "id": "eng12-gl-2026-tt-q09",
+      "subjectId": "english",
+      "topicId": "eng12-t06",
+      "questionTypeId": "eng12-qt16",
+      "content": "The word **prevalent** in the second paragraph is **opposite** in meaning to ______.",
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "Gia Lai",
+      "year": 2026,
+      "responseType": "single_choice",
+      "validatorType": "choice",
+      "points": 0.25,
+      "outcomeIds": [],
+      "competency": "english_reading",
+      "cognitiveLevel": "understanding",
+      "stimulus": {
+        "id": "eng12-gl-2026-tt-stim-r1",
+        "title": "Passage 1 (Questions 6–13): Artificial Intelligence and the Future of Work in the US",
+        "content": "Artificial Intelligence (AI) is poised to revolutionize the future of work in the United States (US), promising increased productivity and specialization across industries while reshaping job roles. AI’s deployment, driven by machine learning and neural networks, enhances decision-making processes and automates routine tasks, particularly in sectors like healthcare where **it** improves diagnostics and operational efficiencies.\n\nHowever, the widespread adoption of AI in the US also poses challenges, especially in industries reliant on repetitive tasks. Jobs in sectors such as food service and clerical work face high automation risks, potentially exacerbating economic disparities, particularly in rural communities where these jobs are **prevalent**. Addressing these challenges requires proactive policies focusing on education reform to equip workers with the skills necessary for the evolving job market. **Initiatives to bridge the digital divide and provide economic support for displaced workers transitioning to new roles are also essential.**\n\nPolicy recommendations emphasize strengthening STEM education and digital literacy from early schooling through higher education to prepare the workforce for AI-driven environments. Economic measures, such as a higher minimum wage and targeted tax incentives for worker training, aim to mitigate inequality and promote economic mobility amidst technological change.\n\nStriking a balance between technological advancement and social equity is crucial for AI in the US. By investing in education, fostering innovation, and implementing inclusive policies, the US can harness AI’s potential to drive sustainable economic growth and create opportunities for all Americans. Adaptive policy frameworks, supported by collaborative efforts between government, industry, and educational institutions, will be instrumental in shaping a **resilient** future of work that benefits society as a whole.\n\n(Adapted from: https://innovatureinc.com/the-future-of-artificial-intelligence-in-the-us/)"
+      },
+      "options": [
+        "A. trendy",
+        "B. popular",
+        "C. uncommon",
+        "D. beloved"
+      ],
+      "correctAnswer": "C",
+      "acceptedAnswers": [
+        "C",
+        "c"
+      ]
+    },
+    {
+      "id": "eng12-gl-2026-tt-q10",
+      "subjectId": "english",
+      "topicId": "eng12-t06",
+      "questionTypeId": "eng12-qt18",
+      "content": "Which of the following best paraphrases the underlined sentence in paragraph 2?",
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "Gia Lai",
+      "year": 2026,
+      "responseType": "single_choice",
+      "validatorType": "choice",
+      "points": 0.25,
+      "outcomeIds": [],
+      "competency": "english_reading",
+      "cognitiveLevel": "understanding",
+      "stimulus": {
+        "id": "eng12-gl-2026-tt-stim-r1",
+        "title": "Passage 1 (Questions 6–13): Artificial Intelligence and the Future of Work in the US",
+        "content": "Artificial Intelligence (AI) is poised to revolutionize the future of work in the United States (US), promising increased productivity and specialization across industries while reshaping job roles. AI’s deployment, driven by machine learning and neural networks, enhances decision-making processes and automates routine tasks, particularly in sectors like healthcare where **it** improves diagnostics and operational efficiencies.\n\nHowever, the widespread adoption of AI in the US also poses challenges, especially in industries reliant on repetitive tasks. Jobs in sectors such as food service and clerical work face high automation risks, potentially exacerbating economic disparities, particularly in rural communities where these jobs are **prevalent**. Addressing these challenges requires proactive policies focusing on education reform to equip workers with the skills necessary for the evolving job market. **Initiatives to bridge the digital divide and provide economic support for displaced workers transitioning to new roles are also essential.**\n\nPolicy recommendations emphasize strengthening STEM education and digital literacy from early schooling through higher education to prepare the workforce for AI-driven environments. Economic measures, such as a higher minimum wage and targeted tax incentives for worker training, aim to mitigate inequality and promote economic mobility amidst technological change.\n\nStriking a balance between technological advancement and social equity is crucial for AI in the US. By investing in education, fostering innovation, and implementing inclusive policies, the US can harness AI’s potential to drive sustainable economic growth and create opportunities for all Americans. Adaptive policy frameworks, supported by collaborative efforts between government, industry, and educational institutions, will be instrumental in shaping a **resilient** future of work that benefits society as a whole.\n\n(Adapted from: https://innovatureinc.com/the-future-of-artificial-intelligence-in-the-us/)"
+      },
+      "options": [
+        "A. Closing the digital divide and offering economic support to displaced workers are crucial.",
+        "B. Expanding digital access and supporting workers changing careers are equally important.",
+        "C. Improving digital connectivity and providing financial aid for transitioning workers are essential.",
+        "D. Reducing the digital gap and assisting workers moving into new jobs are necessary."
+      ],
+      "correctAnswer": "A",
+      "acceptedAnswers": [
+        "A",
+        "a"
+      ]
+    },
+    {
+      "id": "eng12-gl-2026-tt-q11",
+      "subjectId": "english",
+      "topicId": "eng12-t06",
+      "questionTypeId": "eng12-qt18",
+      "content": "In which paragraph does the writer discuss how AI enhances decision-making and operational efficiency?",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Gia Lai",
+      "year": 2026,
+      "responseType": "single_choice",
+      "validatorType": "choice",
+      "points": 0.25,
+      "outcomeIds": [],
+      "competency": "english_reading",
+      "cognitiveLevel": "recognition",
+      "stimulus": {
+        "id": "eng12-gl-2026-tt-stim-r1",
+        "title": "Passage 1 (Questions 6–13): Artificial Intelligence and the Future of Work in the US",
+        "content": "Artificial Intelligence (AI) is poised to revolutionize the future of work in the United States (US), promising increased productivity and specialization across industries while reshaping job roles. AI’s deployment, driven by machine learning and neural networks, enhances decision-making processes and automates routine tasks, particularly in sectors like healthcare where **it** improves diagnostics and operational efficiencies.\n\nHowever, the widespread adoption of AI in the US also poses challenges, especially in industries reliant on repetitive tasks. Jobs in sectors such as food service and clerical work face high automation risks, potentially exacerbating economic disparities, particularly in rural communities where these jobs are **prevalent**. Addressing these challenges requires proactive policies focusing on education reform to equip workers with the skills necessary for the evolving job market. **Initiatives to bridge the digital divide and provide economic support for displaced workers transitioning to new roles are also essential.**\n\nPolicy recommendations emphasize strengthening STEM education and digital literacy from early schooling through higher education to prepare the workforce for AI-driven environments. Economic measures, such as a higher minimum wage and targeted tax incentives for worker training, aim to mitigate inequality and promote economic mobility amidst technological change.\n\nStriking a balance between technological advancement and social equity is crucial for AI in the US. By investing in education, fostering innovation, and implementing inclusive policies, the US can harness AI’s potential to drive sustainable economic growth and create opportunities for all Americans. Adaptive policy frameworks, supported by collaborative efforts between government, industry, and educational institutions, will be instrumental in shaping a **resilient** future of work that benefits society as a whole.\n\n(Adapted from: https://innovatureinc.com/the-future-of-artificial-intelligence-in-the-us/)"
+      },
+      "options": [
+        "A. Paragraph 3",
+        "B. Paragraph 1",
+        "C. Paragraph 2",
+        "D. Paragraph 4"
+      ],
+      "correctAnswer": "B",
+      "acceptedAnswers": [
+        "B",
+        "b"
+      ]
+    },
+    {
+      "id": "eng12-gl-2026-tt-q12",
+      "subjectId": "english",
+      "topicId": "eng12-t06",
+      "questionTypeId": "eng12-qt16",
+      "content": "The word **resilient** in paragraph 4 could be best replaced by ______.",
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "Gia Lai",
+      "year": 2026,
+      "responseType": "single_choice",
+      "validatorType": "choice",
+      "points": 0.25,
+      "outcomeIds": [],
+      "competency": "english_reading",
+      "cognitiveLevel": "understanding",
+      "stimulus": {
+        "id": "eng12-gl-2026-tt-stim-r1",
+        "title": "Passage 1 (Questions 6–13): Artificial Intelligence and the Future of Work in the US",
+        "content": "Artificial Intelligence (AI) is poised to revolutionize the future of work in the United States (US), promising increased productivity and specialization across industries while reshaping job roles. AI’s deployment, driven by machine learning and neural networks, enhances decision-making processes and automates routine tasks, particularly in sectors like healthcare where **it** improves diagnostics and operational efficiencies.\n\nHowever, the widespread adoption of AI in the US also poses challenges, especially in industries reliant on repetitive tasks. Jobs in sectors such as food service and clerical work face high automation risks, potentially exacerbating economic disparities, particularly in rural communities where these jobs are **prevalent**. Addressing these challenges requires proactive policies focusing on education reform to equip workers with the skills necessary for the evolving job market. **Initiatives to bridge the digital divide and provide economic support for displaced workers transitioning to new roles are also essential.**\n\nPolicy recommendations emphasize strengthening STEM education and digital literacy from early schooling through higher education to prepare the workforce for AI-driven environments. Economic measures, such as a higher minimum wage and targeted tax incentives for worker training, aim to mitigate inequality and promote economic mobility amidst technological change.\n\nStriking a balance between technological advancement and social equity is crucial for AI in the US. By investing in education, fostering innovation, and implementing inclusive policies, the US can harness AI’s potential to drive sustainable economic growth and create opportunities for all Americans. Adaptive policy frameworks, supported by collaborative efforts between government, industry, and educational institutions, will be instrumental in shaping a **resilient** future of work that benefits society as a whole.\n\n(Adapted from: https://innovatureinc.com/the-future-of-artificial-intelligence-in-the-us/)"
+      },
+      "options": [
+        "A. hopeful",
+        "B. sustainable",
+        "C. successful",
+        "D. vivid"
+      ],
+      "correctAnswer": "B",
+      "acceptedAnswers": [
+        "B",
+        "b"
+      ]
+    },
+    {
+      "id": "eng12-gl-2026-tt-q13",
+      "subjectId": "english",
+      "topicId": "eng12-t06",
+      "questionTypeId": "eng12-qt18",
+      "content": "What is **NOT** mentioned as a policy to exploit AI’s potential in the United States?",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Gia Lai",
+      "year": 2026,
+      "responseType": "single_choice",
+      "validatorType": "choice",
+      "points": 0.25,
+      "outcomeIds": [],
+      "competency": "english_reading",
+      "cognitiveLevel": "recognition",
+      "stimulus": {
+        "id": "eng12-gl-2026-tt-stim-r1",
+        "title": "Passage 1 (Questions 6–13): Artificial Intelligence and the Future of Work in the US",
+        "content": "Artificial Intelligence (AI) is poised to revolutionize the future of work in the United States (US), promising increased productivity and specialization across industries while reshaping job roles. AI’s deployment, driven by machine learning and neural networks, enhances decision-making processes and automates routine tasks, particularly in sectors like healthcare where **it** improves diagnostics and operational efficiencies.\n\nHowever, the widespread adoption of AI in the US also poses challenges, especially in industries reliant on repetitive tasks. Jobs in sectors such as food service and clerical work face high automation risks, potentially exacerbating economic disparities, particularly in rural communities where these jobs are **prevalent**. Addressing these challenges requires proactive policies focusing on education reform to equip workers with the skills necessary for the evolving job market. **Initiatives to bridge the digital divide and provide economic support for displaced workers transitioning to new roles are also essential.**\n\nPolicy recommendations emphasize strengthening STEM education and digital literacy from early schooling through higher education to prepare the workforce for AI-driven environments. Economic measures, such as a higher minimum wage and targeted tax incentives for worker training, aim to mitigate inequality and promote economic mobility amidst technological change.\n\nStriking a balance between technological advancement and social equity is crucial for AI in the US. By investing in education, fostering innovation, and implementing inclusive policies, the US can harness AI’s potential to drive sustainable economic growth and create opportunities for all Americans. Adaptive policy frameworks, supported by collaborative efforts between government, industry, and educational institutions, will be instrumental in shaping a **resilient** future of work that benefits society as a whole.\n\n(Adapted from: https://innovatureinc.com/the-future-of-artificial-intelligence-in-the-us/)"
+      },
+      "options": [
+        "A. reducing workforce demands",
+        "B. fostering innovation",
+        "C. implementing inclusive policies",
+        "D. investing in education"
+      ],
+      "correctAnswer": "A",
+      "acceptedAnswers": [
+        "A",
+        "a"
+      ]
+    },
+    {
+      "id": "eng12-gl-2026-tt-q14",
+      "subjectId": "english",
+      "topicId": "eng12-t03",
+      "questionTypeId": "eng12-qt09",
+      "content": "According to paragraph 1, sustainable construction ______.",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Gia Lai",
+      "year": 2026,
+      "responseType": "single_choice",
+      "validatorType": "choice",
+      "points": 0.25,
+      "outcomeIds": [],
+      "competency": "english_reading",
+      "cognitiveLevel": "recognition",
+      "stimulus": {
+        "id": "eng12-gl-2026-tt-stim-r2",
+        "title": "Passage 2 (Questions 14–23): Sustainable Construction",
+        "content": "In recent decades, growing concern about environmental degradation has encouraged architects and engineers to adopt more sustainable approaches to construction. [I] Modern buildings consume enormous amounts of energy and natural resources, making the construction industry a significant contributor to pollution and climate change. Although numerous studies advocate green architecture, many professionals still struggle to apply these theories effectively in practical projects. As a result, sustainable construction is increasingly regarded not as a temporary trend but as an essential responsibility for the future of urban development. [II]\n\nWhile the terms “green” and “sustainable” are frequently used interchangeably, they are not entirely **synonymous**. Green design generally focuses on improving environmental quality and human well-being, whereas sustainability emphasizes minimizing long-term ecological damage. Certain strategies, such as reducing emissions and lowering energy consumption, satisfy both objectives simultaneously. Others, including improving indoor air quality, may enhance occupant comfort without significantly contributing to environmental preservation. Consequently, achieving genuine sustainability requires a careful balance between environmental protection, economic practicality, and human well-being. [III] Many experts believe that cooperation among investors, architects, and engineers is essential for achieving genuine sustainability. [IV]\n\nThe success of sustainable construction often depends more on building owners than on designers themselves. Since clients finance construction projects, **their** priorities largely determine whether environmental considerations are incorporated into the planning process. During the commissioning stage, architects, engineers, and owners collaborate to establish operational goals and environmental expectations. **Owners who neglect this stage or ignore green considerations may eventually come a cropper, facing excessive maintenance costs, inefficient energy use, and dissatisfaction among occupants.** Such consequences clearly demonstrate the importance of careful planning and long-term decision-making.\n\nDespite the potential advantages of sustainable construction, some clients initially balk at the additional expenses associated with green design. Sustainable projects typically require greater cooperation among architects, contractors, and technical specialists, resulting in higher upfront costs. Nevertheless, advocates argue that these investments are worthwhile because environmentally responsible buildings often reduce long-term operational expenses and may qualify for government incentives such as tax reductions. For this reason, many experts believe sustainable architecture should be regarded not only as an ethical obligation but also as a financially prudent strategy for modern society.\n\n(Adapted from Toefl Reading Comprehension)"
+      },
+      "options": [
+        "A. has entirely replaced traditional construction methods",
+        "B. remains difficult to apply effectively in real construction projects",
+        "C. is considered unnecessary by modern architects and engineers",
+        "D. mainly focuses on lowering labour costs in urban development"
+      ],
+      "correctAnswer": "B",
+      "acceptedAnswers": [
+        "B",
+        "b"
+      ]
+    },
+    {
+      "id": "eng12-gl-2026-tt-q15",
+      "subjectId": "english",
+      "topicId": "eng12-t03",
+      "questionTypeId": "eng12-qt09",
+      "content": "Which of the following best summarises paragraph 1?",
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "Gia Lai",
+      "year": 2026,
+      "responseType": "single_choice",
+      "validatorType": "choice",
+      "points": 0.25,
+      "outcomeIds": [],
+      "competency": "english_reading",
+      "cognitiveLevel": "understanding",
+      "stimulus": {
+        "id": "eng12-gl-2026-tt-stim-r2",
+        "title": "Passage 2 (Questions 14–23): Sustainable Construction",
+        "content": "In recent decades, growing concern about environmental degradation has encouraged architects and engineers to adopt more sustainable approaches to construction. [I] Modern buildings consume enormous amounts of energy and natural resources, making the construction industry a significant contributor to pollution and climate change. Although numerous studies advocate green architecture, many professionals still struggle to apply these theories effectively in practical projects. As a result, sustainable construction is increasingly regarded not as a temporary trend but as an essential responsibility for the future of urban development. [II]\n\nWhile the terms “green” and “sustainable” are frequently used interchangeably, they are not entirely **synonymous**. Green design generally focuses on improving environmental quality and human well-being, whereas sustainability emphasizes minimizing long-term ecological damage. Certain strategies, such as reducing emissions and lowering energy consumption, satisfy both objectives simultaneously. Others, including improving indoor air quality, may enhance occupant comfort without significantly contributing to environmental preservation. Consequently, achieving genuine sustainability requires a careful balance between environmental protection, economic practicality, and human well-being. [III] Many experts believe that cooperation among investors, architects, and engineers is essential for achieving genuine sustainability. [IV]\n\nThe success of sustainable construction often depends more on building owners than on designers themselves. Since clients finance construction projects, **their** priorities largely determine whether environmental considerations are incorporated into the planning process. During the commissioning stage, architects, engineers, and owners collaborate to establish operational goals and environmental expectations. **Owners who neglect this stage or ignore green considerations may eventually come a cropper, facing excessive maintenance costs, inefficient energy use, and dissatisfaction among occupants.** Such consequences clearly demonstrate the importance of careful planning and long-term decision-making.\n\nDespite the potential advantages of sustainable construction, some clients initially balk at the additional expenses associated with green design. Sustainable projects typically require greater cooperation among architects, contractors, and technical specialists, resulting in higher upfront costs. Nevertheless, advocates argue that these investments are worthwhile because environmentally responsible buildings often reduce long-term operational expenses and may qualify for government incentives such as tax reductions. For this reason, many experts believe sustainable architecture should be regarded not only as an ethical obligation but also as a financially prudent strategy for modern society.\n\n(Adapted from Toefl Reading Comprehension)"
+      },
+      "options": [
+        "A. Architects and engineers have gradually lost interest in sustainable approaches to contemporary building design.",
+        "B. Environmental concerns have increased support for sustainable construction despite continuing difficulties in practical implementation.",
+        "C. Government regulations have encouraged construction companies to adopt environmentally responsible building practices nationwide.",
+        "D. Modern construction methods have significantly reduced pollution and environmental damage in urban development worldwide."
+      ],
+      "correctAnswer": "B",
+      "acceptedAnswers": [
+        "B",
+        "b"
+      ]
+    },
+    {
+      "id": "eng12-gl-2026-tt-q16",
+      "subjectId": "english",
+      "topicId": "eng12-t03",
+      "questionTypeId": "eng12-qt09",
+      "content": "Which of the following is **NOT** mentioned as a feature of sustainable or green design?",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Gia Lai",
+      "year": 2026,
+      "responseType": "single_choice",
+      "validatorType": "choice",
+      "points": 0.25,
+      "outcomeIds": [],
+      "competency": "english_reading",
+      "cognitiveLevel": "recognition",
+      "stimulus": {
+        "id": "eng12-gl-2026-tt-stim-r2",
+        "title": "Passage 2 (Questions 14–23): Sustainable Construction",
+        "content": "In recent decades, growing concern about environmental degradation has encouraged architects and engineers to adopt more sustainable approaches to construction. [I] Modern buildings consume enormous amounts of energy and natural resources, making the construction industry a significant contributor to pollution and climate change. Although numerous studies advocate green architecture, many professionals still struggle to apply these theories effectively in practical projects. As a result, sustainable construction is increasingly regarded not as a temporary trend but as an essential responsibility for the future of urban development. [II]\n\nWhile the terms “green” and “sustainable” are frequently used interchangeably, they are not entirely **synonymous**. Green design generally focuses on improving environmental quality and human well-being, whereas sustainability emphasizes minimizing long-term ecological damage. Certain strategies, such as reducing emissions and lowering energy consumption, satisfy both objectives simultaneously. Others, including improving indoor air quality, may enhance occupant comfort without significantly contributing to environmental preservation. Consequently, achieving genuine sustainability requires a careful balance between environmental protection, economic practicality, and human well-being. [III] Many experts believe that cooperation among investors, architects, and engineers is essential for achieving genuine sustainability. [IV]\n\nThe success of sustainable construction often depends more on building owners than on designers themselves. Since clients finance construction projects, **their** priorities largely determine whether environmental considerations are incorporated into the planning process. During the commissioning stage, architects, engineers, and owners collaborate to establish operational goals and environmental expectations. **Owners who neglect this stage or ignore green considerations may eventually come a cropper, facing excessive maintenance costs, inefficient energy use, and dissatisfaction among occupants.** Such consequences clearly demonstrate the importance of careful planning and long-term decision-making.\n\nDespite the potential advantages of sustainable construction, some clients initially balk at the additional expenses associated with green design. Sustainable projects typically require greater cooperation among architects, contractors, and technical specialists, resulting in higher upfront costs. Nevertheless, advocates argue that these investments are worthwhile because environmentally responsible buildings often reduce long-term operational expenses and may qualify for government incentives such as tax reductions. For this reason, many experts believe sustainable architecture should be regarded not only as an ethical obligation but also as a financially prudent strategy for modern society.\n\n(Adapted from Toefl Reading Comprehension)"
+      },
+      "options": [
+        "A. reducing emissions",
+        "B. lowering energy consumption",
+        "C. improving indoor air quality",
+        "D. expanding industrial production"
+      ],
+      "correctAnswer": "D",
+      "acceptedAnswers": [
+        "D",
+        "d"
+      ]
+    },
+    {
+      "id": "eng12-gl-2026-tt-q17",
+      "subjectId": "english",
+      "topicId": "eng12-t03",
+      "questionTypeId": "eng12-qt07",
+      "content": "The word “**synonymous**” in paragraph 2 mostly means ______.",
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "Gia Lai",
+      "year": 2026,
+      "responseType": "single_choice",
+      "validatorType": "choice",
+      "points": 0.25,
+      "outcomeIds": [],
+      "competency": "english_reading",
+      "cognitiveLevel": "understanding",
+      "stimulus": {
+        "id": "eng12-gl-2026-tt-stim-r2",
+        "title": "Passage 2 (Questions 14–23): Sustainable Construction",
+        "content": "In recent decades, growing concern about environmental degradation has encouraged architects and engineers to adopt more sustainable approaches to construction. [I] Modern buildings consume enormous amounts of energy and natural resources, making the construction industry a significant contributor to pollution and climate change. Although numerous studies advocate green architecture, many professionals still struggle to apply these theories effectively in practical projects. As a result, sustainable construction is increasingly regarded not as a temporary trend but as an essential responsibility for the future of urban development. [II]\n\nWhile the terms “green” and “sustainable” are frequently used interchangeably, they are not entirely **synonymous**. Green design generally focuses on improving environmental quality and human well-being, whereas sustainability emphasizes minimizing long-term ecological damage. Certain strategies, such as reducing emissions and lowering energy consumption, satisfy both objectives simultaneously. Others, including improving indoor air quality, may enhance occupant comfort without significantly contributing to environmental preservation. Consequently, achieving genuine sustainability requires a careful balance between environmental protection, economic practicality, and human well-being. [III] Many experts believe that cooperation among investors, architects, and engineers is essential for achieving genuine sustainability. [IV]\n\nThe success of sustainable construction often depends more on building owners than on designers themselves. Since clients finance construction projects, **their** priorities largely determine whether environmental considerations are incorporated into the planning process. During the commissioning stage, architects, engineers, and owners collaborate to establish operational goals and environmental expectations. **Owners who neglect this stage or ignore green considerations may eventually come a cropper, facing excessive maintenance costs, inefficient energy use, and dissatisfaction among occupants.** Such consequences clearly demonstrate the importance of careful planning and long-term decision-making.\n\nDespite the potential advantages of sustainable construction, some clients initially balk at the additional expenses associated with green design. Sustainable projects typically require greater cooperation among architects, contractors, and technical specialists, resulting in higher upfront costs. Nevertheless, advocates argue that these investments are worthwhile because environmentally responsible buildings often reduce long-term operational expenses and may qualify for government incentives such as tax reductions. For this reason, many experts believe sustainable architecture should be regarded not only as an ethical obligation but also as a financially prudent strategy for modern society.\n\n(Adapted from Toefl Reading Comprehension)"
+      },
+      "options": [
+        "A. contradictory",
+        "B. temporary",
+        "C. flexible",
+        "D. identical"
+      ],
+      "correctAnswer": "D",
+      "acceptedAnswers": [
+        "D",
+        "d"
+      ]
+    },
+    {
+      "id": "eng12-gl-2026-tt-q18",
+      "subjectId": "english",
+      "topicId": "eng12-t03",
+      "questionTypeId": "eng12-qt09",
+      "content": "The word “**their**” in paragraph 3 refers to ______.",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Gia Lai",
+      "year": 2026,
+      "responseType": "single_choice",
+      "validatorType": "choice",
+      "points": 0.25,
+      "outcomeIds": [],
+      "competency": "english_reading",
+      "cognitiveLevel": "recognition",
+      "stimulus": {
+        "id": "eng12-gl-2026-tt-stim-r2",
+        "title": "Passage 2 (Questions 14–23): Sustainable Construction",
+        "content": "In recent decades, growing concern about environmental degradation has encouraged architects and engineers to adopt more sustainable approaches to construction. [I] Modern buildings consume enormous amounts of energy and natural resources, making the construction industry a significant contributor to pollution and climate change. Although numerous studies advocate green architecture, many professionals still struggle to apply these theories effectively in practical projects. As a result, sustainable construction is increasingly regarded not as a temporary trend but as an essential responsibility for the future of urban development. [II]\n\nWhile the terms “green” and “sustainable” are frequently used interchangeably, they are not entirely **synonymous**. Green design generally focuses on improving environmental quality and human well-being, whereas sustainability emphasizes minimizing long-term ecological damage. Certain strategies, such as reducing emissions and lowering energy consumption, satisfy both objectives simultaneously. Others, including improving indoor air quality, may enhance occupant comfort without significantly contributing to environmental preservation. Consequently, achieving genuine sustainability requires a careful balance between environmental protection, economic practicality, and human well-being. [III] Many experts believe that cooperation among investors, architects, and engineers is essential for achieving genuine sustainability. [IV]\n\nThe success of sustainable construction often depends more on building owners than on designers themselves. Since clients finance construction projects, **their** priorities largely determine whether environmental considerations are incorporated into the planning process. During the commissioning stage, architects, engineers, and owners collaborate to establish operational goals and environmental expectations. **Owners who neglect this stage or ignore green considerations may eventually come a cropper, facing excessive maintenance costs, inefficient energy use, and dissatisfaction among occupants.** Such consequences clearly demonstrate the importance of careful planning and long-term decision-making.\n\nDespite the potential advantages of sustainable construction, some clients initially balk at the additional expenses associated with green design. Sustainable projects typically require greater cooperation among architects, contractors, and technical specialists, resulting in higher upfront costs. Nevertheless, advocates argue that these investments are worthwhile because environmentally responsible buildings often reduce long-term operational expenses and may qualify for government incentives such as tax reductions. For this reason, many experts believe sustainable architecture should be regarded not only as an ethical obligation but also as a financially prudent strategy for modern society.\n\n(Adapted from Toefl Reading Comprehension)"
+      },
+      "options": [
+        "A. environmental considerations",
+        "B. construction projects",
+        "C. clients",
+        "D. architects and engineers"
+      ],
+      "correctAnswer": "C",
+      "acceptedAnswers": [
+        "C",
+        "c"
+      ]
+    },
+    {
+      "id": "eng12-gl-2026-tt-q19",
+      "subjectId": "english",
+      "topicId": "eng12-t03",
+      "questionTypeId": "eng12-qt09",
+      "content": "Which of the following best paraphrases the underlined sentence in paragraph 3?",
+      "difficulty": "hard",
+      "sourceType": "official_exam",
+      "province": "Gia Lai",
+      "year": 2026,
+      "responseType": "single_choice",
+      "validatorType": "choice",
+      "points": 0.25,
+      "outcomeIds": [],
+      "competency": "english_reading",
+      "cognitiveLevel": "understanding",
+      "stimulus": {
+        "id": "eng12-gl-2026-tt-stim-r2",
+        "title": "Passage 2 (Questions 14–23): Sustainable Construction",
+        "content": "In recent decades, growing concern about environmental degradation has encouraged architects and engineers to adopt more sustainable approaches to construction. [I] Modern buildings consume enormous amounts of energy and natural resources, making the construction industry a significant contributor to pollution and climate change. Although numerous studies advocate green architecture, many professionals still struggle to apply these theories effectively in practical projects. As a result, sustainable construction is increasingly regarded not as a temporary trend but as an essential responsibility for the future of urban development. [II]\n\nWhile the terms “green” and “sustainable” are frequently used interchangeably, they are not entirely **synonymous**. Green design generally focuses on improving environmental quality and human well-being, whereas sustainability emphasizes minimizing long-term ecological damage. Certain strategies, such as reducing emissions and lowering energy consumption, satisfy both objectives simultaneously. Others, including improving indoor air quality, may enhance occupant comfort without significantly contributing to environmental preservation. Consequently, achieving genuine sustainability requires a careful balance between environmental protection, economic practicality, and human well-being. [III] Many experts believe that cooperation among investors, architects, and engineers is essential for achieving genuine sustainability. [IV]\n\nThe success of sustainable construction often depends more on building owners than on designers themselves. Since clients finance construction projects, **their** priorities largely determine whether environmental considerations are incorporated into the planning process. During the commissioning stage, architects, engineers, and owners collaborate to establish operational goals and environmental expectations. **Owners who neglect this stage or ignore green considerations may eventually come a cropper, facing excessive maintenance costs, inefficient energy use, and dissatisfaction among occupants.** Such consequences clearly demonstrate the importance of careful planning and long-term decision-making.\n\nDespite the potential advantages of sustainable construction, some clients initially balk at the additional expenses associated with green design. Sustainable projects typically require greater cooperation among architects, contractors, and technical specialists, resulting in higher upfront costs. Nevertheless, advocates argue that these investments are worthwhile because environmentally responsible buildings often reduce long-term operational expenses and may qualify for government incentives such as tax reductions. For this reason, many experts believe sustainable architecture should be regarded not only as an ethical obligation but also as a financially prudent strategy for modern society.\n\n(Adapted from Toefl Reading Comprehension)"
+      },
+      "options": [
+        "A. Owners ignoring sustainable planning may later experience serious financial and operational difficulties.",
+        "B. Owners reducing construction expenses may successfully satisfy occupants and improve energy management.",
+        "C. Owners supporting sustainable planning may eventually experience reduced maintenance and operational expenses.",
+        "D. Owners focusing on architectural appearance may gradually improve building performance and energy efficiency."
+      ],
+      "correctAnswer": "A",
+      "acceptedAnswers": [
+        "A",
+        "a"
+      ]
+    },
+    {
+      "id": "eng12-gl-2026-tt-q20",
+      "subjectId": "english",
+      "topicId": "eng12-t03",
+      "questionTypeId": "eng12-qt09",
+      "content": "Which of the following is **NOT** true about the commissioning process?",
+      "difficulty": "hard",
+      "sourceType": "official_exam",
+      "province": "Gia Lai",
+      "year": 2026,
+      "responseType": "single_choice",
+      "validatorType": "choice",
+      "points": 0.25,
+      "outcomeIds": [],
+      "competency": "english_reading",
+      "cognitiveLevel": "understanding",
+      "stimulus": {
+        "id": "eng12-gl-2026-tt-stim-r2",
+        "title": "Passage 2 (Questions 14–23): Sustainable Construction",
+        "content": "In recent decades, growing concern about environmental degradation has encouraged architects and engineers to adopt more sustainable approaches to construction. [I] Modern buildings consume enormous amounts of energy and natural resources, making the construction industry a significant contributor to pollution and climate change. Although numerous studies advocate green architecture, many professionals still struggle to apply these theories effectively in practical projects. As a result, sustainable construction is increasingly regarded not as a temporary trend but as an essential responsibility for the future of urban development. [II]\n\nWhile the terms “green” and “sustainable” are frequently used interchangeably, they are not entirely **synonymous**. Green design generally focuses on improving environmental quality and human well-being, whereas sustainability emphasizes minimizing long-term ecological damage. Certain strategies, such as reducing emissions and lowering energy consumption, satisfy both objectives simultaneously. Others, including improving indoor air quality, may enhance occupant comfort without significantly contributing to environmental preservation. Consequently, achieving genuine sustainability requires a careful balance between environmental protection, economic practicality, and human well-being. [III] Many experts believe that cooperation among investors, architects, and engineers is essential for achieving genuine sustainability. [IV]\n\nThe success of sustainable construction often depends more on building owners than on designers themselves. Since clients finance construction projects, **their** priorities largely determine whether environmental considerations are incorporated into the planning process. During the commissioning stage, architects, engineers, and owners collaborate to establish operational goals and environmental expectations. **Owners who neglect this stage or ignore green considerations may eventually come a cropper, facing excessive maintenance costs, inefficient energy use, and dissatisfaction among occupants.** Such consequences clearly demonstrate the importance of careful planning and long-term decision-making.\n\nDespite the potential advantages of sustainable construction, some clients initially balk at the additional expenses associated with green design. Sustainable projects typically require greater cooperation among architects, contractors, and technical specialists, resulting in higher upfront costs. Nevertheless, advocates argue that these investments are worthwhile because environmentally responsible buildings often reduce long-term operational expenses and may qualify for government incentives such as tax reductions. For this reason, many experts believe sustainable architecture should be regarded not only as an ethical obligation but also as a financially prudent strategy for modern society.\n\n(Adapted from Toefl Reading Comprehension)"
+      },
+      "options": [
+        "A. It involves identifying the client’s operational and environmental goals.",
+        "B. It takes place during the early stages of project planning.",
+        "C. It is a process that all building owners choose to undertake.",
+        "D. It provides standards for evaluating different aspects of the project."
+      ],
+      "correctAnswer": "C",
+      "acceptedAnswers": [
+        "C",
+        "c"
+      ]
+    },
+    {
+      "id": "eng12-gl-2026-tt-q21",
+      "subjectId": "english",
+      "topicId": "eng12-t03",
+      "questionTypeId": "eng12-qt09",
+      "content": "Where in the passage does the following sentence best fit?\n“**In a typical project, landscape architects and mechanical, electrical and plumbing engineers do not become involved until a much later stage.**”",
+      "difficulty": "hard",
+      "sourceType": "official_exam",
+      "province": "Gia Lai",
+      "year": 2026,
+      "responseType": "single_choice",
+      "validatorType": "choice",
+      "points": 0.25,
+      "outcomeIds": [],
+      "competency": "english_reading",
+      "cognitiveLevel": "application",
+      "stimulus": {
+        "id": "eng12-gl-2026-tt-stim-r2",
+        "title": "Passage 2 (Questions 14–23): Sustainable Construction",
+        "content": "In recent decades, growing concern about environmental degradation has encouraged architects and engineers to adopt more sustainable approaches to construction. [I] Modern buildings consume enormous amounts of energy and natural resources, making the construction industry a significant contributor to pollution and climate change. Although numerous studies advocate green architecture, many professionals still struggle to apply these theories effectively in practical projects. As a result, sustainable construction is increasingly regarded not as a temporary trend but as an essential responsibility for the future of urban development. [II]\n\nWhile the terms “green” and “sustainable” are frequently used interchangeably, they are not entirely **synonymous**. Green design generally focuses on improving environmental quality and human well-being, whereas sustainability emphasizes minimizing long-term ecological damage. Certain strategies, such as reducing emissions and lowering energy consumption, satisfy both objectives simultaneously. Others, including improving indoor air quality, may enhance occupant comfort without significantly contributing to environmental preservation. Consequently, achieving genuine sustainability requires a careful balance between environmental protection, economic practicality, and human well-being. [III] Many experts believe that cooperation among investors, architects, and engineers is essential for achieving genuine sustainability. [IV]\n\nThe success of sustainable construction often depends more on building owners than on designers themselves. Since clients finance construction projects, **their** priorities largely determine whether environmental considerations are incorporated into the planning process. During the commissioning stage, architects, engineers, and owners collaborate to establish operational goals and environmental expectations. **Owners who neglect this stage or ignore green considerations may eventually come a cropper, facing excessive maintenance costs, inefficient energy use, and dissatisfaction among occupants.** Such consequences clearly demonstrate the importance of careful planning and long-term decision-making.\n\nDespite the potential advantages of sustainable construction, some clients initially balk at the additional expenses associated with green design. Sustainable projects typically require greater cooperation among architects, contractors, and technical specialists, resulting in higher upfront costs. Nevertheless, advocates argue that these investments are worthwhile because environmentally responsible buildings often reduce long-term operational expenses and may qualify for government incentives such as tax reductions. For this reason, many experts believe sustainable architecture should be regarded not only as an ethical obligation but also as a financially prudent strategy for modern society.\n\n(Adapted from Toefl Reading Comprehension)"
+      },
+      "options": [
+        "A. [IV]",
+        "B. [II]",
+        "C. [III]",
+        "D. [I]"
+      ],
+      "correctAnswer": "A",
+      "acceptedAnswers": [
+        "A",
+        "a"
+      ]
+    },
+    {
+      "id": "eng12-gl-2026-tt-q22",
+      "subjectId": "english",
+      "topicId": "eng12-t03",
+      "questionTypeId": "eng12-qt09",
+      "content": "Which of the following best summarises the passage?",
+      "difficulty": "hard",
+      "sourceType": "official_exam",
+      "province": "Gia Lai",
+      "year": 2026,
+      "responseType": "single_choice",
+      "validatorType": "choice",
+      "points": 0.25,
+      "outcomeIds": [],
+      "competency": "english_reading",
+      "cognitiveLevel": "understanding",
+      "stimulus": {
+        "id": "eng12-gl-2026-tt-stim-r2",
+        "title": "Passage 2 (Questions 14–23): Sustainable Construction",
+        "content": "In recent decades, growing concern about environmental degradation has encouraged architects and engineers to adopt more sustainable approaches to construction. [I] Modern buildings consume enormous amounts of energy and natural resources, making the construction industry a significant contributor to pollution and climate change. Although numerous studies advocate green architecture, many professionals still struggle to apply these theories effectively in practical projects. As a result, sustainable construction is increasingly regarded not as a temporary trend but as an essential responsibility for the future of urban development. [II]\n\nWhile the terms “green” and “sustainable” are frequently used interchangeably, they are not entirely **synonymous**. Green design generally focuses on improving environmental quality and human well-being, whereas sustainability emphasizes minimizing long-term ecological damage. Certain strategies, such as reducing emissions and lowering energy consumption, satisfy both objectives simultaneously. Others, including improving indoor air quality, may enhance occupant comfort without significantly contributing to environmental preservation. Consequently, achieving genuine sustainability requires a careful balance between environmental protection, economic practicality, and human well-being. [III] Many experts believe that cooperation among investors, architects, and engineers is essential for achieving genuine sustainability. [IV]\n\nThe success of sustainable construction often depends more on building owners than on designers themselves. Since clients finance construction projects, **their** priorities largely determine whether environmental considerations are incorporated into the planning process. During the commissioning stage, architects, engineers, and owners collaborate to establish operational goals and environmental expectations. **Owners who neglect this stage or ignore green considerations may eventually come a cropper, facing excessive maintenance costs, inefficient energy use, and dissatisfaction among occupants.** Such consequences clearly demonstrate the importance of careful planning and long-term decision-making.\n\nDespite the potential advantages of sustainable construction, some clients initially balk at the additional expenses associated with green design. Sustainable projects typically require greater cooperation among architects, contractors, and technical specialists, resulting in higher upfront costs. Nevertheless, advocates argue that these investments are worthwhile because environmentally responsible buildings often reduce long-term operational expenses and may qualify for government incentives such as tax reductions. For this reason, many experts believe sustainable architecture should be regarded not only as an ethical obligation but also as a financially prudent strategy for modern society.\n\n(Adapted from Toefl Reading Comprehension)"
+      },
+      "options": [
+        "A. Sustainable construction faces criticism for high costs hindering its adoption despite eco-benefits.",
+        "B. The text covers sustainable construction principles, stakeholder roles, and green design's benefits.",
+        "C. It focuses on architectural tech innovations that boost efficiency and cut operational costs.",
+        "D. Strict government regulations are presented as the best solution for urban ecological problems."
+      ],
+      "correctAnswer": "B",
+      "acceptedAnswers": [
+        "B",
+        "b"
+      ]
+    },
+    {
+      "id": "eng12-gl-2026-tt-q23",
+      "subjectId": "english",
+      "topicId": "eng12-t03",
+      "questionTypeId": "eng12-qt09",
+      "content": "Which of the following can be inferred from the passage?",
+      "difficulty": "hard",
+      "sourceType": "official_exam",
+      "province": "Gia Lai",
+      "year": 2026,
+      "responseType": "single_choice",
+      "validatorType": "choice",
+      "points": 0.25,
+      "outcomeIds": [],
+      "competency": "english_reading",
+      "cognitiveLevel": "application",
+      "stimulus": {
+        "id": "eng12-gl-2026-tt-stim-r2",
+        "title": "Passage 2 (Questions 14–23): Sustainable Construction",
+        "content": "In recent decades, growing concern about environmental degradation has encouraged architects and engineers to adopt more sustainable approaches to construction. [I] Modern buildings consume enormous amounts of energy and natural resources, making the construction industry a significant contributor to pollution and climate change. Although numerous studies advocate green architecture, many professionals still struggle to apply these theories effectively in practical projects. As a result, sustainable construction is increasingly regarded not as a temporary trend but as an essential responsibility for the future of urban development. [II]\n\nWhile the terms “green” and “sustainable” are frequently used interchangeably, they are not entirely **synonymous**. Green design generally focuses on improving environmental quality and human well-being, whereas sustainability emphasizes minimizing long-term ecological damage. Certain strategies, such as reducing emissions and lowering energy consumption, satisfy both objectives simultaneously. Others, including improving indoor air quality, may enhance occupant comfort without significantly contributing to environmental preservation. Consequently, achieving genuine sustainability requires a careful balance between environmental protection, economic practicality, and human well-being. [III] Many experts believe that cooperation among investors, architects, and engineers is essential for achieving genuine sustainability. [IV]\n\nThe success of sustainable construction often depends more on building owners than on designers themselves. Since clients finance construction projects, **their** priorities largely determine whether environmental considerations are incorporated into the planning process. During the commissioning stage, architects, engineers, and owners collaborate to establish operational goals and environmental expectations. **Owners who neglect this stage or ignore green considerations may eventually come a cropper, facing excessive maintenance costs, inefficient energy use, and dissatisfaction among occupants.** Such consequences clearly demonstrate the importance of careful planning and long-term decision-making.\n\nDespite the potential advantages of sustainable construction, some clients initially balk at the additional expenses associated with green design. Sustainable projects typically require greater cooperation among architects, contractors, and technical specialists, resulting in higher upfront costs. Nevertheless, advocates argue that these investments are worthwhile because environmentally responsible buildings often reduce long-term operational expenses and may qualify for government incentives such as tax reductions. For this reason, many experts believe sustainable architecture should be regarded not only as an ethical obligation but also as a financially prudent strategy for modern society.\n\n(Adapted from Toefl Reading Comprehension)"
+      },
+      "options": [
+        "A. Financial incentives and environmental awareness may boost future adoption of sustainable construction.",
+        "B. Green design's complexity often hinders cooperation among architects, engineers, and specialists.",
+        "C. Most investors prioritize environmental responsibility over overall construction and operational costs.",
+        "D. Sustainable building financially benefits architects more than property owners or occupants."
+      ],
+      "correctAnswer": "A",
+      "acceptedAnswers": [
+        "A",
+        "a"
+      ]
+    },
+    {
+      "id": "eng12-gl-2026-tt-q24",
+      "subjectId": "english",
+      "topicId": "eng12-t03",
+      "questionTypeId": "eng12-qt08",
+      "content": "",
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "Gia Lai",
+      "year": 2026,
+      "responseType": "single_choice",
+      "validatorType": "choice",
+      "points": 0.25,
+      "outcomeIds": [],
+      "competency": "english_reading",
+      "cognitiveLevel": "understanding",
+      "stimulus": {
+        "id": "eng12-gl-2026-tt-stim-n1",
+        "title": "News (Questions 24–29): Gia Lai – A Rising Destination for National Tourism Year 2026",
+        "content": "**Gia Lai – A Rising Destination for National Tourism Year 2026**\n\nAs Vietnam prepares for National Tourism Year 2026, Gia Lai is becoming one of the country’s most attractive destinations for (24) ______. The province is expected to attract millions of visitors thanks to its beautiful landscapes and diverse tourism products. The “Blue Sea – Windy Highlands” route connects coastal and highland attractions, (25) ______ travelers unique cultural experiences.\n\nVisitors can explore Kon Ka Kinh National Park, discover pristine forests, and learn (26) ______ the traditions of the Bahnar and Jrai ethnic groups. Local authorities are improving tourism infrastructure to (27) ______ increasing demand. The opening ceremony will launch many cultural and sports events that aim (28) ______ Vietnam as a safe destination for (29) ______ tourists. Gia Lai is expected to become a major tourism center in Vietnam.\n\n(Adapted from Vietnam News)"
+      },
+      "options": [
+        "A. tourism sustainable development",
+        "B. sustainable development tourism",
+        "C. sustainable tourism development",
+        "D. development sustainable tourism"
+      ],
+      "correctAnswer": "C",
+      "acceptedAnswers": [
+        "C",
+        "c"
+      ]
+    },
+    {
+      "id": "eng12-gl-2026-tt-q25",
+      "subjectId": "english",
+      "topicId": "eng12-t03",
+      "questionTypeId": "eng12-qt08",
+      "content": "",
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "Gia Lai",
+      "year": 2026,
+      "responseType": "single_choice",
+      "validatorType": "choice",
+      "points": 0.25,
+      "outcomeIds": [],
+      "competency": "english_reading",
+      "cognitiveLevel": "understanding",
+      "stimulus": {
+        "id": "eng12-gl-2026-tt-stim-n1",
+        "title": "News (Questions 24–29): Gia Lai – A Rising Destination for National Tourism Year 2026",
+        "content": "**Gia Lai – A Rising Destination for National Tourism Year 2026**\n\nAs Vietnam prepares for National Tourism Year 2026, Gia Lai is becoming one of the country’s most attractive destinations for (24) ______. The province is expected to attract millions of visitors thanks to its beautiful landscapes and diverse tourism products. The “Blue Sea – Windy Highlands” route connects coastal and highland attractions, (25) ______ travelers unique cultural experiences.\n\nVisitors can explore Kon Ka Kinh National Park, discover pristine forests, and learn (26) ______ the traditions of the Bahnar and Jrai ethnic groups. Local authorities are improving tourism infrastructure to (27) ______ increasing demand. The opening ceremony will launch many cultural and sports events that aim (28) ______ Vietnam as a safe destination for (29) ______ tourists. Gia Lai is expected to become a major tourism center in Vietnam.\n\n(Adapted from Vietnam News)"
+      },
+      "options": [
+        "A. to offer",
+        "B. offering",
+        "C. offer",
+        "D. offered"
+      ],
+      "correctAnswer": "B",
+      "acceptedAnswers": [
+        "B",
+        "b"
+      ]
+    },
+    {
+      "id": "eng12-gl-2026-tt-q26",
+      "subjectId": "english",
+      "topicId": "eng12-t02",
+      "questionTypeId": "eng12-qt04",
+      "content": "",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Gia Lai",
+      "year": 2026,
+      "responseType": "single_choice",
+      "validatorType": "choice",
+      "points": 0.25,
+      "outcomeIds": [],
+      "competency": "english_reading",
+      "cognitiveLevel": "recognition",
+      "stimulus": {
+        "id": "eng12-gl-2026-tt-stim-n1",
+        "title": "News (Questions 24–29): Gia Lai – A Rising Destination for National Tourism Year 2026",
+        "content": "**Gia Lai – A Rising Destination for National Tourism Year 2026**\n\nAs Vietnam prepares for National Tourism Year 2026, Gia Lai is becoming one of the country’s most attractive destinations for (24) ______. The province is expected to attract millions of visitors thanks to its beautiful landscapes and diverse tourism products. The “Blue Sea – Windy Highlands” route connects coastal and highland attractions, (25) ______ travelers unique cultural experiences.\n\nVisitors can explore Kon Ka Kinh National Park, discover pristine forests, and learn (26) ______ the traditions of the Bahnar and Jrai ethnic groups. Local authorities are improving tourism infrastructure to (27) ______ increasing demand. The opening ceremony will launch many cultural and sports events that aim (28) ______ Vietnam as a safe destination for (29) ______ tourists. Gia Lai is expected to become a major tourism center in Vietnam.\n\n(Adapted from Vietnam News)"
+      },
+      "options": [
+        "A. with",
+        "B. about",
+        "C. at",
+        "D. by"
+      ],
+      "correctAnswer": "B",
+      "acceptedAnswers": [
+        "B",
+        "b"
+      ]
+    },
+    {
+      "id": "eng12-gl-2026-tt-q27",
+      "subjectId": "english",
+      "topicId": "eng12-t04",
+      "questionTypeId": "eng12-qt10",
+      "content": "",
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "Gia Lai",
+      "year": 2026,
+      "responseType": "single_choice",
+      "validatorType": "choice",
+      "points": 0.25,
+      "outcomeIds": [],
+      "competency": "english_reading",
+      "cognitiveLevel": "understanding",
+      "stimulus": {
+        "id": "eng12-gl-2026-tt-stim-n1",
+        "title": "News (Questions 24–29): Gia Lai – A Rising Destination for National Tourism Year 2026",
+        "content": "**Gia Lai – A Rising Destination for National Tourism Year 2026**\n\nAs Vietnam prepares for National Tourism Year 2026, Gia Lai is becoming one of the country’s most attractive destinations for (24) ______. The province is expected to attract millions of visitors thanks to its beautiful landscapes and diverse tourism products. The “Blue Sea – Windy Highlands” route connects coastal and highland attractions, (25) ______ travelers unique cultural experiences.\n\nVisitors can explore Kon Ka Kinh National Park, discover pristine forests, and learn (26) ______ the traditions of the Bahnar and Jrai ethnic groups. Local authorities are improving tourism infrastructure to (27) ______ increasing demand. The opening ceremony will launch many cultural and sports events that aim (28) ______ Vietnam as a safe destination for (29) ______ tourists. Gia Lai is expected to become a major tourism center in Vietnam.\n\n(Adapted from Vietnam News)"
+      },
+      "options": [
+        "A. handle",
+        "B. meet",
+        "C. reach",
+        "D. achieve"
+      ],
+      "correctAnswer": "B",
+      "acceptedAnswers": [
+        "B",
+        "b"
+      ]
+    },
+    {
+      "id": "eng12-gl-2026-tt-q28",
+      "subjectId": "english",
+      "topicId": "eng12-t04",
+      "questionTypeId": "eng12-qt11",
+      "content": "",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Gia Lai",
+      "year": 2026,
+      "responseType": "single_choice",
+      "validatorType": "choice",
+      "points": 0.25,
+      "outcomeIds": [],
+      "competency": "english_reading",
+      "cognitiveLevel": "recognition",
+      "stimulus": {
+        "id": "eng12-gl-2026-tt-stim-n1",
+        "title": "News (Questions 24–29): Gia Lai – A Rising Destination for National Tourism Year 2026",
+        "content": "**Gia Lai – A Rising Destination for National Tourism Year 2026**\n\nAs Vietnam prepares for National Tourism Year 2026, Gia Lai is becoming one of the country’s most attractive destinations for (24) ______. The province is expected to attract millions of visitors thanks to its beautiful landscapes and diverse tourism products. The “Blue Sea – Windy Highlands” route connects coastal and highland attractions, (25) ______ travelers unique cultural experiences.\n\nVisitors can explore Kon Ka Kinh National Park, discover pristine forests, and learn (26) ______ the traditions of the Bahnar and Jrai ethnic groups. Local authorities are improving tourism infrastructure to (27) ______ increasing demand. The opening ceremony will launch many cultural and sports events that aim (28) ______ Vietnam as a safe destination for (29) ______ tourists. Gia Lai is expected to become a major tourism center in Vietnam.\n\n(Adapted from Vietnam News)"
+      },
+      "options": [
+        "A. to be promoted",
+        "B. promote",
+        "C. promoting",
+        "D. to promote"
+      ],
+      "correctAnswer": "D",
+      "acceptedAnswers": [
+        "D",
+        "d"
+      ]
+    },
+    {
+      "id": "eng12-gl-2026-tt-q29",
+      "subjectId": "english",
+      "topicId": "eng12-t02",
+      "questionTypeId": "eng12-qt04",
+      "content": "",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Gia Lai",
+      "year": 2026,
+      "responseType": "single_choice",
+      "validatorType": "choice",
+      "points": 0.25,
+      "outcomeIds": [],
+      "competency": "english_reading",
+      "cognitiveLevel": "recognition",
+      "stimulus": {
+        "id": "eng12-gl-2026-tt-stim-n1",
+        "title": "News (Questions 24–29): Gia Lai – A Rising Destination for National Tourism Year 2026",
+        "content": "**Gia Lai – A Rising Destination for National Tourism Year 2026**\n\nAs Vietnam prepares for National Tourism Year 2026, Gia Lai is becoming one of the country’s most attractive destinations for (24) ______. The province is expected to attract millions of visitors thanks to its beautiful landscapes and diverse tourism products. The “Blue Sea – Windy Highlands” route connects coastal and highland attractions, (25) ______ travelers unique cultural experiences.\n\nVisitors can explore Kon Ka Kinh National Park, discover pristine forests, and learn (26) ______ the traditions of the Bahnar and Jrai ethnic groups. Local authorities are improving tourism infrastructure to (27) ______ increasing demand. The opening ceremony will launch many cultural and sports events that aim (28) ______ Vietnam as a safe destination for (29) ______ tourists. Gia Lai is expected to become a major tourism center in Vietnam.\n\n(Adapted from Vietnam News)"
+      },
+      "options": [
+        "A. international",
+        "B. internationalism",
+        "C. internationally",
+        "D. internationality"
+      ],
+      "correctAnswer": "A",
+      "acceptedAnswers": [
+        "A",
+        "a"
+      ]
+    },
+    {
+      "id": "eng12-gl-2026-tt-q30",
+      "subjectId": "english",
+      "topicId": "eng12-t03",
+      "questionTypeId": "eng12-qt08",
+      "content": "",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Gia Lai",
+      "year": 2026,
+      "responseType": "single_choice",
+      "validatorType": "choice",
+      "points": 0.25,
+      "outcomeIds": [],
+      "competency": "english_reading",
+      "cognitiveLevel": "recognition",
+      "stimulus": {
+        "id": "eng12-gl-2026-tt-stim-l1",
+        "title": "Leaflet (Questions 30–35): How to Avoid Healthwashing",
+        "content": "**How to Avoid Healthwashing**\n\nUnderstanding food labels is essential for maintaining a healthy lifestyle. (30) ______ consumers still believe misleading health claims and choose unhealthy products. Here are some practical ways to avoid healthwashing:\n- Buy fresh foods such as vegetables, fruits, nuts, and whole grains whenever possible.\n- Read ingredient lists carefully and avoid products containing too many artificial additives.\n- Compare nutrition labels and (31) ______ suspicious claims before making purchasing decisions.\n- Check the ingredient list carefully to identify hidden sugars and (32) ______ unhealthy fats.\n- Avoid foods that are heavily processed or high in sugar and fat. (33) ______, choosing fresh foods can greatly improve your diet.\n- Select products with a high (34) ______ of transparency and reliable nutritional information.\n- In recent years, many consumers (35) ______ more confident in selecting healthy foods.\n\n(Adapted from https://www.highspeedtraining.co.uk)"
+      },
+      "options": [
+        "A. The other",
+        "B. Another",
+        "C. Other",
+        "D. Others"
+      ],
+      "correctAnswer": "C",
+      "acceptedAnswers": [
+        "C",
+        "c"
+      ]
+    },
+    {
+      "id": "eng12-gl-2026-tt-q31",
+      "subjectId": "english",
+      "topicId": "eng12-t03",
+      "questionTypeId": "eng12-qt07",
+      "content": "",
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "Gia Lai",
+      "year": 2026,
+      "responseType": "single_choice",
+      "validatorType": "choice",
+      "points": 0.25,
+      "outcomeIds": [],
+      "competency": "english_reading",
+      "cognitiveLevel": "understanding",
+      "stimulus": {
+        "id": "eng12-gl-2026-tt-stim-l1",
+        "title": "Leaflet (Questions 30–35): How to Avoid Healthwashing",
+        "content": "**How to Avoid Healthwashing**\n\nUnderstanding food labels is essential for maintaining a healthy lifestyle. (30) ______ consumers still believe misleading health claims and choose unhealthy products. Here are some practical ways to avoid healthwashing:\n- Buy fresh foods such as vegetables, fruits, nuts, and whole grains whenever possible.\n- Read ingredient lists carefully and avoid products containing too many artificial additives.\n- Compare nutrition labels and (31) ______ suspicious claims before making purchasing decisions.\n- Check the ingredient list carefully to identify hidden sugars and (32) ______ unhealthy fats.\n- Avoid foods that are heavily processed or high in sugar and fat. (33) ______, choosing fresh foods can greatly improve your diet.\n- Select products with a high (34) ______ of transparency and reliable nutritional information.\n- In recent years, many consumers (35) ______ more confident in selecting healthy foods.\n\n(Adapted from https://www.highspeedtraining.co.uk)"
+      },
+      "options": [
+        "A. break into",
+        "B. look into",
+        "C. talk into",
+        "D. dip into"
+      ],
+      "correctAnswer": "B",
+      "acceptedAnswers": [
+        "B",
+        "b"
+      ]
+    },
+    {
+      "id": "eng12-gl-2026-tt-q32",
+      "subjectId": "english",
+      "topicId": "eng12-t03",
+      "questionTypeId": "eng12-qt08",
+      "content": "",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Gia Lai",
+      "year": 2026,
+      "responseType": "single_choice",
+      "validatorType": "choice",
+      "points": 0.25,
+      "outcomeIds": [],
+      "competency": "english_reading",
+      "cognitiveLevel": "recognition",
+      "stimulus": {
+        "id": "eng12-gl-2026-tt-stim-l1",
+        "title": "Leaflet (Questions 30–35): How to Avoid Healthwashing",
+        "content": "**How to Avoid Healthwashing**\n\nUnderstanding food labels is essential for maintaining a healthy lifestyle. (30) ______ consumers still believe misleading health claims and choose unhealthy products. Here are some practical ways to avoid healthwashing:\n- Buy fresh foods such as vegetables, fruits, nuts, and whole grains whenever possible.\n- Read ingredient lists carefully and avoid products containing too many artificial additives.\n- Compare nutrition labels and (31) ______ suspicious claims before making purchasing decisions.\n- Check the ingredient list carefully to identify hidden sugars and (32) ______ unhealthy fats.\n- Avoid foods that are heavily processed or high in sugar and fat. (33) ______, choosing fresh foods can greatly improve your diet.\n- Select products with a high (34) ______ of transparency and reliable nutritional information.\n- In recent years, many consumers (35) ______ more confident in selecting healthy foods.\n\n(Adapted from https://www.highspeedtraining.co.uk)"
+      },
+      "options": [
+        "A. an",
+        "B. the",
+        "C. a",
+        "D. Ø (no article)"
+      ],
+      "correctAnswer": "D",
+      "acceptedAnswers": [
+        "D",
+        "d"
+      ]
+    },
+    {
+      "id": "eng12-gl-2026-tt-q33",
+      "subjectId": "english",
+      "topicId": "eng12-t03",
+      "questionTypeId": "eng12-qt08",
+      "content": "",
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "Gia Lai",
+      "year": 2026,
+      "responseType": "single_choice",
+      "validatorType": "choice",
+      "points": 0.25,
+      "outcomeIds": [],
+      "competency": "english_reading",
+      "cognitiveLevel": "understanding",
+      "stimulus": {
+        "id": "eng12-gl-2026-tt-stim-l1",
+        "title": "Leaflet (Questions 30–35): How to Avoid Healthwashing",
+        "content": "**How to Avoid Healthwashing**\n\nUnderstanding food labels is essential for maintaining a healthy lifestyle. (30) ______ consumers still believe misleading health claims and choose unhealthy products. Here are some practical ways to avoid healthwashing:\n- Buy fresh foods such as vegetables, fruits, nuts, and whole grains whenever possible.\n- Read ingredient lists carefully and avoid products containing too many artificial additives.\n- Compare nutrition labels and (31) ______ suspicious claims before making purchasing decisions.\n- Check the ingredient list carefully to identify hidden sugars and (32) ______ unhealthy fats.\n- Avoid foods that are heavily processed or high in sugar and fat. (33) ______, choosing fresh foods can greatly improve your diet.\n- Select products with a high (34) ______ of transparency and reliable nutritional information.\n- In recent years, many consumers (35) ______ more confident in selecting healthy foods.\n\n(Adapted from https://www.highspeedtraining.co.uk)"
+      },
+      "options": [
+        "A. Otherwise",
+        "B. While",
+        "C. Therefore",
+        "D. However"
+      ],
+      "correctAnswer": "C",
+      "acceptedAnswers": [
+        "C",
+        "c"
+      ]
+    },
+    {
+      "id": "eng12-gl-2026-tt-q34",
+      "subjectId": "english",
+      "topicId": "eng12-t03",
+      "questionTypeId": "eng12-qt07",
+      "content": "",
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "Gia Lai",
+      "year": 2026,
+      "responseType": "single_choice",
+      "validatorType": "choice",
+      "points": 0.25,
+      "outcomeIds": [],
+      "competency": "english_reading",
+      "cognitiveLevel": "understanding",
+      "stimulus": {
+        "id": "eng12-gl-2026-tt-stim-l1",
+        "title": "Leaflet (Questions 30–35): How to Avoid Healthwashing",
+        "content": "**How to Avoid Healthwashing**\n\nUnderstanding food labels is essential for maintaining a healthy lifestyle. (30) ______ consumers still believe misleading health claims and choose unhealthy products. Here are some practical ways to avoid healthwashing:\n- Buy fresh foods such as vegetables, fruits, nuts, and whole grains whenever possible.\n- Read ingredient lists carefully and avoid products containing too many artificial additives.\n- Compare nutrition labels and (31) ______ suspicious claims before making purchasing decisions.\n- Check the ingredient list carefully to identify hidden sugars and (32) ______ unhealthy fats.\n- Avoid foods that are heavily processed or high in sugar and fat. (33) ______, choosing fresh foods can greatly improve your diet.\n- Select products with a high (34) ______ of transparency and reliable nutritional information.\n- In recent years, many consumers (35) ______ more confident in selecting healthy foods.\n\n(Adapted from https://www.highspeedtraining.co.uk)"
+      },
+      "options": [
+        "A. level",
+        "B. amount",
+        "C. quality",
+        "D. number"
+      ],
+      "correctAnswer": "A",
+      "acceptedAnswers": [
+        "A",
+        "a"
+      ]
+    },
+    {
+      "id": "eng12-gl-2026-tt-q35",
+      "subjectId": "english",
+      "topicId": "eng12-t03",
+      "questionTypeId": "eng12-qt08",
+      "content": "",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Gia Lai",
+      "year": 2026,
+      "responseType": "single_choice",
+      "validatorType": "choice",
+      "points": 0.25,
+      "outcomeIds": [],
+      "competency": "english_reading",
+      "cognitiveLevel": "recognition",
+      "stimulus": {
+        "id": "eng12-gl-2026-tt-stim-l1",
+        "title": "Leaflet (Questions 30–35): How to Avoid Healthwashing",
+        "content": "**How to Avoid Healthwashing**\n\nUnderstanding food labels is essential for maintaining a healthy lifestyle. (30) ______ consumers still believe misleading health claims and choose unhealthy products. Here are some practical ways to avoid healthwashing:\n- Buy fresh foods such as vegetables, fruits, nuts, and whole grains whenever possible.\n- Read ingredient lists carefully and avoid products containing too many artificial additives.\n- Compare nutrition labels and (31) ______ suspicious claims before making purchasing decisions.\n- Check the ingredient list carefully to identify hidden sugars and (32) ______ unhealthy fats.\n- Avoid foods that are heavily processed or high in sugar and fat. (33) ______, choosing fresh foods can greatly improve your diet.\n- Select products with a high (34) ______ of transparency and reliable nutritional information.\n- In recent years, many consumers (35) ______ more confident in selecting healthy foods.\n\n(Adapted from https://www.highspeedtraining.co.uk)"
+      },
+      "options": [
+        "A. become",
+        "B. are becoming",
+        "C. have become",
+        "D. became"
+      ],
+      "correctAnswer": "C",
+      "acceptedAnswers": [
+        "C",
+        "c"
+      ]
+    },
+    {
+      "id": "eng12-gl-2026-tt-q36",
+      "subjectId": "english",
+      "topicId": "eng12-t07",
+      "questionTypeId": "eng12-qt20",
+      "content": "",
+      "difficulty": "hard",
+      "sourceType": "official_exam",
+      "province": "Gia Lai",
+      "year": 2026,
+      "responseType": "single_choice",
+      "validatorType": "choice",
+      "points": 0.25,
+      "outcomeIds": [],
+      "competency": "english_reading",
+      "cognitiveLevel": "application",
+      "stimulus": {
+        "id": "eng12-gl-2026-tt-stim-r3",
+        "title": "Passage 3 (Questions 36–40): Parental Boasting",
+        "content": "Parental boasting, (36) ______ remains a pervasive practice across societies today. Parents often share their children’s accomplishments, such as academic achievements or career milestones, to convey their family’s values and emphasize their parenting efforts. This cultural tendency to highlight children’s successes is often viewed as (37) ______. However, public displays of family achievements can set unrealistic standards and harm children’s self-esteem.\n\nFueled by the prevalence of social media, (38) ______. Parents can utilize various online platforms to effortlessly celebrate milestones, such as winning competitions or gaining scholarships, while connecting with peers and relatives. This digital amplification, intertwined with the desire for validation, (39) ______. As a result, social networks become a stage where familial pride and societal standards intertwine, shaping perceptions of success and fulfillment.\n\nIn some cultures, this phenomenon reflects collective values, where the family unit’s achievements symbolize a shared effort and societal contribution. At the same time, critics argue that excessive boasting can blur the line between pride and pressure, inadvertently fostering unhealthy competition. (40) ______. Recognizing its implications is essential to fostering a balance between celebrating achievements and nurturing individuality.\n\n(Adapted from https://www.nowtolove.co.nz)"
+      },
+      "options": [
+        "A. whose origins are firmly embedded in deep-rooted social and cultural customs",
+        "B. stems directly from long-standing social practices and varied cultural traditions",
+        "C. that celebrate familial achievements and honor success across multiple generations",
+        "D. originated from deeply enduring cultural beliefs and long-standing societal values"
+      ],
+      "correctAnswer": "A",
+      "acceptedAnswers": [
+        "A",
+        "a"
+      ]
+    },
+    {
+      "id": "eng12-gl-2026-tt-q37",
+      "subjectId": "english",
+      "topicId": "eng12-t07",
+      "questionTypeId": "eng12-qt20",
+      "content": "",
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "Gia Lai",
+      "year": 2026,
+      "responseType": "single_choice",
+      "validatorType": "choice",
+      "points": 0.25,
+      "outcomeIds": [],
+      "competency": "english_reading",
+      "cognitiveLevel": "understanding",
+      "stimulus": {
+        "id": "eng12-gl-2026-tt-stim-r3",
+        "title": "Passage 3 (Questions 36–40): Parental Boasting",
+        "content": "Parental boasting, (36) ______ remains a pervasive practice across societies today. Parents often share their children’s accomplishments, such as academic achievements or career milestones, to convey their family’s values and emphasize their parenting efforts. This cultural tendency to highlight children’s successes is often viewed as (37) ______. However, public displays of family achievements can set unrealistic standards and harm children’s self-esteem.\n\nFueled by the prevalence of social media, (38) ______. Parents can utilize various online platforms to effortlessly celebrate milestones, such as winning competitions or gaining scholarships, while connecting with peers and relatives. This digital amplification, intertwined with the desire for validation, (39) ______. As a result, social networks become a stage where familial pride and societal standards intertwine, shaping perceptions of success and fulfillment.\n\nIn some cultures, this phenomenon reflects collective values, where the family unit’s achievements symbolize a shared effort and societal contribution. At the same time, critics argue that excessive boasting can blur the line between pride and pressure, inadvertently fostering unhealthy competition. (40) ______. Recognizing its implications is essential to fostering a balance between celebrating achievements and nurturing individuality.\n\n(Adapted from https://www.nowtolove.co.nz)"
+      },
+      "options": [
+        "A. a means of gaining social approval or status is elevated within communities",
+        "B. a means of gaining social approval and to elevate status within communities",
+        "C. a means of gaining social approval or elevating status within communities",
+        "D. a means of gaining social approval and elevation of status within communities"
+      ],
+      "correctAnswer": "C",
+      "acceptedAnswers": [
+        "C",
+        "c"
+      ]
+    },
+    {
+      "id": "eng12-gl-2026-tt-q38",
+      "subjectId": "english",
+      "topicId": "eng12-t07",
+      "questionTypeId": "eng12-qt21",
+      "content": "",
+      "difficulty": "hard",
+      "sourceType": "official_exam",
+      "province": "Gia Lai",
+      "year": 2026,
+      "responseType": "single_choice",
+      "validatorType": "choice",
+      "points": 0.25,
+      "outcomeIds": [],
+      "competency": "english_reading",
+      "cognitiveLevel": "application",
+      "stimulus": {
+        "id": "eng12-gl-2026-tt-stim-r3",
+        "title": "Passage 3 (Questions 36–40): Parental Boasting",
+        "content": "Parental boasting, (36) ______ remains a pervasive practice across societies today. Parents often share their children’s accomplishments, such as academic achievements or career milestones, to convey their family’s values and emphasize their parenting efforts. This cultural tendency to highlight children’s successes is often viewed as (37) ______. However, public displays of family achievements can set unrealistic standards and harm children’s self-esteem.\n\nFueled by the prevalence of social media, (38) ______. Parents can utilize various online platforms to effortlessly celebrate milestones, such as winning competitions or gaining scholarships, while connecting with peers and relatives. This digital amplification, intertwined with the desire for validation, (39) ______. As a result, social networks become a stage where familial pride and societal standards intertwine, shaping perceptions of success and fulfillment.\n\nIn some cultures, this phenomenon reflects collective values, where the family unit’s achievements symbolize a shared effort and societal contribution. At the same time, critics argue that excessive boasting can blur the line between pride and pressure, inadvertently fostering unhealthy competition. (40) ______. Recognizing its implications is essential to fostering a balance between celebrating achievements and nurturing individuality.\n\n(Adapted from https://www.nowtolove.co.nz)"
+      },
+      "options": [
+        "A. modern parental boasting is amplified to an unprecedented scale, allowing children’s successes to be showcased to a wider audience",
+        "B. children use modern parental boasting to actively showcase their achievements to a wider audience",
+        "C. their children’s achievements allow modern parents to boast and showcase them to a wider audience",
+        "D. a wider audience now witnesses families showcasing their children’s achievements through modern parental boasting"
+      ],
+      "correctAnswer": "A",
+      "acceptedAnswers": [
+        "A",
+        "a"
+      ]
+    },
+    {
+      "id": "eng12-gl-2026-tt-q39",
+      "subjectId": "english",
+      "topicId": "eng12-t07",
+      "questionTypeId": "eng12-qt21",
+      "content": "",
+      "difficulty": "hard",
+      "sourceType": "official_exam",
+      "province": "Gia Lai",
+      "year": 2026,
+      "responseType": "single_choice",
+      "validatorType": "choice",
+      "points": 0.25,
+      "outcomeIds": [],
+      "competency": "english_reading",
+      "cognitiveLevel": "application",
+      "stimulus": {
+        "id": "eng12-gl-2026-tt-stim-r3",
+        "title": "Passage 3 (Questions 36–40): Parental Boasting",
+        "content": "Parental boasting, (36) ______ remains a pervasive practice across societies today. Parents often share their children’s accomplishments, such as academic achievements or career milestones, to convey their family’s values and emphasize their parenting efforts. This cultural tendency to highlight children’s successes is often viewed as (37) ______. However, public displays of family achievements can set unrealistic standards and harm children’s self-esteem.\n\nFueled by the prevalence of social media, (38) ______. Parents can utilize various online platforms to effortlessly celebrate milestones, such as winning competitions or gaining scholarships, while connecting with peers and relatives. This digital amplification, intertwined with the desire for validation, (39) ______. As a result, social networks become a stage where familial pride and societal standards intertwine, shaping perceptions of success and fulfillment.\n\nIn some cultures, this phenomenon reflects collective values, where the family unit’s achievements symbolize a shared effort and societal contribution. At the same time, critics argue that excessive boasting can blur the line between pride and pressure, inadvertently fostering unhealthy competition. (40) ______. Recognizing its implications is essential to fostering a balance between celebrating achievements and nurturing individuality.\n\n(Adapted from https://www.nowtolove.co.nz)"
+      },
+      "options": [
+        "A. accounts for a shared standard between parents and children",
+        "B. originates from a need for comparison between parents and children",
+        "C. promotes a cycle of comparison between parents and children",
+        "D. triggers a constant rivalry of success between parents and children"
+      ],
+      "correctAnswer": "C",
+      "acceptedAnswers": [
+        "C",
+        "c"
+      ]
+    },
+    {
+      "id": "eng12-gl-2026-tt-q40",
+      "subjectId": "english",
+      "topicId": "eng12-t07",
+      "questionTypeId": "eng12-qt21",
+      "content": "",
+      "difficulty": "hard",
+      "sourceType": "official_exam",
+      "province": "Gia Lai",
+      "year": 2026,
+      "responseType": "single_choice",
+      "validatorType": "choice",
+      "points": 0.25,
+      "outcomeIds": [],
+      "competency": "english_reading",
+      "cognitiveLevel": "application",
+      "stimulus": {
+        "id": "eng12-gl-2026-tt-stim-r3",
+        "title": "Passage 3 (Questions 36–40): Parental Boasting",
+        "content": "Parental boasting, (36) ______ remains a pervasive practice across societies today. Parents often share their children’s accomplishments, such as academic achievements or career milestones, to convey their family’s values and emphasize their parenting efforts. This cultural tendency to highlight children’s successes is often viewed as (37) ______. However, public displays of family achievements can set unrealistic standards and harm children’s self-esteem.\n\nFueled by the prevalence of social media, (38) ______. Parents can utilize various online platforms to effortlessly celebrate milestones, such as winning competitions or gaining scholarships, while connecting with peers and relatives. This digital amplification, intertwined with the desire for validation, (39) ______. As a result, social networks become a stage where familial pride and societal standards intertwine, shaping perceptions of success and fulfillment.\n\nIn some cultures, this phenomenon reflects collective values, where the family unit’s achievements symbolize a shared effort and societal contribution. At the same time, critics argue that excessive boasting can blur the line between pride and pressure, inadvertently fostering unhealthy competition. (40) ______. Recognizing its implications is essential to fostering a balance between celebrating achievements and nurturing individuality.\n\n(Adapted from https://www.nowtolove.co.nz)"
+      },
+      "options": [
+        "A. Boasting excessively about family achievements can lead to alienation, causing unnecessary friction in relationships",
+        "B. Consequently, parental boasting has been entirely eradicated in modern societies due to its negative impacts",
+        "C. Being aware of societal expectations, many individuals feel pressured to showcase their accomplishments",
+        "D. Despite differing perspectives, the culture of parental boasting reflects a complex blend of personal identity and collective reputation"
+      ],
+      "correctAnswer": "D",
+      "acceptedAnswers": [
+        "D",
+        "d"
+      ]
+    }
+  ],
+  "solutions": [
+    {
+      "id": "sol-eng12-gl-2026-tt-q01",
+      "questionId": "eng12-gl-2026-tt-q01",
+      "recognition": "Sắp xếp đoạn văn nghị luận về công cụ AI NotebookLM trong giáo dục.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Phân tích và đối chiếu đáp án",
+          "explanation": "Thứ tự mạch lạc của đoạn văn:\n- **b** mở đầu bằng việc giới thiệu NotebookLM như một bước tiến của AI trong giáo dục.\n- **e** giải thích cơ chế khác biệt (*it* = NotebookLM): chỉ sinh nội dung từ tài liệu người dùng tải lên.\n- **d** tiếp nối bằng cụm *This unique source-grounding mechanism* chỉ cơ chế ở **e** và nêu lợi ích.\n- **a** chuyển ý tương phản (*Paradoxically*): phụ thuộc quá mức vào *these generated summaries* (nhắc lại *precise summaries* ở **d**) có thể làm suy giảm tư duy đọc hiểu.\n- **c** đề xuất giải pháp khắc phục (*this pedagogical risk* = rủi ro nêu ở **a**).\nVậy thứ tự đúng là **b - e - d - a - c**.",
+          "result": "Chọn B."
+        }
+      ],
+      "finalAnswer": "B",
+      "commonMistakes": [],
+      "reviewSuggestions": []
+    },
+    {
+      "id": "sol-eng12-gl-2026-tt-q02",
+      "questionId": "eng12-gl-2026-tt-q02",
+      "recognition": "Sắp xếp đoạn văn mô tả sự dịch chuyển vốn đầu tư FDI sang ngành bán dẫn.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Phân tích và đối chiếu đáp án",
+          "explanation": "Thứ tự hợp lý:\n- **e** giới thiệu tổng quát: biểu đồ kinh tế cho thấy sự dịch chuyển FDI lớn trong 5 năm ở 3 lĩnh vực.\n- **c** nêu sự suy giảm của ngành sản xuất thâm dụng lao động truyền thống.\n- **a** nối tiếp bằng cụm *declining traditional industries*: dòng vốn từ ngành truyền thống được đổ sang xây dựng nhà máy bán dẫn và vi xử lý.\n- **d** nêu yêu cầu nhân lực và đầu tư giáo dục để duy trì ngành bán dẫn.\n- **b** tổng kết (*The combined economic and educational shifts* = ghép cả **a/c** và **d**).\nVậy thứ tự đúng là **e - c - a - d - b**.",
+          "result": "Chọn B."
+        }
+      ],
+      "finalAnswer": "B",
+      "commonMistakes": [],
+      "reviewSuggestions": []
+    },
+    {
+      "id": "sol-eng12-gl-2026-tt-q03",
+      "questionId": "eng12-gl-2026-tt-q03",
+      "recognition": "Sắp xếp hội thoại 5 lượt về cách bảo vệ lâu đài cổ.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Phân tích và đối chiếu đáp án",
+          "explanation": "Mạch hội thoại tự nhiên:\n- **b**: Sue chào Ben, kể việc thăm lâu đài và hỏi cách bảo vệ nó.\n- **d**: Ben đưa ra gợi ý đầu tiên (không lấy mảnh đá làm quà lưu niệm).\n- **e**: Sue đồng tình (*Good point.*) và hỏi thêm gợi ý khác (*Is there anything else I can do?*).\n- **a**: Ben gợi ý thêm (đi giày đế mềm phẳng).\n- **c**: Sue cảm ơn và chào tạm biệt.\nVậy thứ tự đúng là **b - d - e - a - c**.",
+          "result": "Chọn C."
+        }
+      ],
+      "finalAnswer": "C",
+      "commonMistakes": [],
+      "reviewSuggestions": []
+    },
+    {
+      "id": "sol-eng12-gl-2026-tt-q04",
+      "questionId": "eng12-gl-2026-tt-q04",
+      "recognition": "Sắp xếp hội thoại ngắn 3 lượt về sở thích cuối tuần.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Phân tích và đối chiếu đáp án",
+          "explanation": "Mạch hội thoại:\n- **b**: Emma đặt câu hỏi mở (*Do you enjoy going shopping at the weekend?*).\n- **a**: David trả lời trực tiếp (*Well, not really. I prefer reading books at home.*).\n- **c**: Emma phản hồi cảm thông (*I see. Shopping centres are often very crowded.*).\nVậy thứ tự đúng là **b - a - c**.",
+          "result": "Chọn C."
+        }
+      ],
+      "finalAnswer": "C",
+      "commonMistakes": [],
+      "reviewSuggestions": []
+    },
+    {
+      "id": "sol-eng12-gl-2026-tt-q05",
+      "questionId": "eng12-gl-2026-tt-q05",
+      "recognition": "Sắp xếp nội dung email học thuật về định nghĩa \"niềm vui\" ở các nền văn hóa.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Phân tích và đối chiếu đáp án",
+          "explanation": "Sau lời chào *Dear Professor Martinez,*:\n- **c** nêu lý do viết thư (chia sẻ nghiên cứu toàn cầu về cách các nền văn hóa định nghĩa \"fun\").\n- **e**, **b**, **a** lần lượt triển khai các phát hiện cụ thể theo nhóm quốc gia/khu vực. Giữa A (**c-e-b-a-d**) và các đáp án còn lại, chỉ có A mở đầu bằng **c** và kết thúc bằng **d**.\n- **d** khép thư bằng lời mong chờ thảo luận những phát hiện này vào tháng tới.\nVậy thứ tự đúng là **c - e - b - a - d**.",
+          "result": "Chọn A."
+        }
+      ],
+      "finalAnswer": "A",
+      "commonMistakes": [],
+      "reviewSuggestions": []
+    },
+    {
+      "id": "sol-eng12-gl-2026-tt-q06",
+      "questionId": "eng12-gl-2026-tt-q06",
+      "recognition": "Đọc hiểu chi tiết (TRUE) về tác động của AI tại Mỹ.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Phân tích và đối chiếu đáp án",
+          "explanation": "Đoạn 2 nêu rõ: *\"However, the widespread adoption of AI in the US also poses challenges, especially in industries reliant on repetitive tasks. Jobs in sectors such as food service and clerical work face high automation risks...\"* → khớp với **D**.\nLoại các phương án sai: **A** (ngược với *education reform... necessary*), **B** (sai vì các công việc kỹ năng thấp/lặp lại chịu rủi ro tự động hóa cao), **C** (ngược với đoạn 3 nhấn mạnh củng cố giáo dục STEM).",
+          "result": "Chọn D."
+        }
+      ],
+      "finalAnswer": "D",
+      "commonMistakes": [],
+      "reviewSuggestions": []
+    },
+    {
+      "id": "sol-eng12-gl-2026-tt-q07",
+      "questionId": "eng12-gl-2026-tt-q07",
+      "recognition": "Câu hỏi quy chiếu đại từ **it** trong đoạn 1.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Phân tích và đối chiếu đáp án",
+          "explanation": "Xét câu: *\"AI’s deployment, driven by machine learning and neural networks, enhances decision-making processes and automates routine tasks, particularly in sectors like healthcare where **it** improves diagnostics and operational efficiencies.\"* Theo đáp án chính thức của Sở GD&ĐT Gia Lai, **it** quy chiếu cho **Artificial Intelligence** (B) — chủ thể công nghệ chính được nhắc xuyên suốt đoạn văn trong việc cải thiện chẩn đoán và hiệu quả vận hành (dù về mặt cú pháp hẹp của câu đơn, *AI’s deployment* là cụm danh từ chủ ngữ đứng ngay trước).",
+          "result": "Chọn B."
+        }
+      ],
+      "finalAnswer": "B",
+      "commonMistakes": [],
+      "reviewSuggestions": []
+    },
+    {
+      "id": "sol-eng12-gl-2026-tt-q08",
+      "questionId": "eng12-gl-2026-tt-q08",
+      "recognition": "Câu hỏi định vị đoạn văn chứa thông tin về khó khăn/vấn đề của AI.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Phân tích và đối chiếu đáp án",
+          "explanation": "Đoạn 2 bắt đầu bằng: *\"However, the widespread adoption of AI in the US also poses challenges, especially in industries reliant on repetitive tasks...\"* — trực tiếp đề cập đến các vấn đề và rủi ro do AI gây ra (chênh lệch kinh tế, nguy cơ tự động hóa). Vì vậy chọn **Paragraph 2** (B).",
+          "result": "Chọn B."
+        }
+      ],
+      "finalAnswer": "B",
+      "commonMistakes": [],
+      "reviewSuggestions": []
+    },
+    {
+      "id": "sol-eng12-gl-2026-tt-q09",
+      "questionId": "eng12-gl-2026-tt-q09",
+      "recognition": "Câu hỏi từ trái nghĩa của **prevalent** trong đoạn 2.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Phân tích và đối chiếu đáp án",
+          "explanation": "**prevalent** = phổ biến, thịnh hành, thường gặp. Trong ngữ cảnh *rural communities where these jobs are prevalent* (các cộng đồng nông thôn nơi những công việc này phổ biến), từ trái nghĩa là **uncommon** = hiếm gặp, không phổ biến (C).\nCác từ *trendy* (hợp mốt), *popular* (phổ biến, gần nghĩa), *beloved* (được yêu mến) không trái nghĩa với *prevalent*.",
+          "result": "Chọn C."
+        }
+      ],
+      "finalAnswer": "C",
+      "commonMistakes": [],
+      "reviewSuggestions": []
+    },
+    {
+      "id": "sol-eng12-gl-2026-tt-q10",
+      "questionId": "eng12-gl-2026-tt-q10",
+      "recognition": "Câu hỏi diễn đạt lại (paraphrase) câu gạch chân ở đoạn 2.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Phân tích và đối chiếu đáp án",
+          "explanation": "Câu gốc: *\"Initiatives to bridge the digital divide and provide economic support for displaced workers transitioning to new roles are also essential.\"* Phương án **A** diễn đạt lại sát nhất cả hai vế chính (*bridge the digital divide* ≈ *Closing the digital divide*; *provide economic support for displaced workers* ≈ *offering economic support to displaced workers*; *essential* ≈ *crucial*). Lưu ý các phương án C/D cũng khá gần nghĩa, nhưng theo đáp án chính thức, **A** là lựa chọn giữ sát từ khóa *digital divide*, *economic support* và *displaced workers* nhất.",
+          "result": "Chọn A."
+        }
+      ],
+      "finalAnswer": "A",
+      "commonMistakes": [],
+      "reviewSuggestions": []
+    },
+    {
+      "id": "sol-eng12-gl-2026-tt-q11",
+      "questionId": "eng12-gl-2026-tt-q11",
+      "recognition": "Câu hỏi định vị đoạn văn nói AI cải thiện việc ra quyết định và hiệu quả vận hành.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Phân tích và đối chiếu đáp án",
+          "explanation": "Đoạn 1 nêu: *\"enhances decision-making processes and automates routine tasks, particularly in sectors like healthcare where it improves diagnostics and operational efficiencies.\"* Vì vậy thông tin nằm ở **Paragraph 1** (B).",
+          "result": "Chọn B."
+        }
+      ],
+      "finalAnswer": "B",
+      "commonMistakes": [],
+      "reviewSuggestions": []
+    },
+    {
+      "id": "sol-eng12-gl-2026-tt-q12",
+      "questionId": "eng12-gl-2026-tt-q12",
+      "recognition": "Câu hỏi từ đồng nghĩa của **resilient** trong đoạn 4.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Phân tích và đối chiếu đáp án",
+          "explanation": "Trong cụm *\"shaping a **resilient** future of work that benefits society as a whole\"*, **resilient** mang nghĩa kiên cường, bền vững, có khả năng thích ứng và đứng vững trước biến động công nghệ. Từ thay thế phù hợp nhất trong 4 lựa chọn là **sustainable** = bền vững (B), gắn với mạch ý *sustainable economic growth* ở câu ngay trước.",
+          "result": "Chọn B."
+        }
+      ],
+      "finalAnswer": "B",
+      "commonMistakes": [],
+      "reviewSuggestions": []
+    },
+    {
+      "id": "sol-eng12-gl-2026-tt-q13",
+      "questionId": "eng12-gl-2026-tt-q13",
+      "recognition": "Câu hỏi thông tin KHÔNG được đề cập (NOT mentioned) ở đoạn 4.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Phân tích và đối chiếu đáp án",
+          "explanation": "Đoạn 4 nêu rõ ba chính sách: *\"By **investing in education** (D), **fostering innovation** (B), and **implementing inclusive policies** (C), the US can harness AI’s potential...\"* Không có nơi nào đề cập đến **reducing workforce demands** (giảm nhu cầu lực lượng lao động) → chọn **A**.",
+          "result": "Chọn A."
+        }
+      ],
+      "finalAnswer": "A",
+      "commonMistakes": [],
+      "reviewSuggestions": []
+    },
+    {
+      "id": "sol-eng12-gl-2026-tt-q14",
+      "questionId": "eng12-gl-2026-tt-q14",
+      "recognition": "Đọc hiểu chi tiết đoạn 1 về xây dựng bền vững.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Phân tích và đối chiếu đáp án",
+          "explanation": "Đoạn 1 viết: *\"Although numerous studies advocate green architecture, many professionals still struggle to apply these theories effectively in practical projects.\"* Khớp chính xác với **B** (*remains difficult to apply effectively in real construction projects*). Loại A (đã thay thế hoàn toàn), C (không cần thiết), D (giảm chi phí nhân công).",
+          "result": "Chọn B."
+        }
+      ],
+      "finalAnswer": "B",
+      "commonMistakes": [],
+      "reviewSuggestions": []
+    },
+    {
+      "id": "sol-eng12-gl-2026-tt-q15",
+      "questionId": "eng12-gl-2026-tt-q15",
+      "recognition": "Câu hỏi tóm tắt đoạn 1 (main idea of paragraph 1).",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Phân tích và đối chiếu đáp án",
+          "explanation": "Đoạn 1 có hai ý chính: (1) lo ngại môi trường thúc đẩy kiến trúc/xây dựng bền vững trở thành trách nhiệm thiết yếu; (2) giới chuyên môn vẫn gặp khó khăn khi áp dụng vào thực tế. Phương án **B** bao quát đủ cả hai vế. Các lựa chọn A (mất hứng thú), C (quy định chính phủ), D (đã giảm ô nhiễm đáng kể) đều sai lệch so với đoạn 1.",
+          "result": "Chọn B."
+        }
+      ],
+      "finalAnswer": "B",
+      "commonMistakes": [],
+      "reviewSuggestions": []
+    },
+    {
+      "id": "sol-eng12-gl-2026-tt-q16",
+      "questionId": "eng12-gl-2026-tt-q16",
+      "recognition": "Câu hỏi chi tiết KHÔNG được nhắc tới (NOT mentioned) về thiết kế xanh/bền vững.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Phân tích và đối chiếu đáp án",
+          "explanation": "Đoạn 2 liệt kê: *reducing emissions* (A), *lowering energy consumption* (B), và *improving indoor air quality* (C). Phương án **D** (*expanding industrial production* — mở rộng sản xuất công nghiệp) không hề được nhắc tới.",
+          "result": "Chọn D."
+        }
+      ],
+      "finalAnswer": "D",
+      "commonMistakes": [],
+      "reviewSuggestions": []
+    },
+    {
+      "id": "sol-eng12-gl-2026-tt-q17",
+      "questionId": "eng12-gl-2026-tt-q17",
+      "recognition": "Câu hỏi từ đồng nghĩa với **synonymous** trong đoạn 2.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Phân tích và đối chiếu đáp án",
+          "explanation": "**synonymous** = đồng nghĩa, tương đương hoàn toàn về nghĩa (trong câu: *not entirely synonymous* — không hoàn toàn giống hệt nhau). Từ gần nghĩa nhất là **identical** = giống hệt nhau (D). Loại *contradictory* (trái ngược), *temporary* (tạm thời), *flexible* (linh hoạt).",
+          "result": "Chọn D."
+        }
+      ],
+      "finalAnswer": "D",
+      "commonMistakes": [],
+      "reviewSuggestions": []
+    },
+    {
+      "id": "sol-eng12-gl-2026-tt-q18",
+      "questionId": "eng12-gl-2026-tt-q18",
+      "recognition": "Câu hỏi quy chiếu đại từ **their** trong đoạn 3.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Phân tích và đối chiếu đáp án",
+          "explanation": "Câu chứa từ: *\"Since **clients** finance construction projects, **their** priorities largely determine whether environmental considerations are incorporated into the planning process.\"* Rõ ràng **their** quy chiếu cho **clients** (chủ đầu tư/khách hàng) → chọn **C**.",
+          "result": "Chọn C."
+        }
+      ],
+      "finalAnswer": "C",
+      "commonMistakes": [],
+      "reviewSuggestions": []
+    },
+    {
+      "id": "sol-eng12-gl-2026-tt-q19",
+      "questionId": "eng12-gl-2026-tt-q19",
+      "recognition": "Câu hỏi diễn đạt lại (paraphrase) câu gạch chân ở đoạn 3.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Phân tích và đối chiếu đáp án",
+          "explanation": "Câu gốc: *\"Owners who neglect this stage or ignore green considerations may eventually come a cropper, facing excessive maintenance costs, inefficient energy use, and dissatisfaction among occupants.\"* Thành ngữ *come a cropper* = gặp thất bại/rắc rối nghiêm trọng. Do đó **A** diễn đạt chính xác nhất: chủ đầu tư phớt lờ quy hoạch bền vững có thể gặp khó khăn nghiêm trọng về tài chính và vận hành.",
+          "result": "Chọn A."
+        }
+      ],
+      "finalAnswer": "A",
+      "commonMistakes": [],
+      "reviewSuggestions": []
+    },
+    {
+      "id": "sol-eng12-gl-2026-tt-q20",
+      "questionId": "eng12-gl-2026-tt-q20",
+      "recognition": "Câu hỏi thông tin KHÔNG đúng (NOT true) về giai đoạn vận hành thử/lập mục tiêu (commissioning).",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Phân tích và đối chiếu đáp án",
+          "explanation": "Đoạn 3 nêu: *\"Owners who neglect this stage or ignore green considerations may eventually come a cropper...\"* Chứng tỏ **không phải** mọi chủ đầu tư đều thực hiện giai đoạn này → **C** (*all building owners choose to undertake*) sai. (Lưu ý thêm: phương án D hơi mở rộng ngoài dữ kiện trực tiếp trong đoạn, nhưng C mâu thuẫn rõ rệt nhất với văn bản và là đáp án chính thức.)",
+          "result": "Chọn C."
+        }
+      ],
+      "finalAnswer": "C",
+      "commonMistakes": [],
+      "reviewSuggestions": []
+    },
+    {
+      "id": "sol-eng12-gl-2026-tt-q21",
+      "questionId": "eng12-gl-2026-tt-q21",
+      "recognition": "Câu hỏi chèn câu vào vị trí [I], [II], [III] hoặc [IV].",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Phân tích và đối chiếu đáp án",
+          "explanation": "Câu cần chèn nói về việc trong một dự án thông thường, kiến trúc sư cảnh quan và kỹ sư cơ điện/cấp thoát nước chỉ tham gia ở giai đoạn rất muộn. Vị trí **[IV]** (A) đặt ngay sau câu *\"Many experts believe that cooperation among investors, architects, and engineers is essential for achieving genuine sustainability\"*, tạo sự đối lập trực tiếp giữa lý tưởng (phải hợp tác chặt chẽ) và thực tế dự án thông thường (các kỹ sư tham gia quá muộn).",
+          "result": "Chọn A."
+        }
+      ],
+      "finalAnswer": "A",
+      "commonMistakes": [],
+      "reviewSuggestions": []
+    },
+    {
+      "id": "sol-eng12-gl-2026-tt-q22",
+      "questionId": "eng12-gl-2026-tt-q22",
+      "recognition": "Câu hỏi tóm tắt toàn bộ bài đọc.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Phân tích và đối chiếu đáp án",
+          "explanation": "Bố cục toàn bài gồm: (1) tầm quan trọng & thách thức của xây dựng bền vững; (2) nguyên tắc phân biệt *green* và *sustainable* + sự hợp tác các bên; (3) vai trò quyết định của chủ đầu tư (*building owners*); (4) chi phí ban đầu so với lợi ích dài hạn. Phương án **B** (*principles, stakeholder roles, and green design's benefits*) khái quát toàn diện nhất.",
+          "result": "Chọn B."
+        }
+      ],
+      "finalAnswer": "B",
+      "commonMistakes": [],
+      "reviewSuggestions": []
+    },
+    {
+      "id": "sol-eng12-gl-2026-tt-q23",
+      "questionId": "eng12-gl-2026-tt-q23",
+      "recognition": "Câu hỏi suy luận (inference) từ toàn bài.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Phân tích và đối chiếu đáp án",
+          "explanation": "Đoạn 1 nhấn mạnh nhận thức môi trường thúc đẩy ngành xây dựng đổi mới, còn đoạn 4 nêu các tòa nhà xanh giúp giảm chi phí dài hạn và có thể nhận ưu đãi chính phủ (*government incentives such as tax reductions*). Suy ra **A** (ưu đãi tài chính và nhận thức môi trường có thể thúc đẩy việc áp dụng xây dựng bền vững trong tương lai) là hợp lý nhất.",
+          "result": "Chọn A."
+        }
+      ],
+      "finalAnswer": "A",
+      "commonMistakes": [],
+      "reviewSuggestions": []
+    },
+    {
+      "id": "sol-eng12-gl-2026-tt-q24",
+      "questionId": "eng12-gl-2026-tt-q24",
+      "recognition": "Đọc điền trật tự cụm danh từ (word order in noun phrase).",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Phân tích và đối chiếu đáp án",
+          "explanation": "Sau giới từ *for* cần một cụm danh từ có trật tự đúng: **tính từ (sustainable) + danh từ phụ (tourism) + danh từ chính (development)** = **sustainable tourism development** (phát triển du lịch bền vững) → chọn **C**.",
+          "result": "Chọn C."
+        }
+      ],
+      "finalAnswer": "C",
+      "commonMistakes": [],
+      "reviewSuggestions": []
+    },
+    {
+      "id": "sol-eng12-gl-2026-tt-q25",
+      "questionId": "eng12-gl-2026-tt-q25",
+      "recognition": "Đọc điền rút gọn mệnh đề quan hệ / hiện tại phân từ.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Phân tích và đối chiếu đáp án",
+          "explanation": "Mệnh đề chính đã đủ chủ – vị (*The “Blue Sea – Windy Highlands” route connects coastal and highland attractions*), phía sau dấu phẩy cần phân từ mang nghĩa chủ động bổ sung kết quả: **offering** (*travelers unique cultural experiences*) → chọn **B**.",
+          "result": "Chọn B."
+        }
+      ],
+      "finalAnswer": "B",
+      "commonMistakes": [],
+      "reviewSuggestions": []
+    },
+    {
+      "id": "sol-eng12-gl-2026-tt-q26",
+      "questionId": "eng12-gl-2026-tt-q26",
+      "recognition": "Đọc điền giới từ đi với động từ **learn**.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Phân tích và đối chiếu đáp án",
+          "explanation": "Cấu trúc cố định: **learn about something** = tìm hiểu về điều gì (*learn about the traditions of the Bahnar and Jrai ethnic groups*) → chọn **B**.",
+          "result": "Chọn B."
+        }
+      ],
+      "finalAnswer": "B",
+      "commonMistakes": [],
+      "reviewSuggestions": []
+    },
+    {
+      "id": "sol-eng12-gl-2026-tt-q27",
+      "questionId": "eng12-gl-2026-tt-q27",
+      "recognition": "Đọc điền kết hợp từ (collocation) với **demand**.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Phân tích và đối chiếu đáp án",
+          "explanation": "Cụm từ tự nhiên trong kinh tế/du lịch: **meet increasing demand** = đáp ứng nhu cầu ngày càng tăng → chọn **B**.",
+          "result": "Chọn B."
+        }
+      ],
+      "finalAnswer": "B",
+      "commonMistakes": [],
+      "reviewSuggestions": []
+    },
+    {
+      "id": "sol-eng12-gl-2026-tt-q28",
+      "questionId": "eng12-gl-2026-tt-q28",
+      "recognition": "Đọc điền dạng động từ sau **aim**.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Phân tích và đối chiếu đáp án",
+          "explanation": "Cấu trúc chủ động: **aim to do something** = nhằm mục đích làm gì. Chủ ngữ *cultural and sports events* thực hiện hành động quảng bá Việt Nam (*Vietnam* là tân ngữ), nên dùng **to promote** (D), không dùng bị động *to be promoted*.",
+          "result": "Chọn D."
+        }
+      ],
+      "finalAnswer": "D",
+      "commonMistakes": [],
+      "reviewSuggestions": []
+    },
+    {
+      "id": "sol-eng12-gl-2026-tt-q29",
+      "questionId": "eng12-gl-2026-tt-q29",
+      "recognition": "Đọc điền từ loại (word form) trước danh từ **tourists**.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Phân tích và đối chiếu đáp án",
+          "explanation": "Trước danh từ số nhiều *tourists* cần tính từ bổ nghĩa: **international** (A) = quốc tế (*international tourists* = du khách quốc tế). Loại danh từ *internationalism*, *internationality* và trạng từ *internationally*.",
+          "result": "Chọn A."
+        }
+      ],
+      "finalAnswer": "A",
+      "commonMistakes": [],
+      "reviewSuggestions": []
+    },
+    {
+      "id": "sol-eng12-gl-2026-tt-q30",
+      "questionId": "eng12-gl-2026-tt-q30",
+      "recognition": "Đọc điền lượng từ/từ hạn định trước danh từ số nhiều **consumers**.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Phân tích và đối chiếu đáp án",
+          "explanation": "**Other + danh từ số nhiều** mang nghĩa \"những người tiêu dùng khác\" (*Other consumers still believe misleading health claims*). Loại *Another* (+ N số ít), *Others* (đại từ đứng một mình, không đi kèm N), *The other* (ám chỉ nhóm còn lại đã xác định cụ thể trong hai nhóm).",
+          "result": "Chọn C."
+        }
+      ],
+      "finalAnswer": "C",
+      "commonMistakes": [],
+      "reviewSuggestions": []
+    },
+    {
+      "id": "sol-eng12-gl-2026-tt-q31",
+      "questionId": "eng12-gl-2026-tt-q31",
+      "recognition": "Đọc điền cụm động từ (phrasal verb).",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Phân tích và đối chiếu đáp án",
+          "explanation": "- *break into*: đột nhập\n- **look into**: điều tra, xem xét kỹ (*look into suspicious claims* = kiểm chứng các tuyên bố đáng ngờ)\n- *talk into*: thuyết phục\n- *dip into*: lấy dùng một ít / xem qua\nChọn **B**.",
+          "result": "Chọn B."
+        }
+      ],
+      "finalAnswer": "B",
+      "commonMistakes": [],
+      "reviewSuggestions": []
+    },
+    {
+      "id": "sol-eng12-gl-2026-tt-q32",
+      "questionId": "eng12-gl-2026-tt-q32",
+      "recognition": "Đọc điền mạo từ (article).",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Phân tích và đối chiếu đáp án",
+          "explanation": "Danh từ *unhealthy fats* ở dạng số nhiều, mang nghĩa khái quát chung (không xác định trước), nên **không dùng mạo từ** → chọn **D. Ø (no article)**.",
+          "result": "Chọn D."
+        }
+      ],
+      "finalAnswer": "D",
+      "commonMistakes": [],
+      "reviewSuggestions": []
+    },
+    {
+      "id": "sol-eng12-gl-2026-tt-q33",
+      "questionId": "eng12-gl-2026-tt-q33",
+      "recognition": "Đọc điền trạng từ liên kết (linking adverb).",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Phân tích và đối chiếu đáp án",
+          "explanation": "Câu trước khuyên tránh thực phẩm chế biến kỹ/nhiều đường béo; câu sau nêu hệ quả/kết luận tích cực (*choosing fresh foods can greatly improve your diet*). Trong 4 lựa chọn (*Otherwise*, *While*, *Therefore*, *However*), **Therefore** (C = vì vậy/do đó) là phương án phù hợp nhất theo đáp án chính thức.",
+          "result": "Chọn C."
+        }
+      ],
+      "finalAnswer": "C",
+      "commonMistakes": [],
+      "reviewSuggestions": []
+    },
+    {
+      "id": "sol-eng12-gl-2026-tt-q34",
+      "questionId": "eng12-gl-2026-tt-q34",
+      "recognition": "Đọc điền danh từ chỉ mức độ kết hợp với danh từ không đếm được **transparency**.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Phân tích và đối chiếu đáp án",
+          "explanation": "Cụm cố định: **a high level of transparency** = mức độ minh bạch cao (A). Loại *number* (+ N đếm được số nhiều), *amount* (không tự nhiên khi đi với *transparency* trong cụm *a high ... of*), *quality* (không đi với *of transparency*).",
+          "result": "Chọn A."
+        }
+      ],
+      "finalAnswer": "A",
+      "commonMistakes": [],
+      "reviewSuggestions": []
+    },
+    {
+      "id": "sol-eng12-gl-2026-tt-q35",
+      "questionId": "eng12-gl-2026-tt-q35",
+      "recognition": "Đọc điền thì động từ với dấu hiệu **In recent years**.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Phân tích và đối chiếu đáp án",
+          "explanation": "Cụm thời gian **In recent years** (trong những năm gần đây) là dấu hiệu điển hình của **thì hiện tại hoàn thành** (*have/has + V3/V-ed*). Chủ ngữ số nhiều *many consumers* đi với **have become** → chọn **C**.",
+          "result": "Chọn C."
+        }
+      ],
+      "finalAnswer": "C",
+      "commonMistakes": [],
+      "reviewSuggestions": []
+    },
+    {
+      "id": "sol-eng12-gl-2026-tt-q36",
+      "questionId": "eng12-gl-2026-tt-q36",
+      "recognition": "Đọc điền mệnh đề quan hệ không xác định.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Phân tích và đối chiếu đáp án",
+          "explanation": "Chủ ngữ *Parental boasting* đã có động từ chính *remains*, nên chỗ trống sau dấu phẩy cần mệnh đề quan hệ bổ nghĩa. Chỉ **A** (*whose origins are firmly embedded in deep-rooted social and cultural customs*) dùng đúng đại từ sở hữu *whose* thay cho *Parental boasting’s origins*. (Lưu ý: đề gốc của Sở thiếu một dấu phẩy đóng trước *remains*.) Loại B/D vì tạo lỗi câu có hai động từ chính không nối, loại C vì *that* không dùng sau dấu phẩy và động từ *celebrate* sai hòa hợp chủ – vị.",
+          "result": "Chọn A."
+        }
+      ],
+      "finalAnswer": "A",
+      "commonMistakes": [],
+      "reviewSuggestions": []
+    },
+    {
+      "id": "sol-eng12-gl-2026-tt-q37",
+      "questionId": "eng12-gl-2026-tt-q37",
+      "recognition": "Đọc điền cấu trúc song hành (parallel structure).",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Phân tích và đối chiếu đáp án",
+          "explanation": "Sau *a means of*, cần các danh động từ (V-ing) song song nối với *or/and*: **gaining** social approval or **elevating** status within communities → chọn **C**. Loại A (sai cấu trúc mệnh đề), B (*gaining ... and to elevate* không song hành), D (kém song hành hơn dạng V-ing + O).",
+          "result": "Chọn C."
+        }
+      ],
+      "finalAnswer": "C",
+      "commonMistakes": [],
+      "reviewSuggestions": []
+    },
+    {
+      "id": "sol-eng12-gl-2026-tt-q38",
+      "questionId": "eng12-gl-2026-tt-q38",
+      "recognition": "Đọc điền mệnh đề chính khớp với cụm phân từ đầu câu.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Phân tích và đối chiếu đáp án",
+          "explanation": "Cụm phân từ mở đầu *\"Fueled by the prevalence of social media,\"* (được tiếp sức bởi sự phổ biến của mạng xã hội) cần chủ ngữ là đối tượng được khuếch đại: **modern parental boasting** → **A** (*modern parental boasting is amplified to an unprecedented scale...*). Loại B (*children*), C (*their children’s achievements*), D (*a wider audience*) vì lệch nghĩa logic với phân từ *Fueled by...*.",
+          "result": "Chọn A."
+        }
+      ],
+      "finalAnswer": "A",
+      "commonMistakes": [],
+      "reviewSuggestions": []
+    },
+    {
+      "id": "sol-eng12-gl-2026-tt-q39",
+      "questionId": "eng12-gl-2026-tt-q39",
+      "recognition": "Đọc điền cụm vị ngữ phù hợp ngữ cảnh đoạn 2.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Phân tích và đối chiếu đáp án",
+          "explanation": "Chủ ngữ *This digital amplification, intertwined with the desire for validation* (sự khuếch đại số này, đan xen với khao khát được công nhận) kéo theo hệ quả tâm lý/xã hội phù hợp nhất là **promotes a cycle of comparison between parents and children** (thúc đẩy vòng lặp so sánh giữa phụ huynh và con cái) → chọn **C**. Loại A (*accounts for a shared standard*), B (sai quan hệ nhân quả vì nó *khuếch đại* chứ không bắt nguồn từ), D (*rivalry of success between parents and children* lệch sắc thái).",
+          "result": "Chọn C."
+        }
+      ],
+      "finalAnswer": "C",
+      "commonMistakes": [],
+      "reviewSuggestions": []
+    },
+    {
+      "id": "sol-eng12-gl-2026-tt-q40",
+      "questionId": "eng12-gl-2026-tt-q40",
+      "recognition": "Đọc điền câu kết nối ý cân bằng ở đoạn cuối.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Phân tích và đối chiếu đáp án",
+          "explanation": "Đoạn 3 nêu hai mặt: đầu đoạn nói về giá trị tập thể, câu ngay trước nêu phê phán (*excessive boasting can blur the line...*). Câu sau (40) viết: *\"Recognizing its implications is essential to fostering a balance between celebrating achievements and nurturing individuality.\"* Do đó vị trí (40) cần câu tổng hợp cả hai góc nhìn đối lập để dẫn sang việc cân bằng → **D** (*Despite differing perspectives, the culture of parental boasting reflects a complex blend of personal identity and collective reputation*).",
+          "result": "Chọn D."
+        }
+      ],
+      "finalAnswer": "D",
+      "commonMistakes": [],
+      "reviewSuggestions": []
+    }
+  ]
+}

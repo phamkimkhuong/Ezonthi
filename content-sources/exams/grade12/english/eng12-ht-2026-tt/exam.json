@@ -1,0 +1,2099 @@
+{
+  "schemaVersion": "1.0.0",
+  "exam": {
+    "id": "eng12-ht-2026-tt",
+    "subjectId": "english",
+    "title": "Thi thử TN THPT 2026",
+    "duration": 50,
+    "kind": "mock_graduation",
+    "focus": "mixed",
+    "province": "Hà Tĩnh",
+    "sourceOrganization": "Sở GD&ĐT Hà Tĩnh",
+    "academicYear": "2025–2026",
+    "examOrigin": "official_reference",
+    "seriesOrder": 16,
+    "scopeTopicIds": [
+      "eng12-t02",
+      "eng12-t03",
+      "eng12-t05",
+      "eng12-t06",
+      "eng12-t07",
+      "eng12-t10"
+    ],
+    "totalPoints": 10,
+    "formCode": "0201",
+    "blueprintId": "eng12-blueprint-ht-2026-tt",
+    "assessmentVersion": "1.0.0",
+    "resultReleasePolicy": "after_submit",
+    "sourceDocuments": [
+      {
+        "id": "page-1",
+        "label": "Trang 1",
+        "path": "exams/grade12/english/eng12-ht-2026-tt/page-1.webp",
+        "kind": "exam_page",
+        "pageNumber": 1
+      },
+      {
+        "id": "page-2",
+        "label": "Trang 2",
+        "path": "exams/grade12/english/eng12-ht-2026-tt/page-2.webp",
+        "kind": "exam_page",
+        "pageNumber": 2
+      },
+      {
+        "id": "page-3",
+        "label": "Trang 3",
+        "path": "exams/grade12/english/eng12-ht-2026-tt/page-3.webp",
+        "kind": "exam_page",
+        "pageNumber": 3
+      },
+      {
+        "id": "page-4",
+        "label": "Trang 4",
+        "path": "exams/grade12/english/eng12-ht-2026-tt/page-4.webp",
+        "kind": "exam_page",
+        "pageNumber": 4
+      }
+    ],
+    "instructions": [
+      "Đề thi thử Tốt nghiệp THPT năm 2026 chính thức của Sở GD&ĐT Hà Tĩnh – Mã đề 0201.",
+      "Gồm 40 câu trắc nghiệm (0,25 điểm/câu; tổng 10,0 điểm): Đọc hiểu, Đọc điền thông báo/tờ rơi/mệnh đề và Sắp xếp hội thoại/thư/đoạn văn.",
+      "Thời gian làm bài: 50 phút (không kể thời gian phát đề)."
+    ],
+    "questionIds": [
+      "eng12-ht-2026-tt-q01",
+      "eng12-ht-2026-tt-q02",
+      "eng12-ht-2026-tt-q03",
+      "eng12-ht-2026-tt-q04",
+      "eng12-ht-2026-tt-q05",
+      "eng12-ht-2026-tt-q06",
+      "eng12-ht-2026-tt-q07",
+      "eng12-ht-2026-tt-q08",
+      "eng12-ht-2026-tt-q09",
+      "eng12-ht-2026-tt-q10",
+      "eng12-ht-2026-tt-q11",
+      "eng12-ht-2026-tt-q12",
+      "eng12-ht-2026-tt-q13",
+      "eng12-ht-2026-tt-q14",
+      "eng12-ht-2026-tt-q15",
+      "eng12-ht-2026-tt-q16",
+      "eng12-ht-2026-tt-q17",
+      "eng12-ht-2026-tt-q18",
+      "eng12-ht-2026-tt-q19",
+      "eng12-ht-2026-tt-q20",
+      "eng12-ht-2026-tt-q21",
+      "eng12-ht-2026-tt-q22",
+      "eng12-ht-2026-tt-q23",
+      "eng12-ht-2026-tt-q24",
+      "eng12-ht-2026-tt-q25",
+      "eng12-ht-2026-tt-q26",
+      "eng12-ht-2026-tt-q27",
+      "eng12-ht-2026-tt-q28",
+      "eng12-ht-2026-tt-q29",
+      "eng12-ht-2026-tt-q30",
+      "eng12-ht-2026-tt-q31",
+      "eng12-ht-2026-tt-q32",
+      "eng12-ht-2026-tt-q33",
+      "eng12-ht-2026-tt-q34",
+      "eng12-ht-2026-tt-q35",
+      "eng12-ht-2026-tt-q36",
+      "eng12-ht-2026-tt-q37",
+      "eng12-ht-2026-tt-q38",
+      "eng12-ht-2026-tt-q39",
+      "eng12-ht-2026-tt-q40"
+    ],
+    "createdAt": "2026-12-30T10:20:00.000Z",
+    "dataSource": "r2",
+    "externalDataPath": "exams/grade12/english/eng12-ht-2026-tt/exam.json"
+  },
+  "blueprint": {
+    "id": "eng12-blueprint-ht-2026-tt",
+    "subjectId": "english",
+    "title": "Thi thử TN THPT 2026 – Sở GD&ĐT Hà Tĩnh (2025–2026)",
+    "kind": "mock_graduation",
+    "focus": "mixed",
+    "duration": 50,
+    "totalPoints": 10,
+    "scopeTopicIds": [
+      "eng12-t02",
+      "eng12-t03",
+      "eng12-t05",
+      "eng12-t06",
+      "eng12-t07",
+      "eng12-t10"
+    ],
+    "topicWeights": {
+      "eng12-t02": 0.3,
+      "eng12-t03": 0.2,
+      "eng12-t05": 0.15,
+      "eng12-t06": 0.025,
+      "eng12-t07": 0.275,
+      "eng12-t10": 0.05
+    },
+    "outcomeIds": [],
+    "competencyWeights": {
+      "english_reading": 0.875,
+      "english_writing": 0.125
+    },
+    "difficultyWeights": {
+      "easy": 0.35,
+      "hard": 0.25,
+      "medium": 0.4
+    },
+    "sections": [
+      {
+        "id": "reading",
+        "title": "Đọc hiểu & Đọc điền (Reading & Cloze)",
+        "itemCount": 35,
+        "points": 8.75,
+        "responseType": "multiple_choice"
+      },
+      {
+        "id": "writing",
+        "title": "Sắp xếp hội thoại, thư & đoạn văn (Arrangement)",
+        "itemCount": 5,
+        "points": 1.25,
+        "responseType": "multiple_choice"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "eng12-ht-2026-tt-q01",
+      "subjectId": "english",
+      "topicId": "eng12-t03",
+      "questionTypeId": "eng12-qt09",
+      "content": "The word **\"comprehensive\"** in paragraph 1 is closest in meaning to ______.",
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "Hà Tĩnh",
+      "year": 2026,
+      "responseType": "single_choice",
+      "validatorType": "choice",
+      "points": 0.25,
+      "outcomeIds": [],
+      "competency": "english_reading",
+      "cognitiveLevel": "understanding",
+      "stimulus": {
+        "id": "eng12-ht-2026-tt-stim-r1",
+        "title": "Passage 1 (Questions 1–8): Measuring National Progress Beyond GDP",
+        "content": "For decades, national progress has been primarily measured through economic indicators such as gross domestic product (GDP). While these metrics provide useful information about productivity and income, they fail to capture the broader dimensions of human well-being. Increasingly, researchers argue that an exclusive focus on economic growth presents an incomplete and potentially misleading picture of societal advancement. As a result, alternative frameworks have emerged to assess quality of life in more **comprehensive** terms.\n\nOne of the key criticisms of GDP as a measure of progress is that it **overlooks** social and environmental costs. For instance, economic expansion may coincide with rising inequality or environmental degradation, neither of which is reflected in conventional economic statistics. Consequently, policymakers relying solely on GDP may underestimate the long-term consequences of their decisions. This has led to calls for more inclusive indicators that integrate economic, social, and environmental factors.\n\nIn response, several international organisations have developed multidimensional approaches to measuring well-being. These frameworks typically include indicators such as health, education, environmental quality, and life satisfaction. By incorporating both objective conditions and subjective experiences, **they** aim to provide a more nuanced understanding of how individuals and societies are truly faring. However, critics argue that achieving consistency and drawing comparisons with these metrics across diverse cultures can be highly challenging.\n\nDespite these challenges, the shift toward broader measures of progress reflects a fundamental change in how development is conceptualised. **Rather than equating prosperity with economic output alone, there is growing recognition that sustainable development requires balancing multiple dimensions of human welfare.** Although no single framework is without limitations, the move beyond GDP represents an important step toward a more holistic evaluation of progress."
+      },
+      "options": [
+        "A. limited",
+        "B. thorough",
+        "C. specific",
+        "D. superficial"
+      ],
+      "correctAnswer": "B",
+      "acceptedAnswers": [
+        "B",
+        "b"
+      ]
+    },
+    {
+      "id": "eng12-ht-2026-tt-q02",
+      "subjectId": "english",
+      "topicId": "eng12-t03",
+      "questionTypeId": "eng12-qt09",
+      "content": "The word **\"overlooks\"** in paragraph 2 is OPPOSITE in meaning to ______.",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Hà Tĩnh",
+      "year": 2026,
+      "responseType": "single_choice",
+      "validatorType": "choice",
+      "points": 0.25,
+      "outcomeIds": [],
+      "competency": "english_reading",
+      "cognitiveLevel": "understanding",
+      "stimulus": {
+        "id": "eng12-ht-2026-tt-stim-r1",
+        "title": "Passage 1 (Questions 1–8): Measuring National Progress Beyond GDP",
+        "content": "For decades, national progress has been primarily measured through economic indicators such as gross domestic product (GDP). While these metrics provide useful information about productivity and income, they fail to capture the broader dimensions of human well-being. Increasingly, researchers argue that an exclusive focus on economic growth presents an incomplete and potentially misleading picture of societal advancement. As a result, alternative frameworks have emerged to assess quality of life in more **comprehensive** terms.\n\nOne of the key criticisms of GDP as a measure of progress is that it **overlooks** social and environmental costs. For instance, economic expansion may coincide with rising inequality or environmental degradation, neither of which is reflected in conventional economic statistics. Consequently, policymakers relying solely on GDP may underestimate the long-term consequences of their decisions. This has led to calls for more inclusive indicators that integrate economic, social, and environmental factors.\n\nIn response, several international organisations have developed multidimensional approaches to measuring well-being. These frameworks typically include indicators such as health, education, environmental quality, and life satisfaction. By incorporating both objective conditions and subjective experiences, **they** aim to provide a more nuanced understanding of how individuals and societies are truly faring. However, critics argue that achieving consistency and drawing comparisons with these metrics across diverse cultures can be highly challenging.\n\nDespite these challenges, the shift toward broader measures of progress reflects a fundamental change in how development is conceptualised. **Rather than equating prosperity with economic output alone, there is growing recognition that sustainable development requires balancing multiple dimensions of human welfare.** Although no single framework is without limitations, the move beyond GDP represents an important step toward a more holistic evaluation of progress."
+      },
+      "options": [
+        "A. ignores",
+        "B. considers",
+        "C. destroys",
+        "D. neglects"
+      ],
+      "correctAnswer": "B",
+      "acceptedAnswers": [
+        "B",
+        "b"
+      ]
+    },
+    {
+      "id": "eng12-ht-2026-tt-q03",
+      "subjectId": "english",
+      "topicId": "eng12-t03",
+      "questionTypeId": "eng12-qt09",
+      "content": "Which of the following is NOT mentioned in paragraph 3 as an indicator included in multidimensional frameworks?",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Hà Tĩnh",
+      "year": 2026,
+      "responseType": "single_choice",
+      "validatorType": "choice",
+      "points": 0.25,
+      "outcomeIds": [],
+      "competency": "english_reading",
+      "cognitiveLevel": "recognition",
+      "stimulus": {
+        "id": "eng12-ht-2026-tt-stim-r1",
+        "title": "Passage 1 (Questions 1–8): Measuring National Progress Beyond GDP",
+        "content": "For decades, national progress has been primarily measured through economic indicators such as gross domestic product (GDP). While these metrics provide useful information about productivity and income, they fail to capture the broader dimensions of human well-being. Increasingly, researchers argue that an exclusive focus on economic growth presents an incomplete and potentially misleading picture of societal advancement. As a result, alternative frameworks have emerged to assess quality of life in more **comprehensive** terms.\n\nOne of the key criticisms of GDP as a measure of progress is that it **overlooks** social and environmental costs. For instance, economic expansion may coincide with rising inequality or environmental degradation, neither of which is reflected in conventional economic statistics. Consequently, policymakers relying solely on GDP may underestimate the long-term consequences of their decisions. This has led to calls for more inclusive indicators that integrate economic, social, and environmental factors.\n\nIn response, several international organisations have developed multidimensional approaches to measuring well-being. These frameworks typically include indicators such as health, education, environmental quality, and life satisfaction. By incorporating both objective conditions and subjective experiences, **they** aim to provide a more nuanced understanding of how individuals and societies are truly faring. However, critics argue that achieving consistency and drawing comparisons with these metrics across diverse cultures can be highly challenging.\n\nDespite these challenges, the shift toward broader measures of progress reflects a fundamental change in how development is conceptualised. **Rather than equating prosperity with economic output alone, there is growing recognition that sustainable development requires balancing multiple dimensions of human welfare.** Although no single framework is without limitations, the move beyond GDP represents an important step toward a more holistic evaluation of progress."
+      },
+      "options": [
+        "A. environmental quality",
+        "B. health",
+        "C. education",
+        "D. life expectancy"
+      ],
+      "correctAnswer": "D",
+      "acceptedAnswers": [
+        "D",
+        "d"
+      ]
+    },
+    {
+      "id": "eng12-ht-2026-tt-q04",
+      "subjectId": "english",
+      "topicId": "eng12-t03",
+      "questionTypeId": "eng12-qt09",
+      "content": "Which of the following is TRUE according to the passage?",
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "Hà Tĩnh",
+      "year": 2026,
+      "responseType": "single_choice",
+      "validatorType": "choice",
+      "points": 0.25,
+      "outcomeIds": [],
+      "competency": "english_reading",
+      "cognitiveLevel": "understanding",
+      "stimulus": {
+        "id": "eng12-ht-2026-tt-stim-r1",
+        "title": "Passage 1 (Questions 1–8): Measuring National Progress Beyond GDP",
+        "content": "For decades, national progress has been primarily measured through economic indicators such as gross domestic product (GDP). While these metrics provide useful information about productivity and income, they fail to capture the broader dimensions of human well-being. Increasingly, researchers argue that an exclusive focus on economic growth presents an incomplete and potentially misleading picture of societal advancement. As a result, alternative frameworks have emerged to assess quality of life in more **comprehensive** terms.\n\nOne of the key criticisms of GDP as a measure of progress is that it **overlooks** social and environmental costs. For instance, economic expansion may coincide with rising inequality or environmental degradation, neither of which is reflected in conventional economic statistics. Consequently, policymakers relying solely on GDP may underestimate the long-term consequences of their decisions. This has led to calls for more inclusive indicators that integrate economic, social, and environmental factors.\n\nIn response, several international organisations have developed multidimensional approaches to measuring well-being. These frameworks typically include indicators such as health, education, environmental quality, and life satisfaction. By incorporating both objective conditions and subjective experiences, **they** aim to provide a more nuanced understanding of how individuals and societies are truly faring. However, critics argue that achieving consistency and drawing comparisons with these metrics across diverse cultures can be highly challenging.\n\nDespite these challenges, the shift toward broader measures of progress reflects a fundamental change in how development is conceptualised. **Rather than equating prosperity with economic output alone, there is growing recognition that sustainable development requires balancing multiple dimensions of human welfare.** Although no single framework is without limitations, the move beyond GDP represents an important step toward a more holistic evaluation of progress."
+      },
+      "options": [
+        "A. GDP fully reflects both economic and social development.",
+        "B. Multidimensional frameworks include only objective indicators.",
+        "C. Alternative measures aim to assess well-being more comprehensively.",
+        "D. All countries agree on a single standard for measuring well-being."
+      ],
+      "correctAnswer": "C",
+      "acceptedAnswers": [
+        "C",
+        "c"
+      ]
+    },
+    {
+      "id": "eng12-ht-2026-tt-q05",
+      "subjectId": "english",
+      "topicId": "eng12-t03",
+      "questionTypeId": "eng12-qt09",
+      "content": "The word **\"they\"** in paragraph 3 refers to ______",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Hà Tĩnh",
+      "year": 2026,
+      "responseType": "single_choice",
+      "validatorType": "choice",
+      "points": 0.25,
+      "outcomeIds": [],
+      "competency": "english_reading",
+      "cognitiveLevel": "recognition",
+      "stimulus": {
+        "id": "eng12-ht-2026-tt-stim-r1",
+        "title": "Passage 1 (Questions 1–8): Measuring National Progress Beyond GDP",
+        "content": "For decades, national progress has been primarily measured through economic indicators such as gross domestic product (GDP). While these metrics provide useful information about productivity and income, they fail to capture the broader dimensions of human well-being. Increasingly, researchers argue that an exclusive focus on economic growth presents an incomplete and potentially misleading picture of societal advancement. As a result, alternative frameworks have emerged to assess quality of life in more **comprehensive** terms.\n\nOne of the key criticisms of GDP as a measure of progress is that it **overlooks** social and environmental costs. For instance, economic expansion may coincide with rising inequality or environmental degradation, neither of which is reflected in conventional economic statistics. Consequently, policymakers relying solely on GDP may underestimate the long-term consequences of their decisions. This has led to calls for more inclusive indicators that integrate economic, social, and environmental factors.\n\nIn response, several international organisations have developed multidimensional approaches to measuring well-being. These frameworks typically include indicators such as health, education, environmental quality, and life satisfaction. By incorporating both objective conditions and subjective experiences, **they** aim to provide a more nuanced understanding of how individuals and societies are truly faring. However, critics argue that achieving consistency and drawing comparisons with these metrics across diverse cultures can be highly challenging.\n\nDespite these challenges, the shift toward broader measures of progress reflects a fundamental change in how development is conceptualised. **Rather than equating prosperity with economic output alone, there is growing recognition that sustainable development requires balancing multiple dimensions of human welfare.** Although no single framework is without limitations, the move beyond GDP represents an important step toward a more holistic evaluation of progress."
+      },
+      "options": [
+        "A. subjective experiences",
+        "B. environmental factors",
+        "C. objective conditions",
+        "D. multidimensional approaches"
+      ],
+      "correctAnswer": "D",
+      "acceptedAnswers": [
+        "D",
+        "d"
+      ]
+    },
+    {
+      "id": "eng12-ht-2026-tt-q06",
+      "subjectId": "english",
+      "topicId": "eng12-t03",
+      "questionTypeId": "eng12-qt09",
+      "content": "Which paragraph mentions the difficulties in standardizing and comparing new measures across various cultures?",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Hà Tĩnh",
+      "year": 2026,
+      "responseType": "single_choice",
+      "validatorType": "choice",
+      "points": 0.25,
+      "outcomeIds": [],
+      "competency": "english_reading",
+      "cognitiveLevel": "recognition",
+      "stimulus": {
+        "id": "eng12-ht-2026-tt-stim-r1",
+        "title": "Passage 1 (Questions 1–8): Measuring National Progress Beyond GDP",
+        "content": "For decades, national progress has been primarily measured through economic indicators such as gross domestic product (GDP). While these metrics provide useful information about productivity and income, they fail to capture the broader dimensions of human well-being. Increasingly, researchers argue that an exclusive focus on economic growth presents an incomplete and potentially misleading picture of societal advancement. As a result, alternative frameworks have emerged to assess quality of life in more **comprehensive** terms.\n\nOne of the key criticisms of GDP as a measure of progress is that it **overlooks** social and environmental costs. For instance, economic expansion may coincide with rising inequality or environmental degradation, neither of which is reflected in conventional economic statistics. Consequently, policymakers relying solely on GDP may underestimate the long-term consequences of their decisions. This has led to calls for more inclusive indicators that integrate economic, social, and environmental factors.\n\nIn response, several international organisations have developed multidimensional approaches to measuring well-being. These frameworks typically include indicators such as health, education, environmental quality, and life satisfaction. By incorporating both objective conditions and subjective experiences, **they** aim to provide a more nuanced understanding of how individuals and societies are truly faring. However, critics argue that achieving consistency and drawing comparisons with these metrics across diverse cultures can be highly challenging.\n\nDespite these challenges, the shift toward broader measures of progress reflects a fundamental change in how development is conceptualised. **Rather than equating prosperity with economic output alone, there is growing recognition that sustainable development requires balancing multiple dimensions of human welfare.** Although no single framework is without limitations, the move beyond GDP represents an important step toward a more holistic evaluation of progress."
+      },
+      "options": [
+        "A. Paragraph 1",
+        "B. Paragraph 4",
+        "C. Paragraph 2",
+        "D. Paragraph 3"
+      ],
+      "correctAnswer": "D",
+      "acceptedAnswers": [
+        "D",
+        "d"
+      ]
+    },
+    {
+      "id": "eng12-ht-2026-tt-q07",
+      "subjectId": "english",
+      "topicId": "eng12-t03",
+      "questionTypeId": "eng12-qt09",
+      "content": "Which paragraph discusses the failure of GDP to reflect social and environmental costs?",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Hà Tĩnh",
+      "year": 2026,
+      "responseType": "single_choice",
+      "validatorType": "choice",
+      "points": 0.25,
+      "outcomeIds": [],
+      "competency": "english_reading",
+      "cognitiveLevel": "recognition",
+      "stimulus": {
+        "id": "eng12-ht-2026-tt-stim-r1",
+        "title": "Passage 1 (Questions 1–8): Measuring National Progress Beyond GDP",
+        "content": "For decades, national progress has been primarily measured through economic indicators such as gross domestic product (GDP). While these metrics provide useful information about productivity and income, they fail to capture the broader dimensions of human well-being. Increasingly, researchers argue that an exclusive focus on economic growth presents an incomplete and potentially misleading picture of societal advancement. As a result, alternative frameworks have emerged to assess quality of life in more **comprehensive** terms.\n\nOne of the key criticisms of GDP as a measure of progress is that it **overlooks** social and environmental costs. For instance, economic expansion may coincide with rising inequality or environmental degradation, neither of which is reflected in conventional economic statistics. Consequently, policymakers relying solely on GDP may underestimate the long-term consequences of their decisions. This has led to calls for more inclusive indicators that integrate economic, social, and environmental factors.\n\nIn response, several international organisations have developed multidimensional approaches to measuring well-being. These frameworks typically include indicators such as health, education, environmental quality, and life satisfaction. By incorporating both objective conditions and subjective experiences, **they** aim to provide a more nuanced understanding of how individuals and societies are truly faring. However, critics argue that achieving consistency and drawing comparisons with these metrics across diverse cultures can be highly challenging.\n\nDespite these challenges, the shift toward broader measures of progress reflects a fundamental change in how development is conceptualised. **Rather than equating prosperity with economic output alone, there is growing recognition that sustainable development requires balancing multiple dimensions of human welfare.** Although no single framework is without limitations, the move beyond GDP represents an important step toward a more holistic evaluation of progress."
+      },
+      "options": [
+        "A. Paragraph 3",
+        "B. Paragraph 4",
+        "C. Paragraph 2",
+        "D. Paragraph 1"
+      ],
+      "correctAnswer": "C",
+      "acceptedAnswers": [
+        "C",
+        "c"
+      ]
+    },
+    {
+      "id": "eng12-ht-2026-tt-q08",
+      "subjectId": "english",
+      "topicId": "eng12-t03",
+      "questionTypeId": "eng12-qt09",
+      "content": "Which of the following best paraphrases the underlined sentence in paragraph 4?",
+      "difficulty": "hard",
+      "sourceType": "official_exam",
+      "province": "Hà Tĩnh",
+      "year": 2026,
+      "responseType": "single_choice",
+      "validatorType": "choice",
+      "points": 0.25,
+      "outcomeIds": [],
+      "competency": "english_reading",
+      "cognitiveLevel": "understanding",
+      "stimulus": {
+        "id": "eng12-ht-2026-tt-stim-r1",
+        "title": "Passage 1 (Questions 1–8): Measuring National Progress Beyond GDP",
+        "content": "For decades, national progress has been primarily measured through economic indicators such as gross domestic product (GDP). While these metrics provide useful information about productivity and income, they fail to capture the broader dimensions of human well-being. Increasingly, researchers argue that an exclusive focus on economic growth presents an incomplete and potentially misleading picture of societal advancement. As a result, alternative frameworks have emerged to assess quality of life in more **comprehensive** terms.\n\nOne of the key criticisms of GDP as a measure of progress is that it **overlooks** social and environmental costs. For instance, economic expansion may coincide with rising inequality or environmental degradation, neither of which is reflected in conventional economic statistics. Consequently, policymakers relying solely on GDP may underestimate the long-term consequences of their decisions. This has led to calls for more inclusive indicators that integrate economic, social, and environmental factors.\n\nIn response, several international organisations have developed multidimensional approaches to measuring well-being. These frameworks typically include indicators such as health, education, environmental quality, and life satisfaction. By incorporating both objective conditions and subjective experiences, **they** aim to provide a more nuanced understanding of how individuals and societies are truly faring. However, critics argue that achieving consistency and drawing comparisons with these metrics across diverse cultures can be highly challenging.\n\nDespite these challenges, the shift toward broader measures of progress reflects a fundamental change in how development is conceptualised. **Rather than equating prosperity with economic output alone, there is growing recognition that sustainable development requires balancing multiple dimensions of human welfare.** Although no single framework is without limitations, the move beyond GDP represents an important step toward a more holistic evaluation of progress."
+      },
+      "options": [
+        "A. Some experts argue that linking a country's success strictly to its financial growth is still the best way to ensure overall human welfare.",
+        "B. There is a common view that human well-being is the only factor that we should care about when we measure national progress",
+        "C. It is increasingly recognized that prosperity involves more than just economic results and needs a balance of various aspects of human welfare.",
+        "D. Many people believe that the most effective way to reach sustainable development is to focus only on increasing economic production and wealth."
+      ],
+      "correctAnswer": "C",
+      "acceptedAnswers": [
+        "C",
+        "c"
+      ]
+    },
+    {
+      "id": "eng12-ht-2026-tt-q09",
+      "subjectId": "english",
+      "topicId": "eng12-t02",
+      "questionTypeId": "eng12-qt04",
+      "content": "Choose the best option for blank (9).",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Hà Tĩnh",
+      "year": 2026,
+      "responseType": "single_choice",
+      "validatorType": "choice",
+      "points": 0.25,
+      "outcomeIds": [],
+      "competency": "english_reading",
+      "cognitiveLevel": "recognition",
+      "stimulus": {
+        "id": "eng12-ht-2026-tt-stim-a1",
+        "title": "Announcement (Questions 9–14): Discover the World Through Experiential Travel",
+        "content": "**Discover the World Through Experiential Travel**\n\nReady for a new way of enjoying your holiday? Experiential Travel – a new kind of tourism is becoming (9) ____ popular among young travelers who value authentic experiences over luxury. Instead of staying in crowded resorts, many choose to live with local families to gain a deeper understanding of daily life.\n\nHowever, visitors should be aware that a large (10) ____ of travelers may find it challenging to adapt to limited modern facilities, especially in remote areas. To make the most of your journey, it is essential to (11) ___ any prejudices and embrace local customs and traditions.\n\nIn many parts of (12) ____ world, sharing meals is a powerful way to connect with others. Additionally, numerous programs (13) ____ workshops on traditional crafts are now attracting thousands of participants.\n\nBy taking part in these activities, you can develop a more (14) ____ perspective on global diversity.\n\nStart your journey today and experience the world in a truly unforgettable way!"
+      },
+      "options": [
+        "A. increased",
+        "B. increasingly",
+        "C. increasing",
+        "D. increase"
+      ],
+      "correctAnswer": "B",
+      "acceptedAnswers": [
+        "B",
+        "b"
+      ]
+    },
+    {
+      "id": "eng12-ht-2026-tt-q10",
+      "subjectId": "english",
+      "topicId": "eng12-t02",
+      "questionTypeId": "eng12-qt05",
+      "content": "Choose the best option for blank (10).",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Hà Tĩnh",
+      "year": 2026,
+      "responseType": "single_choice",
+      "validatorType": "choice",
+      "points": 0.25,
+      "outcomeIds": [],
+      "competency": "english_reading",
+      "cognitiveLevel": "recognition",
+      "stimulus": {
+        "id": "eng12-ht-2026-tt-stim-a1",
+        "title": "Announcement (Questions 9–14): Discover the World Through Experiential Travel",
+        "content": "**Discover the World Through Experiential Travel**\n\nReady for a new way of enjoying your holiday? Experiential Travel – a new kind of tourism is becoming (9) ____ popular among young travelers who value authentic experiences over luxury. Instead of staying in crowded resorts, many choose to live with local families to gain a deeper understanding of daily life.\n\nHowever, visitors should be aware that a large (10) ____ of travelers may find it challenging to adapt to limited modern facilities, especially in remote areas. To make the most of your journey, it is essential to (11) ___ any prejudices and embrace local customs and traditions.\n\nIn many parts of (12) ____ world, sharing meals is a powerful way to connect with others. Additionally, numerous programs (13) ____ workshops on traditional crafts are now attracting thousands of participants.\n\nBy taking part in these activities, you can develop a more (14) ____ perspective on global diversity.\n\nStart your journey today and experience the world in a truly unforgettable way!"
+      },
+      "options": [
+        "A. level",
+        "B. number",
+        "C. deal",
+        "D. amount"
+      ],
+      "correctAnswer": "B",
+      "acceptedAnswers": [
+        "B",
+        "b"
+      ]
+    },
+    {
+      "id": "eng12-ht-2026-tt-q11",
+      "subjectId": "english",
+      "topicId": "eng12-t02",
+      "questionTypeId": "eng12-qt04",
+      "content": "Choose the best option for blank (11).",
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "Hà Tĩnh",
+      "year": 2026,
+      "responseType": "single_choice",
+      "validatorType": "choice",
+      "points": 0.25,
+      "outcomeIds": [],
+      "competency": "english_reading",
+      "cognitiveLevel": "understanding",
+      "stimulus": {
+        "id": "eng12-ht-2026-tt-stim-a1",
+        "title": "Announcement (Questions 9–14): Discover the World Through Experiential Travel",
+        "content": "**Discover the World Through Experiential Travel**\n\nReady for a new way of enjoying your holiday? Experiential Travel – a new kind of tourism is becoming (9) ____ popular among young travelers who value authentic experiences over luxury. Instead of staying in crowded resorts, many choose to live with local families to gain a deeper understanding of daily life.\n\nHowever, visitors should be aware that a large (10) ____ of travelers may find it challenging to adapt to limited modern facilities, especially in remote areas. To make the most of your journey, it is essential to (11) ___ any prejudices and embrace local customs and traditions.\n\nIn many parts of (12) ____ world, sharing meals is a powerful way to connect with others. Additionally, numerous programs (13) ____ workshops on traditional crafts are now attracting thousands of participants.\n\nBy taking part in these activities, you can develop a more (14) ____ perspective on global diversity.\n\nStart your journey today and experience the world in a truly unforgettable way!"
+      },
+      "options": [
+        "A. take over",
+        "B. look after",
+        "C. get by",
+        "D. put aside"
+      ],
+      "correctAnswer": "D",
+      "acceptedAnswers": [
+        "D",
+        "d"
+      ]
+    },
+    {
+      "id": "eng12-ht-2026-tt-q12",
+      "subjectId": "english",
+      "topicId": "eng12-t02",
+      "questionTypeId": "eng12-qt05",
+      "content": "Choose the best option for blank (12).",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Hà Tĩnh",
+      "year": 2026,
+      "responseType": "single_choice",
+      "validatorType": "choice",
+      "points": 0.25,
+      "outcomeIds": [],
+      "competency": "english_reading",
+      "cognitiveLevel": "recognition",
+      "stimulus": {
+        "id": "eng12-ht-2026-tt-stim-a1",
+        "title": "Announcement (Questions 9–14): Discover the World Through Experiential Travel",
+        "content": "**Discover the World Through Experiential Travel**\n\nReady for a new way of enjoying your holiday? Experiential Travel – a new kind of tourism is becoming (9) ____ popular among young travelers who value authentic experiences over luxury. Instead of staying in crowded resorts, many choose to live with local families to gain a deeper understanding of daily life.\n\nHowever, visitors should be aware that a large (10) ____ of travelers may find it challenging to adapt to limited modern facilities, especially in remote areas. To make the most of your journey, it is essential to (11) ___ any prejudices and embrace local customs and traditions.\n\nIn many parts of (12) ____ world, sharing meals is a powerful way to connect with others. Additionally, numerous programs (13) ____ workshops on traditional crafts are now attracting thousands of participants.\n\nBy taking part in these activities, you can develop a more (14) ____ perspective on global diversity.\n\nStart your journey today and experience the world in a truly unforgettable way!"
+      },
+      "options": [
+        "A. a",
+        "B. the",
+        "C. an",
+        "D. (no article)"
+      ],
+      "correctAnswer": "B",
+      "acceptedAnswers": [
+        "B",
+        "b"
+      ]
+    },
+    {
+      "id": "eng12-ht-2026-tt-q13",
+      "subjectId": "english",
+      "topicId": "eng12-t02",
+      "questionTypeId": "eng12-qt05",
+      "content": "Choose the best option for blank (13).",
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "Hà Tĩnh",
+      "year": 2026,
+      "responseType": "single_choice",
+      "validatorType": "choice",
+      "points": 0.25,
+      "outcomeIds": [],
+      "competency": "english_reading",
+      "cognitiveLevel": "understanding",
+      "stimulus": {
+        "id": "eng12-ht-2026-tt-stim-a1",
+        "title": "Announcement (Questions 9–14): Discover the World Through Experiential Travel",
+        "content": "**Discover the World Through Experiential Travel**\n\nReady for a new way of enjoying your holiday? Experiential Travel – a new kind of tourism is becoming (9) ____ popular among young travelers who value authentic experiences over luxury. Instead of staying in crowded resorts, many choose to live with local families to gain a deeper understanding of daily life.\n\nHowever, visitors should be aware that a large (10) ____ of travelers may find it challenging to adapt to limited modern facilities, especially in remote areas. To make the most of your journey, it is essential to (11) ___ any prejudices and embrace local customs and traditions.\n\nIn many parts of (12) ____ world, sharing meals is a powerful way to connect with others. Additionally, numerous programs (13) ____ workshops on traditional crafts are now attracting thousands of participants.\n\nBy taking part in these activities, you can develop a more (14) ____ perspective on global diversity.\n\nStart your journey today and experience the world in a truly unforgettable way!"
+      },
+      "options": [
+        "A. to offer",
+        "B. offering",
+        "C. offer",
+        "D. offered"
+      ],
+      "correctAnswer": "B",
+      "acceptedAnswers": [
+        "B",
+        "b"
+      ]
+    },
+    {
+      "id": "eng12-ht-2026-tt-q14",
+      "subjectId": "english",
+      "topicId": "eng12-t02",
+      "questionTypeId": "eng12-qt04",
+      "content": "Choose the best option for blank (14).",
+      "difficulty": "hard",
+      "sourceType": "official_exam",
+      "province": "Hà Tĩnh",
+      "year": 2026,
+      "responseType": "single_choice",
+      "validatorType": "choice",
+      "points": 0.25,
+      "outcomeIds": [],
+      "competency": "english_reading",
+      "cognitiveLevel": "understanding",
+      "stimulus": {
+        "id": "eng12-ht-2026-tt-stim-a1",
+        "title": "Announcement (Questions 9–14): Discover the World Through Experiential Travel",
+        "content": "**Discover the World Through Experiential Travel**\n\nReady for a new way of enjoying your holiday? Experiential Travel – a new kind of tourism is becoming (9) ____ popular among young travelers who value authentic experiences over luxury. Instead of staying in crowded resorts, many choose to live with local families to gain a deeper understanding of daily life.\n\nHowever, visitors should be aware that a large (10) ____ of travelers may find it challenging to adapt to limited modern facilities, especially in remote areas. To make the most of your journey, it is essential to (11) ___ any prejudices and embrace local customs and traditions.\n\nIn many parts of (12) ____ world, sharing meals is a powerful way to connect with others. Additionally, numerous programs (13) ____ workshops on traditional crafts are now attracting thousands of participants.\n\nBy taking part in these activities, you can develop a more (14) ____ perspective on global diversity.\n\nStart your journey today and experience the world in a truly unforgettable way!"
+      },
+      "options": [
+        "A. exhaustive",
+        "B. profound",
+        "C. profuse",
+        "D. universal"
+      ],
+      "correctAnswer": "B",
+      "acceptedAnswers": [
+        "B",
+        "b"
+      ]
+    },
+    {
+      "id": "eng12-ht-2026-tt-q15",
+      "subjectId": "english",
+      "topicId": "eng12-t05",
+      "questionTypeId": "eng12-qt15",
+      "content": "Choose the best option for blank (15).",
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "Hà Tĩnh",
+      "year": 2026,
+      "responseType": "single_choice",
+      "validatorType": "choice",
+      "points": 0.25,
+      "outcomeIds": [],
+      "competency": "english_reading",
+      "cognitiveLevel": "understanding",
+      "stimulus": {
+        "id": "eng12-ht-2026-tt-stim-c1",
+        "title": "Passage 2 (Questions 15–19): Digital Burnout",
+        "content": "The constant connectivity offered by smartphones has revolutionized the way we work, yet it has also brought about a phenomenon known as \"digital burnout\". Many professionals find themselves unable to disconnect after office hours, leading to increased stress, sleep deprivation, or (15) ____. We often wonder how this perpetual availability affects our mental well-being, whether the benefits of instant communication are truly worth the psychological cost, and how significant the long-term impact on our personal lives will be. Some employees, of course, enjoy being reachable at all times, as it provides a sense of control and efficiency, (16) ____. Others, however, are now seeking \"digital detox\" retreats to regain their focus and mental clarity. Clearly, the intensity of one's digital usage and the nature of their job will be key factors. (17) ____. Those who feel overwhelmed will set strict boundaries, such as disabling notifications after 7 PM or choosing to engage in offline hobbies to recover their energy. (18) ____. There is evidence that much of the continuing reluctance shown by some workers to switch off their devices (19) ____ and the implicit expectation that employees stay reachable."
+      },
+      "options": [
+        "A. an ability to maintain a better work–life balance",
+        "B. the expansion of professional opportunities",
+        "C. being overwhelmed by excessive digital pleasure",
+        "D. a noticeable decline in overall job satisfaction"
+      ],
+      "correctAnswer": "D",
+      "acceptedAnswers": [
+        "D",
+        "d"
+      ]
+    },
+    {
+      "id": "eng12-ht-2026-tt-q16",
+      "subjectId": "english",
+      "topicId": "eng12-t05",
+      "questionTypeId": "eng12-qt15",
+      "content": "Choose the best option for blank (16).",
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "Hà Tĩnh",
+      "year": 2026,
+      "responseType": "single_choice",
+      "validatorType": "choice",
+      "points": 0.25,
+      "outcomeIds": [],
+      "competency": "english_reading",
+      "cognitiveLevel": "understanding",
+      "stimulus": {
+        "id": "eng12-ht-2026-tt-stim-c1",
+        "title": "Passage 2 (Questions 15–19): Digital Burnout",
+        "content": "The constant connectivity offered by smartphones has revolutionized the way we work, yet it has also brought about a phenomenon known as \"digital burnout\". Many professionals find themselves unable to disconnect after office hours, leading to increased stress, sleep deprivation, or (15) ____. We often wonder how this perpetual availability affects our mental well-being, whether the benefits of instant communication are truly worth the psychological cost, and how significant the long-term impact on our personal lives will be. Some employees, of course, enjoy being reachable at all times, as it provides a sense of control and efficiency, (16) ____. Others, however, are now seeking \"digital detox\" retreats to regain their focus and mental clarity. Clearly, the intensity of one's digital usage and the nature of their job will be key factors. (17) ____. Those who feel overwhelmed will set strict boundaries, such as disabling notifications after 7 PM or choosing to engage in offline hobbies to recover their energy. (18) ____. There is evidence that much of the continuing reluctance shown by some workers to switch off their devices (19) ____ and the implicit expectation that employees stay reachable."
+      },
+      "options": [
+        "A. while others may find this level of connectivity overwhelming",
+        "B. because it can sometimes result in negative consequences",
+        "C. but it is often criticized for affecting mental and physical health",
+        "D. which means that they rarely perceive it as a source of stress"
+      ],
+      "correctAnswer": "D",
+      "acceptedAnswers": [
+        "D",
+        "d"
+      ]
+    },
+    {
+      "id": "eng12-ht-2026-tt-q17",
+      "subjectId": "english",
+      "topicId": "eng12-t05",
+      "questionTypeId": "eng12-qt15",
+      "content": "Choose the best option for blank (17).",
+      "difficulty": "hard",
+      "sourceType": "official_exam",
+      "province": "Hà Tĩnh",
+      "year": 2026,
+      "responseType": "single_choice",
+      "validatorType": "choice",
+      "points": 0.25,
+      "outcomeIds": [],
+      "competency": "english_reading",
+      "cognitiveLevel": "application",
+      "stimulus": {
+        "id": "eng12-ht-2026-tt-stim-c1",
+        "title": "Passage 2 (Questions 15–19): Digital Burnout",
+        "content": "The constant connectivity offered by smartphones has revolutionized the way we work, yet it has also brought about a phenomenon known as \"digital burnout\". Many professionals find themselves unable to disconnect after office hours, leading to increased stress, sleep deprivation, or (15) ____. We often wonder how this perpetual availability affects our mental well-being, whether the benefits of instant communication are truly worth the psychological cost, and how significant the long-term impact on our personal lives will be. Some employees, of course, enjoy being reachable at all times, as it provides a sense of control and efficiency, (16) ____. Others, however, are now seeking \"digital detox\" retreats to regain their focus and mental clarity. Clearly, the intensity of one's digital usage and the nature of their job will be key factors. (17) ____. Those who feel overwhelmed will set strict boundaries, such as disabling notifications after 7 PM or choosing to engage in offline hobbies to recover their energy. (18) ____. There is evidence that much of the continuing reluctance shown by some workers to switch off their devices (19) ____ and the implicit expectation that employees stay reachable."
+      },
+      "options": [
+        "A. For example, many companies now rely heavily on advanced digital communication tools.",
+        "B. As a result, individuals will respond differently depending on their tolerance levels.",
+        "C. In contrast, technology use is becoming more common in most modern professions.",
+        "D. Similarly, traditional communication methods have changed significantly over the years."
+      ],
+      "correctAnswer": "B",
+      "acceptedAnswers": [
+        "B",
+        "b"
+      ]
+    },
+    {
+      "id": "eng12-ht-2026-tt-q18",
+      "subjectId": "english",
+      "topicId": "eng12-t05",
+      "questionTypeId": "eng12-qt15",
+      "content": "Choose the best option for blank (18).",
+      "difficulty": "hard",
+      "sourceType": "official_exam",
+      "province": "Hà Tĩnh",
+      "year": 2026,
+      "responseType": "single_choice",
+      "validatorType": "choice",
+      "points": 0.25,
+      "outcomeIds": [],
+      "competency": "english_reading",
+      "cognitiveLevel": "application",
+      "stimulus": {
+        "id": "eng12-ht-2026-tt-stim-c1",
+        "title": "Passage 2 (Questions 15–19): Digital Burnout",
+        "content": "The constant connectivity offered by smartphones has revolutionized the way we work, yet it has also brought about a phenomenon known as \"digital burnout\". Many professionals find themselves unable to disconnect after office hours, leading to increased stress, sleep deprivation, or (15) ____. We often wonder how this perpetual availability affects our mental well-being, whether the benefits of instant communication are truly worth the psychological cost, and how significant the long-term impact on our personal lives will be. Some employees, of course, enjoy being reachable at all times, as it provides a sense of control and efficiency, (16) ____. Others, however, are now seeking \"digital detox\" retreats to regain their focus and mental clarity. Clearly, the intensity of one's digital usage and the nature of their job will be key factors. (17) ____. Those who feel overwhelmed will set strict boundaries, such as disabling notifications after 7 PM or choosing to engage in offline hobbies to recover their energy. (18) ____. There is evidence that much of the continuing reluctance shown by some workers to switch off their devices (19) ____ and the implicit expectation that employees stay reachable."
+      },
+      "options": [
+        "A. Technological development is also a factor affecting the speed of global communication.",
+        "B. Salary levels are also a factor contributing to overall employee satisfaction at work.",
+        "C. Workplace culture is also a factor influencing employees’ choices to stay connected.",
+        "D. Office design is also a factor in improving the productivity of various departments."
+      ],
+      "correctAnswer": "C",
+      "acceptedAnswers": [
+        "C",
+        "c"
+      ]
+    },
+    {
+      "id": "eng12-ht-2026-tt-q19",
+      "subjectId": "english",
+      "topicId": "eng12-t05",
+      "questionTypeId": "eng12-qt14",
+      "content": "Choose the best option for blank (19).",
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "Hà Tĩnh",
+      "year": 2026,
+      "responseType": "single_choice",
+      "validatorType": "choice",
+      "points": 0.25,
+      "outcomeIds": [],
+      "competency": "english_reading",
+      "cognitiveLevel": "understanding",
+      "stimulus": {
+        "id": "eng12-ht-2026-tt-stim-c1",
+        "title": "Passage 2 (Questions 15–19): Digital Burnout",
+        "content": "The constant connectivity offered by smartphones has revolutionized the way we work, yet it has also brought about a phenomenon known as \"digital burnout\". Many professionals find themselves unable to disconnect after office hours, leading to increased stress, sleep deprivation, or (15) ____. We often wonder how this perpetual availability affects our mental well-being, whether the benefits of instant communication are truly worth the psychological cost, and how significant the long-term impact on our personal lives will be. Some employees, of course, enjoy being reachable at all times, as it provides a sense of control and efficiency, (16) ____. Others, however, are now seeking \"digital detox\" retreats to regain their focus and mental clarity. Clearly, the intensity of one's digital usage and the nature of their job will be key factors. (17) ____. Those who feel overwhelmed will set strict boundaries, such as disabling notifications after 7 PM or choosing to engage in offline hobbies to recover their energy. (18) ____. There is evidence that much of the continuing reluctance shown by some workers to switch off their devices (19) ____ and the implicit expectation that employees stay reachable."
+      },
+      "options": [
+        "A. being attributed to the fear of missing out on urgent tasks",
+        "B. can be attributed to the fear of missing out on urgent tasks",
+        "C. which is attributed to the fear of missing out on urgent tasks.",
+        "D. attributing to the fear of missing out on urgent tasks"
+      ],
+      "correctAnswer": "B",
+      "acceptedAnswers": [
+        "B",
+        "b"
+      ]
+    },
+    {
+      "id": "eng12-ht-2026-tt-q20",
+      "subjectId": "english",
+      "topicId": "eng12-t02",
+      "questionTypeId": "eng12-qt04",
+      "content": "Choose the best option for blank (20).",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Hà Tĩnh",
+      "year": 2026,
+      "responseType": "single_choice",
+      "validatorType": "choice",
+      "points": 0.25,
+      "outcomeIds": [],
+      "competency": "english_reading",
+      "cognitiveLevel": "recognition",
+      "stimulus": {
+        "id": "eng12-ht-2026-tt-stim-l1",
+        "title": "Leaflet (Questions 20–25): EXPLORE THE HIDDEN GEMS OF THE NORTH!",
+        "content": "**EXPLORE THE HIDDEN GEMS OF THE NORTH!**\n\nAre you looking for an authentic (20) ____ that involves living with local families and sharing their daily routines? Join our tour to explore the breathtaking landscapes of Northern Vietnam. Our program offers:\n\n• **Unique Stay:** We provide a (21) ____ for those who want to escape the city noise and reconnect with nature.\n\n• **Cultural Insight:** Our expert guides will help you join local traditions in the most authentic way through (22) ____ daily interactions with ethnic minorities.\n\n• **Total Safety:** (23) ____ our guides are local residents, you will feel safe even on the steepest and most challenging trails.\n\n• **Essential Rules:** Please remember that you should pay attention to safety instructions (24) ____ all times to ensure a smooth trip.\n\n• **Support:** If you happen (25) ____ the gear provided during the trek, don't worry, we have spares available at every rest stop!"
+      },
+      "options": [
+        "A. excursion",
+        "B. itinerary",
+        "C. homestay",
+        "D. expedition"
+      ],
+      "correctAnswer": "C",
+      "acceptedAnswers": [
+        "C",
+        "c"
+      ]
+    },
+    {
+      "id": "eng12-ht-2026-tt-q21",
+      "subjectId": "english",
+      "topicId": "eng12-t02",
+      "questionTypeId": "eng12-qt05",
+      "content": "Choose the best option for blank (21).",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Hà Tĩnh",
+      "year": 2026,
+      "responseType": "single_choice",
+      "validatorType": "choice",
+      "points": 0.25,
+      "outcomeIds": [],
+      "competency": "english_reading",
+      "cognitiveLevel": "recognition",
+      "stimulus": {
+        "id": "eng12-ht-2026-tt-stim-l1",
+        "title": "Leaflet (Questions 20–25): EXPLORE THE HIDDEN GEMS OF THE NORTH!",
+        "content": "**EXPLORE THE HIDDEN GEMS OF THE NORTH!**\n\nAre you looking for an authentic (20) ____ that involves living with local families and sharing their daily routines? Join our tour to explore the breathtaking landscapes of Northern Vietnam. Our program offers:\n\n• **Unique Stay:** We provide a (21) ____ for those who want to escape the city noise and reconnect with nature.\n\n• **Cultural Insight:** Our expert guides will help you join local traditions in the most authentic way through (22) ____ daily interactions with ethnic minorities.\n\n• **Total Safety:** (23) ____ our guides are local residents, you will feel safe even on the steepest and most challenging trails.\n\n• **Essential Rules:** Please remember that you should pay attention to safety instructions (24) ____ all times to ensure a smooth trip.\n\n• **Support:** If you happen (25) ____ the gear provided during the trek, don't worry, we have spares available at every rest stop!"
+      },
+      "options": [
+        "A. unique experience cultural",
+        "B. unique cultural experience",
+        "C. cultural unique experience",
+        "D. experience cultural unique"
+      ],
+      "correctAnswer": "B",
+      "acceptedAnswers": [
+        "B",
+        "b"
+      ]
+    },
+    {
+      "id": "eng12-ht-2026-tt-q22",
+      "subjectId": "english",
+      "topicId": "eng12-t02",
+      "questionTypeId": "eng12-qt05",
+      "content": "Choose the best option for blank (22).",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Hà Tĩnh",
+      "year": 2026,
+      "responseType": "single_choice",
+      "validatorType": "choice",
+      "points": 0.25,
+      "outcomeIds": [],
+      "competency": "english_reading",
+      "cognitiveLevel": "recognition",
+      "stimulus": {
+        "id": "eng12-ht-2026-tt-stim-l1",
+        "title": "Leaflet (Questions 20–25): EXPLORE THE HIDDEN GEMS OF THE NORTH!",
+        "content": "**EXPLORE THE HIDDEN GEMS OF THE NORTH!**\n\nAre you looking for an authentic (20) ____ that involves living with local families and sharing their daily routines? Join our tour to explore the breathtaking landscapes of Northern Vietnam. Our program offers:\n\n• **Unique Stay:** We provide a (21) ____ for those who want to escape the city noise and reconnect with nature.\n\n• **Cultural Insight:** Our expert guides will help you join local traditions in the most authentic way through (22) ____ daily interactions with ethnic minorities.\n\n• **Total Safety:** (23) ____ our guides are local residents, you will feel safe even on the steepest and most challenging trails.\n\n• **Essential Rules:** Please remember that you should pay attention to safety instructions (24) ____ all times to ensure a smooth trip.\n\n• **Support:** If you happen (25) ____ the gear provided during the trek, don't worry, we have spares available at every rest stop!"
+      },
+      "options": [
+        "A. another",
+        "B. many",
+        "C. much",
+        "D. each"
+      ],
+      "correctAnswer": "B",
+      "acceptedAnswers": [
+        "B",
+        "b"
+      ]
+    },
+    {
+      "id": "eng12-ht-2026-tt-q23",
+      "subjectId": "english",
+      "topicId": "eng12-t02",
+      "questionTypeId": "eng12-qt05",
+      "content": "Choose the best option for blank (23).",
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "Hà Tĩnh",
+      "year": 2026,
+      "responseType": "single_choice",
+      "validatorType": "choice",
+      "points": 0.25,
+      "outcomeIds": [],
+      "competency": "english_reading",
+      "cognitiveLevel": "understanding",
+      "stimulus": {
+        "id": "eng12-ht-2026-tt-stim-l1",
+        "title": "Leaflet (Questions 20–25): EXPLORE THE HIDDEN GEMS OF THE NORTH!",
+        "content": "**EXPLORE THE HIDDEN GEMS OF THE NORTH!**\n\nAre you looking for an authentic (20) ____ that involves living with local families and sharing their daily routines? Join our tour to explore the breathtaking landscapes of Northern Vietnam. Our program offers:\n\n• **Unique Stay:** We provide a (21) ____ for those who want to escape the city noise and reconnect with nature.\n\n• **Cultural Insight:** Our expert guides will help you join local traditions in the most authentic way through (22) ____ daily interactions with ethnic minorities.\n\n• **Total Safety:** (23) ____ our guides are local residents, you will feel safe even on the steepest and most challenging trails.\n\n• **Essential Rules:** Please remember that you should pay attention to safety instructions (24) ____ all times to ensure a smooth trip.\n\n• **Support:** If you happen (25) ____ the gear provided during the trek, don't worry, we have spares available at every rest stop!"
+      },
+      "options": [
+        "A. Despite",
+        "B. Since",
+        "C. Although",
+        "D. However"
+      ],
+      "correctAnswer": "B",
+      "acceptedAnswers": [
+        "B",
+        "b"
+      ]
+    },
+    {
+      "id": "eng12-ht-2026-tt-q24",
+      "subjectId": "english",
+      "topicId": "eng12-t02",
+      "questionTypeId": "eng12-qt05",
+      "content": "Choose the best option for blank (24).",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Hà Tĩnh",
+      "year": 2026,
+      "responseType": "single_choice",
+      "validatorType": "choice",
+      "points": 0.25,
+      "outcomeIds": [],
+      "competency": "english_reading",
+      "cognitiveLevel": "recognition",
+      "stimulus": {
+        "id": "eng12-ht-2026-tt-stim-l1",
+        "title": "Leaflet (Questions 20–25): EXPLORE THE HIDDEN GEMS OF THE NORTH!",
+        "content": "**EXPLORE THE HIDDEN GEMS OF THE NORTH!**\n\nAre you looking for an authentic (20) ____ that involves living with local families and sharing their daily routines? Join our tour to explore the breathtaking landscapes of Northern Vietnam. Our program offers:\n\n• **Unique Stay:** We provide a (21) ____ for those who want to escape the city noise and reconnect with nature.\n\n• **Cultural Insight:** Our expert guides will help you join local traditions in the most authentic way through (22) ____ daily interactions with ethnic minorities.\n\n• **Total Safety:** (23) ____ our guides are local residents, you will feel safe even on the steepest and most challenging trails.\n\n• **Essential Rules:** Please remember that you should pay attention to safety instructions (24) ____ all times to ensure a smooth trip.\n\n• **Support:** If you happen (25) ____ the gear provided during the trek, don't worry, we have spares available at every rest stop!"
+      },
+      "options": [
+        "A. at",
+        "B. on",
+        "C. to",
+        "D. with"
+      ],
+      "correctAnswer": "A",
+      "acceptedAnswers": [
+        "A",
+        "a"
+      ]
+    },
+    {
+      "id": "eng12-ht-2026-tt-q25",
+      "subjectId": "english",
+      "topicId": "eng12-t02",
+      "questionTypeId": "eng12-qt05",
+      "content": "Choose the best option for blank (25).",
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "Hà Tĩnh",
+      "year": 2026,
+      "responseType": "single_choice",
+      "validatorType": "choice",
+      "points": 0.25,
+      "outcomeIds": [],
+      "competency": "english_reading",
+      "cognitiveLevel": "understanding",
+      "stimulus": {
+        "id": "eng12-ht-2026-tt-stim-l1",
+        "title": "Leaflet (Questions 20–25): EXPLORE THE HIDDEN GEMS OF THE NORTH!",
+        "content": "**EXPLORE THE HIDDEN GEMS OF THE NORTH!**\n\nAre you looking for an authentic (20) ____ that involves living with local families and sharing their daily routines? Join our tour to explore the breathtaking landscapes of Northern Vietnam. Our program offers:\n\n• **Unique Stay:** We provide a (21) ____ for those who want to escape the city noise and reconnect with nature.\n\n• **Cultural Insight:** Our expert guides will help you join local traditions in the most authentic way through (22) ____ daily interactions with ethnic minorities.\n\n• **Total Safety:** (23) ____ our guides are local residents, you will feel safe even on the steepest and most challenging trails.\n\n• **Essential Rules:** Please remember that you should pay attention to safety instructions (24) ____ all times to ensure a smooth trip.\n\n• **Support:** If you happen (25) ____ the gear provided during the trek, don't worry, we have spares available at every rest stop!"
+      },
+      "options": [
+        "A. damage",
+        "B. damaged",
+        "C. damaging",
+        "D. to damage"
+      ],
+      "correctAnswer": "D",
+      "acceptedAnswers": [
+        "D",
+        "d"
+      ]
+    },
+    {
+      "id": "eng12-ht-2026-tt-q26",
+      "subjectId": "english",
+      "topicId": "eng12-t10",
+      "questionTypeId": "eng12-qt30",
+      "content": "a. I often failed to complete my tasks on time and felt increasingly stressed.\nb. Looking back, I realize that better time management would have helped me avoid many of these problems.\nc. I thought I could handle everything without making a plan.\nd. I decided to organize my schedule more carefully and set clear priorities.\ne. During my first year at university, I struggled to balance studying and part-time work.",
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "Hà Tĩnh",
+      "year": 2026,
+      "responseType": "single_choice",
+      "validatorType": "choice",
+      "points": 0.25,
+      "outcomeIds": [],
+      "competency": "english_writing",
+      "cognitiveLevel": "application",
+      "options": [
+        "A. c – e – a – d – b",
+        "B. e – c – a – d – b",
+        "C. c – a – e – d – b",
+        "D. e – a – d – c – b"
+      ],
+      "correctAnswer": "B",
+      "acceptedAnswers": [
+        "B",
+        "b"
+      ]
+    },
+    {
+      "id": "eng12-ht-2026-tt-q27",
+      "subjectId": "english",
+      "topicId": "eng12-t07",
+      "questionTypeId": "eng12-qt21",
+      "content": "a. Linh: That’s true. We should always verify information before believing it.\nb. Tom: Yes, especially with so much misleading content online these days.\nc. Tom: I completely agree. It’s becoming harder to trust what we see.\nd. Linh: Have you noticed how quickly false news spreads on social media?\ne. Linh: Exactly. That’s why critical thinking skills are so important now.",
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "Hà Tĩnh",
+      "year": 2026,
+      "responseType": "single_choice",
+      "validatorType": "choice",
+      "points": 0.25,
+      "outcomeIds": [],
+      "competency": "english_writing",
+      "cognitiveLevel": "application",
+      "options": [
+        "A. a – d – b – c – e",
+        "B. d – c – e – a – b",
+        "C. d – a – c – e – b",
+        "D. d – b – a – c – e"
+      ],
+      "correctAnswer": "D",
+      "acceptedAnswers": [
+        "D",
+        "d"
+      ]
+    },
+    {
+      "id": "eng12-ht-2026-tt-q28",
+      "subjectId": "english",
+      "topicId": "eng12-t10",
+      "questionTypeId": "eng12-qt30",
+      "content": "a. Nam: Yeah, I have been working hard for my final exam next Sunday.\nb. Mai: You look exhausted. Have you been working too hard recently?\nc. Mai: I see, but maybe you should take a day off to relax and recharge.",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Hà Tĩnh",
+      "year": 2026,
+      "responseType": "single_choice",
+      "validatorType": "choice",
+      "points": 0.25,
+      "outcomeIds": [],
+      "competency": "english_writing",
+      "cognitiveLevel": "understanding",
+      "options": [
+        "A. b – c – a",
+        "B. a – b – c",
+        "C. c – b – a",
+        "D. b – a – c"
+      ],
+      "correctAnswer": "D",
+      "acceptedAnswers": [
+        "D",
+        "d"
+      ]
+    },
+    {
+      "id": "eng12-ht-2026-tt-q29",
+      "subjectId": "english",
+      "topicId": "eng12-t06",
+      "questionTypeId": "eng12-qt18",
+      "content": "a. Taken together, these developments highlight a fundamental shift in how modern lifestyles are structured in both personal and professional contexts.\nb. As a result, people are now able to work more flexibly, communicate instantly, and access vast amounts of information regardless of their location.\nc. In recent years, technology has become an essential and unavoidable part of everyday life across the world.\nd. For example, smartphones, cloud computing, and online platforms allow individuals to stay connected and productive at all times.\ne. This widespread integration of technology into daily routines has significantly influenced the way people interact, learn, and perform their tasks.",
+      "difficulty": "hard",
+      "sourceType": "official_exam",
+      "province": "Hà Tĩnh",
+      "year": 2026,
+      "responseType": "single_choice",
+      "validatorType": "choice",
+      "points": 0.25,
+      "outcomeIds": [],
+      "competency": "english_writing",
+      "cognitiveLevel": "application",
+      "options": [
+        "A. c – b – e – d – a",
+        "B. c – e – d – b – a",
+        "C. e – c – d – b – a",
+        "D. e – c – b – d – a"
+      ],
+      "correctAnswer": "B",
+      "acceptedAnswers": [
+        "B",
+        "b"
+      ]
+    },
+    {
+      "id": "eng12-ht-2026-tt-q30",
+      "subjectId": "english",
+      "topicId": "eng12-t05",
+      "questionTypeId": "eng12-qt15",
+      "content": "Dear Mr Brown,\na. Thank you for considering my request. I look forward to hearing from you soon.\nb. I am writing to inquire about the possibility of extending my current contract.\nc. I have greatly enjoyed working with your team over the past year.\nd. I believe that continuing this collaboration would be beneficial for both parties.\ne. I would appreciate it if you could let me know your decision at your earliest convenience.",
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "Hà Tĩnh",
+      "year": 2026,
+      "responseType": "single_choice",
+      "validatorType": "choice",
+      "points": 0.25,
+      "outcomeIds": [],
+      "competency": "english_writing",
+      "cognitiveLevel": "application",
+      "options": [
+        "A. b – c – d – e – a",
+        "B. b – e – c – d – a",
+        "C. c – b – d – e – a",
+        "D. c – d – b – e – a"
+      ],
+      "correctAnswer": "A",
+      "acceptedAnswers": [
+        "A",
+        "a"
+      ]
+    },
+    {
+      "id": "eng12-ht-2026-tt-q31",
+      "subjectId": "english",
+      "topicId": "eng12-t07",
+      "questionTypeId": "eng12-qt21",
+      "content": "The word **\"stifling\"** in paragraph 2 is closest in meaning to ______.",
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "Hà Tĩnh",
+      "year": 2026,
+      "responseType": "single_choice",
+      "validatorType": "choice",
+      "points": 0.25,
+      "outcomeIds": [],
+      "competency": "english_reading",
+      "cognitiveLevel": "understanding",
+      "stimulus": {
+        "id": "eng12-ht-2026-tt-stim-r3",
+        "title": "Passage 3 (Questions 31–40): Digital Streaming and Musical Diversity",
+        "content": "The advent of digital streaming services has fundamentally changed the landscape of music consumption, moving from a model of active choice to one of automatic suggestion. While platforms offer unprecedented access to a global library of sounds, critics argue that the reliance on recommendation engines may be creating a culture of musical inactivity. The experience of music has shifted from an intentional search for art to a convenient, automated stream that requires very little effort from the listener.\n\nThese algorithms, designed to keep users on the platform as long as possible, often prioritize \"safe\" choices that match a listener's existing preferences [I]. By analyzing huge amounts of data, from previous clicks to the time spent on a track, the software builds a detailed model that reinforces familiar tastes. This phenomenon, known as the \"echo chamber\" effect, risks **stifling** the accidental discovery that once defined the act of finding a new genre in a physical record store [II]. In those physical spaces, a listener might find an unusual jazz record while looking for rock, a moment of surprise that digital feeds often remove to keep the user comfortable.\n\nMoreover, the shift toward mood-based playlists—where music is grouped by its function, such as \"Focus,\" \"Chill,\" or \"Workout\"—has changed the listener's relationship with the artist [III]. In this context, music often serves as a background for other activities rather than a main object of focus. For niche artists and genres that do not fit easily into these popular categories, the digital marketplace can be an **unforgiving** environment. The economic structure of streaming, which rewards high numbers of plays, further worsens this inequality, as artists who create complex, long songs find themselves at a disadvantage compared to those creating short, catchy tracks.\n\nFinally, the pressure on creators to produce \"stream-friendly\" music is slowly changing the creative process itself. Many artists now organize their songs with immediate hooks and shorter lengths to prevent \"skipping,\" a metric that heavily influences how visible they are to the algorithm. This raises serious questions about the future of musical variety and the role of human choice [IV]. While modern technology has made music accessible to everyone, **it** has also introduced a subtle form of sameness. The future of music may depend on our ability to look for the unusual and the new to protect the soul of creative art."
+      },
+      "options": [
+        "A. stimulating",
+        "B. inspiring",
+        "C. suppressing",
+        "D. enhancing"
+      ],
+      "correctAnswer": "C",
+      "acceptedAnswers": [
+        "C",
+        "c"
+      ]
+    },
+    {
+      "id": "eng12-ht-2026-tt-q32",
+      "subjectId": "english",
+      "topicId": "eng12-t07",
+      "questionTypeId": "eng12-qt21",
+      "content": "The word **\"unforgiving\"** in paragraph 3 is OPPOSITE in meaning to ______.",
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "Hà Tĩnh",
+      "year": 2026,
+      "responseType": "single_choice",
+      "validatorType": "choice",
+      "points": 0.25,
+      "outcomeIds": [],
+      "competency": "english_reading",
+      "cognitiveLevel": "understanding",
+      "stimulus": {
+        "id": "eng12-ht-2026-tt-stim-r3",
+        "title": "Passage 3 (Questions 31–40): Digital Streaming and Musical Diversity",
+        "content": "The advent of digital streaming services has fundamentally changed the landscape of music consumption, moving from a model of active choice to one of automatic suggestion. While platforms offer unprecedented access to a global library of sounds, critics argue that the reliance on recommendation engines may be creating a culture of musical inactivity. The experience of music has shifted from an intentional search for art to a convenient, automated stream that requires very little effort from the listener.\n\nThese algorithms, designed to keep users on the platform as long as possible, often prioritize \"safe\" choices that match a listener's existing preferences [I]. By analyzing huge amounts of data, from previous clicks to the time spent on a track, the software builds a detailed model that reinforces familiar tastes. This phenomenon, known as the \"echo chamber\" effect, risks **stifling** the accidental discovery that once defined the act of finding a new genre in a physical record store [II]. In those physical spaces, a listener might find an unusual jazz record while looking for rock, a moment of surprise that digital feeds often remove to keep the user comfortable.\n\nMoreover, the shift toward mood-based playlists—where music is grouped by its function, such as \"Focus,\" \"Chill,\" or \"Workout\"—has changed the listener's relationship with the artist [III]. In this context, music often serves as a background for other activities rather than a main object of focus. For niche artists and genres that do not fit easily into these popular categories, the digital marketplace can be an **unforgiving** environment. The economic structure of streaming, which rewards high numbers of plays, further worsens this inequality, as artists who create complex, long songs find themselves at a disadvantage compared to those creating short, catchy tracks.\n\nFinally, the pressure on creators to produce \"stream-friendly\" music is slowly changing the creative process itself. Many artists now organize their songs with immediate hooks and shorter lengths to prevent \"skipping,\" a metric that heavily influences how visible they are to the algorithm. This raises serious questions about the future of musical variety and the role of human choice [IV]. While modern technology has made music accessible to everyone, **it** has also introduced a subtle form of sameness. The future of music may depend on our ability to look for the unusual and the new to protect the soul of creative art."
+      },
+      "options": [
+        "A. favorable",
+        "B. ruthless",
+        "C. demanding",
+        "D. indifferent"
+      ],
+      "correctAnswer": "A",
+      "acceptedAnswers": [
+        "A",
+        "a"
+      ]
+    },
+    {
+      "id": "eng12-ht-2026-tt-q33",
+      "subjectId": "english",
+      "topicId": "eng12-t07",
+      "questionTypeId": "eng12-qt21",
+      "content": "Which of the following best summarises the passage?",
+      "difficulty": "hard",
+      "sourceType": "official_exam",
+      "province": "Hà Tĩnh",
+      "year": 2026,
+      "responseType": "single_choice",
+      "validatorType": "choice",
+      "points": 0.25,
+      "outcomeIds": [],
+      "competency": "english_reading",
+      "cognitiveLevel": "understanding",
+      "stimulus": {
+        "id": "eng12-ht-2026-tt-stim-r3",
+        "title": "Passage 3 (Questions 31–40): Digital Streaming and Musical Diversity",
+        "content": "The advent of digital streaming services has fundamentally changed the landscape of music consumption, moving from a model of active choice to one of automatic suggestion. While platforms offer unprecedented access to a global library of sounds, critics argue that the reliance on recommendation engines may be creating a culture of musical inactivity. The experience of music has shifted from an intentional search for art to a convenient, automated stream that requires very little effort from the listener.\n\nThese algorithms, designed to keep users on the platform as long as possible, often prioritize \"safe\" choices that match a listener's existing preferences [I]. By analyzing huge amounts of data, from previous clicks to the time spent on a track, the software builds a detailed model that reinforces familiar tastes. This phenomenon, known as the \"echo chamber\" effect, risks **stifling** the accidental discovery that once defined the act of finding a new genre in a physical record store [II]. In those physical spaces, a listener might find an unusual jazz record while looking for rock, a moment of surprise that digital feeds often remove to keep the user comfortable.\n\nMoreover, the shift toward mood-based playlists—where music is grouped by its function, such as \"Focus,\" \"Chill,\" or \"Workout\"—has changed the listener's relationship with the artist [III]. In this context, music often serves as a background for other activities rather than a main object of focus. For niche artists and genres that do not fit easily into these popular categories, the digital marketplace can be an **unforgiving** environment. The economic structure of streaming, which rewards high numbers of plays, further worsens this inequality, as artists who create complex, long songs find themselves at a disadvantage compared to those creating short, catchy tracks.\n\nFinally, the pressure on creators to produce \"stream-friendly\" music is slowly changing the creative process itself. Many artists now organize their songs with immediate hooks and shorter lengths to prevent \"skipping,\" a metric that heavily influences how visible they are to the algorithm. This raises serious questions about the future of musical variety and the role of human choice [IV]. While modern technology has made music accessible to everyone, **it** has also introduced a subtle form of sameness. The future of music may depend on our ability to look for the unusual and the new to protect the soul of creative art."
+      },
+      "options": [
+        "A. Although digital streaming offers vast musical access through advanced algorithms, it primarily encourages a culture of passive listening that prevents audiences from exploring new and unfamiliar genres.",
+        "B. Digital platforms have transformed music into a convenient background service, forcing artists to create shorter tracks and significantly changing the way global audiences engage with and experience art.",
+        "C. While digital streaming platforms provide unprecedented global access, their reliance on algorithmic curation inadvertently promotes passive consumption and threatens genuine musical discovery and creative variety.",
+        "D. The reliance on algorithmic curation and mood-based playlists often traps listeners in \"echo chambers,\" thereby reducing the cultural depth of music and discouraging intentional artistic discovery."
+      ],
+      "correctAnswer": "C",
+      "acceptedAnswers": [
+        "C",
+        "c"
+      ]
+    },
+    {
+      "id": "eng12-ht-2026-tt-q34",
+      "subjectId": "english",
+      "topicId": "eng12-t07",
+      "questionTypeId": "eng12-qt21",
+      "content": "According to the passage, which of the following is NOT true?",
+      "difficulty": "hard",
+      "sourceType": "official_exam",
+      "province": "Hà Tĩnh",
+      "year": 2026,
+      "responseType": "single_choice",
+      "validatorType": "choice",
+      "points": 0.25,
+      "outcomeIds": [],
+      "competency": "english_reading",
+      "cognitiveLevel": "understanding",
+      "stimulus": {
+        "id": "eng12-ht-2026-tt-stim-r3",
+        "title": "Passage 3 (Questions 31–40): Digital Streaming and Musical Diversity",
+        "content": "The advent of digital streaming services has fundamentally changed the landscape of music consumption, moving from a model of active choice to one of automatic suggestion. While platforms offer unprecedented access to a global library of sounds, critics argue that the reliance on recommendation engines may be creating a culture of musical inactivity. The experience of music has shifted from an intentional search for art to a convenient, automated stream that requires very little effort from the listener.\n\nThese algorithms, designed to keep users on the platform as long as possible, often prioritize \"safe\" choices that match a listener's existing preferences [I]. By analyzing huge amounts of data, from previous clicks to the time spent on a track, the software builds a detailed model that reinforces familiar tastes. This phenomenon, known as the \"echo chamber\" effect, risks **stifling** the accidental discovery that once defined the act of finding a new genre in a physical record store [II]. In those physical spaces, a listener might find an unusual jazz record while looking for rock, a moment of surprise that digital feeds often remove to keep the user comfortable.\n\nMoreover, the shift toward mood-based playlists—where music is grouped by its function, such as \"Focus,\" \"Chill,\" or \"Workout\"—has changed the listener's relationship with the artist [III]. In this context, music often serves as a background for other activities rather than a main object of focus. For niche artists and genres that do not fit easily into these popular categories, the digital marketplace can be an **unforgiving** environment. The economic structure of streaming, which rewards high numbers of plays, further worsens this inequality, as artists who create complex, long songs find themselves at a disadvantage compared to those creating short, catchy tracks.\n\nFinally, the pressure on creators to produce \"stream-friendly\" music is slowly changing the creative process itself. Many artists now organize their songs with immediate hooks and shorter lengths to prevent \"skipping,\" a metric that heavily influences how visible they are to the algorithm. This raises serious questions about the future of musical variety and the role of human choice [IV]. While modern technology has made music accessible to everyone, **it** has also introduced a subtle form of sameness. The future of music may depend on our ability to look for the unusual and the new to protect the soul of creative art."
+      },
+      "options": [
+        "A. The digital marketplace has successfully eliminated the financial disparities between mainstream and niche artists.",
+        "B. Curation algorithms are designed to sustain high levels of user engagement by aligning suggestions with personal tastes.",
+        "C. Streaming platforms often categorize musical content based on its functional purpose or the listener's current mood.",
+        "D. Finding new musical genres in physical record stores once involved a degree of chance discovery that is now at risk."
+      ],
+      "correctAnswer": "A",
+      "acceptedAnswers": [
+        "A",
+        "a"
+      ]
+    },
+    {
+      "id": "eng12-ht-2026-tt-q35",
+      "subjectId": "english",
+      "topicId": "eng12-t07",
+      "questionTypeId": "eng12-qt21",
+      "content": "It can be inferred from the passage that _____",
+      "difficulty": "hard",
+      "sourceType": "official_exam",
+      "province": "Hà Tĩnh",
+      "year": 2026,
+      "responseType": "single_choice",
+      "validatorType": "choice",
+      "points": 0.25,
+      "outcomeIds": [],
+      "competency": "english_reading",
+      "cognitiveLevel": "application",
+      "stimulus": {
+        "id": "eng12-ht-2026-tt-stim-r3",
+        "title": "Passage 3 (Questions 31–40): Digital Streaming and Musical Diversity",
+        "content": "The advent of digital streaming services has fundamentally changed the landscape of music consumption, moving from a model of active choice to one of automatic suggestion. While platforms offer unprecedented access to a global library of sounds, critics argue that the reliance on recommendation engines may be creating a culture of musical inactivity. The experience of music has shifted from an intentional search for art to a convenient, automated stream that requires very little effort from the listener.\n\nThese algorithms, designed to keep users on the platform as long as possible, often prioritize \"safe\" choices that match a listener's existing preferences [I]. By analyzing huge amounts of data, from previous clicks to the time spent on a track, the software builds a detailed model that reinforces familiar tastes. This phenomenon, known as the \"echo chamber\" effect, risks **stifling** the accidental discovery that once defined the act of finding a new genre in a physical record store [II]. In those physical spaces, a listener might find an unusual jazz record while looking for rock, a moment of surprise that digital feeds often remove to keep the user comfortable.\n\nMoreover, the shift toward mood-based playlists—where music is grouped by its function, such as \"Focus,\" \"Chill,\" or \"Workout\"—has changed the listener's relationship with the artist [III]. In this context, music often serves as a background for other activities rather than a main object of focus. For niche artists and genres that do not fit easily into these popular categories, the digital marketplace can be an **unforgiving** environment. The economic structure of streaming, which rewards high numbers of plays, further worsens this inequality, as artists who create complex, long songs find themselves at a disadvantage compared to those creating short, catchy tracks.\n\nFinally, the pressure on creators to produce \"stream-friendly\" music is slowly changing the creative process itself. Many artists now organize their songs with immediate hooks and shorter lengths to prevent \"skipping,\" a metric that heavily influences how visible they are to the algorithm. This raises serious questions about the future of musical variety and the role of human choice [IV]. While modern technology has made music accessible to everyone, **it** has also introduced a subtle form of sameness. The future of music may depend on our ability to look for the unusual and the new to protect the soul of creative art."
+      },
+      "options": [
+        "A. Systems designed to maximize user retention may inadvertently marginalize innovation by prioritizing predictable consumption over authentic creative expression.",
+        "B. Making music accessible through modern technology has fundamentally eliminated the risks of cultural homogenization by ensuring that all genres receive equal visibility.",
+        "C. Mood-based playlists have successfully repositioned music as a primary object of focus, encouraging deeper intellectual engagement with the artist's original intent.",
+        "D. Experimental musicians are more likely to achieve long-term financial success if they strictly resist the pressure to create shorter content for mainstream algorithms."
+      ],
+      "correctAnswer": "A",
+      "acceptedAnswers": [
+        "A",
+        "a"
+      ]
+    },
+    {
+      "id": "eng12-ht-2026-tt-q36",
+      "subjectId": "english",
+      "topicId": "eng12-t07",
+      "questionTypeId": "eng12-qt21",
+      "content": "Where in the passage does the following sentence best fit? **“What appears to be an expansion of choice may, in practice, function as a subtle form of limitation.”**",
+      "difficulty": "hard",
+      "sourceType": "official_exam",
+      "province": "Hà Tĩnh",
+      "year": 2026,
+      "responseType": "single_choice",
+      "validatorType": "choice",
+      "points": 0.25,
+      "outcomeIds": [],
+      "competency": "english_reading",
+      "cognitiveLevel": "application",
+      "stimulus": {
+        "id": "eng12-ht-2026-tt-stim-r3",
+        "title": "Passage 3 (Questions 31–40): Digital Streaming and Musical Diversity",
+        "content": "The advent of digital streaming services has fundamentally changed the landscape of music consumption, moving from a model of active choice to one of automatic suggestion. While platforms offer unprecedented access to a global library of sounds, critics argue that the reliance on recommendation engines may be creating a culture of musical inactivity. The experience of music has shifted from an intentional search for art to a convenient, automated stream that requires very little effort from the listener.\n\nThese algorithms, designed to keep users on the platform as long as possible, often prioritize \"safe\" choices that match a listener's existing preferences [I]. By analyzing huge amounts of data, from previous clicks to the time spent on a track, the software builds a detailed model that reinforces familiar tastes. This phenomenon, known as the \"echo chamber\" effect, risks **stifling** the accidental discovery that once defined the act of finding a new genre in a physical record store [II]. In those physical spaces, a listener might find an unusual jazz record while looking for rock, a moment of surprise that digital feeds often remove to keep the user comfortable.\n\nMoreover, the shift toward mood-based playlists—where music is grouped by its function, such as \"Focus,\" \"Chill,\" or \"Workout\"—has changed the listener's relationship with the artist [III]. In this context, music often serves as a background for other activities rather than a main object of focus. For niche artists and genres that do not fit easily into these popular categories, the digital marketplace can be an **unforgiving** environment. The economic structure of streaming, which rewards high numbers of plays, further worsens this inequality, as artists who create complex, long songs find themselves at a disadvantage compared to those creating short, catchy tracks.\n\nFinally, the pressure on creators to produce \"stream-friendly\" music is slowly changing the creative process itself. Many artists now organize their songs with immediate hooks and shorter lengths to prevent \"skipping,\" a metric that heavily influences how visible they are to the algorithm. This raises serious questions about the future of musical variety and the role of human choice [IV]. While modern technology has made music accessible to everyone, **it** has also introduced a subtle form of sameness. The future of music may depend on our ability to look for the unusual and the new to protect the soul of creative art."
+      },
+      "options": [
+        "A. [IV]",
+        "B. [III]",
+        "C. [II]",
+        "D. [I]"
+      ],
+      "correctAnswer": "D",
+      "acceptedAnswers": [
+        "D",
+        "d"
+      ]
+    },
+    {
+      "id": "eng12-ht-2026-tt-q37",
+      "subjectId": "english",
+      "topicId": "eng12-t07",
+      "questionTypeId": "eng12-qt21",
+      "content": "The word **\"it\"** in paragraph 4 refers to ______.",
+      "difficulty": "easy",
+      "sourceType": "official_exam",
+      "province": "Hà Tĩnh",
+      "year": 2026,
+      "responseType": "single_choice",
+      "validatorType": "choice",
+      "points": 0.25,
+      "outcomeIds": [],
+      "competency": "english_reading",
+      "cognitiveLevel": "recognition",
+      "stimulus": {
+        "id": "eng12-ht-2026-tt-stim-r3",
+        "title": "Passage 3 (Questions 31–40): Digital Streaming and Musical Diversity",
+        "content": "The advent of digital streaming services has fundamentally changed the landscape of music consumption, moving from a model of active choice to one of automatic suggestion. While platforms offer unprecedented access to a global library of sounds, critics argue that the reliance on recommendation engines may be creating a culture of musical inactivity. The experience of music has shifted from an intentional search for art to a convenient, automated stream that requires very little effort from the listener.\n\nThese algorithms, designed to keep users on the platform as long as possible, often prioritize \"safe\" choices that match a listener's existing preferences [I]. By analyzing huge amounts of data, from previous clicks to the time spent on a track, the software builds a detailed model that reinforces familiar tastes. This phenomenon, known as the \"echo chamber\" effect, risks **stifling** the accidental discovery that once defined the act of finding a new genre in a physical record store [II]. In those physical spaces, a listener might find an unusual jazz record while looking for rock, a moment of surprise that digital feeds often remove to keep the user comfortable.\n\nMoreover, the shift toward mood-based playlists—where music is grouped by its function, such as \"Focus,\" \"Chill,\" or \"Workout\"—has changed the listener's relationship with the artist [III]. In this context, music often serves as a background for other activities rather than a main object of focus. For niche artists and genres that do not fit easily into these popular categories, the digital marketplace can be an **unforgiving** environment. The economic structure of streaming, which rewards high numbers of plays, further worsens this inequality, as artists who create complex, long songs find themselves at a disadvantage compared to those creating short, catchy tracks.\n\nFinally, the pressure on creators to produce \"stream-friendly\" music is slowly changing the creative process itself. Many artists now organize their songs with immediate hooks and shorter lengths to prevent \"skipping,\" a metric that heavily influences how visible they are to the algorithm. This raises serious questions about the future of musical variety and the role of human choice [IV]. While modern technology has made music accessible to everyone, **it** has also introduced a subtle form of sameness. The future of music may depend on our ability to look for the unusual and the new to protect the soul of creative art."
+      },
+      "options": [
+        "A. technological access",
+        "B. human agency",
+        "C. musical diversity",
+        "D. modern technology"
+      ],
+      "correctAnswer": "D",
+      "acceptedAnswers": [
+        "D",
+        "d"
+      ]
+    },
+    {
+      "id": "eng12-ht-2026-tt-q38",
+      "subjectId": "english",
+      "topicId": "eng12-t07",
+      "questionTypeId": "eng12-qt21",
+      "content": "What is the main focus of paragraph 3?",
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "Hà Tĩnh",
+      "year": 2026,
+      "responseType": "single_choice",
+      "validatorType": "choice",
+      "points": 0.25,
+      "outcomeIds": [],
+      "competency": "english_reading",
+      "cognitiveLevel": "understanding",
+      "stimulus": {
+        "id": "eng12-ht-2026-tt-stim-r3",
+        "title": "Passage 3 (Questions 31–40): Digital Streaming and Musical Diversity",
+        "content": "The advent of digital streaming services has fundamentally changed the landscape of music consumption, moving from a model of active choice to one of automatic suggestion. While platforms offer unprecedented access to a global library of sounds, critics argue that the reliance on recommendation engines may be creating a culture of musical inactivity. The experience of music has shifted from an intentional search for art to a convenient, automated stream that requires very little effort from the listener.\n\nThese algorithms, designed to keep users on the platform as long as possible, often prioritize \"safe\" choices that match a listener's existing preferences [I]. By analyzing huge amounts of data, from previous clicks to the time spent on a track, the software builds a detailed model that reinforces familiar tastes. This phenomenon, known as the \"echo chamber\" effect, risks **stifling** the accidental discovery that once defined the act of finding a new genre in a physical record store [II]. In those physical spaces, a listener might find an unusual jazz record while looking for rock, a moment of surprise that digital feeds often remove to keep the user comfortable.\n\nMoreover, the shift toward mood-based playlists—where music is grouped by its function, such as \"Focus,\" \"Chill,\" or \"Workout\"—has changed the listener's relationship with the artist [III]. In this context, music often serves as a background for other activities rather than a main object of focus. For niche artists and genres that do not fit easily into these popular categories, the digital marketplace can be an **unforgiving** environment. The economic structure of streaming, which rewards high numbers of plays, further worsens this inequality, as artists who create complex, long songs find themselves at a disadvantage compared to those creating short, catchy tracks.\n\nFinally, the pressure on creators to produce \"stream-friendly\" music is slowly changing the creative process itself. Many artists now organize their songs with immediate hooks and shorter lengths to prevent \"skipping,\" a metric that heavily influences how visible they are to the algorithm. This raises serious questions about the future of musical variety and the role of human choice [IV]. While modern technology has made music accessible to everyone, **it** has also introduced a subtle form of sameness. The future of music may depend on our ability to look for the unusual and the new to protect the soul of creative art."
+      },
+      "options": [
+        "A. The technical evolution of digital algorithms in physical spaces.",
+        "B. The psychological benefits of mood-based playlists for modern listeners.",
+        "C. The shift in music categorization and its negative impact on niche artists.",
+        "D. The comparison between short, stream-friendly tracks and complex songs."
+      ],
+      "correctAnswer": "C",
+      "acceptedAnswers": [
+        "C",
+        "c"
+      ]
+    },
+    {
+      "id": "eng12-ht-2026-tt-q39",
+      "subjectId": "english",
+      "topicId": "eng12-t07",
+      "questionTypeId": "eng12-qt21",
+      "content": "Which of the following best paraphrases the last sentence of the passage?",
+      "difficulty": "hard",
+      "sourceType": "official_exam",
+      "province": "Hà Tĩnh",
+      "year": 2026,
+      "responseType": "single_choice",
+      "validatorType": "choice",
+      "points": 0.25,
+      "outcomeIds": [],
+      "competency": "english_reading",
+      "cognitiveLevel": "understanding",
+      "stimulus": {
+        "id": "eng12-ht-2026-tt-stim-r3",
+        "title": "Passage 3 (Questions 31–40): Digital Streaming and Musical Diversity",
+        "content": "The advent of digital streaming services has fundamentally changed the landscape of music consumption, moving from a model of active choice to one of automatic suggestion. While platforms offer unprecedented access to a global library of sounds, critics argue that the reliance on recommendation engines may be creating a culture of musical inactivity. The experience of music has shifted from an intentional search for art to a convenient, automated stream that requires very little effort from the listener.\n\nThese algorithms, designed to keep users on the platform as long as possible, often prioritize \"safe\" choices that match a listener's existing preferences [I]. By analyzing huge amounts of data, from previous clicks to the time spent on a track, the software builds a detailed model that reinforces familiar tastes. This phenomenon, known as the \"echo chamber\" effect, risks **stifling** the accidental discovery that once defined the act of finding a new genre in a physical record store [II]. In those physical spaces, a listener might find an unusual jazz record while looking for rock, a moment of surprise that digital feeds often remove to keep the user comfortable.\n\nMoreover, the shift toward mood-based playlists—where music is grouped by its function, such as \"Focus,\" \"Chill,\" or \"Workout\"—has changed the listener's relationship with the artist [III]. In this context, music often serves as a background for other activities rather than a main object of focus. For niche artists and genres that do not fit easily into these popular categories, the digital marketplace can be an **unforgiving** environment. The economic structure of streaming, which rewards high numbers of plays, further worsens this inequality, as artists who create complex, long songs find themselves at a disadvantage compared to those creating short, catchy tracks.\n\nFinally, the pressure on creators to produce \"stream-friendly\" music is slowly changing the creative process itself. Many artists now organize their songs with immediate hooks and shorter lengths to prevent \"skipping,\" a metric that heavily influences how visible they are to the algorithm. This raises serious questions about the future of musical variety and the role of human choice [IV]. While modern technology has made music accessible to everyone, **it** has also introduced a subtle form of sameness. The future of music may depend on our ability to look for the unusual and the new to protect the soul of creative art."
+      },
+      "options": [
+        "A. Protecting the core of musical creativity might require listeners to actively search for unfamiliar sounds rather than just following automated suggestions offered by algorithms.",
+        "B. Actively searching for new music is the only way to ensure that digital streaming platforms can continue providing free services to all their global users.",
+        "C. Modern technology ensures that the future of music remains safe by providing a wide range of familiar songs that every listener can easily enjoy.",
+        "D. The soul of creative art will be lost unless listeners completely stop using digital platforms and return to purchasing physical records on a daily basis."
+      ],
+      "correctAnswer": "A",
+      "acceptedAnswers": [
+        "A",
+        "a"
+      ]
+    },
+    {
+      "id": "eng12-ht-2026-tt-q40",
+      "subjectId": "english",
+      "topicId": "eng12-t07",
+      "questionTypeId": "eng12-qt21",
+      "content": "According to the passage, why do many artists now create shorter songs with immediate hooks?",
+      "difficulty": "medium",
+      "sourceType": "official_exam",
+      "province": "Hà Tĩnh",
+      "year": 2026,
+      "responseType": "single_choice",
+      "validatorType": "choice",
+      "points": 0.25,
+      "outcomeIds": [],
+      "competency": "english_reading",
+      "cognitiveLevel": "understanding",
+      "stimulus": {
+        "id": "eng12-ht-2026-tt-stim-r3",
+        "title": "Passage 3 (Questions 31–40): Digital Streaming and Musical Diversity",
+        "content": "The advent of digital streaming services has fundamentally changed the landscape of music consumption, moving from a model of active choice to one of automatic suggestion. While platforms offer unprecedented access to a global library of sounds, critics argue that the reliance on recommendation engines may be creating a culture of musical inactivity. The experience of music has shifted from an intentional search for art to a convenient, automated stream that requires very little effort from the listener.\n\nThese algorithms, designed to keep users on the platform as long as possible, often prioritize \"safe\" choices that match a listener's existing preferences [I]. By analyzing huge amounts of data, from previous clicks to the time spent on a track, the software builds a detailed model that reinforces familiar tastes. This phenomenon, known as the \"echo chamber\" effect, risks **stifling** the accidental discovery that once defined the act of finding a new genre in a physical record store [II]. In those physical spaces, a listener might find an unusual jazz record while looking for rock, a moment of surprise that digital feeds often remove to keep the user comfortable.\n\nMoreover, the shift toward mood-based playlists—where music is grouped by its function, such as \"Focus,\" \"Chill,\" or \"Workout\"—has changed the listener's relationship with the artist [III]. In this context, music often serves as a background for other activities rather than a main object of focus. For niche artists and genres that do not fit easily into these popular categories, the digital marketplace can be an **unforgiving** environment. The economic structure of streaming, which rewards high numbers of plays, further worsens this inequality, as artists who create complex, long songs find themselves at a disadvantage compared to those creating short, catchy tracks.\n\nFinally, the pressure on creators to produce \"stream-friendly\" music is slowly changing the creative process itself. Many artists now organize their songs with immediate hooks and shorter lengths to prevent \"skipping,\" a metric that heavily influences how visible they are to the algorithm. This raises serious questions about the future of musical variety and the role of human choice [IV]. While modern technology has made music accessible to everyone, **it** has also introduced a subtle form of sameness. The future of music may depend on our ability to look for the unusual and the new to protect the soul of creative art."
+      },
+      "options": [
+        "A. To reduce the total cost of producing music and allow global superstars to share their wealth with independent creators within the modern digital marketplace.",
+        "B. To ensure that their music is correctly categorized as \"Focus\" or \"Chill\" in the most popular mood-based playlists available on various digital streaming platforms.",
+        "C. To encourage modern listeners to explore a wider variety of musical genres and discover niche artists that are often ignored by advanced digital software.",
+        "D. To prevent listeners from \"skipping\" their tracks, which is a key measurement that strongly affects how much the algorithm recommends their music to others."
+      ],
+      "correctAnswer": "D",
+      "acceptedAnswers": [
+        "D",
+        "d"
+      ]
+    }
+  ],
+  "solutions": [
+    {
+      "id": "sol-eng12-ht-2026-tt-q01",
+      "questionId": "eng12-ht-2026-tt-q01",
+      "recognition": "Đọc hiểu – tìm từ đồng nghĩa trong ngữ cảnh (đoạn 1).",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Xác định nghĩa từ \"comprehensive\" theo ngữ cảnh",
+          "explanation": "**comprehensive** mang nghĩa là *bao quát, toàn diện, kỹ lưỡng* (dùng để mô tả các khung đánh giá chất lượng cuộc sống thay thế cho GDP vốn chỉ tập trung vào kinh tế).\n• **B. thorough** (*kỹ lưỡng, toàn diện*) là đồng nghĩa gần nhất.\n• Loại các phương án còn lại: A. *limited* (hạn chế), C. *specific* (cụ thể), D. *superficial* (hời hợt).",
+          "result": "Chọn B."
+        }
+      ],
+      "finalAnswer": "B",
+      "commonMistakes": [],
+      "reviewSuggestions": []
+    },
+    {
+      "id": "sol-eng12-ht-2026-tt-q02",
+      "questionId": "eng12-ht-2026-tt-q02",
+      "recognition": "Đọc hiểu – tìm từ trái nghĩa trong ngữ cảnh (đoạn 2).",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Xác định từ trái nghĩa với \"overlooks\"",
+          "explanation": "**overlooks** mang nghĩa *bỏ qua, xem nhẹ, không tính đến* (GDP bỏ qua các chi phí xã hội và môi trường).\n• **B. considers** (*cân nhắc, xem xét, tính đến*) là từ trái nghĩa trực tiếp.\n• Loại: A. *ignores* (phớt lờ) và D. *neglects* (bỏ bê) đều đồng nghĩa với *overlooks*; C. *destroys* (phá hủy) sai nghĩa.",
+          "result": "Chọn B."
+        }
+      ],
+      "finalAnswer": "B",
+      "commonMistakes": [],
+      "reviewSuggestions": []
+    },
+    {
+      "id": "sol-eng12-ht-2026-tt-q03",
+      "questionId": "eng12-ht-2026-tt-q03",
+      "recognition": "Đọc hiểu – tìm thông tin không được nhắc đến (NOT mentioned).",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Đối chiếu danh sách chỉ số ở đoạn 3",
+          "explanation": "Đoạn 3 nêu rõ: *\"These frameworks typically include indicators such as **health, education, environmental quality, and life satisfaction**.\"*\n• A (*environmental quality*), B (*health*) và C (*education*) đều có trong bài.\n• Chỉ có **D. life expectancy** (*tuổi thọ*) không được nhắc đến (bài ghi *life satisfaction* – mức độ hài lòng với cuộc sống).",
+          "result": "Chọn D."
+        }
+      ],
+      "finalAnswer": "D",
+      "commonMistakes": [],
+      "reviewSuggestions": []
+    },
+    {
+      "id": "sol-eng12-ht-2026-tt-q04",
+      "questionId": "eng12-ht-2026-tt-q04",
+      "recognition": "Đọc hiểu – xác định phát biểu ĐÚNG theo nội dung bài.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Kiểm chứng từng lựa chọn với bài đọc",
+          "explanation": "Đoạn 1–2 chỉ ra GDP chỉ phản ánh một phần, nên các khung đo lường thay thế (đa chiều) ra đời nhằm đánh giá hạnh phúc/chất lượng sống toàn diện hơn → **C đúng**.\n• A sai: bài nói GDP bỏ qua chi phí xã hội và môi trường (*fail to capture / overlooks*).\n• B sai: đoạn 3 nêu *\"incorporating both objective conditions and subjective experiences\"* (gồm cả chỉ số khách quan lẫn chủ quan).\n• D sai: bài nhấn mạnh *\"no single framework is without limitations\"* và không có sự đồng thuận toàn cầu về một chuẩn duy nhất.",
+          "result": "Chọn C."
+        }
+      ],
+      "finalAnswer": "C",
+      "commonMistakes": [],
+      "reviewSuggestions": []
+    },
+    {
+      "id": "sol-eng12-ht-2026-tt-q05",
+      "questionId": "eng12-ht-2026-tt-q05",
+      "recognition": "Đọc hiểu – xác định đại từ quy chiếu trong đoạn 3.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Truy vết chủ ngữ được đại từ \"they\" thay thế",
+          "explanation": "Đọc chuỗi câu ở đoạn 3: *\"several international organisations have developed **multidimensional approaches** to measuring well-being. These frameworks typically include indicators... By incorporating both objective conditions and subjective experiences, **they** aim to provide a more nuanced understanding...\"*\n• Chủ thể kết hợp điều kiện khách quan và trải nghiệm chủ quan để cung cấp góc nhìn tinh tế hơn chính là **D. multidimensional approaches** (các cách tiếp cận đa chiều / các khung đo lường). *(Lưu ý đề gốc thiếu dấu chấm cuối câu hỏi.)*",
+          "result": "Chọn D."
+        }
+      ],
+      "finalAnswer": "D",
+      "commonMistakes": [],
+      "reviewSuggestions": []
+    },
+    {
+      "id": "sol-eng12-ht-2026-tt-q06",
+      "questionId": "eng12-ht-2026-tt-q06",
+      "recognition": "Đọc hiểu – định vị thông tin theo đoạn văn.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Tìm câu nói về khó khăn khi chuẩn hóa và so sánh đa văn hóa",
+          "explanation": "Câu cuối **đoạn 3** nêu rõ: *\"However, critics argue that achieving consistency and drawing comparisons with these metrics across diverse cultures can be highly challenging.\"*\n• *achieving consistency* ≈ *standardizing*; *drawing comparisons... across diverse cultures* ≈ *comparing... across various cultures* → **D. Paragraph 3**.",
+          "result": "Chọn D."
+        }
+      ],
+      "finalAnswer": "D",
+      "commonMistakes": [],
+      "reviewSuggestions": []
+    },
+    {
+      "id": "sol-eng12-ht-2026-tt-q07",
+      "questionId": "eng12-ht-2026-tt-q07",
+      "recognition": "Đọc hiểu – định vị thông tin theo đoạn văn.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Tìm đoạn bàn về hạn chế của GDP với chi phí xã hội và môi trường",
+          "explanation": "Câu mở đầu **đoạn 2** khẳng định trực tiếp: *\"One of the key criticisms of GDP as a measure of progress is that it overlooks **social and environmental costs**.\"* → **C. Paragraph 2**.",
+          "result": "Chọn C."
+        }
+      ],
+      "finalAnswer": "C",
+      "commonMistakes": [],
+      "reviewSuggestions": []
+    },
+    {
+      "id": "sol-eng12-ht-2026-tt-q08",
+      "questionId": "eng12-ht-2026-tt-q08",
+      "recognition": "Đọc hiểu – diễn đạt lại câu gạch chân (Paraphrase).",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Đối chiếu ý nghĩa câu gốc với các phương án",
+          "explanation": "Câu gốc: *\"Rather than equating prosperity with economic output alone, there is growing recognition that sustainable development requires balancing multiple dimensions of human welfare.\"* (Thay vì chỉ đồng nhất thịnh vượng với sản lượng kinh tế, ngày càng có nhiều sự thừa nhận rằng phát triển bền vững đòi hỏi cân bằng nhiều khía cạnh của phúc lợi con người.)\n• **C** diễn đạt trọn vẹn cả 3 ý: *increasingly recognized*, *more than just economic results*, *needs a balance of various aspects of human welfare*.\n• A và D trái ngược hoàn toàn với câu gốc (vẫn chỉ tập trung vào tăng trưởng kinh tế/tài chính). B cực đoan hóa (*only factor*). *(Lưu ý đề gốc phương án B thiếu dấu chấm cuối câu.)*",
+          "result": "Chọn C."
+        }
+      ],
+      "finalAnswer": "C",
+      "commonMistakes": [],
+      "reviewSuggestions": []
+    },
+    {
+      "id": "sol-eng12-ht-2026-tt-q09",
+      "questionId": "eng12-ht-2026-tt-q09",
+      "recognition": "Đọc điền thông báo – từ loại (Word form).",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Xác định từ loại đứng trước tính từ \"popular\"",
+          "explanation": "Cấu trúc: `becoming + (adverb) + popular (adj)`. Trước tính từ *popular* cần một trạng từ bổ nghĩa.\n• **B. increasingly** (*ngày càng*) là trạng từ phù hợp nhất (*is becoming increasingly popular* = đang ngày càng phổ biến).\n• Loại: A (*increased* – V-ed/adj), C (*increasing* – V-ing/adj), D (*increase* – V/N).",
+          "result": "Chọn B."
+        }
+      ],
+      "finalAnswer": "B",
+      "commonMistakes": [],
+      "reviewSuggestions": []
+    },
+    {
+      "id": "sol-eng12-ht-2026-tt-q10",
+      "questionId": "eng12-ht-2026-tt-q10",
+      "recognition": "Đọc điền thông báo – cụm định lượng (Quantifier).",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Chọn danh từ chỉ lượng đi với danh từ đếm được số nhiều \"travelers\"",
+          "explanation": "Sau chỗ trống là *of travelers* (danh từ đếm được số nhiều).\n• **B. number** tạo cụm **a large number of + N (số nhiều)** = một số lượng lớn.\n• Loại: A. *level* (mức độ), C. *deal* (*a great deal of* + N không đếm được), D. *amount* (*a large amount of* + N không đếm được).",
+          "result": "Chọn B."
+        }
+      ],
+      "finalAnswer": "B",
+      "commonMistakes": [],
+      "reviewSuggestions": []
+    },
+    {
+      "id": "sol-eng12-ht-2026-tt-q11",
+      "questionId": "eng12-ht-2026-tt-q11",
+      "recognition": "Đọc điền thông báo – cụm động từ (Phrasal verb).",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Chọn cụm động từ hợp nghĩa với \"any prejudices\"",
+          "explanation": "Ngữ cảnh: *\"it is essential to (11) ___ any prejudices and embrace local customs and traditions.\"* (điều thiết yếu là phải gạt bỏ mọi định kiến và đón nhận phong tục, truyền thống địa phương).\n• **D. put aside** (*gạt sang một bên, bỏ qua*).\n• Loại: A. *take over* (tiếp quản), B. *look after* (chăm sóc), C. *get by* (xoay xở sống qua ngày).",
+          "result": "Chọn D."
+        }
+      ],
+      "finalAnswer": "D",
+      "commonMistakes": [],
+      "reviewSuggestions": []
+    },
+    {
+      "id": "sol-eng12-ht-2026-tt-q12",
+      "questionId": "eng12-ht-2026-tt-q12",
+      "recognition": "Đọc điền thông báo – mạo từ (Articles).",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Chọn mạo từ đứng trước danh từ duy nhất \"world\"",
+          "explanation": "Trước danh từ chỉ vật thể/khái niệm duy nhất như **world**, ta luôn dùng mạo từ xác định **the** (*in many parts of the world* = ở nhiều nơi trên thế giới) → **B. the**.",
+          "result": "Chọn B."
+        }
+      ],
+      "finalAnswer": "B",
+      "commonMistakes": [],
+      "reviewSuggestions": []
+    },
+    {
+      "id": "sol-eng12-ht-2026-tt-q13",
+      "questionId": "eng12-ht-2026-tt-q13",
+      "recognition": "Đọc điền thông báo – rút gọn mệnh đề quan hệ (Reduced relative clause).",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Nhận diện động từ chính của câu và dạng rút gọn",
+          "explanation": "Động từ chính của câu là **are now attracting**. Vì vậy chỗ trống cần rút gọn mệnh đề quan hệ bổ nghĩa cho *numerous programs* (*which offer workshops...*).\n• Mang nghĩa chủ động (các chương trình cung cấp/tổ chức các buổi workshop) → dùng hiện tại phân từ **V-ing**: **B. offering**.\n• Loại: A (*to offer* sai cấu trúc ở đây), C (*offer* gây thừa động từ chia thì), D (*offered* mang nghĩa bị động).",
+          "result": "Chọn B."
+        }
+      ],
+      "finalAnswer": "B",
+      "commonMistakes": [],
+      "reviewSuggestions": []
+    },
+    {
+      "id": "sol-eng12-ht-2026-tt-q14",
+      "questionId": "eng12-ht-2026-tt-q14",
+      "recognition": "Đọc điền thông báo – từ vựng nâng cao / kết hợp từ (Collocation).",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Chọn tính từ kết hợp tự nhiên với \"perspective\"",
+          "explanation": "Ngữ cảnh: *\"you can develop a more (14) ____ perspective on global diversity\"* (bạn có thể phát triển một góc nhìn sâu sắc hơn về sự đa dạng toàn cầu).\n• **B. profound** (*sâu sắc, thấu đáo*) kết hợp tự nhiên với *perspective / understanding / insight*.\n• Loại: A. *exhaustive* (đầy đủ toàn diện đến từng chi tiết, thường dùng cho nghiên cứu/kiểm kê như *exhaustive list/study*), C. *profuse* (quá mức, dồi dào về số lượng như *profuse apologies/bleeding*), D. *universal* (phổ quát, không nhấn mạnh chiều sâu nhận thức cá nhân như *profound*).",
+          "result": "Chọn B."
+        }
+      ],
+      "finalAnswer": "B",
+      "commonMistakes": [],
+      "reviewSuggestions": []
+    },
+    {
+      "id": "sol-eng12-ht-2026-tt-q15",
+      "questionId": "eng12-ht-2026-tt-q15",
+      "recognition": "Đọc điền mệnh đề – cấu trúc song song & logic nghĩa.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Kiểm tra cấu trúc song song với cụm danh từ tiêu cực",
+          "explanation": "Câu nêu hệ quả tiêu cực của hiện tượng *digital burnout*: *\"leading to **increased stress**, **sleep deprivation**, or (15) ____.\"* (đều là cụm danh từ mang nghĩa tiêu cực).\n• **D. a noticeable decline in overall job satisfaction** (*sự sụt giảm rõ rệt về mức độ hài lòng chung trong công việc*) đúng cả về ngữ pháp (cụm danh từ) lẫn sắc thái nghĩa tiêu cực.\n• Loại: A và B mang nghĩa tích cực (trái ngữ cảnh); C sai về từ loại song song (V-ing) và nghĩa phi lý (*excessive digital pleasure*).",
+          "result": "Chọn D."
+        }
+      ],
+      "finalAnswer": "D",
+      "commonMistakes": [],
+      "reviewSuggestions": []
+    },
+    {
+      "id": "sol-eng12-ht-2026-tt-q16",
+      "questionId": "eng12-ht-2026-tt-q16",
+      "recognition": "Đọc điền mệnh đề – liên kết mạch văn với câu trước và câu sau.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Đối chiếu câu liền trước và liền sau chỗ trống (16)",
+          "explanation": "Câu đang nói về nhóm nhân viên **thích luôn sẵn sàng liên lạc** vì thấy chủ động và hiệu quả (*provides a sense of control and efficiency*). Câu ngay **sau** chỗ trống bắt đầu bằng **\"Others, however, are now seeking 'digital detox' retreats...\"**.\n• **D. which means that they rarely perceive it as a source of stress** nối tiếp tự nhiên ý của nhóm nhân viên này và không trùng lặp với *Others, however* ở câu kế tiếp.\n• Loại: A lặp từ *others* ngay trước *\"Others, however,\"*; B và C mâu thuẫn với lý do *enjoy being reachable* (*as it provides a sense of control and efficiency*).",
+          "result": "Chọn D."
+        }
+      ],
+      "finalAnswer": "D",
+      "commonMistakes": [],
+      "reviewSuggestions": []
+    },
+    {
+      "id": "sol-eng12-ht-2026-tt-q17",
+      "questionId": "eng12-ht-2026-tt-q17",
+      "recognition": "Đọc điền câu hoàn chỉnh – quan hệ nhân–quả và liên kết đoạn văn.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Phân tích mạch lập luận trước và sau chỗ trống (17)",
+          "explanation": "Câu trước: *\"Clearly, the intensity of one's digital usage and the nature of their job will be key factors.\"* (cường độ sử dụng và tính chất công việc là yếu tố then chốt).\n• Hệ quả hợp lý nối sang **B. As a result, individuals will respond differently depending on their tolerance levels.** (*Do đó, mỗi cá nhân sẽ phản ứng khác nhau tùy theo ngưỡng chịu đựng của họ*).\n• Câu sau minh họa ngay cho phản ứng đó: *\"Those who feel overwhelmed will set strict boundaries...\"*.\n• Loại A, C, D vì không tạo liên kết nhân–quả và lạc hướng sang công cụ/phương thức truyền thông chung.",
+          "result": "Chọn B."
+        }
+      ],
+      "finalAnswer": "B",
+      "commonMistakes": [],
+      "reviewSuggestions": []
+    },
+    {
+      "id": "sol-eng12-ht-2026-tt-q18",
+      "questionId": "eng12-ht-2026-tt-q18",
+      "recognition": "Đọc điền câu hoàn chỉnh – câu chuyển ý/chủ đề.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Xác định ý dẫn sang câu kế tiếp về việc miễn cưỡng tắt thiết bị",
+          "explanation": "Câu ngay sau chỗ trống nói: *\"There is evidence that much of the continuing reluctance shown by some workers to switch off their devices ... and the implicit expectation that employees stay reachable.\"* (sự kỳ vọng ngầm rằng nhân viên luôn sẵn sàng liên lạc).\n• **C. Workplace culture is also a factor influencing employees’ choices to stay connected.** (*Văn hóa nơi làm việc cũng là một yếu tố ảnh hưởng đến lựa chọn duy trì kết nối của nhân viên*) kết nối hoàn hảo với *implicit expectation* ở câu sau.\n• Loại A (*tốc độ truyền thông toàn cầu*), B (*mức lương*), D (*thiết kế văn phòng*) đều lạc đề.",
+          "result": "Chọn C."
+        }
+      ],
+      "finalAnswer": "C",
+      "commonMistakes": [],
+      "reviewSuggestions": []
+    },
+    {
+      "id": "sol-eng12-ht-2026-tt-q19",
+      "questionId": "eng12-ht-2026-tt-q19",
+      "recognition": "Đọc điền mệnh đề – cấu trúc câu & động từ chính (Finite verb).",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Phân tích chủ ngữ và thành phần động từ còn thiếu trong mệnh đề \"that\"",
+          "explanation": "Trong mệnh đề danh ngữ sau *that*: chủ ngữ là *\"much of the continuing reluctance (shown by some workers to switch off their devices)\"* (trong đó *shown...* là phân từ rút gọn, chưa có động từ chính). Vì vậy chỗ trống (19) cần **một động từ chia thì ở thể bị động** (*be attributed to + N* = được cho là do...).\n• **B. can be attributed to the fear of missing out on urgent tasks** đáp ứng chính xác.\n• Loại A, D (phân từ, không phải động từ chính); C (mệnh đề quan hệ dư thừa, thiếu động từ chính và có dấu chấm sai cuối câu trong đề gốc).",
+          "result": "Chọn B."
+        }
+      ],
+      "finalAnswer": "B",
+      "commonMistakes": [],
+      "reviewSuggestions": []
+    },
+    {
+      "id": "sol-eng12-ht-2026-tt-q20",
+      "questionId": "eng12-ht-2026-tt-q20",
+      "recognition": "Đọc điền tờ rơi – từ vựng theo định nghĩa ngữ cảnh.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Tìm từ khớp với mô tả \"living with local families\"",
+          "explanation": "Mệnh đề quan hệ ngay sau chỗ trống định nghĩa trực tiếp từ cần điền: *\"...that involves **living with local families and sharing their daily routines**\"*.\n• **C. homestay** (*hình thức lưu trú tại nhà người dân địa phương*).\n• Loại: A. *excursion* (chuyến tham quan ngắn), B. *itinerary* (lịch trình), D. *expedition* (chuyến thám hiểm).",
+          "result": "Chọn C."
+        }
+      ],
+      "finalAnswer": "C",
+      "commonMistakes": [],
+      "reviewSuggestions": []
+    },
+    {
+      "id": "sol-eng12-ht-2026-tt-q21",
+      "questionId": "eng12-ht-2026-tt-q21",
+      "recognition": "Đọc điền tờ rơi – trật tự từ trong cụm danh từ (Word order).",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Sắp xếp tính từ ý kiến, tính từ phân loại và danh từ",
+          "explanation": "Quy tắc trật tự tính từ trước danh từ: **Tính từ chỉ ý kiến/đánh giá (`unique`) + Tính từ phân loại/chủ đề (`cultural`) + Danh từ (`experience`)**.\n• Đáp án đúng là **B. unique cultural experience** (*một trải nghiệm văn hóa độc đáo*).",
+          "result": "Chọn B."
+        }
+      ],
+      "finalAnswer": "B",
+      "commonMistakes": [],
+      "reviewSuggestions": []
+    },
+    {
+      "id": "sol-eng12-ht-2026-tt-q22",
+      "questionId": "eng12-ht-2026-tt-q22",
+      "recognition": "Đọc điền tờ rơi – từ hạn định (Determiners).",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Chọn từ hạn định phù hợp với danh từ đếm được số nhiều \"daily interactions\"",
+          "explanation": "Sau chỗ trống là **daily interactions** (danh từ đếm được số nhiều).\n• **B. many** (*nhiều*) + N đếm được số nhiều → *many daily interactions*.\n• Loại: A. *another* (+ N số ít), C. *much* (+ N không đếm được), D. *each* (+ N số ít).",
+          "result": "Chọn B."
+        }
+      ],
+      "finalAnswer": "B",
+      "commonMistakes": [],
+      "reviewSuggestions": []
+    },
+    {
+      "id": "sol-eng12-ht-2026-tt-q23",
+      "questionId": "eng12-ht-2026-tt-q23",
+      "recognition": "Đọc điền tờ rơi – liên từ chỉ nguyên nhân (Conjunctions).",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Xác định quan hệ logic giữa hai mệnh đề",
+          "explanation": "Hai mệnh đề có quan hệ nguyên nhân – kết quả: *(Bởi vì) hướng dẫn viên của chúng tôi là người dân địa phương, bạn sẽ cảm thấy an toàn ngay cả trên những cung đường dốc và thử thách nhất.*\n• **B. Since** (*bởi vì*) + mệnh đề hoàn chỉnh.\n• Loại: A. *Despite* (+ cụm danh từ/V-ing, mang nghĩa nhượng bộ), C. *Although* (mặc dù – sai nghĩa), D. *However* (tuy nhiên – trạng từ liên kết, không nối trực tiếp hai mệnh đề bằng dấu phẩy).",
+          "result": "Chọn B."
+        }
+      ],
+      "finalAnswer": "B",
+      "commonMistakes": [],
+      "reviewSuggestions": []
+    },
+    {
+      "id": "sol-eng12-ht-2026-tt-q24",
+      "questionId": "eng12-ht-2026-tt-q24",
+      "recognition": "Đọc điền tờ rơi – giới từ cố định (Prepositional phrase).",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Nhận diện cụm giới từ với \"all times\"",
+          "explanation": "Cụm cố định trong tiếng Anh: **at all times** = *luôn luôn, mọi lúc* → chọn **A. at**.",
+          "result": "Chọn A."
+        }
+      ],
+      "finalAnswer": "A",
+      "commonMistakes": [],
+      "reviewSuggestions": []
+    },
+    {
+      "id": "sol-eng12-ht-2026-tt-q25",
+      "questionId": "eng12-ht-2026-tt-q25",
+      "recognition": "Đọc điền tờ rơi – cấu trúc động từ (Verb pattern).",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Áp dụng cấu trúc \"happen + to V\"",
+          "explanation": "Cấu trúc: **happen to + V-inf** (*tình cờ, vô tình làm gì*). Ngữ cảnh: *\"If you happen to damage the gear...\"* (Nếu bạn lỡ làm hỏng thiết bị được cung cấp...).\n• Chọn **D. to damage**.",
+          "result": "Chọn D."
+        }
+      ],
+      "finalAnswer": "D",
+      "commonMistakes": [],
+      "reviewSuggestions": []
+    },
+    {
+      "id": "sol-eng12-ht-2026-tt-q26",
+      "questionId": "eng12-ht-2026-tt-q26",
+      "recognition": "Sắp xếp đoạn văn kể chuyện / trải nghiệm cá nhân.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Sắp xếp theo trình tự bối cảnh → nguyên nhân → hậu quả → giải pháp → bài học",
+          "explanation": "• **e**: Mở đầu nêu bối cảnh (*During my first year at university, I struggled...*).\n• **c**: Nêu suy nghĩ chủ quan lúc đầu (*I thought I could handle everything without making a plan.*).\n• **a**: Hậu quả trực tiếp (*I often failed to complete my tasks on time and felt increasingly stressed.*).\n• **d**: Hành động khắc phục (*I decided to organize my schedule more carefully...*).\n• **b**: Câu kết rút ra bài học (*Looking back, I realize...*).\n→ Thứ tự hợp lý nhất: **B. e – c – a – d – b**.",
+          "result": "Chọn B."
+        }
+      ],
+      "finalAnswer": "B",
+      "commonMistakes": [],
+      "reviewSuggestions": []
+    },
+    {
+      "id": "sol-eng12-ht-2026-tt-q27",
+      "questionId": "eng12-ht-2026-tt-q27",
+      "recognition": "Sắp xếp hội thoại 5 lượt giữa hai người (Linh & Tom).",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Ghép cặp hỏi–đáp và luân phiên lượt lời",
+          "explanation": "• **d** (Linh): Câu hỏi mở đầu chủ đề (*Have you noticed how quickly false news spreads...?*).\n• **b** (Tom): Đáp trực tiếp *\"Yes, especially with so much misleading content...\"*.\n• **a** (Linh): Phản hồi đồng tình và nêu giải pháp (*That’s true. We should always verify...*).\n• **c** (Tom): Đồng ý với Linh (*I completely agree. It’s becoming harder to trust...*).\n• **e** (Linh): Khép lại hội thoại (*Exactly. That’s why critical thinking skills are so important now.*).\n→ Thứ tự chuẩn: **D. d – b – a – c – e**.",
+          "result": "Chọn D."
+        }
+      ],
+      "finalAnswer": "D",
+      "commonMistakes": [],
+      "reviewSuggestions": []
+    },
+    {
+      "id": "sol-eng12-ht-2026-tt-q28",
+      "questionId": "eng12-ht-2026-tt-q28",
+      "recognition": "Sắp xếp hội thoại ngắn 3 lượt.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Xác định câu hỏi mở đầu, câu trả lời và lời khuyên",
+          "explanation": "• **b** (Mai): Nhận xét và hỏi thăm (*You look exhausted. Have you been working too hard recently?*).\n• **a** (Nam): Trả lời trực tiếp câu hỏi Có/Không (*Yeah, I have been working hard for my final exam...*).\n• **c** (Mai): Đáp lại thông tin và khuyên nhủ (*I see, but maybe you should take a day off...*).\n→ Thứ tự đúng: **D. b – a – c**.",
+          "result": "Chọn D."
+        }
+      ],
+      "finalAnswer": "D",
+      "commonMistakes": [],
+      "reviewSuggestions": []
+    },
+    {
+      "id": "sol-eng12-ht-2026-tt-q29",
+      "questionId": "eng12-ht-2026-tt-q29",
+      "recognition": "Sắp xếp đoạn văn nghị luận (câu chủ đề → triển khai → ví dụ → kết quả → kết luận).",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Theo dõi các tín hiệu liên kết câu (reference & discourse markers)",
+          "explanation": "• **c**: Câu chủ đề giới thiệu khái quát (*In recent years, technology has become an essential...*).\n• **e**: Từ nối quy chiếu *\"This widespread integration of technology\"* tiếp nối trực tiếp ý của **c**.\n• **d**: Đưa ví dụ minh họa (*For example, smartphones, cloud computing...*) cho việc *interact, learn, and perform their tasks* ở **e**.\n• **b**: Nêu kết quả (*As a result, people are now able to work more flexibly...*).\n• **a**: Câu kết đoạn (*Taken together, these developments highlight a fundamental shift...*).\n→ Thứ tự đúng: **B. c – e – d – b – a**.",
+          "result": "Chọn B."
+        }
+      ],
+      "finalAnswer": "B",
+      "commonMistakes": [],
+      "reviewSuggestions": []
+    },
+    {
+      "id": "sol-eng12-ht-2026-tt-q30",
+      "questionId": "eng12-ht-2026-tt-q30",
+      "recognition": "Sắp xếp bức thư trang trọng (Formal letter).",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Sắp xếp theo bố cục thư công việc chuẩn",
+          "explanation": "• **b**: Nêu lý do viết thư ngay sau lời chào (*I am writing to inquire about...*).\n• **c**: Chia sẻ cảm nhận tích cực khi làm việc trong năm qua.\n• **d**: Đưa lập luận thuyết phục (*continuing this collaboration would be beneficial*).\n• **e**: Đề nghị phản hồi (*I would appreciate it if you could let me know your decision...*).\n• **a**: Cảm ơn và câu kết thư (*Thank you for considering my request. I look forward to hearing from you soon.*).\n→ Thứ tự chuẩn: **A. b – c – d – e – a**.",
+          "result": "Chọn A."
+        }
+      ],
+      "finalAnswer": "A",
+      "commonMistakes": [],
+      "reviewSuggestions": []
+    },
+    {
+      "id": "sol-eng12-ht-2026-tt-q31",
+      "questionId": "eng12-ht-2026-tt-q31",
+      "recognition": "Đọc hiểu – tìm từ đồng nghĩa trong ngữ cảnh (đoạn 2).",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Xác định nghĩa từ \"stifling\" trong cụm \"echo chamber effect\"",
+          "explanation": "**stifling** mang nghĩa *kìm hãm, bóp nghẹt, ngăn chặn* (hiệu ứng \"buồng vang\" làm thui chột sự khám phá tình cờ các thể loại nhạc mới).\n• **C. suppressing** (*đàn áp, kìm nén, ngăn chặn*) là từ đồng nghĩa chính xác nhất.\n• Loại: A. *stimulating* (kích thích), B. *inspiring* (truyền cảm hứng), D. *enhancing* (nâng cao) đều trái nghĩa.",
+          "result": "Chọn C."
+        }
+      ],
+      "finalAnswer": "C",
+      "commonMistakes": [],
+      "reviewSuggestions": []
+    },
+    {
+      "id": "sol-eng12-ht-2026-tt-q32",
+      "questionId": "eng12-ht-2026-tt-q32",
+      "recognition": "Đọc hiểu – tìm từ trái nghĩa trong ngữ cảnh (đoạn 3).",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Xác định từ trái nghĩa với \"unforgiving\"",
+          "explanation": "**unforgiving** trong ngữ cảnh *the digital marketplace can be an unforgiving environment* (đối với nghệ sĩ ngách) mang nghĩa *khắc nghiệt, khó tính, không khoan nhượng*.\n• **A. favorable** (*thuận lợi, dễ chịu, ưu ái*) là từ trái nghĩa phù hợp nhất.\n• Loại: B. *ruthless* (tàn nhẫn) và C. *demanding* (đòi hỏi cao) gần nghĩa với *unforgiving*; D. *indifferent* (thờ ơ) không đúng sắc thái đối lập trực tiếp.",
+          "result": "Chọn A."
+        }
+      ],
+      "finalAnswer": "A",
+      "commonMistakes": [],
+      "reviewSuggestions": []
+    },
+    {
+      "id": "sol-eng12-ht-2026-tt-q33",
+      "questionId": "eng12-ht-2026-tt-q33",
+      "recognition": "Đọc hiểu – tóm tắt ý chính toàn bài (Summary).",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Đối chiếu phạm vi bao quát của từng phương án",
+          "explanation": "Toàn bài trình bày hai mặt của dịch vụ phát nhạc trực tuyến: (1) đem lại khả năng tiếp cận toàn cầu chưa từng có (*unprecedented access to a global library*), (2) nhưng sự phụ thuộc vào thuật toán gợi ý lại gây ra tiêu dùng thụ động (*culture of musical inactivity*), kìm hãm sự khám phá tình cờ (*accidental discovery*) và đe dọa sự đa dạng sáng tạo (*musical variety / soul of creative art*).\n• **C** bao quát trọn vẹn tất cả các luận điểm chính của bài.\n• A và D quá hẹp (thiếu ý tác động đến nghệ sĩ / đa dạng sáng tạo); B thiếu ý *unprecedented global access* và cơ chế *algorithmic curation*.",
+          "result": "Chọn C."
+        }
+      ],
+      "finalAnswer": "C",
+      "commonMistakes": [],
+      "reviewSuggestions": []
+    },
+    {
+      "id": "sol-eng12-ht-2026-tt-q34",
+      "questionId": "eng12-ht-2026-tt-q34",
+      "recognition": "Đọc hiểu – xác định thông tin SAI so với bài đọc (NOT true).",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Đối chiếu từng phát biểu với bài đọc",
+          "explanation": "Đoạn 3 nêu rõ: *\"For niche artists and genres... the digital marketplace can be an **unforgiving** environment. The economic structure of streaming, which rewards high numbers of plays, **further worsens this inequality**...\"*\n• Do đó **A sai hoàn toàn** (thị trường số không hề xóa bỏ bất bình đẳng tài chính mà còn làm trầm trọng hơn).\n• B đúng (đoạn 2: *designed to keep users on the platform... match a listener's existing preferences*).\n• C đúng (đoạn 3: *mood-based playlists—where music is grouped by its function*).\n• D đúng (đoạn 2: *stifling the accidental discovery... in a physical record store*).",
+          "result": "Chọn A."
+        }
+      ],
+      "finalAnswer": "A",
+      "commonMistakes": [],
+      "reviewSuggestions": []
+    },
+    {
+      "id": "sol-eng12-ht-2026-tt-q35",
+      "questionId": "eng12-ht-2026-tt-q35",
+      "recognition": "Đọc hiểu – suy luận logic từ toàn bài (Inference).",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Rút ra kết luận hàm ý từ đoạn 2, 3 và 4",
+          "explanation": "• Đoạn 2: thuật toán nhằm giữ chân người dùng (*keep users on the platform*) ưu tiên lựa chọn an toàn (*\"safe\" choices*) và củng cố thị hiếu quen thuộc.\n• Đoạn 3–4: gây bất lợi cho nghệ sĩ ngách/nhạc phức tạp, tạo áp lực làm nhạc ngắn dễ nghe (*stream-friendly*) và sinh ra *a subtle form of sameness*.\n→ Có thể suy ra **A**: các hệ thống tối đa hóa khả năng giữ chân người dùng vô tình gạt bỏ sự đổi mới sáng tạo vì ưu tiên tiêu dùng dễ đoán hơn là biểu đạt nghệ thuật chân thực.\n• Loại: B trái ý (*a subtle form of sameness*); C trái ý (*background... rather than a main object of focus*); D bài không khẳng định kháng cự áp lực sẽ thành công tài chính lâu dài. *(Lưu ý đề gốc thiếu dấu chấm cuối câu hỏi.)*",
+          "result": "Chọn A."
+        }
+      ],
+      "finalAnswer": "A",
+      "commonMistakes": [],
+      "reviewSuggestions": []
+    },
+    {
+      "id": "sol-eng12-ht-2026-tt-q36",
+      "questionId": "eng12-ht-2026-tt-q36",
+      "recognition": "Đọc hiểu – chèn câu vào đúng vị trí mạch văn.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Phân tích mối liên kết logic của câu cần chèn tại các vị trí [I]–[IV]",
+          "explanation": "Câu cần chèn nhấn mạnh nghịch lý: *\"Điều tưởng chừng như mở rộng sự lựa chọn, trên thực tế lại có thể vận hành như một hình thức giới hạn tinh vi.\"*\n• Vị trí **[I]** nằm ngay sau câu: *\"These algorithms, designed to keep users on the platform as long as possible, often prioritize 'safe' choices that match a listener's existing preferences **[I]**.\"* — đối lập trực tiếp giữa thư viện nhạc khổng lồ vừa nêu ở cuối đoạn 1 (mở rộng lựa chọn) với việc thuật toán chỉ ưu tiên lựa chọn \"an toàn\" (giới hạn tinh vi), rồi dẫn tự nhiên sang câu giải thích cơ chế phân tích dữ liệu & hiệu ứng buồng vang.\n• Các vị trí [II], [III], [IV] không tạo liên kết chặt chẽ bằng **[I]** → chọn **D. [I]**.",
+          "result": "Chọn D."
+        }
+      ],
+      "finalAnswer": "D",
+      "commonMistakes": [],
+      "reviewSuggestions": []
+    },
+    {
+      "id": "sol-eng12-ht-2026-tt-q37",
+      "questionId": "eng12-ht-2026-tt-q37",
+      "recognition": "Đọc hiểu – xác định đại từ quy chiếu trong đoạn 4.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Tìm danh từ số ít làm chủ ngữ mệnh đề trước",
+          "explanation": "Câu trong đoạn 4: *\"While **modern technology** has made music accessible to everyone, **it** has also introduced a subtle form of sameness.\"*\n• Đại từ **it** thay thế trực tiếp cho chủ ngữ mệnh đề phụ liền trước: **D. modern technology**.",
+          "result": "Chọn D."
+        }
+      ],
+      "finalAnswer": "D",
+      "commonMistakes": [],
+      "reviewSuggestions": []
+    },
+    {
+      "id": "sol-eng12-ht-2026-tt-q38",
+      "questionId": "eng12-ht-2026-tt-q38",
+      "recognition": "Đọc hiểu – xác định ý chính của một đoạn văn.",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Tổng hợp nội dung trọng tâm của đoạn 3",
+          "explanation": "Đoạn 3 mở đầu bằng sự chuyển dịch sang danh sách phát theo tâm trạng/chức năng (*shift toward mood-based playlists—where music is grouped by its function*), sau đó chỉ ra hệ quả tiêu cực đối với các nghệ sĩ và thể loại ngách (*unforgiving environment... further worsens this inequality*).\n• **C** bao quát đúng cả hai ý chính của đoạn.\n• Loại: A (*physical spaces* ở đoạn 2), B (bài không bàn lợi ích tâm lý), D (chỉ là một ví dụ phụ ở cuối đoạn).",
+          "result": "Chọn C."
+        }
+      ],
+      "finalAnswer": "C",
+      "commonMistakes": [],
+      "reviewSuggestions": []
+    },
+    {
+      "id": "sol-eng12-ht-2026-tt-q39",
+      "questionId": "eng12-ht-2026-tt-q39",
+      "recognition": "Đọc hiểu – diễn đạt lại câu cuối bài (Paraphrase).",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Đối chiếu câu cuối bài với các phương án",
+          "explanation": "Câu cuối bài: *\"The future of music may depend on our ability to look for the unusual and the new to protect the soul of creative art.\"*\n• **A** diễn đạt chính xác ý: bảo vệ cốt lõi sự sáng tạo âm nhạc (*protect the core of musical creativity*) có thể đòi hỏi (*might require*) người nghe chủ động tìm kiếm những âm thanh lạ thay vì chỉ đi theo gợi ý tự động.\n• Loại B (bịa ý *free services*), C (trái ý hoàn toàn), D (cực đoan hóa: *completely stop using digital platforms*).",
+          "result": "Chọn A."
+        }
+      ],
+      "finalAnswer": "A",
+      "commonMistakes": [],
+      "reviewSuggestions": []
+    },
+    {
+      "id": "sol-eng12-ht-2026-tt-q40",
+      "questionId": "eng12-ht-2026-tt-q40",
+      "recognition": "Đọc hiểu – tìm thông tin chi tiết (Detail / Cause–effect).",
+      "detailedSteps": [
+        {
+          "order": 1,
+          "title": "Trích xuất lý do ở đoạn 4",
+          "explanation": "Đoạn 4 nêu rõ: *\"Many artists now organize their songs with immediate hooks and shorter lengths **to prevent 'skipping,' a metric that heavily influences how visible they are to the algorithm**.\"* → khớp chính xác với **D**.",
+          "result": "Chọn D."
+        }
+      ],
+      "finalAnswer": "D",
+      "commonMistakes": [],
+      "reviewSuggestions": []
+    }
+  ]
+}
