@@ -262,12 +262,14 @@ export const MatchPairsEngine: React.FC<MatchPairsEngineProps> = ({
   useEffect(() => {
     if (isCompleted && recordedRound !== roundSeed) {
       setRecordedRound(roundSeed);
-      recordInteractiveCompletion(activity.id, accuracy);
+      if (!activity.isCustomSession) {
+        recordInteractiveCompletion(activity.id, accuracy);
+      }
       playSound('complete');
       if (accuracy >= 80) triggerCelebrationConfetti();
       onComplete?.(accuracy);
     }
-  }, [isCompleted, recordedRound, roundSeed, activity.id, accuracy, onComplete]);
+  }, [isCompleted, recordedRound, roundSeed, activity.id, activity.isCustomSession, accuracy, onComplete]);
 
   const evaluateMatch = (leftId: string, rightId: string) => {
     const pair = pairById.get(leftId);

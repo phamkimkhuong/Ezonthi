@@ -300,7 +300,7 @@ export const AppLayout: React.FC = () => {
     }
     if (courseSection === 'interactive') {
       const gradeLabel = getGradeLabel(selectedGrade);
-      document.title = `Chơi Mà Học ${gradeLabel} | ${brandName}`;
+      document.title = `Chơi mà học ${gradeLabel} | ${brandName}`;
       return;
     }
     if (courseSection === 'exam' || path.startsWith(ROUTES.EXAM)) {
