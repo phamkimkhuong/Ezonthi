@@ -614,6 +614,16 @@ body {
 .reveal-group.is-revealed > *:nth-child(8) { transition-delay: 470ms; }
 .reveal-group.is-revealed > *:nth-child(9) { transition-delay: 530ms; }
 
+@keyframes ez-shake {
+  0%, 100% { transform: translateX(0); }
+  20%, 60% { transform: translateX(-5px); }
+  40%, 80% { transform: translateX(5px); }
+}
+
+.ez-shake {
+  animation: ez-shake 0.34s ease-in-out;
+}
+
 /* Respect user motion preferences */
 @media (prefers-reduced-motion: reduce) {
   *,

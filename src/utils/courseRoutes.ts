@@ -13,6 +13,7 @@ export type CourseSection =
   | 'practice'
   | 'question-types'
   | 'advanced'
+  | 'interactive'
   | 'ai-tutor'
   | 'mistakes'
   | 'exam'
@@ -27,7 +28,7 @@ export interface CourseRouteContext {
 }
 
 const courseSections = new Set<CourseSection>([
-  'dashboard', 'roadmap', 'practice', 'question-types', 'advanced',
+  'dashboard', 'roadmap', 'practice', 'question-types', 'advanced', 'interactive',
   'ai-tutor', 'mistakes', 'exam', 'vocabulary', 'grammar'
 ]);
 
@@ -71,15 +72,18 @@ export const changeCourseContext = (
   const current = parseCoursePath(pathname);
   if (!current) return buildCoursePath(grade, subject, 'roadmap');
   const supportsAdvanced = grade === 'grade10' && ['math', 'physics', 'chemistry', 'biology'].includes(subject);
+  const supportsInteractive = grade === 'grade10' && ['physics', 'chemistry'].includes(subject);
   const supportsVocabulary = grade === 'grade10' && subject === 'english';
   const supportsGrammar = subject === 'english';
   let section = current.section === 'advanced' && !supportsAdvanced
     ? 'roadmap'
-    : current.section === 'vocabulary' && !supportsVocabulary
+    : current.section === 'interactive' && !supportsInteractive
       ? 'roadmap'
-      : current.section === 'grammar' && !supportsGrammar
+      : current.section === 'vocabulary' && !supportsVocabulary
         ? 'roadmap'
-        : current.section;
+        : current.section === 'grammar' && !supportsGrammar
+          ? 'roadmap'
+          : current.section;
 
   const isSubjectChanging = current.subject !== subject;
   if (isSubjectChanging && section === 'question-types') {
@@ -97,6 +101,7 @@ export const COURSE_ROUTES = {
   questionType: (grade: GradeCode, subject: SubjectCode, questionTypeId: string) =>
     buildCoursePath(grade, subject, 'question-types', questionTypeId),
   advanced: (grade: GradeCode, subject: SubjectCode) => buildCoursePath(grade, subject, 'advanced'),
+  interactive: (grade: GradeCode, subject: SubjectCode) => buildCoursePath(grade, subject, 'interactive'),
   aiTutor: (grade: GradeCode, subject: SubjectCode) => buildCoursePath(grade, subject, 'ai-tutor'),
   mistakes: (grade: GradeCode, subject: SubjectCode) => buildCoursePath(grade, subject, 'mistakes'),
   exam: (grade: GradeCode, subject: SubjectCode) => buildCoursePath(grade, subject, 'exam'),

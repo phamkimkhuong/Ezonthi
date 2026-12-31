@@ -27,6 +27,7 @@ import {
   MessageSquareHeart,
   Bell,
   Target,
+  Gamepad2,
   MessageCircle,
   ExternalLink
 } from 'lucide-react';
@@ -53,6 +54,7 @@ import { getGradeLabel, getSubjectName, getSubjectIcon, getSubjectFromQuestionTy
 import { ZALO_COMMUNITY_NAME, ZALO_COMMUNITY_URL } from '../../utils/community';
 import { ROUTES } from '../../constants/routes';
 import { changeCourseContext, COURSE_ROUTES, parseCoursePath } from '../../utils/courseRoutes';
+import { hasInteractiveLabForCourse } from '../../features/interactive-lab/registry';
 import type { GradeCode, SubjectCode } from '../../types';
 
 export const AppLayout: React.FC = () => {
@@ -296,6 +298,11 @@ export const AppLayout: React.FC = () => {
       document.title = `Sổ Tay Sửa Lỗi Sai | ${brandName}`;
       return;
     }
+    if (courseSection === 'interactive') {
+      const gradeLabel = getGradeLabel(selectedGrade);
+      document.title = `Chơi Mà Học ${gradeLabel} | ${brandName}`;
+      return;
+    }
     if (courseSection === 'exam' || path.startsWith(ROUTES.EXAM)) {
       const gradeLabel = getGradeLabel(selectedGrade);
       document.title = `Thi Thử & Kiểm Tra ${gradeLabel} | ${brandName}`;
@@ -368,6 +375,13 @@ export const AppLayout: React.FC = () => {
           : [])
       ]
       : []),
+    ...(hasInteractiveLabForCourse(selectedGrade, selectedSubject)
+      ? [{
+        path: COURSE_ROUTES.interactive(selectedGrade, selectedSubject),
+        label: 'Chơi mà học',
+        icon: Gamepad2
+      }]
+      : []),
     { path: COURSE_ROUTES.aiTutor(selectedGrade, selectedSubject), label: 'Gia sư', icon: Bot },
     { path: COURSE_ROUTES.mistakes(selectedGrade, selectedSubject), label: 'Sổ lỗi sai', icon: Bookmark },
     {
@@ -393,6 +407,7 @@ export const AppLayout: React.FC = () => {
     if (courseSection === 'question-types') return 'Dạng bài chi tiết';
     if (courseSection === 'practice') return 'Luyện tập';
     if (courseSection === 'advanced') return 'Chuyên đề nâng cao';
+    if (courseSection === 'interactive') return 'Chơi mà học';
     if (courseSection === 'grammar') return 'Ngữ pháp Tiếng Anh';
     if (courseSection === 'vocabulary') return 'Từ vựng Tiếng Anh 10';
     if (courseSection === 'ai-tutor') return 'Gia sư Socratic';

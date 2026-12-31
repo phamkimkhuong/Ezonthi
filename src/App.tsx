@@ -41,6 +41,7 @@ const AdvancedPhysics10 = lazyWithRetry(() => import('./features/advanced-physic
 const AdvancedMath10 = lazyWithRetry(() => import('./features/advanced-math/AdvancedMath10Page'));
 const AdvancedChemistry10 = lazyWithRetry(() => import('./features/advanced-chemistry/AdvancedChemistry10Page'));
 const AdvancedBiology10 = lazyWithRetry(() => import('./features/advanced-biology/AdvancedBiology10Page'));
+const InteractiveLabPage = lazyWithRetry(() => import('./features/interactive-lab/InteractiveLabPage'));
 const MistakeNotebook = lazyWithRetry(() => import('./components/mistakes/MistakeNotebook'));
 const ExamEngine = lazyWithRetry(() => import('./features/exam-engine/ExamEngine'));
 const TeacherDashboard = lazyWithRetry(() => import('./features/teacher/TeacherDashboard'));
@@ -105,6 +106,7 @@ const router = createBrowserRouter([
               />
             )
           },
+          { path: 'interactive', element: <InteractiveLabPage /> },
           { path: 'mistakes', element: <MistakeNotebook /> },
           { path: 'exam', element: <ExamEngine /> },
           { path: 'ai-tutor', element: <GeneralAiTutor /> },

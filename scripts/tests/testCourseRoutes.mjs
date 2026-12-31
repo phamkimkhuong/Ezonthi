@@ -48,6 +48,22 @@ try {
     '/app/grade10/english/roadmap'
   );
   assert.equal(
+    parseCoursePath(buildCoursePath('grade10', 'physics', 'interactive'))?.section,
+    'interactive'
+  );
+  assert.equal(
+    parseCoursePath(buildCoursePath('grade10', 'chemistry', 'interactive'))?.section,
+    'interactive'
+  );
+  assert.equal(
+    changeCourseContext('/app/grade10/physics/interactive', 'grade10', 'chemistry'),
+    '/app/grade10/chemistry/interactive'
+  );
+  assert.equal(
+    changeCourseContext('/app/grade10/physics/interactive', 'grade10', 'english'),
+    '/app/grade10/english/roadmap'
+  );
+  assert.equal(
     changeCourseContext('/app/grade10/math/practice/math10-qt1', 'grade10', 'english'),
     '/app/grade10/english/practice'
   );

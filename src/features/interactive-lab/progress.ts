@@ -1,0 +1,78 @@
+import type { InteractiveProgressRecord } from './types';
+
+const STORAGE_KEY = 'ezonthi_interactive_lab_v1';
+
+type ProgressMap = Record<string, InteractiveProgressRecord>;
+
+function readProgressMap(): ProgressMap {
+  if (typeof window === 'undefined') return {};
+  try {
+    const raw = window.localStorage.getItem(STORAGE_KEY);
+    if (!raw) return {};
+    const parsed = JSON.parse(raw);
+    return parsed && typeof parsed === 'object' ? (parsed as ProgressMap) : {};
+  } catch {
+    return {};
+  }
+}
+
+function writeProgressMap(map: ProgressMap): void {
+  if (typeof window === 'undefined') return;
+  try {
+    window.localStorage.setItem(STORAGE_KEY, JSON.stringify(map));
+  } catch {
+    // Bỏ qua an toàn khi trình duyệt chặn localStorage (ẩn danh/đầy bộ nhớ)
+  }
+}
+
+export function getStarsFromAccuracy(accuracy: number): 0 | 1 | 2 | 3 {
+  if (accuracy >= 95) return 3;
+  if (accuracy >= 80) return 2;
+  if (accuracy >= 50) return 1;
+  return 0;
+}
+
+export function getXpFromAccuracy(accuracy: number): number {
+  if (accuracy >= 95) return 60;
+  if (accuracy >= 80) return 45;
+  return 30;
+}
+
+export function getInteractiveProgress(activityId: string): InteractiveProgressRecord | null {
+  const map = readProgressMap();
+  return map[activityId] ?? null;
+}
+
+export function getAllInteractiveProgress(): ProgressMap {
+  return readProgressMap();
+}
+
+export function recordInteractiveCompletion(
+  activityId: string,
+  accuracy: number
+): InteractiveProgressRecord {
+  const map = readProgressMap();
+  const safeAccuracy = Math.max(0, Math.min(100, Math.round(accuracy)));
+  const existing = map[activityId];
+  const updated: InteractiveProgressRecord = {
+    completed: true,
+    bestAccuracy: existing ? Math.max(existing.bestAccuracy, safeAccuracy) : safeAccuracy,
+    attempts: (existing?.attempts ?? 0) + 1,
+    completedAt: new Date().toISOString(),
+  };
+  map[activityId] = updated;
+  writeProgressMap(map);
+  return updated;
+}
+
+/** Fisher–Yates shuffle ổn định, không thay đổi mảng gốc */
+export function shuffleItems<T>(items: readonly T[]): T[] {
+  const copy = [...items];
+  for (let i = copy.length - 1; i > 0; i--) {
+    const j = Math.floor(Math.random() * (i + 1));
+    const tmp = copy[i];
+    copy[i] = copy[j];
+    copy[j] = tmp;
+  }
+  return copy;
+}

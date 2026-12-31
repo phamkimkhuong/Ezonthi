@@ -27,7 +27,9 @@ import {
   BookOpen,
   Volume2,
   VolumeX,
-  Crown
+  Crown,
+  Gamepad2,
+  ArrowRight
 } from 'lucide-react';
 import { cn } from '@/utils/cn';
 import { getSubjectTheme, getStarsFromScore } from '@/utils/theme';
@@ -38,6 +40,8 @@ import { convertLatexToSpeechText } from '@/utils/speech';
 import { SeoHead } from '@/components/common/SeoHead';
 import { createBreadcrumbSchema, createFAQSchema, createQuizSchema } from '@/utils/seoSchemas';
 import { buildCoursePath, isCourseContext } from '@/utils/courseRoutes';
+
+import { hasInteractiveActivities } from '../interactive-lab/registry';
 
 export const QuestionTypeDetail: React.FC = () => {
   const { grade: routeGradeParam, subject: routeSubjectParam, questionTypeId } = useParams<{
@@ -573,6 +577,28 @@ export const QuestionTypeDetail: React.FC = () => {
               </button>
             </div>
           </div>
+
+          {hasInteractiveActivities(detail.id) && (
+            <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-2.5 rounded-2xl border border-primary/25 bg-primary/[0.04] px-4 py-2.5">
+              <div className="flex items-center gap-2.5 text-xs sm:text-sm font-medium text-foreground min-w-0">
+                <Gamepad2 size={16} className="text-primary shrink-0" />
+                <span className="truncate">
+                  Muốn khởi động nhanh bằng ghép cặp &amp; phân loại trước khi đọc sâu?
+                </span>
+              </div>
+              <button
+                type="button"
+                onClick={() =>
+                  navigate(
+                    `${buildCoursePath(effectiveGrade, routeSubject, 'interactive')}?qt=${encodeURIComponent(detail.id)}`
+                  )
+                }
+                className="inline-flex items-center gap-1 text-xs font-bold text-primary hover:text-primary/80 shrink-0 self-end sm:self-center cursor-pointer transition-colors"
+              >
+                Mở Chơi mà học <ArrowRight size={13} />
+              </button>
+            </div>
+          )}
 
           {lessonModel.mode === 'theory' ? (
             /* CHẾ ĐỘ LÝ THUYẾT THUẦN: Gọn mạch lạc + Lưu ý dễ nhầm (nếu có) + 1–2 câu hỏi minh họa */
