@@ -87,6 +87,8 @@ export type InteractiveActivity = MatchPairsActivity | SortingBucketsActivity;
 export interface InteractiveProgressRecord {
   completed: boolean;
   bestAccuracy: number;
+  bestTimeMs?: number;
+  bestStreak?: number;
   attempts: number;
   completedAt: string;
 }

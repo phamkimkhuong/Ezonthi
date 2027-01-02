@@ -11,26 +11,27 @@ import {
   useSensors,
   type DragEndEvent,
 } from '@dnd-kit/core';
-import { AnimatePresence, motion } from 'motion/react';
+import {
+  AnimatePresence,
+  motion,
+  useMotionValue,
+  useTransform,
+  type PanInfo,
+} from 'motion/react';
 import {
   AlertCircle,
+  ArrowLeft,
   ArrowRight,
+  Check,
   CheckCircle2,
   GripHorizontal,
   Layers,
-  Lightbulb,
   RotateCcw,
-  Star,
+  X,
 } from 'lucide-react';
 import { LatexRenderer } from '@/components/common/LatexRenderer';
-import { Button } from '@/components/ui/button';
 import { cn } from '@/utils/cn';
-import {
-  INTERACTIVE_TIER_META,
-  type SortingBucketDef,
-  type SortingBucketItem,
-  type SortingBucketsActivity,
-} from '../types';
+import type { SortingBucketDef, SortingBucketItem, SortingBucketsActivity } from '../types';
 import {
   getStarsFromAccuracy,
   getXpFromAccuracy,
@@ -39,9 +40,18 @@ import {
 } from '../progress';
 import { getActivityVisualStyle, triggerCelebrationConfetti } from '../gameTheme';
 import { playSound } from '../soundFx';
+import { useGameTimer } from '../useGameTimer';
+import {
+  FeedbackDrawer,
+  FloatingXpPop,
+  GameHud,
+  GameResultPanel,
+  type GameHudControls,
+} from './GameChrome';
 
 interface SortingBucketsEngineProps {
   activity: SortingBucketsActivity;
+  hud?: GameHudControls;
   onComplete?: (accuracy: number) => void;
   onNextActivity?: () => void;
   nextActivityLabel?: string;
@@ -55,66 +65,220 @@ interface FeedbackState {
   detail: string;
 }
 
-const DraggableActiveCard: React.FC<{
+const SWIPE_THRESHOLD_PX = 95;
+const SWIPE_VELOCITY_THRESHOLD = 420;
+
+const BUCKET_ICON_CLASSES = [
+  'bg-primary text-primary-foreground',
+  'bg-success text-success-foreground',
+  'bg-warning text-warning-foreground',
+];
+
+/**
+ * Thẻ vuốt kiểu Tinder/Reigns dành riêng cho chế độ Đúng / Sai.
+ * Kéo phải = Đúng (xanh), kéo trái = Sai (đỏ), kèm con dấu hiện mờ theo lực kéo.
+ */
+const TrueFalseSwipeCard: React.FC<{
   item: SortingBucketItem;
+  remaining: number;
+  isError: boolean;
+  shakeKey: number;
+  disabled: boolean;
+  exitDir: -1 | 0 | 1;
+  onSwipeCommit: (isTrue: boolean) => void;
+}> = ({ item, remaining, isError, shakeKey, disabled, exitDir, onSwipeCommit }) => {
+  const x = useMotionValue(0);
+  const rotate = useTransform(x, [-220, 0, 220], [-14, 0, 14]);
+  const trueStampOpacity = useTransform(x, [25, 110], [0, 1]);
+  const falseStampOpacity = useTransform(x, [-25, -110], [0, 1]);
+  const cardGlowBorder = useTransform(x, [-110, 0, 110], [1, 0, 1]);
+
+  const handleDragEnd = (_: MouseEvent | TouchEvent | PointerEvent, info: PanInfo) => {
+    if (disabled) return;
+    if (info.offset.x > SWIPE_THRESHOLD_PX || info.velocity.x > SWIPE_VELOCITY_THRESHOLD) {
+      onSwipeCommit(true);
+    } else if (
+      info.offset.x < -SWIPE_THRESHOLD_PX ||
+      info.velocity.x < -SWIPE_VELOCITY_THRESHOLD
+    ) {
+      onSwipeCommit(false);
+    }
+  };
+
+  return (
+    <div className="relative mx-auto w-full max-w-2xl pt-2 pb-1">
+      {/* Xấp thẻ bài xếp lớp phía sau tạo cảm giác bộ bài vật lí */}
+      {remaining > 2 && (
+        <div
+          aria-hidden="true"
+          className="absolute inset-x-5 sm:inset-x-8 top-4 bottom-0 rounded-3xl border-2 border-border bg-muted/80 -rotate-2 shadow-xs"
+        />
+      )}
+      {remaining > 1 && (
+        <div
+          aria-hidden="true"
+          className="absolute inset-x-2.5 sm:inset-x-4 top-3 bottom-0.5 rounded-3xl border-2 border-border bg-card/95 rotate-1 shadow-xs"
+        />
+      )}
+
+      <motion.div
+        key={isError ? `${item.id}-err-${shakeKey}` : item.id}
+        style={disabled ? undefined : { x, rotate }}
+        drag={disabled ? false : 'x'}
+        dragSnapToOrigin
+        dragElastic={0.65}
+        onDragEnd={handleDragEnd}
+        custom={exitDir}
+        initial={{ opacity: 0, scale: 0.94, y: 16 }}
+        animate={
+          isError
+            ? { opacity: 1, scale: 1, y: 0, x: [0, -10, 10, -6, 6, 0] }
+            : { opacity: 1, scale: 1, y: 0, x: 0 }
+        }
+        exit={{
+          opacity: 0,
+          x: exitDir !== 0 ? exitDir * 420 : 0,
+          rotate: exitDir !== 0 ? exitDir * 18 : 0,
+          scale: 0.92,
+          transition: { duration: 0.22, ease: 'easeIn' },
+        }}
+        transition={{
+          duration: isError ? 0.34 : 0.26,
+          type: isError ? 'tween' : 'spring',
+          stiffness: 340,
+          damping: 26,
+        }}
+        whileDrag={{ scale: 1.02, cursor: 'grabbing' }}
+        className={cn(
+          'relative z-10 min-h-[210px] sm:min-h-[235px] rounded-3xl border-2 border-b-[6px] bg-card px-6 py-7 sm:px-9 sm:py-9 shadow-md flex flex-col items-center justify-center text-center gap-4 touch-pan-y select-none transition-colors',
+          disabled
+            ? isError
+              ? 'border-destructive bg-destructive/[0.04] cursor-default'
+              : 'cursor-default'
+            : 'border-border hover:border-primary/50 cursor-grab'
+        )}
+      >
+        {/* Viền nhấn nhẹ khi đang quẹt */}
+        {!disabled && (
+          <motion.div
+            aria-hidden="true"
+            style={{ opacity: cardGlowBorder }}
+            className="pointer-events-none absolute inset-0 rounded-3xl ring-2 ring-primary/20"
+          />
+        )}
+
+        {/* Con dấu ĐÚNG khi kéo sang phải */}
+        {!disabled && (
+          <motion.div
+            aria-hidden="true"
+            style={{ opacity: trueStampOpacity }}
+            className="pointer-events-none absolute top-5 left-5 -rotate-12 rounded-xl border-4 border-success bg-card/95 px-3.5 py-1 text-base sm:text-lg font-bold tracking-wider text-success shadow-md"
+          >
+            ĐÚNG ✓
+          </motion.div>
+        )}
+
+        {/* Con dấu SAI khi kéo sang trái */}
+        {!disabled && (
+          <motion.div
+            aria-hidden="true"
+            style={{ opacity: falseStampOpacity }}
+            className="pointer-events-none absolute top-5 right-5 rotate-12 rounded-xl border-4 border-destructive bg-card/95 px-3.5 py-1 text-base sm:text-lg font-bold tracking-wider text-destructive shadow-md"
+          >
+            SAI ✗
+          </motion.div>
+        )}
+
+        <div className="text-lg sm:text-xl font-bold text-foreground leading-relaxed max-w-xl">
+          <LatexRenderer text={item.content} />
+        </div>
+
+        {!disabled && (
+          <p className="text-[11px] sm:text-xs font-semibold text-muted-foreground inline-flex items-center gap-2 pt-1">
+            <ArrowLeft size={12} className="text-destructive" />
+            <span>Vuốt trái (Sai) · phải (Đúng) hoặc phím ← / →</span>
+            <ArrowRight size={12} className="text-success" />
+          </p>
+        )}
+      </motion.div>
+    </div>
+  );
+};
+
+/**
+ * Thẻ kéo-thả vật lí cho chế độ Phân loại 2–3 khay.
+ */
+const DraggableSortingCard: React.FC<{
+  item: SortingBucketItem;
+  remaining: number;
+  bucketCount: number;
   shakeKey: number;
   isError: boolean;
   disabled: boolean;
-}> = ({ item, shakeKey, isError, disabled }) => {
+}> = ({ item, remaining, bucketCount, shakeKey, isError, disabled }) => {
   const { attributes, listeners, setNodeRef, isDragging } = useDraggable({
     id: `active:${item.id}`,
     data: { item },
     disabled,
   });
-  const tierMeta = INTERACTIVE_TIER_META[item.tier];
 
   return (
-    <motion.div
-      ref={setNodeRef}
-      key={isError ? `${item.id}-err-${shakeKey}` : item.id}
-      initial={{ opacity: 0, y: 18, scale: 0.96 }}
-      animate={
-        isError
-          ? { opacity: 1, y: 0, scale: 1, x: [0, -8, 8, -5, 5, 0] }
-          : { opacity: 1, y: 0, scale: 1, x: 0 }
-      }
-      exit={{ opacity: 0, y: -16, scale: 0.94 }}
-      transition={{ duration: isError ? 0.34 : 0.24 }}
-      {...attributes}
-      {...listeners}
-      className={cn(
-        'rounded-2xl border-2 border-b-4 bg-card p-6 sm:p-7 text-center space-y-3 shadow-sm touch-manipulation select-none transition-colors',
-        disabled ? 'cursor-default' : 'cursor-grab active:cursor-grabbing',
-        isError ? 'border-destructive' : 'border-primary/45',
-        isDragging && 'opacity-35'
+    <div className="relative mx-auto w-full max-w-2xl pt-2 pb-1">
+      {remaining > 2 && (
+        <div
+          aria-hidden="true"
+          className="absolute inset-x-5 sm:inset-x-8 top-4 bottom-0 rounded-3xl border-2 border-border bg-muted/80 -rotate-2 shadow-xs"
+        />
       )}
-    >
-      <div className="flex items-center justify-center gap-2">
-        {!disabled && (
-          <GripHorizontal size={16} className="text-muted-foreground/60" aria-hidden="true" />
+      {remaining > 1 && (
+        <div
+          aria-hidden="true"
+          className="absolute inset-x-2.5 sm:inset-x-4 top-3 bottom-0.5 rounded-3xl border-2 border-border bg-card/95 rotate-1 shadow-xs"
+        />
+      )}
+
+      <motion.div
+        ref={setNodeRef}
+        key={isError ? `${item.id}-err-${shakeKey}` : item.id}
+        initial={{ opacity: 0, y: 18, scale: 0.95 }}
+        animate={
+          isError
+            ? { opacity: 1, y: 0, scale: 1, x: [0, -10, 10, -6, 6, 0] }
+            : { opacity: 1, y: 0, scale: 1, x: 0 }
+        }
+        exit={{ opacity: 0, y: -22, scale: 0.92, transition: { duration: 0.18 } }}
+        transition={{
+          duration: isError ? 0.34 : 0.26,
+          type: isError ? 'tween' : 'spring',
+          stiffness: 340,
+          damping: 26,
+        }}
+        {...attributes}
+        {...listeners}
+        className={cn(
+          'relative z-10 min-h-[168px] sm:min-h-[188px] rounded-3xl border-2 border-b-[6px] bg-card px-6 py-7 sm:px-8 sm:py-8 text-center flex flex-col items-center justify-center gap-3.5 shadow-md touch-manipulation select-none transition-colors',
+          disabled ? 'cursor-default' : 'cursor-grab active:cursor-grabbing hover:border-primary/50',
+          isError ? 'border-destructive bg-destructive/[0.04]' : 'border-primary/40',
+          isDragging && 'opacity-30'
         )}
-        <span
-          className={cn(
-            'rounded-full px-2.5 py-0.5 text-[11px] font-semibold',
-            tierMeta.badgeClass
-          )}
-        >
-          {tierMeta.label}
-        </span>
-      </div>
-      <div className="text-base sm:text-lg font-bold text-foreground leading-relaxed max-w-2xl mx-auto">
-        <LatexRenderer text={item.content} />
-      </div>
-      {!disabled && (
-        <p className="text-xs font-medium text-muted-foreground">
-          Kéo thẻ xuống giỏ bên dưới hoặc bấm chọn trực tiếp (phím 1–3)
-        </p>
-      )}
-    </motion.div>
+      >
+        {!disabled && (
+          <GripHorizontal size={18} className="text-muted-foreground/50" aria-hidden="true" />
+        )}
+        <div className="text-lg sm:text-xl font-bold text-foreground leading-relaxed max-w-xl">
+          <LatexRenderer text={item.content} />
+        </div>
+        {!disabled && (
+          <p className="text-[11px] sm:text-xs font-semibold text-muted-foreground">
+            Kéo thẻ vào khay hoặc bấm phím 1–{bucketCount}
+          </p>
+        )}
+      </motion.div>
+    </div>
   );
 };
 
-const DroppableBucket: React.FC<{
+const DroppableBucketTray: React.FC<{
   bucket: SortingBucketDef;
   index: number;
   accentClass: string;
@@ -150,37 +314,52 @@ const DroppableBucket: React.FC<{
       type="button"
       disabled={disabled}
       onClick={onClick}
+      whileHover={disabled ? undefined : { y: -2 }}
+      whileTap={disabled ? undefined : { scale: 0.98 }}
       animate={isErrorTarget ? { x: [0, -6, 6, -4, 4, 0] } : { x: 0 }}
-      transition={{ duration: 0.34 }}
+      transition={{ duration: isErrorTarget ? 0.34 : 0.16 }}
       className={cn(
-        'rounded-2xl border-2 border-b-4 p-4 text-left transition-all flex flex-col justify-between gap-2 min-h-[104px] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary/50',
+        'rounded-2xl border-2 border-b-[5px] p-4 sm:p-5 text-left transition-colors flex flex-col justify-between gap-2.5 min-h-[112px] shadow-xs focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary/50',
         disabled
           ? 'cursor-default'
           : 'cursor-pointer active:translate-y-0.5 active:border-b-2',
         !isErrorTarget && !isCorrectReveal && !isSuccessFlash && !isOver && accentClass,
-        isOver && !disabled && 'border-primary border-dashed bg-primary/15 scale-[1.02] shadow-md',
+        isOver && !disabled && 'border-primary border-dashed bg-primary/15 scale-[1.03] shadow-md',
         isErrorTarget && 'border-destructive bg-destructive/10',
-        (isCorrectReveal || isSuccessFlash) && 'border-success bg-success/10',
-        isMuted && 'opacity-50'
+        (isCorrectReveal || isSuccessFlash) && 'border-success bg-success/15 scale-[1.02]',
+        isMuted && 'opacity-45'
       )}
     >
-      <div className="flex items-start justify-between gap-2 w-full">
-        <div className="min-w-0">
-          <p className="text-sm font-bold text-foreground leading-snug">{bucket.label}</p>
-          {bucket.subtitle && (
-            <p className="text-xs font-medium text-muted-foreground mt-0.5 leading-snug">
-              <LatexRenderer text={bucket.subtitle} />
+      <div className="flex items-start justify-between gap-2.5 w-full">
+        <div className="flex items-start gap-2.5 min-w-0">
+          <span
+            className={cn(
+              'shrink-0 h-8 w-8 rounded-xl border-b-2 border-foreground/20 flex items-center justify-center text-sm font-bold tabular-nums shadow-xs',
+              isErrorTarget
+                ? 'bg-destructive text-destructive-foreground'
+                : isCorrectReveal || isSuccessFlash
+                  ? 'bg-success text-success-foreground'
+                  : BUCKET_ICON_CLASSES[index % BUCKET_ICON_CLASSES.length]
+            )}
+          >
+            {index + 1}
+          </span>
+          <div className="min-w-0">
+            <p className="text-sm sm:text-[15px] font-bold text-foreground leading-snug">
+              <LatexRenderer text={bucket.label} />
             </p>
-          )}
+            {bucket.subtitle && (
+              <p className="text-xs font-medium text-muted-foreground mt-0.5 leading-snug">
+                <LatexRenderer text={bucket.subtitle} />
+              </p>
+            )}
+          </div>
         </div>
-        <span className="shrink-0 rounded-lg border border-border bg-card px-2 py-0.5 text-xs font-bold text-muted-foreground tabular-nums shadow-2xs">
-          {index + 1}
-        </span>
       </div>
 
       {isErrorTarget && (
         <span className="inline-flex items-center gap-1 text-[11px] font-bold text-destructive">
-          <AlertCircle size={13} /> Bạn đã chọn nhầm
+          <AlertCircle size={13} /> Chọn nhầm
         </span>
       )}
       {isCorrectReveal && (
@@ -194,6 +373,7 @@ const DroppableBucket: React.FC<{
 
 export const SortingBucketsEngine: React.FC<SortingBucketsEngineProps> = ({
   activity,
+  hud,
   onComplete,
   onNextActivity,
   nextActivityLabel = 'Màn tiếp theo',
@@ -203,10 +383,12 @@ export const SortingBucketsEngine: React.FC<SortingBucketsEngineProps> = ({
   const [roundSeed, setRoundSeed] = useState(0);
   const [currentIndex, setCurrentIndex] = useState(0);
   const [missedIds, setMissedIds] = useState<Set<string>>(() => new Set());
-  const [attemptTick, setAttemptTick] = useState(0);
   const [streak, setStreak] = useState(0);
   const [bestStreak, setBestStreak] = useState(0);
   const [shakeKey, setShakeKey] = useState(0);
+  const [xpBurstKey, setXpBurstKey] = useState(0);
+  const [lastXpGain, setLastXpGain] = useState(10);
+  const [exitDir, setExitDir] = useState<-1 | 0 | 1>(0);
   const [wrongReview, setWrongReview] = useState<{
     selectedBucketId: string;
     correctBucketId: string;
@@ -215,6 +397,7 @@ export const SortingBucketsEngine: React.FC<SortingBucketsEngineProps> = ({
   const [isDraggingOverlay, setIsDraggingOverlay] = useState(false);
   const [feedback, setFeedback] = useState<FeedbackState | null>(null);
   const [recordedRound, setRecordedRound] = useState(-1);
+  const [isNewBestTime, setIsNewBestTime] = useState(false);
   const successTimerRef = useRef<number | null>(null);
 
   const visualStyle = useMemo(() => getActivityVisualStyle(activity), [activity]);
@@ -253,14 +436,16 @@ export const SortingBucketsEngine: React.FC<SortingBucketsEngineProps> = ({
     clearTimers();
     setCurrentIndex(0);
     setMissedIds(new Set());
-    setAttemptTick(0);
     setStreak(0);
     setBestStreak(0);
+    setXpBurstKey(0);
+    setExitDir(0);
     setWrongReview(null);
     setSuccessFlashKey(null);
     setIsDraggingOverlay(false);
     setFeedback(null);
     setRecordedRound(-1);
+    setIsNewBestTime(false);
     return clearTimers;
   }, [activity.id]);
 
@@ -272,11 +457,18 @@ export const SortingBucketsEngine: React.FC<SortingBucketsEngineProps> = ({
     () => (activeItem ? getItemBuckets(activeItem) : activity.buckets),
     [activeItem, getItemBuckets, activity.buckets]
   );
+  const isTrueFalseCard =
+    activeBuckets.length === 2 &&
+    activeBuckets[0].id === 'true' &&
+    activeBuckets[1].id === 'false';
   const activeInstruction = activeItem?.instruction ?? activity.instruction;
   const activeBucketScope = useMemo(
     () => activeBuckets.map((b) => b.id).join('|'),
     [activeBuckets]
   );
+
+  const { elapsedMs } = useGameTimer(!isCompleted && deck.length > 0, `${activity.id}-${roundSeed}`);
+
   const firstTryCorrect = deck.length - missedIds.size;
   const accuracy =
     deck.length > 0 ? Math.round((firstTryCorrect / deck.length) * 100) : 100;
@@ -286,20 +478,43 @@ export const SortingBucketsEngine: React.FC<SortingBucketsEngineProps> = ({
   useEffect(() => {
     if (isCompleted && recordedRound !== roundSeed) {
       setRecordedRound(roundSeed);
+      const prevBest = hud?.previousBestTimeMs;
       if (!activity.isCustomSession) {
-        recordInteractiveCompletion(activity.id, accuracy);
+        const updated = recordInteractiveCompletion(activity.id, accuracy, {
+          elapsedMs,
+          bestStreak,
+        });
+        setIsNewBestTime(
+          accuracy >= 80 &&
+            updated.bestTimeMs !== undefined &&
+            (prevBest === undefined || updated.bestTimeMs < prevBest)
+        );
+      } else {
+        setIsNewBestTime(false);
       }
       playSound('complete');
       if (accuracy >= 80) triggerCelebrationConfetti();
       onComplete?.(accuracy);
     }
-  }, [isCompleted, recordedRound, roundSeed, activity.id, activity.isCustomSession, accuracy, onComplete]);
+  }, [
+    isCompleted,
+    recordedRound,
+    roundSeed,
+    activity.id,
+    activity.isCustomSession,
+    accuracy,
+    elapsedMs,
+    bestStreak,
+    hud?.previousBestTimeMs,
+    onComplete,
+  ]);
 
   const handleContinueAfterWrong = useCallback(() => {
     if (!wrongReview) return;
     playSound('click');
     setWrongReview(null);
     setFeedback(null);
+    setExitDir(0);
     setCurrentIndex((prev) => prev + 1);
   }, [wrongReview]);
 
@@ -307,23 +522,32 @@ export const SortingBucketsEngine: React.FC<SortingBucketsEngineProps> = ({
     (bucketId: string) => {
       if (!activeItem || wrongReview) return;
       clearTimers();
-      setAttemptTick((prev) => prev + 1);
 
       if (activeItem.bucketId === bucketId) {
-        playSound('correct');
+        const nextStreak = streak + 1;
+        setStreak(nextStreak);
+        setBestStreak((best) => Math.max(best, nextStreak));
+        playSound('correct', nextStreak);
+
+        const gain = nextStreak >= 5 ? 20 : nextStreak >= 3 ? 15 : 10;
+        setLastXpGain(gain);
+        setXpBurstKey((prev) => prev + 1);
+
         const targetBucket = findBucket(activeItem, bucketId);
         setSuccessFlashKey(`${activeBucketScope}:${bucketId}`);
         successTimerRef.current = window.setTimeout(() => {
           setSuccessFlashKey(null);
-        }, 550);
-        setStreak((prev) => {
-          const next = prev + 1;
-          setBestStreak((best) => Math.max(best, next));
-          return next;
-        });
+        }, 500);
+
+        if (isTrueFalseCard) {
+          setExitDir(bucketId === 'true' ? 1 : -1);
+        } else {
+          setExitDir(0);
+        }
+
         setFeedback({
           tone: 'success',
-          title: `Thẻ trước đúng — ${targetBucket?.label ?? 'nhóm này'}.`,
+          title: `Thẻ trước đúng — ${targetBucket?.label ?? 'chính xác'}.`,
           detail: activeItem.explanation,
         });
         setCurrentIndex((prev) => prev + 1);
@@ -336,6 +560,7 @@ export const SortingBucketsEngine: React.FC<SortingBucketsEngineProps> = ({
           return next;
         });
         setStreak(0);
+        setExitDir(0);
         setSuccessFlashKey(null);
         setWrongReview({
           selectedBucketId: bucketId,
@@ -349,10 +574,13 @@ export const SortingBucketsEngine: React.FC<SortingBucketsEngineProps> = ({
         });
       }
     },
-    [activeItem, findBucket, activeBucketScope, wrongReview]
+    [activeItem, findBucket, activeBucketScope, wrongReview, streak, isTrueFalseCard]
   );
 
-  // Phím tắt 1 / 2 / 3 khi chọn đáp án; Enter / Space để sang thẻ tiếp khi vừa trả lời sai
+  // Phím tắt:
+  // - Đúng / Sai: ← hoặc 1 = Sai; → hoặc 2 = Đúng
+  // - Phân loại: 1 / 2 / 3 tương ứng khay
+  // - Enter / Space khi đang xem giải thích lỗi (bỏ qua khi focus đang nằm trên BUTTON/A để tránh bắn đôi)
   useEffect(() => {
     if (isCompleted || !activeItem) return;
     const onKeyDown = (event: KeyboardEvent) => {
@@ -377,6 +605,18 @@ export const SortingBucketsEngine: React.FC<SortingBucketsEngineProps> = ({
         }
         return;
       }
+
+      if (isTrueFalseCard) {
+        if (event.key === 'ArrowLeft' || event.key === '1') {
+          event.preventDefault();
+          handlePlace('false');
+        } else if (event.key === 'ArrowRight' || event.key === '2') {
+          event.preventDefault();
+          handlePlace('true');
+        }
+        return;
+      }
+
       const idx = Number(event.key) - 1;
       if (Number.isInteger(idx) && idx >= 0 && idx < activeBuckets.length) {
         event.preventDefault();
@@ -385,7 +625,15 @@ export const SortingBucketsEngine: React.FC<SortingBucketsEngineProps> = ({
     };
     window.addEventListener('keydown', onKeyDown);
     return () => window.removeEventListener('keydown', onKeyDown);
-  }, [isCompleted, activeItem, activeBuckets, handlePlace, wrongReview, handleContinueAfterWrong]);
+  }, [
+    isCompleted,
+    activeItem,
+    activeBuckets,
+    isTrueFalseCard,
+    handlePlace,
+    wrongReview,
+    handleContinueAfterWrong,
+  ]);
 
   const handleDragEnd = (event: DragEndEvent) => {
     setIsDraggingOverlay(false);
@@ -400,284 +648,268 @@ export const SortingBucketsEngine: React.FC<SortingBucketsEngineProps> = ({
     clearTimers();
     setCurrentIndex(0);
     setMissedIds(new Set());
-    setAttemptTick(0);
     setStreak(0);
     setBestStreak(0);
+    setXpBurstKey(0);
+    setExitDir(0);
     setWrongReview(null);
     setSuccessFlashKey(null);
     setIsDraggingOverlay(false);
     setFeedback(null);
+    setIsNewBestTime(false);
     setRoundSeed((prev) => prev + 1);
   };
 
   const progressPct = deck.length > 0 ? Math.round((currentIndex / deck.length) * 100) : 0;
+  const remaining = Math.max(0, deck.length - currentIndex);
 
   if (isCompleted) {
-    const missedItems = activity.items.filter((it) => missedIds.has(it.id));
+    const missedItems = activity.items
+      .filter((it) => missedIds.has(it.id))
+      .map((it) => ({
+        id: it.id,
+        primary: it.content,
+        answerLabel: findBucket(it, it.bucketId)?.label ?? '',
+        explanation: it.explanation,
+      }));
+
     return (
-      <motion.div
-        initial={{ opacity: 0, y: 12 }}
-        animate={{ opacity: 1, y: 0 }}
-        transition={{ duration: 0.3 }}
-        className="space-y-5"
-      >
-        <div className="rounded-2xl border-2 border-success/35 bg-success/10 p-5 sm:p-6">
-          <div className="flex flex-wrap items-center justify-between gap-4">
-            <div className="flex items-center gap-3">
-              <div className="h-12 w-12 rounded-2xl bg-success text-success-foreground border-b-4 border-foreground/15 flex items-center justify-center shrink-0">
-                <CheckCircle2 size={26} />
-              </div>
-              <div>
-                <h4 className="text-base sm:text-lg font-bold text-foreground">
-                  Hoàn thành màn phân loại!
-                </h4>
-                <p className="text-xs sm:text-sm text-muted-foreground font-medium">
-                  Đã xếp đúng {deck.length}/{deck.length} thẻ · +{earnedXp} XP
-                </p>
-              </div>
-            </div>
-
-            <div className="flex items-center gap-2.5 tabular-nums">
-              <div className="flex items-center gap-1 rounded-xl border-2 border-warning/35 bg-card px-3 py-2">
-                {[1, 2, 3].map((s) => (
-                  <Star
-                    key={s}
-                    size={18}
-                    className={
-                      s <= earnedStars
-                        ? 'text-warning fill-warning'
-                        : 'text-muted-foreground/30'
-                    }
-                  />
-                ))}
-              </div>
-              <div className="rounded-xl border-2 border-border bg-card px-3.5 py-1.5 text-center">
-                <p className="text-[10px] font-semibold text-muted-foreground">Lần đầu đúng</p>
-                <p className="text-base font-bold text-success">{accuracy}%</p>
-              </div>
-              <div className="rounded-xl border-2 border-border bg-card px-3.5 py-1.5 text-center">
-                <p className="text-[10px] font-semibold text-muted-foreground">Chuỗi đỉnh</p>
-                <p className="text-base font-bold text-primary">{bestStreak}</p>
-              </div>
-            </div>
-          </div>
-        </div>
-
-        {missedItems.length > 0 && (
-          <div className="rounded-2xl border-2 border-warning/30 bg-warning/10 p-4 space-y-2.5">
-            <p className="text-xs sm:text-sm font-bold text-foreground flex items-center gap-1.5">
-              <Lightbulb size={15} className="text-warning shrink-0" />
-              Các bẫy cần lưu ý lại ({missedItems.length} thẻ):
-            </p>
-            <ul className="space-y-2">
-              {missedItems.map((it) => {
-                const target = findBucket(it, it.bucketId);
-                return (
-                  <li
-                    key={it.id}
-                    className="rounded-xl border border-border bg-card px-3.5 py-2.5 text-xs sm:text-sm leading-relaxed space-y-1"
-                  >
-                    <div className="flex flex-wrap items-center gap-2">
-                      <span className="font-semibold text-foreground">
-                        <LatexRenderer text={it.content} />
-                      </span>
-                      <span className="rounded-full bg-primary/10 text-primary px-2.5 py-0.5 text-[11px] font-semibold">
-                        → {target?.label}
-                      </span>
-                    </div>
-                    <p className="text-xs text-muted-foreground">
-                      <LatexRenderer text={it.explanation} />
-                    </p>
-                  </li>
-                );
-              })}
-            </ul>
-          </div>
-        )}
-
-        <div className="flex flex-wrap items-center gap-2.5">
-          <Button
-            type="button"
-            variant="outline"
-            onClick={handleRestart}
-            className="gap-1.5 rounded-xl border-b-4 active:translate-y-0.5 active:border-b-0 cursor-pointer"
-          >
-            <RotateCcw size={15} /> Chơi lại
-          </Button>
-          {onPracticeBridge && (
-            <Button
-              type="button"
-              variant="outline"
-              onClick={onPracticeBridge}
-              className="gap-1.5 rounded-xl border-primary/40 text-primary hover:bg-primary/10 border-b-4 active:translate-y-0.5 active:border-b-0 cursor-pointer"
-            >
-              {practiceBridgeLabel} <ArrowRight size={15} />
-            </Button>
-          )}
-          {onNextActivity && (
-            <Button
-              type="button"
-              onClick={onNextActivity}
-              className="gap-1.5 rounded-xl border-b-4 border-foreground/20 active:translate-y-0.5 active:border-b-0 cursor-pointer"
-            >
-              {nextActivityLabel} <ArrowRight size={15} />
-            </Button>
-          )}
-        </div>
-      </motion.div>
+      <div className="space-y-4">
+        <GameHud
+          title={activity.title}
+          progressPct={100}
+          progressLabel={`${deck.length}/${deck.length}`}
+          streak={0}
+          elapsedMs={elapsedMs}
+          accentBarClass="bg-success"
+          hud={hud}
+        />
+        <GameResultPanel
+          headline={
+            accuracy === 100
+              ? 'Xuất sắc! Không sai thẻ nào!'
+              : accuracy >= 80
+                ? 'Làm tốt lắm!'
+                : 'Đã hoàn thành lượt chơi!'
+          }
+          subline={`Hoàn thành ${deck.length}/${deck.length} thẻ · giữ phong độ để phá kỷ lục thời gian.`}
+          accuracy={accuracy}
+          earnedStars={earnedStars}
+          earnedXp={earnedXp}
+          bestStreak={bestStreak}
+          elapsedMs={elapsedMs}
+          isNewBestTime={isNewBestTime}
+          missedItems={missedItems}
+          missedHeading="Xem lại các thẻ vừa nhầm"
+          onRestart={handleRestart}
+          onPracticeBridge={onPracticeBridge}
+          practiceBridgeLabel={practiceBridgeLabel}
+          onNextActivity={onNextActivity}
+          nextActivityLabel={nextActivityLabel}
+          onBack={hud?.onBack}
+        />
+      </div>
     );
   }
 
   const gridColsClass = activeBuckets.length === 2 ? 'sm:grid-cols-2' : 'sm:grid-cols-3';
 
   return (
-    <DndContext
-      sensors={sensors}
-      onDragStart={() => setIsDraggingOverlay(true)}
-      onDragEnd={handleDragEnd}
-      onDragCancel={() => setIsDraggingOverlay(false)}
-    >
-      <div className="space-y-4">
-        {/* Tiến độ */}
-        <div className="space-y-2">
-          <div className="flex flex-wrap items-center justify-between gap-2 text-xs">
-            <span className="font-semibold text-muted-foreground flex items-center gap-1.5">
-              <Layers size={14} className="text-success shrink-0" />
-              {activeInstruction}
-            </span>
-            <div className="flex items-center gap-2.5 tabular-nums font-bold">
-              <span className="rounded-lg bg-muted px-2.5 py-1 text-foreground">
-                Thẻ {currentIndex + 1}/{deck.length}
-              </span>
-              <AnimatePresence>
-                {streak >= 2 && (
-                  <motion.span
-                    initial={{ scale: 0.7, opacity: 0 }}
-                    animate={{ scale: 1, opacity: 1 }}
-                    exit={{ scale: 0.7, opacity: 0 }}
-                    className="rounded-full bg-warning text-warning-foreground px-2.5 py-0.5 text-[11px] font-bold"
-                  >
-                    Combo ×{streak}
-                  </motion.span>
-                )}
-              </AnimatePresence>
-            </div>
-          </div>
-          <div className="h-3 w-full rounded-full bg-muted overflow-hidden p-0.5">
-            <motion.div
-              className="h-full rounded-full bg-success"
-              animate={{ width: `${progressPct}%` }}
-              transition={{ type: 'spring', stiffness: 260, damping: 24 }}
-            />
-          </div>
-        </div>
+    <div className="space-y-4 sm:space-y-5">
+      <FloatingXpPop burstKey={xpBurstKey} xp={lastXpGain} combo={streak} />
 
-        {/* Phản hồi tức thì */}
-        <AnimatePresence mode="wait">
-          {feedback && (
-            <motion.div
-              key={`${feedback.tone}-${attemptTick}`}
-              initial={{ opacity: 0, y: -6 }}
-              animate={{ opacity: 1, y: 0 }}
-              exit={{ opacity: 0, y: -4 }}
-              transition={{ duration: 0.2 }}
-              role="status"
-              aria-live="polite"
-              className={cn(
-                'rounded-2xl border-2 px-4 py-3 text-xs sm:text-sm leading-relaxed flex flex-col sm:flex-row sm:items-center justify-between gap-3',
-                feedback.tone === 'success'
-                  ? 'border-success/35 bg-success/10 text-foreground'
-                  : 'border-destructive/35 bg-destructive/10 text-foreground'
-              )}
-            >
-              <div className="flex items-start gap-2.5 min-w-0">
-                {feedback.tone === 'success' ? (
-                  <CheckCircle2 size={16} className="text-success shrink-0 mt-0.5" />
-                ) : (
-                  <AlertCircle size={16} className="text-destructive shrink-0 mt-0.5" />
-                )}
-                <div className="min-w-0">
-                  <span className="font-bold mr-1.5">{feedback.title}</span>
-                  <span className="text-foreground/90 font-medium">
-                    <LatexRenderer text={feedback.detail} />
-                  </span>
-                </div>
-              </div>
+      <GameHud
+        title={activity.title}
+        progressPct={progressPct}
+        progressLabel={`${currentIndex + 1}/${deck.length}`}
+        streak={streak}
+        elapsedMs={elapsedMs}
+        accentBarClass={isTrueFalseCard ? 'bg-warning' : 'bg-success'}
+        hud={hud}
+      />
 
-              {wrongReview && (
-                <Button
-                  type="button"
-                  onClick={handleContinueAfterWrong}
-                  className="shrink-0 gap-1.5 rounded-xl border-b-4 border-foreground/20 active:translate-y-0.5 active:border-b-0 cursor-pointer self-end sm:self-center"
-                >
-                  {currentIndex + 1 >= deck.length ? 'Xem kết quả' : 'Tiếp theo'}
-                  <ArrowRight size={15} />
-                </Button>
-              )}
-            </motion.div>
-          )}
-        </AnimatePresence>
-
-        {/* Thẻ đang xét */}
-        <AnimatePresence mode="wait">
-          {activeItem && (
-            <DraggableActiveCard
-              key={activeItem.id}
-              item={activeItem}
-              shakeKey={shakeKey}
-              isError={Boolean(wrongReview)}
-              disabled={Boolean(wrongReview)}
-            />
-          )}
-        </AnimatePresence>
-
-        {/* Các ô đáp án luôn sạch, đều chiều cao; tự đổi theo chủ đề khi trộn nhiều chương */}
-        <div className={cn('grid grid-cols-1 gap-3.5', gridColsClass)}>
-          {activeBuckets.map((bucket, idx) => {
-            const isErrorTarget = wrongReview?.selectedBucketId === bucket.id;
-            const isCorrectReveal = wrongReview?.correctBucketId === bucket.id;
-            const isSuccessFlash =
-              !wrongReview && successFlashKey === `${activeBucketScope}:${bucket.id}`;
-            const isMuted = Boolean(wrongReview && !isErrorTarget && !isCorrectReveal);
-
-            return (
-              <DroppableBucket
-                key={`${activeBucketScope}:${bucket.id}`}
-                bucket={bucket}
-                index={idx}
-                accentClass={
-                  visualStyle.bucketAccent[idx % visualStyle.bucketAccent.length]
-                }
-                isErrorTarget={isErrorTarget}
-                isCorrectReveal={isCorrectReveal}
-                isSuccessFlash={isSuccessFlash}
-                isMuted={isMuted}
-                disabled={Boolean(wrongReview)}
-                shakeKey={shakeKey}
-                onClick={() => handlePlace(bucket.id)}
-              />
-            );
-          })}
-        </div>
-
-        <div className="flex justify-end pt-1">
-          <button
-            type="button"
-            onClick={handleRestart}
-            className="inline-flex items-center gap-1.5 text-xs font-semibold text-muted-foreground hover:text-foreground cursor-pointer transition-colors"
-          >
-            <RotateCcw size={13} /> Xáo trộn & làm lại
-          </button>
-        </div>
+      {/* Dòng nhắc siêu ngắn 1 hàng — chỉ nói đúng thao tác */}
+      <div className="flex items-center justify-between gap-2 text-xs text-muted-foreground font-semibold px-0.5">
+        <span className="inline-flex items-center gap-1.5 truncate">
+          <Layers size={14} className={isTrueFalseCard ? 'text-warning' : 'text-success'} />
+          <span className="truncate">
+            <LatexRenderer text={activeInstruction} />
+          </span>
+        </span>
+        <button
+          type="button"
+          onClick={handleRestart}
+          className="shrink-0 inline-flex items-center gap-1 text-[11px] font-semibold text-muted-foreground hover:text-foreground cursor-pointer transition-colors"
+        >
+          <RotateCcw size={12} /> Làm lại
+        </button>
       </div>
 
-      <DragOverlay>
-        {isDraggingOverlay && activeItem ? (
-          <div className="rounded-2xl border-2 border-primary bg-card shadow-xl px-5 py-4 text-sm font-bold text-foreground max-w-md opacity-95">
-            <LatexRenderer text={activeItem.content} />
+      {/* Khu vực chơi chính */}
+      {isTrueFalseCard ? (
+        <div className="space-y-5">
+          <div className="overflow-x-clip py-1">
+            <AnimatePresence mode="wait" custom={exitDir}>
+              {activeItem && (
+                <TrueFalseSwipeCard
+                  key={activeItem.id}
+                  item={activeItem}
+                  remaining={remaining}
+                  isError={Boolean(wrongReview)}
+                  shakeKey={shakeKey}
+                  disabled={Boolean(wrongReview)}
+                  exitDir={exitDir}
+                  onSwipeCommit={(isTrue) => handlePlace(isTrue ? 'true' : 'false')}
+                />
+              )}
+            </AnimatePresence>
           </div>
-        ) : null}
-      </DragOverlay>
-    </DndContext>
+
+          {/* 2 nút khối 3D cực rõ: Trái = Sai (đỏ), Phải = Đúng (xanh) */}
+          <div className="grid grid-cols-2 gap-3.5 max-w-2xl mx-auto">
+            {(() => {
+              const isFalseErr = wrongReview?.selectedBucketId === 'false';
+              const isFalseReveal = wrongReview?.correctBucketId === 'false';
+              const isFalseFlash =
+                !wrongReview && successFlashKey === `${activeBucketScope}:false`;
+              const isTrueErr = wrongReview?.selectedBucketId === 'true';
+              const isTrueReveal = wrongReview?.correctBucketId === 'true';
+              const isTrueFlash =
+                !wrongReview && successFlashKey === `${activeBucketScope}:true`;
+              const locked = Boolean(wrongReview);
+
+              return (
+                <>
+                  <motion.button
+                    type="button"
+                    disabled={locked}
+                    whileHover={locked ? undefined : { y: -2 }}
+                    whileTap={locked ? undefined : { scale: 0.97 }}
+                    onClick={() => handlePlace('false')}
+                    className={cn(
+                      'rounded-2xl border-2 border-b-[5px] px-4 py-4 flex items-center justify-center gap-2.5 font-bold text-base transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-destructive/50',
+                      locked ? 'cursor-default' : 'cursor-pointer active:translate-y-0.5 active:border-b-2',
+                      isFalseErr && 'border-destructive bg-destructive text-destructive-foreground',
+                      isFalseReveal && 'border-success bg-success/15 text-success',
+                      isFalseFlash && 'border-success bg-success text-success-foreground',
+                      !locked && !isFalseFlash && 'border-destructive/45 bg-destructive/10 text-destructive hover:bg-destructive/15',
+                      locked && !isFalseErr && !isFalseReveal && 'opacity-40 border-border bg-card text-muted-foreground'
+                    )}
+                  >
+                    <X size={22} strokeWidth={3} />
+                    <span>Sai</span>
+                    <kbd className="hidden sm:inline-flex items-center justify-center rounded-md border border-current/25 bg-card/60 px-1.5 py-0.5 text-[10px] font-bold">
+                      ←
+                    </kbd>
+                  </motion.button>
+
+                  <motion.button
+                    type="button"
+                    disabled={locked}
+                    whileHover={locked ? undefined : { y: -2 }}
+                    whileTap={locked ? undefined : { scale: 0.97 }}
+                    onClick={() => handlePlace('true')}
+                    className={cn(
+                      'rounded-2xl border-2 border-b-[5px] px-4 py-4 flex items-center justify-center gap-2.5 font-bold text-base transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-success/50',
+                      locked ? 'cursor-default' : 'cursor-pointer active:translate-y-0.5 active:border-b-2',
+                      isTrueErr && 'border-destructive bg-destructive text-destructive-foreground',
+                      isTrueReveal && 'border-success bg-success/15 text-success',
+                      isTrueFlash && 'border-success bg-success text-success-foreground',
+                      !locked && !isTrueFlash && 'border-success/45 bg-success/10 text-success hover:bg-success/15',
+                      locked && !isTrueErr && !isTrueReveal && 'opacity-40 border-border bg-card text-muted-foreground'
+                    )}
+                  >
+                    <Check size={22} strokeWidth={3} />
+                    <span>Đúng</span>
+                    <kbd className="hidden sm:inline-flex items-center justify-center rounded-md border border-current/25 bg-card/60 px-1.5 py-0.5 text-[10px] font-bold">
+                      →
+                    </kbd>
+                  </motion.button>
+                </>
+              );
+            })()}
+          </div>
+        </div>
+      ) : (
+        <DndContext
+          sensors={sensors}
+          onDragStart={() => setIsDraggingOverlay(true)}
+          onDragEnd={handleDragEnd}
+          onDragCancel={() => setIsDraggingOverlay(false)}
+        >
+          <div className="space-y-5">
+            <AnimatePresence mode="wait">
+              {activeItem && (
+                <DraggableSortingCard
+                  key={activeItem.id}
+                  item={activeItem}
+                  remaining={remaining}
+                  bucketCount={activeBuckets.length}
+                  shakeKey={shakeKey}
+                  isError={Boolean(wrongReview)}
+                  disabled={Boolean(wrongReview)}
+                />
+              )}
+            </AnimatePresence>
+
+            <div className={cn('grid grid-cols-1 gap-3.5', gridColsClass)}>
+              {activeBuckets.map((bucket, idx) => {
+                const isErrorTarget = wrongReview?.selectedBucketId === bucket.id;
+                const isCorrectReveal = wrongReview?.correctBucketId === bucket.id;
+                const isSuccessFlash =
+                  !wrongReview && successFlashKey === `${activeBucketScope}:${bucket.id}`;
+                const isMuted = Boolean(wrongReview && !isErrorTarget && !isCorrectReveal);
+
+                return (
+                  <DroppableBucketTray
+                    key={`${activeBucketScope}:${bucket.id}`}
+                    bucket={bucket}
+                    index={idx}
+                    accentClass={
+                      visualStyle.bucketAccent[idx % visualStyle.bucketAccent.length]
+                    }
+                    isErrorTarget={isErrorTarget}
+                    isCorrectReveal={isCorrectReveal}
+                    isSuccessFlash={isSuccessFlash}
+                    isMuted={isMuted}
+                    disabled={Boolean(wrongReview)}
+                    shakeKey={shakeKey}
+                    onClick={() => handlePlace(bucket.id)}
+                  />
+                );
+              })}
+            </div>
+          </div>
+
+          <DragOverlay>
+            {isDraggingOverlay && activeItem ? (
+              <div className="rounded-2xl border-2 border-primary bg-card shadow-2xl px-5 py-4 text-sm font-bold text-foreground max-w-md opacity-95 rotate-2 scale-105">
+                <LatexRenderer text={activeItem.content} />
+              </div>
+            ) : null}
+          </DragOverlay>
+        </DndContext>
+      )}
+
+      {/* Ngăn phản hồi gọn ở đáy: Đúng = toast 1 dòng mỏng; Sai = drawer + nút Tiếp theo */}
+      <AnimatePresence mode="wait">
+        {feedback && (
+          <FeedbackDrawer
+            key={`${feedback.tone}-${currentIndex}-${shakeKey}`}
+            tone={feedback.tone}
+            title={feedback.title}
+            detail={feedback.detail}
+            actionLabel={
+              wrongReview
+                ? currentIndex + 1 >= deck.length
+                  ? 'Xem kết quả'
+                  : 'Tiếp theo'
+                : undefined
+            }
+            onAction={wrongReview ? handleContinueAfterWrong : undefined}
+          />
+        )}
+      </AnimatePresence>
+    </div>
   );
 };

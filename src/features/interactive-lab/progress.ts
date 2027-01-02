@@ -47,16 +47,45 @@ export function getAllInteractiveProgress(): ProgressMap {
   return readProgressMap();
 }
 
+export function formatElapsedTime(ms: number): string {
+  const safe = Math.max(0, ms);
+  const totalSec = Math.floor(safe / 1000);
+  const mins = Math.floor(totalSec / 60);
+  const secs = totalSec % 60;
+  if (mins > 0) {
+    return `${mins}:${String(secs).padStart(2, '0')}`;
+  }
+  return `${(safe / 1000).toFixed(1)}s`;
+}
+
 export function recordInteractiveCompletion(
   activityId: string,
-  accuracy: number
+  accuracy: number,
+  stats?: { elapsedMs?: number; bestStreak?: number }
 ): InteractiveProgressRecord {
   const map = readProgressMap();
   const safeAccuracy = Math.max(0, Math.min(100, Math.round(accuracy)));
   const existing = map[activityId];
+  const nextTime =
+    safeAccuracy >= 80 && typeof stats?.elapsedMs === 'number' && stats.elapsedMs > 0
+      ? Math.round(stats.elapsedMs)
+      : undefined;
+  const bestTimeMs =
+    nextTime !== undefined
+      ? existing?.bestTimeMs !== undefined
+        ? Math.min(existing.bestTimeMs, nextTime)
+        : nextTime
+      : existing?.bestTimeMs;
+  const bestStreak =
+    typeof stats?.bestStreak === 'number'
+      ? Math.max(existing?.bestStreak ?? 0, stats.bestStreak)
+      : existing?.bestStreak;
+
   const updated: InteractiveProgressRecord = {
     completed: true,
     bestAccuracy: existing ? Math.max(existing.bestAccuracy, safeAccuracy) : safeAccuracy,
+    bestTimeMs,
+    bestStreak,
     attempts: (existing?.attempts ?? 0) + 1,
     completedAt: new Date().toISOString(),
   };

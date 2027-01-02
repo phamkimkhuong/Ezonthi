@@ -40,7 +40,9 @@ export function setSoundEnabled(enabled: boolean): void {
   }
 }
 
-type SoundEffect = 'click' | 'correct' | 'wrong' | 'complete';
+type SoundEffect = 'click' | 'correct' | 'wrong' | 'complete' | 'pop';
+
+const COMBO_MULTIPLIERS = [1, 1.06, 1.12, 1.26, 1.33, 1.5, 1.68, 1.78];
 
 function playTone(
   ctx: AudioContext,
@@ -65,30 +67,38 @@ function playTone(
 
 /**
  * Âm thanh phản hồi tinh tế bằng Web Audio API (0 KB tệp ngoài).
+ * Hỗ trợ nâng cao độ theo chuỗi Combo để tạo cảm giác "vào nhịp" như game thật.
  * Tự động bỏ qua nếu người dùng tắt tiếng hoặc trình duyệt không hỗ trợ.
  */
-export function playSound(effect: SoundEffect): void {
+export function playSound(effect: SoundEffect, combo = 1): void {
   if (!isSoundEnabled()) return;
   const ctx = getAudioContext();
   if (!ctx) return;
+  const pitch = COMBO_MULTIPLIERS[Math.min(Math.max(0, combo - 1), COMBO_MULTIPLIERS.length - 1)];
   try {
     switch (effect) {
       case 'click':
-        playTone(ctx, 520, 0, 0.055, 0.04, 'triangle');
+        playTone(ctx, 520, 0, 0.05, 0.04, 'triangle');
+        break;
+      case 'pop':
+        playTone(ctx, 640 * pitch, 0, 0.06, 0.05, 'sine');
         break;
       case 'correct':
-        playTone(ctx, 587.33, 0, 0.1, 0.08, 'sine'); // D5
-        playTone(ctx, 880, 0.07, 0.16, 0.09, 'sine'); // A5
+        playTone(ctx, 523.25 * pitch, 0, 0.09, 0.075, 'sine');
+        playTone(ctx, 783.99 * pitch, 0.06, 0.14, 0.09, 'sine');
+        if (combo >= 3) {
+          playTone(ctx, 1046.5 * pitch, 0.11, 0.16, 0.07, 'triangle');
+        }
         break;
       case 'wrong':
         playTone(ctx, 220, 0, 0.14, 0.07, 'triangle');
-        playTone(ctx, 185, 0.08, 0.18, 0.06, 'triangle');
+        playTone(ctx, 175, 0.08, 0.19, 0.06, 'triangle');
         break;
       case 'complete':
-        playTone(ctx, 523.25, 0, 0.12, 0.08, 'sine'); // C5
-        playTone(ctx, 659.25, 0.09, 0.12, 0.08, 'sine'); // E5
-        playTone(ctx, 783.99, 0.18, 0.14, 0.09, 'sine'); // G5
-        playTone(ctx, 1046.5, 0.28, 0.28, 0.1, 'sine'); // C6
+        playTone(ctx, 523.25, 0, 0.12, 0.08, 'sine');
+        playTone(ctx, 659.25, 0.09, 0.12, 0.08, 'sine');
+        playTone(ctx, 783.99, 0.18, 0.14, 0.09, 'sine');
+        playTone(ctx, 1046.5, 0.28, 0.3, 0.11, 'sine');
         break;
     }
   } catch {
