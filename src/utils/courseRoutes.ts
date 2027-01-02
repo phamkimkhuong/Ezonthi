@@ -1,4 +1,5 @@
 import type { GradeCode, SubjectCode } from '@/types';
+import { hasInteractiveLabForCourse } from '../features/interactive-lab/registry';
 
 export const AVAILABLE_SUBJECTS_BY_GRADE: Record<GradeCode, SubjectCode[]> = {
   grade9: ['math', 'english'],
@@ -72,7 +73,7 @@ export const changeCourseContext = (
   const current = parseCoursePath(pathname);
   if (!current) return buildCoursePath(grade, subject, 'roadmap');
   const supportsAdvanced = grade === 'grade10' && ['math', 'physics', 'chemistry', 'biology'].includes(subject);
-  const supportsInteractive = grade === 'grade10' && ['physics', 'chemistry'].includes(subject);
+  const supportsInteractive = hasInteractiveLabForCourse(grade, subject);
   const supportsVocabulary = grade === 'grade10' && subject === 'english';
   const supportsGrammar = subject === 'english';
   let section = current.section === 'advanced' && !supportsAdvanced

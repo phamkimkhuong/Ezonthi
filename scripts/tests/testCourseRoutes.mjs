@@ -47,21 +47,35 @@ try {
     changeCourseContext('/app/grade10/math/advanced', 'grade10', 'english'),
     '/app/grade10/english/roadmap'
   );
-  assert.equal(
-    parseCoursePath(buildCoursePath('grade10', 'physics', 'interactive'))?.section,
-    'interactive'
-  );
-  assert.equal(
-    parseCoursePath(buildCoursePath('grade10', 'chemistry', 'interactive'))?.section,
-    'interactive'
-  );
+  for (const subject of ['physics', 'chemistry', 'biology', 'history', 'english', 'math']) {
+    assert.equal(
+      parseCoursePath(buildCoursePath('grade10', subject, 'interactive'))?.section,
+      'interactive'
+    );
+  }
   assert.equal(
     changeCourseContext('/app/grade10/physics/interactive', 'grade10', 'chemistry'),
     '/app/grade10/chemistry/interactive'
   );
   assert.equal(
-    changeCourseContext('/app/grade10/physics/interactive', 'grade10', 'english'),
-    '/app/grade10/english/roadmap'
+    changeCourseContext('/app/grade10/physics/interactive', 'grade10', 'biology'),
+    '/app/grade10/biology/interactive'
+  );
+  assert.equal(
+    changeCourseContext('/app/grade10/history/interactive', 'grade10', 'english'),
+    '/app/grade10/english/interactive'
+  );
+  assert.equal(
+    changeCourseContext('/app/grade10/english/interactive', 'grade10', 'math'),
+    '/app/grade10/math/interactive'
+  );
+  assert.equal(
+    changeCourseContext('/app/grade10/physics/interactive', 'grade11', 'physics'),
+    '/app/grade11/physics/roadmap'
+  );
+  assert.equal(
+    changeCourseContext('/app/grade10/math/interactive', 'grade9', 'math'),
+    '/app/grade9/math/roadmap'
   );
   assert.equal(
     changeCourseContext('/app/grade10/math/practice/math10-qt1', 'grade10', 'english'),

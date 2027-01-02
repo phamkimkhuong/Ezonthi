@@ -239,8 +239,10 @@ export function filterInteractivePool(
           matchLeftLabel = 'Dữ kiện / Quy luật';
           matchRightLabel = 'Đặc tính / Kết quả đúng';
         }
-        matchPairs.push(...matched);
-        matchDistractorPools.push(act.distractors);
+        matchPairs.push(...matched.map((p) => ({ ...p, id: `${act.id}:${p.id}` })));
+        matchDistractorPools.push(
+          act.distractors.map((d) => ({ ...d, id: `${act.id}:${d.id}` }))
+        );
       }
       continue;
     }
@@ -260,7 +262,7 @@ export function filterInteractivePool(
     if (matchedItems.length === 0) continue;
 
     if (isTrueFalseActivity(act)) {
-      tfItems.push(...matchedItems);
+      tfItems.push(...matchedItems.map((it) => ({ ...it, id: `${act.id}:${it.id}` })));
     } else {
       groupActivities.push({ source: act, items: matchedItems });
     }
