@@ -486,6 +486,15 @@ export const TeacherDashboard: React.FC = () => {
     }
   };
 
+  const handleExamUpdated = (updatedExam: ExamResult) => {
+    setStudentExams((prev) =>
+      prev.map((ex) => (ex.examId === updatedExam.examId ? updatedExam : ex))
+    );
+    setSelectedExamForDetail((prev) =>
+      prev?.examId === updatedExam.examId ? updatedExam : prev
+    );
+  };
+
   const handleGrantPremium = async (e: React.FormEvent) => {
     e.preventDefault();
     if (!premiumEmail.trim()) return;
@@ -840,8 +849,10 @@ export const TeacherDashboard: React.FC = () => {
                       {selectedStudentTab === 'exams' && (
                         <StudentExamsTab
                           exams={studentExams}
+                          studentId={selectedStudent?.id}
                           selectedExamForDetail={selectedExamForDetail}
                           onSelectExamForDetail={setSelectedExamForDetail}
+                          onExamUpdated={handleExamUpdated}
                         />
                       )}
                     </div>

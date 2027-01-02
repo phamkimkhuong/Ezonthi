@@ -7,7 +7,8 @@ import { progressService } from '@/services/progressService';
 import { proofImageService } from '@/services/proofImageService';
 import { examDataService } from '@/services/examDataService';
 import { logCustomEvent } from '@/services/firebase';
-import { getQuestionTypes, getMockExams, getAssessmentBlueprints, getTopics, getQuestions, getPracticeQuestions, isSubjectDataLoaded } from '@/data';
+import { aiService } from '@/services/aiService';
+import { getQuestionTypes, getMockExams, getAssessmentBlueprints, getTopics, getQuestions, getPracticeQuestions, getSolutions, isSubjectDataLoaded } from '@/data';
 import { AiEvaluation, Question, ExamResult, ProofImage, StructuredAnswer, UserAttempt, ActiveExamSession, ExamSummaryMap } from '@/types';
 import { formatAnswerForDisplay, isOpenEndedConstructedQuestion, scoreAnswer } from '@/utils/answerValidator';
 import { LocalProofImage, revokeLocalProofImages } from '@/utils/proofImages';
@@ -15,6 +16,30 @@ import { recalculateExamResultTotals } from '../utils/examAnalysis';
 import { buildExamSections, buildQuestionPointMap } from '../utils/examMatrix';
 import { formatExamSummaryTitle } from '../utils/examFormatters';
 import { useExamTimer } from './useExamTimer';
+
+const MAX_AUTO_AI_ESSAYS_PER_SUBMIT = 3;
+
+const fetchRemoteImageBase64 = async (
+  url: string
+): Promise<{ data: string; mimeType: string } | undefined> => {
+  try {
+    const response = await fetch(url);
+    if (!response.ok) return undefined;
+    const blob = await response.blob();
+    return await new Promise((resolve, reject) => {
+      const reader = new FileReader();
+      reader.onloadend = () => {
+        const raw = typeof reader.result === 'string' ? reader.result : '';
+        const base64Data = raw.split(',')[1];
+        resolve(base64Data ? { data: base64Data, mimeType: blob.type || 'image/jpeg' } : undefined);
+      };
+      reader.onerror = reject;
+      reader.readAsDataURL(blob);
+    });
+  } catch {
+    return undefined;
+  }
+};
 
 export const useExamEngine = () => {
   const { selectedSubject, selectedGrade, user, isPremium, progressVersion, isLoadingData } = useAppStore();
@@ -376,6 +401,7 @@ export const useExamEngine = () => {
 
       const score = result.score;
       setExamResult(result);
+      examResultRef.current = result;
       setExamState('result');
       storageService.saveExamResult(currentUserId, result);
 
@@ -404,13 +430,14 @@ export const useExamEngine = () => {
         }
       }
 
+      let saveSubmissionPromise: Promise<void> = Promise.resolve();
       if (user) {
         const examQuestionIds = new Set(examQuestions.map(q => q.id));
         const examMistakes = storageService
           .getMistakes(user.uid)
           .filter(mistake => examQuestionIds.has(mistake.questionId));
 
-        progressService.saveExamSubmission(user.uid, result, examAttempts, examMistakes);
+        saveSubmissionPromise = progressService.saveExamSubmission(user.uid, result, examAttempts, examMistakes);
       }
 
       if (score >= 8.0 && (result.pendingPoints ?? 0) === 0) {
@@ -419,6 +446,96 @@ export const useExamEngine = () => {
           spread: 80,
           origin: { y: 0.6 }
         });
+      }
+
+      // AI tự chấm ngầm (bất đồng bộ) CHỈ cho các câu tự luận có nhập chữ hoặc ảnh,
+      // giới hạn tối đa 3 câu/bài, chạy tuần tự để dừng ngay nếu hết quota AI.
+      if (user && user.uid !== 'guest') {
+        const pendingWithEvidence = examQuestions
+          .filter((q) => {
+            const att = result.attempts[q.id];
+            if (!att || att.gradingStatus !== 'pending') return false;
+            return Boolean(att.userAnswer?.trim() || (att.proofImages && att.proofImages.length > 0));
+          })
+          .slice(0, MAX_AUTO_AI_ESSAYS_PER_SUBMIT);
+
+        if (pendingWithEvidence.length > 0) {
+          const submitUid = user.uid;
+          const submitGrade = selectedGrade;
+          const submitSubject = selectedSubject;
+          const submitExamId = result.examId;
+          const cachedSolutions = getSolutions(submitGrade, submitSubject);
+
+          void (async () => {
+            const gradedPatches: Record<string, ExamResult['attempts'][string]> = {};
+            for (const q of pendingWithEvidence) {
+              const latestAttempt = examResultRef.current?.attempts[q.id];
+              if (examResultRef.current?.examId !== submitExamId) return;
+              // Học sinh đã tự chấm tay hoặc bấm AI trước đó thì bỏ qua
+              if (!latestAttempt || latestAttempt.gradingStatus !== 'pending') continue;
+
+              try {
+                const solution =
+                  examDataService.getCachedSolutionByQuestionId(submitGrade, submitSubject, q.id) ||
+                  cachedSolutions.find((s) => s.questionId === q.id);
+                const proofUrl = latestAttempt.proofImages?.[0]?.downloadUrl;
+                const imagePayload = proofUrl ? await fetchRemoteImageBase64(proofUrl) : undefined;
+                const maxPts = latestAttempt.maxPoints ?? q.points ?? 1;
+
+                const evaluation = await aiService.gradeProofAttempt(
+                  q,
+                  solution,
+                  latestAttempt.userAnswer || '',
+                  imagePayload,
+                  { maxPoints: maxPts }
+                );
+
+                // Re-check sau khi await để không ghi đè nếu học sinh vừa tự chấm
+                const afterAttempt = examResultRef.current?.attempts[q.id];
+                if (examResultRef.current?.examId !== submitExamId) return;
+                if (!afterAttempt || afterAttempt.gradingStatus !== 'pending') continue;
+
+                gradedPatches[q.id] = {
+                  ...afterAttempt,
+                  earnedPoints: Math.min(maxPts, Math.max(0, Math.round(evaluation.score * 1000) / 1000)),
+                  isCorrect: evaluation.isCorrect,
+                  gradingStatus: 'graded',
+                  gradingMode: 'ai',
+                  aiEvaluation: evaluation
+                };
+              } catch {
+                // Hết quota AI hoặc lỗi mạng: dừng ngay để tránh spam token, giữ CHỜ CHẤM an toàn
+                break;
+              }
+            }
+
+            if (Object.keys(gradedPatches).length === 0) return;
+            // Đảm bảo bản nộp gốc đã ghi xong trước khi cập nhật kết quả AI
+            await saveSubmissionPromise;
+            const currentRes = examResultRef.current;
+            if (!currentRes || currentRes.examId !== submitExamId) return;
+
+            const mergedAttempts = { ...currentRes.attempts };
+            let appliedCount = 0;
+            for (const [qId, patched] of Object.entries(gradedPatches)) {
+              if (mergedAttempts[qId]?.gradingStatus === 'pending') {
+                mergedAttempts[qId] = patched;
+                appliedCount += 1;
+              }
+            }
+            if (appliedCount === 0) return;
+
+            const finalResult = recalculateExamResultTotals({
+              ...currentRes,
+              attempts: mergedAttempts
+            });
+            setExamResult(finalResult);
+            examResultRef.current = finalResult;
+            // Chỉ ghi đúng 1 Write cho toàn bộ các câu AI vừa chấm xong
+            await progressService.updateExamResultEvaluation(submitUid, finalResult);
+            setExamSummaryMap(storageService.getExamSummaryMap(submitUid));
+          })();
+        }
       }
     } catch (error) {
       console.error('Lỗi khi nộp bài thi:', error);

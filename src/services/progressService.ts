@@ -353,6 +353,28 @@ export const progressService = {
     }
   },
 
+  /**
+   * Giáo viên cập nhật kết quả chấm bù bằng AI cho 1 bài thi hiện có của học sinh.
+   * Chỉ cập nhật đúng các field chấm điểm được phép bởi rule isTeacherExamGradeWrite() (1 Write).
+   */
+  async teacherUpdateExamResultGrading(studentId: string, result: ExamResult): Promise<void> {
+    if (!studentId || !result.examId) {
+      throw new Error('Thiếu mã học sinh hoặc mã bài thi.');
+    }
+    const examRef = doc(db, `users/${studentId}/exam_results`, safeDocId(result.examId, result.examId));
+    await updateDoc(examRef, {
+      attempts: result.attempts,
+      score: result.score,
+      earnedPoints: result.earnedPoints ?? 0,
+      gradedMaxPoints: result.gradedMaxPoints ?? 0,
+      pendingPoints: result.pendingPoints ?? 0,
+      gradedCount: result.gradedCount ?? 0,
+      correctCount: result.correctCount,
+      syncedAt: new Date().toISOString()
+    });
+    logger.dbWrite(`Giáo viên chấm bù AI bài thi (${result.examId})`, 1);
+  },
+
   // Lấy Document Tóm Tắt Thi Thử (Chỉ 1 lượt Read Firestore duy nhất cho toàn bộ danh sách đề thi!)
   async getExamSummary(userId: string): Promise<ExamSummaryMap> {
     try {

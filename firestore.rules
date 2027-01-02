@@ -290,10 +290,69 @@ service cloud.firestore {
         allow write: if false;
       }
 
+      // Kết quả bài thi thử: users/{userId}/exam_results/{examResultId}
+      // Giáo viên chỉ được phép cập nhật các trường chấm bù bằng AI trên bản ghi đã tồn tại;
+      // không được tạo giả, xóa, thêm/xóa/đổi khóa câu hỏi hay sửa metadata gốc.
       match /exam_results/{examResultId} {
+        function isValidOptionalNonNegativeNumber(prev, data, field, maxVal) {
+          return (!(field in prev) || field in data)
+            && (!(field in data) || (
+              data[field] is number
+              && data[field] >= 0
+              && data[field] <= maxVal
+            ));
+        }
+
+        function isTeacherExamGradeWrite() {
+          let data = request.resource.data;
+          let prev = resource.data;
+          return isTeacher()
+            && data.diff(prev).affectedKeys().hasOnly([
+              'attempts',
+              'score',
+              'earnedPoints',
+              'gradedMaxPoints',
+              'pendingPoints',
+              'gradedCount',
+              'correctCount',
+              'syncedAt'
+            ])
+            && 'attempts' in prev
+            && prev.attempts is map
+            && 'attempts' in data
+            && data.attempts is map
+            && data.attempts.size() == prev.attempts.size()
+            && data.attempts.diff(prev.attempts).addedKeys().size() == 0
+            && data.attempts.diff(prev.attempts).removedKeys().size() == 0
+            && 'score' in data
+            && data.score is number
+            && data.score >= 0
+            && data.score <= 10
+            && isValidOptionalNonNegativeNumber(prev, data, 'earnedPoints', 1000)
+            && (
+              !('earnedPoints' in data)
+              || !('maxPoints' in prev)
+              || !(prev.maxPoints is number)
+              || data.earnedPoints <= prev.maxPoints
+            )
+            && isValidOptionalNonNegativeNumber(prev, data, 'gradedMaxPoints', 1000)
+            && isValidOptionalNonNegativeNumber(prev, data, 'pendingPoints', 1000)
+            && isValidOptionalNonNegativeNumber(prev, data, 'gradedCount', prev.attempts.size())
+            && 'correctCount' in data
+            && data.correctCount is number
+            && data.correctCount >= 0
+            && data.correctCount <= prev.attempts.size()
+            && (!('gradedCount' in data) || data.correctCount <= data.gradedCount)
+            && 'syncedAt' in data
+            && data.syncedAt is string
+            && data.syncedAt.size() > 0
+            && data.syncedAt.size() <= 64;
+        }
+
         allow read, write: if isOwner(userId);
         allow read: if isTeacher();
-        allow create, update, delete: if false;
+        allow update: if isTeacherExamGradeWrite();
+        allow create, delete: if false;
       }
 
       match /exam_meta/{metaDoc} {

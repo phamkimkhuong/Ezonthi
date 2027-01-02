@@ -1,28 +1,65 @@
 import React, { useEffect, useMemo, useState } from 'react';
-import type { ExamResult, GradeCode, Question, SubjectCode } from '../../../types';
+import {
+  AlertTriangle,
+  Bot,
+  Check,
+  CheckCircle2,
+  ChevronDown,
+  ChevronUp,
+  X,
+  XCircle,
+} from 'lucide-react';
+import type { ExamResult, GradeCode, Question, Solution, SubjectCode } from '../../../types';
 import { mathQuestionTypes, mathQuestions } from '../../../data/mathData';
 import { englishQuestionTypes, englishQuestions } from '../../../data/englishData';
 import { allQuestionTypesMap, allQuestionsMap } from '../../../data/allDataRegistry';
+import { getSolutions } from '../../../data';
+import { aiService } from '../../../services/aiService';
 import { examDataService } from '../../../services/examDataService';
+import { progressService } from '../../../services/progressService';
+import { recalculateExamResultTotals } from '../../exam-engine/utils/examAnalysis';
 import { formatAnswerForDisplay } from '../../../utils/answerValidator';
 import { getExamGrade, getExamSubject } from '../../../utils/examMeta';
 import { getGradeLabel, getSubjectIcon, getSubjectName } from '../../../utils/subject';
-import { Check, X } from 'lucide-react';
 import { LatexRenderer } from '../../../components/common/LatexRenderer';
 import { Button } from '../../../components/ui/button';
 import { cn } from '../../../utils/cn';
 
 interface StudentExamsTabProps {
   exams: ExamResult[];
+  studentId?: string;
   selectedExamForDetail: ExamResult | null;
   onSelectExamForDetail: (exam: ExamResult | null) => void;
+  onExamUpdated?: (updatedExam: ExamResult) => void;
 }
 
-type QuestionFilter = 'all' | 'wrong' | 'pending' | 'correct';
+type QuestionFilter = 'all' | 'wrong' | 'partial' | 'pending' | 'correct';
+
+type AttemptOutcome = 'pending' | 'correct' | 'partial' | 'wrong';
+
+function getAiScoreRatio(att: ExamResult['attempts'][string]): number | null {
+  const isAi = att.gradingMode === 'ai' || Boolean(att.aiEvaluation);
+  if (!isAi) return null;
+  if (att.maxPoints === undefined || att.maxPoints <= 0) return null;
+  const earned = att.earnedPoints ?? att.aiEvaluation?.score ?? 0;
+  return earned / att.maxPoints;
+}
+
+function getAttemptOutcome(att: ExamResult['attempts'][string]): AttemptOutcome {
+  if (att.gradingStatus === 'pending') return 'pending';
+  const ratio = getAiScoreRatio(att);
+  if (ratio !== null) {
+    if (ratio >= 0.8) return 'correct';
+    if (ratio >= 0.5) return 'partial';
+    return 'wrong';
+  }
+  return att.isCorrect ? 'correct' : 'wrong';
+}
 
 interface LoadedR2PackageInfo {
   title?: string;
   questionMap: Map<string, Question>;
+  solutionMap: Map<string, Solution>;
 }
 
 interface TrueFalsePartRow {
@@ -98,7 +135,6 @@ function extractTrueFalseRows(
     });
   }
 
-  // Fallback khi chưa nạp được đề gốc R2 nhưng attempt có sẵn partResults
   return Object.entries(partResults ?? {})
     .sort(([a], [b]) => a.localeCompare(b))
     .map(([key, pr]) => ({
@@ -110,6 +146,28 @@ function extractTrueFalseRows(
       earnedPoints: pr.earnedPoints,
       maxPoints: pr.maxPoints,
     }));
+}
+
+async function fetchRemoteImageBase64(
+  url: string
+): Promise<{ data: string; mimeType: string } | undefined> {
+  try {
+    const response = await fetch(url);
+    if (!response.ok) return undefined;
+    const blob = await response.blob();
+    return await new Promise((resolve, reject) => {
+      const reader = new FileReader();
+      reader.onloadend = () => {
+        const raw = typeof reader.result === 'string' ? reader.result : '';
+        const base64Data = raw.split(',')[1];
+        resolve(base64Data ? { data: base64Data, mimeType: blob.type || 'image/jpeg' } : undefined);
+      };
+      reader.onerror = reject;
+      reader.readAsDataURL(blob);
+    });
+  } catch {
+    return undefined;
+  }
 }
 
 const SUBJECT_BADGE_CLASSES: Record<SubjectCode, string> = {
@@ -171,12 +229,17 @@ function resolveExamMeta(
 
 export const StudentExamsTab: React.FC<StudentExamsTabProps> = ({
   exams,
+  studentId,
   selectedExamForDetail,
   onSelectExamForDetail,
+  onExamUpdated,
 }) => {
   const [r2Packages, setR2Packages] = useState<Record<string, LoadedR2PackageInfo>>({});
   const [loadingSourceId, setLoadingSourceId] = useState<string | null>(null);
   const [questionFilter, setQuestionFilter] = useState<QuestionFilter>('all');
+  const [aiGradingKey, setAiGradingKey] = useState<string | null>(null);
+  const [aiErrorByKey, setAiErrorByKey] = useState<Record<string, string>>({});
+  const [expandedAiSteps, setExpandedAiSteps] = useState<Record<string, boolean>>({});
 
   const sortedExams = useMemo(
     () =>
@@ -186,12 +249,10 @@ export const StudentExamsTab: React.FC<StudentExamsTabProps> = ({
     [exams]
   );
 
-  // Reset bộ lọc câu khi đổi bài xem chi tiết
   useEffect(() => {
     setQuestionFilter('all');
   }, [selectedExamForDetail?.examId]);
 
-  // Tải lười đúng 1 gói đề R2 (CDN Cloudflare, 0 Firestore read) khi giáo viên bấm Xem chi tiết
   useEffect(() => {
     if (!selectedExamForDetail?.sourceExamId) return;
     const sourceId = selectedExamForDetail.sourceExamId;
@@ -210,16 +271,21 @@ export const StudentExamsTab: React.FC<StudentExamsTabProps> = ({
         for (const q of pkg.questions) {
           qMap.set(q.id, q);
         }
+        const sMap = new Map<string, Solution>();
+        for (const s of pkg.solutions ?? []) {
+          sMap.set(s.questionId, s);
+        }
         setR2Packages((prev) => ({
           ...prev,
           [sourceId]: {
             title: pkg.exam?.title,
             questionMap: qMap,
+            solutionMap: sMap,
           },
         }));
       })
       .catch(() => {
-        // Nếu là đề bundled nội bộ hoặc mất mạng, giữ fallback hiển thị bài làm học sinh
+        // Đề bundled nội bộ hoặc mất mạng: giữ fallback hiển thị bài làm học sinh
       })
       .finally(() => {
         if (active) setLoadingSourceId((cur) => (cur === sourceId ? null : cur));
@@ -250,6 +316,84 @@ export const StudentExamsTab: React.FC<StudentExamsTabProps> = ({
     );
   };
 
+  const findSolution = (
+    qId: string,
+    exam: ExamResult,
+    meta: { grade: GradeCode | null; subject: SubjectCode | null }
+  ): Solution | undefined => {
+    if (exam.sourceExamId && r2Packages[exam.sourceExamId]?.solutionMap.has(qId)) {
+      return r2Packages[exam.sourceExamId].solutionMap.get(qId);
+    }
+    if (meta.grade && meta.subject) {
+      return (
+        examDataService.getCachedSolutionByQuestionId(meta.grade, meta.subject, qId) ||
+        getSolutions(meta.grade, meta.subject).find((s) => s.questionId === qId)
+      );
+    }
+    return undefined;
+  };
+
+  const handleTeacherAiGrade = async (
+    exam: ExamResult,
+    qId: string,
+    q: Question,
+    meta: { grade: GradeCode | null; subject: SubjectCode | null }
+  ) => {
+    if (!studentId) return;
+    const att = exam.attempts?.[qId];
+    if (!att) return;
+    const key = `${exam.examId}:${qId}`;
+    setAiGradingKey(key);
+    setAiErrorByKey((prev) => {
+      const next = { ...prev };
+      delete next[key];
+      return next;
+    });
+
+    try {
+      const solution = findSolution(qId, exam, meta);
+      const proofUrl = att.proofImages?.[0]?.downloadUrl;
+      const imagePayload = proofUrl ? await fetchRemoteImageBase64(proofUrl) : undefined;
+      const maxPts = att.maxPoints ?? q.points ?? 1;
+
+      const evaluation = await aiService.gradeProofAttempt(
+        q,
+        solution,
+        att.userAnswer || '',
+        imagePayload,
+        { maxPoints: maxPts }
+      );
+
+      const updatedAttempt: ExamResult['attempts'][string] = {
+        ...att,
+        earnedPoints: Math.min(maxPts, Math.max(0, Math.round(evaluation.score * 1000) / 1000)),
+        isCorrect: evaluation.isCorrect,
+        gradingStatus: 'graded',
+        gradingMode: 'ai',
+        aiEvaluation: evaluation,
+      };
+
+      const nextExam = recalculateExamResultTotals({
+        ...exam,
+        attempts: {
+          ...exam.attempts,
+          [qId]: updatedAttempt,
+        },
+      });
+
+      await progressService.teacherUpdateExamResultGrading(studentId, nextExam);
+      onExamUpdated?.(nextExam);
+    } catch (err) {
+      const msg =
+        err instanceof Error
+          ? err.message
+          : 'Không thể chấm bù bằng AI lúc này. Hãy thử lại sau.';
+      setAiErrorByKey((prev) => ({ ...prev, [key]: msg }));
+    } finally {
+      setAiGradingKey((cur) => (cur === key ? null : cur));
+    }
+  };
+
   const getExamAnalysisForTeacher = (ex: ExamResult) => {
     const typeAnalysis: Record<string, { name: string; total: number; correct: number }> = {};
 
@@ -274,7 +418,8 @@ export const StudentExamsTab: React.FC<StudentExamsTabProps> = ({
       }
 
       typeAnalysis[q.questionTypeId].total++;
-      if (attempt.isCorrect) {
+      const outcome = getAttemptOutcome(attempt);
+      if (outcome === 'correct' || outcome === 'partial') {
         typeAnalysis[q.questionTypeId].correct++;
       }
     });
@@ -305,20 +450,27 @@ export const StudentExamsTab: React.FC<StudentExamsTabProps> = ({
         const analysis = isSelectedExam ? getExamAnalysisForTeacher(exam) : [];
 
         const correctCount = attemptEntries.filter(
-          ([, a]) => a.gradingStatus !== 'pending' && a.isCorrect
+          ([, a]) => getAttemptOutcome(a) === 'correct'
+        ).length;
+        const partialCount = attemptEntries.filter(
+          ([, a]) => getAttemptOutcome(a) === 'partial'
         ).length;
         const pendingCount = attemptEntries.filter(
-          ([, a]) => a.gradingStatus === 'pending'
+          ([, a]) => getAttemptOutcome(a) === 'pending'
         ).length;
-        const wrongCount = attemptEntries.length - correctCount - pendingCount;
+        const wrongCount = attemptEntries.length - correctCount - partialCount - pendingCount;
+
+        const hasPendingPoints = (exam.pendingPoints ?? 0) > 0;
+        const gradedMaxPoints =
+          exam.gradedMaxPoints ??
+          Math.max(0, (exam.maxPoints ?? 10) - (exam.pendingPoints ?? 0));
+        const earnedPoints = exam.earnedPoints ?? 0;
 
         const filteredEntries = attemptEntries
           .map(([qId, att], originalIndex) => ({ qId, att, originalIndex }))
           .filter(({ att }) => {
-            if (questionFilter === 'pending') return att.gradingStatus === 'pending';
-            if (questionFilter === 'correct') return att.gradingStatus !== 'pending' && att.isCorrect;
-            if (questionFilter === 'wrong') return att.gradingStatus !== 'pending' && !att.isCorrect;
-            return true;
+            if (questionFilter === 'all') return true;
+            return getAttemptOutcome(att) === questionFilter;
           });
 
         return (
@@ -326,7 +478,7 @@ export const StudentExamsTab: React.FC<StudentExamsTabProps> = ({
             key={exam.examId}
             className="border border-border/60 bg-muted/20 rounded-xl p-4 space-y-4 transition-all hover:border-primary/35"
           >
-            <div className="flex items-center justify-between gap-4">
+            <div className="flex flex-wrap items-center justify-between gap-4">
               <div className="space-y-1 min-w-0">
                 <div className="flex flex-wrap items-center gap-1.5">
                   <span
@@ -352,9 +504,30 @@ export const StudentExamsTab: React.FC<StudentExamsTabProps> = ({
               </div>
 
               <div className="text-right shrink-0 flex items-center gap-3">
-                <div>
-                  <span className="text-sm sm:text-base font-bold text-success">{exam.score}</span>
-                  <span className="text-[10px] text-muted-foreground font-bold"> / 10đ</span>
+                <div className="tabular-nums">
+                  {hasPendingPoints ? (
+                    <>
+                      <div>
+                        <span className="text-sm sm:text-base font-bold text-warning">
+                          {formatPoints(earnedPoints)}
+                        </span>
+                        <span className="text-[10px] text-muted-foreground font-bold">
+                          {' '}
+                          / {formatPoints(gradedMaxPoints)}đ
+                        </span>
+                      </div>
+                      <p className="text-[10px] font-semibold text-warning/90">
+                        chưa gồm {formatPoints(exam.pendingPoints!)}đ tự luận
+                      </p>
+                    </>
+                  ) : (
+                    <>
+                      <span className="text-sm sm:text-base font-bold text-success">
+                        {exam.score}
+                      </span>
+                      <span className="text-[10px] text-muted-foreground font-bold"> / 10đ</span>
+                    </>
+                  )}
                 </div>
                 <Button
                   onClick={() => onSelectExamForDetail(isSelectedExam ? null : exam)}
@@ -372,7 +545,13 @@ export const StudentExamsTab: React.FC<StudentExamsTabProps> = ({
                 {/* Nhận xét năng lực */}
                 <div className="p-3 bg-info/10 border border-info/20 rounded-xl space-y-1">
                   <span className="font-semibold text-foreground">Nhận xét năng lực:</span>
-                  {exam.score >= 8.0 ? (
+                  {hasPendingPoints ? (
+                    <p className="text-warning text-[11px] font-medium tabular-nums">
+                      Điểm tạm tính trên phần đã chấm ({formatPoints(earnedPoints)}/
+                      {formatPoints(gradedMaxPoints)}đ). Còn{' '}
+                      {formatPoints(exam.pendingPoints!)}đ tự luận ({pendingCount} câu) chưa chấm.
+                    </p>
+                  ) : exam.score >= 8.0 ? (
                     <p className="text-success text-[11px] font-medium">
                       Xuất sắc! Năng lực hiện tại của học sinh đã rất vững chắc.
                     </p>
@@ -424,7 +603,7 @@ export const StudentExamsTab: React.FC<StudentExamsTabProps> = ({
                   </div>
                 )}
 
-                {/* Chi tiết từng câu hỏi — bỏ cuộn lồng nhau, thêm lọc nhanh */}
+                {/* Chi tiết từng câu hỏi */}
                 <div className="space-y-2.5">
                   <div className="flex flex-wrap items-center justify-between gap-2">
                     <span className="font-semibold text-foreground">
@@ -435,6 +614,9 @@ export const StudentExamsTab: React.FC<StudentExamsTabProps> = ({
                         [
                           { id: 'all', label: `Tất cả (${attemptEntries.length})` },
                           { id: 'wrong', label: `Sai (${wrongCount})` },
+                          ...(partialCount > 0
+                            ? [{ id: 'partial' as const, label: `Đạt một phần (${partialCount})` }]
+                            : []),
                           ...(pendingCount > 0
                             ? [{ id: 'pending' as const, label: `Chờ chấm (${pendingCount})` }]
                             : []),
@@ -468,14 +650,17 @@ export const StudentExamsTab: React.FC<StudentExamsTabProps> = ({
                     {filteredEntries.map(({ qId, att, originalIndex }) => {
                       const q = findQuestion(qId, exam.sourceExamId);
                       const isPending = att.gradingStatus === 'pending';
+                      const outcome = getAttemptOutcome(att);
                       const tfRows = !isPending ? extractTrueFalseRows(q, att) : [];
                       const isTrueFalseView = tfRows.length > 0;
                       const tfCorrectCount = tfRows.filter((r) => r.isCorrect === true).length;
                       const tfTotalCount = tfRows.length;
-                      const isPartial =
+                      const isPartialTf =
                         isTrueFalseView && tfCorrectCount > 0 && tfCorrectCount < tfTotalCount;
                       const hasPoints =
                         att.maxPoints !== undefined && att.maxPoints > 0;
+                      const isAiScored =
+                        (att.gradingMode === 'ai' || Boolean(att.aiEvaluation)) && hasPoints;
                       const pointsSuffix = hasPoints
                         ? ` · ${formatPoints(att.earnedPoints ?? 0)}/${formatPoints(att.maxPoints!)}đ`
                         : '';
@@ -484,17 +669,21 @@ export const StudentExamsTab: React.FC<StudentExamsTabProps> = ({
                         ? 'Chờ chấm'
                         : isTrueFalseView
                           ? `${tfCorrectCount}/${tfTotalCount} ý${pointsSuffix}`
-                          : att.isCorrect
-                            ? 'Đúng'
-                            : 'Sai';
+                          : isAiScored
+                            ? outcome === 'partial'
+                              ? `AI: ${formatPoints(att.earnedPoints ?? 0)}/${formatPoints(att.maxPoints!)}đ · Đạt một phần`
+                              : `AI: ${formatPoints(att.earnedPoints ?? 0)}/${formatPoints(att.maxPoints!)}đ`
+                            : outcome === 'correct'
+                              ? 'Đúng'
+                              : 'Sai';
 
-                      const badgeClass = isPending || isPartial
+                      const badgeClass = isPending || isPartialTf || (isAiScored && outcome === 'partial')
                         ? 'bg-warning/15 text-warning'
                         : isTrueFalseView
                           ? tfCorrectCount === tfTotalCount
                             ? 'bg-success/10 text-success'
                             : 'bg-destructive/10 text-destructive'
-                          : att.isCorrect
+                          : outcome === 'correct'
                             ? 'bg-success/10 text-success'
                             : 'bg-destructive/10 text-destructive';
 
@@ -506,26 +695,59 @@ export const StudentExamsTab: React.FC<StudentExamsTabProps> = ({
                             )
                           : '';
 
+                      const hasEvidence = Boolean(
+                        att.userAnswer?.trim() || (att.proofImages && att.proofImages.length > 0)
+                      );
+                      const actionKey = `${exam.examId}:${qId}`;
+                      const isGradingThis = aiGradingKey === actionKey;
+                      const gradeError = aiErrorByKey[actionKey];
+                      const maxPts = att.maxPoints ?? q?.points ?? 1;
+
                       return (
                         <div
                           key={qId}
                           className="p-3.5 rounded-xl border border-border/60 bg-card space-y-2.5"
                         >
-                          <div className="flex items-center justify-between gap-2">
+                          <div className="flex flex-wrap items-center justify-between gap-2">
                             <span className="text-[11px] font-bold text-muted-foreground">
                               Câu {originalIndex + 1}
                               <span className="font-normal ml-1.5 text-[10px]">({qId})</span>
                             </span>
-                            <span
-                              className={cn(
-                                'text-[10px] font-bold px-2 py-0.5 rounded-md tabular-nums',
-                                isPending || !isTrueFalseView ? 'uppercase' : '',
-                                badgeClass
+                            <div className="flex items-center gap-2">
+                              {isPending && studentId && q && hasEvidence && (
+                                <Button
+                                  type="button"
+                                  size="sm"
+                                  variant="outline"
+                                  disabled={aiGradingKey !== null}
+                                  onClick={() => void handleTeacherAiGrade(exam, qId, q, meta)}
+                                  className="h-6 px-2.5 text-[10px] font-semibold gap-1 rounded-md border-primary/40 text-primary hover:bg-primary/10 cursor-pointer"
+                                >
+                                  <Bot size={12} />
+                                  {isGradingThis
+                                    ? 'Đang chấm AI...'
+                                    : `Chấm bù bằng AI (${formatPoints(maxPts)}đ)`}
+                                </Button>
                               )}
-                            >
-                              {badgeLabel}
-                            </span>
+                              <span
+                                className={cn(
+                                  'text-[10px] font-bold px-2 py-0.5 rounded-md tabular-nums',
+                                  isPending || (!isTrueFalseView && att.gradingMode !== 'ai')
+                                    ? 'uppercase'
+                                    : '',
+                                  badgeClass
+                                )}
+                              >
+                                {badgeLabel}
+                              </span>
+                            </div>
                           </div>
+
+                          {gradeError && (
+                            <p className="text-[11px] font-medium text-destructive bg-destructive/10 border border-destructive/30 rounded-lg px-2.5 py-1.5">
+                              {gradeError}
+                            </p>
+                          )}
 
                           {q ? (
                             <div className="text-xs text-foreground/90 leading-relaxed font-medium bg-muted/30 p-2.5 rounded-lg border border-border/30">
@@ -603,9 +825,11 @@ export const StudentExamsTab: React.FC<StudentExamsTabProps> = ({
                                     'font-semibold leading-relaxed break-words',
                                     isPending
                                       ? 'text-foreground'
-                                      : att.isCorrect
+                                      : outcome === 'correct'
                                         ? 'text-success'
-                                        : 'text-destructive'
+                                        : outcome === 'partial'
+                                          ? 'text-warning'
+                                          : 'text-destructive'
                                   )}
                                 >
                                   <LatexRenderer text={att.userAnswer || '(Không có)'} />
@@ -624,6 +848,118 @@ export const StudentExamsTab: React.FC<StudentExamsTabProps> = ({
                               )}
                             </div>
                           )}
+
+                          {att.aiEvaluation?.summaryFeedback && (() => {
+                            const steps = att.aiEvaluation.stepsEvaluation ?? [];
+                            const missingCount = steps.filter((s) => s.status === 'missing').length;
+                            const wrongStepsCount = steps.filter((s) => s.status === 'incorrect').length;
+                            const isStepsOpen = Boolean(expandedAiSteps[actionKey]);
+                            const stepSummaryParts: string[] = [];
+                            if (missingCount > 0) stepSummaryParts.push(`${missingCount} thiếu`);
+                            if (wrongStepsCount > 0) stepSummaryParts.push(`${wrongStepsCount} sai`);
+                            const stepSummarySuffix =
+                              stepSummaryParts.length > 0 ? ` (${stepSummaryParts.join(', ')})` : '';
+
+                            return (
+                              <div className="rounded-lg border border-primary/20 bg-primary/[0.05] px-3 py-2 text-[11px] leading-relaxed text-foreground/90 space-y-2">
+                                <div>
+                                  <span className="font-bold text-primary mr-1">Nhận xét AI:</span>
+                                  <LatexRenderer text={att.aiEvaluation.summaryFeedback} />
+                                </div>
+
+                                {steps.length > 0 && (
+                                  <div className="border-t border-primary/15 pt-1.5">
+                                    <button
+                                      type="button"
+                                      onClick={() =>
+                                        setExpandedAiSteps((prev) => ({
+                                          ...prev,
+                                          [actionKey]: !prev[actionKey],
+                                        }))
+                                      }
+                                      className="flex items-center gap-1 text-[10px] font-semibold text-primary hover:underline cursor-pointer"
+                                    >
+                                      {isStepsOpen ? (
+                                        <ChevronUp size={13} />
+                                      ) : (
+                                        <ChevronDown size={13} />
+                                      )}
+                                      <span>
+                                        Chi tiết {steps.length} ý chấm điểm{stepSummarySuffix}
+                                      </span>
+                                    </button>
+
+                                    {isStepsOpen && (
+                                      <ul className="mt-2 space-y-1.5">
+                                        {steps.map((step, sIdx) => {
+                                          const statusMeta =
+                                            step.status === 'correct'
+                                              ? {
+                                                  label: 'Đúng',
+                                                  pillClass: 'bg-success/10 text-success',
+                                                  icon: (
+                                                    <CheckCircle2
+                                                      size={13}
+                                                      className="text-success shrink-0 mt-0.5"
+                                                    />
+                                                  ),
+                                                }
+                                              : step.status === 'missing'
+                                                ? {
+                                                    label: 'Thiếu',
+                                                    pillClass: 'bg-warning/15 text-warning',
+                                                    icon: (
+                                                      <AlertTriangle
+                                                        size={13}
+                                                        className="text-warning shrink-0 mt-0.5"
+                                                      />
+                                                    ),
+                                                  }
+                                                : {
+                                                    label: 'Sai',
+                                                    pillClass: 'bg-destructive/10 text-destructive',
+                                                    icon: (
+                                                      <XCircle
+                                                        size={13}
+                                                        className="text-destructive shrink-0 mt-0.5"
+                                                      />
+                                                    ),
+                                                  };
+
+                                          return (
+                                            <li
+                                              key={`${step.stepOrder}-${sIdx}`}
+                                              className="flex items-start gap-2 rounded-md border border-border/50 bg-card/85 px-2.5 py-1.5 text-[11px]"
+                                            >
+                                              {statusMeta.icon}
+                                              <div className="min-w-0 flex-1 space-y-0.5">
+                                                <div className="flex flex-wrap items-center justify-between gap-1.5">
+                                                  <span className="font-semibold text-foreground">
+                                                    {step.title}
+                                                  </span>
+                                                  <span
+                                                    className={cn(
+                                                      'text-[9px] font-bold px-1.5 py-0.5 rounded uppercase',
+                                                      statusMeta.pillClass
+                                                    )}
+                                                  >
+                                                    {statusMeta.label}
+                                                  </span>
+                                                </div>
+                                                <p className="text-[10.5px] text-muted-foreground leading-relaxed">
+                                                  <LatexRenderer text={step.feedback} />
+                                                </p>
+                                              </div>
+                                            </li>
+                                          );
+                                        })}
+                                      </ul>
+                                    )}
+                                  </div>
+                                )}
+                              </div>
+                            );
+                          })()}
                         </div>
                       );
                     })}

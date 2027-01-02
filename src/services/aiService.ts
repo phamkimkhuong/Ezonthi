@@ -64,11 +64,16 @@ const normalizeAiEvaluation = (parsed: any, maxPoints = 10): AiEvaluation => {
     const title = s.title || s.step || s.name || sKeys.find(k => typeof s[k] === 'string' && s[k].length < 50) || `Bước ${idx + 1}`;
     const feedback = s.feedback || s.comment || s.desc || sKeys.find(k => typeof s[k] === 'string' && s[k].length >= 50) || 'Không có nhận xét chi tiết.';
 
+    const status: 'correct' | 'incorrect' | 'missing' = ['correct', 'incorrect', 'missing'].includes(s.status)
+      ? s.status
+      : 'incorrect';
+
     return {
       stepOrder: typeof s.stepOrder === 'number' ? s.stepOrder : (idx + 1),
       title,
-      status: (['correct', 'incorrect', 'missing'].includes(s.status) ? s.status : 'incorrect') as any,
-      studentContent: s.studentContent || '',
+      status,
+      // Bước bị thiếu thì không trích nhầm đoạn văn bản khác trong bài làm
+      studentContent: status === 'missing' ? '' : (typeof s.studentContent === 'string' ? s.studentContent : ''),
       feedback
     };
   });
@@ -77,7 +82,8 @@ const normalizeAiEvaluation = (parsed: any, maxPoints = 10): AiEvaluation => {
   const clampedScore = Math.min(targetScale, Math.max(0, Math.round(rawScore * 100) / 100));
 
   return {
-    isCorrect: typeof parsed.isCorrect === 'boolean' ? parsed.isCorrect : clampedScore >= targetScale * 0.5,
+    // Khóa logic isCorrect theo điểm số thật (>= 50% thang điểm), không tin boolean do LLM tự trả
+    isCorrect: clampedScore >= targetScale * 0.5,
     score: clampedScore,
     summaryFeedback,
     stepsEvaluation
@@ -307,6 +313,7 @@ export const aiService = {
     options?: { maxPoints?: number }
   ): Promise<AiEvaluation> {
     const isMath = question.subjectId === 'math';
+    const isPhysics = question.subjectId === 'physics';
     const isChemistry = question.subjectId === 'chemistry';
     const subjectName = getSubjectName(question.subjectId);
     const targetScale = options?.maxPoints && options.maxPoints > 0 ? options.maxPoints : 10;
@@ -315,17 +322,24 @@ export const aiService = {
       ? `\n[BAREM CHẤM ĐIỂM TỪNG Ý (TỔNG ${targetScale} ĐIỂM)]\n${solution.rubric.map((item, idx) => `- Ý ${idx + 1} (${item.points}đ): ${item.description} (Bằng chứng cần có: ${item.evidence.join('; ')})`).join('\n')}`
       : '';
 
-    const criteria = (isMath || isChemistry)
+    const requiresDiagram = /(vẽ\s+hình|biểu\s+diễn(\s+các)?\s+lực|sơ\s+đồ|phác\s+họa|vẽ\s+đồ\s+thị|minh\s+họa\s+bằng\s+hình)/i.test(question.content);
+    const diagramHint = requiresDiagram && !image
+      ? '\n- Vì đề có yêu cầu vẽ hình / biểu diễn lực / sơ đồ / đồ thị nhưng học sinh chưa đính kèm ảnh, hãy thêm 1 câu nhắc thân thiện trong summaryFeedback: gợi ý học sinh vẽ ra giấy nháp và chụp ảnh đính kèm để được chấm phần hình vẽ.'
+      : '';
+
+    const criteria = (isMath || isPhysics || isChemistry)
       ? `Nhiệm vụ chấm môn ${subjectName} tự luận (thang điểm tối đa: ${targetScale} điểm):
-1. Đọc và phân tích kỹ chữ viết tay hoặc văn bản trong bài làm của học sinh (đọc hiểu công thức toán học, ký hiệu hóa học, ion, phương trình phản ứng từ ảnh hoặc chữ).
+1. Đọc và phân tích kỹ chữ viết tay hoặc văn bản trong bài làm của học sinh (đọc hiểu công thức toán học, vật lí, hóa học, ký hiệu vectơ, ion, phương trình phản ứng từ ảnh hoặc chữ).
 2. So sánh từng ý lập luận của học sinh với hướng dẫn chấm và Barem dưới đây (LƯU Ý QUAN TRỌNG: Học sinh có thể dùng cách giải khác; nếu lập luận khoa học, chính xác bản chất và đi đến đúng kết luận vẫn cho đủ điểm tối đa):
-${solution ? solution.detailedSteps.map(s => `- Bước ${s.order} (${s.title}): ${s.explanation}`).join('\n') : '- Đề bài không có bước giải mẫu cụ thể. Hãy tự phân tích các bước hợp lý.'}${rubricSection}
+${solution && solution.detailedSteps.length > 0 ? solution.detailedSteps.map(s => `- Bước ${s.order} (${s.title}): ${s.explanation}`).join('\n') : '- Đề bài không có bước giải mẫu cụ thể. Hãy tự phân tích các bước hợp lý.'}${rubricSection}
 3. Chỉ ra ý nào đúng (status: 'correct'), ý nào sai/nhầm bản chất/sai công thức (status: 'incorrect'), và ý nào bị thiếu so với barem (status: 'missing').
-4. Đánh giá 'isCorrect' (true khi đạt ít nhất 50% số điểm câu hoặc giải đúng đủ ý chính) và trả về 'score' chính xác trên thang 0 đến ${targetScale} điểm (ví dụ tối đa ${targetScale}).`
+4. Nếu status là 'missing', bắt buộc để 'studentContent' là chuỗi rỗng "" — tuyệt đối không trích nhầm phần văn bản của ý khác.
+5. Trả về 'score' chính xác trên thang 0 đến ${targetScale} điểm và đặt 'isCorrect' = true khi score >= ${Math.round(targetScale * 50) / 100} (từ 50% điểm tối đa trở lên).${diagramHint}`
       : `Nhiệm vụ chấm môn ${subjectName} (thang điểm tối đa: ${targetScale} điểm):
 1. Đọc và phân tích kỹ câu trả lời của học sinh theo yêu cầu đề bài và Barem.${rubricSection}
 2. Đánh giá độ chính xác kiến thức, lập luận, từ khóa hoặc ngữ pháp.
-3. Trả về từng bước đánh giá và điểm 'score' trên thang từ 0 đến ${targetScale} điểm.`;
+3. Nếu status là 'missing', bắt buộc để 'studentContent' là chuỗi rỗng "".
+4. Trả về từng bước đánh giá, 'score' trên thang từ 0 đến ${targetScale} điểm, và đặt 'isCorrect' = true khi score >= ${Math.round(targetScale * 50) / 100}.${diagramHint}`;
 
     const prompt = `Bạn là một giáo viên chấm thi môn ${subjectName} tại Việt Nam, công tâm, chuẩn xác theo Barem Sở GD&ĐT và sẵn sàng công nhận các cách giải khác nếu đúng bản chất.
 Hãy chấm bài làm của học sinh cho câu hỏi sau đây:
@@ -366,7 +380,7 @@ Bạn phải trả về kết quả dưới định dạng JSON chính xác theo
                   type: 'STRING',
                   enum: ['correct', 'incorrect', 'missing']
                 },
-                studentContent: { type: 'STRING', description: 'Nội dung học sinh viết tương ứng với bước này (nếu có)' },
+                studentContent: { type: 'STRING', description: 'Nội dung học sinh viết tương ứng với bước này (để chuỗi rỗng "" nếu status là missing)' },
                 feedback: { type: 'STRING', description: 'Nhận xét chi tiết cho ý/bước này, chỉ rõ lỗi sai hoặc lý do thiếu' }
               },
               required: ['stepOrder', 'title', 'status', 'feedback']
