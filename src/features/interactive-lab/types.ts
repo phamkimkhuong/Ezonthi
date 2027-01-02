@@ -1,4 +1,4 @@
-import type { GradeCode, SubjectCode } from '@/types';
+import type { GradeCode, SubjectCode } from '../../types';
 
 /**
  * Trục kiến thức (MECE — không chồng lấn) của mỗi thẻ trong mini-game:

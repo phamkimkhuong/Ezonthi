@@ -1,7 +1,19 @@
 import { useState } from 'react';
 import { View, Text, ScrollView, TouchableOpacity } from 'react-native';
 import { useRouter } from 'expo-router';
-import { Play, Sparkles, BookOpen, ArrowRight, Bell, Bot, Clock, Award, ChevronRight } from 'lucide-react-native';
+import {
+  Play,
+  BookOpen,
+  ArrowRight,
+  Bell,
+  Bot,
+  Clock,
+  Award,
+  ChevronRight,
+  Gamepad2,
+  Trophy,
+  Layers,
+} from 'lucide-react-native';
 import { StreakBanner } from '../../components/StreakBanner';
 import { ReminderModal } from '../../components/ReminderModal';
 import { CompetencyChart } from '../../components/CompetencyChart';
@@ -9,6 +21,7 @@ import { GradeSelector } from '../../components/GradeSelector';
 import { getSubjectsByGrade } from '../../services/dataService';
 import { getExamsByGrade } from '../../services/examService';
 import { useUserStore, GRADE_OPTIONS } from '../../stores';
+import { THEME_COLORS, getSubjectColor } from '../../constants/theme';
 
 export default function HomeScreen() {
   const router = useRouter();
@@ -16,17 +29,10 @@ export default function HomeScreen() {
   const { user, selectedGrade } = useUserStore();
 
   const currentGradeSubjects = getSubjectsByGrade(selectedGrade);
-  const currentGradeExams = getExamsByGrade(selectedGrade);
-  const activeExams = currentGradeExams;
-  const quickSubject = currentGradeSubjects.find(subject => subject.totalQuestions > 0);
-  const quickTopic = quickSubject?.topics.find(topic => topic.questionCount > 0);
-
-  const activeGradeOption =
-    GRADE_OPTIONS.find((g) => g.id === selectedGrade) || GRADE_OPTIONS[0];
-
-  const handleStartQuickPractice = () => {
-    if (quickTopic) router.push(`/practice/${quickTopic.id}` as any);
-  };
+  const activeExams = getExamsByGrade(selectedGrade);
+  const quickSubject = currentGradeSubjects.find((s) => s.totalQuestions > 0);
+  const quickTopic = quickSubject?.topics.find((t) => t.questionCount > 0);
+  const activeGradeOption = GRADE_OPTIONS.find((g) => g.id === selectedGrade) || GRADE_OPTIONS[0];
 
   const greetingName = user?.displayName
     ? user.displayName
@@ -35,234 +41,233 @@ export default function HomeScreen() {
     : 'bạn';
 
   return (
-    <ScrollView className="flex-1 bg-slate-950 px-4 py-3" showsVerticalScrollIndicator={false}>
-      {/* Header Greeting */}
+    <ScrollView className="flex-1 bg-background px-4 py-3" showsVerticalScrollIndicator={false}>
+      {/* Greeting */}
       <View className="flex-row items-center justify-between mb-2">
         <TouchableOpacity
           onPress={() => !user && router.push('/auth')}
           activeOpacity={0.8}
-          className="flex-1 mr-2"
+          className="flex-1 mr-3"
         >
-          <Text className="text-2xl font-black text-white" numberOfLines={1}>
-            Chào {greetingName}! 👋
+          <Text className="text-2xl font-bold text-foreground font-reading-bold" numberOfLines={1}>
+            Chào {greetingName}
           </Text>
-          <Text className="text-sm text-slate-400">
-            {user ? 'Sẵn sàng bứt phá mục tiêu hôm nay?' : 'Nhấn để đăng nhập và đồng bộ tiến độ'}
+          <Text className="text-xs text-muted-foreground mt-0.5">
+            {user
+              ? 'Sẵn sàng hoàn thành mục tiêu học tập hôm nay?'
+              : 'Nhấn để đăng nhập và đồng bộ tiến độ với web'}
           </Text>
         </TouchableOpacity>
         <TouchableOpacity
           onPress={() => setReminderModalVisible(true)}
-          activeOpacity={0.7}
-          className="p-3 bg-slate-800/80 rounded-2xl border border-slate-700 relative"
+          accessibilityLabel="Cài đặt giờ nhắc học"
+          activeOpacity={0.75}
+          className="w-10 h-10 bg-card rounded-xl border border-border items-center justify-center"
         >
-          <Bell size={20} color="#818cf8" />
-          <View className="absolute top-2 right-2 w-2.5 h-2.5 bg-amber-400 rounded-full" />
+          <Bell size={18} color={THEME_COLORS.primary} />
         </TouchableOpacity>
       </View>
 
-      {/* Streak & XP Banner */}
       <StreakBanner onPressReminder={() => setReminderModalVisible(true)} />
 
-      {/* Grade Selector Switcher */}
       <View className="my-1.5">
         <GradeSelector />
       </View>
 
-      {/* AI Tutor Quick Access Banner */}
-      <TouchableOpacity
-        onPress={() => router.push('/ai-chat')}
-        activeOpacity={0.8}
-        className="bg-indigo-950/70 border border-indigo-500/40 rounded-3xl p-4 my-2 flex-row items-center justify-between shadow-lg"
-      >
-        <View className="flex-row items-center space-x-3 gap-3 flex-1">
-          <View className="w-12 h-12 rounded-2xl bg-indigo-600 items-center justify-center shadow-md shadow-indigo-600/40">
-            <Bot size={26} color="#FFFFFF" />
-          </View>
-          <View className="flex-1">
-            <View className="flex-row items-center space-x-1.5 gap-1.5">
-              <Text className="text-sm font-bold text-white">Thầy EZ (AI Gia Sư)</Text>
-              <View className="bg-emerald-500/20 px-1.5 py-0.2 rounded">
-                <Text className="text-[10px] font-bold text-emerald-400">24/7</Text>
-              </View>
-            </View>
-            <Text className="text-xs text-indigo-200 mt-0.5" numberOfLines={1}>
-              Hỏi đáp phương pháp giải Socratic & lý thuyết
-            </Text>
-          </View>
-        </View>
-        <View className="bg-indigo-600/30 p-2 rounded-xl">
-          <ChevronRight size={18} color="#A5B4FC" />
-        </View>
-      </TouchableOpacity>
-
-      {/* Interactive English Vocabulary Banner: only the grade 10 bank is available. */}
-      {selectedGrade === 'grade10' && <TouchableOpacity
-        onPress={() => router.push('/vocabulary' as any)}
-        activeOpacity={0.8}
-        className="bg-slate-900 border border-indigo-500/40 rounded-3xl p-4 my-2 flex-row items-center justify-between shadow-lg"
-      >
-        <View className="flex-row items-center space-x-3 gap-3 flex-1">
-          <View className="w-12 h-12 rounded-2xl bg-amber-500/20 border border-amber-500/30 items-center justify-center">
-            <Text className="text-2xl">🃏</Text>
-          </View>
-          <View className="flex-1">
-            <View className="flex-row items-center space-x-1.5 gap-1.5">
-              <Text className="text-sm font-bold text-white">
-                Luyện Từ Vựng SGK 10
-              </Text>
-              <View className="bg-amber-500/20 px-1.5 py-0.5 rounded border border-amber-500/30">
-                <Text className="text-[9px] font-black text-amber-300">FLASHCARD 3D</Text>
-              </View>
-            </View>
-            <Text className="text-xs text-slate-300 mt-0.5" numberOfLines={1}>
-              10 Units Tiếng Anh 10 Global Success • Quiz phản xạ • Gõ từ
-            </Text>
-          </View>
-        </View>
-        <View className="bg-slate-800 p-2 rounded-xl">
-          <ChevronRight size={18} color="#94A3B8" />
-        </View>
-      </TouchableOpacity>}
-
-      {/* Quick Start Daily Quest Card */}
-      <View className="bg-gradient-to-r from-indigo-900/60 to-purple-900/40 border border-indigo-500/40 rounded-3xl p-5 my-2 shadow-xl">
-        <View className="flex-row items-center space-x-2 gap-2 mb-2">
-          <Sparkles size={18} color="#818cf8" />
-          <Text className="text-xs uppercase tracking-wider font-bold text-indigo-300">
-            {quickTopic ? 'Luyện tập chuyên đề' : 'Nội dung đang được bổ sung'}
-          </Text>
-        </View>
-
-        <Text className="text-xl font-bold text-white mb-1">
-          {quickTopic ? `Luyện ${quickTopic.questionCount} câu trắc nghiệm` : 'Chưa mở luyện tập lớp này'}
+      {/* Primary Action Card */}
+      <View className="bg-card border border-border rounded-2xl p-4 my-2.5">
+        <Text className="text-[11px] uppercase tracking-wider font-semibold text-primary mb-1">
+          {quickTopic ? 'Nhiệm vụ gợi ý' : 'Khám phá lộ trình R2'}
         </Text>
-        <Text className="text-xs text-slate-300 mb-4 leading-relaxed">
+        <Text className="text-lg font-bold text-foreground mb-1 font-reading-bold">
+          {quickTopic ? quickTopic.title : `Mở lộ trình ${activeGradeOption.shortLabel}`}
+        </Text>
+        <Text className="text-xs text-muted-foreground mb-3.5 leading-relaxed">
           {quickTopic
-            ? `${quickSubject?.name} (${activeGradeOption.shortLabel}) • ${quickTopic.title}. Điểm XP được tính theo kết quả từng câu.`
-            : `Các chuyên đề ${activeGradeOption.shortLabel} sẽ được mở khi có câu hỏi phù hợp. Bạn có thể chọn lớp khác để học.`}
+            ? `${quickSubject?.name} · ${quickTopic.questionCount} câu luyện nhanh.`
+            : 'Xem lý thuyết, công thức trọng tâm và đề thi thật các trường trên tab Môn học.'}
         </Text>
+        <TouchableOpacity
+          onPress={() =>
+            quickTopic
+              ? router.push(`/practice/${quickTopic.id}` as any)
+              : router.push('/(tabs)/subjects')
+          }
+          activeOpacity={0.85}
+          className="bg-primary py-3 px-4 rounded-xl flex-row items-center justify-center gap-2"
+        >
+          <Play size={16} color={THEME_COLORS.primaryForeground} fill={THEME_COLORS.primaryForeground} />
+          <Text className="text-primary-foreground font-semibold text-sm">
+            {quickTopic ? 'Bắt đầu luyện ngay' : 'Mở Lộ trình & Đề thi'}
+          </Text>
+        </TouchableOpacity>
+      </View>
+
+      {/* Quick Shortcuts Row: Chơi mà học + AI Tutor */}
+      <View className="flex-row gap-2.5 my-1">
+        <TouchableOpacity
+          onPress={() => router.push('/(tabs)/play' as any)}
+          activeOpacity={0.8}
+          className="flex-1 bg-card border border-border rounded-2xl p-3.5"
+        >
+          <View className="w-9 h-9 rounded-xl bg-success/10 items-center justify-center mb-2">
+            <Gamepad2 size={19} color={THEME_COLORS.success} />
+          </View>
+          <Text className="text-sm font-bold text-foreground">Chơi mà học</Text>
+          <Text className="text-[11px] text-muted-foreground mt-0.5">
+            Ghép cặp, Đúng/Sai, Phân loại
+          </Text>
+        </TouchableOpacity>
 
         <TouchableOpacity
-          onPress={handleStartQuickPractice}
-          disabled={!quickTopic}
-          accessibilityState={{ disabled: !quickTopic }}
+          onPress={() => router.push('/ai-chat')}
           activeOpacity={0.8}
-          className="bg-indigo-600 hover:bg-indigo-500 p-4 rounded-2xl flex-row items-center justify-center space-x-2 gap-2 shadow-lg shadow-indigo-600/30"
+          className="flex-1 bg-card border border-border rounded-2xl p-3.5"
         >
-          <Play size={20} color="#ffffff" fill="#ffffff" />
-          <Text className="text-white font-bold text-base">{quickTopic ? 'Bắt đầu học ngay 🚀' : 'Đang bổ sung câu hỏi'}</Text>
+          <View className="w-9 h-9 rounded-xl bg-primary/10 items-center justify-center mb-2">
+            <Bot size={19} color={THEME_COLORS.primary} />
+          </View>
+          <Text className="text-sm font-bold text-foreground">Thầy EZ</Text>
+          <Text className="text-[11px] text-muted-foreground mt-0.5">
+            Hỏi phương pháp Socratic
+          </Text>
         </TouchableOpacity>
       </View>
 
-      {/* Mock Exam Section */}
-      <View className="mt-4 mb-2 flex-row items-center justify-between">
-        <View className="flex-row items-center space-x-2 gap-2">
-          <Award size={18} color="#F59E0B" />
-          <Text className="text-lg font-bold text-white">
-            {selectedGrade === 'grade9'
-              ? 'Phòng Thi Thử Tuyển Sinh Vào 10'
-              : selectedGrade === 'grade11'
-              ? 'Phòng Khảo Sát Năng Lực 11'
-              : 'Phòng Thi Khảo Sát 10'}
+      {/* English 10 Vocabulary Card */}
+      {selectedGrade === 'grade10' && (
+        <TouchableOpacity
+          onPress={() => router.push('/vocabulary' as any)}
+          activeOpacity={0.8}
+          className="bg-card border border-border rounded-2xl p-3.5 mt-2.5 flex-row items-center gap-3"
+        >
+          <View className="w-10 h-10 rounded-xl bg-accent items-center justify-center border border-accent-foreground/20">
+            <Layers size={18} color={THEME_COLORS.brandAction} />
+          </View>
+          <View className="flex-1">
+            <Text className="text-sm font-bold text-foreground">Từ vựng Tiếng Anh 10</Text>
+            <Text className="text-xs text-muted-foreground">10 Units · Flashcard · Quiz · Chính tả</Text>
+          </View>
+          <ChevronRight size={18} color={THEME_COLORS.textMuted} />
+        </TouchableOpacity>
+      )}
+
+      {/* Mock Exams Horizontal List */}
+      <View className="mt-5 mb-2 flex-row items-center justify-between">
+        <View className="flex-row items-center gap-1.5">
+          <Award size={17} color={THEME_COLORS.warning} />
+          <Text className="text-base font-bold text-foreground font-reading-bold">
+            Đề luyện nhanh
           </Text>
         </View>
-        <Text className="text-xs text-slate-400">{activeExams.length > 0 ? 'Có đồng hồ làm bài' : 'Đang bổ sung'}</Text>
-      </View>
-
-      {activeExams.length === 0 && (
-        <View className="bg-slate-900 border border-slate-800 rounded-2xl p-4 my-2">
-          <Text className="text-sm text-slate-300">Chưa có đề thi phù hợp cho {activeGradeOption.shortLabel}. Đề sẽ được mở sau khi bổ sung nội dung.</Text>
-        </View>
-      )}
-      <ScrollView horizontal showsHorizontalScrollIndicator={false} className="flex-row -mx-1 mb-2">
-        {activeExams.map((exam) => (
-          <TouchableOpacity
-            key={exam.id}
-            onPress={() => router.push(`/exam/${exam.id}` as any)}
-            activeOpacity={0.75}
-            className="w-64 bg-slate-900/90 border border-slate-800 p-4 rounded-3xl mx-1.5 shadow-lg"
-          >
-            <View className="flex-row items-center justify-between mb-2">
-              <View className="bg-amber-500/20 px-2 py-0.5 rounded-full border border-amber-500/30">
-                <Text className="text-[10px] font-bold text-amber-300">{exam.subjectName}</Text>
-              </View>
-              <View className="flex-row items-center space-x-1 gap-1">
-                <Clock size={12} color="#94A3B8" />
-                <Text className="text-[11px] font-mono text-slate-400 font-medium">
-                  {exam.durationMinutes} phút
-                </Text>
-              </View>
-            </View>
-
-            <Text className="text-sm font-bold text-white mb-1.5" numberOfLines={2}>
-              {exam.title}
-            </Text>
-
-            <Text className="text-[11px] text-slate-400 mb-3" numberOfLines={2}>
-              {exam.description}
-            </Text>
-
-            <View className="flex-row items-center justify-between pt-2 border-t border-slate-800">
-              <Text className="text-[11px] text-slate-400">
-                {exam.questions.length} câu hỏi trắc nghiệm
-              </Text>
-              <View className="bg-indigo-600 px-3 py-1 rounded-xl">
-                <Text className="text-[11px] font-bold text-white">Vào thi →</Text>
-              </View>
-            </View>
-          </TouchableOpacity>
-        ))}
-      </ScrollView>
-
-      {/* Competency Chart (Đánh Giá Năng Lực Học Tập) */}
-      <CompetencyChart />
-
-      {/* Subjects Overview */}
-      <View className="mt-4 mb-2 flex-row items-center justify-between">
-        <Text className="text-lg font-bold text-white">Môn Học {activeGradeOption.label}</Text>
         <TouchableOpacity onPress={() => router.push('/(tabs)/subjects')}>
-          <Text className="text-xs font-semibold text-indigo-400">Xem tất cả →</Text>
+          <Text className="text-xs font-semibold text-primary">Kho 233 đề R2 →</Text>
         </TouchableOpacity>
       </View>
 
-      <View className="space-y-3 gap-3 mb-8">
-        {currentGradeSubjects.map((subject) => (
-          <TouchableOpacity
-            key={subject.id}
-            onPress={() => router.push('/(tabs)/subjects')}
-            activeOpacity={0.7}
-            className="bg-slate-900/80 border border-slate-800 p-4 rounded-2xl flex-row items-center justify-between"
-          >
-            <View className="flex-row items-center space-x-3.5 gap-3.5">
-              <View
-                style={{ backgroundColor: `${subject.color}25`, borderColor: `${subject.color}50` }}
-                className="w-12 h-12 rounded-2xl items-center justify-center border"
-              >
-                <BookOpen size={22} color={subject.color} />
-              </View>
-
-              <View>
-                <View className="flex-row items-center space-x-2 gap-2">
-                  <Text className="font-bold text-base text-white">{subject.name}</Text>
-                  <Text
-                    style={{ color: subject.color, backgroundColor: `${subject.color}15` }}
-                    className="text-[10px] font-bold px-2 py-0.5 rounded-full"
-                  >
-                    {subject.badge}
+      {activeExams.length === 0 ? (
+        <View className="bg-card border border-border rounded-2xl p-4 my-1">
+          <Text className="text-xs text-muted-foreground leading-relaxed">
+            Chưa có đề luyện nhanh offline cho {activeGradeOption.shortLabel}. Bạn có thể mở mục Đề thi R2 trong tab Môn học.
+          </Text>
+        </View>
+      ) : (
+        <ScrollView horizontal showsHorizontalScrollIndicator={false} className="flex-row -mx-1 mb-2">
+          {activeExams.map((exam) => (
+            <TouchableOpacity
+              key={exam.id}
+              onPress={() => router.push(`/exam/${exam.id}` as any)}
+              activeOpacity={0.8}
+              className="w-60 bg-card border border-border p-4 rounded-2xl mx-1"
+            >
+              <View className="flex-row items-center justify-between mb-2">
+                <View className="bg-muted px-2 py-0.5 rounded-full">
+                  <Text className="text-[11px] font-semibold text-foreground">
+                    {exam.subjectName}
                   </Text>
                 </View>
-                <Text className="text-xs text-slate-400 mt-0.5">
-                  {subject.totalQuestions} câu hỏi hiện có • {subject.totalQuestions > 0 ? `${subject.topics.length} chuyên đề` : 'Đang bổ sung'}
-                </Text>
+                <View className="flex-row items-center gap-1">
+                  <Clock size={12} color={THEME_COLORS.textMuted} />
+                  <Text className="text-[11px] text-muted-foreground font-medium">
+                    {exam.durationMinutes}p
+                  </Text>
+                </View>
               </View>
-            </View>
+              <Text className="text-sm font-bold text-foreground mb-1" numberOfLines={2}>
+                {exam.title}
+              </Text>
+              <Text className="text-xs text-muted-foreground">
+                {exam.questions.length} câu hỏi
+              </Text>
+            </TouchableOpacity>
+          ))}
+        </ScrollView>
+      )}
 
-            <ArrowRight size={18} color="#64748b" />
-          </TouchableOpacity>
-        ))}
-      </View>
+      {/* Competency Chart */}
+      <CompetencyChart />
 
-      {/* Reminder Setting Modal */}
+      {/* Rank Shortcut */}
+      <TouchableOpacity
+        onPress={() => router.push('/(tabs)/rank' as any)}
+        activeOpacity={0.8}
+        className="bg-card border border-border rounded-2xl p-3.5 mb-4 flex-row items-center gap-3"
+      >
+        <View className="w-10 h-10 rounded-xl bg-warning/10 items-center justify-center">
+          <Trophy size={18} color={THEME_COLORS.warning} />
+        </View>
+        <View className="flex-1">
+          <Text className="text-sm font-bold text-foreground">Bảng xếp hạng thi đua</Text>
+          <Text className="text-xs text-muted-foreground">Xem Top 20 toàn hệ thống</Text>
+        </View>
+        <ChevronRight size={18} color={THEME_COLORS.textMuted} />
+      </TouchableOpacity>
+
+      {/* Local Subjects Summary */}
+      {currentGradeSubjects.length > 0 && (
+        <>
+          <View className="mt-1 mb-2 flex-row items-center justify-between">
+            <Text className="text-base font-bold text-foreground font-reading-bold">
+              Môn luyện nhanh
+            </Text>
+            <TouchableOpacity onPress={() => router.push('/(tabs)/subjects')}>
+              <Text className="text-xs font-semibold text-primary">Xem tất cả →</Text>
+            </TouchableOpacity>
+          </View>
+          <View className="gap-2.5 mb-8">
+            {currentGradeSubjects.map((subject) => {
+              const color = getSubjectColor(subject.id);
+              return (
+                <TouchableOpacity
+                  key={subject.id}
+                  onPress={() => router.push('/(tabs)/subjects')}
+                  activeOpacity={0.75}
+                  className="bg-card border border-border p-3.5 rounded-2xl flex-row items-center justify-between"
+                >
+                  <View className="flex-row items-center gap-3 flex-1">
+                    <View
+                      style={{ backgroundColor: `${color}15` }}
+                      className="w-10 h-10 rounded-xl items-center justify-center"
+                    >
+                      <BookOpen size={19} color={color} />
+                    </View>
+                    <View className="flex-1">
+                      <Text className="font-bold text-sm text-foreground">{subject.name}</Text>
+                      <Text className="text-xs text-muted-foreground mt-0.5">
+                        {subject.totalQuestions > 0
+                          ? `${subject.totalQuestions} câu · ${subject.topics.length} chuyên đề`
+                          : 'Đang bổ sung câu hỏi nhanh'}
+                      </Text>
+                    </View>
+                  </View>
+                  <ArrowRight size={17} color={THEME_COLORS.textMuted} />
+                </TouchableOpacity>
+              );
+            })}
+          </View>
+        </>
+      )}
+
       <ReminderModal
         visible={reminderModalVisible}
         onClose={() => setReminderModalVisible(false)}

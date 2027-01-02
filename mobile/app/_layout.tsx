@@ -4,6 +4,16 @@ import { Stack, router } from 'expo-router';
 import { StatusBar } from 'expo-status-bar';
 import { SafeAreaProvider } from 'react-native-safe-area-context';
 import * as Notifications from 'expo-notifications';
+import * as SplashScreen from 'expo-splash-screen';
+import { useFonts } from 'expo-font';
+import { IBMPlexSans_400Regular } from '@expo-google-fonts/ibm-plex-sans/400Regular';
+import { IBMPlexSans_500Medium } from '@expo-google-fonts/ibm-plex-sans/500Medium';
+import { IBMPlexSans_600SemiBold } from '@expo-google-fonts/ibm-plex-sans/600SemiBold';
+import { IBMPlexSans_700Bold } from '@expo-google-fonts/ibm-plex-sans/700Bold';
+import { SourceSerif4_400Regular } from '@expo-google-fonts/source-serif-4/400Regular';
+import { SourceSerif4_500Medium } from '@expo-google-fonts/source-serif-4/500Medium';
+import { SourceSerif4_600SemiBold } from '@expo-google-fonts/source-serif-4/600SemiBold';
+import { SourceSerif4_700Bold } from '@expo-google-fonts/source-serif-4/700Bold';
 import { onAuthStateChanged } from 'firebase/auth';
 import { auth } from '../services/firebase';
 import { Sentry } from '../services/sentry';
@@ -11,35 +21,73 @@ import { NotificationService } from '../services/notificationService';
 import { useUserStore } from '../stores';
 import { useNetworkStatus } from '../hooks';
 import { OfflineBanner } from '../components/OfflineBanner';
+import { THEME_COLORS, THEME_FONTS } from '../constants/theme';
 import '../global.css';
 
 import { CloudSyncService } from '../services/cloudSyncService';
 import { waitForLearningHydration } from '../stores/useUserStore';
 import { VocabularyService } from '../services/vocabularyService';
 
+void SplashScreen.preventAutoHideAsync().catch(() => {});
+
 function RootLayout() {
   const [authReady, setAuthReady] = useState(false);
   const { isConnected, isInternetReachable } = useNetworkStatus();
-  const { reminderHour, reminderMinute, reminderEnabled, streak, setUser, isHydrated, activeScope } = useUserStore();
+  const { reminderHour, reminderMinute, reminderEnabled, streak, setUser, isHydrated, activeScope } =
+    useUserStore();
+
+  const [fontsLoaded, fontError] = useFonts({
+    IBMPlexSans_400Regular,
+    IBMPlexSans_500Medium,
+    IBMPlexSans_600SemiBold,
+    IBMPlexSans_700Bold,
+    SourceSerif4_400Regular,
+    SourceSerif4_500Medium,
+    SourceSerif4_600SemiBold,
+    SourceSerif4_700Bold,
+  });
+
+  const fontsReady = fontsLoaded || Boolean(fontError);
+
+  useEffect(() => {
+    if (fontsReady && isHydrated && authReady) {
+      void SplashScreen.hideAsync().catch(() => {});
+    }
+  }, [fontsReady, isHydrated, authReady]);
 
   useEffect(() => {
     let revision = 0;
-    const unsubscribeAuth = onAuthStateChanged(auth, firebaseUser => {
+    const unsubscribeAuth = onAuthStateChanged(auth, (firebaseUser) => {
       const current = ++revision;
       void (async () => {
         await waitForLearningHydration();
-        try { await VocabularyService.migrateLegacyProgress(); }
-        catch (error) { console.warn('Chưa chuyển được dữ liệu từ vựng cũ:', error); }
+        try {
+          await VocabularyService.migrateLegacyProgress();
+        } catch (error) {
+          console.warn('Chưa chuyển được dữ liệu từ vựng cũ:', error);
+        }
         if (current !== revision) return;
-        setUser(firebaseUser ? {
-          uid: firebaseUser.uid, email: firebaseUser.email,
-          displayName: firebaseUser.displayName || firebaseUser.email?.split('@')[0] || null,
-          photoURL: firebaseUser.photoURL, isAnonymous: firebaseUser.isAnonymous,
-        } : null);
+        setUser(
+          firebaseUser
+            ? {
+                uid: firebaseUser.uid,
+                email: firebaseUser.email,
+                displayName: firebaseUser.displayName || firebaseUser.email?.split('@')[0] || null,
+                photoURL: firebaseUser.photoURL,
+                isAnonymous: firebaseUser.isAnonymous,
+              }
+            : null
+        );
         setAuthReady(true);
-      })().catch(error => { console.warn('Khởi tạo dữ liệu tài khoản chưa hoàn tất:', error); setAuthReady(true); });
+      })().catch((error) => {
+        console.warn('Khởi tạo dữ liệu tài khoản chưa hoàn tất:', error);
+        setAuthReady(true);
+      });
     });
-    return () => { revision++; unsubscribeAuth(); };
+    return () => {
+      revision++;
+      unsubscribeAuth();
+    };
   }, [setUser]);
 
   useEffect(() => {
@@ -47,25 +95,34 @@ function RootLayout() {
     let debounce: ReturnType<typeof setTimeout> | undefined;
     const schedule = () => {
       if (debounce) clearTimeout(debounce);
-      debounce = setTimeout(() => { void CloudSyncService.syncToCloud(); }, 750);
+      debounce = setTimeout(() => {
+        void CloudSyncService.syncToCloud();
+      }, 750);
     };
     const unsubscribe = useUserStore.subscribe((state, previous) => {
-      if (state.activeScope !== previous.activeScope || state.attempts !== previous.attempts) schedule();
+      if (state.activeScope !== previous.activeScope || state.attempts !== previous.attempts) {
+        schedule();
+      }
     });
-    const foreground = AppState.addEventListener('change', state => { if (state === 'active') schedule(); });
+    const foreground = AppState.addEventListener('change', (state) => {
+      if (state === 'active') schedule();
+    });
     const retry = setInterval(schedule, 30_000);
     schedule();
-    return () => { unsubscribe(); foreground.remove(); clearInterval(retry); if (debounce) clearTimeout(debounce); };
+    return () => {
+      unsubscribe();
+      foreground.remove();
+      clearInterval(retry);
+      if (debounce) clearTimeout(debounce);
+    };
   }, [isConnected, isInternetReachable, isHydrated]);
 
   useEffect(() => {
-    // Xin quyền và đặt lịch thông báo hàng ngày khi mở app
     if (reminderEnabled) {
       NotificationService.scheduleDailyReminder(reminderHour, reminderMinute, streak);
     }
 
-    // Lắng nghe khi học sinh bấm vào thông báo để mở thẳng màn hình
-    const subscription = Notifications.addNotificationResponseReceivedListener(response => {
+    const subscription = Notifications.addNotificationResponseReceivedListener((response) => {
       const screen = response.notification.request.content.data?.screen;
       if (screen) {
         router.push(screen as any);
@@ -75,24 +132,48 @@ function RootLayout() {
     return () => subscription.remove();
   }, [reminderHour, reminderMinute, reminderEnabled, streak]);
 
-  if (!isHydrated || !authReady) {
-    return <SafeAreaProvider><OfflineBanner /><View className="flex-1 bg-slate-950 items-center justify-center"><Text className="text-slate-300">Đang khôi phục dữ liệu tài khoản…</Text></View></SafeAreaProvider>;
+  if (!fontsReady || !isHydrated || !authReady) {
+    return (
+      <SafeAreaProvider>
+        <StatusBar style="dark" />
+        <OfflineBanner />
+        <View
+          style={{ backgroundColor: THEME_COLORS.background }}
+          className="flex-1 items-center justify-center px-6"
+        >
+          <Text
+            style={{
+              color: THEME_COLORS.textSecondary,
+              fontFamily: fontsReady ? THEME_FONTS.sansMedium : undefined,
+            }}
+            className="text-sm"
+          >
+            Đang khôi phục dữ liệu học tập…
+          </Text>
+        </View>
+      </SafeAreaProvider>
+    );
   }
+
   return (
     <SafeAreaProvider>
-      <StatusBar style="light" />
+      <StatusBar style="dark" />
       <OfflineBanner />
-      <Stack key={activeScope}
+      <Stack
+        key={activeScope}
         screenOptions={{
           headerStyle: {
-            backgroundColor: '#0f172a',
+            backgroundColor: THEME_COLORS.card,
           },
-          headerTintColor: '#ffffff',
+          headerShadowVisible: true,
+          headerTintColor: THEME_COLORS.textPrimary,
           headerTitleStyle: {
-            fontWeight: 'bold',
+            fontFamily: THEME_FONTS.sansBold,
+            fontSize: 16,
+            color: THEME_COLORS.textPrimary,
           },
           contentStyle: {
-            backgroundColor: '#0f172a',
+            backgroundColor: THEME_COLORS.background,
           },
         }}
       >
@@ -100,7 +181,7 @@ function RootLayout() {
         <Stack.Screen
           name="practice/[topicId]"
           options={{
-            title: 'Luyện Tập Trắc Nghiệm',
+            title: 'Luyện tập trắc nghiệm',
             headerBackTitle: 'Quay lại',
           }}
         />
@@ -120,6 +201,31 @@ function RootLayout() {
         />
         <Stack.Screen
           name="exam/[examId]"
+          options={{
+            headerShown: false,
+          }}
+        />
+        <Stack.Screen
+          name="vocabulary/index"
+          options={{
+            headerShown: false,
+          }}
+        />
+        <Stack.Screen
+          name="vocabulary/[unitId]"
+          options={{
+            headerShown: false,
+          }}
+        />
+        <Stack.Screen
+          name="roadmap/[grade]/[subject]/[qtId]"
+          options={{
+            title: 'Lý thuyết & Dạng bài',
+            headerBackTitle: 'Quay lại',
+          }}
+        />
+        <Stack.Screen
+          name="r2-exam/[grade]/[subject]/[examId]"
           options={{
             headerShown: false,
           }}

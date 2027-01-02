@@ -43,7 +43,7 @@ export const SUBJECTS_GRADE_9: SubjectItem[] = ([
     name: 'Toán 9 (Vào 10)',
     grade: 9,
     icon: 'Calculator',
-    color: '#6366f1',
+    color: '#1d4ed8',
     badge: 'Tuyển sinh',
     totalQuestions: 0,
     topics: [
@@ -60,7 +60,7 @@ export const SUBJECTS_GRADE_9: SubjectItem[] = ([
     name: 'Tiếng Anh 9 (Vào 10)',
     grade: 9,
     icon: 'Languages',
-    color: '#10b981',
+    color: '#c2410c',
     badge: 'Bắt buộc',
     totalQuestions: 0,
     topics: [
@@ -80,7 +80,7 @@ export const SUBJECTS_GRADE_10: SubjectItem[] = ([
     name: 'Toán Học 10',
     grade: 10,
     icon: 'Calculator',
-    color: '#6366f1',
+    color: '#1d4ed8',
     badge: 'Cốt lõi',
     totalQuestions: 0,
     topics: [
@@ -99,7 +99,7 @@ export const SUBJECTS_GRADE_10: SubjectItem[] = ([
     name: 'Vật Lý 10',
     grade: 10,
     icon: 'Atom',
-    color: '#06b6d4',
+    color: '#0e7490',
     badge: 'STEM',
     totalQuestions: 0,
     topics: [
@@ -116,7 +116,7 @@ export const SUBJECTS_GRADE_10: SubjectItem[] = ([
     name: 'Hóa Học 10',
     grade: 10,
     icon: 'FlaskConical',
-    color: '#10b981',
+    color: '#0f766e',
     badge: 'Ứng dụng',
     totalQuestions: 0,
     topics: [
@@ -133,7 +133,7 @@ export const SUBJECTS_GRADE_10: SubjectItem[] = ([
     name: 'Sinh Học 10',
     grade: 10,
     icon: 'Dna',
-    color: '#ec4899',
+    color: '#15803d',
     badge: 'Tự nhiên',
     totalQuestions: 0,
     topics: [
@@ -148,7 +148,7 @@ export const SUBJECTS_GRADE_10: SubjectItem[] = ([
     name: 'Tiếng Anh 10',
     grade: 10,
     icon: 'Languages',
-    color: '#f59e0b',
+    color: '#c2410c',
     badge: 'Hội nhập',
     totalQuestions: 0,
     topics: [
@@ -163,7 +163,7 @@ export const SUBJECTS_GRADE_10: SubjectItem[] = ([
     name: 'Lịch Sử 10',
     grade: 10,
     icon: 'Landmark',
-    color: '#8b5cf6',
+    color: '#a16207',
     badge: 'Xã hội',
     totalQuestions: 0,
     topics: [
@@ -184,7 +184,7 @@ export const SUBJECTS_GRADE_11: SubjectItem[] = ([
     name: 'Toán Học 11',
     grade: 11,
     icon: 'Calculator',
-    color: '#6366f1',
+    color: '#1d4ed8',
     badge: 'Cốt lõi',
     totalQuestions: 0,
     topics: [
@@ -201,7 +201,7 @@ export const SUBJECTS_GRADE_11: SubjectItem[] = ([
     name: 'Vật Lý 11',
     grade: 11,
     icon: 'Atom',
-    color: '#06b6d4',
+    color: '#0e7490',
     badge: 'STEM',
     totalQuestions: 0,
     topics: [
@@ -216,7 +216,7 @@ export const SUBJECTS_GRADE_11: SubjectItem[] = ([
     name: 'Hóa Học 11',
     grade: 11,
     icon: 'FlaskConical',
-    color: '#10b981',
+    color: '#0f766e',
     badge: 'Ứng dụng',
     totalQuestions: 0,
     topics: [
@@ -231,7 +231,7 @@ export const SUBJECTS_GRADE_11: SubjectItem[] = ([
     name: 'Tiếng Anh 11',
     grade: 11,
     icon: 'Languages',
-    color: '#f59e0b',
+    color: '#c2410c',
     badge: 'Hội nhập',
     totalQuestions: 0,
     topics: [
@@ -246,6 +246,7 @@ export const SUBJECTS_BY_GRADE: Record<GradeId, SubjectItem[]> = {
   grade9: SUBJECTS_GRADE_9,
   grade10: SUBJECTS_GRADE_10,
   grade11: SUBJECTS_GRADE_11,
+  grade12: [],
 };
 
 export function getSubjectsByGrade(grade: GradeId = 'grade9'): SubjectItem[] {

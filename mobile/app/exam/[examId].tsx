@@ -182,11 +182,11 @@ export default function ExamDetailScreen() {
 
   if (!exam) {
     return (
-      <SafeAreaView className="flex-1 bg-slate-900 items-center justify-center">
-        <Text className="text-white text-base">Đề thi chưa có nội dung phù hợp hoặc không tồn tại.</Text>
+      <SafeAreaView className="flex-1 bg-card items-center justify-center">
+        <Text className="text-foreground text-base">Đề thi chưa có nội dung phù hợp hoặc không tồn tại.</Text>
         <TouchableOpacity
           onPress={() => router.back()}
-          className="mt-4 bg-indigo-600 px-5 py-2.5 rounded-xl"
+          className="mt-4 bg-primary px-5 py-2.5 rounded-xl"
         >
           <Text className="text-white font-bold">Quay lại</Text>
         </TouchableOpacity>
@@ -198,23 +198,23 @@ export default function ExamDetailScreen() {
   const isTimeCritical = timeLeft < 300; // Còn dưới 5 phút
 
   return (
-    <SafeAreaView className="flex-1 bg-slate-950">
-      <StatusBar barStyle="light-content" />
+    <SafeAreaView className="flex-1 bg-background">
+      <StatusBar barStyle="dark-content" />
 
       {/* Top Header */}
-      <View className="bg-slate-900/90 border-b border-slate-800 px-4 py-3 flex-row items-center justify-between">
+      <View className="bg-card border-b border-border px-4 py-3 flex-row items-center justify-between">
         <TouchableOpacity
           onPress={handleExit}
-          className="w-9 h-9 rounded-full bg-slate-800 items-center justify-center"
+          className="w-9 h-9 rounded-full bg-muted items-center justify-center"
         >
           <ChevronLeft size={20} color="#CBD5E1" />
         </TouchableOpacity>
 
         <View className="items-center flex-1 mx-2">
-          <Text className="text-white font-bold text-sm" numberOfLines={1}>
+          <Text className="text-foreground font-bold text-sm" numberOfLines={1}>
             {exam.title}
           </Text>
-          <Text className="text-slate-400 text-xs">
+          <Text className="text-muted-foreground text-xs">
             {isSubmitted ? 'Đã hoàn thành' : `Câu ${currentIndex + 1} / ${exam.questions.length}`}
           </Text>
         </View>
@@ -224,13 +224,13 @@ export default function ExamDetailScreen() {
             {/* Timer Badge */}
             <View
               className={`px-3 py-1.5 rounded-xl flex-row items-center space-x-1 gap-1 border ${isTimeCritical
-                  ? 'bg-rose-950/80 border-rose-500/80'
-                  : 'bg-amber-950/40 border-amber-500/40'
+                  ? 'bg-destructive/10 border-destructive/30'
+                  : 'bg-warning/10 border-warning/30'
                 }`}
             >
               <Clock size={14} color={isTimeCritical ? '#F43F5E' : '#F59E0B'} />
               <Text
-                className={`font-mono text-xs font-bold ${isTimeCritical ? 'text-rose-300' : 'text-amber-300'
+                className={`font-mono text-xs font-bold ${isTimeCritical ? 'text-destructive' : 'text-warning'
                   }`}
               >
                 {formatTime(timeLeft)}
@@ -240,15 +240,15 @@ export default function ExamDetailScreen() {
             {/* Question Palette Trigger */}
             <TouchableOpacity
               onPress={() => setShowPalette(true)}
-              className="w-9 h-9 rounded-xl bg-slate-800 border border-slate-700 items-center justify-center"
+              className="w-9 h-9 rounded-xl bg-muted border border-border items-center justify-center"
             >
-              <Grid size={16} color="#94A3B8" />
+              <Grid size={16} color="#526277" />
             </TouchableOpacity>
           </View>
         ) : (
           <TouchableOpacity
             onPress={() => router.back()}
-            className="w-9 h-9 rounded-full bg-slate-800 items-center justify-center"
+            className="w-9 h-9 rounded-full bg-muted items-center justify-center"
           >
             <Home size={18} color="#CBD5E1" />
           </TouchableOpacity>
@@ -259,44 +259,44 @@ export default function ExamDetailScreen() {
       {isSubmitted && result ? (
         <ScrollView className="flex-1 px-4 py-6" showsVerticalScrollIndicator={false}>
           {/* Score Hero Card */}
-          <View className="bg-gradient-to-b from-indigo-900/60 to-slate-900 p-6 rounded-3xl border border-indigo-500/30 items-center shadow-xl mb-6">
-            <View className="w-20 h-20 rounded-full bg-indigo-500/20 items-center justify-center mb-3 border border-indigo-400/30">
-              <Award size={40} color="#818CF8" />
+          <View className="bg-card  to-slate-900 p-6 rounded-3xl border border-primary/30 items-center shadow-xl mb-6">
+            <View className="w-20 h-20 rounded-full bg-primary/10 items-center justify-center mb-3 border border-primary/30">
+              <Award size={40} color="#0b5cc4" />
             </View>
-            <Text className="text-slate-300 text-xs uppercase tracking-wider font-semibold">
+            <Text className="text-muted-foreground text-xs uppercase tracking-wider font-semibold">
               KẾT QUẢ THI THỬ VÀO 10
             </Text>
             <View className="flex-row items-baseline my-2">
-              <Text className="text-5xl font-black text-white">{result.score10.toFixed(1)}</Text>
-              <Text className="text-xl font-bold text-slate-400"> / 10</Text>
+              <Text className="text-5xl font-bold text-foreground">{result.score10.toFixed(1)}</Text>
+              <Text className="text-xl font-bold text-muted-foreground"> / 10</Text>
             </View>
-            <View className="bg-indigo-500/30 px-3.5 py-1 rounded-full border border-indigo-400/40 mb-3">
-              <Text className="text-xs font-bold text-indigo-200">Xếp loại: {result.classification}</Text>
+            <View className="bg-primary/10 px-3.5 py-1 rounded-full border border-primary/30 mb-3">
+              <Text className="text-xs font-bold text-primary">Xếp loại: {result.classification}</Text>
             </View>
-            <Text className="text-center text-xs text-slate-300 leading-relaxed px-2">
+            <Text className="text-center text-xs text-muted-foreground leading-relaxed px-2">
               {result.feedback}
             </Text>
           </View>
 
           {/* Detailed Statistics Grid */}
           <View className="flex-row gap-3 mb-6">
-            <View className="flex-1 bg-slate-900/80 p-3.5 rounded-2xl border border-slate-800 items-center">
-              <Text className="text-emerald-400 text-lg font-bold">{result.correctCount}</Text>
-              <Text className="text-[11px] text-slate-400">Câu đúng</Text>
+            <View className="flex-1 bg-card p-3.5 rounded-2xl border border-border items-center">
+              <Text className="text-success text-lg font-bold">{result.correctCount}</Text>
+              <Text className="text-[11px] text-muted-foreground">Câu đúng</Text>
             </View>
-            <View className="flex-1 bg-slate-900/80 p-3.5 rounded-2xl border border-slate-800 items-center">
-              <Text className="text-rose-400 text-lg font-bold">{result.wrongCount}</Text>
-              <Text className="text-[11px] text-slate-400">Câu sai</Text>
+            <View className="flex-1 bg-card p-3.5 rounded-2xl border border-border items-center">
+              <Text className="text-destructive text-lg font-bold">{result.wrongCount}</Text>
+              <Text className="text-[11px] text-muted-foreground">Câu sai</Text>
             </View>
-            <View className="flex-1 bg-slate-900/80 p-3.5 rounded-2xl border border-slate-800 items-center">
-              <Text className="text-amber-400 text-lg font-bold">{result.unansweredCount}</Text>
-              <Text className="text-[11px] text-slate-400">Bỏ qua</Text>
+            <View className="flex-1 bg-card p-3.5 rounded-2xl border border-border items-center">
+              <Text className="text-warning text-lg font-bold">{result.unansweredCount}</Text>
+              <Text className="text-[11px] text-muted-foreground">Bỏ qua</Text>
             </View>
-            <View className="flex-1 bg-slate-900/80 p-3.5 rounded-2xl border border-slate-800 items-center">
-              <Text className="text-indigo-400 text-lg font-bold font-mono">
+            <View className="flex-1 bg-card p-3.5 rounded-2xl border border-border items-center">
+              <Text className="text-primary text-lg font-bold font-mono">
                 {formatTime(result.timeSpentSeconds)}
               </Text>
-              <Text className="text-[11px] text-slate-400">Thời gian</Text>
+              <Text className="text-[11px] text-muted-foreground">Thời gian</Text>
             </View>
           </View>
 
@@ -305,24 +305,24 @@ export default function ExamDetailScreen() {
             <TouchableOpacity
               onPress={handleRestart}
               activeOpacity={0.8}
-              className="flex-1 bg-slate-800 border border-slate-700 p-3.5 rounded-2xl flex-row items-center justify-center space-x-2 gap-2"
+              className="flex-1 bg-muted border border-border p-3.5 rounded-2xl flex-row items-center justify-center space-x-2 gap-2"
             >
               <RotateCcw size={16} color="#CBD5E1" />
-              <Text className="text-slate-200 font-bold text-xs">Làm lại đề này</Text>
+              <Text className="text-foreground font-bold text-xs">Làm lại đề này</Text>
             </TouchableOpacity>
 
             <TouchableOpacity
               onPress={() => router.back()}
               activeOpacity={0.8}
-              className="flex-1 bg-indigo-600 p-3.5 rounded-2xl flex-row items-center justify-center space-x-2 gap-2 shadow-lg shadow-indigo-600/30"
+              className="flex-1 bg-primary p-3.5 rounded-2xl flex-row items-center justify-center space-x-2 gap-2 shadow-lg "
             >
               <Home size={16} color="#FFFFFF" />
-              <Text className="text-white font-bold text-xs">Về Trang chủ</Text>
+              <Text className="text-foreground font-bold text-xs">Về Trang chủ</Text>
             </TouchableOpacity>
           </View>
 
           {/* Detailed Question Review List */}
-          <Text className="text-sm font-bold text-white mb-3">CHI TIẾT BÀI THI & ĐÁP ÁN</Text>
+          <Text className="text-sm font-bold text-foreground mb-3">CHI TIẾT BÀI THI & ĐÁP ÁN</Text>
           {exam.questions.map((q, idx) => {
             const userChoice = answers[q.id];
             const isRight = userChoice === q.correctAnswer;
@@ -333,27 +333,27 @@ export default function ExamDetailScreen() {
             return (
               <View
                 key={q.id}
-                className="bg-slate-900/80 rounded-2xl p-4 border border-slate-800 mb-4"
+                className="bg-card rounded-2xl p-4 border border-border mb-4"
               >
                 <View className="flex-row items-center justify-between mb-2">
                   <View className="flex-row items-center space-x-2 gap-2">
-                    <View className="w-6 h-6 rounded-full bg-slate-800 items-center justify-center">
-                      <Text className="text-xs font-bold text-slate-300">{idx + 1}</Text>
+                    <View className="w-6 h-6 rounded-full bg-muted items-center justify-center">
+                      <Text className="text-xs font-bold text-muted-foreground">{idx + 1}</Text>
                     </View>
-                    <Text className="text-xs font-bold text-slate-400">
+                    <Text className="text-xs font-bold text-muted-foreground">
                       {topicTitle}
                     </Text>
                   </View>
                   <View className="flex-row items-center space-x-1 gap-1">
                     {isRight ? (
-                      <View className="flex-row items-center bg-emerald-950/60 px-2 py-0.5 rounded-full border border-emerald-500/30">
+                      <View className="flex-row items-center bg-success/10 px-2 py-0.5 rounded-full border border-success/30">
                         <CheckCircle2 size={12} color="#10B981" />
-                        <Text className="text-[10px] text-emerald-300 font-bold ml-1">Đúng</Text>
+                        <Text className="text-[10px] text-success font-bold ml-1">Đúng</Text>
                       </View>
                     ) : (
-                      <View className="flex-row items-center bg-rose-950/60 px-2 py-0.5 rounded-full border border-rose-500/30">
+                      <View className="flex-row items-center bg-destructive/10 px-2 py-0.5 rounded-full border border-destructive/30">
                         <XCircle size={12} color="#F43F5E" />
-                        <Text className="text-[10px] text-rose-300 font-bold ml-1">
+                        <Text className="text-[10px] text-destructive font-bold ml-1">
                           {userChoice ? `Chọn ${userChoice}` : 'Chưa làm'}
                         </Text>
                       </View>
@@ -361,7 +361,7 @@ export default function ExamDetailScreen() {
                   </View>
                 </View>
 
-                <MathRenderer content={q.content} className="text-sm text-slate-200 mb-3" />
+                <MathRenderer content={q.content} className="text-sm text-foreground mb-3" />
 
                 {/* Option indicators */}
                 <View className="space-y-1.5 gap-1.5 mb-3">
@@ -370,15 +370,15 @@ export default function ExamDetailScreen() {
                     const isTargetCorrect = letter === q.correctAnswer;
                     const isUserChosen = letter === userChoice;
 
-                    let rowStyle = 'bg-slate-800/40 border-slate-800';
-                    let textClass = 'text-slate-400';
+                    let rowStyle = 'bg-muted border-border';
+                    let textClass = 'text-muted-foreground';
 
                     if (isTargetCorrect) {
-                      rowStyle = 'bg-emerald-950/50 border-emerald-500/40';
-                      textClass = 'text-emerald-200 font-bold';
+                      rowStyle = 'bg-success/10 border-success/30';
+                      textClass = 'text-success font-bold';
                     } else if (isUserChosen && !isTargetCorrect) {
-                      rowStyle = 'bg-rose-950/50 border-rose-500/40';
-                      textClass = 'text-rose-200';
+                      rowStyle = 'bg-destructive/10 border-destructive/30';
+                      textClass = 'text-destructive';
                     }
 
                     return (
@@ -399,9 +399,9 @@ export default function ExamDetailScreen() {
                 </View>
 
                 {/* Explanation */}
-                <View className="bg-slate-950/80 p-3 rounded-xl border border-slate-800/80">
-                  <Text className="text-[11px] font-bold text-slate-400 mb-1">Lời giải:</Text>
-                  <MathRenderer content={q.explanation} className="text-xs text-slate-300 leading-relaxed" />
+                <View className="bg-background p-3 rounded-xl border border-border">
+                  <Text className="text-[11px] font-bold text-muted-foreground mb-1">Lời giải:</Text>
+                  <MathRenderer content={q.explanation} className="text-xs text-muted-foreground leading-relaxed" />
                 </View>
 
                 {/* AI Assistant helper */}
@@ -417,13 +417,15 @@ export default function ExamDetailScreen() {
                         subjectId: q.subjectId,
                         subjectName: subjectTitle,
                         topicName: topicTitle,
+                        topicId: q.topicId,
+                        gradeId: exam.gradeId || scope?.gradeId,
                       }
                     })
                   }
-                  className="mt-2.5 flex-row items-center justify-center p-2 rounded-xl bg-indigo-950/50 border border-indigo-500/30"
+                  className="mt-2.5 flex-row items-center justify-center p-2 rounded-xl bg-primary/10 border border-primary/30"
                 >
-                  <Bot size={14} color="#818CF8" />
-                  <Text className="text-xs font-bold text-indigo-300 ml-1.5">
+                  <Bot size={14} color="#0b5cc4" />
+                  <Text className="text-xs font-bold text-primary ml-1.5">
                     Hỏi Thầy EZ phương pháp câu này
                   </Text>
                 </TouchableOpacity>
@@ -435,21 +437,21 @@ export default function ExamDetailScreen() {
         /* LIVE EXAM VIEW */
         <View className="flex-1">
           {/* Question Number Tabs */}
-          <View className="py-2.5 px-3 bg-slate-900/60 border-b border-slate-800">
+          <View className="py-2.5 px-3 bg-card border-b border-border">
             <ScrollView horizontal showsHorizontalScrollIndicator={false} className="flex-row">
               {exam.questions.map((q, idx) => {
                 const isSelected = currentIndex === idx;
                 const hasAnswer = !!answers[q.id];
 
-                let tabBg = 'bg-slate-800 border-slate-700';
-                let textColor = 'text-slate-400';
+                let tabBg = 'bg-muted border-border';
+                let textColor = 'text-muted-foreground';
 
                 if (isSelected) {
-                  tabBg = 'bg-indigo-600 border-indigo-400';
+                  tabBg = 'bg-primary border-primary/30';
                   textColor = 'text-white font-bold';
                 } else if (hasAnswer) {
-                  tabBg = 'bg-emerald-950/80 border-emerald-500/50';
-                  textColor = 'text-emerald-300 font-bold';
+                  tabBg = 'bg-success/10 border-success/30';
+                  textColor = 'text-success font-bold';
                 }
 
                 return (
@@ -468,15 +470,15 @@ export default function ExamDetailScreen() {
           {/* Main Question Card Area */}
           <ScrollView className="flex-1 px-4 py-4" showsVerticalScrollIndicator={false}>
             {currentQ && (
-              <View className="bg-slate-900/90 rounded-3xl p-5 border border-slate-800 shadow-xl mb-4">
+              <View className="bg-card rounded-3xl p-5 border border-border shadow-xl mb-4">
                 {/* Topic & Tag */}
-                <View className="flex-row items-center justify-between mb-3 pb-3 border-b border-slate-800">
-                  <View className="bg-indigo-500/20 px-2.5 py-1 rounded-full border border-indigo-500/30">
-                    <Text className="text-[11px] font-bold text-indigo-300">
+                <View className="flex-row items-center justify-between mb-3 pb-3 border-b border-border">
+                  <View className="bg-primary/10 px-2.5 py-1 rounded-full border border-primary/30">
+                    <Text className="text-[11px] font-bold text-primary">
                       Câu {currentIndex + 1}
                     </Text>
                   </View>
-                  <Text className="text-xs text-slate-400">
+                  <Text className="text-xs text-muted-foreground">
                     {DataService.getTopic(currentQ.topicId)?.title || exam.subjectName}
                   </Text>
                 </View>
@@ -485,7 +487,7 @@ export default function ExamDetailScreen() {
                 <View className="mb-5">
                   <MathRenderer
                     content={currentQ.content}
-                    className="text-base text-slate-100 font-medium leading-relaxed"
+                    className="text-base text-foreground font-medium leading-relaxed"
                   />
                 </View>
 
@@ -496,11 +498,11 @@ export default function ExamDetailScreen() {
                     const isChosen = answers[currentQ.id] === letter;
 
                     const cardBorder = isChosen
-                      ? 'border-indigo-500 bg-indigo-950/50'
-                      : 'border-slate-800 bg-slate-900/50';
+                      ? 'border-primary/30 bg-primary/10'
+                      : 'border-border bg-card';
                     const badgeBg = isChosen
-                      ? 'bg-indigo-600 border-indigo-400'
-                      : 'bg-slate-800 border-slate-700';
+                      ? 'bg-primary border-primary/30'
+                      : 'bg-muted border-border';
 
                     return (
                       <TouchableOpacity
@@ -513,7 +515,7 @@ export default function ExamDetailScreen() {
                           className={`w-8 h-8 rounded-xl items-center justify-center border font-bold text-sm mr-3 ${badgeBg}`}
                         >
                           <Text
-                            className={`font-bold text-sm ${isChosen ? 'text-white' : 'text-slate-300'
+                            className={`font-bold text-sm ${isChosen ? 'text-foreground' : 'text-muted-foreground'
                               }`}
                           >
                             {letter}
@@ -522,7 +524,7 @@ export default function ExamDetailScreen() {
                         <View className="flex-1">
                           <MathRenderer
                             content={option.replace(/^[A-D]\.\s*/, '')}
-                            className={`text-sm ${isChosen ? 'text-indigo-200 font-semibold' : 'text-slate-200'}`}
+                            className={`text-sm ${isChosen ? 'text-primary font-semibold' : 'text-foreground'}`}
                           />
                         </View>
                       </TouchableOpacity>
@@ -534,32 +536,32 @@ export default function ExamDetailScreen() {
           </ScrollView>
 
           {/* Bottom Bar: Prev / Next / Submit */}
-          <View className="bg-slate-900 border-t border-slate-800 px-4 py-3 flex-row items-center justify-between">
+          <View className="bg-card border-t border-border px-4 py-3 flex-row items-center justify-between">
             <TouchableOpacity
               onPress={() => setCurrentIndex((prev) => Math.max(0, prev - 1))}
               disabled={currentIndex === 0}
-              className={`p-3 rounded-xl flex-row items-center ${currentIndex === 0 ? 'opacity-30' : 'bg-slate-800'
+              className={`p-3 rounded-xl flex-row items-center ${currentIndex === 0 ? 'opacity-30' : 'bg-muted'
                 }`}
             >
               <ChevronLeft size={18} color="#CBD5E1" />
-              <Text className="text-slate-200 text-xs font-bold ml-1">Câu trước</Text>
+              <Text className="text-foreground text-xs font-bold ml-1">Câu trước</Text>
             </TouchableOpacity>
 
             <TouchableOpacity
               onPress={() => handleSubmitExam()}
-              className="bg-emerald-600 active:bg-emerald-500 px-5 py-3 rounded-xl flex-row items-center shadow-md shadow-emerald-600/30"
+              className="bg-success active:bg-emerald-500 px-5 py-3 rounded-xl flex-row items-center shadow-md shadow-emerald-600/30"
             >
               <Send size={16} color="#FFFFFF" />
-              <Text className="text-white text-xs font-bold ml-1.5">Nộp bài thi</Text>
+              <Text className="text-foreground text-xs font-bold ml-1.5">Nộp bài thi</Text>
             </TouchableOpacity>
 
             <TouchableOpacity
               onPress={() => setCurrentIndex((prev) => Math.min(exam.questions.length - 1, prev + 1))}
               disabled={currentIndex === exam.questions.length - 1}
-              className={`p-3 rounded-xl flex-row items-center ${currentIndex === exam.questions.length - 1 ? 'opacity-30' : 'bg-slate-800'
+              className={`p-3 rounded-xl flex-row items-center ${currentIndex === exam.questions.length - 1 ? 'opacity-30' : 'bg-muted'
                 }`}
             >
-              <Text className="text-slate-200 text-xs font-bold mr-1">Câu sau</Text>
+              <Text className="text-foreground text-xs font-bold mr-1">Câu sau</Text>
               <ChevronRight size={18} color="#CBD5E1" />
             </TouchableOpacity>
           </View>
@@ -569,11 +571,11 @@ export default function ExamDetailScreen() {
       {/* QUESTION PALETTE MODAL */}
       <Modal visible={showPalette} transparent animationType="slide">
         <View className="flex-1 bg-black/70 justify-end">
-          <View className="bg-slate-900 rounded-t-3xl p-5 max-h-[70%] border-t border-slate-800">
+          <View className="bg-card rounded-t-3xl p-5 max-h-[70%] border-t border-border">
             <View className="flex-row items-center justify-between mb-4">
-              <Text className="text-base font-bold text-white">Danh sách câu hỏi</Text>
+              <Text className="text-base font-bold text-foreground">Danh sách câu hỏi</Text>
               <TouchableOpacity onPress={() => setShowPalette(false)}>
-                <Text className="text-sm font-bold text-indigo-400">Đóng</Text>
+                <Text className="text-sm font-bold text-primary">Đóng</Text>
               </TouchableOpacity>
             </View>
 
@@ -582,15 +584,15 @@ export default function ExamDetailScreen() {
                 const isSelected = currentIndex === idx;
                 const hasAnswer = !!answers[q.id];
 
-                let itemBg = 'bg-slate-800 border-slate-700';
-                let textColor = 'text-slate-400';
+                let itemBg = 'bg-muted border-border';
+                let textColor = 'text-muted-foreground';
 
                 if (isSelected) {
-                  itemBg = 'bg-indigo-600 border-indigo-400';
+                  itemBg = 'bg-primary border-primary/30';
                   textColor = 'text-white font-bold';
                 } else if (hasAnswer) {
-                  itemBg = 'bg-emerald-950/80 border-emerald-500/50';
-                  textColor = 'text-emerald-300 font-bold';
+                  itemBg = 'bg-success/10 border-success/30';
+                  textColor = 'text-success font-bold';
                 }
 
                 return (
@@ -608,14 +610,14 @@ export default function ExamDetailScreen() {
               })}
             </View>
 
-            <View className="flex-row justify-around py-3 border-t border-slate-800">
+            <View className="flex-row justify-around py-3 border-t border-border">
               <View className="flex-row items-center">
                 <View className="w-3.5 h-3.5 rounded-full bg-emerald-500 mr-2" />
-                <Text className="text-xs text-slate-300">Đã làm ({Object.keys(answers).length})</Text>
+                <Text className="text-xs text-muted-foreground">Đã làm ({Object.keys(answers).length})</Text>
               </View>
               <View className="flex-row items-center">
-                <View className="w-3.5 h-3.5 rounded-full bg-slate-700 mr-2" />
-                <Text className="text-xs text-slate-300">
+                <View className="w-3.5 h-3.5 rounded-full bg-muted mr-2" />
+                <Text className="text-xs text-muted-foreground">
                   Chưa làm ({exam.questions.length - Object.keys(answers).length})
                 </Text>
               </View>

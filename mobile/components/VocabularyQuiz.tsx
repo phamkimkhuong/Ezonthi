@@ -132,7 +132,7 @@ export const VocabularyQuiz: React.FC<VocabularyQuizProps> = ({
   if (!currentQ && !isCompleted) {
     return (
       <View className="flex-1 items-center justify-center p-6">
-        <Text className="text-slate-400">Không có câu hỏi nào để hiển thị.</Text>
+        <Text className="text-muted-foreground">Không có câu hỏi nào để hiển thị.</Text>
       </View>
     );
   }
@@ -145,61 +145,61 @@ export const VocabularyQuiz: React.FC<VocabularyQuizProps> = ({
 
     return (
       <ScrollView className="flex-1 px-4 py-4" showsVerticalScrollIndicator={false}>
-        <View className="bg-slate-900 border border-slate-800 rounded-3xl p-6 items-center shadow-xl mb-4">
-          <View className="w-16 h-16 rounded-full bg-amber-500/20 border border-amber-500/30 items-center justify-center mb-3">
+        <View className="bg-card border border-border rounded-3xl p-6 items-center shadow-xl mb-4">
+          <View className="w-16 h-16 rounded-full bg-warning/10 border border-warning/30 items-center justify-center mb-3">
             <Award size={36} color="#f59e0b" />
           </View>
 
-          <Text className="text-xl font-black text-white text-center mb-1">
+          <Text className="text-xl font-bold text-foreground text-center mb-1">
             {accuracy >= 80 ? 'Xuất Sắc! 🎉' : accuracy >= 50 ? 'Rất Tốt! 👏' : 'Cần Ôn Luyện Thêm! 💪'}
           </Text>
-          <Text className="text-xs text-slate-400 text-center mb-4">
+          <Text className="text-xs text-muted-foreground text-center mb-4">
             Bạn đã hoàn thành vòng trắc nghiệm phản xạ từ vựng
           </Text>
 
           {/* Hộp điểm số */}
           <View className="w-full flex-row space-x-3 gap-3 mb-4">
-            <View className="flex-1 bg-slate-950/80 border border-slate-800 p-3 rounded-2xl items-center">
-              <Text className="text-xs text-slate-400 font-semibold mb-0.5">Điểm Vòng Này</Text>
-              <Text className="text-2xl font-black text-indigo-400">{score}</Text>
+            <View className="flex-1 bg-background border border-border p-3 rounded-2xl items-center">
+              <Text className="text-xs text-muted-foreground font-semibold mb-0.5">Điểm Vòng Này</Text>
+              <Text className="text-2xl font-bold text-primary">{score}</Text>
             </View>
-            <View className="flex-1 bg-slate-950/80 border border-slate-800 p-3 rounded-2xl items-center">
-              <Text className="text-xs text-slate-400 font-semibold mb-0.5">Độ Chính Xác</Text>
-              <Text className="text-2xl font-black text-emerald-400">{accuracy}%</Text>
+            <View className="flex-1 bg-background border border-border p-3 rounded-2xl items-center">
+              <Text className="text-xs text-muted-foreground font-semibold mb-0.5">Độ Chính Xác</Text>
+              <Text className="text-2xl font-bold text-success">{accuracy}%</Text>
             </View>
           </View>
 
           {/* Kỷ lục & Streak */}
-          <View className="w-full flex-row items-center justify-between px-3 py-2 bg-slate-800/60 rounded-xl border border-slate-700/60 mb-2">
+          <View className="w-full flex-row items-center justify-between px-3 py-2 bg-muted rounded-xl border border-border mb-2">
             <View className="flex-row items-center space-x-1.5 gap-1.5">
               <Flame size={16} color="#f97316" />
-              <Text className="text-xs font-bold text-slate-300">Chuỗi đúng dài nhất:</Text>
+              <Text className="text-xs font-bold text-muted-foreground">Chuỗi đúng dài nhất:</Text>
             </View>
-            <Text className="text-xs font-black text-orange-400">{maxStreak} câu</Text>
+            <Text className="text-xs font-bold text-orange-400">{maxStreak} câu</Text>
           </View>
         </View>
 
         {/* Danh sách các từ cần ôn lại nếu có câu trả lời sai */}
         {wrongWords.length > 0 && (
-          <View className="bg-slate-900 border border-slate-800 rounded-3xl p-5 mb-6">
-            <Text className="text-sm font-black text-rose-400 mb-3 flex-row items-center">
+          <View className="bg-card border border-border rounded-3xl p-5 mb-6">
+            <Text className="text-sm font-bold text-destructive mb-3 flex-row items-center">
               ⚠️ Các Từ Cần Ôn Tập Lại ({wrongWords.length} từ):
             </Text>
             <View className="space-y-2 gap-2">
               {wrongWords.map(word => (
                 <View
                   key={word.id}
-                  className="flex-row items-center justify-between p-3 rounded-xl bg-slate-950 border border-slate-800"
+                  className="flex-row items-center justify-between p-3 rounded-xl bg-background border border-border"
                 >
                   <View className="flex-1 mr-2">
-                    <Text className="font-bold text-sm text-white">{word.word}</Text>
-                    <Text className="text-xs text-slate-400">{word.meaning}</Text>
+                    <Text className="font-bold text-sm text-foreground">{word.word}</Text>
+                    <Text className="text-xs text-muted-foreground">{word.meaning}</Text>
                   </View>
                   <TouchableOpacity
                     onPress={() => handleSpeak(word.word)}
-                    className="p-2 rounded-full bg-indigo-500/20"
+                    className="p-2 rounded-full bg-primary/10"
                   >
-                    <Volume2 size={16} color="#818cf8" />
+                    <Volume2 size={16} color="#0b5cc4" />
                   </TouchableOpacity>
                 </View>
               ))}
@@ -212,19 +212,19 @@ export const VocabularyQuiz: React.FC<VocabularyQuizProps> = ({
           <TouchableOpacity
             onPress={restartQuiz}
             activeOpacity={0.7}
-            className="w-full py-3.5 bg-indigo-600 rounded-2xl items-center justify-center flex-row space-x-2 gap-2 shadow-lg"
+            className="w-full py-3.5 bg-primary rounded-2xl items-center justify-center flex-row space-x-2 gap-2 shadow-lg"
           >
             <RotateCcw size={18} color="#ffffff" />
-            <Text className="font-black text-sm text-white">Chơi Lại Vòng Mới</Text>
+            <Text className="font-bold text-sm text-foreground">Chơi Lại Vòng Mới</Text>
           </TouchableOpacity>
 
           {onSwitchToFlashcard && (
             <TouchableOpacity
               onPress={onSwitchToFlashcard}
               activeOpacity={0.7}
-              className="w-full py-3 bg-slate-900 border border-slate-800 rounded-2xl items-center justify-center"
+              className="w-full py-3 bg-card border border-border rounded-2xl items-center justify-center"
             >
-              <Text className="font-bold text-xs text-slate-300">Quay Về Bộ Thẻ Flashcard</Text>
+              <Text className="font-bold text-xs text-muted-foreground">Quay Về Bộ Thẻ Flashcard</Text>
             </TouchableOpacity>
           )}
         </View>
@@ -245,9 +245,9 @@ export const VocabularyQuiz: React.FC<VocabularyQuizProps> = ({
               setDirection(prev => (prev === 'en-vi' ? 'vi-en' : 'en-vi'));
               restartQuiz();
             }}
-            className="px-2.5 py-1 rounded-lg bg-slate-800 border border-slate-700"
+            className="px-2.5 py-1 rounded-lg bg-muted border border-border"
           >
-            <Text className="text-xs font-bold text-indigo-300">
+            <Text className="text-xs font-bold text-primary">
               {direction === 'en-vi' ? 'Anh ➔ Việt' : 'Việt ➔ Anh'} 🔁
             </Text>
           </TouchableOpacity>
@@ -255,7 +255,7 @@ export const VocabularyQuiz: React.FC<VocabularyQuizProps> = ({
           {streak > 1 && (
             <View className="flex-row items-center px-2 py-0.5 rounded-full bg-orange-500/20 border border-orange-500/30">
               <Flame size={13} color="#f97316" />
-              <Text className="text-[11px] font-black text-orange-400 ml-1">
+              <Text className="text-[11px] font-bold text-orange-400 ml-1">
                 Combo x{streak}
               </Text>
             </View>
@@ -263,11 +263,11 @@ export const VocabularyQuiz: React.FC<VocabularyQuizProps> = ({
         </View>
 
         <View className="flex-row items-center space-x-2 gap-2">
-          <Text className="text-xs font-bold text-amber-400">
+          <Text className="text-xs font-bold text-warning">
             Điểm: {score}
           </Text>
-          <View className="px-2.5 py-0.5 rounded-full bg-slate-800 border border-slate-700">
-            <Text className="text-xs font-semibold text-slate-300">
+          <View className="px-2.5 py-0.5 rounded-full bg-muted border border-border">
+            <Text className="text-xs font-semibold text-muted-foreground">
               {currentIndex + 1} / {questions.length}
             </Text>
           </View>
@@ -275,28 +275,28 @@ export const VocabularyQuiz: React.FC<VocabularyQuizProps> = ({
       </View>
 
       {/* Khung Câu Hỏi */}
-      <View className="bg-slate-900 border border-slate-800 rounded-3xl p-6 shadow-xl mb-4 items-center justify-center">
-        <Text className="text-xs font-semibold text-indigo-400 mb-2 uppercase tracking-wider">
+      <View className="bg-card border border-border rounded-3xl p-6 shadow-xl mb-4 items-center justify-center">
+        <Text className="text-xs font-semibold text-primary mb-2 uppercase tracking-wider">
           {direction === 'en-vi' ? 'Từ vựng tiếng Anh:' : 'Nghĩa tiếng Việt:'}
         </Text>
 
         <View className="flex-row items-center justify-center space-x-2 gap-2 my-2">
-          <Text className="text-2xl font-black text-white text-center">
+          <Text className="text-2xl font-bold text-foreground text-center">
             {direction === 'en-vi' ? currentQ.target.word : currentQ.target.meaning}
           </Text>
 
           {direction === 'en-vi' && (
             <TouchableOpacity
               onPress={() => handleSpeak(currentQ.target.word)}
-              className="p-2 rounded-full bg-indigo-500/20 border border-indigo-500/30"
+              className="p-2 rounded-full bg-primary/10 border border-primary/30"
             >
-              <Volume2 size={20} color="#818cf8" />
+              <Volume2 size={20} color="#0b5cc4" />
             </TouchableOpacity>
           )}
         </View>
 
         {direction === 'en-vi' && currentQ.target.phonetic && (
-          <Text className="text-xs font-medium text-slate-400 mt-1">
+          <Text className="text-xs font-medium text-muted-foreground mt-1">
             {currentQ.target.phonetic}
           </Text>
         )}
@@ -309,18 +309,18 @@ export const VocabularyQuiz: React.FC<VocabularyQuizProps> = ({
           const isCorrect = option === currentQ.correctAnswer;
           const showAnswer = selectedOption !== null;
 
-          let btnBg = 'bg-slate-900 border-slate-800';
-          let textColor = 'text-slate-200';
+          let btnBg = 'bg-card border-border';
+          let textColor = 'text-foreground';
           let icon = null;
 
           if (showAnswer) {
             if (isCorrect) {
-              btnBg = 'bg-emerald-950/80 border-emerald-500';
-              textColor = 'text-emerald-300 font-bold';
+              btnBg = 'bg-success/10 border-success/30';
+              textColor = 'text-success font-bold';
               icon = <CheckCircle2 size={18} color="#10b981" />;
             } else if (isSelected) {
-              btnBg = 'bg-rose-950/80 border-rose-500';
-              textColor = 'text-rose-300 font-bold';
+              btnBg = 'bg-destructive/10 border-destructive/30';
+              textColor = 'text-destructive font-bold';
               icon = <XCircle size={18} color="#f43f5e" />;
             }
           }
@@ -348,16 +348,16 @@ export const VocabularyQuiz: React.FC<VocabularyQuizProps> = ({
           <TouchableOpacity
             onPress={handleNext}
             activeOpacity={0.7}
-            className="w-full py-3.5 bg-indigo-600 rounded-2xl items-center justify-center flex-row space-x-2 gap-2 shadow-lg"
+            className="w-full py-3.5 bg-primary rounded-2xl items-center justify-center flex-row space-x-2 gap-2 shadow-lg"
           >
-            <Text className="font-black text-sm text-white">
+            <Text className="font-bold text-sm text-white">
               {currentIndex < questions.length - 1 ? 'Câu Tiếp Theo' : 'Xem Kết Quả'}
             </Text>
             <ArrowRight size={18} color="#ffffff" />
           </TouchableOpacity>
         ) : (
           <View className="h-12 items-center justify-center">
-            <Text className="text-xs text-slate-500 italic">
+            <Text className="text-xs text-muted-foreground italic">
               Chọn 1 trong 4 đáp án trên để trả lời
             </Text>
           </View>

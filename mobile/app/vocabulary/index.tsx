@@ -2,7 +2,7 @@ import { useState, useEffect, useMemo, useCallback } from 'react';
 import { View, Text, ScrollView, TouchableOpacity, TextInput } from 'react-native';
 import { useRouter } from 'expo-router';
 import {
-  Sparkles,
+  Award,
   Search,
   ChevronRight,
   Flame,
@@ -52,43 +52,43 @@ export default function VocabularyIndexScreen() {
   };
 
   return (
-    <View className="flex-1 bg-slate-950">
+    <View className="flex-1 bg-background">
       {/* Header */}
-      <View className="bg-slate-900 border-b border-slate-800 pt-12 pb-4 px-4">
+      <View className="bg-card border-b border-border pt-12 pb-4 px-4">
         <View className="flex-row items-center justify-between mb-3">
           <TouchableOpacity
             onPress={() => router.back()}
-            className="p-2 rounded-xl bg-slate-800 border border-slate-700"
+            className="p-2 rounded-xl bg-muted border border-border"
           >
-            <ArrowLeft size={18} color="#94a3b8" />
+            <ArrowLeft size={18} color="#526277" />
           </TouchableOpacity>
           <View className="items-center">
-            <Text className="text-base font-black text-white">Luyện Từ Vựng SGK 10</Text>
-            <Text className="text-[11px] font-semibold text-indigo-400">
+            <Text className="text-base font-bold text-foreground">Luyện Từ Vựng SGK 10</Text>
+            <Text className="text-[11px] font-semibold text-primary">
               Tiếng Anh Global Success
             </Text>
           </View>
           <TouchableOpacity
             onPress={loadData}
-            className="p-2 rounded-xl bg-slate-800 border border-slate-700"
+            className="p-2 rounded-xl bg-muted border border-border"
           >
-            <RotateCw size={16} color="#94a3b8" />
+            <RotateCw size={16} color="#526277" />
           </TouchableOpacity>
         </View>
 
         {/* Thanh Tìm Kiếm */}
-        <View className="flex-row items-center bg-slate-950 border border-slate-800 rounded-2xl px-3.5 py-2">
+        <View className="flex-row items-center bg-background border border-border rounded-2xl px-3.5 py-2">
           <Search size={16} color="#64748b" />
           <TextInput
             value={searchQuery}
             onChangeText={setSearchQuery}
             placeholder="Tìm kiếm từ vựng (Anh - Việt)..."
             placeholderTextColor="#64748b"
-            className="flex-1 ml-2 text-xs text-white"
+            className="flex-1 ml-2 text-xs text-foreground"
           />
           {searchQuery.length > 0 && (
             <TouchableOpacity onPress={() => setSearchQuery('')}>
-              <Text className="text-xs text-slate-400 font-bold px-1">Xóa</Text>
+              <Text className="text-xs text-muted-foreground font-bold px-1">Xóa</Text>
             </TouchableOpacity>
           )}
         </View>
@@ -98,35 +98,35 @@ export default function VocabularyIndexScreen() {
         {/* Kết quả tìm kiếm trực tiếp (nếu có gõ từ khóa) */}
         {searchQuery.trim().length > 0 ? (
           <View className="mb-8">
-            <Text className="text-xs font-bold text-slate-400 uppercase tracking-wider mb-3">
+            <Text className="text-xs font-bold text-muted-foreground uppercase tracking-wider mb-3">
               Kết Quả Tìm Kiếm ({searchResults.length} từ)
             </Text>
             {searchResults.length === 0 ? (
-              <View className="bg-slate-900 border border-slate-800 rounded-2xl p-6 items-center">
-                <Text className="text-slate-400 text-xs">Không tìm thấy từ vựng phù hợp.</Text>
+              <View className="bg-card border border-border rounded-2xl p-6 items-center">
+                <Text className="text-muted-foreground text-xs">Không tìm thấy từ vựng phù hợp.</Text>
               </View>
             ) : (
               <View className="space-y-2.5 gap-2.5">
                 {searchResults.slice(0, 20).map(item => (
                   <View
                     key={item.id}
-                    className="bg-slate-900 border border-slate-800 rounded-2xl p-4 flex-row items-center justify-between"
+                    className="bg-card border border-border rounded-2xl p-4 flex-row items-center justify-between"
                   >
                     <View className="flex-1 mr-2">
                       <View className="flex-row items-center space-x-2 gap-2 mb-1">
-                        <Text className="font-black text-sm text-white">{item.word}</Text>
-                        <Text className="text-xs text-slate-400">{item.phonetic}</Text>
-                        <View className="px-1.5 py-0.5 rounded bg-indigo-500/20">
-                          <Text className="text-[10px] font-bold text-indigo-300">U{item.unit}</Text>
+                        <Text className="font-bold text-sm text-foreground">{item.word}</Text>
+                        <Text className="text-xs text-muted-foreground">{item.phonetic}</Text>
+                        <View className="px-1.5 py-0.5 rounded bg-primary/10">
+                          <Text className="text-[10px] font-bold text-primary">U{item.unit}</Text>
                         </View>
                       </View>
-                      <Text className="text-xs text-emerald-400 font-semibold">{item.meaning}</Text>
+                      <Text className="text-xs text-success font-semibold">{item.meaning}</Text>
                     </View>
                     <TouchableOpacity
                       onPress={() => VocabularyService.speakWord(item.word)}
-                      className="p-2.5 rounded-full bg-indigo-600/20 border border-indigo-500/30"
+                      className="p-2.5 rounded-full bg-primary/10 border border-primary/30"
                     >
-                      <Sparkles size={16} color="#818cf8" />
+                      <Award size={16} color="#0b5cc4" />
                     </TouchableOpacity>
                   </View>
                 ))}
@@ -136,29 +136,29 @@ export default function VocabularyIndexScreen() {
         ) : (
           <>
             {/* Banner Tiến Độ Tổng Hợp */}
-            <View className="bg-gradient-to-r from-indigo-950 via-slate-900 to-slate-900 border border-indigo-500/30 rounded-3xl p-5 mb-5 shadow-xl">
+            <View className="bg-card  via-slate-900 to-slate-900 border border-primary/30 rounded-3xl p-5 mb-5 shadow-xl">
               <View className="flex-row items-center justify-between mb-3">
                 <View>
-                  <Text className="text-sm font-black text-white">Tiến Độ Tích Lũy</Text>
-                  <Text className="text-xs text-slate-400 mt-0.5">
+                  <Text className="text-sm font-bold text-foreground">Tiến Độ Tích Lũy</Text>
+                  <Text className="text-xs text-muted-foreground mt-0.5">
                     Đã thuộc {totalMastered} / {totalAllWords} từ vựng
                   </Text>
                 </View>
-                <View className="w-12 h-12 rounded-2xl bg-indigo-600/30 border border-indigo-500/40 items-center justify-center">
+                <View className="w-12 h-12 rounded-2xl bg-primary/10 border border-primary/30 items-center justify-center">
                   <Flame size={24} color="#f59e0b" />
                 </View>
               </View>
 
               {/* Progress bar */}
-              <View className="w-full h-2.5 bg-slate-800 rounded-full overflow-hidden mb-2">
+              <View className="w-full h-2.5 bg-muted rounded-full overflow-hidden mb-2">
                 <View
                   style={{ width: `${overallPercentage}%` }}
                   className="h-full bg-emerald-400 rounded-full"
                 />
               </View>
               <View className="flex-row items-center justify-between text-xs">
-                <Text className="text-[11px] font-semibold text-slate-400">10 Units SGK</Text>
-                <Text className="text-xs font-black text-emerald-400">{overallPercentage}% Hoàn Thành</Text>
+                <Text className="text-[11px] font-semibold text-muted-foreground">10 Units SGK</Text>
+                <Text className="text-xs font-bold text-success">{overallPercentage}% Hoàn Thành</Text>
               </View>
             </View>
 
@@ -166,29 +166,29 @@ export default function VocabularyIndexScreen() {
             <TouchableOpacity
               onPress={() => handleOpenUnit('all')}
               activeOpacity={0.7}
-              className="bg-slate-900 border-2 border-indigo-500/40 rounded-3xl p-5 mb-5 flex-row items-center justify-between shadow-lg"
+              className="bg-card border-2 border-primary/30 rounded-3xl p-5 mb-5 flex-row items-center justify-between shadow-lg"
             >
               <View className="flex-row items-center space-x-3.5 gap-3.5 flex-1">
-                <View className="w-12 h-12 rounded-2xl bg-indigo-600 items-center justify-center">
+                <View className="w-12 h-12 rounded-2xl bg-primary items-center justify-center">
                   <Layers size={24} color="#ffffff" />
                 </View>
                 <View className="flex-1">
                   <View className="flex-row items-center space-x-1.5 gap-1.5 mb-0.5">
-                    <Text className="font-black text-sm text-white">Tất Cả 10 Unit</Text>
-                    <View className="px-1.5 py-0.5 rounded-full bg-amber-500/20 border border-amber-500/40">
-                      <Text className="text-[9px] font-black text-amber-300">TỔNG HỢP</Text>
+                    <Text className="font-bold text-sm text-foreground">Tất Cả 10 Unit</Text>
+                    <View className="px-1.5 py-0.5 rounded-full bg-warning/10 border border-warning/30">
+                      <Text className="text-[9px] font-bold text-warning">TỔNG HỢP</Text>
                     </View>
                   </View>
-                  <Text className="text-xs text-slate-400">
+                  <Text className="text-xs text-muted-foreground">
                     Luyện ngẫu nhiên toàn bộ {totalAllWords} từ vựng SGK 10
                   </Text>
                 </View>
               </View>
-              <ChevronRight size={18} color="#818cf8" />
+              <ChevronRight size={18} color="#0b5cc4" />
             </TouchableOpacity>
 
             {/* Danh Sách 10 Unit */}
-            <Text className="text-xs font-bold text-slate-400 uppercase tracking-wider mb-3">
+            <Text className="text-xs font-bold text-muted-foreground uppercase tracking-wider mb-3">
               Danh Sách Bài Học Theo SGK (10 Units)
             </Text>
 
@@ -196,33 +196,33 @@ export default function VocabularyIndexScreen() {
               {unitsProgress.map(unit => (
                 <View
                   key={unit.unit}
-                  className="bg-slate-900 border border-slate-800 rounded-3xl p-4 shadow-md"
+                  className="bg-card border border-border rounded-3xl p-4 shadow-md"
                 >
                   <View className="flex-row items-center justify-between mb-2">
                     <View className="flex-row items-center space-x-2.5 gap-2.5 flex-1 mr-2">
-                      <View className="w-8 h-8 rounded-xl bg-indigo-500/20 border border-indigo-500/30 items-center justify-center">
-                        <Text className="text-xs font-black text-indigo-300">{unit.unit}</Text>
+                      <View className="w-8 h-8 rounded-xl bg-primary/10 border border-primary/30 items-center justify-center">
+                        <Text className="text-xs font-bold text-primary">{unit.unit}</Text>
                       </View>
                       <View className="flex-1">
-                        <Text className="font-black text-sm text-white" numberOfLines={1}>
+                        <Text className="font-bold text-sm text-foreground" numberOfLines={1}>
                           {unit.title}
                         </Text>
-                        <Text className="text-xs text-slate-400" numberOfLines={1}>
+                        <Text className="text-xs text-muted-foreground" numberOfLines={1}>
                           {unit.theme}
                         </Text>
                       </View>
                     </View>
 
                     <View className="items-end">
-                      <Text className="text-xs font-black text-emerald-400">
+                      <Text className="text-xs font-bold text-success">
                         {unit.masteredCount}/{unit.totalWords}
                       </Text>
-                      <Text className="text-[10px] text-slate-500">từ đã thuộc</Text>
+                      <Text className="text-[10px] text-muted-foreground">từ đã thuộc</Text>
                     </View>
                   </View>
 
                   {/* Progress bar của unit */}
-                  <View className="w-full h-1.5 bg-slate-800 rounded-full overflow-hidden mb-3">
+                  <View className="w-full h-1.5 bg-muted rounded-full overflow-hidden mb-3">
                     <View
                       style={{ width: `${unit.percentage}%` }}
                       className="h-full bg-emerald-500 rounded-full"
@@ -230,29 +230,29 @@ export default function VocabularyIndexScreen() {
                   </View>
 
                   {/* 3 Nút Hành Động Nhanh */}
-                  <View className="flex-row space-x-2 gap-2 pt-2 border-t border-slate-800/80">
+                  <View className="flex-row space-x-2 gap-2 pt-2 border-t border-border">
                     <TouchableOpacity
                       onPress={() => handleOpenUnit(unit.unit, 'flashcard')}
                       activeOpacity={0.7}
-                      className="flex-1 py-2 rounded-xl bg-indigo-600/20 border border-indigo-500/30 items-center justify-center"
+                      className="flex-1 py-2 rounded-xl bg-primary/10 border border-primary/30 items-center justify-center"
                     >
-                      <Text className="text-xs font-bold text-indigo-300">🃏 Flashcard</Text>
+                      <Text className="text-xs font-bold text-primary">🃏 Flashcard</Text>
                     </TouchableOpacity>
 
                     <TouchableOpacity
                       onPress={() => handleOpenUnit(unit.unit, 'quiz')}
                       activeOpacity={0.7}
-                      className="flex-1 py-2 rounded-xl bg-amber-500/15 border border-amber-500/30 items-center justify-center"
+                      className="flex-1 py-2 rounded-xl bg-warning/10 border border-warning/30 items-center justify-center"
                     >
-                      <Text className="text-xs font-bold text-amber-300">⚡ Quiz Phản Xạ</Text>
+                      <Text className="text-xs font-bold text-warning">⚡ Quiz Phản Xạ</Text>
                     </TouchableOpacity>
 
                     <TouchableOpacity
                       onPress={() => handleOpenUnit(unit.unit, 'spelling')}
                       activeOpacity={0.7}
-                      className="flex-1 py-2 rounded-xl bg-emerald-500/15 border border-emerald-500/30 items-center justify-center"
+                      className="flex-1 py-2 rounded-xl bg-success/10 border border-success/30 items-center justify-center"
                     >
-                      <Text className="text-xs font-bold text-emerald-300">✍️ Gõ Từ</Text>
+                      <Text className="text-xs font-bold text-success">✍️ Gõ Từ</Text>
                     </TouchableOpacity>
                   </View>
                 </View>

@@ -1,4 +1,4 @@
-import { useState, useRef, useEffect } from 'react';
+import { useState, useRef, useEffect, useMemo } from 'react';
 import {
   View,
   Text,
@@ -8,17 +8,47 @@ import {
   KeyboardAvoidingView,
   Platform,
   ActivityIndicator,
-  StatusBar
+  StatusBar,
 } from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
 import { useLocalSearchParams, useRouter } from 'expo-router';
-import { Bot, User, Send, ArrowLeft, Trash2, Sparkles, HelpCircle, ChevronDown, ChevronUp } from 'lucide-react-native';
-import { askAiTutor, ChatMessage, QuestionContext, normalizeSubjectCode } from '../services/aiTutorService';
-import { SUBJECT_SUGGESTIONS_MAP } from '../services/aiTutorPrompts';
+import {
+  Bot,
+  User,
+  Send,
+  ArrowLeft,
+  Trash2,
+  HelpCircle,
+  ChevronDown,
+  ChevronUp,
+  AlertCircle,
+  RefreshCw,
+  LogIn,
+  WifiOff,
+  BookOpen,
+} from 'lucide-react-native';
+import {
+  askAiTutor,
+  generateLocalHint,
+  ChatMessage,
+  QuestionContext,
+  normalizeSubjectCode,
+  stripOptionPrefix,
+} from '../services/aiTutorService';
+import { SUBJECT_SUGGESTIONS_MAP, GRADE_LABEL_MAP } from '../services/aiTutorPrompts';
+import { DataService } from '../services/dataService';
+import { useUserStore } from '../stores';
+import { useNetworkStatus } from '../hooks';
+import { auth } from '../services/firebase';
 import MathRenderer from '../components/MathRenderer';
 
 export default function AiChatScreen() {
   const router = useRouter();
+  const { selectedGrade, user } = useUserStore();
+  const { isConnected, isInternetReachable } = useNetworkStatus();
+  const isOffline = isConnected === false || isInternetReachable === false;
+  const isSignedIn = Boolean(user?.uid && !user.isAnonymous && auth.currentUser?.uid === user.uid);
+
   const params = useLocalSearchParams<{
     questionId?: string;
     questionText?: string;
@@ -28,20 +58,44 @@ export default function AiChatScreen() {
     subjectId?: string;
     subjectName?: string;
     topicName?: string;
+    topicId?: string;
+    gradeId?: string;
   }>();
+
+  const resolvedGradeId = useMemo(() => {
+    if (params.gradeId && GRADE_LABEL_MAP[params.gradeId]) return params.gradeId;
+    if (params.topicId) {
+      const scope = DataService.getTopicScope(params.topicId);
+      if (scope?.gradeId) return scope.gradeId;
+    }
+    if (params.questionId) {
+      const localQ = DataService.getAllQuestions().find((q) => q.id === params.questionId);
+      if (localQ) {
+        const scope = DataService.getTopicScope(localQ.topicId);
+        if (scope?.gradeId) return scope.gradeId;
+      }
+    }
+    return selectedGrade || 'grade9';
+  }, [params.gradeId, params.topicId, params.questionId, selectedGrade]);
 
   const [context, setContext] = useState<QuestionContext>({});
   const [showContext, setShowContext] = useState<boolean>(true);
   const [messages, setMessages] = useState<ChatMessage[]>([]);
   const [inputText, setInputText] = useState('');
   const [isLoading, setIsLoading] = useState(false);
-  const flatListRef = useRef<FlatList>(null);
+  const [quotaRemaining, setQuotaRemaining] = useState<number | null>(null);
+  const flatListRef = useRef<FlatList<ChatMessage>>(null);
+  const requestGenRef = useRef(0);
 
   useEffect(() => {
+    requestGenRef.current += 1;
+    setIsLoading(false);
+
     let parsedOptions: string[] | undefined;
     if (params.options) {
       try {
-        parsedOptions = JSON.parse(params.options);
+        const parsed = JSON.parse(params.options);
+        parsedOptions = Array.isArray(parsed) ? parsed : undefined;
       } catch {
         parsedOptions = undefined;
       }
@@ -51,84 +105,145 @@ export default function AiChatScreen() {
       questionId: params.questionId,
       questionText: params.questionText,
       options: parsedOptions,
-      correctAnswer: params.correctAnswer !== undefined ? parseInt(params.correctAnswer, 10) : undefined,
+      correctAnswer: params.correctAnswer,
       explanation: params.explanation,
       subjectId: params.subjectId,
       subjectName: params.subjectName,
       topicName: params.topicName,
+      gradeId: resolvedGradeId,
     };
 
     setContext(questionContext);
 
-    // Khởi tạo tin nhắn chào đầu tiên từ Thầy EZ
+    const gradeLabel = GRADE_LABEL_MAP[resolvedGradeId] || 'phổ thông';
     const initialGreeting = questionContext.questionText
-      ? `Chào em! Thầy EZ đã nhận được câu hỏi môn **${questionContext.subjectName || 'Học tập'}** (${questionContext.topicName || 'Chuyên đề'}).\n\nEm đang gặp khó khăn ở bước nào? Hãy chọn một gợi ý nhanh bên dưới hoặc nhắn trực tiếp cho thầy nhé!`
-      : `Chào em! Thầy EZ là trợ lý AI đồng hành cùng em ôn thi vào lớp 10. Em có câu hỏi hoặc bài tập nào cần thầy hướng dẫn phương pháp giải không?`;
+      ? `Chào em! Thầy EZ đã nhận câu hỏi môn **${questionContext.subjectName || 'Học tập'}** (${gradeLabel}${questionContext.topicName ? ` · ${questionContext.topicName}` : ''}).\n\nEm đang vướng ở bước nào? Chọn gợi ý nhanh hoặc nhắn câu hỏi cho thầy nhé.`
+      : `Chào em! Thầy EZ hỗ trợ chương trình **${gradeLabel}**. Em cần giải đáp bài tập hay phương pháp nào?`;
 
     setMessages([
       {
         id: 'msg-0',
         sender: 'tutor',
         text: initialGreeting,
-        timestamp: Date.now()
-      }
+        timestamp: Date.now(),
+        source: 'ai',
+      },
     ]);
-  }, [params.questionId]);
+  }, [
+    params.questionId,
+    params.questionText,
+    params.options,
+    params.correctAnswer,
+    params.explanation,
+    params.subjectId,
+    params.subjectName,
+    params.topicName,
+    resolvedGradeId,
+  ]);
 
   const handleSend = async (customPrompt?: string) => {
     const textToSend = (customPrompt || inputText).trim();
     if (!textToSend || isLoading) return;
 
+    const currentGen = ++requestGenRef.current;
+    const historySnapshot = messages;
+
     const userMessage: ChatMessage = {
       id: `user-${Date.now()}`,
       sender: 'user',
       text: textToSend,
-      timestamp: Date.now()
+      timestamp: Date.now(),
     };
 
-    const newMessages = [...messages, userMessage];
-    setMessages(newMessages);
+    const nextMessages = [...historySnapshot, userMessage];
+    setMessages(nextMessages);
     setInputText('');
     setIsLoading(true);
 
-    // Cuộn xuống cuối
     setTimeout(() => {
       flatListRef.current?.scrollToEnd({ animated: true });
     }, 100);
 
     try {
-      const response = await askAiTutor(textToSend, context, messages);
-      const tutorMessage: ChatMessage = {
-        id: `tutor-${Date.now()}`,
-        sender: 'tutor',
-        text: response,
-        timestamp: Date.now()
-      };
-      setMessages([...newMessages, tutorMessage]);
-    } catch (error) {
-      const errorMessage: ChatMessage = {
-        id: `tutor-${Date.now()}`,
-        sender: 'tutor',
-        text: 'Thầy xin lỗi, kết nối mạng đang chập chờn. Em hãy thử bấm lại hoặc gửi lại câu hỏi nhé!',
-        timestamp: Date.now()
-      };
-      setMessages([...newMessages, errorMessage]);
+      const response = await askAiTutor(textToSend, context, historySnapshot, resolvedGradeId);
+      if (currentGen !== requestGenRef.current) return;
+
+      if (typeof response.quotaRemaining === 'number') {
+        setQuotaRemaining(response.quotaRemaining);
+      }
+
+      const tutorMessage: ChatMessage = response.ok
+        ? {
+            id: `tutor-${Date.now()}`,
+            sender: 'tutor',
+            text: response.text,
+            timestamp: Date.now(),
+            source: 'ai',
+          }
+        : {
+            id: `err-${Date.now()}`,
+            sender: 'tutor',
+            text: response.text,
+            timestamp: Date.now(),
+            source: 'error',
+            errorCode: response.errorCode,
+            retryPrompt: textToSend,
+          };
+
+      setMessages((prev) => [...prev, tutorMessage]);
+    } catch {
+      if (currentGen !== requestGenRef.current) return;
+      setMessages((prev) => [
+        ...prev,
+        {
+          id: `err-${Date.now()}`,
+          sender: 'tutor',
+          text: 'Không kết nối được máy chủ AI. Kiểm tra mạng và thử lại.',
+          timestamp: Date.now(),
+          source: 'error',
+          errorCode: 'network',
+          retryPrompt: textToSend,
+        },
+      ]);
     } finally {
-      setIsLoading(false);
-      setTimeout(() => {
-        flatListRef.current?.scrollToEnd({ animated: true });
-      }, 100);
+      if (currentGen === requestGenRef.current) {
+        setIsLoading(false);
+        setTimeout(() => {
+          flatListRef.current?.scrollToEnd({ animated: true });
+        }, 100);
+      }
     }
   };
 
+  const handleShowLocalHint = (promptForHint: string) => {
+    const subjectCode = normalizeSubjectCode(context.subjectId);
+    const hintText = generateLocalHint(promptForHint, context, subjectCode);
+    setMessages((prev) => [
+      ...prev,
+      {
+        id: `hint-${Date.now()}`,
+        sender: 'tutor',
+        text: hintText,
+        timestamp: Date.now(),
+        source: 'local_hint',
+      },
+    ]);
+    setTimeout(() => {
+      flatListRef.current?.scrollToEnd({ animated: true });
+    }, 100);
+  };
+
   const handleClearChat = () => {
+    requestGenRef.current += 1;
+    setIsLoading(false);
     setMessages([
       {
         id: `msg-${Date.now()}`,
         sender: 'tutor',
-        text: 'Thầy đã làm mới cuộc trò chuyện. Em hãy đặt câu hỏi mới nhé!',
-        timestamp: Date.now()
-      }
+        text: 'Đã làm mới cuộc trò chuyện. Em đặt câu hỏi mới nhé.',
+        timestamp: Date.now(),
+        source: 'ai',
+      },
     ]);
   };
 
@@ -137,78 +252,117 @@ export default function AiChatScreen() {
 
   const quickPrompts = context.questionText
     ? [
-        { label: '💡 Gợi ý bước 1', prompt: 'Thầy gợi ý cho em bước đầu tiên để tiếp cận bài này với ạ.' },
-        { label: '🤔 Vì sao em sai?', prompt: 'Thầy giải thích giúp em vì sao câu này học sinh hay nhầm lẫn?' },
-        { label: '📖 Nhắc lại lý thuyết', prompt: 'Thầy tóm tắt giúp em công thức và lý thuyết trọng tâm của câu này.' },
-        { label: '🎯 Đưa ví dụ mẫu', prompt: 'Thầy cho em một ví dụ tương tự đơn giản hơn để em dễ hình dung nhé.' },
-        ...subjectSuggestions.slice(0, 2).map((s) => ({ label: `❓ ${s.substring(0, 22)}...`, prompt: s }))
+        { label: 'Gợi ý bước 1', prompt: 'Thầy gợi ý cho em bước đầu tiên để tiếp cận bài này với ạ.' },
+        { label: 'Vì sao dễ sai?', prompt: 'Thầy giải thích giúp em vì sao câu này học sinh hay nhầm lẫn?' },
+        { label: 'Nhắc lại lý thuyết', prompt: 'Thầy tóm tắt giúp em công thức và lý thuyết trọng tâm của câu này.' },
+        { label: 'Ví dụ tương tự', prompt: 'Thầy cho em một ví dụ tương tự đơn giản hơn để em dễ hình dung nhé.' },
       ]
     : subjectSuggestions.map((s) => ({
-        label: `💬 ${s.length > 28 ? s.substring(0, 28) + '...' : s}`,
-        prompt: s
+        label: s.length > 28 ? `${s.substring(0, 28)}...` : s,
+        prompt: s,
       }));
 
+  const statusMeta = !isSignedIn
+    ? { label: 'Cần đăng nhập', bg: 'bg-accent', text: 'text-accent-foreground' }
+    : isOffline
+    ? { label: 'Ngoại tuyến', bg: 'bg-destructive/10', text: 'text-destructive' }
+    : { label: 'Sẵn sàng', bg: 'bg-success/10', text: 'text-success' };
+
   return (
-    <SafeAreaView className="flex-1 bg-slate-50">
+    <SafeAreaView className="flex-1 bg-background">
       <StatusBar barStyle="dark-content" />
 
       {/* Header */}
-      <View className="bg-white px-4 py-3 border-b border-slate-200 flex-row items-center justify-between shadow-sm">
-        <View className="flex-row items-center flex-1">
+      <View className="bg-card px-4 py-3 border-b border-border flex-row items-center justify-between">
+        <View className="flex-row items-center flex-1 mr-2">
           <TouchableOpacity
             onPress={() => router.back()}
-            className="w-10 h-10 rounded-full bg-slate-100 items-center justify-center mr-3 active:bg-slate-200"
+            accessibilityLabel="Quay lại"
+            className="w-10 h-10 rounded-full bg-muted items-center justify-center mr-3"
           >
             <ArrowLeft size={20} color="#334155" />
           </TouchableOpacity>
-          <View className="w-10 h-10 rounded-full bg-indigo-100 items-center justify-center mr-2 border border-indigo-200">
-            <Bot size={22} color="#4F46E5" />
+          <View className="w-10 h-10 rounded-full bg-primary/10 items-center justify-center mr-2 border border-primary/20">
+            <Bot size={22} color="#0b5cc4" />
           </View>
           <View className="flex-1">
-            <View className="flex-row items-center">
-              <Text className="text-base font-bold text-slate-800 mr-2">Thầy EZ (AI Gia Sư)</Text>
-              <View className="bg-emerald-100 px-2 py-0.5 rounded-full">
-                <Text className="text-[10px] font-bold text-emerald-700">Online</Text>
+            <View className="flex-row items-center flex-wrap gap-1.5">
+              <Text className="text-base font-bold text-foreground">Thầy EZ</Text>
+              <View className={`${statusMeta.bg} px-2 py-0.5 rounded-full`}>
+                <Text className={`text-[10px] font-bold ${statusMeta.text}`}>{statusMeta.label}</Text>
               </View>
             </View>
-            <Text className="text-xs text-slate-500">Ôn luyện phương pháp Socratic 24/7</Text>
+            <Text className="text-xs text-muted-foreground" numberOfLines={1}>
+              {GRADE_LABEL_MAP[resolvedGradeId] || resolvedGradeId}
+              {quotaRemaining !== null ? ` · Còn ${quotaRemaining} lượt hôm nay` : ''}
+            </Text>
           </View>
         </View>
 
         <TouchableOpacity
           onPress={handleClearChat}
-          className="w-9 h-9 rounded-full bg-slate-100 items-center justify-center active:bg-red-50"
+          accessibilityLabel="Xóa lịch sử trò chuyện"
+          className="w-10 h-10 rounded-full bg-slate-100 items-center justify-center"
         >
           <Trash2 size={16} color="#64748B" />
         </TouchableOpacity>
       </View>
 
-      {/* Context Drawer (Hiển thị tóm tắt câu hỏi đang hỏi) */}
+      {/* Sign-in / Offline Banner */}
+      {!isSignedIn ? (
+        <View className="bg-amber-50 border-b border-amber-200 px-4 py-2.5 flex-row items-center justify-between gap-2">
+          <View className="flex-row items-center flex-1 gap-2">
+            <LogIn size={16} color="#b45309" />
+            <Text className="text-xs text-amber-900 flex-1">
+              Đăng nhập để hỏi Gia sư AI và theo dõi hạn mức lượt hỏi.
+            </Text>
+          </View>
+          <TouchableOpacity
+            onPress={() => router.push('/auth')}
+            className="bg-amber-600 px-3 py-1.5 rounded-lg"
+          >
+            <Text className="text-xs font-bold text-white">Đăng nhập</Text>
+          </TouchableOpacity>
+        </View>
+      ) : isOffline ? (
+        <View className="bg-rose-50 border-b border-rose-200 px-4 py-2 flex-row items-center gap-2">
+          <WifiOff size={15} color="#be123c" />
+          <Text className="text-xs text-rose-800 flex-1">
+            Đang ngoại tuyến. Bạn vẫn có thể bấm xem gợi ý có sẵn trên máy.
+          </Text>
+        </View>
+      ) : null}
+
+      {/* Context Drawer */}
       {context.questionText && (
-        <View className="bg-indigo-50/80 border-b border-indigo-100 px-4 py-2.5">
+        <View className="bg-primary/5 border-b border-border px-4 py-2.5">
           <TouchableOpacity
             onPress={() => setShowContext(!showContext)}
             className="flex-row items-center justify-between"
           >
             <View className="flex-row items-center flex-1 pr-2">
-              <HelpCircle size={15} color="#4F46E5" className="mr-1.5" />
-              <Text className="text-xs font-bold text-indigo-900" numberOfLines={1}>
+              <HelpCircle size={15} color="#0b5cc4" className="mr-1.5" />
+              <Text className="text-xs font-bold text-primary" numberOfLines={1}>
                 Đang hỏi về: {context.topicName || context.subjectName || 'Câu hỏi bài tập'}
               </Text>
             </View>
-            {showContext ? <ChevronUp size={16} color="#4F46E5" /> : <ChevronDown size={16} color="#4F46E5" />}
+            {showContext ? <ChevronUp size={16} color="#0b5cc4" /> : <ChevronDown size={16} color="#0b5cc4" />}
           </TouchableOpacity>
 
           {showContext && (
-            <View className="mt-2 bg-white p-2.5 rounded-xl border border-indigo-100 shadow-sm">
-              <MathRenderer content={context.questionText} className="text-xs text-slate-700 leading-relaxed font-medium" />
+            <View className="mt-2 bg-card p-2.5 rounded-xl border border-border">
+              <MathRenderer
+                content={context.questionText}
+                variant="light"
+                className="text-xs text-foreground leading-relaxed font-medium"
+              />
               {context.options && context.options.length > 0 && (
-                <View className="mt-2 pt-2 border-t border-slate-100 flex-row flex-wrap gap-1">
+                <View className="mt-2 pt-2 border-t border-border flex-row flex-wrap gap-1">
                   {context.options.map((opt, idx) => (
-                    <View key={idx} className="bg-slate-50 px-2 py-1 rounded border border-slate-200 mr-1 mb-1">
-                      <Text className="text-[11px] text-slate-600">
-                        <Text className="font-bold text-indigo-600">{String.fromCharCode(65 + idx)}. </Text>
-                        {opt}
+                    <View key={idx} className="bg-background px-2 py-1 rounded border border-border mr-1 mb-1">
+                      <Text className="text-[11px] text-muted-foreground">
+                        <Text className="font-bold text-primary">{String.fromCharCode(65 + idx)}. </Text>
+                        {stripOptionPrefix(opt)}
                       </Text>
                     </View>
                   ))}
@@ -232,25 +386,80 @@ export default function AiChatScreen() {
           contentContainerStyle={{ paddingHorizontal: 16, paddingVertical: 16, paddingBottom: 24 }}
           renderItem={({ item }) => {
             const isUser = item.sender === 'user';
+            const isError = item.source === 'error';
+            const isLocalHint = item.source === 'local_hint';
+
             return (
               <View className={`flex-row mb-4 ${isUser ? 'justify-end' : 'justify-start'}`}>
                 {!isUser && (
-                  <View className="w-8 h-8 rounded-full bg-indigo-600 items-center justify-center mr-2 self-start mt-0.5 shadow-sm">
-                    <Sparkles size={16} color="#FFFFFF" />
+                  <View
+                    className={`w-8 h-8 rounded-full items-center justify-center mr-2 self-start mt-0.5 ${
+                      isError ? 'bg-destructive' : isLocalHint ? 'bg-warning' : 'bg-primary'
+                    }`}
+                  >
+                    {isError ? (
+                      <AlertCircle size={16} color="#FFFFFF" />
+                    ) : isLocalHint ? (
+                      <BookOpen size={15} color="#FFFFFF" />
+                    ) : (
+                      <Bot size={16} color="#FFFFFF" />
+                    )}
                   </View>
                 )}
                 <View
-                  className={`max-w-[82%] px-4 py-3 rounded-2xl ${isUser
-                      ? 'bg-indigo-600 rounded-tr-none shadow-sm'
-                      : 'bg-white rounded-tl-none border border-slate-200 shadow-sm'
-                    }`}
+                  className={`max-w-[82%] px-4 py-3 rounded-2xl ${
+                    isUser
+                      ? 'bg-primary rounded-tr-none'
+                      : isError
+                      ? 'bg-destructive/10 rounded-tl-none border border-destructive/25'
+                      : isLocalHint
+                      ? 'bg-accent rounded-tl-none border border-accent-foreground/20'
+                      : 'bg-card rounded-tl-none border border-border'
+                  }`}
                 >
+                  {isLocalHint && (
+                    <Text className="text-[10px] font-bold text-accent-foreground uppercase mb-1">
+                      Gợi ý có sẵn trên máy (không phải AI)
+                    </Text>
+                  )}
                   {isUser ? (
-                    <Text className="text-sm text-white font-medium leading-relaxed">{item.text}</Text>
+                    <Text className="text-sm text-primary-foreground font-medium leading-relaxed">{item.text}</Text>
+                  ) : isError ? (
+                    <View>
+                      <Text className="text-sm text-destructive leading-relaxed">{item.text}</Text>
+                      <View className="flex-row flex-wrap gap-2 mt-2.5">
+                        {item.errorCode === 'unauthenticated' ? (
+                          <TouchableOpacity
+                            onPress={() => router.push('/auth')}
+                            className="bg-primary px-3 py-1.5 rounded-lg flex-row items-center gap-1"
+                          >
+                            <LogIn size={13} color="#FFFFFF" />
+                            <Text className="text-xs font-bold text-primary-foreground">Đăng nhập</Text>
+                          </TouchableOpacity>
+                        ) : item.retryPrompt ? (
+                          <TouchableOpacity
+                            onPress={() => handleSend(item.retryPrompt)}
+                            className="bg-destructive px-3 py-1.5 rounded-lg flex-row items-center gap-1"
+                          >
+                            <RefreshCw size={13} color="#FFFFFF" />
+                            <Text className="text-xs font-bold text-white">Thử lại</Text>
+                          </TouchableOpacity>
+                        ) : null}
+                        {item.retryPrompt && context.questionText && (
+                          <TouchableOpacity
+                            onPress={() => handleShowLocalHint(item.retryPrompt!)}
+                            className="bg-card border border-input px-3 py-1.5 rounded-lg"
+                          >
+                            <Text className="text-xs font-semibold text-foreground">Xem gợi ý trên máy</Text>
+                          </TouchableOpacity>
+                        )}
+                      </View>
+                    </View>
                   ) : (
                     <MathRenderer
                       content={item.text}
-                      className="text-sm text-slate-800 leading-relaxed"
+                      variant="light"
+                      className="text-sm text-foreground leading-relaxed"
                     />
                   )}
                 </View>
@@ -265,12 +474,12 @@ export default function AiChatScreen() {
           ListFooterComponent={
             isLoading ? (
               <View className="flex-row items-center mb-4 pl-1">
-                <View className="w-8 h-8 rounded-full bg-indigo-600 items-center justify-center mr-2">
-                  <Sparkles size={16} color="#FFFFFF" />
+                <View className="w-8 h-8 rounded-full bg-primary items-center justify-center mr-2">
+                  <Bot size={16} color="#FFFFFF" />
                 </View>
-                <View className="bg-white px-4 py-3 rounded-2xl rounded-tl-none border border-slate-200 flex-row items-center shadow-sm">
-                  <ActivityIndicator size="small" color="#4F46E5" className="mr-2" />
-                  <Text className="text-xs text-slate-500 font-medium">Thầy EZ đang suy nghĩ hướng dẫn...</Text>
+                <View className="bg-card px-4 py-3 rounded-2xl rounded-tl-none border border-border flex-row items-center">
+                  <ActivityIndicator size="small" color="#0b5cc4" className="mr-2" />
+                  <Text className="text-xs text-muted-foreground font-medium">Thầy EZ đang soạn hướng dẫn...</Text>
                 </View>
               </View>
             ) : null
@@ -278,7 +487,7 @@ export default function AiChatScreen() {
         />
 
         {/* Quick Prompts */}
-        <View className="bg-white border-t border-slate-100 pt-2 pb-1 px-3">
+        <View className="bg-card border-t border-border pt-2 pb-1 px-3">
           <FlatList
             horizontal
             showsHorizontalScrollIndicator={false}
@@ -288,32 +497,34 @@ export default function AiChatScreen() {
               <TouchableOpacity
                 disabled={isLoading}
                 onPress={() => handleSend(item.prompt)}
-                className="bg-indigo-50/80 active:bg-indigo-100 border border-indigo-200/80 px-3 py-1.5 rounded-full mr-2 mb-1 flex-row items-center"
+                className="bg-primary/10 border border-primary/20 px-3 py-1.5 rounded-full mr-2 mb-1 flex-row items-center"
               >
-                <Text className="text-xs font-semibold text-indigo-700">{item.label}</Text>
+                <Text className="text-xs font-semibold text-primary">{item.label}</Text>
               </TouchableOpacity>
             )}
           />
         </View>
 
         {/* Input Bar */}
-        <View className="bg-white px-4 py-2.5 border-t border-slate-200 flex-row items-center">
+        <View className="bg-card px-4 py-2.5 border-t border-border flex-row items-center">
           <TextInput
             value={inputText}
             onChangeText={setInputText}
             placeholder="Hỏi thầy cách làm, lý thuyết..."
-            placeholderTextColor="#94A3B8"
+            placeholderTextColor="#64748b"
             multiline
             maxLength={1000}
-            className="flex-1 bg-slate-100 rounded-2xl px-4 py-2.5 text-sm text-slate-800 max-h-24 mr-2"
+            className="flex-1 bg-background border border-input rounded-2xl px-4 py-2.5 text-sm text-foreground max-h-24 mr-2"
           />
           <TouchableOpacity
             disabled={!inputText.trim() || isLoading}
             onPress={() => handleSend()}
-            className={`w-11 h-11 rounded-2xl items-center justify-center ${inputText.trim() && !isLoading ? 'bg-indigo-600 shadow-sm' : 'bg-slate-200'
-              }`}
+            accessibilityLabel="Gửi câu hỏi"
+            className={`w-11 h-11 rounded-2xl items-center justify-center ${
+              inputText.trim() && !isLoading ? 'bg-primary' : 'bg-muted'
+            }`}
           >
-            <Send size={18} color={inputText.trim() && !isLoading ? '#FFFFFF' : '#94A3B8'} />
+            <Send size={18} color={inputText.trim() && !isLoading ? '#FFFFFF' : '#64748b'} />
           </TouchableOpacity>
         </View>
       </KeyboardAvoidingView>

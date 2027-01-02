@@ -1,39 +1,69 @@
+import { COLORS, FONT_FAMILIES } from './themePalette';
+
 /**
- * Bảng màu và Design Tokens chuẩn cho Mobile (Dark Theme First)
+ * Single Source of Truth cho Design Tokens Mobile (Light Paper Theme — đồng bộ với Web src/index.css).
+ * Khi đổi màu hoặc font, sửa trực tiếp tại mobile/constants/themePalette.js.
  */
 export const THEME_COLORS = {
-  // Backgrounds
-  background: '#0f172a', // slate-950
-  card: '#1e293b',       // slate-800
-  cardLight: '#334155',  // slate-700
-  border: '#1e293b',
-  borderLight: '#334155',
+  background: COLORS.background,
+  card: COLORS.card,
+  cardLight: COLORS.secondary,
+  secondary: COLORS.secondary,
+  muted: COLORS.muted,
+  border: COLORS.border,
+  borderLight: COLORS.input,
+  input: COLORS.input,
 
-  // Primary Brands
-  primary: '#6366f1',    // indigo-500
-  primaryHover: '#4f46e5', // indigo-600
-  primaryLight: '#818cf8', // indigo-400
+  primary: COLORS.primary,
+  primaryHover: COLORS.brandInk,
+  brandInk: COLORS.brandInk,
+  primaryLight: '#3b82f6',
+  primaryForeground: COLORS.primaryForeground,
 
-  // Status & Feedback
-  success: '#10b981',    // emerald-500
-  successLight: '#34d399',
-  warning: '#f59e0b',    // amber-500
-  warningLight: '#fbbf24',
-  danger: '#f43f5e',     // rose-500
-  dangerLight: '#fb7185',
-  info: '#0ea5e9',       // sky-500
+  accent: COLORS.accent,
+  accentForeground: COLORS.accentForeground,
+  brandAction: COLORS.brandAction,
+  brandLearning: COLORS.brandLearning,
 
-  // Texts
-  textPrimary: '#ffffff',
-  textSecondary: '#94a3b8', // slate-400
-  textMuted: '#64748b',     // slate-500
+  success: COLORS.success,
+  successLight: '#10b981',
+  warning: COLORS.warning,
+  warningLight: '#d97706',
+  danger: COLORS.destructive,
+  dangerLight: '#ef4444',
+  info: COLORS.info,
 
-  // Subject Branding Colors
+  textPrimary: COLORS.foreground,
+  textSecondary: COLORS.mutedForeground,
+  textMuted: COLORS.subtleForeground,
+
   subjects: {
-    math: '#6366f1',      // Toán: Indigo
-    english: '#10b981',   // Tiếng Anh: Emerald
-    chemistry: '#f59e0b', // Hóa: Amber
-    physics: '#0ea5e9',   // Lý: Sky
-    biology: '#ec4899',   // Sinh: Pink
+    math: COLORS.subjectMath,
+    physics: COLORS.subjectPhysics,
+    chemistry: COLORS.subjectChemistry,
+    biology: COLORS.subjectBiology,
+    history: COLORS.subjectHistory,
+    english: COLORS.subjectEnglish,
   },
 } as const;
+
+export const THEME_FONTS = FONT_FAMILIES;
+
+export function getSubjectColor(subjectId?: string): string {
+  switch (subjectId) {
+    case 'math':
+      return THEME_COLORS.subjects.math;
+    case 'physics':
+      return THEME_COLORS.subjects.physics;
+    case 'chemistry':
+      return THEME_COLORS.subjects.chemistry;
+    case 'biology':
+      return THEME_COLORS.subjects.biology;
+    case 'history':
+      return THEME_COLORS.subjects.history;
+    case 'english':
+      return THEME_COLORS.subjects.english;
+    default:
+      return THEME_COLORS.primary;
+  }
+}

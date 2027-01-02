@@ -1,25 +1,19 @@
 import { useState } from 'react';
-import {
-  View,
-  Text,
-  TouchableOpacity,
-  ActivityIndicator,
-  Alert,
-  ScrollView
-} from 'react-native';
+import { View, Text, TouchableOpacity, ActivityIndicator, Alert, ScrollView } from 'react-native';
 import { useRouter } from 'expo-router';
-import { ChevronLeft, Sparkles, ShieldCheck, Target, Trophy, BookOpen } from 'lucide-react-native';
+import { useSafeAreaInsets } from 'react-native-safe-area-context';
+import { ChevronLeft, ShieldCheck, Target, Trophy, BookOpen } from 'lucide-react-native';
 import {
   GoogleSignin,
   isErrorWithCode,
   isSuccessResponse,
-  statusCodes
+  statusCodes,
 } from '@react-native-google-signin/google-signin';
 import { MobileAuthService } from '../services/authService';
 import { HapticService } from '../services/hapticService';
+import { THEME_COLORS } from '../constants/theme';
 import Svg, { Path } from 'react-native-svg';
 
-// Logo Google SVG sắc nét
 const GoogleIcon = () => (
   <Svg width={20} height={20} viewBox="0 0 24 24">
     <Path
@@ -45,7 +39,6 @@ const GOOGLE_WEB_CLIENT_ID =
   process.env.EXPO_PUBLIC_GOOGLE_WEB_CLIENT_ID ||
   '326319018998-73pqsa6c3nj5jbd0tulch4m0e1ajemc9.apps.googleusercontent.com';
 
-// Cấu hình GoogleSignin theo chuẩn official của Google & Expo
 try {
   GoogleSignin.configure({
     webClientId: GOOGLE_WEB_CLIENT_ID,
@@ -57,6 +50,7 @@ try {
 
 export default function AuthScreen() {
   const router = useRouter();
+  const insets = useSafeAreaInsets();
   const [loading, setLoading] = useState(false);
 
   const handleGoogleLoginPress = async () => {
@@ -71,23 +65,23 @@ export default function AuthScreen() {
         if (idToken) {
           await MobileAuthService.signInWithGoogleCredential(idToken);
           HapticService.success();
-          Alert.alert('Thành công! 🎉', 'Đăng nhập thành công. Chúc bạn học tập hiệu quả!', [
-            { text: 'Bắt đầu học', onPress: () => router.back() }
+          Alert.alert('Đăng nhập thành công', 'Tiến độ học tập sẽ được đồng bộ với tài khoản web.', [
+            { text: 'Bắt đầu học', onPress: () => router.back() },
           ]);
         } else {
           HapticService.warning();
-          Alert.alert('Lỗi đăng nhập', 'Không thể lấy thông tin xác thực từ Google. Vui lòng thử lại.');
+          Alert.alert('Lỗi đăng nhập', 'Không nhận được mã xác thực Google. Vui lòng thử lại.');
         }
       }
     } catch (error: any) {
       if (isErrorWithCode(error)) {
-        if (error.code === statusCodes.SIGN_IN_CANCELLED) {
-          // Người dùng chủ động đóng hộp thoại
+        if (
+          error.code === statusCodes.SIGN_IN_CANCELLED ||
+          error.code === statusCodes.IN_PROGRESS
+        ) {
           return;
-        } else if (error.code === statusCodes.IN_PROGRESS) {
-          // Thao tác đang được thực hiện
-          return;
-        } else if (error.code === statusCodes.PLAY_SERVICES_NOT_AVAILABLE) {
+        }
+        if (error.code === statusCodes.PLAY_SERVICES_NOT_AVAILABLE) {
           HapticService.warning();
           Alert.alert('Thông báo', 'Thiết bị cần cài đặt hoặc cập nhật Google Play Services.');
           return;
@@ -95,114 +89,106 @@ export default function AuthScreen() {
       }
       console.error('Google Sign-In Error:', error);
       HapticService.warning();
-      Alert.alert('Đăng nhập gián đoạn', 'Không thể kết nối đến tài khoản Google. Vui lòng thử lại.');
+      Alert.alert('Đăng nhập gián đoạn', 'Không thể kết nối đến tài khoản Google.');
     } finally {
       setLoading(false);
     }
   };
 
   return (
-    <View className="flex-1 bg-slate-950">
-      <ScrollView
-        contentContainerStyle={{ flexGrow: 1 }}
-        showsVerticalScrollIndicator={false}
-      >
-        {/* Top Header */}
-        <View className="px-5 pt-12 pb-4 flex-row items-center justify-between">
+    <View className="flex-1 bg-background">
+      <ScrollView contentContainerStyle={{ flexGrow: 1 }} showsVerticalScrollIndicator={false}>
+        <View
+          style={{ paddingTop: Math.max(insets.top, 16) }}
+          className="px-5 pb-4 flex-row items-center justify-between"
+        >
           <TouchableOpacity
             onPress={() => router.back()}
-            activeOpacity={0.7}
-            className="w-10 h-10 rounded-2xl bg-slate-900 border border-slate-800 items-center justify-center"
+            accessibilityLabel="Quay lại"
+            className="w-10 h-10 rounded-xl bg-card border border-border items-center justify-center"
           >
-            <ChevronLeft size={22} color="#ffffff" />
+            <ChevronLeft size={20} color={THEME_COLORS.textPrimary} />
           </TouchableOpacity>
-          <Text className="text-base font-bold text-white">Đăng Nhập</Text>
+          <Text className="text-base font-bold text-foreground">Đăng nhập</Text>
           <View className="w-10" />
         </View>
 
-        {/* Brand Banner */}
         <View className="items-center px-6 mt-6 mb-8">
-          <View className="w-20 h-20 rounded-3xl bg-indigo-600/20 border border-indigo-500/40 items-center justify-center mb-4 shadow-xl">
-            <Sparkles size={40} color="#818cf8" />
+          <View className="w-16 h-16 rounded-2xl bg-primary/10 border border-primary/20 items-center justify-center mb-4">
+            <BookOpen size={30} color={THEME_COLORS.primary} />
           </View>
-          <Text className="text-2xl font-black text-white text-center">
-            EZ Ôn Thi Vào 10
+          <Text className="text-2xl font-bold text-foreground text-center font-reading-bold">
+            EZ Ôn Thi
           </Text>
-          <Text className="text-xs text-indigo-300 text-center mt-1.5 font-medium">
-            Nền tảng luyện thi & Bứt phá điểm số vào lớp 10
+          <Text className="text-xs text-muted-foreground text-center mt-1.5 font-medium">
+            Đồng bộ tiến độ học tập giữa ứng dụng di động và web
           </Text>
         </View>
 
-        {/* Benefits Card */}
-        <View className="mx-6 bg-slate-900/80 border border-slate-800 rounded-3xl p-5 mb-8 space-y-3.5 gap-3.5">
-          <Text className="text-xs font-bold text-slate-400 uppercase tracking-wider mb-1">
-            Trải nghiệm học tập trọn vẹn
-          </Text>
-
-          <View className="flex-row items-center space-x-3 gap-3">
-            <View className="w-8 h-8 rounded-xl bg-emerald-500/20 items-center justify-center border border-emerald-500/30">
-              <Target size={16} color="#10b981" />
+        <View className="mx-5 bg-card border border-border rounded-2xl p-5 mb-8 gap-4">
+          <View className="flex-row items-center gap-3">
+            <View className="w-9 h-9 rounded-xl bg-success/10 items-center justify-center">
+              <Target size={17} color={THEME_COLORS.success} />
             </View>
             <View className="flex-1">
-              <Text className="text-sm font-bold text-white">Lộ trình ôn luyện cá nhân hóa</Text>
-              <Text className="text-[11px] text-slate-400">
-                Phân tích điểm mạnh - yếu, đề xuất bài tập trúng đích vào 10.
+              <Text className="text-sm font-bold text-foreground">Lộ trình cá nhân hóa</Text>
+              <Text className="text-xs text-muted-foreground">
+                Lưu kết quả theo từng chuyên đề và dạng bài.
               </Text>
             </View>
           </View>
 
-          <View className="flex-row items-center space-x-3 gap-3">
-            <View className="w-8 h-8 rounded-xl bg-amber-500/20 items-center justify-center border border-amber-500/30">
-              <Trophy size={16} color="#f59e0b" />
+          <View className="flex-row items-center gap-3">
+            <View className="w-9 h-9 rounded-xl bg-warning/10 items-center justify-center">
+              <Trophy size={17} color={THEME_COLORS.warning} />
             </View>
             <View className="flex-1">
-              <Text className="text-sm font-bold text-white">Duy trì Kỷ luật & Đua top toàn quốc</Text>
-              <Text className="text-[11px] text-slate-400">
-                Tích lũy kinh nghiệm (XP), giữ chuỗi ngày học liên tục (Streak).
+              <Text className="text-sm font-bold text-foreground">Đồng bộ XP & Chuỗi học</Text>
+              <Text className="text-xs text-muted-foreground">
+                Ghi nhận kết quả Chơi mà học và bài luyện tập chung 1 tài khoản.
               </Text>
             </View>
           </View>
 
-          <View className="flex-row items-center space-x-3 gap-3">
-            <View className="w-8 h-8 rounded-xl bg-indigo-500/20 items-center justify-center border border-indigo-500/30">
-              <BookOpen size={16} color="#818cf8" />
+          <View className="flex-row items-center gap-3">
+            <View className="w-9 h-9 rounded-xl bg-primary/10 items-center justify-center">
+              <BookOpen size={17} color={THEME_COLORS.primary} />
             </View>
             <View className="flex-1">
-              <Text className="text-sm font-bold text-white">Sổ Lỗi Sai & Ôn tập thông minh</Text>
-              <Text className="text-[11px] text-slate-400">
-                Tự động lưu câu sai, giải chi tiết và nhắc nhở ôn lại đúng lúc.
+              <Text className="text-sm font-bold text-foreground">Sổ lỗi sai thông minh</Text>
+              <Text className="text-xs text-muted-foreground">
+                Tự động lưu câu sai để ôn lại đúng lịch.
               </Text>
             </View>
           </View>
         </View>
 
-        {/* Action Buttons */}
-        <View className="mx-6 space-y-3 gap-3 mb-8">
-          {/* Primary Action: Sign in with Google */}
+        <View className="mx-5 mb-6">
           <TouchableOpacity
-            onPress={handleGoogleLoginPress}
+            onPress={() => {
+              void handleGoogleLoginPress();
+            }}
             disabled={loading}
             activeOpacity={0.85}
-            className="w-full bg-white active:bg-slate-100 py-4 px-6 rounded-2xl flex-row items-center justify-center space-x-3 gap-3 shadow-xl"
+            className="w-full bg-card border border-input py-4 px-6 rounded-xl flex-row items-center justify-center gap-3"
           >
             {loading ? (
-              <ActivityIndicator color="#0f172a" />
+              <ActivityIndicator color={THEME_COLORS.primary} />
             ) : (
               <>
                 <GoogleIcon />
-                <Text className="text-slate-900 font-bold text-sm">
-                  Tiếp Tục Với Google
+                <Text className="text-foreground font-semibold text-sm">
+                  Tiếp tục với Google
                 </Text>
               </>
             )}
           </TouchableOpacity>
         </View>
 
-        {/* Security Footer Note */}
-        <View className="mx-6 mb-8 flex-row items-center justify-center space-x-1.5 gap-1.5 opacity-70">
-          <ShieldCheck size={14} color="#94a3b8" />
-          <Text className="text-[11px] text-slate-400 text-center">
-            Bảo mật thông tin qua Google • An toàn & Nhanh chóng
+        <View className="mx-6 mb-8 flex-row items-center justify-center gap-1.5">
+          <ShieldCheck size={14} color={THEME_COLORS.textMuted} />
+          <Text className="text-xs text-muted-foreground text-center">
+            Xác thực an toàn qua tài khoản Google
           </Text>
         </View>
       </ScrollView>

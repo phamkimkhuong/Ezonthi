@@ -45,6 +45,8 @@ export const CompetencyChart: React.FC = () => {
       ? 'Tuyển sinh Vào 10'
       : selectedGrade === 'grade11'
       ? 'Khối 11 Phân Hóa'
+      : selectedGrade === 'grade12'
+      ? 'Tốt nghiệp THPT'
       : 'Chuẩn GDPT 2018';
 
   const gradeSubText =
@@ -52,62 +54,59 @@ export const CompetencyChart: React.FC = () => {
       ? 'Độ sẵn sàng thi tuyển sinh vào 10'
       : selectedGrade === 'grade11'
       ? 'Mức độ nắm vững kiến thức lớp 11'
+      : selectedGrade === 'grade12'
+      ? 'Ôn luyện tốt nghiệp THPT lớp 12'
       : 'Độ vững vàng kiến thức lớp 10';
 
   return (
-    <View className="bg-slate-900/90 border border-slate-800 rounded-3xl p-5 shadow-xl my-4">
-      {/* Header */}
-      <View className="flex-row items-center justify-between mb-4">
-        <View className="flex-row items-center space-x-2 gap-2">
-          <View className="w-8 h-8 rounded-xl bg-indigo-500/20 items-center justify-center border border-indigo-500/30">
-            <TrendingUp size={16} color="#818CF8" />
+    <View className="bg-card border border-border rounded-2xl p-4 my-3">
+      <View className="flex-row items-center justify-between mb-3.5">
+        <View className="flex-row items-center gap-2.5 flex-1 mr-2">
+          <View className="w-8 h-8 rounded-xl bg-primary/10 items-center justify-center">
+            <TrendingUp size={16} color="#0b5cc4" />
           </View>
-          <View>
-            <Text className="text-white font-bold text-base">Đánh Giá Năng Lực</Text>
-            <Text className="text-xs text-slate-400">{gradeSubText}</Text>
+          <View className="flex-1">
+            <Text className="text-foreground font-bold text-sm">Đánh giá năng lực</Text>
+            <Text className="text-xs text-muted-foreground" numberOfLines={1}>{gradeSubText}</Text>
           </View>
         </View>
 
-        <View className="bg-indigo-500/20 px-2.5 py-1 rounded-full border border-indigo-500/30">
-          <Text className="text-[11px] font-bold text-indigo-300">{gradeBadgeText}</Text>
+        <View className="bg-primary/10 px-2.5 py-1 rounded-full">
+          <Text className="text-[11px] font-semibold text-primary">{gradeBadgeText}</Text>
         </View>
       </View>
 
-      {/* Main Readiness Gauge Row */}
-      <View className="flex-row items-center justify-between bg-slate-950/60 p-4 rounded-2xl border border-slate-800/80 mb-5">
-        <View className="flex-1 pr-4">
-          <Text className="text-xs font-semibold text-slate-400 uppercase tracking-wider">
-            Chỉ số sẵn sàng thi
+      <View className="flex-row items-center justify-between bg-background p-3.5 rounded-xl border border-border mb-4">
+        <View className="flex-1 pr-3">
+          <Text className="text-[11px] font-semibold text-muted-foreground uppercase tracking-wider">
+            Trung bình các môn đã học
           </Text>
           <View className="flex-row items-baseline mt-1 mb-1">
-            <Text className="text-3xl font-black text-white">{overallCompetency}%</Text>
-            <Text className="text-xs text-slate-400 font-medium ml-1.5">
-              {overallCompetency >= 80 ? '🔥 Rất vững vàng' : overallCompetency >= 50 ? '📈 Đang bứt phá' : '🌱 Cần rèn luyện'}
+            <Text className="text-2xl font-bold text-foreground">{overallCompetency}%</Text>
+            <Text className="text-xs text-muted-foreground font-medium ml-2">
+              {overallCompetency >= 80 ? 'Khá vững' : overallCompetency >= 50 ? 'Đang tiến bộ' : 'Chưa đủ dữ liệu'}
             </Text>
           </View>
-          <Text className="text-[11px] text-slate-400 leading-relaxed">
-            Dựa trên điểm tích lũy chuyên đề và độ chính xác các câu hỏi đã luyện tập.
+          <Text className="text-[11px] text-muted-foreground leading-relaxed">
+            Dựa trên độ chính xác các câu hỏi luyện tập nhanh trên máy.
           </Text>
         </View>
 
-        {/* Circular SVG Chart */}
-        <View className="w-24 h-24 items-center justify-center">
-          <Svg width="90" height="90" viewBox="0 0 90 90">
-            {/* Background circle */}
+        <View className="w-20 h-20 items-center justify-center">
+          <Svg width="80" height="80" viewBox="0 0 90 90">
             <Circle
               cx="45"
               cy="45"
               r={radius}
-              stroke="#334155"
+              stroke="#dce5f0"
               strokeWidth="7"
               fill="transparent"
             />
-            {/* Foreground progress circle */}
             <Circle
               cx="45"
               cy="45"
               r={radius}
-              stroke="#6366F1"
+              stroke="#0b5cc4"
               strokeWidth="7"
               strokeDasharray={`${circumference} ${circumference}`}
               strokeDashoffset={strokeDashoffset}
@@ -118,43 +117,44 @@ export const CompetencyChart: React.FC = () => {
             />
           </Svg>
           <View className="absolute items-center justify-center">
-            <Award size={20} color="#818CF8" />
+            <Award size={18} color="#0b5cc4" />
           </View>
         </View>
       </View>
 
-      {/* Subject Breakdown Bars */}
-      <Text className="text-xs font-bold text-slate-400 uppercase tracking-wider mb-3">
-        Phân bố năng lực {subjectStats.length} môn học
-      </Text>
+      {subjectStats.length > 0 && (
+        <>
+          <Text className="text-[11px] font-semibold text-muted-foreground uppercase tracking-wider mb-2.5">
+            Phân bố {subjectStats.length} môn luyện nhanh
+          </Text>
+          <View className="gap-2.5">
+            {subjectStats.map((sub) => (
+              <View key={sub.id}>
+                <View className="flex-row items-center justify-between mb-1">
+                  <View className="flex-row items-center gap-1.5">
+                    <View
+                      style={{ backgroundColor: sub.color }}
+                      className="w-2 h-2 rounded-full"
+                    />
+                    <Text className="text-xs font-semibold text-foreground">{sub.name}</Text>
+                  </View>
+                  <Text className="text-xs font-bold text-muted-foreground">{sub.score}%</Text>
+                </View>
 
-      <View className="space-y-3 gap-2.5">
-        {subjectStats.map((sub) => (
-          <View key={sub.id}>
-            <View className="flex-row items-center justify-between mb-1">
-              <View className="flex-row items-center space-x-1.5 gap-1.5">
-                <View
-                  style={{ backgroundColor: sub.color }}
-                  className="w-2 h-2 rounded-full"
-                />
-                <Text className="text-xs font-semibold text-slate-200">{sub.name}</Text>
+                <View className="h-2 bg-muted rounded-full overflow-hidden">
+                  <View
+                    style={{
+                      width: `${Math.max(0, Math.min(100, sub.score))}%`,
+                      backgroundColor: sub.color,
+                    }}
+                    className="h-full rounded-full"
+                  />
+                </View>
               </View>
-              <Text className="text-xs font-mono font-bold text-slate-300">{sub.score}%</Text>
-            </View>
-
-            {/* Progress Track */}
-            <View className="h-2 bg-slate-800 rounded-full overflow-hidden">
-              <View
-                style={{
-                  width: `${Math.max(5, sub.score)}%`,
-                  backgroundColor: sub.color
-                }}
-                className="h-full rounded-full"
-              />
-            </View>
+            ))}
           </View>
-        ))}
-      </View>
+        </>
+      )}
     </View>
   );
 };

@@ -1,4 +1,4 @@
-import type { GradeCode, SubjectCode } from '@/types';
+import type { GradeCode, SubjectCode } from '../../types';
 import {
   INTERACTIVE_FOCUS_META,
   type InteractiveActivity,

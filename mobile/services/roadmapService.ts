@@ -17,7 +17,7 @@ import type {
 } from './roadmapTypes';
 import type { GradeCode, SubjectCode } from '../../src/types';
 
-const R2_PUBLIC_BASE = (process.env.EXPO_PUBLIC_R2_PUBLIC_URL).replace(/\/$/, '');
+const R2_PUBLIC_BASE = (process.env.EXPO_PUBLIC_R2_PUBLIC_URL || '').replace(/\/$/, '');
 const CATALOG_STORAGE_KEY = 'mobile_roadmap_catalog_v1';
 const BUNDLE_STORAGE_PREFIX = 'mobile_roadmap_bundle_v1_';
 
@@ -41,7 +41,7 @@ class MobileRoadmapServiceClass {
 
   private getResourceUrl(relativePath: string): string {
     const cleanPath = relativePath.replace(/^\//, '');
-    return `${R2_PUBLIC_BASE}/${cleanPath}`;
+    return R2_PUBLIC_BASE ? `${R2_PUBLIC_BASE}/${cleanPath}` : '';
   }
 
   /**
@@ -82,6 +82,7 @@ class MobileRoadmapServiceClass {
 
     this.inFlightCatalog = (async () => {
       const url = this.getResourceUrl('roadmap/index.json');
+      if (!url) return this.memoryCatalog;
       try {
         const controller = new AbortController();
         const timeoutId = setTimeout(() => controller.abort(), 8000); // 8s timeout
@@ -192,6 +193,7 @@ class MobileRoadmapServiceClass {
     const fetchPromise = (async () => {
       const relativePath = `roadmap/${grade}/${subject}.json`;
       const url = this.getResourceUrl(relativePath);
+      if (!url) return this.memoryBundles.get(key) || null;
       const storageKey = `${BUNDLE_STORAGE_PREFIX}${key}`;
 
       try {

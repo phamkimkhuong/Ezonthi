@@ -12,7 +12,7 @@ import {
 import { DataService } from '../services/dataService';
 
 export type { UserAttempt, TopicMastery, MobileMistake };
-export type GradeId = 'grade9' | 'grade10' | 'grade11';
+export type GradeId = 'grade9' | 'grade10' | 'grade11' | 'grade12';
 
 export interface GradeOption {
   id: GradeId;
@@ -36,7 +36,7 @@ export const GRADE_OPTIONS: GradeOption[] = [
     badge: 'Trọng tâm',
     description: 'Luyện thi vào lớp 10 THPT công lập & chuyên',
     icon: 'GraduationCap',
-    color: '#6366f1',
+    color: '#0b5cc4',
   },
   {
     id: 'grade10',
@@ -47,7 +47,7 @@ export const GRADE_OPTIONS: GradeOption[] = [
     badge: 'Chương trình mới',
     description: 'Nền tảng THPT & Đánh giá năng lực',
     icon: 'BookOpen',
-    color: '#0ea5e9',
+    color: '#0e7490',
   },
   {
     id: 'grade11',
@@ -58,7 +58,18 @@ export const GRADE_OPTIONS: GradeOption[] = [
     badge: 'Nâng cao',
     description: 'Kiến thức cốt lõi & Hướng nghiệp',
     icon: 'Sparkles',
-    color: '#10b981',
+    color: '#047857',
+  },
+  {
+    id: 'grade12',
+    label: 'Lớp 12 (Tốt nghiệp THPT)',
+    shortLabel: 'Lớp 12',
+    name: 'Lớp 12 (Tốt nghiệp THPT)',
+    shortName: 'Lớp 12',
+    badge: 'THPT',
+    description: 'Lộ trình & kho đề thi thật các tỉnh',
+    icon: 'Trophy',
+    color: '#c2410c',
   },
 ];
 

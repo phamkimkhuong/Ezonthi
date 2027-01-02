@@ -1,3 +1,27 @@
 @tailwind base;
 @tailwind components;
 @tailwind utilities;
+
+@layer utilities {
+  .font-plex {
+    font-family: IBMPlexSans_400Regular;
+  }
+  .font-medium {
+    font-family: IBMPlexSans_500Medium;
+  }
+  .font-semibold {
+    font-family: IBMPlexSans_600SemiBold;
+  }
+  .font-bold {
+    font-family: IBMPlexSans_700Bold;
+  }
+  .font-reading {
+    font-family: SourceSerif4_400Regular;
+  }
+  .font-reading-semibold {
+    font-family: SourceSerif4_600SemiBold;
+  }
+  .font-reading-bold {
+    font-family: SourceSerif4_700Bold;
+  }
+}

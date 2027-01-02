@@ -43,22 +43,22 @@ export default function VocabularyUnitScreen() {
   };
 
   return (
-    <View className="flex-1 bg-slate-950">
+    <View className="flex-1 bg-background">
       {/* Header Điều Hướng */}
-      <View className="bg-slate-900 border-b border-slate-800 pt-12 pb-3 px-4">
+      <View className="bg-card border-b border-border pt-12 pb-3 px-4">
         <View className="flex-row items-center justify-between mb-3">
           <TouchableOpacity
             onPress={() => router.back()}
-            className="p-2 rounded-xl bg-slate-800 border border-slate-700"
+            className="p-2 rounded-xl bg-muted border border-border"
           >
-            <ArrowLeft size={18} color="#94a3b8" />
+            <ArrowLeft size={18} color="#526277" />
           </TouchableOpacity>
 
           <View className="items-center flex-1 mx-3">
-            <Text className="text-sm font-black text-white text-center" numberOfLines={1}>
+            <Text className="text-sm font-bold text-foreground text-center" numberOfLines={1}>
               {parsedUnit === 'all' ? 'Toàn Bộ 10 Unit' : `Unit ${parsedUnit}: ${unitInfo.title}`}
             </Text>
-            <Text className="text-[11px] text-slate-400 text-center" numberOfLines={1}>
+            <Text className="text-[11px] text-muted-foreground text-center" numberOfLines={1}>
               {unitInfo.theme} • {words.length} từ
             </Text>
           </View>
@@ -67,17 +67,17 @@ export default function VocabularyUnitScreen() {
         </View>
 
         {/* 3 Tabs Chế Độ Học (Segmented Control) */}
-        <View className="flex-row bg-slate-950 p-1 rounded-2xl border border-slate-800">
+        <View className="flex-row bg-background p-1 rounded-2xl border border-border">
           <TouchableOpacity
             onPress={() => switchMode('flashcard')}
             activeOpacity={0.8}
             className={`flex-1 py-2 rounded-xl items-center justify-center ${
-              activeMode === 'flashcard' ? 'bg-indigo-600 shadow-sm' : ''
+              activeMode === 'flashcard' ? 'bg-primary shadow-sm' : ''
             }`}
           >
             <Text
               className={`text-xs font-bold ${
-                activeMode === 'flashcard' ? 'text-white' : 'text-slate-400'
+                activeMode === 'flashcard' ? 'text-white' : 'text-muted-foreground'
               }`}
             >
               🃏 Flashcard
@@ -88,12 +88,12 @@ export default function VocabularyUnitScreen() {
             onPress={() => switchMode('quiz')}
             activeOpacity={0.8}
             className={`flex-1 py-2 rounded-xl items-center justify-center ${
-              activeMode === 'quiz' ? 'bg-indigo-600 shadow-sm' : ''
+              activeMode === 'quiz' ? 'bg-primary shadow-sm' : ''
             }`}
           >
             <Text
               className={`text-xs font-bold ${
-                activeMode === 'quiz' ? 'text-white' : 'text-slate-400'
+                activeMode === 'quiz' ? 'text-white' : 'text-muted-foreground'
               }`}
             >
               ⚡ Speed Quiz
@@ -104,12 +104,12 @@ export default function VocabularyUnitScreen() {
             onPress={() => switchMode('spelling')}
             activeOpacity={0.8}
             className={`flex-1 py-2 rounded-xl items-center justify-center ${
-              activeMode === 'spelling' ? 'bg-indigo-600 shadow-sm' : ''
+              activeMode === 'spelling' ? 'bg-primary shadow-sm' : ''
             }`}
           >
             <Text
               className={`text-xs font-bold ${
-                activeMode === 'spelling' ? 'text-white' : 'text-slate-400'
+                activeMode === 'spelling' ? 'text-white' : 'text-muted-foreground'
               }`}
             >
               ✍️ Spelling

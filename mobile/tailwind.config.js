@@ -1,29 +1,82 @@
+const { COLORS, FONT_FAMILIES } = require('./constants/themePalette');
+
 /** @type {import('tailwindcss').Config} */
 module.exports = {
   content: [
-    "./app/**/*.{js,jsx,ts,tsx}",
-    "./components/**/*.{js,jsx,ts,tsx}"
+    './app/**/*.{js,jsx,ts,tsx}',
+    './components/**/*.{js,jsx,ts,tsx}',
   ],
-  presets: [require("nativewind/preset")],
+  presets: [require('nativewind/preset')],
   theme: {
     extend: {
       colors: {
-        primary: {
-          50: '#eef2ff',
-          100: '#e0e7ff',
-          500: '#6366f1',
-          600: '#4f46e5',
-          700: '#4338ca',
-          900: '#312e81',
+        background: COLORS.background,
+        foreground: COLORS.foreground,
+        card: {
+          DEFAULT: COLORS.card,
+          foreground: COLORS.foreground,
         },
-        dark: {
-          bg: '#0f172a',
-          card: '#1e293b',
-          border: '#334155',
-          text: '#f8fafc',
-          muted: '#94a3b8'
-        }
-      }
+        secondary: {
+          DEFAULT: COLORS.secondary,
+          foreground: COLORS.foreground,
+        },
+        muted: {
+          DEFAULT: COLORS.muted,
+          foreground: COLORS.mutedForeground,
+        },
+        primary: {
+          DEFAULT: COLORS.primary,
+          foreground: COLORS.primaryForeground,
+          ink: COLORS.brandInk,
+        },
+        accent: {
+          DEFAULT: COLORS.accent,
+          foreground: COLORS.accentForeground,
+        },
+        info: {
+          DEFAULT: COLORS.info,
+          foreground: COLORS.infoForeground,
+        },
+        success: {
+          DEFAULT: COLORS.success,
+          foreground: COLORS.successForeground,
+        },
+        warning: {
+          DEFAULT: COLORS.warning,
+          foreground: COLORS.warningForeground,
+        },
+        destructive: {
+          DEFAULT: COLORS.destructive,
+          foreground: COLORS.destructiveForeground,
+        },
+        border: COLORS.border,
+        input: COLORS.input,
+        brand: {
+          ink: COLORS.brandInk,
+          action: COLORS.brandAction,
+          learning: COLORS.brandLearning,
+          paper: COLORS.background,
+          line: COLORS.border,
+        },
+        subject: {
+          math: COLORS.subjectMath,
+          physics: COLORS.subjectPhysics,
+          chemistry: COLORS.subjectChemistry,
+          biology: COLORS.subjectBiology,
+          history: COLORS.subjectHistory,
+          english: COLORS.subjectEnglish,
+        },
+      },
+      fontFamily: {
+        sans: [FONT_FAMILIES.sans],
+        medium: [FONT_FAMILIES.sansMedium],
+        semibold: [FONT_FAMILIES.sansSemiBold],
+        bold: [FONT_FAMILIES.sansBold],
+        reading: [FONT_FAMILIES.reading],
+        'reading-medium': [FONT_FAMILIES.readingMedium],
+        'reading-semibold': [FONT_FAMILIES.readingSemiBold],
+        'reading-bold': [FONT_FAMILIES.readingBold],
+      },
     },
   },
   plugins: [],

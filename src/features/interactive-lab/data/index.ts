@@ -1,4 +1,4 @@
-import type { GradeCode, SubjectCode } from '@/types';
+import type { GradeCode, SubjectCode } from '../../../types';
 import type { InteractiveActivity } from '../types';
 import { PHYSICS_10_KINEMATICS_ACTIVITIES } from './physics10Kinematics';
 import { PHYSICS_10_DYNAMICS_ACTIVITIES } from './physics10Dynamics';

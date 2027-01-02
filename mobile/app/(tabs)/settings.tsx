@@ -1,12 +1,23 @@
 import { useState } from 'react';
 import { View, Text, ScrollView, TouchableOpacity, Switch, Alert } from 'react-native';
 import { useRouter } from 'expo-router';
-import { Bell, Volume2, Vibrate, RefreshCcw, Sparkles, Clock, LogIn, LogOut } from 'lucide-react-native';
+import {
+  Bell,
+  Volume2,
+  Vibrate,
+  RefreshCcw,
+  Clock,
+  LogIn,
+  LogOut,
+  Trophy,
+  ChevronRight,
+} from 'lucide-react-native';
 import { MobileAuthService } from '../../services/authService';
 import { ReminderModal } from '../../components/ReminderModal';
 import { useUserStore } from '../../stores';
 import { formatHourMinute } from '../../utils';
 import { NotificationService } from '../../services/notificationService';
+import { THEME_COLORS } from '../../constants/theme';
 
 export default function SettingsScreen() {
   const router = useRouter();
@@ -22,7 +33,7 @@ export default function SettingsScreen() {
     toggleHaptic,
     updateReminder,
     resetProgress,
-    streak
+    streak,
   } = useUserStore();
 
   const formattedTime = formatHourMinute(reminderHour, reminderMinute);
@@ -30,8 +41,12 @@ export default function SettingsScreen() {
   const handleToggleReminder = async (val: boolean) => {
     updateReminder(reminderHour, reminderMinute, val);
     if (val) {
-      await NotificationService.scheduleDailyReminder(reminderHour, reminderMinute, streak);
-      Alert.alert('Đã bật thông báo', `Ứng dụng sẽ nhắc bạn vào lúc ${formattedTime} mỗi tối.`);
+      const id = await NotificationService.scheduleDailyReminder(reminderHour, reminderMinute, streak);
+      if (id) {
+        Alert.alert('Đã bật thông báo', `Ứng dụng sẽ nhắc bạn lúc ${formattedTime} mỗi tối.`);
+      } else {
+        Alert.alert('Cần cấp quyền thông báo', 'Vui lòng bật quyền thông báo trong Cài đặt máy.');
+      }
     } else {
       await NotificationService.cancelAll();
       Alert.alert('Đã tắt thông báo', 'Bạn có thể bật lại bất cứ lúc nào.');
@@ -39,7 +54,7 @@ export default function SettingsScreen() {
   };
 
   const handleSignOut = () => {
-    Alert.alert('Đăng Xuất', 'Bạn có chắc chắn muốn đăng xuất tài khoản?', [
+    Alert.alert('Đăng xuất', 'Bạn có chắc chắn muốn đăng xuất tài khoản?', [
       { text: 'Hủy', style: 'cancel' },
       {
         text: 'Đăng xuất',
@@ -47,195 +62,206 @@ export default function SettingsScreen() {
         onPress: async () => {
           try {
             await MobileAuthService.signOut();
-          } catch { Alert.alert('Chưa đăng xuất', 'Dữ liệu chưa lưu hoặc phiên đăng nhập chưa đóng. Vui lòng thử lại.'); }
-        }
-      }
+          } catch {
+            Alert.alert('Chưa đăng xuất', 'Dữ liệu chưa lưu hoặc phiên chưa đóng. Vui lòng thử lại.');
+          }
+        },
+      },
     ]);
   };
 
   const handleReset = () => {
     Alert.alert(
-      'Xác nhận đặt lại tiến độ?',
-      'Chỉ đặt lại dữ liệu đã đồng bộ trên thiết bị. Bài chờ đồng bộ và bản nháp được giữ; dữ liệu cloud sẽ được tải lại.',
+      'Đặt lại tiến độ trên thiết bị?',
+      'Chỉ đặt lại dữ liệu đã đồng bộ trên máy. Bài chờ đồng bộ và bản nháp được giữ; dữ liệu cloud sẽ được tải lại.',
       [
         { text: 'Hủy', style: 'cancel' },
-        { text: 'Đặt lại', style: 'destructive', onPress: resetProgress }
+        { text: 'Đặt lại', style: 'destructive', onPress: resetProgress },
       ]
     );
   };
 
   return (
-    <ScrollView className="flex-1 bg-slate-950 px-4 py-3" showsVerticalScrollIndicator={false}>
-      {/* Account Section */}
-      <Text className="text-xs font-bold text-slate-400 uppercase tracking-wider mb-2">
-        Tài Khoản Học Sinh
+    <ScrollView className="flex-1 bg-background px-4 py-3" showsVerticalScrollIndicator={false}>
+      <Text className="text-xs font-semibold text-muted-foreground uppercase tracking-wider mb-2">
+        Tài khoản
       </Text>
 
-      <View className="bg-slate-900 border border-slate-800 rounded-3xl p-4 mb-5">
+      <View className="bg-card border border-border rounded-2xl p-4 mb-4">
         {user ? (
-          <View className="flex-row items-center justify-between">
-            <View className="flex-row items-center space-x-3 gap-3 flex-1">
-              <View className="w-12 h-12 rounded-2xl bg-indigo-600/30 border border-indigo-500/50 items-center justify-center">
-                <Text className="text-lg font-black text-indigo-300">
-                  {user.displayName ? user.displayName.charAt(0).toUpperCase() : (user.email ? user.email.charAt(0).toUpperCase() : 'K')}
+          <View className="flex-row items-center justify-between gap-2">
+            <View className="flex-row items-center gap-3 flex-1">
+              <View className="w-11 h-11 rounded-xl bg-primary/10 border border-primary/20 items-center justify-center">
+                <Text className="text-base font-bold text-primary">
+                  {(user.displayName || user.email || 'K').charAt(0).toUpperCase()}
                 </Text>
               </View>
               <View className="flex-1">
-                <Text className="font-bold text-sm text-white" numberOfLines={1}>
+                <Text className="font-bold text-sm text-foreground" numberOfLines={1}>
                   {user.displayName || user.email || 'Học viên EZ'}
                 </Text>
-                <Text className="text-xs text-slate-400" numberOfLines={1}>
+                <Text className="text-xs text-muted-foreground" numberOfLines={1}>
                   {user.email || 'Tài khoản học tập'}
                 </Text>
               </View>
             </View>
-
             <TouchableOpacity
               onPress={handleSignOut}
-              activeOpacity={0.7}
-              className="p-2.5 bg-slate-800 rounded-xl border border-slate-700"
+              accessibilityLabel="Đăng xuất"
+              className="p-2.5 bg-muted rounded-xl border border-border"
             >
-              <LogOut size={16} color="#f43f5e" />
+              <LogOut size={16} color={THEME_COLORS.danger} />
             </TouchableOpacity>
           </View>
         ) : (
-          <View className="items-center py-2">
-            <Text className="text-sm font-bold text-white mb-1">Chưa đăng nhập tài khoản</Text>
-            <Text className="text-xs text-slate-400 text-center mb-4">
-              Đăng nhập để lưu trữ kết quả và ghi danh trên Bảng Xếp Hạng toàn quốc.
+          <View className="items-center py-1">
+            <Text className="text-sm font-bold text-foreground mb-1">Chưa đăng nhập</Text>
+            <Text className="text-xs text-muted-foreground text-center mb-3.5">
+              Đăng nhập để đồng bộ tiến độ giữa điện thoại và web.
             </Text>
             <TouchableOpacity
               onPress={() => router.push('/auth')}
-              activeOpacity={0.8}
-              className="w-full py-3 bg-indigo-600 rounded-2xl flex-row items-center justify-center space-x-2 gap-2 shadow-md shadow-indigo-600/20"
+              activeOpacity={0.85}
+              className="w-full py-3 bg-primary rounded-xl flex-row items-center justify-center gap-2"
             >
-              <LogIn size={16} color="#ffffff" />
-              <Text className="text-white font-bold text-xs">Đăng Nhập Bằng Google</Text>
+              <LogIn size={16} color={THEME_COLORS.primaryForeground} />
+              <Text className="text-primary-foreground font-semibold text-xs">
+                Đăng nhập bằng Google
+              </Text>
             </TouchableOpacity>
           </View>
         )}
       </View>
 
-      {/* Reminder Setting Section */}
-      <Text className="text-xs font-bold text-slate-400 uppercase tracking-wider mb-2">
-        Hệ Thống Thông Báo Nhắc Học (Push Notification)
+      <TouchableOpacity
+        onPress={() => router.push('/(tabs)/rank' as any)}
+        activeOpacity={0.75}
+        className="bg-card border border-border rounded-2xl p-3.5 mb-5 flex-row items-center gap-3"
+      >
+        <View className="w-10 h-10 rounded-xl bg-warning/10 items-center justify-center">
+          <Trophy size={18} color={THEME_COLORS.warning} />
+        </View>
+        <View className="flex-1">
+          <Text className="text-sm font-bold text-foreground">Bảng xếp hạng</Text>
+          <Text className="text-xs text-muted-foreground">Top 20 học sinh toàn hệ thống</Text>
+        </View>
+        <ChevronRight size={18} color={THEME_COLORS.textMuted} />
+      </TouchableOpacity>
+
+      <Text className="text-xs font-semibold text-muted-foreground uppercase tracking-wider mb-2">
+        Nhắc nhở học tập
       </Text>
 
-      <View className="bg-slate-900 border border-slate-800 rounded-3xl p-4 mb-5 space-y-4 gap-4">
-        {/* Switch toggle */}
+      <View className="bg-card border border-border rounded-2xl p-4 mb-5 gap-3.5">
         <View className="flex-row items-center justify-between">
-          <View className="flex-row items-center space-x-3 gap-3 flex-1">
-            <View className="w-10 h-10 bg-indigo-500/20 rounded-xl items-center justify-center border border-indigo-500/30">
-              <Bell size={20} color="#818cf8" />
+          <View className="flex-row items-center gap-3 flex-1">
+            <View className="w-10 h-10 bg-primary/10 rounded-xl items-center justify-center">
+              <Bell size={19} color={THEME_COLORS.primary} />
             </View>
             <View className="flex-1">
-              <Text className="font-bold text-sm text-white">Nhắc nhở học tập hàng ngày</Text>
-              <Text className="text-xs text-slate-400">Tự động hẹn giờ trên máy không cần 4G/Wifi</Text>
+              <Text className="font-bold text-sm text-foreground">Nhắc học hằng ngày</Text>
+              <Text className="text-xs text-muted-foreground">Chạy cục bộ, không cần mạng</Text>
             </View>
           </View>
-
           <Switch
             value={reminderEnabled}
-            onValueChange={handleToggleReminder}
-            trackColor={{ false: '#334155', true: '#4f46e5' }}
-            thumbColor={reminderEnabled ? '#ffffff' : '#94a3b8'}
+            onValueChange={(val) => {
+              void handleToggleReminder(val);
+            }}
+            trackColor={{ false: '#cbd5e1', true: THEME_COLORS.primary }}
+            thumbColor="#ffffff"
           />
         </View>
 
-        {/* Schedule button */}
         {reminderEnabled && (
           <TouchableOpacity
             onPress={() => setReminderModalVisible(true)}
-            activeOpacity={0.7}
-            className="flex-row items-center justify-between p-3.5 bg-slate-800/80 rounded-2xl border border-slate-700"
+            activeOpacity={0.75}
+            className="flex-row items-center justify-between p-3 bg-background rounded-xl border border-border"
           >
-            <View className="flex-row items-center space-x-2 gap-2">
-              <Clock size={18} color="#f59e0b" />
-              <Text className="text-sm font-medium text-slate-200">Khung giờ nhắc hiện tại:</Text>
+            <View className="flex-row items-center gap-2">
+              <Clock size={16} color={THEME_COLORS.warning} />
+              <Text className="text-xs font-medium text-foreground">Khung giờ hiện tại</Text>
             </View>
-            <Text className="text-sm font-black text-amber-300 bg-amber-500/20 px-2.5 py-1 rounded-lg">
-              {formattedTime} ✏️
+            <Text className="text-xs font-bold text-warning bg-warning/10 px-2.5 py-1 rounded-lg">
+              {formattedTime}
             </Text>
           </TouchableOpacity>
         )}
 
-        {/* Test Notification */}
         <TouchableOpacity
           onPress={async () => {
             await NotificationService.sendTestNotification();
-            Alert.alert('Đã kích hoạt! 🔔', 'Bạn sẽ thấy thông báo của EZ Ôn Thi xuất hiện trên thanh trạng thái ngay lập tức.');
+            Alert.alert('Đã gửi thông báo thử', 'Kiểm tra thanh thông báo của máy.');
           }}
-          activeOpacity={0.7}
-          className="flex-row items-center justify-center space-x-2 gap-2 p-3 bg-indigo-600/20 border border-indigo-500/30 rounded-2xl"
+          activeOpacity={0.75}
+          className="flex-row items-center justify-center gap-2 p-2.5 bg-primary/10 border border-primary/20 rounded-xl"
         >
-          <Sparkles size={16} color="#818cf8" />
-          <Text className="text-xs font-bold text-indigo-300">Bấm thử chuông thông báo ngay 🔔</Text>
+          <Bell size={15} color={THEME_COLORS.primary} />
+          <Text className="text-xs font-semibold text-primary">Gửi thử chuông thông báo</Text>
         </TouchableOpacity>
       </View>
 
-      {/* Sensory & Feedback Settings */}
-      <Text className="text-xs font-bold text-slate-400 uppercase tracking-wider mb-2">
-        Trải Nghiệm Xúc Giác & Âm Thanh (Sensory UX)
+      <Text className="text-xs font-semibold text-muted-foreground uppercase tracking-wider mb-2">
+        Âm thanh & Rung
       </Text>
 
-      <View className="bg-slate-900 border border-slate-800 rounded-3xl p-4 mb-5 space-y-3.5 gap-3.5">
+      <View className="bg-card border border-border rounded-2xl p-4 mb-5 gap-3.5">
         <View className="flex-row items-center justify-between">
-          <View className="flex-row items-center space-x-3 gap-3 flex-1">
-            <View className="w-10 h-10 bg-emerald-500/20 rounded-xl items-center justify-center border border-emerald-500/30">
-              <Volume2 size={20} color="#10b981" />
+          <View className="flex-row items-center gap-3 flex-1">
+            <View className="w-10 h-10 bg-success/10 rounded-xl items-center justify-center">
+              <Volume2 size={19} color={THEME_COLORS.success} />
             </View>
             <View className="flex-1">
-              <Text className="font-bold text-sm text-white">Hiệu ứng âm thanh</Text>
-              <Text className="text-xs text-slate-400">Tiếng Ting! khi làm đúng kích thích hưng phấn</Text>
+              <Text className="font-bold text-sm text-foreground">Âm thanh phản hồi</Text>
+              <Text className="text-xs text-muted-foreground">Phát tiếng khi trả lời đúng</Text>
             </View>
           </View>
           <Switch
             value={soundEnabled}
             onValueChange={toggleSound}
-            trackColor={{ false: '#334155', true: '#10b981' }}
-            thumbColor={soundEnabled ? '#ffffff' : '#94a3b8'}
+            trackColor={{ false: '#cbd5e1', true: THEME_COLORS.success }}
+            thumbColor="#ffffff"
           />
         </View>
 
-        <View className="flex-row items-center justify-between pt-3 border-t border-slate-800">
-          <View className="flex-row items-center space-x-3 gap-3 flex-1">
-            <View className="w-10 h-10 bg-amber-500/20 rounded-xl items-center justify-center border border-amber-500/30">
-              <Vibrate size={20} color="#f59e0b" />
+        <View className="flex-row items-center justify-between pt-3 border-t border-border">
+          <View className="flex-row items-center gap-3 flex-1">
+            <View className="w-10 h-10 bg-warning/10 rounded-xl items-center justify-center">
+              <Vibrate size={19} color={THEME_COLORS.warning} />
             </View>
             <View className="flex-1">
-              <Text className="font-bold text-sm text-white">Rung phản hồi (Haptics)</Text>
-              <Text className="text-xs text-slate-400">Rung nhẹ bàn tay khi chạm chọn đáp án</Text>
+              <Text className="font-bold text-sm text-foreground">Rung phản hồi</Text>
+              <Text className="text-xs text-muted-foreground">Rung nhẹ khi chọn đáp án hoặc ghép cặp</Text>
             </View>
           </View>
           <Switch
             value={hapticEnabled}
             onValueChange={toggleHaptic}
-            trackColor={{ false: '#334155', true: '#f59e0b' }}
-            thumbColor={hapticEnabled ? '#ffffff' : '#94a3b8'}
+            trackColor={{ false: '#cbd5e1', true: THEME_COLORS.warning }}
+            thumbColor="#ffffff"
           />
         </View>
       </View>
 
-      {/* Danger Zone */}
-      <Text className="text-xs font-bold text-slate-400 uppercase tracking-wider mb-2">
-        Dữ Liệu & Bộ Nhớ
+      <Text className="text-xs font-semibold text-muted-foreground uppercase tracking-wider mb-2">
+        Dữ liệu thiết bị
       </Text>
 
-      <View className="bg-slate-900 border border-slate-800 rounded-3xl p-4 mb-8">
-        <TouchableOpacity
-          onPress={handleReset}
-          activeOpacity={0.7}
-          className="flex-row items-center space-x-3 gap-3 p-3 bg-rose-500/15 border border-rose-500/30 rounded-2xl"
-        >
-          <RefreshCcw size={18} color="#f43f5e" />
-          <View className="flex-1">
-            <Text className="font-bold text-sm text-rose-300">Đặt lại toàn bộ tiến độ học tập</Text>
-            <Text className="text-xs text-rose-200/70">Xóa chuỗi streak và bắt đầu lại từ đầu</Text>
-          </View>
-        </TouchableOpacity>
-      </View>
+      <TouchableOpacity
+        onPress={handleReset}
+        activeOpacity={0.75}
+        className="bg-card border border-destructive/25 rounded-2xl p-4 mb-10 flex-row items-center gap-3"
+      >
+        <View className="w-10 h-10 bg-destructive/10 rounded-xl items-center justify-center">
+          <RefreshCcw size={18} color={THEME_COLORS.danger} />
+        </View>
+        <View className="flex-1">
+          <Text className="font-bold text-sm text-destructive">Đặt lại dữ liệu đã đồng bộ</Text>
+          <Text className="text-xs text-muted-foreground">Giữ nguyên bài chờ gửi và bản nháp</Text>
+        </View>
+      </TouchableOpacity>
 
-      {/* Reminder Picker Modal */}
       <ReminderModal
         visible={reminderModalVisible}
         onClose={() => setReminderModalVisible(false)}
