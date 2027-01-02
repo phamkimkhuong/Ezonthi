@@ -1,14 +1,13 @@
 import type { GradeCode, SubjectCode } from '@/types';
 
 /**
- * Tầng sư phạm của mỗi thẻ trong mini-game tương tác:
- * - theory: Lý thuyết lõi (~30%)
- * - trap: Phân biệt bẫy / lỗi hay nhầm trong đề thi thật (~40%)
- * - apply: Vận dụng nhanh 5–15 giây (~30%)
+ * Trục kiến thức (MECE — không chồng lấn) của mỗi thẻ trong mini-game:
+ * - theory: Lý thuyết (gồm cả định nghĩa, quy luật, ngoại lệ và bẫy khái niệm)
+ * - apply: Vận dụng nhanh (tính nhẩm, đọc đồ thị, tình huống & bẫy áp dụng)
  */
-export type InteractiveTier = 'theory' | 'trap' | 'apply';
+export type InteractiveTier = 'theory' | 'apply';
 
-/** Chế độ trọng tâm học sinh có thể chủ động chọn (VD: chỉ ôn lý thuyết khi mất gốc) */
+/** Chế độ trọng tâm học sinh có thể chủ động chọn */
 export type InteractiveFocusMode = 'all' | InteractiveTier;
 
 export interface InteractiveBaseActivity {
@@ -69,6 +68,9 @@ export interface SortingBucketItem {
   /** Gắn trực tiếp từng thẻ với chương & dạng bài để lọc chuẩn xác */
   topicId?: string;
   questionTypeId?: string;
+  /** Bộ đáp án & hướng dẫn riêng khi trộn nhiều chủ đề Phân loại trong 1 phiên */
+  buckets?: SortingBucketDef[];
+  instruction?: string;
   explanation: string;
   hint?: string;
 }
@@ -94,12 +96,8 @@ export const INTERACTIVE_TIER_META: Record<
   { label: string; badgeClass: string }
 > = {
   theory: {
-    label: 'Lý thuyết lõi',
+    label: 'Lý thuyết',
     badgeClass: 'bg-info/10 text-info border border-info/25',
-  },
-  trap: {
-    label: 'Phân biệt bẫy',
-    badgeClass: 'bg-warning/10 text-warning border border-warning/25',
   },
   apply: {
     label: 'Vận dụng nhanh',
@@ -113,18 +111,14 @@ export const INTERACTIVE_FOCUS_META: Record<
 > = {
   all: {
     label: 'Hỗn hợp',
-    description: 'Trộn lý thuyết, bẫy và vận dụng nhanh giống nhịp ôn thi thật.',
+    description: 'Trộn cả lý thuyết và vận dụng nhanh giống nhịp ôn thi thật.',
   },
   theory: {
     label: 'Chỉ Lý thuyết',
-    description: 'Chỉ gồm định nghĩa, quy luật và công thức nền tảng cho bạn yếu lý thuyết.',
-  },
-  trap: {
-    label: 'Chuyên săn bẫy',
-    description: 'Tập trung toàn bộ các câu dễ nhầm dấu, thiếu điều kiện hoặc ngoại lệ.',
+    description: 'Gồm định nghĩa, quy luật, ngoại lệ và các bẫy khái niệm dễ nhầm.',
   },
   apply: {
     label: 'Vận dụng nhanh',
-    description: 'Bài tập mini tính nhẩm và xử lí tình huống trong 5–15 giây.',
+    description: 'Bài tập mini, đọc đồ thị và tình huống áp dụng trong 5–15 giây.',
   },
 };

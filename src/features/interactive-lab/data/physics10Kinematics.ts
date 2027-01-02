@@ -2,7 +2,7 @@ import type { InteractiveActivity } from '../types';
 
 /**
  * Bộ Pilot Vật lí 10 — Động học (phy10-t1).
- * Mọi thẻ được gắn chính xác topicId, questionTypeId và tầng (theory/trap/apply).
+ * Mọi thẻ được gắn chính xác topicId, questionTypeId và trục kiến thức (theory/apply).
  * Toàn bộ thẻ là biến thể mới bám sát dạng & bẫy từ 21 đề Vật lí 10 R2 (không copy đề gốc).
  */
 export const PHYSICS_10_KINEMATICS_ACTIVITIES: InteractiveActivity[] = [
@@ -31,7 +31,7 @@ export const PHYSICS_10_KINEMATICS_ACTIVITIES: InteractiveActivity[] = [
         id: 'p1',
         prompt: 'Đi $6\\text{ m}$ sang phải rồi quay lại $2\\text{ m}$',
         match: 'Quãng đường $8\\text{ m}$, độ dịch chuyển $4\\text{ m}$',
-        tier: 'trap',
+        tier: 'apply',
         topicId: 'phy10-t1',
         questionTypeId: 'phy10-qt9',
         hint: 'Quãng đường cộng dồn độ dài đi được; độ dịch chuyển chỉ tính từ đầu đến cuối.',
@@ -163,7 +163,7 @@ export const PHYSICS_10_KINEMATICS_ACTIVITIES: InteractiveActivity[] = [
         id: 's4',
         content: 'Vật có $v_0 = -6\\text{ m/s}$ và gia tốc $a = -2\\text{ m/s}^2$',
         bucketId: 'accel',
-        tier: 'trap',
+        tier: 'apply',
         topicId: 'phy10-t1',
         questionTypeId: 'phy10-qt13',
         hint: 'Cẩn thận bẫy dấu! Nhân $a$ với $v_0$ xem dương hay âm.',
@@ -183,7 +183,7 @@ export const PHYSICS_10_KINEMATICS_ACTIVITIES: InteractiveActivity[] = [
         id: 's6',
         content: 'Đồ thị $v–t$ là đường thẳng đi lên từ gốc tọa độ',
         bucketId: 'accel',
-        tier: 'trap',
+        tier: 'apply',
         topicId: 'phy10-t1',
         questionTypeId: 'phy10-qt15',
         hint: 'Độ lớn $|v|$ tăng dần hay giảm dần theo thời gian?',
@@ -203,7 +203,7 @@ export const PHYSICS_10_KINEMATICS_ACTIVITIES: InteractiveActivity[] = [
         id: 's8',
         content: 'Quả bóng được ném thẳng đứng lên cao (giai đoạn đang đi lên)',
         bucketId: 'decel',
-        tier: 'trap',
+        tier: 'apply',
         topicId: 'phy10-t1',
         questionTypeId: 'phy10-qt16',
         hint: 'Trọng lực hướng xuống luôn ngược chiều vận tốc khi bóng đi lên.',
@@ -258,7 +258,7 @@ export const PHYSICS_10_KINEMATICS_ACTIVITIES: InteractiveActivity[] = [
         id: 't2',
         content: 'Quãng đường đi được luôn bằng độ lớn độ dịch chuyển miễn là vật chuyển động thẳng.',
         bucketId: 'false',
-        tier: 'trap',
+        tier: 'theory',
         topicId: 'phy10-t1',
         questionTypeId: 'phy10-qt9',
         hint: 'Thử nghĩ xem vật đi thẳng rồi quay ngược lại trên chính đường đó thì sao?',
@@ -268,7 +268,7 @@ export const PHYSICS_10_KINEMATICS_ACTIVITIES: InteractiveActivity[] = [
         id: 't3',
         content: 'Gia tốc $a < 0$ luôn khẳng định vật đang chuyển động chậm dần đều.',
         bucketId: 'false',
-        tier: 'trap',
+        tier: 'theory',
         topicId: 'phy10-t1',
         questionTypeId: 'phy10-qt13',
         hint: 'Nếu vật đang đi ngược chiều dương ($v < 0$) và tăng tốc thì sao?',
@@ -278,7 +278,7 @@ export const PHYSICS_10_KINEMATICS_ACTIVITIES: InteractiveActivity[] = [
         id: 't4',
         content: 'Trên đồ thị $d–t$, đường thẳng song song trục thời gian biểu diễn vật đứng yên.',
         bucketId: 'true',
-        tier: 'trap',
+        tier: 'theory',
         topicId: 'phy10-t1',
         questionTypeId: 'phy10-qt12',
         hint: 'Đọc kĩ trục tung là độ dịch chuyển $d$ chứ không phải vận tốc $v$!',
@@ -288,7 +288,7 @@ export const PHYSICS_10_KINEMATICS_ACTIVITIES: InteractiveActivity[] = [
         id: 't5',
         content: 'Trên đồ thị $d–t$, đường thẳng song song trục thời gian biểu diễn vật thẳng đều.',
         bucketId: 'false',
-        tier: 'trap',
+        tier: 'theory',
         topicId: 'phy10-t1',
         questionTypeId: 'phy10-qt12',
         hint: 'Đồ thị nào nằm ngang mới là thẳng đều?',

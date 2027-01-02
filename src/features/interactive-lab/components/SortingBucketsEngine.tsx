@@ -59,10 +59,12 @@ const DraggableActiveCard: React.FC<{
   item: SortingBucketItem;
   shakeKey: number;
   isError: boolean;
-}> = ({ item, shakeKey, isError }) => {
+  disabled: boolean;
+}> = ({ item, shakeKey, isError, disabled }) => {
   const { attributes, listeners, setNodeRef, isDragging } = useDraggable({
     id: `active:${item.id}`,
     data: { item },
+    disabled,
   });
   const tierMeta = INTERACTIVE_TIER_META[item.tier];
 
@@ -81,13 +83,16 @@ const DraggableActiveCard: React.FC<{
       {...attributes}
       {...listeners}
       className={cn(
-        'rounded-2xl border-2 border-b-4 bg-card p-6 sm:p-7 text-center space-y-3 shadow-sm cursor-grab active:cursor-grabbing touch-manipulation select-none transition-colors',
+        'rounded-2xl border-2 border-b-4 bg-card p-6 sm:p-7 text-center space-y-3 shadow-sm touch-manipulation select-none transition-colors',
+        disabled ? 'cursor-default' : 'cursor-grab active:cursor-grabbing',
         isError ? 'border-destructive' : 'border-primary/45',
         isDragging && 'opacity-35'
       )}
     >
       <div className="flex items-center justify-center gap-2">
-        <GripHorizontal size={16} className="text-muted-foreground/60" aria-hidden="true" />
+        {!disabled && (
+          <GripHorizontal size={16} className="text-muted-foreground/60" aria-hidden="true" />
+        )}
         <span
           className={cn(
             'rounded-full px-2.5 py-0.5 text-[11px] font-semibold',
@@ -100,9 +105,11 @@ const DraggableActiveCard: React.FC<{
       <div className="text-base sm:text-lg font-bold text-foreground leading-relaxed max-w-2xl mx-auto">
         <LatexRenderer text={item.content} />
       </div>
-      <p className="text-xs font-medium text-muted-foreground">
-        Kéo thẻ xuống giỏ bên dưới hoặc bấm chọn trực tiếp (phím 1–3)
-      </p>
+      {!disabled && (
+        <p className="text-xs font-medium text-muted-foreground">
+          Kéo thẻ xuống giỏ bên dưới hoặc bấm chọn trực tiếp (phím 1–3)
+        </p>
+      )}
     </motion.div>
   );
 };
@@ -112,25 +119,49 @@ const DroppableBucket: React.FC<{
   index: number;
   accentClass: string;
   isErrorTarget: boolean;
+  isCorrectReveal: boolean;
+  isSuccessFlash: boolean;
+  isMuted: boolean;
+  disabled: boolean;
   shakeKey: number;
-  placedItems: SortingBucketItem[];
   onClick: () => void;
-}> = ({ bucket, index, accentClass, isErrorTarget, shakeKey, placedItems, onClick }) => {
-  const { setNodeRef, isOver } = useDroppable({ id: `bucket:${bucket.id}`, data: { bucketId: bucket.id } });
+}> = ({
+  bucket,
+  index,
+  accentClass,
+  isErrorTarget,
+  isCorrectReveal,
+  isSuccessFlash,
+  isMuted,
+  disabled,
+  shakeKey,
+  onClick,
+}) => {
+  const { setNodeRef, isOver } = useDroppable({
+    id: `bucket:${bucket.id}`,
+    data: { bucketId: bucket.id },
+    disabled,
+  });
 
   return (
     <motion.button
       ref={setNodeRef}
       key={isErrorTarget ? `${bucket.id}-err-${shakeKey}` : bucket.id}
       type="button"
+      disabled={disabled}
       onClick={onClick}
       animate={isErrorTarget ? { x: [0, -6, 6, -4, 4, 0] } : { x: 0 }}
       transition={{ duration: 0.34 }}
       className={cn(
-        'rounded-2xl border-2 border-b-4 p-4 text-left transition-all cursor-pointer flex flex-col gap-2.5 min-h-[138px] active:translate-y-0.5 active:border-b-2 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary/50',
-        !isErrorTarget && !isOver && accentClass,
-        isOver && 'border-primary border-dashed bg-primary/15 scale-[1.02] shadow-md',
-        isErrorTarget && 'border-destructive bg-destructive/10'
+        'rounded-2xl border-2 border-b-4 p-4 text-left transition-all flex flex-col justify-between gap-2 min-h-[104px] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary/50',
+        disabled
+          ? 'cursor-default'
+          : 'cursor-pointer active:translate-y-0.5 active:border-b-2',
+        !isErrorTarget && !isCorrectReveal && !isSuccessFlash && !isOver && accentClass,
+        isOver && !disabled && 'border-primary border-dashed bg-primary/15 scale-[1.02] shadow-md',
+        isErrorTarget && 'border-destructive bg-destructive/10',
+        (isCorrectReveal || isSuccessFlash) && 'border-success bg-success/10',
+        isMuted && 'opacity-50'
       )}
     >
       <div className="flex items-start justify-between gap-2 w-full">
@@ -147,23 +178,15 @@ const DroppableBucket: React.FC<{
         </span>
       </div>
 
-      {placedItems.length > 0 && (
-        <div className="flex flex-wrap gap-1.5 pt-2 border-t border-border/50 w-full">
-          {placedItems.map((placed) => (
-            <motion.span
-              key={placed.id}
-              initial={{ scale: 0.8, opacity: 0 }}
-              animate={{ scale: 1, opacity: 1 }}
-              transition={{ type: 'spring', stiffness: 320, damping: 22 }}
-              className="inline-flex items-center gap-1 rounded-lg bg-card border border-success/30 px-2 py-1 text-[11px] font-semibold text-foreground max-w-full shadow-2xs"
-            >
-              <CheckCircle2 size={12} className="text-success shrink-0" />
-              <span className="truncate">
-                <LatexRenderer text={placed.content} />
-              </span>
-            </motion.span>
-          ))}
-        </div>
+      {isErrorTarget && (
+        <span className="inline-flex items-center gap-1 text-[11px] font-bold text-destructive">
+          <AlertCircle size={13} /> Bạn đã chọn nhầm
+        </span>
+      )}
+      {isCorrectReveal && (
+        <span className="inline-flex items-center gap-1 text-[11px] font-bold text-success">
+          <CheckCircle2 size={13} /> Đáp án đúng
+        </span>
       )}
     </motion.button>
   );
@@ -179,17 +202,20 @@ export const SortingBucketsEngine: React.FC<SortingBucketsEngineProps> = ({
 }) => {
   const [roundSeed, setRoundSeed] = useState(0);
   const [currentIndex, setCurrentIndex] = useState(0);
-  const [placedByBucket, setPlacedByBucket] = useState<Record<string, string[]>>({});
   const [missedIds, setMissedIds] = useState<Set<string>>(() => new Set());
   const [attemptTick, setAttemptTick] = useState(0);
   const [streak, setStreak] = useState(0);
   const [bestStreak, setBestStreak] = useState(0);
   const [shakeKey, setShakeKey] = useState(0);
-  const [errorBucketId, setErrorBucketId] = useState<string | null>(null);
+  const [wrongReview, setWrongReview] = useState<{
+    selectedBucketId: string;
+    correctBucketId: string;
+  } | null>(null);
+  const [successFlashKey, setSuccessFlashKey] = useState<string | null>(null);
   const [isDraggingOverlay, setIsDraggingOverlay] = useState(false);
   const [feedback, setFeedback] = useState<FeedbackState | null>(null);
   const [recordedRound, setRecordedRound] = useState(-1);
-  const errorTimerRef = useRef<number | null>(null);
+  const successTimerRef = useRef<number | null>(null);
 
   const visualStyle = useMemo(() => getActivityVisualStyle(activity), [activity]);
 
@@ -205,42 +231,52 @@ export const SortingBucketsEngine: React.FC<SortingBucketsEngineProps> = ({
     [activity.id, roundSeed]
   );
 
-  const itemById = useMemo(
-    () => new Map(activity.items.map((it) => [it.id, it])),
-    [activity.items]
-  );
-
-  const bucketById = useMemo(
-    () => new Map(activity.buckets.map((b) => [b.id, b])),
+  const getItemBuckets = useCallback(
+    (item: SortingBucketItem) => item.buckets ?? activity.buckets,
     [activity.buckets]
   );
 
-  const clearErrorTimer = () => {
-    if (errorTimerRef.current !== null) {
-      window.clearTimeout(errorTimerRef.current);
-      errorTimerRef.current = null;
+  const findBucket = useCallback(
+    (item: SortingBucketItem, bucketId: string) =>
+      getItemBuckets(item).find((b) => b.id === bucketId),
+    [getItemBuckets]
+  );
+
+  const clearTimers = () => {
+    if (successTimerRef.current !== null) {
+      window.clearTimeout(successTimerRef.current);
+      successTimerRef.current = null;
     }
   };
 
   useEffect(() => {
-    clearErrorTimer();
+    clearTimers();
     setCurrentIndex(0);
-    setPlacedByBucket({});
     setMissedIds(new Set());
     setAttemptTick(0);
     setStreak(0);
     setBestStreak(0);
-    setErrorBucketId(null);
+    setWrongReview(null);
+    setSuccessFlashKey(null);
     setIsDraggingOverlay(false);
     setFeedback(null);
     setRecordedRound(-1);
-    return clearErrorTimer;
+    return clearTimers;
   }, [activity.id]);
 
-  useEffect(() => clearErrorTimer, []);
+  useEffect(() => clearTimers, []);
 
   const isCompleted = deck.length > 0 && currentIndex >= deck.length;
   const activeItem = !isCompleted ? deck[currentIndex] : null;
+  const activeBuckets = useMemo(
+    () => (activeItem ? getItemBuckets(activeItem) : activity.buckets),
+    [activeItem, getItemBuckets, activity.buckets]
+  );
+  const activeInstruction = activeItem?.instruction ?? activity.instruction;
+  const activeBucketScope = useMemo(
+    () => activeBuckets.map((b) => b.id).join('|'),
+    [activeBuckets]
+  );
   const firstTryCorrect = deck.length - missedIds.size;
   const accuracy =
     deck.length > 0 ? Math.round((firstTryCorrect / deck.length) * 100) : 100;
@@ -259,20 +295,27 @@ export const SortingBucketsEngine: React.FC<SortingBucketsEngineProps> = ({
     }
   }, [isCompleted, recordedRound, roundSeed, activity.id, activity.isCustomSession, accuracy, onComplete]);
 
+  const handleContinueAfterWrong = useCallback(() => {
+    if (!wrongReview) return;
+    playSound('click');
+    setWrongReview(null);
+    setFeedback(null);
+    setCurrentIndex((prev) => prev + 1);
+  }, [wrongReview]);
+
   const handlePlace = useCallback(
     (bucketId: string) => {
-      if (!activeItem) return;
-      clearErrorTimer();
+      if (!activeItem || wrongReview) return;
+      clearTimers();
       setAttemptTick((prev) => prev + 1);
 
       if (activeItem.bucketId === bucketId) {
         playSound('correct');
-        const targetBucket = bucketById.get(bucketId);
-        setPlacedByBucket((prev) => ({
-          ...prev,
-          [bucketId]: [...(prev[bucketId] ?? []), activeItem.id],
-        }));
-        setErrorBucketId(null);
+        const targetBucket = findBucket(activeItem, bucketId);
+        setSuccessFlashKey(`${activeBucketScope}:${bucketId}`);
+        successTimerRef.current = window.setTimeout(() => {
+          setSuccessFlashKey(null);
+        }, 550);
         setStreak((prev) => {
           const next = prev + 1;
           setBestStreak((best) => Math.max(best, next));
@@ -280,34 +323,36 @@ export const SortingBucketsEngine: React.FC<SortingBucketsEngineProps> = ({
         });
         setFeedback({
           tone: 'success',
-          title: `Đúng — ${targetBucket?.label ?? 'nhóm này'}.`,
+          title: `Thẻ trước đúng — ${targetBucket?.label ?? 'nhóm này'}.`,
           detail: activeItem.explanation,
         });
         setCurrentIndex((prev) => prev + 1);
       } else {
         playSound('wrong');
+        const correctBucket = findBucket(activeItem, activeItem.bucketId);
         setMissedIds((prev) => {
           const next = new Set(prev);
           next.add(activeItem.id);
           return next;
         });
         setStreak(0);
-        setErrorBucketId(bucketId);
+        setSuccessFlashKey(null);
+        setWrongReview({
+          selectedBucketId: bucketId,
+          correctBucketId: activeItem.bucketId,
+        });
         setShakeKey((prev) => prev + 1);
         setFeedback({
           tone: 'error',
-          title: 'Chưa đúng nhóm.',
-          detail: activeItem.hint || activeItem.explanation,
+          title: `Chưa đúng — Đáp án là ${correctBucket?.label ?? 'nhóm khác'}.`,
+          detail: activeItem.explanation,
         });
-        errorTimerRef.current = window.setTimeout(() => {
-          setErrorBucketId(null);
-        }, 650);
       }
     },
-    [activeItem, bucketById]
+    [activeItem, findBucket, activeBucketScope, wrongReview]
   );
 
-  // Phím tắt 1 / 2 / 3 trên laptop
+  // Phím tắt 1 / 2 / 3 khi chọn đáp án; Enter / Space để sang thẻ tiếp khi vừa trả lời sai
   useEffect(() => {
     if (isCompleted || !activeItem) return;
     const onKeyDown = (event: KeyboardEvent) => {
@@ -321,18 +366,30 @@ export const SortingBucketsEngine: React.FC<SortingBucketsEngineProps> = ({
       ) {
         return;
       }
+      if (wrongReview) {
+        if (
+          (event.key === 'Enter' || event.key === ' ') &&
+          target?.tagName !== 'BUTTON' &&
+          target?.tagName !== 'A'
+        ) {
+          event.preventDefault();
+          handleContinueAfterWrong();
+        }
+        return;
+      }
       const idx = Number(event.key) - 1;
-      if (Number.isInteger(idx) && idx >= 0 && idx < activity.buckets.length) {
+      if (Number.isInteger(idx) && idx >= 0 && idx < activeBuckets.length) {
         event.preventDefault();
-        handlePlace(activity.buckets[idx].id);
+        handlePlace(activeBuckets[idx].id);
       }
     };
     window.addEventListener('keydown', onKeyDown);
     return () => window.removeEventListener('keydown', onKeyDown);
-  }, [isCompleted, activeItem, activity.buckets, handlePlace]);
+  }, [isCompleted, activeItem, activeBuckets, handlePlace, wrongReview, handleContinueAfterWrong]);
 
   const handleDragEnd = (event: DragEndEvent) => {
     setIsDraggingOverlay(false);
+    if (wrongReview) return;
     const overData = event.over?.data.current as { bucketId: string } | undefined;
     if (overData?.bucketId) {
       handlePlace(overData.bucketId);
@@ -340,14 +397,14 @@ export const SortingBucketsEngine: React.FC<SortingBucketsEngineProps> = ({
   };
 
   const handleRestart = () => {
-    clearErrorTimer();
+    clearTimers();
     setCurrentIndex(0);
-    setPlacedByBucket({});
     setMissedIds(new Set());
     setAttemptTick(0);
     setStreak(0);
     setBestStreak(0);
-    setErrorBucketId(null);
+    setWrongReview(null);
+    setSuccessFlashKey(null);
     setIsDraggingOverlay(false);
     setFeedback(null);
     setRoundSeed((prev) => prev + 1);
@@ -414,7 +471,7 @@ export const SortingBucketsEngine: React.FC<SortingBucketsEngineProps> = ({
             </p>
             <ul className="space-y-2">
               {missedItems.map((it) => {
-                const target = bucketById.get(it.bucketId);
+                const target = findBucket(it, it.bucketId);
                 return (
                   <li
                     key={it.id}
@@ -471,7 +528,7 @@ export const SortingBucketsEngine: React.FC<SortingBucketsEngineProps> = ({
     );
   }
 
-  const gridColsClass = activity.buckets.length === 2 ? 'sm:grid-cols-2' : 'sm:grid-cols-3';
+  const gridColsClass = activeBuckets.length === 2 ? 'sm:grid-cols-2' : 'sm:grid-cols-3';
 
   return (
     <DndContext
@@ -486,7 +543,7 @@ export const SortingBucketsEngine: React.FC<SortingBucketsEngineProps> = ({
           <div className="flex flex-wrap items-center justify-between gap-2 text-xs">
             <span className="font-semibold text-muted-foreground flex items-center gap-1.5">
               <Layers size={14} className="text-success shrink-0" />
-              {activity.instruction}
+              {activeInstruction}
             </span>
             <div className="flex items-center gap-2.5 tabular-nums font-bold">
               <span className="rounded-lg bg-muted px-2.5 py-1 text-foreground">
@@ -527,23 +584,36 @@ export const SortingBucketsEngine: React.FC<SortingBucketsEngineProps> = ({
               role="status"
               aria-live="polite"
               className={cn(
-                'rounded-2xl border-2 px-4 py-3 text-xs sm:text-sm leading-relaxed flex items-start gap-2.5',
+                'rounded-2xl border-2 px-4 py-3 text-xs sm:text-sm leading-relaxed flex flex-col sm:flex-row sm:items-center justify-between gap-3',
                 feedback.tone === 'success'
                   ? 'border-success/35 bg-success/10 text-foreground'
                   : 'border-destructive/35 bg-destructive/10 text-foreground'
               )}
             >
-              {feedback.tone === 'success' ? (
-                <CheckCircle2 size={16} className="text-success shrink-0 mt-0.5" />
-              ) : (
-                <AlertCircle size={16} className="text-destructive shrink-0 mt-0.5" />
-              )}
-              <div className="min-w-0">
-                <span className="font-bold mr-1.5">{feedback.title}</span>
-                <span className="text-foreground/90 font-medium">
-                  <LatexRenderer text={feedback.detail} />
-                </span>
+              <div className="flex items-start gap-2.5 min-w-0">
+                {feedback.tone === 'success' ? (
+                  <CheckCircle2 size={16} className="text-success shrink-0 mt-0.5" />
+                ) : (
+                  <AlertCircle size={16} className="text-destructive shrink-0 mt-0.5" />
+                )}
+                <div className="min-w-0">
+                  <span className="font-bold mr-1.5">{feedback.title}</span>
+                  <span className="text-foreground/90 font-medium">
+                    <LatexRenderer text={feedback.detail} />
+                  </span>
+                </div>
               </div>
+
+              {wrongReview && (
+                <Button
+                  type="button"
+                  onClick={handleContinueAfterWrong}
+                  className="shrink-0 gap-1.5 rounded-xl border-b-4 border-foreground/20 active:translate-y-0.5 active:border-b-0 cursor-pointer self-end sm:self-center"
+                >
+                  {currentIndex + 1 >= deck.length ? 'Xem kết quả' : 'Tiếp theo'}
+                  <ArrowRight size={15} />
+                </Button>
+              )}
             </motion.div>
           )}
         </AnimatePresence>
@@ -555,29 +625,35 @@ export const SortingBucketsEngine: React.FC<SortingBucketsEngineProps> = ({
               key={activeItem.id}
               item={activeItem}
               shakeKey={shakeKey}
-              isError={Boolean(errorBucketId)}
+              isError={Boolean(wrongReview)}
+              disabled={Boolean(wrongReview)}
             />
           )}
         </AnimatePresence>
 
-        {/* Các giỏ phân loại — KHÔNG hiện số lượng cố định */}
+        {/* Các ô đáp án luôn sạch, đều chiều cao; tự đổi theo chủ đề khi trộn nhiều chương */}
         <div className={cn('grid grid-cols-1 gap-3.5', gridColsClass)}>
-          {activity.buckets.map((bucket, idx) => {
-            const placedIds = placedByBucket[bucket.id] ?? [];
-            const placedItems = placedIds
-              .map((pid) => itemById.get(pid))
-              .filter((x): x is SortingBucketItem => Boolean(x));
+          {activeBuckets.map((bucket, idx) => {
+            const isErrorTarget = wrongReview?.selectedBucketId === bucket.id;
+            const isCorrectReveal = wrongReview?.correctBucketId === bucket.id;
+            const isSuccessFlash =
+              !wrongReview && successFlashKey === `${activeBucketScope}:${bucket.id}`;
+            const isMuted = Boolean(wrongReview && !isErrorTarget && !isCorrectReveal);
+
             return (
               <DroppableBucket
-                key={bucket.id}
+                key={`${activeBucketScope}:${bucket.id}`}
                 bucket={bucket}
                 index={idx}
                 accentClass={
                   visualStyle.bucketAccent[idx % visualStyle.bucketAccent.length]
                 }
-                isErrorTarget={errorBucketId === bucket.id}
+                isErrorTarget={isErrorTarget}
+                isCorrectReveal={isCorrectReveal}
+                isSuccessFlash={isSuccessFlash}
+                isMuted={isMuted}
+                disabled={Boolean(wrongReview)}
                 shakeKey={shakeKey}
-                placedItems={placedItems}
                 onClick={() => handlePlace(bucket.id)}
               />
             );
