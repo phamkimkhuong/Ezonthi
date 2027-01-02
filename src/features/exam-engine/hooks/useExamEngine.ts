@@ -358,6 +358,9 @@ export const useExamEngine = () => {
       const result = recalculateExamResultTotals({
         examId,
         sourceExamId: currentExam?.id,
+        subjectId: selectedSubject,
+        grade: selectedGrade,
+        ...(currentExam ? { examTitle: formatExamSummaryTitle(currentExam) } : {}),
         score: 0,
         earnedPoints: 0,
         maxPoints,
@@ -423,7 +426,7 @@ export const useExamEngine = () => {
     } finally {
       setIsSubmittingExam(false);
     }
-  }, [examQuestions, answers, finalAnswers, proofImagesByQuestion, selectedSubject, timeSpent, user, isSubmittingExam, currentExam, questionPointsById]);
+  }, [examQuestions, answers, finalAnswers, proofImagesByQuestion, selectedSubject, selectedGrade, timeSpent, user, isSubmittingExam, currentExam, questionPointsById]);
 
   useEffect(() => {
     handleSubmitExamRef.current = handleSubmitExam;

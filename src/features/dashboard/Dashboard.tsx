@@ -23,6 +23,7 @@ import { cn } from '../../utils/cn';
 import { MONETIZATION_ENABLED } from '../../utils/premium';
 import { getSubjectTheme, getStarsFromScore } from '../../utils/theme';
 import { getSubjectName, getSubjectIcon, getSubjectFromQuestionTypeId } from '../../utils/subject';
+import { getExamGrade, getExamSubject } from '../../utils/examMeta';
 import { LatexRenderer } from '../../components/common/LatexRenderer';
 import { authService } from '../../services/authService';
 import { LeaderboardWidget } from '../../components/dashboard/LeaderboardWidget';
@@ -101,18 +102,17 @@ export const Dashboard: React.FC = () => {
   const mistakes = storageService.getMistakes(currentUserId)
     .filter(m => m.reviewStatus !== 'fixed' && getSubjectFromQuestionTypeId(m.questionTypeId) === selectedSubject);
 
-  // Thi thử môn hiện tại
+  // Thi thử môn & khối lớp hiện tại (khớp cả examId mới `exam-physics-...` lẫn dữ liệu cũ)
   const exams = storageService.getExamResults(currentUserId);
-  const subjectExams = exams.filter(e => {
-    if (selectedSubject === 'math') return e.examId.startsWith('math');
-    if (selectedSubject === 'english') return e.examId.startsWith('eng');
-    if (selectedSubject === 'chemistry') return e.examId.startsWith('chem');
-    if (selectedSubject === 'biology') return e.examId.startsWith('bio');
-    if (selectedSubject === 'physics') return e.examId.startsWith('phy');
-    if (selectedSubject === 'history') return e.examId.startsWith('his');
-    return true;
-  });
-  const examScore = subjectExams.length > 0 ? `${subjectExams[subjectExams.length - 1].score}/10` : 'Chưa thi';
+  const subjectExams = exams
+    .filter(e => {
+      const subject = getExamSubject(e);
+      if (subject !== selectedSubject) return false;
+      const grade = getExamGrade(e);
+      return grade === null || grade === selectedGrade;
+    })
+    .sort((a, b) => (b.completedAt || '').localeCompare(a.completedAt || ''));
+  const examScore = subjectExams.length > 0 ? `${subjectExams[0].score}/10` : 'Chưa thi';
 
   // 3. Xử lý "Học tiếp dạng bài dở dang" (Lộ trình lý thuyết)
   const lastActiveTheoryId = localStorage.getItem('otv10_last_active_theory');

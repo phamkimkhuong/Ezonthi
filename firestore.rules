@@ -180,6 +180,96 @@ service cloud.firestore {
         allow read: if isTeacher();
       }
 
+      // Tiến độ mini-game tương tác (1 doc/môn): users/{userId}/interactiveProgress/{subjectKey}
+      // Document ID: ^(grade9|grade10|grade11|grade12)_(math|physics|chemistry|biology|english|history)$
+      // Fields:
+      //   - grade: string (required, pinned to subjectKey)
+      //   - subject: string (required, pinned to subjectKey)
+      //   - activities: map (optional, size <= 120; nested map merged per activityId)
+      //   - totalAttempts: number (required, 0..100000, non-decreasing on update)
+      //   - customSessions: number (optional, 0..100000, non-decreasing on update)
+      //   - totalXpEarned: number (required, 0..10000000, non-decreasing on update)
+      //   - lastActivityId: string (required, size 1..160)
+      //   - lastActivityTitle: string (required, size 1..160)
+      //   - lastKind: string (required, in ['match', 'sort', 'tf'])
+      //   - lastAccuracy: number (required, 0..100)
+      //   - lastElapsedMs: number (optional, 0..86400000)
+      //   - lastPlayedAt: string (required, size 1..64)
+      //   - updatedAt: string (required, size 1..64)
+      match /interactiveProgress/{subjectKey} {
+        function validInteractiveSubjectKey() {
+          return subjectKey.matches('^(grade9|grade10|grade11|grade12)_(math|physics|chemistry|biology|english|history)$');
+        }
+
+        function validInteractiveProgress(data) {
+          return validInteractiveSubjectKey()
+            && data.keys().hasAll([
+              'grade', 'subject', 'totalAttempts', 'totalXpEarned',
+              'lastActivityId', 'lastActivityTitle', 'lastKind',
+              'lastAccuracy', 'lastPlayedAt', 'updatedAt'
+            ])
+            && data.keys().hasOnly([
+              'grade', 'subject', 'activities', 'totalAttempts',
+              'customSessions', 'totalXpEarned', 'lastActivityId',
+              'lastActivityTitle', 'lastKind', 'lastAccuracy',
+              'lastElapsedMs', 'lastPlayedAt', 'updatedAt'
+            ])
+            && data.grade in ['grade9', 'grade10', 'grade11', 'grade12']
+            && data.subject in ['math', 'physics', 'chemistry', 'biology', 'english', 'history']
+            && (data.grade + '_' + data.subject) == subjectKey
+            && (!('activities' in data) || (data.activities is map && data.activities.size() <= 120))
+            && data.totalAttempts is number
+            && data.totalAttempts >= 0
+            && data.totalAttempts <= 100000
+            && (!('customSessions' in data) || (
+              data.customSessions is number
+              && data.customSessions >= 0
+              && data.customSessions <= 100000
+            ))
+            && data.totalXpEarned is number
+            && data.totalXpEarned >= 0
+            && data.totalXpEarned <= 10000000
+            && data.lastActivityId is string
+            && data.lastActivityId.size() > 0
+            && data.lastActivityId.size() <= 160
+            && data.lastActivityTitle is string
+            && data.lastActivityTitle.size() > 0
+            && data.lastActivityTitle.size() <= 160
+            && data.lastKind in ['match', 'sort', 'tf']
+            && data.lastAccuracy is number
+            && data.lastAccuracy >= 0
+            && data.lastAccuracy <= 100
+            && (!('lastElapsedMs' in data) || (
+              data.lastElapsedMs is number
+              && data.lastElapsedMs >= 0
+              && data.lastElapsedMs <= 86400000
+            ))
+            && data.lastPlayedAt is string
+            && data.lastPlayedAt.size() > 0
+            && data.lastPlayedAt.size() <= 64
+            && data.updatedAt is string
+            && data.updatedAt.size() > 0
+            && data.updatedAt.size() <= 64;
+        }
+
+        function validInteractiveCounterMonotonicity() {
+          return request.resource.data.totalAttempts >= resource.data.get('totalAttempts', 0)
+            && request.resource.data.totalXpEarned >= resource.data.get('totalXpEarned', 0)
+            && (!('customSessions' in resource.data) || (
+              'customSessions' in request.resource.data
+              && request.resource.data.customSessions >= resource.data.get('customSessions', 0)
+            ));
+        }
+
+        allow read: if isOwner(userId) || isTeacher();
+        allow create: if isOwner(userId) && validInteractiveProgress(request.resource.data);
+        allow update: if isOwner(userId)
+          && validInteractiveProgress(request.resource.data)
+          && validInteractiveCounterMonotonicity()
+          && (!('activities' in resource.data) || 'activities' in request.resource.data);
+        allow delete: if false;
+      }
+
       match /attempts/{attemptId} {
         allow read: if isOwner(userId) || isTeacher();
         allow write: if false;

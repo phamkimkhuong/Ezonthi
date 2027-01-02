@@ -261,8 +261,121 @@ export const teacherService = {
       logger.error('Lỗi khi tải tiến độ chuyên đề nâng cao của học sinh', err);
       return [];
     }
+  },
+
+  /**
+   * Lấy tiến độ Chơi mà học của học sinh (6 môn Lớp 10 — tối đa 6 Reads từ users/{studentId}/interactiveProgress).
+   * CHỈ nên gọi khi giáo viên bấm mở tab "Chơi mà học" và nhớ cache phía client theo studentId.
+   */
+  async getStudentInteractiveProgress(studentId: string): Promise<StudentInteractiveSubjectData[]> {
+    if (!studentId) return [];
+
+    const subjectsMeta: Array<{
+      subjectKey: string;
+      grade: string;
+      subject: string;
+      label: string;
+      icon: string;
+      totalActivities: number;
+    }> = [
+      { subjectKey: 'grade10_physics', grade: 'grade10', subject: 'physics', label: 'Vật lí 10', icon: '⚡', totalActivities: 12 },
+      { subjectKey: 'grade10_chemistry', grade: 'grade10', subject: 'chemistry', label: 'Hóa học 10', icon: '🧪', totalActivities: 15 },
+      { subjectKey: 'grade10_biology', grade: 'grade10', subject: 'biology', label: 'Sinh học 10', icon: '🧬', totalActivities: 9 },
+      { subjectKey: 'grade10_history', grade: 'grade10', subject: 'history', label: 'Lịch sử 10', icon: '📜', totalActivities: 9 },
+      { subjectKey: 'grade10_english', grade: 'grade10', subject: 'english', label: 'Tiếng Anh 10', icon: '🇬🇧', totalActivities: 9 },
+      { subjectKey: 'grade10_math', grade: 'grade10', subject: 'math', label: 'Toán 10', icon: '📐', totalActivities: 9 },
+    ];
+
+    try {
+      const snaps = await Promise.all(
+        subjectsMeta.map((sub) =>
+          getDoc(doc(db, 'users', studentId, 'interactiveProgress', sub.subjectKey))
+        )
+      );
+      logger.dbRead(`Tải tiến độ Chơi mà học của học sinh ${studentId}`, snaps.length);
+
+      const hasAnyData = snaps.some((s) => s.exists());
+      // Chỉ lazy-load bảng tiêu đề màn chơi khi học sinh thật sự có dữ liệu (0 KB khi chưa chơi)
+      const titleMap = new Map<string, string>();
+      if (hasAnyData) {
+        const { getInteractiveActivitiesForCourse } = await import('../features/interactive-lab/data');
+        for (const sub of subjectsMeta) {
+          const list = getInteractiveActivitiesForCourse(sub.grade as any, sub.subject as any);
+          for (const act of list) {
+            titleMap.set(act.id, act.title);
+          }
+        }
+      }
+
+      return subjectsMeta.map((sub, idx) => {
+        const snap = snaps[idx];
+        const data = snap.exists() ? (snap.data() as Record<string, any>) : null;
+        const activitiesMap: Record<string, any> =
+          data?.activities && typeof data.activities === 'object' ? data.activities : {};
+
+        const completedActivities = Object.entries(activitiesMap)
+          .filter(([, rec]) => rec && rec.completed)
+          .map(([activityId, rec]) => ({
+            activityId,
+            title: titleMap.get(activityId) ?? activityId,
+            bestAccuracy: typeof rec.bestAccuracy === 'number' ? rec.bestAccuracy : 0,
+            bestTimeMs: typeof rec.bestTimeMs === 'number' ? rec.bestTimeMs : undefined,
+            bestStreak: typeof rec.bestStreak === 'number' ? rec.bestStreak : undefined,
+            attempts: typeof rec.attempts === 'number' ? rec.attempts : 1,
+            completedAt: typeof rec.completedAt === 'string' ? rec.completedAt : undefined,
+          }))
+          .sort((a, b) => (b.completedAt ?? '').localeCompare(a.completedAt ?? ''));
+
+        return {
+          subjectKey: sub.subjectKey,
+          label: sub.label,
+          icon: sub.icon,
+          totalActivities: sub.totalActivities,
+          completedCount: completedActivities.length,
+          totalAttempts: typeof data?.totalAttempts === 'number' ? data.totalAttempts : 0,
+          customSessions: typeof data?.customSessions === 'number' ? data.customSessions : 0,
+          totalXpEarned: typeof data?.totalXpEarned === 'number' ? data.totalXpEarned : 0,
+          lastActivityTitle: typeof data?.lastActivityTitle === 'string' ? data.lastActivityTitle : undefined,
+          lastKind: typeof data?.lastKind === 'string' ? data.lastKind : undefined,
+          lastAccuracy: typeof data?.lastAccuracy === 'number' ? data.lastAccuracy : undefined,
+          lastElapsedMs: typeof data?.lastElapsedMs === 'number' ? data.lastElapsedMs : undefined,
+          lastPlayedAt: typeof data?.lastPlayedAt === 'string' ? data.lastPlayedAt : undefined,
+          completedActivities,
+        };
+      });
+    } catch (err) {
+      logger.error('Lỗi khi tải tiến độ Chơi mà học của học sinh', err);
+      return [];
+    }
   }
 };
+
+export interface StudentInteractiveActivityItem {
+  activityId: string;
+  title: string;
+  bestAccuracy: number;
+  bestTimeMs?: number;
+  bestStreak?: number;
+  attempts: number;
+  completedAt?: string;
+}
+
+export interface StudentInteractiveSubjectData {
+  subjectKey: string;
+  label: string;
+  icon: string;
+  totalActivities: number;
+  completedCount: number;
+  totalAttempts: number;
+  customSessions: number;
+  totalXpEarned: number;
+  lastActivityTitle?: string;
+  lastKind?: string;
+  lastAccuracy?: number;
+  lastElapsedMs?: number;
+  lastPlayedAt?: string;
+  completedActivities: StudentInteractiveActivityItem[];
+}
 
 export interface StudentAdvancedSubjectData {
   subjectKey: 'math10' | 'phy10' | 'chem10' | 'bio10';

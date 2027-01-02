@@ -31,7 +31,12 @@ import {
 } from 'lucide-react';
 import { LatexRenderer } from '@/components/common/LatexRenderer';
 import { cn } from '@/utils/cn';
-import type { SortingBucketDef, SortingBucketItem, SortingBucketsActivity } from '../types';
+import type {
+  InteractiveProgressRecord,
+  SortingBucketDef,
+  SortingBucketItem,
+  SortingBucketsActivity,
+} from '../types';
 import {
   getStarsFromAccuracy,
   getXpFromAccuracy,
@@ -49,10 +54,18 @@ import {
   type GameHudControls,
 } from './GameChrome';
 
+export interface SortingCompletionMeta {
+  elapsedMs: number;
+  bestStreak: number;
+  earnedXp: number;
+  record: InteractiveProgressRecord | null;
+}
+
 interface SortingBucketsEngineProps {
   activity: SortingBucketsActivity;
   hud?: GameHudControls;
-  onComplete?: (accuracy: number) => void;
+  onComplete?: (accuracy: number, meta: SortingCompletionMeta) => void;
+  onReplay?: () => void;
   onNextActivity?: () => void;
   nextActivityLabel?: string;
   onPracticeBridge?: () => void;
@@ -375,6 +388,7 @@ export const SortingBucketsEngine: React.FC<SortingBucketsEngineProps> = ({
   activity,
   hud,
   onComplete,
+  onReplay,
   onNextActivity,
   nextActivityLabel = 'Màn tiếp theo',
   onPracticeBridge,
@@ -479,11 +493,13 @@ export const SortingBucketsEngine: React.FC<SortingBucketsEngineProps> = ({
     if (isCompleted && recordedRound !== roundSeed) {
       setRecordedRound(roundSeed);
       const prevBest = hud?.previousBestTimeMs;
+      let savedRecord: InteractiveProgressRecord | null = null;
       if (!activity.isCustomSession) {
         const updated = recordInteractiveCompletion(activity.id, accuracy, {
           elapsedMs,
           bestStreak,
         });
+        savedRecord = updated;
         setIsNewBestTime(
           accuracy >= 80 &&
             updated.bestTimeMs !== undefined &&
@@ -494,7 +510,12 @@ export const SortingBucketsEngine: React.FC<SortingBucketsEngineProps> = ({
       }
       playSound('complete');
       if (accuracy >= 80) triggerCelebrationConfetti();
-      onComplete?.(accuracy);
+      onComplete?.(accuracy, {
+        elapsedMs,
+        bestStreak,
+        earnedXp,
+        record: savedRecord,
+      });
     }
   }, [
     isCompleted,
@@ -505,6 +526,7 @@ export const SortingBucketsEngine: React.FC<SortingBucketsEngineProps> = ({
     accuracy,
     elapsedMs,
     bestStreak,
+    earnedXp,
     hud?.previousBestTimeMs,
     onComplete,
   ]);
@@ -701,7 +723,10 @@ export const SortingBucketsEngine: React.FC<SortingBucketsEngineProps> = ({
           isNewBestTime={isNewBestTime}
           missedItems={missedItems}
           missedHeading="Xem lại các thẻ vừa nhầm"
-          onRestart={handleRestart}
+          onRestart={() => {
+            onReplay?.();
+            handleRestart();
+          }}
           onPracticeBridge={onPracticeBridge}
           practiceBridgeLabel={practiceBridgeLabel}
           onNextActivity={onNextActivity}

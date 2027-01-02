@@ -567,6 +567,9 @@ export interface MockExam {
 export interface ExamResult {
   examId: string;
   sourceExamId?: string;
+  examTitle?: string;
+  subjectId?: SubjectCode;
+  grade?: GradeCode;
   score: number;
   earnedPoints?: number;
   maxPoints?: number;

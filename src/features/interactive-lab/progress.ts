@@ -94,6 +94,49 @@ export function recordInteractiveCompletion(
   return updated;
 }
 
+export function mergeInteractiveProgressRecords(
+  incoming: Record<string, InteractiveProgressRecord>
+): Record<string, InteractiveProgressRecord> {
+  const map = readProgressMap();
+  let changed = false;
+  for (const [id, rec] of Object.entries(incoming)) {
+    if (!rec || typeof rec !== 'object' || !rec.completed) continue;
+    const existing = map[id];
+    if (!existing) {
+      map[id] = rec;
+      changed = true;
+      continue;
+    }
+    const merged: InteractiveProgressRecord = {
+      completed: true,
+      bestAccuracy: Math.max(existing.bestAccuracy, rec.bestAccuracy),
+      bestTimeMs:
+        existing.bestTimeMs !== undefined && rec.bestTimeMs !== undefined
+          ? Math.min(existing.bestTimeMs, rec.bestTimeMs)
+          : existing.bestTimeMs ?? rec.bestTimeMs,
+      bestStreak:
+        existing.bestStreak !== undefined && rec.bestStreak !== undefined
+          ? Math.max(existing.bestStreak, rec.bestStreak)
+          : existing.bestStreak ?? rec.bestStreak,
+      attempts: Math.max(existing.attempts, rec.attempts),
+      completedAt:
+        existing.completedAt >= rec.completedAt ? existing.completedAt : rec.completedAt,
+    };
+    if (
+      merged.bestAccuracy !== existing.bestAccuracy ||
+      merged.bestTimeMs !== existing.bestTimeMs ||
+      merged.bestStreak !== existing.bestStreak ||
+      merged.attempts !== existing.attempts ||
+      merged.completedAt !== existing.completedAt
+    ) {
+      map[id] = merged;
+      changed = true;
+    }
+  }
+  if (changed) writeProgressMap(map);
+  return map;
+}
+
 /** Fisher–Yates shuffle ổn định, không thay đổi mảng gốc */
 export function shuffleItems<T>(items: readonly T[]): T[] {
   const copy = [...items];

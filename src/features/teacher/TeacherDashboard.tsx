@@ -34,8 +34,12 @@ import { StudentSidebar } from './components/StudentSidebar';
 import { StudentSummary } from './components/StudentSummary';
 import { StudentMasteryTab } from './components/StudentMasteryTab';
 import { StudentAdvancedTab } from './components/StudentAdvancedTab';
+import { StudentInteractiveTab } from './components/StudentInteractiveTab';
 import { StudentExamsTab } from './components/StudentExamsTab';
-import type { StudentAdvancedSubjectData } from '../../services/teacherService';
+import type {
+  StudentAdvancedSubjectData,
+  StudentInteractiveSubjectData,
+} from '../../services/teacherService';
 import { MessageSquareHeart, Bell, MessageCircleCode } from 'lucide-react';
 import { MONETIZATION_ENABLED } from '../../utils/premium';
 import { toLocalDateKey } from '../../utils/stats';
@@ -159,7 +163,9 @@ export const TeacherDashboard: React.FC = () => {
   const [studentExams, setStudentExams] = useState<ExamResult[]>([]);
   const [studentAdvancedData, setStudentAdvancedData] = useState<StudentAdvancedSubjectData[]>([]);
   const [isAdvancedLoading, setIsAdvancedLoading] = useState(false);
-  const [selectedStudentTab, setSelectedStudentTab] = useState<'mastery' | 'advanced' | 'exams'>('mastery');
+  const [studentInteractiveCache, setStudentInteractiveCache] = useState<Record<string, StudentInteractiveSubjectData[]>>({});
+  const [isInteractiveLoading, setIsInteractiveLoading] = useState(false);
+  const [selectedStudentTab, setSelectedStudentTab] = useState<'mastery' | 'advanced' | 'interactive' | 'exams'>('mastery');
   const [selectedExamForDetail, setSelectedExamForDetail] = useState<ExamResult | null>(null);
   const [selectedSubjectKey, setSelectedSubjectKey] = useState<string>('');
 
@@ -461,6 +467,25 @@ export const TeacherDashboard: React.FC = () => {
 
 
 
+  const handleOpenInteractiveTab = async () => {
+    setSelectedStudentTab('interactive');
+    if (!selectedStudent) return;
+    // Tiết kiệm Reads: chỉ tải 1 lần khi giáo viên bấm mở tab cho học sinh này
+    if (studentInteractiveCache[selectedStudent.id]) return;
+    setIsInteractiveLoading(true);
+    try {
+      const data = await teacherService.getStudentInteractiveProgress(selectedStudent.id);
+      setStudentInteractiveCache((prev) => ({
+        ...prev,
+        [selectedStudent.id]: data,
+      }));
+    } catch (err) {
+      console.error('Lỗi khi tải tiến độ Chơi mà học:', err);
+    } finally {
+      setIsInteractiveLoading(false);
+    }
+  };
+
   const handleGrantPremium = async (e: React.FormEvent) => {
     e.preventDefault();
     if (!premiumEmail.trim()) return;
@@ -761,6 +786,21 @@ export const TeacherDashboard: React.FC = () => {
                           )}
                         </button>
                         <button
+                          onClick={handleOpenInteractiveTab}
+                          className={cn(
+                            "text-xs font-bold pb-2 px-1 relative -mb-2 border-b-2 transition-all cursor-pointer flex items-center gap-1.5",
+                            selectedStudentTab === 'interactive'
+                              ? "border-emerald-500 text-emerald-600 dark:text-emerald-400"
+                              : "border-transparent text-muted-foreground hover:text-foreground"
+                          )}
+                        >
+                          <span>🎮 Chơi mà học</span>
+                          {selectedStudent &&
+                            (studentInteractiveCache[selectedStudent.id]?.some((d) => d.totalAttempts > 0) ?? false) && (
+                              <span className="w-1.5 h-1.5 rounded-full bg-emerald-500" />
+                            )}
+                        </button>
+                        <button
                           onClick={() => setSelectedStudentTab('exams')}
                           className={cn(
                             "text-xs font-bold pb-2 px-1 relative -mb-2 border-b-2 transition-all cursor-pointer",
@@ -785,6 +825,15 @@ export const TeacherDashboard: React.FC = () => {
                         <StudentAdvancedTab
                           advancedData={studentAdvancedData}
                           isLoading={isAdvancedLoading}
+                        />
+                      )}
+
+                      {selectedStudentTab === 'interactive' && (
+                        <StudentInteractiveTab
+                          interactiveData={
+                            selectedStudent ? studentInteractiveCache[selectedStudent.id] ?? [] : []
+                          }
+                          isLoading={isInteractiveLoading}
                         />
                       )}
 

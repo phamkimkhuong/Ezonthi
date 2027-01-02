@@ -16,7 +16,11 @@ import { AnimatePresence, motion } from 'motion/react';
 import { Check, GripVertical, Link2, RotateCcw } from 'lucide-react';
 import { LatexRenderer } from '@/components/common/LatexRenderer';
 import { cn } from '@/utils/cn';
-import type { MatchPairItem, MatchPairsActivity } from '../types';
+import type {
+  InteractiveProgressRecord,
+  MatchPairItem,
+  MatchPairsActivity,
+} from '../types';
 import {
   getStarsFromAccuracy,
   getXpFromAccuracy,
@@ -34,10 +38,18 @@ import {
   type GameHudControls,
 } from './GameChrome';
 
+export interface GameCompletionMeta {
+  elapsedMs: number;
+  bestStreak: number;
+  earnedXp: number;
+  record: InteractiveProgressRecord | null;
+}
+
 interface MatchPairsEngineProps {
   activity: MatchPairsActivity;
   hud?: GameHudControls;
-  onComplete?: (accuracy: number) => void;
+  onComplete?: (accuracy: number, meta: GameCompletionMeta) => void;
+  onReplay?: () => void;
   onNextActivity?: () => void;
   nextActivityLabel?: string;
   onPracticeBridge?: () => void;
@@ -181,6 +193,7 @@ export const MatchPairsEngine: React.FC<MatchPairsEngineProps> = ({
   activity,
   hud,
   onComplete,
+  onReplay,
   onNextActivity,
   nextActivityLabel = 'Màn tiếp theo',
   onPracticeBridge,
@@ -328,11 +341,13 @@ export const MatchPairsEngine: React.FC<MatchPairsEngineProps> = ({
     if (isCompleted && recordedRound !== roundSeed) {
       setRecordedRound(roundSeed);
       const prevBest = hud?.previousBestTimeMs;
+      let savedRecord: InteractiveProgressRecord | null = null;
       if (!activity.isCustomSession) {
         const updated = recordInteractiveCompletion(activity.id, accuracy, {
           elapsedMs,
           bestStreak,
         });
+        savedRecord = updated;
         setIsNewBestTime(
           accuracy >= 80 &&
             updated.bestTimeMs !== undefined &&
@@ -343,7 +358,12 @@ export const MatchPairsEngine: React.FC<MatchPairsEngineProps> = ({
       }
       playSound('complete');
       if (accuracy >= 80) triggerCelebrationConfetti();
-      onComplete?.(accuracy);
+      onComplete?.(accuracy, {
+        elapsedMs,
+        bestStreak,
+        earnedXp,
+        record: savedRecord,
+      });
     }
   }, [
     isCompleted,
@@ -354,6 +374,7 @@ export const MatchPairsEngine: React.FC<MatchPairsEngineProps> = ({
     accuracy,
     elapsedMs,
     bestStreak,
+    earnedXp,
     hud?.previousBestTimeMs,
     onComplete,
   ]);
@@ -548,7 +569,10 @@ export const MatchPairsEngine: React.FC<MatchPairsEngineProps> = ({
           isNewBestTime={isNewBestTime}
           missedItems={missedPairs}
           missedHeading="Ôn lại các cặp vừa nhầm"
-          onRestart={handleRestart}
+          onRestart={() => {
+            onReplay?.();
+            handleRestart();
+          }}
           onPracticeBridge={onPracticeBridge}
           practiceBridgeLabel={practiceBridgeLabel}
           onNextActivity={onNextActivity}

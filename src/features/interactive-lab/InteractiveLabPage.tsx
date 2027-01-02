@@ -52,8 +52,16 @@ import {
   getActivityTopics,
   type ScopeMode,
 } from './sessionBuilder';
-import { MatchPairsEngine } from './components/MatchPairsEngine';
+import { MatchPairsEngine, type GameCompletionMeta } from './components/MatchPairsEngine';
 import { SortingBucketsEngine } from './components/SortingBucketsEngine';
+import { hydrateInteractiveProgress, syncInteractiveCompletion } from './interactiveSyncService';
+import {
+  trackInteractiveComplete,
+  trackInteractiveHubView,
+  trackInteractivePracticeBridge,
+  trackInteractiveReplay,
+  trackInteractiveStart,
+} from './telemetry';
 
 const SCOPE_OPTIONS: { id: ScopeMode; label: string }[] = [
   { id: 'topics', label: 'Theo chương' },
@@ -194,8 +202,32 @@ export const InteractiveLabPage: React.FC = () => {
     setSelectedTopicIds(allTopicIds);
   };
 
+  // Đồng bộ 1 lần/môn/phiên từ Firestore khi đã đăng nhập (tối đa 1 Read)
+  useEffect(() => {
+    if (!user?.uid) return;
+    let active = true;
+    void hydrateInteractiveProgress(user.uid, effectiveGrade, effectiveSubject).then((merged) => {
+      if (active && merged) {
+        setProgressMap(merged);
+      }
+    });
+    return () => {
+      active = false;
+    };
+  }, [user?.uid, effectiveGrade, effectiveSubject]);
+
+  // Ghi nhận sự kiện mở Hub lên Firebase Analytics (0đ Firestore)
+  useEffect(() => {
+    if (activeActivity || activities.length === 0) return;
+    trackInteractiveHubView(effectiveGrade, effectiveSubject);
+  }, [activeActivity, activities.length, effectiveGrade, effectiveSubject]);
+
   const openCuratedActivity = (activityId: string) => {
     playSound('click');
+    const found = activities.find((a) => a.id === activityId);
+    if (found) {
+      trackInteractiveStart({ activity: found, scope: scopeMode, focus: focusMode });
+    }
     setCustomSession(null);
     const nextParams = new URLSearchParams(searchParams);
     nextParams.set('activity', activityId);
@@ -205,6 +237,7 @@ export const InteractiveLabPage: React.FC = () => {
   const launchCustomSession = (session: InteractiveActivity | null) => {
     if (!session) return;
     playSound('click');
+    trackInteractiveStart({ activity: session, scope: scopeMode, focus: focusMode });
     setCustomSession(session);
   };
 
@@ -248,8 +281,23 @@ export const InteractiveLabPage: React.FC = () => {
     }
   };
 
-  const handleComplete = () => {
+  const handleComplete = (accuracy: number, meta: GameCompletionMeta) => {
     setProgressMap(getAllInteractiveProgress());
+    if (!activeActivity) return;
+    trackInteractiveComplete({
+      activity: activeActivity,
+      accuracy,
+      elapsedMs: meta.elapsedMs,
+      bestStreak: meta.bestStreak,
+    });
+    void syncInteractiveCompletion({
+      userId: user?.uid,
+      activity: activeActivity,
+      accuracy,
+      elapsedMs: meta.elapsedMs,
+      earnedXp: meta.earnedXp,
+      record: meta.record,
+    });
   };
 
   const handlePracticeBridge = (activity: InteractiveActivity) => {
@@ -258,6 +306,7 @@ export const InteractiveLabPage: React.FC = () => {
         ? selectedQtId
         : activity.questionTypeIds[0];
     if (!targetQt) return;
+    trackInteractivePracticeBridge({ activity, targetQuestionTypeId: targetQt });
     if (!user) {
       authService.signInWithGoogle().catch((err: unknown) => {
         const message = err instanceof Error ? err.message : 'Lỗi đăng nhập bằng Google.';
@@ -364,6 +413,7 @@ export const InteractiveLabPage: React.FC = () => {
                 activity={activeActivity}
                 hud={hudControls}
                 onComplete={handleComplete}
+                onReplay={() => trackInteractiveReplay(activeActivity)}
                 onPracticeBridge={() => handlePracticeBridge(activeActivity)}
                 practiceBridgeLabel={getPracticeBridgeLabel(activeActivity)}
                 onNextActivity={onNextHandler}
@@ -375,6 +425,7 @@ export const InteractiveLabPage: React.FC = () => {
                 activity={activeActivity}
                 hud={hudControls}
                 onComplete={handleComplete}
+                onReplay={() => trackInteractiveReplay(activeActivity)}
                 onPracticeBridge={() => handlePracticeBridge(activeActivity)}
                 practiceBridgeLabel={getPracticeBridgeLabel(activeActivity)}
                 onNextActivity={onNextHandler}
